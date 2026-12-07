@@ -118,14 +118,14 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 
 What each stock firmware contains, before any project changes it. Absent means checked and not found; a blank cell means nobody has recorded it.
 
-| | OM-D E-M5 Mark III 1.7 | OM-5 1.2 | OM-5 Mark II 1.1 |
-|---|---|---|---|
-| Live ND | [Partial: Plumbing compiled in but off; no DSP jobs or states](em5-iii-1700.native-nd.md) | [Native: ND2 to ND16](om5-1200.native-nd.md) | [Native: ND2 to ND16; ND32 to ND128 strings are shared UI only](om5-ii-1100.native-nd.md) |
-| USB webcam (UVC) | [Absent](em5-iii-1700.native-uvc-webcam.md) | [Native](om5-1200.native-uvc-webcam.md) | [Native](om5-ii-1100.native-uvc-webcam.md) |
-| Live GND | [Absent](em5-iii-1700.native-live-gnd.md) | [Absent](om5-1200.native-live-gnd.md) | [Partial: Settings and UI only; the shooting API methods are empty stubs](om5-ii-1100.native-live-gnd.md) |
-| Handheld High Res Shot | [Partial: Tripod High Res only; ARM hhhr helper present](em5-iii-1700.native-hhhr.md) | [Native: 50 MP handheld](om5-1200.native-hhhr.md) | [Native: Jobs 14 and 15 changed from the OM-5](om5-ii-1100.native-hhhr.md) |
-| Starry Sky AF | [Absent](em5-iii-1700.native-starry-sky-af.md) | [Native](om5-1200.native-starry-sky-af.md) | [Native: Adds start triggers](om5-ii-1100.native-starry-sky-af.md) |
-| AI subject detection AF | [Absent](em5-iii-1700.native-subject-detect.md) | [Dormant code: Code present, not reachable](om5-1200.native-subject-detect.md) | [Dormant code: Code and menu present, not reachable](om5-ii-1100.native-subject-detect.md) |
+| | OM-D E-M5 Mark III 1.7 | OM-3 1.1 | OM-5 1.2 | OM-5 Mark II 1.1 |
+|---|---|---|---|---|
+| Live ND | [Partial: Plumbing compiled in but off; no DSP jobs or states](em5-iii-1700.native-nd.md) |  | [Native: ND2 to ND16](om5-1200.native-nd.md) | [Native: ND2 to ND16; ND32 to ND128 strings are shared UI only](om5-ii-1100.native-nd.md) |
+| USB webcam (UVC) | [Absent](em5-iii-1700.native-uvc-webcam.md) |  | [Native](om5-1200.native-uvc-webcam.md) | [Native](om5-ii-1100.native-uvc-webcam.md) |
+| Live GND | [Absent](em5-iii-1700.native-live-gnd.md) | [Native: Same iseq_half_nd module and FULL_LQ_GND mode as the OM-1 II 1.3](om3-1100.native-live-gnd.md) | [Absent](om5-1200.native-live-gnd.md) | [Partial: Settings and UI only; the shooting API methods are empty stubs](om5-ii-1100.native-live-gnd.md) |
+| Handheld High Res Shot | [Partial: Tripod High Res only; ARM hhhr helper present](em5-iii-1700.native-hhhr.md) |  | [Native: 50 MP handheld](om5-1200.native-hhhr.md) | [Native: Jobs 14 and 15 changed from the OM-5](om5-ii-1100.native-hhhr.md) |
+| Starry Sky AF | [Absent](em5-iii-1700.native-starry-sky-af.md) |  | [Native](om5-1200.native-starry-sky-af.md) | [Native: Adds start triggers](om5-ii-1100.native-starry-sky-af.md) |
+| AI subject detection AF | [Absent](em5-iii-1700.native-subject-detect.md) |  | [Dormant code: Code present, not reachable](om5-1200.native-subject-detect.md) | [Dormant code: Code and menu present, not reachable](om5-ii-1100.native-subject-detect.md) |
 
 ## Platform by build
 

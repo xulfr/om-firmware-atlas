@@ -25,6 +25,7 @@ Individual observations from physical cameras, emulators and code inspection, wi
 
 ## OM-D E-M5 Mark III
 
+- [E-M5 III on OM-5 II-based test firmware: own subject detection network on the image engine](em5-iii-subject-detection-camera.md) · Camera test · reported working · 6 Dec 2026
 - [E-M5 III 1.7: Color / Monochrome Profile editor on the camera](em5-iii-profile-editor-camera.md) · Camera test · reported working · 21 Nov 2026
 - [E-M5 III 1.7 in om-emu: own vector-GPU renderer](em5-iii-emu-own-renderer.md) · Emulator test · reported working · 21 Nov 2026
 - [E-M5 III 1.7 in om-emu: own 2D overlay](em5-iii-emu-own-overlay.md) · Emulator test · reported working · 21 Nov 2026

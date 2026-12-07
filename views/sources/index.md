@@ -59,6 +59,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [CPU1 and CPU2](em5n.cpu1-cpu2.md) | What the second and third control cores do, their memory, how they start and how they hand work to each other. |
 | [Display and live-view frames](em5n.display.md) | How menus and icons are drawn over live view and how frames reach the screen. |
 | [E-M5 III display controller](em5n.display-controller.md) | The display controller (VSC) and the view assists built on it (red night view, RGB clipping view, zebras), with camera results and emulator limits. |
+| [E-M5 III and OM-5 II: how close they are](em5n.em5iii-and-om5ii.md) | The hardware differences between the E-M5 III and OM-5 II, found while running the authors' OM-5 II-based test firmware on an E-M5 III since late November 2026. |
 | [I/O expander driver swap](em5n.expander-driver-swap.md) | A bug of our own: a driver moved between firmware versions without one of its functions. Symptoms, root cause and the check that now catches it. |
 | [Exposure and white balance](em5n.exposure.md) | Where the camera meters, picks shutter speed, ISO and aperture, and sets white balance; read from the firmware, with the OM-5 II program compared. |
 | [Face and eye detection](em5n.face-detect.md) | How the camera finds faces and eyes and how autofocus uses them, on the stock E-M5 III 1.7. |
@@ -82,13 +83,14 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [E-M5 III image-stabiliser controller](em5n.is-controller.md) | The separate two-core chip that runs the in-body stabiliser, with its program, the commands it handles and the OM-5 version. |
 | [Lens communication](em5n.lens-communication.md) | How the body talks to a Micro Four Thirds lens: identification, focus, aperture and power zoom commands, read from the firmware. |
 | [Firmware source lineage](em5n.lineage.md) | Where the code in eleven bodies' main programs comes from, and how much each body shares with the E-M5 III, by matching functions across firmware. |
-| [Live GND](em5n.live-gnd.md) | Which bodies have a real Live GND and which only carry its UI. |
+| [Live GND](em5n.live-gnd.md) | Which bodies have a real Live GND (OM-1 II, OM-3) and which only carry its UI, the donor choice, gain stages already in the E-M5 III's develop path, and a proposed design. |
 | [Live ND on the E-M5 III](em5n.live-nd.md) | OM-5 Live ND port, results when the research closed on 2026-11-24, and what was left. |
 | [Maintenance layer](em5n.maintenance.md) | The service data kept next to the settings, how faults are recorded, and the service menus that use it. Read only, nothing written. |
 | [Memory and storage controllers](em5n.memory-and-storage.md) | The flash and DRAM controllers, NAND reads and bad-block handling. |
 | [E-M5 III memory map](em5n.memory-map.md) | RAM per body, flash layout, frame pools and spare space used by patches. |
 | [MN103 CPU on the E-M5 III](em5n.mn103.md) | Call frames, compiler, instruction limits and a table of useful routines. |
 | [Model training](em5n.model-training.md) | How the authors train the detection models that run on their own network engine program. |
+| [Mods we have built](em5n.mods-catalogue.md) | The notes' catalogue of their own card mods and probes, what each does and how far it has got: on the camera, in om-emu only, on stock 1.7 or on OM-5 II-based test firmware. |
 | [Motion search unit](em5n.motion-unit.md) | The processor block that measures movement between live-view frames, and who uses it. |
 | [Movie recording](em5n.movie.md) | The 29:59 recording limit, movie sizes and bitrates, and how they compare with the OM-5. |
 | [Movie encoder stack](em5n.movie-stack.md) | How live frames become an H.264 movie file: which core does what, how settings are chosen, and how the file is written, with the OM-5 II program compared. |
@@ -121,7 +123,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [Image stabiliser](em5n.stabiliser.md) | The in-body stabiliser, its own processor and the messages the main program sends it. |
 | [Starry Sky AF](em5n.starry-af.md) | Starry Sky AF on the OM-5 and E-M1 III; absent on the E-M5 III. |
 | [Still image back end](em5n.still-backend.md) | What happens after the shutter closes: development, JPEG and raw files, EXIF, and folder and file naming on the card. |
-| [Subject detection research](em5n.subject-detection.md) | How Olympus and OM System bodies find birds, animals and vehicles, and research into doing the same on the E-M5 III. |
+| [Subject detection research](em5n.subject-detection.md) | How Olympus and OM System bodies find birds, animals and vehicles, and the authors' own engine program, models and subject AF on an E-M5 III running OM-5 II-based test firmware. |
 | [Subject tracking](em5n.subject-tracking.md) | How the firmware keeps focus on a detected subject from frame to frame. |
 | [Sync IS with Panasonic lenses](em5n.sync-is-panasonic.md) | Why lens and body stabilisers only work together with Olympus lenses, and where the firmware decides. |
 | [c3d_vg: own renderers for the vector GPU](em5n.tool-c3d-vg.md) | Header, two example renderers and a GPU command-list decoder for writing c3d renderers in C. |

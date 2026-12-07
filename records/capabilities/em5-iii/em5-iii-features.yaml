@@ -125,3 +125,34 @@ records:
   limitations:
   - Parked since 2026-10-20.
   - Fixing live view needs the camera to stay in shooting mode while USB is connected.
+- type: capability
+  id: capability.em5-iii-subject-detection
+  title: E-M5 III own subject detection on the image engine (OM-5 II-based test firmware)
+  summary: The authors' own network program and bird model run beside live view and drive C-AF to a detected bird in
+    test firmware; tracking is not finished and nothing is released.
+  source_refs:
+  - source.em5n.subject-detection
+  topics:
+  - capture
+  last_reviewed: '2026-12-07'
+  camera_id: camera.em5-iii
+  firmware_id: null
+  project_id: project.em5-iii-notes
+  mod_build: unpublished test firmware based on the OM-5 II software (2026-11-24 to 2026-11-28)
+  feature_id: feature.capture.subject-detect
+  assertion: An image-engine network program written by the notes' authors (built on atx's fenykl instruction-set decode)
+    runs their OWN-1 bird model on the E-M5 III's single dc13 image engine beside live view, at about 13 to 14 ms per
+    480 x 480 pass, and the AF point follows a detected bird body in C-AF.
+  availability: experimental-branch
+  implementation: reported
+  evidence_refs:
+  - evidence.em5-iii-subject-detection-camera
+  contradicting_refs: []
+  limitations:
+  - Test firmware based on the OM-5 II software, not a patch to stock E-M5 III 1.7; no build is published and the notes
+    say they ship no mods or builds.
+  - Bird body AP50 is 0.03 behind the E-M1X bird network (0.680 against 0.712); head, eye and false-bird rates are
+    better. Cats, dogs and people are still in training.
+  - Re-finding a lost subject and tracking hand-over with the OM-1-style tracker are in progress.
+  - Contains no Olympus or OM System code or weights by the authors' account; the E-M1X job was used only as a
+    yardstick.
