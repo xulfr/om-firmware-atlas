@@ -11,6 +11,7 @@ How the E-M5 Mark III firmware works, and how much of its design newer bodies sh
 [Notes website](https://nsud-dev.github.io/olympus-firmware-notes/){ .btn .btn-ghost }
 [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/README.md){ .btn .btn-ghost }
 [Overview of everything studied](https://github.com/nsud-dev/olympus-firmware-notes/blob/main/docs/overview.md){ .btn .btn-ghost }
+[Mods we have built](https://nsud-dev.github.io/olympus-firmware-notes/features/mods-catalogue.html){ .btn .btn-ghost }
 [Gotchas](https://github.com/nsud-dev/olympus-firmware-notes/blob/main/docs/reference/gotchas.md){ .btn .btn-ghost }
 
 </div>
@@ -24,7 +25,7 @@ How the E-M5 Mark III firmware works, and how much of its design newer bodies sh
 
 ### OM-D E-M5 Mark III { #for-em5-iii }
 
-**For this camera:** Research notes and tools; no builds are published. The author's own tests on one E-M5 III covered focus stacking with any lens, a Color / Monochrome Profile editor, card mods loaded from the SD card, display view assists and a parked USB webcam. The Live ND and Handheld High Res research closed on 2026-11-24, and its findings stay in the notes. Drawing your own screens and GPU graphics is so far shown in the om-emu emulator only.
+**For this camera:** Research notes and tools; no builds are published. The author's own tests on one E-M5 III covered focus stacking with any lens, a Color / Monochrome Profile editor, card mods loaded from the SD card, display view assists and a parked USB webcam. Since late November 2026 the camera runs the authors' test firmware based on the OM-5 II software, on which their own subject detection network and bird-tracking C-AF, Doom and about a dozen card mods have run. The Live ND and Handheld High Res research closed on 2026-11-24, and its findings stay in the notes. Drawing your own screens and GPU graphics is so far shown in the om-emu emulator only.
 { .card-for }
 
 **Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/README.md)
@@ -74,6 +75,8 @@ Editing a colour profile, in the om-emu emulator with our c3d patches. The hue, 
 A study of the Olympus OM-D E-M5 Mark III firmware 1.7: container format, boot and section loading, recovery, the MN103 CPU and its second and third cores, memory map, image engine, ARM co-processor, display, stabiliser, lens communication, shutter, exposure and white balance, the C++ shooting layer, the still and movie back ends, audio, maintenance data, printing, shooting sequencer, settings and menus, with comparisons against the OM-5, OM-5 II, E-M1 III, OM-1 and PEN-F.
 
 The project began by studying Live ND and Handheld High Res on the OM-5 and testing ports on one E-M5 III. That research closed on 2026-11-24, and its findings stay in the notes. The work since documents the camera's systems and how far this hardware shares its design with the OM-5 and OM-5 II. Each page tags claims as seen on the camera, read in the code, or inferred, and gives dates.
+
+Since late November 2026 the authors' E-M5 III runs test firmware based on the OM-5 II software, and the notes record each hardware difference found that way. On it they run their own subject detection network on the image engine, about a dozen card mods (focus stacking extras, red night and RGB clipping views, zebras, a steadiest-moment release, a lightning trap and others), probes that log the camera's behaviour, and Doom. Neither the test firmware nor the mods are published.
 
 Tools: olyfw.py unpacks E-M5 III update files; ptpinfo.py reads PTP device info; osdlab and c3d_vg draw on the GUI layers and the vector GPU in the om-emu emulator; eleven om-emu patches (with om-emu's MIT notice) add screen layers and pre-flash crash checks. No firmware images, disassembly or patched builds are included.
 
@@ -424,7 +427,31 @@ Direct printing over USB and print orders saved on the card, with the OM-5 and O
 **Own subject detection on the image engine** <span class="pill pill-research">Research</span>
 { .feature-head #feature-own-subject-detection-on-the-image-engine }
 
-The authors' own engine program and bird model, measured against the E-M1X detection job: about four times faster per pass, with bit-exact results on the camera. Tracking is not finished.
+The authors' own engine program and bird model on test firmware based on the OM-5 II software: 14.4 ms per pass at 480 (12.8 ms with a cheaper contract), about four times faster than the E-M1X detection job, bit-exact on the camera and 35 to 41 passes a second beside live view. The AF point follows a detected bird body in C-AF; re-finding a lost subject and tracking hand-over are in progress. Fewer false birds than the E-M1X network (6.8% against 42.5%) but body accuracy still 0.03 behind.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md) · [Evidence](../capabilities/em5-iii-subject-detection.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Live GND (design)** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-live-gnd-design }
+
+How the OM-1 II and OM-3 do Live GND (2^k shorter frames merged, then a gain that fades in along a line you place), why their TruePic X gain curve can't run on the E-M5 III, and a proposed port that reuses the Live ND capture with its own gain pass. The E-M5 III's Shade Effect already multiplies photos by a stored 160 x 120 gain mask, a possible home for a GND of any angle; a data-only camera test is proposed. Nothing is built.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Mods we have built** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-mods-we-have-built }
+
+A catalogue of the authors' own card mods and probes with the state of each: focus stacking shot count and any-lens stacking (on stock 1.7), red night view, zebras and Doom working on test firmware, RGB clipping, steadiest moment, status lamp and camera report loading on the everyday card, and a movie limit and lightning trap in om-emu only. None is published.
 
 [OM-D E-M5 Mark III](../cameras/em5-iii.md)
 { .card-meta }
@@ -604,7 +631,7 @@ Our own renderer on the camera's vector GPU, running in the om-emu emulator with
 
 ## Research notes
 
-A research wiki with advice on mods. It ships no mods, builds, firmware or decompiled code. Every claim is tagged [camera], [code] or [inferred]. Camera results come from one E-M5 III.
+A research wiki with advice on mods. It ships no mods, builds, firmware or decompiled code. Every claim is tagged [camera], [code] or [inferred]. Camera results come from one E-M5 III; since late November 2026 most run on the authors' test firmware based on the OM-5 II software rather than on stock 1.7.
 
 ## Sources and record
 
@@ -667,5 +694,7 @@ A research wiki with advice on mods. It ships no mods, builds, firmware or decom
 - [SoC overview](../sources/em5n.soc-overview.md)
 - [Image stabiliser](../sources/em5n.stabiliser.md)
 - [USB](../sources/em5n.usb.md)
+- [Mods we have built](../sources/em5n.mods-catalogue.md)
+- [E-M5 III and OM-5 II: how close they are](../sources/em5n.em5iii-and-om5ii.md)
 
-[Canonical record](../../records/projects/em5-iii-notes.yaml) · Substantively reviewed: 2026-11-29.
+[Canonical record](../../records/projects/em5-iii-notes.yaml) · Substantively reviewed: 2026-12-07.
