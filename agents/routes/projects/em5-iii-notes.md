@@ -8,9 +8,9 @@ A research wiki on E-M5 III 1.7 firmware and hardware, with advice on how mods c
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em5-iii-notes.yaml](../../../records/projects/em5-iii-notes.yaml) | Project scope, related work and contribution destination | 24,677 | ~6,170 |
+| [em5-iii-notes.yaml](../../../records/projects/em5-iii-notes.yaml) | Project scope, related work and contribution destination | 24,715 | ~6,179 |
 | [em5-iii-notes-drawing.yaml](../../../records/sources/em5-iii-notes-drawing.yaml) | Find the relevant source/observation ID; use bounded reads | 5,294 | ~1,324 |
-| [em5-iii-notes-platform.yaml](../../../records/sources/em5-iii-notes-platform.yaml) | Find the relevant source/observation ID; use bounded reads | 7,375 | ~1,844 |
+| [em5-iii-notes-platform.yaml](../../../records/sources/em5-iii-notes-platform.yaml) | Find the relevant source/observation ID; use bounded reads | 8,167 | ~2,042 |
 | [em5-iii-notes-research.yaml](../../../records/sources/em5-iii-notes-research.yaml) | Find the relevant source/observation ID; use bounded reads | 19,942 | ~4,986 |
 | [em5-iii-notes-systems.yaml](../../../records/sources/em5-iii-notes-systems.yaml) | Find the relevant source/observation ID; use bounded reads | 7,262 | ~1,816 |
 | [em5-iii-notes.yaml](../../../records/sources/em5-iii-notes.yaml) | Find the relevant source/observation ID; use bounded reads | 21,669 | ~5,418 |

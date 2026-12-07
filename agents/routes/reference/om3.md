@@ -2,14 +2,16 @@
 
 # Technical reference: OM SYSTEM OM-3
 
-Exact-build facts only: never apply an address to another build or body. Status: camera-confirmed > corroborated > single source; disputed entries list their conflict. Follow Detail for the explanation.
+Exact-build facts only: never apply an address to another build or body. Status: camera-confirmed > corroborated > single source; disputed entries list their conflict. Draft entries are unverified Discord leads, not confirmed facts. Follow Detail for the explanation.
 
 ## Trouble spots
 
 | Rule | Status | Detail |
 |---|---|---|
+| Avoid heavy mod work on switch-on or dial turns, and keep half-press lean | draft | — |
 | Take section bounds from the loader, not from 0xFF runs | camera-confirmed | [d1] |
 | Point OSD picture descriptors into the heap | camera-confirmed | [d2] |
+| Do not remap the power lever without handling the hardware power-on state | draft | — |
 | Gate on section initialisation, not on the load request | disputed | [d3] |
 | Only call code in a section that has already loaded | camera-confirmed | [d4] |
 | Keep work done with interrupts masked short | corroborated | [d5] |
@@ -18,6 +20,11 @@ Exact-build facts only: never apply an address to another build or body. Status:
 
 | Fact | Value | Status | Detail |
 |---|---|---|---|
+| Main CPU | MN103/AM33-2, 4 cores (CPU0 to CPU3) | draft | — |
+| ARM co-processor | 2x Cortex-A53, 64-bit Linux 4.14.222 (~82 MiB RAM) | draft | — |
+| SoC identifier | ntcj,nep1 (Nuvoton Technology Corp. Japan, ex-Panasonic) | draft | — |
+| Subject-detection / AI block | CPU3 tasks driving dedicated NPU / deep-learning block (~9 MB nets) | draft | — |
+| Graphics / display GPU | Present (used for slideshows and thumbnails) | draft | — |
 | Live GND | Native: Same iseq_half_nd module and FULL_LQ_GND mode as the OM-1 II 1.3 | single-source | [d6] |
 
 ## firmware.om3-1100
@@ -40,10 +47,12 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | fclose | runtime-cached | `0x608d4d2b` | function | camera-confirmed | [d7] |
 | fread | runtime-cached | `0x608d4eb7` | function | camera-confirmed | [d7] |
 | Section 4 free tail | runtime-cached | `0x60a8f088..0x60a8f800` | free-space | single-source | [d1] |
+| Section 6 post-end gap and remaining code space | runtime-cached | `0x60f49800..0x6103f000` | free-space | disputed | [d8] |
 | Start a software timer | runtime-cached | `0x612970e8` | function | camera-confirmed | [d10] |
 | Touch timer re-arm | runtime-cached | `0x612a8db3` | hook-site | camera-confirmed | [d10] |
 | Screen factory table | runtime-cached | `0x615025d8` | table | single-source | [d10] |
 | Section 9 free tail | runtime-cached | `0x619a966c..0x619a9800` | free-space | single-source | [d1] |
+| Settings store M unused tail | runtime-cached | `0x6295a700..0x62960700` | free-space | draft | [d13] |
 | Section copied mask | runtime-uncached | `0xa32de590` | data | corroborated | [d9] |
 
 [d1]: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/safety/CODE_SPACE.md#om-3-v22-precedent
@@ -58,5 +67,6 @@ Exact-build facts only: never apply an address to another build or body. Status:
 [d10]: https://github.com/androidfanman/caduceus-om3/blob/e32363a01aef5f0119e750f35bc96644e6d9b4eb/research/NOTES.md#75-picture-mode-closes-after-30-s-idle-not-8-s-2026-11-17-experimentfilm-page-timeout-fix-camera-tested
 [d11]: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#83-what-in-their-recent-work-is-useful-to-om-emu
 [d12]: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#27-the-creative-dial-and-the-settings-getters
+[d13]: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#25-store-ms-tail
 
 Records: [hazards-om3.yaml](../../../records/reference/hazards-om3.yaml), [hazards-sections.yaml](../../../records/reference/hazards-sections.yaml), [hazards.yaml](../../../records/reference/hazards.yaml), [om3-1100-boot.yaml](../../../records/reference/om3-1100-boot.yaml), [om3-1100-gui.yaml](../../../records/reference/om3-1100-gui.yaml), [om3-1100-platform.yaml](../../../records/reference/om3-1100-platform.yaml), [om3-1100.yaml](../../../records/reference/om3-1100.yaml).
