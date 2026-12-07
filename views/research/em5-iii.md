@@ -98,6 +98,21 @@ Availability · experimental branch
 
 <div class="evidence-entry" markdown="1">
 
+**Camera test · reported working** · [E-M5 III on OM-5 II-based test firmware: own subject detection network on the image engine](../evidence/em5-iii-subject-detection-camera.md)
+
+partial report · not applicable
+{ .observation-meta }
+
+Claim · [E-M5 III own subject detection on the image engine (OM-5 II-based test firmware)](../capabilities/em5-iii-subject-detection.md)
+
+Project and build · [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md#for-em5-iii) / unpublished test firmware based on the OM-5 II software (2026-11-24 to 2026-11-28)
+
+Availability · experimental branch
+
+</div>
+
+<div class="evidence-entry" markdown="1">
+
 **Camera test · reported working** · [E-M5 III 1.7: UVC webcam enumerates and streams](../evidence/em5-iii-uvc-enumerate-stream.md)
 
 partial report · not applicable

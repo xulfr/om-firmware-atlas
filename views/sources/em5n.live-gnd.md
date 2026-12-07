@@ -2,16 +2,16 @@
 
 # Live GND
 
-Which bodies have a real Live GND and which only carry its UI.
+Which bodies have a real Live GND (OM-1 II, OM-3) and which only carry its UI, the donor choice, gain stages already in the E-M5 III's develop path, and a proposed design.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/live-gnd.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/51b075104d82d2503cc48c5cbedaf18c3243aa89/docs/features/live-gnd.md)**
 
 **Kind:** github file. **Locator:** docs/features/live-gnd.md.
 
-**Revision / release:** `4adfbf1a0bb749f05bd8cf35649af84ec94c78bc`. **Retrieved:** 2026-11-29. **Last source check:** 2026-11-29.
+**Revision / release:** `51b075104d82d2503cc48c5cbedaf18c3243aa89`. **Retrieved:** 2026-12-07. **Last source check:** 2026-12-07.
 
 **Publication:** public. Written by the notes' author; CC BY 4.0 per the repo licence.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/sources/em5-iii-notes.yaml) · Substantively reviewed: 2026-12-07.

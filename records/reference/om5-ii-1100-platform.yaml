@@ -232,7 +232,7 @@ records:
   - source.em5n.live-gnd
   topics:
   - capture
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-07'
   category: native-feature
   camera_ids:
   - camera.om5-ii
@@ -253,7 +253,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/live-gnd.md#other-cameras
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/51b075104d82d2503cc48c5cbedaf18c3243aa89/docs/features/live-gnd.md#live-gnd-by-body
 - type: reference
   id: reference.om5-ii-1100.native-hhhr
   title: Handheld High Res Shot in stock OM-5 Mark II 1.1

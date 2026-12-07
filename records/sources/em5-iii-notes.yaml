@@ -339,17 +339,17 @@ records:
 - type: source
   id: source.em5n.live-gnd
   title: Live GND
-  summary: Which bodies have a real Live GND and which only carry its UI.
+  summary: "Which bodies have a real Live GND (OM-1 II, OM-3) and which only carry its UI, the donor choice, gain stages already in the E-M5 III's develop path, and a proposed design."
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/live-gnd.md
+  last_reviewed: '2026-12-07'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/51b075104d82d2503cc48c5cbedaf18c3243aa89/docs/features/live-gnd.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 51b075104d82d2503cc48c5cbedaf18c3243aa89
   locator: docs/features/live-gnd.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-07'
+  last_checked: '2026-12-07'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source

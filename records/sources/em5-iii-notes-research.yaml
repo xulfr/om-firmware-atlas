@@ -131,17 +131,17 @@ records:
 - type: source
   id: source.em5n.subject-detection
   title: Subject detection research
-  summary: "How Olympus and OM System bodies find birds, animals and vehicles, and research into doing the same on the E-M5 III."
+  summary: "How Olympus and OM System bodies find birds, animals and vehicles, and the authors' own engine program, models and subject AF on an E-M5 III running OM-5 II-based test firmware."
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-29'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/subject-detection.md
+  last_reviewed: '2026-12-07'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/51b075104d82d2503cc48c5cbedaf18c3243aa89/docs/features/subject-detection.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 51b075104d82d2503cc48c5cbedaf18c3243aa89
   locator: docs/features/subject-detection.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-07'
+  last_checked: '2026-12-07'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -414,5 +414,37 @@ records:
   locator: docs/hardware/usb.md
   retrieved_on: '2026-11-29'
   last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.mods-catalogue
+  title: Mods we have built
+  summary: "The notes' catalogue of their own card mods and probes, what each does and how far it has got: on the camera, in om-emu only, on stock 1.7 or on OM-5 II-based test firmware."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-07'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/51b075104d82d2503cc48c5cbedaf18c3243aa89/docs/features/mods-catalogue.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 51b075104d82d2503cc48c5cbedaf18c3243aa89
+  locator: docs/features/mods-catalogue.md
+  retrieved_on: '2026-12-07'
+  last_checked: '2026-12-07'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.em5iii-and-om5ii
+  title: "E-M5 III and OM-5 II: how close they are"
+  summary: "The hardware differences between the E-M5 III and OM-5 II, found while running the authors' OM-5 II-based test firmware on an E-M5 III since late November 2026."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-07'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/51b075104d82d2503cc48c5cbedaf18c3243aa89/docs/bodies/em5iii-and-om5ii.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 51b075104d82d2503cc48c5cbedaf18c3243aa89
+  locator: docs/bodies/em5iii-and-om5ii.md
+  retrieved_on: '2026-12-07'
+  last_checked: '2026-12-07'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
