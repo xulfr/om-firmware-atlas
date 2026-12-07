@@ -183,7 +183,7 @@ Exact-build facts only: never apply an address to another build or body. Status:
 [d8]: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/comparison.md
 [d9]: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/live-nd-technical.md#what-the-e-m5-iii-already-has
 [d10]: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/webcam-technical.md
-[d11]: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/live-gnd-technical.md#who-has-it
+[d11]: https://github.com/nsud-dev/olympus-firmware-notes/blob/51b075104d82d2503cc48c5cbedaf18c3243aa89/docs/features/live-gnd.md#live-gnd-by-body
 [d12]: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/hhhr-technical.md#on-the-e-m5-iii
 [d13]: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/starry-sky-af-technical.md#feature-on-newer-bodies
 [d14]: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/boot-and-sections.md#addresses

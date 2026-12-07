@@ -191,3 +191,42 @@ records:
   limitations:
   - Test builds are not published.
   assumptions: []
+- type: evidence
+  id: evidence.em5-iii-subject-detection-camera
+  title: 'E-M5 III on OM-5 II-based test firmware: own subject detection network on the image engine'
+  summary: The notes' author reports their own engine program and bird model running in live view on one E-M5 III,
+    with subject AF in C-AF.
+  source_refs:
+  - source.em5n.subject-detection
+  - source.em5n.em5iii-and-om5ii
+  topics:
+  - capture
+  last_reviewed: '2026-12-07'
+  camera_id: camera.em5-iii
+  firmware_id: null
+  project_id: project.em5-iii-notes
+  mod_build: unpublished test firmware based on the OM-5 II software (2026-11-24 to 2026-11-28)
+  method: physical-camera
+  provenance: firsthand-tester-report
+  identity_level: not-applicable
+  package_sha256: null
+  expected_package_sha256: null
+  outcome: reported-pass
+  quality: partial
+  reported_on: '2026-12-06'
+  tested_on: null
+  procedure: The authors' own image-engine network program ("NN player") and OWN-1 bird model run on the camera's image
+    engine beside live view; per-pass times, live-view rate and buffer contents compared with their PC integer model;
+    the E-M1X detection job run as a yardstick; subject AF tried in C-AF.
+  coverage:
+  - E-M1X detection job as a yardstick, 2026-11-24 - about 59 ms per pass at 480 x 480 (28.5 ms at 320), live view at about 47 of 55 frames a second.
+  - Own engine program, 2026-11-25 to 2026-11-26 - 14.4 ms per pass at 480, 35 to 41 passes a second in live view, every buffer byte-identical to the PC integer model.
+  - Cheaper arithmetic contract (per-tap rounding, leaky slope 1/8), timing run TIM2a on 2026-11-28 - exact on the camera at 12.82 ms per pass.
+  - Subject AF, 2026-11-25 to 2026-11-26 - the AF point moves to the detected bird body in C-AF; a bird outside the chosen AF area is ignored; one body frame turns green on focus and a small square marks the eye.
+  - A bird model trained without bird-free pictures saw birds everywhere while panning a room (2026-11-26).
+  limitations:
+  - Run on test firmware based on the OM-5 II software, not on stock E-M5 III 1.7; no build is published.
+  - One camera, the author's own report.
+  - Re-finding a lost subject and tracking hand-over were still in progress.
+  - Accuracy figures (AP50, false-bird rates) come from PC tests with the camera's integer arithmetic, not from camera shooting.
+  assumptions: []
