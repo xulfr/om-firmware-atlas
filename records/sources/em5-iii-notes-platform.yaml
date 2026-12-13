@@ -6,14 +6,14 @@ records:
   summary: The always-on block for wake sources, alarms, watchdog, clock and power-off, register by register, with keys and other bodies.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/power-block-technical.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/power-block.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
-  locator: docs/hardware/power-block-technical.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
+  locator: docs/hardware/power-block.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -22,14 +22,14 @@ records:
   summary: Tasks, kernel objects, debug consoles and the debug serial port (UART, pads and routing).
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/os-and-framework.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/os-and-framework.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/firmware/os-and-framework.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -38,14 +38,14 @@ records:
   summary: The two cameras' saved settings compared one by one, and how settings could move between them. Read from both firmware files, not tried on a camera.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/settings-map-om5.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/settings-map-om5.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/bodies/settings-map-om5.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -54,14 +54,14 @@ records:
   summary: Shared hardware, differences and model-specific parts of the three bodies, read from their firmware.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/om5-family-hardware.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/om5-family-hardware.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/bodies/om5-family-hardware.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -70,14 +70,14 @@ records:
   summary: "A bug of our own: a driver moved between firmware versions without one of its functions. Symptoms, root cause and the check that now catches it."
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/expander-driver-swap.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/expander-driver-swap.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/bodies/expander-driver-swap.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -86,14 +86,14 @@ records:
   summary: "Whether the E-M5 III hardware could record video from the whole 4:3 sensor. Research from the firmware, nothing built."
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/open-gate.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/open-gate.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/features/open-gate.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -102,14 +102,14 @@ records:
   summary: How the live and playback histograms are measured, and what a live RGB histogram would need.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/histogram.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/histogram.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/features/histogram.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -118,14 +118,14 @@ records:
   summary: Ways a changed firmware failed on an E-M5 III, each with symptom, cause and a pre-flash check.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/reference/failure-patterns.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/reference/failure-patterns.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/reference/failure-patterns.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -134,14 +134,14 @@ records:
   summary: What each of the eleven om-emu patches adds, its switch, and what it found.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/tools/om-emu-additions-technical.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/tools/om-emu-additions.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
-  locator: docs/tools/om-emu-additions-technical.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
+  locator: docs/tools/om-emu-additions.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -150,14 +150,14 @@ records:
   summary: The patch files, the om-emu commit they apply to, the apply script and om-emu's MIT notice.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/tools/om-emu-c3d/patches/README.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/tools/om-emu-c3d/patches/README.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: tools/om-emu-c3d/patches/README.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: "Patches to MIT code, shipped with om-emu's licence notice; our additions MIT."
 - type: source
@@ -168,13 +168,13 @@ records:
   topics:
   - platform
   - capture
-  last_reviewed: '2026-12-06'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/image-engine.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/image-engine.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/hardware/image-engine.md
-  retrieved_on: '2026-12-06'
-  last_checked: '2026-12-06'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.

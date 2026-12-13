@@ -25,7 +25,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/shooting-sequencer.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/shooting-sequencer.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.standby-take-handler
   title: Standby take handler
@@ -51,7 +51,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/shooting-sequencer.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/shooting-sequencer.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.stl-take
   title: StlTake
@@ -76,7 +76,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/shutter-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/shutter-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.lsnc-start
   title: Shutter shell lsnc start
@@ -101,7 +101,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/shutter-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/shutter-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.take-expose-task
   title: TAKE_EXPOSE task entry
@@ -127,7 +127,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/exposure-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/exposure-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.wb-mov-task
   title: WB_MOV task entry
@@ -153,7 +153,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/exposure-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/exposure-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.stb-seq-task
   title: STB_SEQ task entry
@@ -179,7 +179,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/exposure-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/exposure-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.mvr-main-task
   title: MVR_MAIN task
@@ -205,7 +205,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/movie-stack-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/movie-stack-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.mvr-enc-task
   title: MVR_ENC task
@@ -231,7 +231,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/movie-stack-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/movie-stack-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.avm-file-main-task
   title: AVM_FILE_MAIN task
@@ -257,7 +257,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/movie-stack-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/movie-stack-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.mvr-request-send
   title: MVR request send
@@ -283,7 +283,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/movie-stack-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/movie-stack-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.movie-size-switch
   title: Movie recording size switch
@@ -309,7 +309,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/movie-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/movie-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.movie-bitrate-rows
   title: Movie bitrate rows
@@ -335,7 +335,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/movie-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/movie-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.audio-codec-bus-send
   title: Audio codec bus sender
@@ -360,7 +360,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/audio-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/audio-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.audio-converter-irq
   title: Audio converter interrupt handler
@@ -385,7 +385,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/audio-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/audio-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.lens-serial-open
   title: Lens serial block open
@@ -411,4 +411,4 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/lens-communication-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/lens-communication-technical.md#address-reference

@@ -4,14 +4,14 @@
 
 The patch files, the om-emu commit they apply to, the apply script and om-emu's MIT notice.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/tools/om-emu-c3d/patches/README.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/tools/om-emu-c3d/patches/README.md)**
 
 **Kind:** github file. **Locator:** tools/om-emu-c3d/patches/README.md.
 
-**Revision / release:** `4adfbf1a0bb749f05bd8cf35649af84ec94c78bc`. **Retrieved:** 2026-11-29. **Last source check:** 2026-11-29.
+**Revision / release:** `0a5472fbd546ac69480eff6fd57a3f2babc8eed7`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Patches to MIT code, shipped with om-emu's licence notice; our additions MIT.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-platform.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/sources/em5-iii-notes-platform.yaml) · Substantively reviewed: 2026-12-13.

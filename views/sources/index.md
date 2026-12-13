@@ -59,15 +59,18 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [Audio](em5n.audio.md) | Sound recording for movies and voice memos, and playback of beeps, shutter sounds and music. |
 | [Autofocus and tracking AF](em5n.autofocus.md) | How autofocus and tracking AF work in the firmware, with notes on the stock E-M5 III and newer bodies. |
 | [E-M5 III boot and section loading](em5n.boot.md) | Load base, always-ready range, section order, ready bits and boot guards. |
+| [C mod kit](em5n.c-kit.md) | A stock GCC 14.2 toolchain for mn10300-elf with shims, relocatable programs and hooks; self-test 45 of 45; C mods run on stock 1.7. |
 | [E-M5 III vector GPU (c3d) reference](em5n.c3d-gpu.md) | Reference for the c3d task, the OpenVG/EGL library, draw kinds, renderer interface and command lists. |
 | [Caches and the access monitor](em5n.caches.md) | The MN103 caches, cached and uncached views, write-back routines and the access monitor. |
+| [Cameras](em5n.cameras.md) | Which Olympus and OM System bodies the notes cover and how far their findings carry to each. |
 | [Card mods on the E-M5 III](em5n.card-mods.md) | How small mods load from the SD card at start-up and switch on and off from a Custom Menu page, without reflashing; camera results. |
-| [Body comparison (technical notes)](em5n.comparison.md) | Chip generation, memory, blocks and built-in features of seven bodies side by side. |
+| [Body comparison](em5n.comparison.md) | Chip generation, memory, blocks and built-in features across Olympus and OM System bodies side by side. |
 | [E-M5 III container format](em5n.container.md) | Update-file layout, obfuscation, checksum and compressed sections. |
 | [C++ shooting layer](em5n.cpp-shooting-layer.md) | The model-generated C++ layer that turns button presses into shooting actions, and how it hands work to the shooting sequencer. |
 | [CPU1 and CPU2](em5n.cpu1-cpu2.md) | What the second and third control cores do, their memory, how they start and how they hand work to each other. |
 | [Display and live-view frames](em5n.display.md) | How menus and icons are drawn over live view and how frames reach the screen. |
 | [E-M5 III display controller](em5n.display-controller.md) | The display controller (VSC) and the view assists built on it (red night view, RGB clipping view, zebras), with camera results and emulator limits. |
+| [Doom on the E-M5 III](em5n.doom.md) | Doom playable on test firmware at about 16 to 20 frames a second, on the main MN103 core, in a borrowed picture buffer. |
 | [E-M5 III and OM-5 II: how close they are](em5n.em5iii-and-om5ii.md) | The hardware differences between the E-M5 III and OM-5 II, found while running the authors' OM-5 II-based test firmware on an E-M5 III since late November 2026. |
 | [I/O expander driver swap](em5n.expander-driver-swap.md) | A bug of our own: a driver moved between firmware versions without one of its functions. Symptoms, root cause and the check that now catches it. |
 | [Exposure and white balance](em5n.exposure.md) | Where the camera meters, picks shutter speed, ISO and aperture, and sets white balance; read from the firmware, with the OM-5 II program compared. |
@@ -75,6 +78,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [Failure patterns](em5n.failure-patterns.md) | Ways a changed firmware failed on an E-M5 III, each with symptom, cause and a pre-flash check. |
 | [Flash and hot shoe](em5n.flash-strobe.md) | The clip-on flash, the hot shoe and the strobe control path in the firmware. |
 | [Focus stacking lens check patch](em5n.focus-patch.md) | The lens check function, how to find it, the change and the camera result. |
+| [E-M5 III any-lens focus stacking patch (earlier revision)](em5n.focus-patch-early.md) | The earlier patch page that gave the function address and patched bytes; later revisions dropped the addresses. |
 | [Focus stacking](em5n.focus-stacking.md) | Lens check patch background and the shot-count setting. |
 | [Geotagging and the hot shoe](em5n.geotagging.md) | Whether the hot shoe or Bluetooth can bring a GPS position into photos, and where the firmware writes the GPS tags. |
 | [Gotchas](em5n.gotchas.md) | Mistakes that hung, reset or delayed work on the camera, and the rule since. |
@@ -86,7 +90,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [E-M5 Mark III firmware guides](em5n.guides.md) | Process guides for E-M5 Mark III 1.7, including boot, shooting, live view, memory and drawing to the screen. |
 | [Handheld High Res Shot](em5n.hhhr.md) | How the OM-5 does HHHR, how far the port got, and where the research closed on 2026-11-24. |
 | [Histogram](em5n.histogram.md) | How the live and playback histograms are measured, and what a live RGB histogram would need. |
-| [E-M5 III image engine (technical notes)](em5n.image-engine.md) | Where job programs live, jobs per body, the parameter window, job records and safe submission. |
+| [E-M5 III image engine](em5n.image-engine.md) | Where job programs live, jobs per body, the parameter window, job records and safe submission. |
 | [E-M5 III image engine overview](em5n.image-engine-overview.md) | Human-facing overview of image-engine jobs (0 to 10 on E-M5 III, OM-5 Live ND job 11, HHHR jobs 14 to 17) and instruction-set decoding status. |
 | [Interrupts, timers and DMA](em5n.interrupts.md) | How the main chip handles hardware events, keeps time and moves data without the CPU. |
 | [E-M5 III image-stabiliser controller](em5n.is-controller.md) | The separate two-core chip that runs the in-body stabiliser, with its program, the commands it handles and the OM-5 version. |
@@ -110,6 +114,8 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [Open gate video](em5n.open-gate.md) | Whether the E-M5 III hardware could record video from the whole 4:3 sensor. Research from the firmware, nothing built. |
 | [E-M5 III 2D GUI drawing reference](em5n.osd-drawing.md) | Reference for the GUI layers: draw commands, palettes, pictures, text and the display update. |
 | [What the E-M5 III project has looked into](em5n.overview.md) | Tour of every area studied with a tagged result per feature. |
+| [Panasonic aperture ring (design)](em5n.panasonic-aperture-ring.md) | A desk design for using a Panasonic lens's aperture ring on the E-M5 III, after the open-em1m3 patch; one read-only camera check needed. |
+| [Sweep panorama](em5n.panorama.md) | The E-P7 sweep panorama and what of it is left in the E-M5 III 1.7 and OM-5 II 1.1 firmware. |
 | [Modifying the firmware](em5n.patching.md) | Twenty-one modification techniques, each with method, pitfalls and a per-camera checked-on table. |
 | [Playback and in-camera editing](em5n.playback.md) | How playback shows, zooms, edits and converts pictures and movies. |
 | [Live ND port layers](em5n.port-layers.md) | Layers of the Live ND port and where ported and native code join. |
@@ -117,9 +123,9 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [Printing](em5n.printing.md) | Direct printing over USB and print orders saved on the card, with the OM-5 and OM-5 II programs compared. |
 | [Color and Monochrome Profile on the E-M5 III](em5n.profiles.md) | The hidden Color/Monochrome Profile back end on the E-M5 III, and an on-camera wheel editor added by test builds; camera results. |
 | [E-M5 III notes overview](em5n.readme.md) | Scope, tag meanings, address convention, tools. |
-| [E-M5 III recovery (technical notes)](em5n.recovery.md) | Power-on checks, start-up loader, flash map, write guard, card updater and recoverable failures. |
+| [E-M5 III recovery](em5n.recovery.md) | Power-on checks, start-up loader, flash map, write guard, card updater and recoverable failures. |
 | [Saved mod settings and native menu rows on the E-M5 III](em5n.saved-settings.md) | Native menu rows and mod settings kept in the unused tail of the user-settings image; camera result. |
-| [E-M5 III sensor (technical notes)](em5n.sensor.md) | Raw frame layout, calibration entries and sensor mode requests. |
+| [E-M5 III sensor](em5n.sensor.md) | Raw frame layout, calibration entries and sensor mode requests. |
 | [Sensor control link](em5n.sensor-link.md) | How the main chip sets up the image sensor and receives its frames. |
 | [E-M5 III shooting sequencer](em5n.sequencer.md) | State table, path choice, burst streaming, exposure record and sensor requests. |
 | [Operating system and framework](em5n.serial-port.md) | Tasks, kernel objects, debug consoles and the debug serial port (UART, pads and routing). |
@@ -133,6 +139,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [Starry Sky AF](em5n.starry-af.md) | Starry Sky AF on the OM-5 and E-M1 III; absent on the E-M5 III. |
 | [Still image back end](em5n.still-backend.md) | What happens after the shutter closes: development, JPEG and raw files, EXIF, and folder and file naming on the card. |
 | [Subject detection research](em5n.subject-detection.md) | How Olympus and OM System bodies find birds, animals and vehicles, and the authors' own engine program, models and subject AF on an E-M5 III running OM-5 II-based test firmware. |
+| [Subject detection on older bodies](em5n.subject-detection-older-bodies.md) | The E-M1X detection job and the authors' own engine program and bird model measured on the E-M5 III, with AF results. |
 | [Subject tracking](em5n.subject-tracking.md) | How the firmware keeps focus on a detected subject from frame to frame. |
 | [Sync IS with Panasonic lenses](em5n.sync-is-panasonic.md) | Why lens and body stabilisers only work together with Olympus lenses, and where the firmware decides. |
 | [c3d_vg: own renderers for the vector GPU](em5n.tool-c3d-vg.md) | Header, two example renderers and a GPU command-list decoder for writing c3d renderers in C. |

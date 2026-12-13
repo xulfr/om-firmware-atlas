@@ -149,7 +149,7 @@ Colour filter, toning, grain and tone, with the filter graphic restored in alpha
 **Live ND32 and ND64** <span class="pill pill-alpha">Alpha</span>
 { .feature-head #feature-live-nd32-and-nd64 }
 
-Two stronger Live ND settings after ND16.
+Two stronger Live ND settings after ND16. Independent firmware notes find the OM-5 II frame table and merge stop at 16 inputs, so these may average only 16 frames; not checked on a camera.
 
 [OM-5 Mark II](../cameras/om5-ii.md) · [Evidence](../capabilities/om5-ii-alpha12-nd.md)
 { .card-meta }

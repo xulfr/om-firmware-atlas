@@ -6,13 +6,13 @@ records:
   summary: The hidden Color/Monochrome Profile back end on the E-M5 III, and an on-camera wheel editor added by test builds; camera results.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/pen-f-profiles.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/pen-f-profiles.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/features/pen-f-profiles.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.

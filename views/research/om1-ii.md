@@ -36,7 +36,7 @@ No feature-level assertion is catalogued yet. This is a coverage gap, not a find
 
 ## Sources and record
 
-- [Body comparison (technical notes)](../sources/em5n.comparison.md)
+- [Body comparison](../sources/em5n.comparison.md)
 - [oly-truepic-harness camera compatibility survey](../sources/harness.compatibility.md)
 
 [Canonical record](../../records/cameras/om1-ii.yaml) · Substantively reviewed: 2026-12-06.

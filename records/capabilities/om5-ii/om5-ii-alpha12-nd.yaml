@@ -6,9 +6,10 @@ records:
   summary: The project describes ND32 and ND64 additions.
   source_refs:
   - source.om5.readme
+  - source.em5n.live-nd
   topics:
   - capture
-  last_reviewed: '2026-11-17'
+  last_reviewed: '2026-12-13'
   camera_id: camera.om5-ii
   firmware_id: firmware.om5-ii-1100
   project_id: project.caduceus-om5
@@ -21,3 +22,6 @@ records:
   contradicting_refs: []
   limitations:
   - An upstream description, not a new camera test.
+  - The E-M5 III notes read the OM-5 II 1.1 firmware and find that a menu edit exposes ND32 and ND64 but the frame
+    table still holds at most 16 inputs and the merge accepts 1 to 16, so the shot may average only the first 16
+    frames. Whether a modified OM-5 II completes such a shot has not been checked.

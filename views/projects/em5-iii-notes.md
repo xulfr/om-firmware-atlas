@@ -9,7 +9,7 @@ How the E-M5 Mark III firmware works, and how much of its design newer bodies sh
 [Project home](https://github.com/nsud-dev/olympus-firmware-notes){ .btn .btn-primary }
 [Ask or report issues](https://github.com/nsud-dev/olympus-firmware-notes/issues){ .btn .btn-ghost }
 [Notes website](https://nsud-dev.github.io/olympus-firmware-notes/){ .btn .btn-ghost }
-[Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/README.md){ .btn .btn-ghost }
+[Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/guides/README.md){ .btn .btn-ghost }
 [Overview of everything studied](https://github.com/nsud-dev/olympus-firmware-notes/blob/main/docs/overview.md){ .btn .btn-ghost }
 [Mods we have built](https://nsud-dev.github.io/olympus-firmware-notes/features/mods-catalogue.html){ .btn .btn-ghost }
 [Gotchas](https://github.com/nsud-dev/olympus-firmware-notes/blob/main/docs/reference/gotchas.md){ .btn .btn-ghost }
@@ -28,7 +28,7 @@ How the E-M5 Mark III firmware works, and how much of its design newer bodies sh
 **For this camera:** Research notes and tools; no builds are published. The author's own tests on one E-M5 III covered focus stacking with any lens, a Color / Monochrome Profile editor, card mods loaded from the SD card, display view assists and a parked USB webcam. Since late November 2026 the camera runs the authors' test firmware based on the OM-5 II software, on which their own subject detection network and bird-tracking C-AF, Doom and about a dozen card mods have run. The Live ND and Handheld High Res research closed on 2026-11-24, and its findings stay in the notes. Drawing your own screens and GPU graphics is so far shown in the om-emu emulator only.
 { .card-for }
 
-**Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/README.md)
+**Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/guides/README.md)
 { .card-get }
 
 [Mods and installation](../cameras/em5-iii.md) · [Test results](../research/em5-iii.md#evidence)
@@ -42,7 +42,7 @@ How the E-M5 Mark III firmware works, and how much of its design newer bodies sh
 **For this camera:** Notes read from the stock OM-5 1.2 firmware: the power and watchdog block, the E-M5 III and OM-5 settings map, how the OM-5 takes a hand-held High Res shot, the shared hardware, and the histogram and open gate tables it shares with the E-M5 III. No builds or tests on this camera. Camera results are verified on the E-M5 III and marked same code in OM-5 (desk check) where the code matches.
 { .card-for }
 
-**Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/README.md)
+**Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/guides/README.md)
 { .card-get }
 
 [Mods and installation](../cameras/om5.md) · [Test results](../research/om5.md#evidence)
@@ -56,7 +56,7 @@ How the E-M5 Mark III firmware works, and how much of its design newer bodies sh
 **For this camera:** Notes read from the stock OM-5 II 1.1 firmware: the hardware it shares with the E-M5 III and OM-5, and where it differs, and that its stabiliser software is the same. No builds or tests on this camera. Camera results are verified on the E-M5 III and marked same code in OM-5 II (desk check) where the code matches.
 { .card-for }
 
-**Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/README.md)
+**Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/guides/README.md)
 { .card-get }
 
 [Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)
@@ -451,9 +451,57 @@ How the OM-1 II and OM-3 do Live GND (2^k shorter frames merged, then a gain tha
 **Mods we have built** <span class="pill pill-research">Research</span>
 { .feature-head #feature-mods-we-have-built }
 
-A catalogue of the authors' own card mods and probes with the state of each: focus stacking shot count and any-lens stacking (on stock 1.7), red night view, zebras and Doom working on test firmware, RGB clipping, steadiest moment, status lamp and camera report loading on the everyday card, and a movie limit and lightning trap in om-emu only. None is published.
+A catalogue of the authors' own card mods and probes with the state of each: focus stacking shot count and any-lens stacking (on stock 1.7), red night view, zebras and Doom working on test firmware, RGB clipping, steadiest moment, status lamp and camera report loading on the everyday card, and a movie limit and lightning trap in om-emu only, and menu hiding on test firmware. None is published.
 
 [OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**C mod kit** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-c-mod-kit }
+
+A stock GNU toolchain (GCC 14.2, mn10300-elf) with generated shims to call firmware functions, relocatable programs and hooks through trampolines. The self-test passes 45 of 45 in the simulator and om-emu, and C mods, one with two hooks, run on the authors' E-M5 III with stock 1.7. The kit is not published.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Doom** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-doom }
+
+Doom (doomgeneric, built with the C kit) is playable on the authors' E-M5 III on test firmware, at about 16 to 20 frames a second on the main MN103 core, in a borrowed picture buffer, with game data from the card. Sound works in om-emu only so far. Not published.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Panasonic aperture ring (design)** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-panasonic-aperture-ring-design }
+
+A design, after open-em1m3's E-M1 III patch, for using a Panasonic lens's aperture ring in A and M. The E-M5 III already polls Panasonic lens status every 100 ms through the same parser; where the reply holds the ring position needs one read-only camera check. Nothing is built.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Sweep panorama (study)** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-sweep-panorama-study }
+
+The E-P7's sweep panorama code is gone from the E-M5 III 1.7 and OM-5 II 1.1 apart from function names, but their image pipeline still accepts the E-P7's panorama jobs. The notes favour their own in-camera stitcher over moving the E-P7 code. Nothing is built.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-5 Mark II](../cameras/om5-ii.md)
 { .card-meta }
 
 </div>
@@ -631,7 +679,7 @@ Our own renderer on the camera's vector GPU, running in the om-emu emulator with
 
 ## Research notes
 
-A research wiki with advice on mods. It ships no mods, builds, firmware or decompiled code. Every claim is tagged [camera], [code] or [inferred]. Camera results come from one E-M5 III; since late November 2026 most run on the authors' test firmware based on the OM-5 II software rather than on stock 1.7.
+A research wiki with advice on mods. It ships no mods, builds, firmware or decompiled code. Every claim is tagged [camera], [code] or [inferred]. Camera results come from one E-M5 III; since late November 2026 most run on the authors' test firmware based on the OM-5 II software rather than on stock 1.7. Earlier results the notes credit to 1.7 came from test builds based on stock 1.7. C mods built with the authors' own GCC kit run on stock 1.7.
 
 ## Sources and record
 
@@ -697,5 +745,11 @@ A research wiki with advice on mods. It ships no mods, builds, firmware or decom
 - [USB](../sources/em5n.usb.md)
 - [Mods we have built](../sources/em5n.mods-catalogue.md)
 - [E-M5 III and OM-5 II: how close they are](../sources/em5n.em5iii-and-om5ii.md)
+- [C mod kit](../sources/em5n.c-kit.md)
+- [Doom on the E-M5 III](../sources/em5n.doom.md)
+- [Subject detection on older bodies](../sources/em5n.subject-detection-older-bodies.md)
+- [Panasonic aperture ring (design)](../sources/em5n.panasonic-aperture-ring.md)
+- [Sweep panorama](../sources/em5n.panorama.md)
+- [Cameras](../sources/em5n.cameras.md)
 
-[Canonical record](../../records/projects/em5-iii-notes.yaml) · Substantively reviewed: 2026-12-07.
+[Canonical record](../../records/projects/em5-iii-notes.yaml) · Substantively reviewed: 2026-12-13.

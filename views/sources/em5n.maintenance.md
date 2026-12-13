@@ -4,14 +4,14 @@
 
 The service data kept next to the settings, how faults are recorded, and the service menus that use it. Read only, nothing written.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/maintenance.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/maintenance.md)**
 
 **Kind:** github file. **Locator:** docs/firmware/maintenance.md.
 
-**Revision / release:** `4adfbf1a0bb749f05bd8cf35649af84ec94c78bc`. **Retrieved:** 2026-11-29. **Last source check:** 2026-11-29.
+**Revision / release:** `0a5472fbd546ac69480eff6fd57a3f2babc8eed7`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Written by the notes' author; CC BY 4.0 per the repo licence.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-systems.yaml) · Substantively reviewed: 2026-11-29.
+[Canonical record](../../records/sources/em5-iii-notes-systems.yaml) · Substantively reviewed: 2026-12-13.

@@ -25,7 +25,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/c3d-gpu.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/c3d-gpu.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.egl-proc-table
   title: eglGetProcAddress table
@@ -51,7 +51,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/c3d-gpu.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/c3d-gpu.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.vsc-register-names
   title: Display controller register name table
@@ -77,7 +77,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/vsc-display-controller-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/vsc-display-controller-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.disp-command-table
   title: disp shell command table
@@ -103,4 +103,4 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/vsc-display-controller-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/vsc-display-controller-technical.md#address-reference

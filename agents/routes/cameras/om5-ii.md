@@ -25,7 +25,7 @@ Build-scoped capability assertions; follow evidence IDs only as needed.
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [om5-ii-alpha12-hsl.yaml](../../../records/capabilities/om5-ii/om5-ii-alpha12-hsl.yaml) | Capabilities | 696 | ~174 |
-| [om5-ii-alpha12-nd.yaml](../../../records/capabilities/om5-ii/om5-ii-alpha12-nd.yaml) | Capabilities | 655 | ~164 |
+| [om5-ii-alpha12-nd.yaml](../../../records/capabilities/om5-ii/om5-ii-alpha12-nd.yaml) | Capabilities | 990 | ~248 |
 | [om5-ii-alpha12-overall.yaml](../../../records/capabilities/om5-ii/om5-ii-alpha12-overall.yaml) | Capabilities | 747 | ~187 |
 | [om5-ii-jp-english-r01.yaml](../../../records/capabilities/om5-ii/om5-ii-jp-english-r01.yaml) | Capabilities | 1,457 | ~365 |
 | [om5-ii-omkit-loader.yaml](../../../records/capabilities/om5-ii/om5-ii-omkit-loader.yaml) | Capabilities | 2,350 | ~588 |

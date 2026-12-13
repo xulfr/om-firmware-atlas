@@ -141,7 +141,8 @@ records:
     since: null
     source_ref: source.om5.readme
   - name: Live ND32 and ND64
-    summary: Two stronger Live ND settings after ND16.
+    summary: Two stronger Live ND settings after ND16. Independent firmware notes find the OM-5 II frame table and
+      merge stop at 16 inputs, so these may average only 16 frames; not checked on a camera.
     camera_ids:
     - camera.om5-ii
     status: alpha

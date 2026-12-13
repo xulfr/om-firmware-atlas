@@ -6,14 +6,14 @@ records:
   summary: Scope, tag meanings, address convention, tools.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/README.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/README.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: README.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -22,14 +22,14 @@ records:
   summary: Tour of every area studied with a tagged result per feature.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/overview.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/overview.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/overview.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -38,14 +38,14 @@ records:
   summary: Update-file layout, obfuscation, checksum and compressed sections.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/container-format.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/container-format.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/firmware/container-format.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -54,14 +54,14 @@ records:
   summary: The lens check function, how to find it, the change and the camera result.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/patches/focus-stacking-any-lens.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/patches/focus-stacking-any-lens.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/patches/focus-stacking-any-lens.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -70,14 +70,14 @@ records:
   summary: OM-5 Live ND port, results when the research closed on 2026-11-24, and what was left.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/live-nd.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-nd.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/features/live-nd.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -102,14 +102,14 @@ records:
   summary: Load base, always-ready range, section order, ready bits and boot guards.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/boot-and-sections.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/boot-and-sections.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/firmware/boot-and-sections.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -118,62 +118,62 @@ records:
   summary: RAM per body, flash layout, frame pools and spare space used by patches.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/memory-map.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/memory-map.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/hardware/memory-map.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.recovery
-  title: E-M5 III recovery (technical notes)
+  title: E-M5 III recovery
   summary: Power-on checks, start-up loader, flash map, write guard, card updater and recoverable failures.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/recovery-technical.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/recovery.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
-  locator: docs/firmware/recovery-technical.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
+  locator: docs/firmware/recovery.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.image-engine
-  title: E-M5 III image engine (technical notes)
+  title: E-M5 III image engine
   summary: Where job programs live, jobs per body, the parameter window, job records and safe submission.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/image-engine-technical.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/image-engine.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
-  locator: docs/hardware/image-engine-technical.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
+  locator: docs/hardware/image-engine.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.sensor
-  title: E-M5 III sensor (technical notes)
+  title: E-M5 III sensor
   summary: Raw frame layout, calibration entries and sensor mode requests.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/sensor-technical.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/sensor.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
-  locator: docs/hardware/sensor-technical.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
+  locator: docs/hardware/sensor.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -182,14 +182,14 @@ records:
   summary: State table, path choice, burst streaming, exposure record and sensor requests.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/shooting-sequencer.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/shooting-sequencer.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/firmware/shooting-sequencer.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -198,14 +198,14 @@ records:
   summary: Call frames, compiler, instruction limits and a table of useful routines.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/mn103-cpu.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/hardware/mn103-cpu.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -214,14 +214,14 @@ records:
   summary: Layers of the Live ND port and where ported and native code join.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/live-nd-port-layers.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/live-nd-port-layers.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/firmware/live-nd-port-layers.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -230,14 +230,14 @@ records:
   summary: Card file that starts the debug network and user shell; camera test and trace use.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/wifi-debug-shell.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/wifi-debug-shell.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/features/wifi-debug-shell.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -246,14 +246,14 @@ records:
   summary: UVC webcam port attempt, with what passed and what failed on the camera.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/webcam-technical.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/webcam.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/features/webcam.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -262,14 +262,14 @@ records:
   summary: Mistakes that hung, reset or delayed work on the camera, and the rule since.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/reference/gotchas.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/reference/gotchas.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/reference/gotchas.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -278,14 +278,14 @@ records:
   summary: Twenty-one modification techniques, each with method, pitfalls and a per-camera checked-on table.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/patching-techniques.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/patching-techniques.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/firmware/patching-techniques.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -294,30 +294,30 @@ records:
   summary: Lens check patch background and the shot-count setting.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/focus-stacking.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/focus-stacking.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/features/focus-stacking.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.comparison
-  title: Body comparison (technical notes)
-  summary: Chip generation, memory, blocks and built-in features of seven bodies side by side.
+  title: Body comparison
+  summary: Chip generation, memory, blocks and built-in features across Olympus and OM System bodies side by side.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/comparison-technical.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
-  locator: docs/bodies/comparison-technical.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
+  locator: docs/bodies/comparison.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -326,14 +326,14 @@ records:
   summary: How the OM-5 does HHHR, how far the port got, and where the research closed on 2026-11-24.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/hhhr.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/hhhr.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/features/hhhr.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -342,14 +342,14 @@ records:
   summary: "Which bodies have a real Live GND (OM-1 II, OM-3) and which only carry its UI, the donor choice, gain stages already in the E-M5 III's develop path, and a proposed design."
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-07'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/51b075104d82d2503cc48c5cbedaf18c3243aa89/docs/features/live-gnd.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-gnd.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 51b075104d82d2503cc48c5cbedaf18c3243aa89
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/features/live-gnd.md
-  retrieved_on: '2026-12-07'
-  last_checked: '2026-12-07'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -358,14 +358,14 @@ records:
   summary: Starry Sky AF on the OM-5 and E-M1 III; absent on the E-M5 III.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/starry-sky-af.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/starry-sky-af.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/features/starry-sky-af.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -374,14 +374,14 @@ records:
   summary: Subject detection across bodies and why it needs OM-1-class hardware.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/af-detect-technical.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/af-detect.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/features/af-detect.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -407,14 +407,14 @@ records:
   summary: Process guides for E-M5 Mark III 1.7, including boot, shooting, live view, memory and drawing to the screen.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/README.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/guides/README.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/guides/README.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   published_on: null
   publication: public
   reuse_note: Attributed synthesis of upstream documentation.
@@ -424,14 +424,14 @@ records:
   summary: How a setting gets from a menu row to the saved settings, and how native rows were added.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/settings-and-menus.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/guides/settings-and-menus.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/guides/settings-and-menus.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -440,14 +440,14 @@ records:
   summary: The GUI layers, the 2D draw engine, and the OpenVG vector GPU (c3d) used by the colour-wheel editors.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/drawing-to-the-screen.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/guides/drawing-to-the-screen.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/guides/drawing-to-the-screen.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   published_on: null
   publication: public
   reuse_note: Attributed synthesis of upstream documentation.
@@ -457,14 +457,14 @@ records:
   summary: How small mods load from the SD card at start-up and switch on and off from a Custom Menu page, without reflashing; camera results.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/card-mods.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/card-mods.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/features/card-mods.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -473,14 +473,14 @@ records:
   summary: The display controller (VSC) and the view assists built on it (red night view, RGB clipping view, zebras), with camera results and emulator limits.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/vsc-display-controller.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/vsc-display-controller.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/hardware/vsc-display-controller.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -489,14 +489,14 @@ records:
   summary: The separate two-core chip that runs the in-body stabiliser, with its program, the commands it handles and the OM-5 version.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/is-controller.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/is-controller.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  revision: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
   locator: docs/hardware/is-controller.md
-  retrieved_on: '2026-11-29'
-  last_checked: '2026-11-29'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
@@ -514,5 +514,21 @@ records:
   retrieved_on: '2026-12-13'
   last_checked: '2026-12-13'
   published_on: '2026-12-11'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.em5n.focus-patch-early
+  title: E-M5 III any-lens focus stacking patch (earlier revision)
+  summary: The earlier patch page that gave the function address and patched bytes; later revisions dropped the addresses.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/27aec486fe9c6732e35cc5ed575f0aa9a41193b4/docs/patches/focus-stacking-any-lens.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 27aec486fe9c6732e35cc5ed575f0aa9a41193b4
+  locator: docs/patches/focus-stacking-any-lens.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.

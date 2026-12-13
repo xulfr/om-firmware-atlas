@@ -17,12 +17,12 @@ Read the bridge checks (capacity, frame counts) for every change made to a job r
 
 ## Observations
 
-- **Physical camera** ([Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)): A record over the bridge's capacity hung an E-M5 III until a battery pull. Source: [E-M5 III image engine (technical notes)](../sources/em5n.image-engine.md).
+- **Physical camera** ([Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)): A record over the bridge's capacity hung an E-M5 III until a battery pull. Source: [E-M5 III image engine](../sources/em5n.image-engine.md).
 
-**[Full detail upstream](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/image-engine-technical.md#safe-submission)**
+**[Full detail upstream](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/image-engine.md#safe-submission)**
 
 ## Sources and record
 
-- [E-M5 III image engine (technical notes)](../sources/em5n.image-engine.md)
+- [E-M5 III image engine](../sources/em5n.image-engine.md)
 
 [Canonical record](../../records/reference/hazards-em5-iii.yaml) · Substantively reviewed: 2026-11-18.

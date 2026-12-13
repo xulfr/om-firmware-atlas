@@ -67,12 +67,18 @@ records:
   - source.em5n.usb
   - source.em5n.mods-catalogue
   - source.em5n.em5iii-and-om5ii
+  - source.em5n.c-kit
+  - source.em5n.doom
+  - source.em5n.subject-detection-older-bodies
+  - source.em5n.panasonic-aperture-ring
+  - source.em5n.panorama
+  - source.em5n.cameras
   topics:
   - platform
   - patching
   - tooling
   - capture
-  last_reviewed: '2026-12-07'
+  last_reviewed: '2026-12-13'
   url: https://github.com/nsud-dev/olympus-firmware-notes
   kind: research
   camera_ids:
@@ -82,7 +88,8 @@ records:
   contribution_home: https://github.com/nsud-dev/olympus-firmware-notes/issues
   status_summary: A research wiki with advice on mods. It ships no mods, builds, firmware or decompiled code. Every claim is tagged [camera], [code]
     or [inferred]. Camera results come from one E-M5 III; since late November 2026 most run on the authors' test firmware
-    based on the OM-5 II software rather than on stock 1.7.
+    based on the OM-5 II software rather than on stock 1.7. Earlier results the notes credit to 1.7 came from test builds
+    based on stock 1.7. C mods built with the authors' own GCC kit run on stock 1.7.
   related_projects:
   - project.ghidra-mn103
   - project.oly-fw-analysis
@@ -126,7 +133,7 @@ records:
   - label: Notes website
     url: https://nsud-dev.github.io/olympus-firmware-notes/
   - label: Firmware guides
-    url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/README.md
+    url: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/guides/README.md
   - label: Overview of everything studied
     url: https://github.com/nsud-dev/olympus-firmware-notes/blob/main/docs/overview.md
   - label: Mods we have built
@@ -393,12 +400,49 @@ records:
     summary: "A catalogue of the authors' own card mods and probes with the state of each: focus stacking shot count
       and any-lens stacking (on stock 1.7), red night view, zebras and Doom working on test firmware, RGB clipping,
       steadiest moment, status lamp and camera report loading on the everyday card, and a movie limit and lightning
-      trap in om-emu only. None is published."
+      trap in om-emu only, and menu hiding on test firmware. None is published."
     camera_ids:
     - camera.em5-iii
     status: research
     since: null
     source_ref: source.em5n.mods-catalogue
+  - name: C mod kit
+    summary: "A stock GNU toolchain (GCC 14.2, mn10300-elf) with generated shims to call firmware functions, relocatable
+      programs and hooks through trampolines. The self-test passes 45 of 45 in the simulator and om-emu, and C mods,
+      one with two hooks, run on the authors' E-M5 III with stock 1.7. The kit is not published."
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.c-kit
+  - name: Doom
+    summary: "Doom (doomgeneric, built with the C kit) is playable on the authors' E-M5 III on test firmware, at about 16
+      to 20 frames a second on the main MN103 core, in a borrowed picture buffer, with game data from the card. Sound
+      works in om-emu only so far. Not published."
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.doom
+  - name: Panasonic aperture ring (design)
+    summary: "A design, after open-em1m3's E-M1 III patch, for using a Panasonic lens's aperture ring in A and M. The
+      E-M5 III already polls Panasonic lens status every 100 ms through the same parser; where the reply holds the ring
+      position needs one read-only camera check. Nothing is built."
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.panasonic-aperture-ring
+  - name: Sweep panorama (study)
+    summary: "The E-P7's sweep panorama code is gone from the E-M5 III 1.7 and OM-5 II 1.1 apart from function names,
+      but their image pipeline still accepts the E-P7's panorama jobs. The notes favour their own in-camera stitcher
+      over moving the E-P7 code. Nothing is built."
+    camera_ids:
+    - camera.em5-iii
+    - camera.om5-ii
+    status: research
+    since: null
+    source_ref: source.em5n.panorama
   - name: Autofocus and tracking AF
     summary: "The AF chain from the shooting sequence to the lens drive, phase and contrast detection, C-AF prediction and the tracking module. Read from the firmware, not tested on the camera."
     camera_ids:

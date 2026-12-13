@@ -4,14 +4,14 @@
 
 How Olympus and OM System bodies find birds, animals and vehicles, and the authors' own engine program, models and subject AF on an E-M5 III running OM-5 II-based test firmware.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/51b075104d82d2503cc48c5cbedaf18c3243aa89/docs/features/subject-detection.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/subject-detection.md)**
 
 **Kind:** github file. **Locator:** docs/features/subject-detection.md.
 
-**Revision / release:** `51b075104d82d2503cc48c5cbedaf18c3243aa89`. **Retrieved:** 2026-12-07. **Last source check:** 2026-12-07.
+**Revision / release:** `0a5472fbd546ac69480eff6fd57a3f2babc8eed7`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Written by the notes' author; CC BY 4.0 per the repo licence.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Substantively reviewed: 2026-12-07.
+[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Substantively reviewed: 2026-12-13.

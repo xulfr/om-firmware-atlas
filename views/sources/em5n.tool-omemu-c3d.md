@@ -4,14 +4,14 @@
 
 Patches to om-emu (keeping its MIT notice) that composite the GPU layer and run c3d renderers with a JavaScript OpenVG stand-in.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/tools/om-emu-c3d/c3d/README.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/tools/om-emu-c3d/c3d/README.md)**
 
 **Kind:** github file. **Locator:** tools/om-emu-c3d/c3d/README.md.
 
-**Revision / release:** `4adfbf1a0bb749f05bd8cf35649af84ec94c78bc`. **Retrieved:** 2026-11-29. **Last source check:** 2026-11-29.
+**Revision / release:** `0a5472fbd546ac69480eff6fd57a3f2babc8eed7`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Written by the notes' author; docs CC BY 4.0, tools MIT per the repo licences.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-drawing.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/sources/em5-iii-notes-drawing.yaml) · Substantively reviewed: 2026-12-13.

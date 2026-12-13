@@ -25,7 +25,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/lens-communication-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/lens-communication-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.sensor-packet-send
   title: Sensor packet sender
@@ -51,7 +51,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/sensor-link-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/sensor-link-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.sensor-setup-loader
   title: Sensor set-up loader
@@ -77,7 +77,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/sensor-link-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/sensor-link-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.raw-size-setup
   title: Raw size set-up
@@ -103,7 +103,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/sensor-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/sensor.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.stabiliser-submit
   title: Stabiliser command submit
@@ -129,7 +129,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/stabiliser-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/stabiliser-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.stabiliser-reply
   title: Stabiliser reply handler
@@ -155,7 +155,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/stabiliser-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/stabiliser-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.stabiliser-packet-table
   title: Stabiliser packet table
@@ -181,7 +181,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/stabiliser-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/stabiliser-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.panasonic-lens-status
   title: Panasonic lens status check
@@ -207,7 +207,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/sync-is-panasonic-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/sync-is-panasonic-technical.md#address-reference
 - type: reference
   id: reference.em5-iii-1700.stbd-post
   title: STBD_POST
@@ -233,4 +233,4 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/flash-technical.md#address-reference
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/flash-technical.md#address-reference

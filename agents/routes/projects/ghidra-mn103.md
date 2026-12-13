@@ -9,7 +9,7 @@ Ghidra disassembly and decompiler support for MN10300, AM33 and AM33-2.
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [ghidra-mn103.yaml](../../../records/projects/ghidra-mn103.yaml) | Project scope, related work and contribution destination | 5,133 | ~1,284 |
-| [em5-iii-notes.yaml](../../../records/sources/em5-iii-notes.yaml) | Find the relevant source/observation ID; use bounded reads | 22,640 | ~5,660 |
+| [em5-iii-notes.yaml](../../../records/sources/em5-iii-notes.yaml) | Find the relevant source/observation ID; use bounded reads | 23,273 | ~5,819 |
 | [ep7.yaml](../../../records/sources/ep7.yaml) | Find the relevant source/observation ID; use bounded reads | 6,880 | ~1,720 |
 | [external-tools.yaml](../../../records/sources/external-tools.yaml) | Find the relevant source/observation ID; use bounded reads | 2,630 | ~658 |
 
