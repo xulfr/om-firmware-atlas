@@ -16,12 +16,16 @@ The project describes Black and White on the tone page and Shadow, Midtone and H
 
 - [Mark II v0.2.0-alpha1: overall owner report](../evidence/om5-ii-v020-alpha1-owner.md) — physical camera; reported pass; partial report; release label only.
 
+## Contradicting observations
+
+[Mark II v0.2.0-alpha1: owner withdraws the overall report](../evidence/om5-ii-v020-alpha1-withdrawn.md).
+
 ## Limits
 
-- Covered only by the overall owner report for this release. Earlier development packages showed Highlight Tint with no visible effect; the release changed the zone placement and has no separate per-tint camera report.
+- Covered only by the overall owner report for this release, which the owner withdrew on 2026-12-13 (the release is partly broken; what fails is not written up). Earlier development packages showed Highlight Tint with no visible effect; the release changed the zone placement and has no separate per-tint camera report.
 
 ## Sources and record
 
 - [Mark II v0.2.0-alpha1 release notes](../sources/om5.v020-alpha1.md)
 
-[Canonical record](../../records/capabilities/om5-ii/om5-ii-v020-alpha1-tone.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/capabilities/om5-ii/om5-ii-v020-alpha1-tone.yaml) · Substantively reviewed: 2026-12-13.

@@ -18,7 +18,7 @@ Open only the matching route.
 | [OM SYSTEM OM-1 Mark II](om1-ii.md) | E146: TruePic X platform comparisons, emulator coverage and Discord firmware research leads; no open-source mod release catalogued here. |
 | [OM SYSTEM OM-3](om3.md) | E147: advanced Caduceus work, other modifications and an established research notebook. |
 | [OM SYSTEM OM-5](om5.md) | Original E144: several projects have distinct experiments. Mark II results do not apply. |
-| [OM SYSTEM OM-5 Mark II](om5-ii.md) | E148: v0.2.0-alpha1 has an overall positive owner report; original OM-5 work is separate. |
+| [OM SYSTEM OM-5 Mark II](om5-ii.md) | E148: v0.2.0-alpha1 is known to be partly broken (owner, 2026-12-13); original OM-5 work is separate. |
 | [Olympus PEN-F](pen-f.md) | E122: foundational HSL research; exact internal build identity matters. |
 
 If the model/generation is ambiguous, ask before applying target-specific information. An absent listing means a catalogue gap.

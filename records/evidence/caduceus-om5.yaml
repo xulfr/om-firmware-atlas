@@ -126,7 +126,8 @@ records:
 - type: evidence
   id: evidence.om5-ii-v020-alpha1-owner
   title: 'Mark II v0.2.0-alpha1: overall owner report'
-  summary: The owner reports that the release candidate "works perfectly", without per-step details.
+  summary: An early overall owner report (20 November) that the release candidate worked, without per-step details.
+    The owner withdrew it on 2026-12-13.
   source_refs:
   - source.om5.v020-alpha1
   - source.om5.readme
@@ -149,12 +150,13 @@ records:
   tested_on: null
   procedure: null
   coverage:
-  - Owner's overall statement that the candidate from commit c3bc45c works perfectly on stock 1.1.
+  - Owner's early overall statement (20 November) that the candidate from commit c3bc45c worked on stock 1.1.
   limitations:
   - The release notes say the number of starts and the on-card checksum were not separately reported.
   - No feature-by-feature record; Reset, custom modes, power-off persistence and the 30-second timeout are not
     separately reported.
   - The installer keeps its experimental acknowledgement.
+  - Withdrawn by the owner on 2026-12-13, who says the release is partly broken (evidence.om5-ii-v020-alpha1-withdrawn).
   assumptions: []
 - type: evidence
   id: evidence.om5-ii-dev0565-boot
@@ -191,4 +193,34 @@ records:
   - The first failed flash is suspected, not confirmed, to be card-copy corruption.
   - This is a development package, not v0.2.0-alpha1 (2b3fd53c…), which changed the hook; do not carry the result
     to the release.
+  assumptions: []
+- type: evidence
+  id: evidence.om5-ii-v020-alpha1-withdrawn
+  title: 'Mark II v0.2.0-alpha1: owner withdraws the overall report'
+  summary: On 2026-12-13 the owner said the release is partly broken and withdrew the 20 November report that it worked.
+  source_refs:
+  - source.om5.v020-alpha1
+  - source.om5.readme
+  topics:
+  - patching
+  - colour
+  last_reviewed: '2026-12-13'
+  camera_id: camera.om5-ii
+  firmware_id: firmware.om5-ii-1100
+  project_id: project.caduceus-om5
+  mod_build: v0.2.0-alpha1
+  method: physical-camera
+  provenance: maintainer-summary
+  identity_level: release-label-only
+  package_sha256: null
+  expected_package_sha256: 2b3fd53ce24433edb662036a29e1f4ea3988c61f9a15d681f0998ebe7b4a21e6
+  outcome: reported-fail
+  quality: partial
+  reported_on: '2026-12-13'
+  tested_on: null
+  procedure: null
+  coverage:
+  - Owner's statement that v0.2.0-alpha1 is partly broken and should not be treated as a camera success.
+  limitations:
+  - What fails, on which steps and how often is not yet written up, so no single feature is identified as failing.
   assumptions: []

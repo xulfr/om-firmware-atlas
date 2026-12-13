@@ -3,14 +3,14 @@ records:
 - type: source
   id: source.om5.readme
   title: Caduceus OM-5 overview
-  summary: "Separate model status, features and project lineage; names v0.2.0-alpha1 (20 November 2026) the current experimental build, with its new controls and the on-card SHA-256 to check before flashing. From 2026-12-07 the README no longer quotes the owner's camera result; the release notes still do."
+  summary: Model status, features and project lineage. Since 2026-12-13 the OM-5 Mark II row calls v0.2.0-alpha1 partly broken, with the early report that it worked withdrawn; the README still names it the current experimental build.
   source_refs: []
   topics: []
   last_reviewed: '2026-12-13'
-  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/README.md
+  url: https://github.com/xulfr/caduceus-om5/blob/39d1c6fc17b34b350ff7a09599a99dfb95efe5e6/README.md
   source_kind: github-file
   upstream_repo: xulfr/caduceus-om5
-  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
+  revision: 39d1c6fc17b34b350ff7a09599a99dfb95efe5e6
   locator: README.md
   retrieved_on: '2026-12-13'
   last_checked: '2026-12-13'
@@ -182,17 +182,17 @@ records:
 - type: source
   id: source.om5.v020-alpha1
   title: Mark II v0.2.0-alpha1 release notes
-  summary: Owner's overall result, new tone and tint controls, and the expected on-card checksum.
+  summary: "Release notes: new tone and tint controls and the expected on-card checksum. Since 2026-12-13 they say the release is known to be partly broken; the owner withdrew the early 20 November report that it worked on the camera."
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-20'
-  url: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/releases/v0.2.0-alpha1/README.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/xulfr/caduceus-om5/blob/39d1c6fc17b34b350ff7a09599a99dfb95efe5e6/releases/v0.2.0-alpha1/README.md
   source_kind: github-file
   upstream_repo: xulfr/caduceus-om5
-  revision: 1357ef68b73df6c3636795f5a21d353fb8774110
+  revision: 39d1c6fc17b34b350ff7a09599a99dfb95efe5e6
   locator: releases/v0.2.0-alpha1/README.md
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   published_on: '2026-11-20'
   publication: public
   reuse_note: Attributed synthesis of upstream documentation.

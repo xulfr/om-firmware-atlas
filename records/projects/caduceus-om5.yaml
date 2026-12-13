@@ -32,12 +32,12 @@ records:
   - camera.om5
   - camera.om5-ii
   contribution_home: https://github.com/xulfr/caduceus-om5/issues
-  status_summary: The v0.2.0-alpha1 release notes keep the owner's 20 November report that it works; the README
-    stopped quoting that result on 2026-12-07. v0.3.0-dev9 to dev11 boot and work on the owner's camera (2026-12-02);
-    dev12 to dev14 are not camera-tested, and the card-only loader (v0.4.0-dev3) is frozen with its fix checked only
-    in the emulator. Since 2026-12-06 the one roadmap is Caduceus Studio on OMKit, unreleased. The owner has
-    camera-tested parts of it and found restarts, some fixed on the host. At 2026-12-07 nothing after round 9 was
-    camera-confirmed, and on 2026-12-08 the owner paused camera testing until the roadmap work is done.
+  status_summary: "v0.2.0-alpha1 is known to be partly broken: on 2026-12-13 the owner withdrew the 20 November report
+    that it worked, and what fails is not yet written up. v0.3.0-dev9 to dev11 boot and work on the owner's camera
+    (2026-12-02); dev12 to dev14 are not camera-tested, and the card-only loader (v0.4.0-dev3) is frozen with its fix
+    checked only in the emulator. Since 2026-12-06 the one roadmap is Caduceus Studio on OMKit, unreleased. The owner
+    has camera-tested parts of it and found restarts, some fixed on the host. At 2026-12-07 nothing after round 9 was
+    camera-confirmed, and on 2026-12-08 the owner paused camera testing until the roadmap work is done."
   related_projects:
   - project.caduceus-om3
   - project.caduceus-ep7
@@ -70,8 +70,8 @@ records:
     hue, saturation and lightness for 12 colours, a tone curve with Black and White, split toning (a
     Shadow, Midtone and Highlight Tint) and its own white balance. Live ND32 and ND64 join the camera's
     Live ND settings.
-  - This is the most experimental project here. v0.2.0-alpha1 runs on the owner's camera, with an overall
-    owner report that leaves out start counts and the on-card checksum. Five earlier builds failed on that
+  - This is the most experimental project here. v0.2.0-alpha1 is known to be partly broken; the owner withdrew
+    an early report that it worked on the camera. Five earlier builds failed on that
     camera and were restored, and a v0.2.0 development package boot-looped intermittently before the release. There is no working version for
     the original OM-5. Read the project's safety page before anything else.
   goals:
@@ -150,7 +150,7 @@ records:
     capability_id: capability.om5-ii-alpha12-nd
   - name: Black and White tone controls
     summary: Per-profile Black and White (−7..+7) on the tone-curve page of Color Profiles 1–3; INFO steps
-      Hi/Sh, Black/White and Mid. Live view updates without a half-press. Covered by the overall owner report.
+      Hi/Sh, Black/White and Mid. Live view updates without a half-press. Covered only by the withdrawn overall owner report; the release is partly broken.
     camera_ids: &id001
     - camera.om5-ii
     status: alpha
@@ -159,7 +159,7 @@ records:
     capability_id: capability.om5-ii-v020-alpha1-tone
   - name: Split toning on the colour wheel
     summary: Shadow, Midtone and Highlight Tint for Color Profiles 1–3, each one of 12 colours; INFO switches the
-      wheel between HSL and Tint. Covered by the overall owner report.
+      wheel between HSL and Tint. Covered only by the withdrawn overall owner report; the release is partly broken.
     camera_ids: *id001
     status: alpha
     since: v0.2.0-alpha1
@@ -187,8 +187,7 @@ records:
     - Black and White points, split-tone controls and live-view updates without a half-press.
     - Picture Mode stays open 30 seconds; startup guard on the gamma hook after an intermittent boot loop on a
       development build.
-    - The owner reports that the candidate works perfectly; start counts and the on-card checksum were not reported.
-    warning: For E148 firmware 1.1. Verify the file on the card against the checksum in the release notes.
+    warning: Known to be partly broken (owner, 2026-12-13); the early report that it worked was withdrawn and what fails is not yet written up. For E148 firmware 1.1. Verify the file on the card against the checksum in the release notes.
     source_ref: source.om5.releases
   - tag: v0.1.0-alpha12
     title: Caduceus OM-5 Mark II v0.1.0-alpha12

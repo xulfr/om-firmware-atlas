@@ -3,7 +3,7 @@ records:
 - type: camera
   id: camera.om5-ii
   title: OM SYSTEM OM-5 Mark II
-  summary: 'E148: v0.2.0-alpha1 has an overall positive owner report; original OM-5 work is separate.'
+  summary: 'E148: v0.2.0-alpha1 is known to be partly broken (owner, 2026-12-13); original OM-5 work is separate.'
   source_refs:
   - source.om5.readme
   - source.om5.alpha12

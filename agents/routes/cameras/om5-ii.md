@@ -2,13 +2,13 @@
 
 # OM SYSTEM OM-5 Mark II
 
-E148: v0.2.0-alpha1 has an overall positive owner report; original OM-5 work is separate.
+E148: v0.2.0-alpha1 is known to be partly broken (owner, 2026-12-13); original OM-5 work is separate.
 
 Exact ID: `camera.om5-ii`. Codes: E148. [Human status view](../../../views/cameras/om5-ii.md).
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om5-ii.yaml](../../../records/cameras/om5-ii.yaml) | Identity and aliases | 584 | ~146 |
+| [om5-ii.yaml](../../../records/cameras/om5-ii.yaml) | Identity and aliases | 596 | ~149 |
 | [om5-ii-1100.yaml](../../../records/firmware/om5-ii/om5-ii-1100.yaml) | om5-ii firmware 1.1, build 1100 | 758 | ~190 |
 
 ## Existing project homes
@@ -29,8 +29,8 @@ Build-scoped capability assertions; follow evidence IDs only as needed.
 | [om5-ii-alpha12-overall.yaml](../../../records/capabilities/om5-ii/om5-ii-alpha12-overall.yaml) | Capabilities | 747 | ~187 |
 | [om5-ii-jp-english-r01.yaml](../../../records/capabilities/om5-ii/om5-ii-jp-english-r01.yaml) | Capabilities | 1,457 | ~365 |
 | [om5-ii-omkit-loader.yaml](../../../records/capabilities/om5-ii/om5-ii-omkit-loader.yaml) | Capabilities | 2,350 | ~588 |
-| [om5-ii-v020-alpha1-overall.yaml](../../../records/capabilities/om5-ii/om5-ii-v020-alpha1-overall.yaml) | Capabilities | 1,009 | ~253 |
-| [om5-ii-v020-alpha1-tone.yaml](../../../records/capabilities/om5-ii/om5-ii-v020-alpha1-tone.yaml) | Capabilities | 1,145 | ~287 |
+| [om5-ii-v020-alpha1-overall.yaml](../../../records/capabilities/om5-ii/om5-ii-v020-alpha1-overall.yaml) | Capabilities | 1,136 | ~284 |
+| [om5-ii-v020-alpha1-tone.yaml](../../../records/capabilities/om5-ii/om5-ii-v020-alpha1-tone.yaml) | Capabilities | 1,285 | ~322 |
 
 Compact technical reference for this camera: [reference shard](../reference/om5-ii.md).
 

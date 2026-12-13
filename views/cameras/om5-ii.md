@@ -24,9 +24,9 @@ Color Profiles 1–3 and Monochrome Profiles 1–3, Custom looks, Colour editor.
 **v0.2.0-alpha1 (pre-release)** · Stock firmware 1.1
 { .release-scope }
 
-[Camera test · reported working](../evidence/om5-ii-v020-alpha1-owner.md) (partial report)
+[Camera test · reported failure](../evidence/om5-ii-v020-alpha1-withdrawn.md) (partial report) · [Camera test · reported working](../evidence/om5-ii-v020-alpha1-owner.md) (partial report)
 
-For E148 firmware 1.1. Verify the file on the card against the checksum in the release notes.
+Known to be partly broken (owner, 2026-12-13); the early report that it worked was withdrawn and what fails is not yet written up. For E148 firmware 1.1. Verify the file on the card against the checksum in the release notes.
 { .release-warning }
 
 [Install guide](https://github.com/xulfr/caduceus-om5/blob/4c1e0e53ca9bc5ea5005f268d5ba7953dc4a42d1/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/xulfr/caduceus-om5/releases/tag/v0.2.0-alpha1)

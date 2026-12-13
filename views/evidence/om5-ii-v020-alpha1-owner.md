@@ -2,7 +2,7 @@
 
 # Mark II v0.2.0-alpha1: overall owner report
 
-The owner reports that the release candidate "works perfectly", without per-step details.
+An early overall owner report (20 November) that the release candidate worked, without per-step details. The owner withdrew it on 2026-12-13.
 
 **physical camera; reported pass; partial report; release label only.**
 
@@ -22,13 +22,14 @@ The owner reports that the release candidate "works perfectly", without per-step
 
 No step-by-step procedure was supplied.
 
-- Owner's overall statement that the candidate from commit c3bc45c works perfectly on stock 1.1.
+- Owner's early overall statement (20 November) that the candidate from commit c3bc45c worked on stock 1.1.
 
 ## Limits and assumptions
 
 - The release notes say the number of starts and the on-card checksum were not separately reported.
 - No feature-by-feature record; Reset, custom modes, power-off persistence and the 30-second timeout are not separately reported.
 - The installer keeps its experimental acknowledgement.
+- Withdrawn by the owner on 2026-12-13, who says the release is partly broken (evidence.om5-ii-v020-alpha1-withdrawn).
 
 ## Sources and record
 
