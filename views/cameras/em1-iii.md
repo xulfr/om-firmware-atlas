@@ -19,23 +19,23 @@ Model E139
 
 ## E-M1 Mark III Mod Builder { #em1-iii-mod-builder }
 
-Panorama 65:24, Focus stacking with any lens, Key Line II in black and white.
+2:1 aspect, Panorama 65:24, Focus stacking with any lens.
 
-**mod-builder-1.26**
+**mod-builder-1.32**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Unofficial firmware builder; the apps are unsigned.
+Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
 { .release-warning }
 
-[Read release notes](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.26)
+[Read release notes](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.32)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
+- **2:1 aspect.** A 2:1 aspect (5184 x 2592) that can be built instead of XPAN 65:24, not with it. The release notes report it camera-tested.
 - **Panorama 65:24.** Replaces the 7:6 aspect with 65:24 in the menu, live-view frame, AF areas and raw frame. Worked on the camera (1.5 build). From mod-builder-1.21 it includes the XPAN icons as one option.
 - **Focus stacking with any lens.** Removes the lens check for in-camera focus stacking. Worked on the camera (1.5 build).
-- **Key Line II in black and white.** Key Line II gets grey toning instead of colour. Worked on the camera (1.5 build).
 
 </details>
 
@@ -49,15 +49,15 @@ Unofficial firmware builder; the apps are unsigned.
 
 v0.4.6 lists Quasi-LUT and most of a new user interface for this body, both beta. The notes give no test result.
 
-**dbv0.4.7**
+**dbv0.4.8**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Upstream calls this a beta. The notes mark the new Quasi LUT controls, interface port and AF change as emulator-tested and unverified on hardware.
+Upstream calls this a beta and the English notes make no camera-test claim. The electronic shutter sound is suspended on older bodies and kept only on the OM-1, OM-1 Mark II and OM-3.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7)
+[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

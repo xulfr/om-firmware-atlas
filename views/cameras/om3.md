@@ -19,23 +19,23 @@ Model E147
 
 ## Caduceus for OM-3 { #caduceus-om3 }
 
-Your films in Picture Mode, 20 film simulations, Colour editor on the camera.
+Peaking from the menu, Dials and the Fn lever, SD card build.
 
-**v0.41-beta7 (pre-release)** · Stock firmware 1.1
+**v0.41.1** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release.
 
-Test release; Film Rolls is not included. Known issues, EVF Style 1 is misaligned, and RAW Data Edit once lost a film's grain. Upstream keeps v0.40.3 as its current version; roll back by making v0.41-beta6 or v0.40.3.
+When copying by hand, copy only DCOLYMP and OM3MOD/CODE.BIN. To go back, make v0.41.
 { .release-warning }
 
-[Install guide](https://github.com/androidfanman/caduceus-om3/blob/aa3b17b44e07877ef5a191da9bb77b64a7df4347/releases/v0.41-beta7/NOTES.md){ .btn .btn-primary } · [Release notes & files](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta7)
+[Install guide](https://github.com/androidfanman/caduceus-om3/blob/11485fc542d0f35c899f94baca44d772adc56bf6/releases/v0.41.1/NOTES.md){ .btn .btn-primary } · [Release notes & files](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41.1)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
-- **Your films in Picture Mode.** FILM 1–20 appear after COLOR 1–4, with their names on the title, quick menu, shooting screen and viewfinder.
-- **20 film simulations.** Looks inspired by Portra, Gold, Ektar, Ektachrome, Kodachrome, CineStill 800T, Velvia, Provia, Superia and more, made only from the camera's own settings.
-- **Colour editor on the camera.** Hue and luminance for each of 12 colours next to the camera's saturation, with Color Mix and RGB curves since v0.30.
+- **Peaking from the menu.** Rows on the camera's MF Assist page keep a button's peaking on at half-press, show it only at half-press, or bring it back by itself after menus and playback.
+- **Dials and the Fn lever.** Dial Swap swaps the dials' jobs; in A a dial can set Auto ISO's slowest shutter speed or highest ISO; each Fn lever position keeps its own Drive and Subject Detection, and from v0.41.1 per custom mode.
+- **SD card build.** The same release with only a small loader flashed; Caduceus is read from OM3MOD on the card at each switch-on, using a method credited to OMKit. Without the card files the camera runs stock until the next switch-on.
 
 ![A Paris street scene at night with warm, soft colour](../../docs/assets/projects/caduceus-om3/film-portra-400.jpg)
 { .hero-image }
@@ -55,15 +55,15 @@ FILM 1, Portra 400, on a sample photo from the project's tour. *Caduceus for OM-
 
 Korean menus, Quasi-LUT and DBLink, Film grain in Quasi LUT.
 
-**dbv0.4.7**
+**dbv0.4.8a**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Upstream calls this a beta. The notes mark the new Quasi LUT controls, interface port and AF change as emulator-tested and unverified on hardware.
+Upstream marks these experimental; the notes make no camera-test claim and say the IS pilot may conflict with other features.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7)
+[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

@@ -10,7 +10,7 @@ A loader flashed once, then core, modules and settings from the SD card. OM-5 Ma
 
 <div class="cta-row" markdown="1">
 
-[Read the install guide](https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary }
+[Read the install guide](https://github.com/necrostaz/omkit/blob/37633e39c7a3c647111ba63f62dec944af2f1c07/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary }
 [Project home](https://github.com/necrostaz/omkit){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/necrostaz/omkit/issues){ .btn .btn-ghost }
 [The loader patch](https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/patch.md){ .btn .btn-ghost }
@@ -20,7 +20,7 @@ A loader flashed once, then core, modules and settings from the SD card. OM-5 Ma
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-5 Mark II](#for-om5-ii) · **Latest release:** [v0.2.0](https://github.com/necrostaz/omkit/releases/tag/v0.2.0), 27 Nov 2026 · **Maintained by** [necrostaz](https://github.com/necrostaz)
+**Type:** mod · **Camera details:** [OM-5 Mark II](#for-om5-ii) · **Latest release:** [v0.3.0](https://github.com/necrostaz/omkit/releases/tag/v0.3.0), 10 Dec 2026 · **Maintained by** [necrostaz](https://github.com/necrostaz)
 { .facts }
 
 ## Cameras
@@ -31,10 +31,10 @@ A loader flashed once, then core, modules and settings from the SD card. OM-5 Ma
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 6 features, including Card-loaded core and modules, Creative profiles (CREATPRF) and Film look (FILMLOOK).
+**For this camera:** 7 features, including Lenses on stills, Card-loaded core and modules and Creative profiles (CREATPRF).
 { .card-for }
 
-**Get it:** [v0.2.0](https://github.com/necrostaz/omkit/releases/tag/v0.2.0), 27 Nov 2026 · [Install guide](https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/platform/om5m2/fw1100/install.md)
+**Get it:** [v0.3.0](https://github.com/necrostaz/omkit/releases/tag/v0.3.0), 10 Dec 2026 · [Install guide](https://github.com/necrostaz/omkit/blob/37633e39c7a3c647111ba63f62dec944af2f1c07/docs/platform/om5m2/fw1100/install.md)
 { .card-get }
 
 [Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)
@@ -60,6 +60,18 @@ The releases have two modules. CREATPRF shows the three Color and three Monochro
 As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
 
 <div class="feature-grid" markdown="1">
+
+<div class="feature-card" markdown="1">
+
+**Lenses on stills** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-lenses-on-stills }
+
+A lens item per film-look preset with six types (two monocles, soft focus, pinhole, zone plate and a sieve stop) in four variants, made from the RAW like Bloom and Halation. Off by default; the release notes make no camera-test claim.
+
+[OM-5 Mark II](../cameras/om5-ii.md) · since v0.3.0
+{ .card-meta }
+
+</div>
 
 <div class="feature-card" markdown="1">
 
@@ -102,7 +114,7 @@ One picture mode, i-Enhance by default, becomes a film look; the dials step thro
 **Bloom and Halation** <span class="pill pill-released">Available</span>
 { .feature-head #feature-bloom-and-halation }
 
-Two per-preset sliders (0 to 5) in the film look's column, a diffusion glow and a red-orange film halo around lights, on the film look's stills only. Every preset starts at 0. Not in live view or the RAW, and a still reaches the card later (about 2.3-2.9 s after release instead of 1.6-1.9 s).
+Bloom and Halation per film-look preset on stills only, from 0.2.0; from 0.3.0 they are made from the RAW on the camera's image engine before develop and Halation is a red to orange ring around lamps. Not in live view, multi-frame shots or video.
 
 [OM-5 Mark II](../cameras/om5-ii.md) · since v0.2.0
 { .card-meta }
@@ -136,6 +148,23 @@ ISP player, ISP fitter (.cube look to preset) and ISP neurofit (preset from RAW 
 </div>
 
 ## Releases
+
+<div class="release-item" markdown="1">
+
+**[OMKit 0.3.0](https://github.com/necrostaz/omkit/releases/tag/v0.3.0)** · 10 Dec 2026
+{ .release-head }
+
+- Bloom and Halation are now made from the still's RAW on the camera's image engine before it develops, so they pass through the preset's colours and tone curve; Halation is a new red to orange ring around lamps.
+- A lens item (L) per preset with six types (MONOCLE, KOLOSOV, SOFT, PINHOLE, ZONE PLATE, SIEVE) in four variants, Off by default.
+- With EXIF on, the JPEG's UserComment reports RAWFX=ok or the reason the effects were skipped; new card folders OMKIT\DSP and OMKIT\LENS; core 1.47 and FILMLOOK 1.14.
+- Effects are on stills only, never in live view; such a still is written about 0.3 to 0.6 s later; not on multi-frame shots, video or other picture modes. The notes make no camera-test claim; the developers' emulator suite runs 84 cases.
+
+OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=OMKit+%C2%B7+v0.3.0)
+
+Unofficial; only for the OM-5 Mark II on firmware 1.1. Copy the DSP and LENS folders with the update or the stills get no effects. The update drops edits of four B&W presets (Tri-X 400, Tri-X 400 HC, Tri-X 400 SHC, Double-X 5222 HC).
+{ .release-warning }
+
+</div>
 
 <div class="release-item" markdown="1">
 
@@ -173,11 +202,11 @@ Unofficial; only for the OM-5 Mark II on firmware 1.1. Never interrupt the firmw
 
 ## Related work
 
-[Caduceus for OM-5](caduceus-om5.md). These links do not assign ownership or imply identical implementations.
+[Caduceus for OM-5](caduceus-om5.md), [Caduceus for OM-3](caduceus-om3.md). These links do not assign ownership or imply identical implementations.
 
 ## Research notes
 
-Release v0.2.0 (2026-11-27) for the OM-5 Mark II on firmware 1.1 adds Bloom and Halation to the film look's stills and makes releases slimmer release builds; v0.1.0 came out on 2026-11-20. The developers report the loader patch running on their camera since 2026-10-30 and starting core on every full power-on, and say the power-lever issue (#2) no longer happens on the camera with the 0.2.0 release build, though its mechanism is not proven. Wi-Fi and USB start paths are not verified, and the project calls itself young software.
+Release v0.3.0 (2026-12-10) for the OM-5 Mark II on firmware 1.1 makes Bloom and Halation from the still's RAW on the camera's image engine and adds per-preset lenses; its notes cite an 84-case emulator suite and make no camera-test claim. v0.2.0 (2026-11-27) and v0.1.0 (2026-11-20) came before. The developers report the loader patch running on their camera since 2026-10-30, and say the power-lever issue (#2) no longer happens with the 0.2.0 release build, though its mechanism is not proven. Wi-Fi and USB start paths are not verified, and the project calls itself young software. Caduceus for OM-5 and Caduceus for OM-3's SD card build both build on its loader approach.
 
 ## Sources and record
 
@@ -195,4 +224,4 @@ Release v0.2.0 (2026-11-27) for the OM-5 Mark II on firmware 1.1 adds Bloom and 
 - [OMKit preset programs](../sources/omkit.apps.md)
 - [OMKit releases](../sources/omkit.releases.md)
 
-[Canonical record](../../records/projects/omkit.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/projects/omkit.yaml) · Substantively reviewed: 2026-12-13.

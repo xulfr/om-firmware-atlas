@@ -4,11 +4,11 @@
 
 Status table with camera dates, startup and USB boots, the card gate, ABI and payload rules, the FENYKL.BIN header and which boots load which file.
 
-**[Open original source](https://github.com/atx/fenykl/blob/3d676fc60dc9914f3d0954c33279dbf46ba518ac/sdk/README.md)**
+**[Open original source](https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/README.md)**
 
 **Kind:** github file. **Locator:** sdk/README.md.
 
-**Revision / release:** `3d676fc60dc9914f3d0954c33279dbf46ba518ac`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `e599654bb5e0b93fa0cdbe1a356670d4d58a6c03`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

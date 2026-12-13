@@ -1,0 +1,98 @@
+schema_version: 1
+records:
+- type: source
+  id: source.phocean-ep7.readme
+  title: 'firmware-ep7 overview'
+  summary: 'Features, build from the official 1.1 download with hash-pinned output, install summary, going back and the single-body test statement.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/phocean/omsystem-ep7/blob/61082a9fbac3644578bea4959c1ee39ec36ea96a/README.md
+  source_kind: github-file
+  upstream_repo: phocean/omsystem-ep7
+  revision: 61082a9fbac3644578bea4959c1ee39ec36ea96a
+  locator: README.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.phocean-ep7.install
+  title: 'firmware-ep7 install and restore'
+  summary: 'Build, flash from DCOLYMP, post-flash checks and the Dial function M/B step before restoring stock.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/phocean/omsystem-ep7/blob/61082a9fbac3644578bea4959c1ee39ec36ea96a/docs/INSTALL.md
+  source_kind: github-file
+  upstream_repo: phocean/omsystem-ep7
+  revision: 61082a9fbac3644578bea4959c1ee39ec36ea96a
+  locator: docs/INSTALL.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.phocean-ep7.final-build
+  title: 'firmware-ep7 final build'
+  summary: 'Stock 1.1 identity, the nine modules with their edit ranges, pinned output hashes and the checks behind them.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/phocean/omsystem-ep7/blob/61082a9fbac3644578bea4959c1ee39ec36ea96a/docs/FINAL_BUILD.md
+  source_kind: github-file
+  upstream_repo: phocean/omsystem-ep7
+  revision: 61082a9fbac3644578bea4959c1ee39ec36ea96a
+  locator: docs/FINAL_BUILD.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.phocean-ep7.notice
+  title: 'firmware-ep7 NOTICE'
+  summary: 'Licence, what is derived from Caduceus for the E-P7 (four sets of frozen data bytes) and what the project wrote itself.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/phocean/omsystem-ep7/blob/61082a9fbac3644578bea4959c1ee39ec36ea96a/NOTICE
+  source_kind: github-file
+  upstream_repo: phocean/omsystem-ep7
+  revision: 61082a9fbac3644578bea4959c1ee39ec36ea96a
+  locator: NOTICE
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.phocean-ep7.dial-iso
+  title: 'firmware-ep7 dial_iso module'
+  summary: 'Free dial sets ISO in mode M with a lens without contacts; emulator checks and what is not proven on the camera.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/phocean/omsystem-ep7/blob/61082a9fbac3644578bea4959c1ee39ec36ea96a/docs/DIAL_ISO.md
+  source_kind: github-file
+  upstream_repo: phocean/omsystem-ep7
+  revision: 61082a9fbac3644578bea4959c1ee39ec36ea96a
+  locator: docs/DIAL_ISO.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.phocean-ep7.jpeg-always
+  title: 'firmware-ep7 jpeg_always module'
+  summary: 'JPEG-only capture on COLOR and MONO profiles; emulator and mutation checks and the open camera questions.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/phocean/omsystem-ep7/blob/61082a9fbac3644578bea4959c1ee39ec36ea96a/docs/JPEG_ALWAYS.md
+  source_kind: github-file
+  upstream_repo: phocean/omsystem-ep7
+  revision: 61082a9fbac3644578bea4959c1ee39ec36ea96a
+  locator: docs/JPEG_ALWAYS.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.

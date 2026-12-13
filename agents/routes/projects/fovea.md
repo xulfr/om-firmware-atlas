@@ -8,7 +8,7 @@ A fork of fenykl that keeps the E-PL3 1.6 line, with film looks, grain and shoot
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [fovea.yaml](../../../records/projects/fovea.yaml) | Project scope, related work and contribution destination | 6,619 | ~1,655 |
+| [fovea.yaml](../../../records/projects/fovea.yaml) | Project scope, related work and contribution destination | 6,924 | ~1,731 |
 | [fovea.yaml](../../../records/sources/fovea.yaml) | Find the relevant source/observation ID; use bounded reads | 7,698 | ~1,925 |
 | [fovea.yaml](../../../records/evidence/fovea.yaml) | Find the relevant source/observation ID; use bounded reads | 1,727 | ~432 |
 

@@ -6,14 +6,14 @@ records:
   summary: Model ports, patch overlays and named stand-ins.
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/flatpanda/om-emu/blob/24f286618c99757ac607a1d040eb980daf0a1634/README.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/flatpanda/om-emu/blob/931d1a4992d5d2e97b6aece9bdb0b2c9c773f61f/README.md
   source_kind: github-file
   upstream_repo: flatpanda/om-emu
-  revision: 24f286618c99757ac607a1d040eb980daf0a1634
+  revision: 931d1a4992d5d2e97b6aece9bdb0b2c9c773f61f
   locator: README.md
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -73,14 +73,14 @@ records:
     limits.
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/flatpanda/om-emu/blob/24f286618c99757ac607a1d040eb980daf0a1634/README.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/flatpanda/om-emu/blob/931d1a4992d5d2e97b6aece9bdb0b2c9c773f61f/README.md
   source_kind: github-file
   upstream_repo: flatpanda/om-emu
-  revision: 24f286618c99757ac607a1d040eb980daf0a1634
+  revision: 931d1a4992d5d2e97b6aece9bdb0b2c9c773f61f
   locator: 'README.md: introduction, What works today, body table'
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   published_on: null
   publication: public
   reuse_note: Attributed summary; no firmware or code imported.

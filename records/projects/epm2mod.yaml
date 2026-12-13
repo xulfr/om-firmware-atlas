@@ -31,24 +31,25 @@ records:
   - source.epm2.camera-log-snap-focus
   - source.epm2.camera-log-ss8000
   - source.epm2.camera-log-iso-low
+  - source.epm2.v20261211
   topics:
   - colour
   - capture
   - patching
   - emulation
   - tooling
-  last_reviewed: '2026-12-05'
+  last_reviewed: '2026-12-13'
   url: https://github.com/cfu288/EPM2Mod
   kind: mod
   camera_ids:
   - camera.epm2
   contribution_home: https://github.com/cfu288/EPM2Mod/issues
-  status_summary: The latest final release is v2026.11.30 (build light-box-dial, which the owner reports camera-tested on
-    28 November), adding Light Box, ART BKT in RAW Data Edit and an installer option to disable a broken stabilizer to
-    the films, interval shooting, level gauge, focus peaking, Lowest S/S and spot metering. Pre-release
-    v2026.12.02-rc.1 carries snap-focus, an experimental Preset MF the owner tested on 2 December with two M.Zuiko
-    lenses. The v2026.11.20 release, whose cold start was slow on some bodies, is no longer published. The project
-    calls the firmware unofficial and at the user's own risk.
+  status_summary: The latest final release is v2026.12.11, which its notes call the camera-tested build. It adds
+    Mysets on Fn and the top menu, snap focus (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix
+    lenses), three more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge,
+    focus peaking, Lowest S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured
+    as not usable on 2026-12-04. The v2026.11.20 release is no longer published. The project calls the firmware
+    unofficial and at the user's own risk.
   related_projects:
   - project.om-emu
   - project.caduceus-ep7
@@ -98,6 +99,13 @@ records:
   - label: Landscape of Olympus mods
     url: https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/docs/reference/landscape.md
   features:
+  - name: Mysets on Fn and the top menu
+    summary: Switch to a saved Myset with one press of Fn, or pick My1 to My4 on the top menu in place of iAUTO.
+    camera_ids:
+    - camera.epm2
+    status: released
+    since: v2026.12.11
+    source_ref: source.epm2.v20261211
   - name: Film simulations
     summary: Up to 12 of 32 film simulations in the ART entries, loaded from a card file with Load Looks; kept after
       power-off. For photos and live view; the photo records the film's name.
@@ -163,14 +171,13 @@ records:
     since: null
     source_ref: source.epm2.model-matrix
   - name: Snap focus (Preset MF)
-    summary: An Fn function that switches to MF and drives the lens to a distance set in Custom Menu A; press again for
-      AF. The project calls it experimental; the owner reports it working with the M.Zuiko 17mm F2.8, 45mm F1.8 and
-      40-150, and other makers' lenses are unknown. From 2026-12-04 the README says it is only in the pre-release
-      2026.12.02-rc.1 and the command-line install, not in the latest release.
+    summary: Fn drives the lens to a preset focus distance so you can shoot without waiting for AF. Released in
+      v2026.12.11; the README says it works with the five Olympus M.Zuiko lenses tested so far and not with Panasonic
+      Lumix lenses.
     camera_ids: *id001
-    status: testing
-    since: v2026.12.02-rc.1
-    source_ref: source.epm2.camera-log-snap-focus
+    status: released
+    since: v2026.12.11
+    source_ref: source.epm2.readme
   - name: Debug Log
     summary: A Custom Menu J row, Off by default, that writes EPM2LOG.BIN to the card for developers.
     camera_ids: *id001
@@ -178,6 +185,37 @@ records:
     since: null
     source_ref: source.epm2.install
   releases:
+  - tag: v2026.12.11
+    title: EPM2Mod 2026.12.11
+    date: '2026-12-11'
+    url: https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11
+    prerelease: false
+    camera_ids:
+    - camera.epm2
+    highlights:
+    - Mysets on Fn (a toggle) and in place of iAUTO on the top menu (Custom Menu B).
+    - "Snap focus: Fn drives to a preset focus distance. The notes say it was tested on three Olympus M.Zuiko lenses
+      and accuracy depends on the lens."
+    - Film simulations Nostalgic Neg., Classic Neg. and Bleach Bypass, your own .cube LUT, and slot selection that
+      shows the default art filters.
+    - Fixes for ART BKT EXIF metadata, the LV Close Up Mode label and SD corruption over USB with Debug Log on; a USB
+      camera shell and on-camera scripts for developers.
+    - The notes call it the camera-tested build with the release date put on the Firmware screen, so the released
+      file's checksum differs from the tested build's.
+    warning: Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk. If the IS icon blinks at power-on
+      the stabilizer is broken; use Disable IBIS in the installer.
+    source_ref: source.epm2.v20261211
+  - tag: v2026.12.11-rc.1
+    title: EPM2Mod 2026.12.11-rc.1
+    date: '2026-12-11'
+    url: https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11-rc.1
+    prerelease: true
+    camera_ids:
+    - camera.epm2
+    highlights:
+    - The release candidate of 2026.12.11, on the same commit and with the same notes.
+    warning: Unofficial pre-release for the Olympus PEN E-PM2.
+    source_ref: source.epm2.v20261211
   - tag: v2026.12.02-rc.1
     title: EPM2Mod 2026.12.02-rc.1
     date: '2026-12-02'

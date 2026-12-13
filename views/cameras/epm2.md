@@ -19,23 +19,23 @@ Model E101
 
 ## EPM2Mod { #epm2mod }
 
-Film simulations, Interval shooting, Level gauge.
+Mysets on Fn and the top menu, Film simulations, Interval shooting.
 
-**v2026.12.02-rc.1 (pre-release)**
+**v2026.12.11**
 { .release-scope }
 
 No camera test recorded for this release. See the camera report for [film-tables-fix](../evidence/epm2-film-tables-fix.md).
 
-Unofficial pre-release for the Olympus PEN E-PM2.
+Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk. If the IS icon blinks at power-on the stabilizer is broken; use Disable IBIS in the installer.
 { .release-warning }
 
-[Read release notes](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.02-rc.1)
+[Read release notes](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
+- **Mysets on Fn and the top menu.** Switch to a saved Myset with one press of Fn, or pick My1 to My4 on the top menu in place of iAUTO.
 - **Film simulations.** Up to 12 of 32 film simulations in the ART entries, loaded from a card file with Load Looks; kept after power-off. For photos and live view; the photo records the film's name.
 - **Interval shooting.** Time Lapse Settings with up to 240 frames.
-- **Level gauge.** The firmware's own gauge as an LV-Info view, with calibration and the histogram screen's shooting information. Three data edits, no new code.
 
 </details>
 

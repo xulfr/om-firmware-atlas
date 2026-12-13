@@ -12,7 +12,7 @@ Read MN103 camera firmware in Ghidra, with the decompiler.
 
 </div>
 
-**Type:** tool · **Camera details:** [OM-D E-M5 Mark III](#for-em5-iii), [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [PEN-F](#for-pen-f), [PEN E-P7](#for-ep7) · **Maintained by** [nsud-dev](https://github.com/nsud-dev)
+**Type:** tool · **Camera details:** [OM-D E-M5 Mark III](#for-em5-iii), [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [PEN-F](#for-pen-f), [PEN E-P7](#for-ep7) · **Latest release:** [v1.0.0](https://github.com/nsud-dev/ghidra-mn103/releases/tag/v1.0.0), 11 Dec 2026 · **Maintained by** [nsud-dev](https://github.com/nsud-dev)
 { .facts }
 
 ## Cameras
@@ -24,7 +24,7 @@ Read MN103 camera firmware in Ghidra, with the decompiler.
 **For this camera:** A tool; it does not change the camera. Covers this camera for: 5 features, including MN103 disassembly and decompiler, Pointer-register calling convention and Firmware sections and register names.
 { .card-for }
 
-**Get it:** [Install and use](https://github.com/nsud-dev/ghidra-mn103/blob/main/README.md)
+**Get it:** [v1.0.0](https://github.com/nsud-dev/ghidra-mn103/releases/tag/v1.0.0), 11 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/em5-iii.md) · [Test results](../research/em5-iii.md#evidence)
@@ -38,7 +38,7 @@ Read MN103 camera firmware in Ghidra, with the decompiler.
 **For this camera:** A tool; it does not change the camera. Covers this camera for: 4 features, including MN103 disassembly and decompiler, Pointer-register calling convention and Firmware sections and register names.
 { .card-for }
 
-**Get it:** [Install and use](https://github.com/nsud-dev/ghidra-mn103/blob/main/README.md)
+**Get it:** [v1.0.0](https://github.com/nsud-dev/ghidra-mn103/releases/tag/v1.0.0), 11 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/om5.md) · [Test results](../research/om5.md#evidence)
@@ -52,7 +52,7 @@ Read MN103 camera firmware in Ghidra, with the decompiler.
 **For this camera:** A tool; it does not change the camera. Covers this camera for: MN103 disassembly and decompiler (released), Pointer-register calling convention (released), Import for other bodies (released).
 { .card-for }
 
-**Get it:** [Install and use](https://github.com/nsud-dev/ghidra-mn103/blob/main/README.md)
+**Get it:** [v1.0.0](https://github.com/nsud-dev/ghidra-mn103/releases/tag/v1.0.0), 11 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)
@@ -66,7 +66,7 @@ Read MN103 camera firmware in Ghidra, with the decompiler.
 **For this camera:** A tool; it does not change the camera. Covers this camera for: MN103 disassembly and decompiler (released), Pointer-register calling convention (released).
 { .card-for }
 
-**Get it:** [Install and use](https://github.com/nsud-dev/ghidra-mn103/blob/main/README.md)
+**Get it:** [v1.0.0](https://github.com/nsud-dev/ghidra-mn103/releases/tag/v1.0.0), 11 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/pen-f.md) · [Test results](../research/pen-f.md#evidence)
@@ -80,7 +80,7 @@ Read MN103 camera firmware in Ghidra, with the decompiler.
 **For this camera:** A tool; it does not change the camera. Covers this camera for: MN103 disassembly and decompiler (released), Pointer-register calling convention (released).
 { .card-for }
 
-**Get it:** [Install and use](https://github.com/nsud-dev/ghidra-mn103/blob/main/README.md)
+**Get it:** [v1.0.0](https://github.com/nsud-dev/ghidra-mn103/releases/tag/v1.0.0), 11 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/ep7.md) · [Test results](../research/ep7.md#evidence)
@@ -164,13 +164,37 @@ Imports a main block image from any body at the shared base address, with a prog
 
 </div>
 
+## Releases
+
+<div class="release-item" markdown="1">
+
+**[v1.0.0](https://github.com/nsud-dev/ghidra-mn103/releases/tag/v1.0.0)** · 11 Dec 2026
+{ .release-head }
+
+- First release: a ZIP to install in Ghidra with File > Install Extensions, built with Ghidra 11.4.2 (Java 21) and the newest Ghidra (Java 25).
+- Decoding checked against GNU objdump on all 14.1 million instruction positions of a 25 MB camera firmware block and 3.2 million random encodings, with no differences; 64 hand-computed emulator cases and a calling-convention check.
+- MN10300 ELF files now open with this language.
+
+OM-D E-M5 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=Ghidra+MN103+processor+module+%C2%B7+v1.0.0)
+
+OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=Ghidra+MN103+processor+module+%C2%B7+v1.0.0)
+
+OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=Ghidra+MN103+processor+module+%C2%B7+v1.0.0)
+
+PEN-F · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=Ghidra+MN103+processor+module+%C2%B7+v1.0.0)
+
+PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Ghidra+MN103+processor+module+%C2%B7+v1.0.0)
+
+</div>
+
+
 ## Related work
 
 [Oly Firmware Notes and Mods (E-M5 Mark III)](em5-iii-notes.md). These links do not assign ownership or imply identical implementations.
 
 ## Research notes
 
-Built and checked against E-M5 III 1.7 block 0, with the import steps also run on OM-5 1.2. The processor module is not camera-specific; it applies to any body whose main CPU is MN103 (AM33-2).
+v1.0.0 (2026-12-11) is the first release, an installable Ghidra extension. It was built and checked against E-M5 III 1.7 block 0, with the import steps also run on OM-5 1.2. The processor module is not camera-specific; it applies to any body whose main CPU is MN103 (AM33-2), and now also opens MN10300 ELF files.
 
 ## Sources and record
 
@@ -179,5 +203,6 @@ Built and checked against E-M5 III 1.7 block 0, with the import steps also run o
 - [E-P7 Ghidra/REA profile](../sources/ep7.rea.md)
 - [Ghidra MN103 pointer-register compiler spec](../sources/gmn103.ptrregs.md)
 - [Ghidra-Rare MN10300 processor module (aleph-void fork)](../sources/tooling.ghidra-rare.md)
+- [Ghidra MN103 processor module v1.0.0](../sources/gmn103.v100.md)
 
-[Canonical record](../../records/projects/ghidra-mn103.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/projects/ghidra-mn103.yaml) · Substantively reviewed: 2026-12-13.

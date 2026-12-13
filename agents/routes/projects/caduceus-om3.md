@@ -4,13 +4,13 @@
 
 OM-3 looks, colour editing, persistence and research.
 
-[Contribution home](https://github.com/androidfanman/caduceus-om3/issues). The project's current stable release is v0.40.3 for OM-3 firmware 1.1, camera-tested by the maintainer as v0.40.3-beta4. The newest test release, v0.41-beta7 (2026-12-01), adds Cross and Ticks grid lines, film grain and halation radius carried from LookLab, and films that follow the card; the maintainer reports a camera test of each beta. Film Rolls, introduced in v0.41-beta2, was left out from v0.41-beta5 while it is reworked. The v0.41 betas write photo code om3.2, which older readers need updating for. On 2026-11-25 the owner made the port photo-only.
+[Contribution home](https://github.com/androidfanman/caduceus-om3/issues). The current release is v0.41.1 (2026-12-12) for OM-3 firmware 1.1, in a flashed build and an SD card build that flashes only a small loader; the maintainer reports both camera-tested on 2026-12-12, and the SD card files were re-issued that day to fix restarts with a half-press at switch-on. v0.41 (2026-12-11) replaced v0.40.3 and brought Film ISO, peaking from the menu, Dial Swap, Channel Swap and one films file. Film Rolls is still left out while it is reworked, and EVF Style 1 is known to be off centre. On 2026-11-25 the owner made the port photo-only.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-om3.yaml](../../../records/projects/caduceus-om3.yaml) | Project scope, related work and contribution destination | 35,936 | ~8,984 |
+| [caduceus-om3.yaml](../../../records/projects/caduceus-om3.yaml) | Project scope, related work and contribution destination | 41,419 | ~10,355 |
 | [caduceus-discord.yaml](../../../records/sources/caduceus-discord.yaml) | Find the relevant source/observation ID; use bounded reads | 4,899 | ~1,225 |
-| [om3.yaml](../../../records/sources/om3.yaml) | Find the relevant source/observation ID; use bounded reads | 25,999 | ~6,500 |
+| [om3.yaml](../../../records/sources/om3.yaml) | Find the relevant source/observation ID; use bounded reads | 30,158 | ~7,540 |
 | [caduceus-om3-emu.yaml](../../../records/evidence/caduceus-om3-emu.yaml) | Find the relevant source/observation ID; use bounded reads | 2,183 | ~546 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

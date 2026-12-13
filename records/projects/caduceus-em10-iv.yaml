@@ -10,11 +10,14 @@ records:
   - source.cem10iv.v010
   - source.cem10iv.hardware
   - source.cem10iv.address-map
+  - source.cem10iv.v020
+  - source.cem10iv.v030
+  - source.cem10iv.v040
   topics:
   - colour
   - interfaces
   - patching
-  last_reviewed: '2026-12-06'
+  last_reviewed: '2026-12-13'
   url: https://github.com/hessius/Caduceus-EM10IV
   kind: mod
   camera_ids:
@@ -25,10 +28,12 @@ records:
   - project.om-emu
   - project.caduceus-om3
   - project.caduceus-om5-tadejs
-  status_summary: v0.1.0 (2026-12-04) is the current release, built locally from the official 1.1 file. Its log
-    reports the ART build (Gate A) and a Color Creator build (Gates B and C) passing on one E-M10 Mark IV on
-    2026-12-04. The combined entry point and the base curve and LCD tint are in later development builds, with
-    user-reported functional passes on 2026-12-05 but no full gate. IR swap is emulator-only.
+  status_summary: "v0.4.0 (2026-12-13) is the current release, built locally from the official 1.1 file. Its notes
+    report camera passes on 2026-12-13 for Lowest S/S, Sharpness Off and the release image; v0.2.0 and v0.3.0 also
+    report user-reported camera passes. Color Creator film sims have been disabled since v0.3.0 (#115), a Color
+    Creator look with RAW hangs the capture (#117), and one freeze after Bloom-look bursts was not reproduced (#7). IR
+    swap, 4K 150 Mbit/s and vertical-video rotation are off-by-default build options awaiting camera testing for
+    v0.4.1."
   tagline: Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
   description:
   - hessius's port brings Caduceus for the PEN E-P7 by cakelesscoder to the OM-D E-M10 Mark IV (E140) on firmware
@@ -103,6 +108,74 @@ records:
     since: v0.1.0
     source_ref: source.cem10iv.v010
   releases:
+  - tag: v0.4.0
+    title: Caduceus for OM-D E-M10 Mark IV v0.4.0
+    date: '2026-12-13'
+    url: https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.4.0
+    prerelease: false
+    camera_ids:
+    - camera.em10-iv
+    installation:
+      camera.em10-iv:
+        firmware_id: firmware.em10-iv-1100
+        url: https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/docs/INSTALL.md
+    highlights:
+    - "Lowest S/S as a Custom Menu D1 row under ISO-Auto Set (#101), Sharpness Off for stills (#38) and a Sharpness
+      row in the ART submenu (#119)."
+    - Six starter-pack looks replace six existing slots in place.
+    - The notes report camera passes on 2026-12-13 for the release candidate and the release image (boot, ART looks,
+      burst, Lowest S/S, the Sharpness row and the stock Color Creator); the tester is not named.
+    - IR swap, 4K at 150 Mbit/s and vertical-video rotation are build options, off in v0.4.0, listed as in camera
+      testing for v0.4.1.
+    warning: "Build it yourself from the official 1.1 file; no binaries are attached. Unofficial and experimental:
+      flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Color
+      Creator film sims stay disabled (#115); a look in Color Creator with RAW recording hangs the capture (#117); a
+      freeze after Bloom-look bursts was seen once (#7)."
+    source_ref: source.cem10iv.v040
+  - tag: v0.3.0
+    title: Caduceus for OM-D E-M10 Mark IV v0.3.0
+    date: '2026-12-13'
+    url: https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.3.0
+    prerelease: false
+    camera_ids:
+    - camera.em10-iv
+    installation:
+      camera.em10-iv:
+        firmware_id: firmware.em10-iv-1100
+        url: https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/docs/INSTALL.md
+    highlights:
+    - Split toning from LOOKS.BIN v4 with four on-camera sliders, camera-passed on 2026-12-09.
+    - A Glow row (Look, Off, Bloom, Bloom+, Clarity) with a live-view Bloom preview and a Picture Mode tile on the
+      Super Control Panel, camera-passed on 2026-12-13.
+    - "Fix for a boot loop in P mode (#114): hooks now wait for the firmware's section loader, camera-passed on
+      2026-12-12."
+    - A 32-look starter pack; the notes call the pack and the base-curve selector emulator-only as a whole.
+    warning: "Build it yourself from the official 1.1 file; no binaries are attached. Unofficial and experimental:
+      flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Color
+      Creator film sims are disabled (#115); a freeze after rapid shots with a Bloom look was seen once and not
+      reproduced (#7)."
+    source_ref: source.cem10iv.v030
+  - tag: v0.2.0
+    title: Caduceus for OM-D E-M10 Mark IV v0.2.0
+    date: '2026-12-08'
+    url: https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.2.0
+    prerelease: false
+    camera_ids:
+    - camera.em10-iv
+    installation:
+      camera.em10-iv:
+        firmware_id: firmware.em10-iv-1100
+        url: https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/docs/INSTALL.md
+    highlights:
+    - "Film looks in ART Filter and Color Creator with the full on-camera UX: Grain, Halation and Halo Color sliders,
+      runtime look thumbnails and dynamic OSD badges."
+    - Halation, bloom and clarity; base curve and LCD tint on by default; LOOKS.BIN v3 and v4.
+    - The notes report a user-reported camera pass on 2026-12-08 (no crashes, freezes or corruption) on four test
+      tracks.
+    warning: "Build it yourself from the official 1.1 file; no binaries are attached. Unofficial and experimental:
+      flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Colour
+      and matrix calibration is still in progress (#16)."
+    source_ref: source.cem10iv.v020
   - tag: v0.1.0
     title: Caduceus for OM-D E-M10 Mark IV v0.1.0
     date: '2026-12-04'

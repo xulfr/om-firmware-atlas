@@ -3,17 +3,17 @@ records:
 - type: source
   id: source.epm2.readme
   title: 'EPM2Mod overview'
-  summary: 'Features (including Light Box, ART BKT in RAW Data Edit, Disable IBIS for a broken stabilizer and experimental snap focus, which it says is only in the pre-release 2026.12.02-rc.1 and the command-line install), install routes, the landscape of other projects including the E-P port pen-ep-mods, and the AI-assistance note.'
+  summary: One table of every added feature (film simulations, interval shooting, level gauge, focus peaking, Lowest S/S, spot metering at the AF point, Light Box, ART BKT in RAW Data Edit, Disable IBIS, Mysets on Fn and the top menu, snap focus), the landscape of other Olympus firmware projects, and installer and CLI install steps. Snap focus works with the five Olympus M.Zuiko lenses tested so far and not with Panasonic Lumix lenses.
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-05'
-  url: https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/README.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/cfu288/EPM2Mod/blob/a3c0e9b1687c026a4fa110c884bd408225e9048c/README.md
   source_kind: github-file
   upstream_repo: cfu288/EPM2Mod
-  revision: 6e5ade9e45dcccefc7f4c80b666a591192142b98
+  revision: a3c0e9b1687c026a4fa110c884bd408225e9048c
   locator: README.md
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -115,21 +115,18 @@ records:
 - type: source
   id: source.epm2.releases
   title: EPM2Mod releases
-  summary: Installer releases through the pre-release v2026.12.02-rc.1, the newest tag on 2026-12-05; the newest final
-    release is v2026.11.30. The v2026.11.20 tag was no longer published by 2026-12-02.
+  summary: Installer releases through v2026.12.11, the newest final release (2026-12-11), and its pre-release v2026.12.11-rc.1 on the same commit. The v2026.11.20 tag was no longer published by 2026-12-02.
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-05'
+  last_reviewed: '2026-12-13'
   url: https://github.com/cfu288/EPM2Mod/releases
   source_kind: github-release
   upstream_repo: cfu288/EPM2Mod
-  revision: v2026.12.02-rc.1
-  locator: Release listing through v2026.12.02-rc.1; the release pages could not be fetched on 2026-12-02 or 2026-12-05,
-    so v2026.11.30 was reviewed from the repository at its tag (source.epm2.install-v20261130), v2026.12.02-rc.1 from
-    the install guide (source.epm2.install), and tags from git
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
-  published_on: '2026-11-30'
+  revision: v2026.12.11
+  locator: Release listing through v2026.12.11; the v2026.12.11 and rc.1 pages read on 2026-12-13
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  published_on: '2026-12-11'
   publication: public
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
@@ -456,5 +453,22 @@ records:
   tracked_ref: exp/iso-low
   retrieved_on: '2026-12-05'
   last_checked: '2026-12-05'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.epm2.v20261211
+  title: EPM2Mod 2026.12.11 release notes
+  summary: Mysets on Fn and on the top menu, snap focus, three more film simulations and your own .cube LUTs, with fixes; the notes call it the camera-tested build with the release date on the Firmware screen.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11
+  source_kind: github-release
+  upstream_repo: cfu288/EPM2Mod
+  revision: v2026.12.11
+  locator: release notes
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  published_on: '2026-12-11'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.

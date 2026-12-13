@@ -3,17 +3,17 @@ records:
 - type: source
   id: source.ep7.readme
   title: Caduceus E-P7 overview
-  summary: Advertised modifications and feature-specific limitations.
+  summary: Advertised modifications and feature-specific limitations; latest release v0.37 with the settings update by piratenpanda, which the README calls camera-tested on an E-P7, High Res and ND experimental and RAW only.
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/cakelesscoder/caduceus-ep7/blob/1bda928f9740299937e95f37d3d0cbe38220a360/README.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/cakelesscoder/caduceus-ep7/blob/6ca5b4a8ea33475082374ccedc86dfb7e334f06e/README.md
   source_kind: github-file
   upstream_repo: cakelesscoder/caduceus-ep7
-  revision: 1bda928f9740299937e95f37d3d0cbe38220a360
+  revision: 6ca5b4a8ea33475082374ccedc86dfb7e334f06e
   locator: README.md
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -39,13 +39,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-12-02'
-  url: https://github.com/cakelesscoder/caduceus-ep7/blob/1bda928f9740299937e95f37d3d0cbe38220a360/docs/BODIES.md
+  url: https://github.com/cakelesscoder/caduceus-ep7/blob/6ca5b4a8ea33475082374ccedc86dfb7e334f06e/docs/BODIES.md
   source_kind: github-file
   upstream_repo: cakelesscoder/caduceus-ep7
-  revision: 1bda928f9740299937e95f37d3d0cbe38220a360
+  revision: 6ca5b4a8ea33475082374ccedc86dfb7e334f06e
   locator: docs/BODIES.md
   retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -87,13 +87,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-24'
-  url: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/CONTROL_PANEL.md
+  url: https://github.com/cakelesscoder/caduceus-ep7/blob/6ca5b4a8ea33475082374ccedc86dfb7e334f06e/docs/CONTROL_PANEL.md
   source_kind: github-file
   upstream_repo: cakelesscoder/caduceus-ep7
-  revision: 6b421a4a06c47f635bf84d4940e2cdb660dabb06
+  revision: 6ca5b4a8ea33475082374ccedc86dfb7e334f06e
   locator: docs/CONTROL_PANEL.md
   retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -115,19 +115,18 @@ records:
 - type: source
   id: source.ep7.releases
   title: Caduceus E-P7 releases
-  summary: Beta release notes from v0.31b to v0.36.1.
+  summary: Beta release notes from v0.31b to v0.37.
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
+  last_reviewed: '2026-12-13'
   url: https://github.com/cakelesscoder/caduceus-ep7/releases
   source_kind: github-release
   upstream_repo: cakelesscoder/caduceus-ep7
-  revision: v0.36.1
-  locator: Releases page, newest entries through v0.36.1; v0.35.1 to v0.36.1 reviewed from the repository's CHANGELOG.md
-    (source.ep7.changelog) because the release pages could not be fetched on 2026-12-02
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
-  published_on: '2026-11-29'
+  revision: v0.37
+  locator: Releases page, newest entries through v0.37 (read 2026-12-13); v0.35.1 to v0.36.1 reviewed from CHANGELOG.md (source.ep7.changelog)
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  published_on: '2026-12-11'
   publication: public
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
@@ -150,16 +149,16 @@ records:
 - type: source
   id: source.ep7.changelog
   title: Caduceus E-P7 changelog at v0.36.1
-  summary: In-repository release notes for the v0.35 installer fix (v0.35.1), v0.36 and v0.36.1, all dated 2026-11-29.
+  summary: "Changelog from v0.35 to v0.37, including the v0.37 re-release of 2026-12-12 for Focus BKT with Olympus lenses (#84) and the open XPan and Profile lever freeze (#66)."
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/cakelesscoder/caduceus-ep7/blob/1bda928f9740299937e95f37d3d0cbe38220a360/CHANGELOG.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/cakelesscoder/caduceus-ep7/blob/6ca5b4a8ea33475082374ccedc86dfb7e334f06e/CHANGELOG.md
   source_kind: github-file
   upstream_repo: cakelesscoder/caduceus-ep7
-  revision: 1bda928f9740299937e95f37d3d0cbe38220a360
-  locator: CHANGELOG.md, entries v0.36.1, v0.36 and "v0.35 installer fix"
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  revision: 6ca5b4a8ea33475082374ccedc86dfb7e334f06e
+  locator: CHANGELOG.md, entries v0.37, v0.36.1, v0.36 and v0.35 installer fix
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Attributed summary of the maintainer's release notes.

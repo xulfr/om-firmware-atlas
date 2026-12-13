@@ -13,7 +13,7 @@ records:
   - emulation
   - platform
   - tooling
-  last_reviewed: '2026-12-02'
+  last_reviewed: '2026-12-13'
   url: https://github.com/flatpanda/om-emu
   kind: emulator
   camera_ids: &id001
@@ -27,10 +27,13 @@ records:
   - camera.em1-iii
   - camera.em5-iii
   contribution_home: https://github.com/flatpanda/om-emu/issues
-  status_summary: These cameras are only the Atlas subset. Named stand-ins and harness-driven startup
-    limit what results establish.
+  status_summary: These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what
+    results establish. Since 2026-12-04 the shutter and record buttons run through the firmware's own shooting tasks,
+    with AF, per-frame exposure work and the capture still stood in, and from 2026-12-06 the image engine is emulated
+    with a port of atx's fenykl (MIT).
   related_projects:
   - project.oly-fw-analysis
+  - project.fenykl
   tagline: Run OM SYSTEM and Olympus camera firmware in your browser.
   description:
   - 'OM-Emu is a lab that runs Olympus and OM SYSTEM camera firmware outside the camera. It emulates the

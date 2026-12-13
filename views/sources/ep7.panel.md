@@ -4,11 +4,11 @@
 
 Maintainer proposal for common settings and camera exporters.
 
-**[Open original source](https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/CONTROL_PANEL.md)**
+**[Open original source](https://github.com/cakelesscoder/caduceus-ep7/blob/6ca5b4a8ea33475082374ccedc86dfb7e334f06e/docs/CONTROL_PANEL.md)**
 
 **Kind:** github file. **Locator:** docs/CONTROL_PANEL.md.
 
-**Revision / release:** `6b421a4a06c47f635bf84d4940e2cdb660dabb06`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `6ca5b4a8ea33475082374ccedc86dfb7e334f06e`. **Retrieved:** 2026-11-24. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

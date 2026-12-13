@@ -2,16 +2,16 @@
 
 # EPM2Mod overview
 
-Features (including Light Box, ART BKT in RAW Data Edit, Disable IBIS for a broken stabilizer and experimental snap focus, which it says is only in the pre-release 2026.12.02-rc.1 and the command-line install), install routes, the landscape of other projects including the E-P port pen-ep-mods, and the AI-assistance note.
+One table of every added feature (film simulations, interval shooting, level gauge, focus peaking, Lowest S/S, spot metering at the AF point, Light Box, ART BKT in RAW Data Edit, Disable IBIS, Mysets on Fn and the top menu, snap focus), the landscape of other Olympus firmware projects, and installer and CLI install steps. Snap focus works with the five Olympus M.Zuiko lenses tested so far and not with Panasonic Lumix lenses.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/README.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/a3c0e9b1687c026a4fa110c884bd408225e9048c/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `6e5ade9e45dcccefc7f4c80b666a591192142b98`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
+**Revision / release:** `a3c0e9b1687c026a4fa110c884bd408225e9048c`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-13.

@@ -4,11 +4,11 @@
 
 Mod builder for E-M1 III firmware 1.6; the latest is mod-builder-1.26 (2026-12-04), which adds a zero-saturation mod to the 1.24 set.
 
-[Contribution home](https://github.com/dfeldt91-blip/E-M1-Miii). The latest packaged builder is mod-builder-1.26 (2026-12-04) for stock firmware 1.6. It is the 1.24 mod set plus a Saturation −2 = zero mod the owner reports camera-tested. On 2026-12-04 the author also tagged mod-builder-1.25 from the work after 1.24 (an untested Art Filter stage editor and second long-press, and a Custom Modes in video fix for C1–C3), then returned the main branch to 1.24 and kept that work on a side branch; 1.26 does not carry the C1–C3 fix. The README of 2026-12-04 no longer has the 2026-11-30 notice that the author would work on it only sporadically, and again lists work in progress. Historical, on 2026-11-20 the author asked for the project to be recorded as inactive and on 2026-11-21 said it continued.
+[Contribution home](https://github.com/dfeldt91-blip/E-M1-Miii). The latest packaged builder is mod-builder-1.32 (2026-12-10) for stock firmware 1.6, a new interface with no new mods. Since 1.26 the author added a camera-tested 2:1 aspect (1.27), a 1x/2x/3x Digital Teleconverter cycle (1.28) and menu highlight colour and overlay transparency, shown in an emulator (1.31). The README of 2026-12-11 says the author is done working on the project until the PEN firmware is released, then will port its features to the E-M1 Mark III. Historical, the author paused and resumed the project between 2026-11-20 and 2026-12-04.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1-iii-mod-builder.yaml](../../../records/projects/em1-iii-mod-builder.yaml) | Project scope, related work and contribution destination | 16,805 | ~4,202 |
-| [em1-iii-mod-builder.yaml](../../../records/sources/em1-iii-mod-builder.yaml) | Find the relevant source/observation ID; use bounded reads | 9,930 | ~2,483 |
+| [em1-iii-mod-builder.yaml](../../../records/projects/em1-iii-mod-builder.yaml) | Project scope, related work and contribution destination | 20,101 | ~5,026 |
+| [em1-iii-mod-builder.yaml](../../../records/sources/em1-iii-mod-builder.yaml) | Find the relevant source/observation ID; use bounded reads | 12,691 | ~3,173 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

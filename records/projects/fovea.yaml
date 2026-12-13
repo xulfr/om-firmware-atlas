@@ -62,6 +62,13 @@ records:
   - label: Image pipeline notes (E-PL3)
     url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/docs/imgparam.md
   features:
+  - name: MySet
+    summary: fovea's settings follow the E-PL3's Mysets, and P, A, S and M can each recall a Myset after a half-second
+      pause. The README calls it new with a first camera run done (2026-12-06).
+    camera_ids:
+    - camera.epl3
+    status: testing
+    source_ref: source.fovea.readme
   - name: Card-loaded plugins
     summary: A one-time loader patch runs FOVEA.BIN from the card root at every normal boot; without the file the
       camera runs as stock. Cameras flashed with the fenykl loader need the fovea loader once.

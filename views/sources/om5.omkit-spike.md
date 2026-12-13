@@ -4,11 +4,11 @@
 
 Comparison of the OMKit and Caduceus card loaders on E148 1.1, a feature migration matrix, shared hook sites, and Picture Mode 30 s as an OMKit module; OM-Emu and host tests only, nothing camera-tested.
 
-**[Open original source](https://github.com/xulfr/caduceus-om5/blob/5673a38dfb424664acacd0d3f7b2616ae57485c2/research/OM5II-OMKIT-SPIKE-2026-12-05.md)**
+**[Open original source](https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/research/OM5II-OMKIT-SPIKE-2026-12-05.md)**
 
 **Kind:** github file. **Locator:** research/OM5II-OMKIT-SPIKE-2026-12-05.md.
 
-**Revision / release:** `5673a38dfb424664acacd0d3f7b2616ae57485c2`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
+**Revision / release:** `c3b741522e78fdd0c3ab3821f033c5873dc71668`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-13.
 
 **Publication:** public. Attributed synthesis of upstream documentation.
 

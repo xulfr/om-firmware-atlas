@@ -4,11 +4,11 @@
 
 Payload load address and size, the dev monitor region, the stock file identity, the block load address and GUI asset locations for 1.4.
 
-**[Open original source](https://github.com/atx/fenykl/blob/3d676fc60dc9914f3d0954c33279dbf46ba518ac/sdk/arch/em10ii/target.toml)**
+**[Open original source](https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/arch/em10ii/target.toml)**
 
 **Kind:** github file. **Locator:** sdk/arch/em10ii/target.toml.
 
-**Revision / release:** `3d676fc60dc9914f3d0954c33279dbf46ba518ac`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `e599654bb5e0b93fa0cdbe1a356670d4d58a6c03`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

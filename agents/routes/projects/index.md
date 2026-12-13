@@ -26,3 +26,4 @@ Open only the matching route.
 | [om10mi-mods](om10mi-mods.md) | Firmware mod for the original OM-D E-M10 with 18 film looks, a colour wheel, per-colour and per-look colour editors, an optional look pack builder and a 59:50 video limit. |
 | [OM-5 Mark II JP English research](om5-ii-jp-english.md) | English menus on Japanese-market bodies by a resource-only change. |
 | [OMKit](omkit.md) | Loader flashed once; core and modules then run from the SD card. |
+| [firmware-ep7 (phocean)](phocean-ep7.md) | A small set of byte-level ergonomics patches for the PEN E-P7 1.1, built locally from the official download. |

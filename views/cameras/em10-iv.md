@@ -21,15 +21,15 @@ Model E140
 
 Film looks in the ART Filter menu, Shared LOOKS.BIN, loaded at boot, Diagnostic log.
 
-**v0.1.0** · Stock firmware 1.1
+**v0.4.0** · Stock firmware 1.1
 { .release-scope }
 
-[Camera test · reported working](../evidence/em10-iv-caduceus-v010-art.md) (partial report)
+No camera test recorded for this release. See the camera report for [mvp_film_sims (Phase 4 step 6)](../evidence/em10-iv-caduceus-ladder.md).
 
-Build it yourself from the official 1.1 file; never flash it on another body. Monochrome looks and grain, halation and other overlays are not applied, and the release's diagnostic sample LOOKS.BIN is not a film pack.
+Build it yourself from the official 1.1 file; no binaries are attached. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Color Creator film sims stay disabled (#115); a look in Color Creator with RAW recording hangs the capture (#117); a freeze after Bloom-look bursts was seen once (#7).
 { .release-warning }
 
-[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/0c205a57ab4f5c5076072f9cd986fdc6dc1e1432/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.1.0)
+[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.4.0)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

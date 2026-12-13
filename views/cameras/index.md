@@ -280,37 +280,13 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 
 <div class="release-item" markdown="1">
 
-**OM-D E-M1 Mark III**
-{ .release-model }
-
-[E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) · [mod-builder-1.26](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.26) · 4 Dec 2026
-{ .release-head }
-
-The mod-builder-1.24 set plus Saturation −2 as zero saturation, which the owner reports camera-tested.
-
-</div>
-
-<div class="release-item" markdown="1">
-
 **OM-D E-M10 Mark IV**
 { .release-model }
 
-[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md) · [v0.1.0](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.1.0) · 4 Dec 2026
+[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md) · [v0.4.0](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.4.0) · 13 Dec 2026
 { .release-head }
 
-Film looks from LOOKS.BIN in the 31 ART Filter slots with their names, loaded at boot with silent stock fallback.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**PEN E-PM2**
-{ .release-model }
-
-[EPM2Mod](../projects/epm2mod.md) · [v2026.12.02-rc.1](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.02-rc.1) · 2 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
-{ .release-head }
-
-Carries the build snap-focus, with experimental Preset MF (snap focus) on an Fn button, and film names written by RAW Data Edit's Custom1 and Custom2.
+Lowest S/S as a Custom Menu D1 row under ISO-Auto Set (#101), Sharpness Off for stills (#38) and a Sharpness row in the ART submenu (#119).
 
 </div>
 
@@ -319,10 +295,34 @@ Carries the build snap-focus, with experimental Preset MF (snap focus) on an Fn 
 **OM-3**
 { .release-model }
 
-[Caduceus for OM-3](../projects/caduceus-om3.md) · [v0.41-beta7](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta7) · 1 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
+[Caduceus for OM-3](../projects/caduceus-om3.md) · [v0.41.1](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41.1) · 12 Dec 2026
 { .release-head }
 
-The camera takes a card's films whenever they differ from its own, so swapping cards swaps films. A LOOKS.BIN left on any card now replaces differing films; films that are the same keep your on-camera changes.
+The Fn lever's Drive and Subject Detection are kept per custom mode (#144): P/A/S/M/B share one set, C1 to C5 each have their own.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**OM-D E-M5 Mark III, OM-5, OM-5 Mark II, PEN-F, PEN E-P7**
+{ .release-model }
+
+[Ghidra MN103 processor module](../projects/ghidra-mn103.md) · [v1.0.0](https://github.com/nsud-dev/ghidra-mn103/releases/tag/v1.0.0) · 11 Dec 2026
+{ .release-head }
+
+First release: a ZIP to install in Ghidra with File > Install Extensions, built with Ghidra 11.4.2 (Java 21) and the newest Ghidra (Java 25).
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**PEN E-PM2**
+{ .release-model }
+
+[EPM2Mod](../projects/epm2mod.md) · [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11) · 11 Dec 2026
+{ .release-head }
+
+Mysets on Fn (a toggle) and in place of iAUTO on the top menu (Custom Menu B).
 
 </div>
 
@@ -331,22 +331,22 @@ The camera takes a card's films whenever they differ from its own, so swapping c
 **PEN E-P7**
 { .release-model }
 
-[Caduceus for E-P7](../projects/caduceus-ep7.md) · [v0.36.1](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.36.1) · 29 Nov 2026
+[Caduceus for E-P7](../projects/caduceus-ep7.md) · [v0.37](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37) · 11 Dec 2026
 { .release-head }
 
-The Halo dial's yellow side now works on looks with a plain Glow- bloom; every other halo renders as in v0.36.
+A settings update almost all by piratenpanda (PRs #75 to #83): AE and Focus bracketing in P/A/S/M, Spot Metering at the AF target, EV Step and ISO Step, the full Peaking page, Lens Info Settings for manual lenses and Focus Ring direction.
 
 </div>
 
 <div class="release-item" markdown="1">
 
-**OM-5, OM-5 Mark II, OM-3, OM-D E-M1 Mark III, PEN E-P7**
+**OM-5 Mark II**
 { .release-model }
 
-[db firmware / om-c-firmware](../projects/db-firmware.md) · [dbv0.4.7](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7) · 28 Nov 2026
+[OMKit](../projects/omkit.md) · [v0.3.0](https://github.com/necrostaz/omkit/releases/tag/v0.3.0) · 10 Dec 2026
 { .release-head }
 
-Quasi LUT gets the same controls on seven bodies, including the OM-5 Mark II: a Q1 to Q8 badge, a selection bar on hold Q plus dial, and a short-press overlay for LUT, base, grain and sharpness.
+Bloom and Halation are now made from the still's RAW on the camera's image engine before it develops, so they pass through the preset's colours and tone curve; Halation is a new red to orange ring around lamps.
 
 </div>
 

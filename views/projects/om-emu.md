@@ -236,11 +236,11 @@ The upstream model check covers mounting and formatting the card, remaining-shot
 
 ## Related work
 
-[Olympus firmware research](oly-fw-analysis.md). These links do not assign ownership or imply identical implementations.
+[Olympus firmware research](oly-fw-analysis.md), [fenykl](fenykl.md). These links do not assign ownership or imply identical implementations.
 
 ## Research notes
 
-These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish.
+These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. Since 2026-12-04 the shutter and record buttons run through the firmware's own shooting tasks, with AF, per-frame exposure work and the capture still stood in, and from 2026-12-06 the image engine is emulated with a port of atx's fenykl (MIT).
 
 ## Sources and record
 
@@ -249,4 +249,4 @@ These cameras are only the Atlas subset. Named stand-ins and harness-driven star
 - [OM-Emu overview (current)](../sources/emu.readme-current.md)
 - [OM-Emu model check on 19 November](../sources/emu.modelcheck-nov19.md)
 
-[Canonical record](../../records/projects/om-emu.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/projects/om-emu.yaml) · Substantively reviewed: 2026-12-13.

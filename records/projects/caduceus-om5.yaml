@@ -17,28 +17,33 @@ records:
   - source.om5.omkit-spike
   - source.om5.pm-timeout
   - source.om5.loader-lock
+  - source.om5.install-omkit
+  - source.om5.release-notes-draft
   - source.caduceus-discord.other-firmware
   topics:
   - platform
   - patching
   - colour
   - interfaces
-  last_reviewed: '2026-12-06'
+  last_reviewed: '2026-12-13'
   url: https://github.com/xulfr/caduceus-om5
   kind: mod
   camera_ids:
   - camera.om5
   - camera.om5-ii
   contribution_home: https://github.com/xulfr/caduceus-om5/issues
-  status_summary: The owner reports overall success with v0.2.0-alpha1 on the Mark II running stock firmware 1.1. Of the
-    later development packages, v0.3.0-dev9 to dev11 boot and work on the owner's camera (2026-12-02), and dev12 to
-    dev14 are not camera-tested. A card-only loader (v0.4.0-dev1) restarted, looped or froze on some starts on the
-    camera; its fix, v0.4.0-dev3, is checked only in the emulator.
+  status_summary: The v0.2.0-alpha1 release notes keep the owner's 20 November report that it works; the README
+    stopped quoting that result on 2026-12-07. v0.3.0-dev9 to dev11 boot and work on the owner's camera (2026-12-02);
+    dev12 to dev14 are not camera-tested, and the card-only loader (v0.4.0-dev3) is frozen with its fix checked only
+    in the emulator. Since 2026-12-06 the one roadmap is Caduceus Studio on OMKit, unreleased. The owner has
+    camera-tested parts of it and found restarts, some fixed on the host. At 2026-12-07 nothing after round 9 was
+    camera-confirmed, and on 2026-12-08 the owner paused camera testing until the roadmap work is done.
   related_projects:
   - project.caduceus-om3
   - project.caduceus-ep7
   - project.oly-fw-analysis
   - project.om-emu
+  - project.omkit
   work_items:
   - summary: 'OM-5 Mark II flash space near capacity (#other-firmware 20 Nov, Xulfer): [observed] stock firmware space reported almost completely full, motivating SD-card payload loading.'
     state: open
@@ -80,6 +85,10 @@ records:
   - 'From 2026-12-03, as the owner decided: a small flashed base (the loader, settings data and resources) with
     everything else loaded from the card, behaving exactly as v0.3.0-dev14 with the card. An alpha follows only once
     the full card behaves like dev14 on the camera, and with the owner''s approval.'
+  - "From 2026-12-05 and 2026-12-06, as the owner decided: one roadmap, Caduceus Studio on OMKit. Studio opens full
+    screen from SCP → Picture Mode and runs as OMKit modules on OMKit's installed loader, with Caduceus's own core
+    patches. The first OMKit-based alpha waits for the owner's approval, a camera report for the exact package and the
+    open stability items."
   maintainers:
   - label: xulfr
     url: https://github.com/xulfr

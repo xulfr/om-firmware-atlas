@@ -2,16 +2,16 @@
 
 # Caduceus E-P7 changelog at v0.36.1
 
-In-repository release notes for the v0.35 installer fix (v0.35.1), v0.36 and v0.36.1, all dated 2026-11-29.
+Changelog from v0.35 to v0.37, including the v0.37 re-release of 2026-12-12 for Focus BKT with Olympus lenses (#84) and the open XPan and Profile lever freeze (#66).
 
-**[Open original source](https://github.com/cakelesscoder/caduceus-ep7/blob/1bda928f9740299937e95f37d3d0cbe38220a360/CHANGELOG.md)**
+**[Open original source](https://github.com/cakelesscoder/caduceus-ep7/blob/6ca5b4a8ea33475082374ccedc86dfb7e334f06e/CHANGELOG.md)**
 
-**Kind:** github file. **Locator:** CHANGELOG.md, entries v0.36.1, v0.36 and "v0.35 installer fix".
+**Kind:** github file. **Locator:** CHANGELOG.md, entries v0.37, v0.36.1, v0.36 and v0.35 installer fix.
 
-**Revision / release:** `1bda928f9740299937e95f37d3d0cbe38220a360`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `6ca5b4a8ea33475082374ccedc86dfb7e334f06e`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Attributed summary of the maintainer's release notes.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/ep7.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/ep7.yaml) · Substantively reviewed: 2026-12-13.

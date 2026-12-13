@@ -2,16 +2,16 @@
 
 # Caduceus OM-5 roadmap
 
-Implemented, planned, deferred and open work for the OM-5 Mark II and original OM-5, with the v0.2.0 priorities, the owner's 2026-11-28 choice of OM-3 Caduceus parity as the next step, and a bird-detection AF feasibility note.
+The one roadmap from 2026-12-06 (owner): Caduceus Studio on OMKit, full screen from SCP → Picture Mode, as OMKit modules with Caduceus's patch queue. Work rows labelled host, emu, static or camera; owner camera results and restarts, the R4 design rounds, a boot-priority plan, and Live GND and subject detection as later items.
 
-**[Open original source](https://github.com/xulfr/caduceus-om5/blob/a4a59df2f49527a26f7d901c80fede4b5e162fca/ROADMAP.md)**
+**[Open original source](https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/ROADMAP.md)**
 
-**Kind:** github file. **Locator:** ROADMAP.md: first priority and second stage.
+**Kind:** github file. **Locator:** ROADMAP.md: Where it stands; Stabilise; Studio's design.
 
-**Revision / release:** `a4a59df2f49527a26f7d901c80fede4b5e162fca`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `c3b741522e78fdd0c3ab3821f033c5873dc71668`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Attributed summary; statuses are the owner's own.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-13.

@@ -19,7 +19,7 @@ The original Caduceus: HSLFX colour editing and 29 film looks for the PEN E-P7.
 
 </div>
 
-**Type:** mod · **Camera details:** [PEN E-P7](#for-ep7), [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.36.1](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.36.1), 29 Nov 2026 · **Maintained by** [cakelesscoder](https://github.com/cakelesscoder)
+**Type:** mod · **Camera details:** [PEN E-P7](#for-ep7), [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.37](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37), 11 Dec 2026 · **Maintained by** [cakelesscoder](https://github.com/cakelesscoder)
 { .facts }
 
 ## Cameras
@@ -33,7 +33,7 @@ The original Caduceus: HSLFX colour editing and 29 film looks for the PEN E-P7.
 **For this camera:** 19 features, including On-camera look editor (HSLFX), 29 film simulations and Colour mix and base curve.
 { .card-for }
 
-**Get it:** [v0.36.1](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.36.1), 29 Nov 2026. See the release notes for this model.
+**Get it:** [v0.37](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37), 11 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/ep7.md) · [Test results](../research/ep7.md#evidence)
@@ -317,6 +317,23 @@ Make, preview and share looks in your browser, and export them for the camera or
 
 <div class="release-item" markdown="1">
 
+**[Caduceus v0.37 (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37)** · 11 Dec 2026
+{ .release-head }
+
+- A settings update almost all by piratenpanda (PRs #75 to #83): AE and Focus bracketing in P/A/S/M, Spot Metering at the AF target, EV Step and ISO Step, the full Peaking page, Lens Info Settings for manual lenses and Focus Ring direction.
+- High Res Shot (80 MP RAW) and ND2/ND4/ND8 averaged into one 20 MP RAW, experimental and RAW only, from a new EP7MOD/HIGHRES.BIN.
+- The notes say the update was camera-tested on an E-P7.
+- Re-released on 2026-12-12 so that Focus BKT moves the focus with Olympus lenses too (#84); the firmware screen still reads 0.37, so builds made before that date should be rebuilt and flashed again.
+
+PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.37)
+
+Beta. Known issue #66: in XPan (65:24) or 21:9, moving the Profile lever from COLOR or MONO back to the centre can freeze the camera (battery pull needed); switch to 4:3 first. High Res needs a tripod and merged files do not show in camera playback. The author warns that flashing can brick the camera; never flash an E-P7 build on another body.
+{ .release-warning }
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **[Caduceus v0.36.1 (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.36.1)** · 29 Nov 2026
 { .release-head }
 
@@ -528,11 +545,11 @@ Beta. The author warns that flashing modified firmware can crash or brick the ca
 
 ## Related work
 
-[Caduceus for E-M10 Mark IV](caduceus-em10-iv.md), [Caduceus for OM-3](caduceus-om3.md), [Olympus firmware research](oly-fw-analysis.md). These links do not assign ownership or imply identical implementations.
+[Caduceus for E-M10 Mark IV](caduceus-em10-iv.md), [Caduceus for OM-3](caduceus-om3.md), [Olympus firmware research](oly-fw-analysis.md), [firmware-ep7 (phocean)](phocean-ep7.md). These links do not assign ownership or imply identical implementations.
 
 ## Research notes
 
-The latest release is v0.36.1 beta (2026-11-29) for E-P7 firmware 1.1. The changelog reports a known XPan freeze in v0.36 and later, and v0.36 reverses the direction of hand-set Hue values. The v0.35 notes said that release was tested on an E-P7; the v0.36.1 notes report emulator checks, not a camera test. E-M10 IV is a research target seeking physical testing, not a released port.
+The latest release is v0.37 beta (2026-12-11, re-released 2026-12-12) for E-P7 firmware 1.1, a settings update mostly by piratenpanda with bracketing, High Res Shot and ND, spot metering at the AF target and manual-lens settings; its notes say it was camera-tested on an E-P7, with High Res and ND experimental. The changelog still lists the XPan freeze (#66) from v0.36, and v0.36 reversed the direction of hand-set Hue values. E-M10 IV is a research target here; hessius's separate port is released.
 
 - [E-M10 IV target needs physical-camera evidence](https://github.com/cakelesscoder/caduceus-ep7/issues/21) — needs evidence; owner: not assigned here.
 
@@ -545,4 +562,4 @@ The latest release is v0.36.1 beta (2026-11-29) for E-P7 firmware 1.1. The chang
 - [Caduceus v0.35 (beta)](../sources/ep7.v035.md)
 - [Caduceus E-P7 changelog at v0.36.1](../sources/ep7.changelog.md)
 
-[Canonical record](../../records/projects/caduceus-ep7.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/projects/caduceus-ep7.yaml) · Substantively reviewed: 2026-12-13.

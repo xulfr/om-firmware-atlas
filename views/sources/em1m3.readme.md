@@ -2,16 +2,16 @@
 
 # E-M1 III repository status note
 
-The README of 2026-12-04 lists the latest release's features, including zero saturation at −2, and work in progress. It no longer has the notice of 2026-11-30 to 2026-12-01 that the author would rather not continue and would work on it only sporadically.
+The README of 2026-12-11 opens with a notice that the author is done working on the project until the PEN firmware is released, then will port its new features to the E-M1 Mark III. It lists 1.32 as the latest version and its mods, and work in progress: an HSL editor port, a Red Night Mode, and per-profile shadow, midtone and highlight settings that work in an emulator but do not boot on the camera.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f/README.md)**
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/fdcc088a0fdc87b0cded9e8eb8cc75011b1d12c8/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
+**Revision / release:** `fdcc088a0fdc87b0cded9e8eb8cc75011b1d12c8`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and summarised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-13.

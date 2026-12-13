@@ -2,16 +2,16 @@
 
 # Caduceus for E-M10 Mark IV hardware test log
 
-Phase 4 camera steps 1 to 6 with package hashes, the v0.1.0 release gates, and the 31-look, combined-build and base-curve follow-ups.
+Phase 4 camera log: steps 1 to 6 and the v0.1.0 gates, then the user-reported camera passes for v0.2.0, the v0.3.0 split tone, section gate and Glow builds, and the v0.4.0 smoke test, with the Color Creator crash evidence.
 
-**[Open original source](https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/port/docs/test_logs/phase4_hardware.md)**
+**[Open original source](https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/port/docs/test_logs/phase4_hardware.md)**
 
 **Kind:** github file. **Locator:** port/docs/test_logs/phase4_hardware.md.
 
-**Revision / release:** `1c93da53ba44b391168d9a6b3f6b0b29ea76ba96`. **Retrieved:** 2026-12-06. **Last source check:** 2026-12-06.
+**Revision / release:** `f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Substantively reviewed: 2026-12-13.
