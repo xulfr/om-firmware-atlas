@@ -114,6 +114,11 @@ Availability · published release
 partial report · release label only
 { .observation-meta }
 
+**Contradicting observation · Camera test · reported failure** · [Mark II v0.2.0-alpha1: owner withdraws the overall report](../evidence/om5-ii-v020-alpha1-withdrawn.md)
+
+partial report · release label only
+{ .observation-meta }
+
 Claim · [Mark II v0.2.0-alpha1 overall report](../capabilities/om5-ii-v020-alpha1-overall.md)
 
 Project and build · [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5-ii) / v0.2.0-alpha1
@@ -125,6 +130,11 @@ Availability · published release
 <div class="evidence-entry" markdown="1">
 
 **Camera test · reported working** · [Mark II v0.2.0-alpha1: overall owner report](../evidence/om5-ii-v020-alpha1-owner.md)
+
+partial report · release label only
+{ .observation-meta }
+
+**Contradicting observation · Camera test · reported failure** · [Mark II v0.2.0-alpha1: owner withdraws the overall report](../evidence/om5-ii-v020-alpha1-withdrawn.md)
 
 partial report · release label only
 { .observation-meta }

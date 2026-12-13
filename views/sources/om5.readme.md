@@ -2,13 +2,13 @@
 
 # Caduceus OM-5 overview
 
-Separate model status, features and project lineage; names v0.2.0-alpha1 (20 November 2026) the current experimental build, with its new controls and the on-card SHA-256 to check before flashing. From 2026-12-07 the README no longer quotes the owner's camera result; the release notes still do.
+Model status, features and project lineage. Since 2026-12-13 the OM-5 Mark II row calls v0.2.0-alpha1 partly broken, with the early report that it worked withdrawn; the README still names it the current experimental build.
 
-**[Open original source](https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/README.md)**
+**[Open original source](https://github.com/xulfr/caduceus-om5/blob/39d1c6fc17b34b350ff7a09599a99dfb95efe5e6/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `c3b741522e78fdd0c3ab3821f033c5873dc71668`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `39d1c6fc17b34b350ff7a09599a99dfb95efe5e6`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

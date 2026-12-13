@@ -2,19 +2,23 @@
 
 # Mark II v0.2.0-alpha1 overall report
 
-The release note records an overall positive owner report.
+The release is known to be partly broken; an early positive owner report was withdrawn.
 
 **Camera:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md) · **Project:** [Caduceus for OM-5](../projects/caduceus-om5.md)
 
 **Firmware:** [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md) · **Mod build:** v0.2.0-alpha1
 
-The release note records an overall positive owner report.
+The owner reports v0.2.0-alpha1 as partly broken (2026-12-13), withdrawing an overall positive report of 20 November.
 
 **Availability:** published release. **Implementation basis:** reported.
 
 ## Supporting observations
 
 - [Mark II v0.2.0-alpha1: overall owner report](../evidence/om5-ii-v020-alpha1-owner.md) — physical camera; reported pass; partial report; release label only.
+
+## Contradicting observations
+
+[Mark II v0.2.0-alpha1: owner withdraws the overall report](../evidence/om5-ii-v020-alpha1-withdrawn.md).
 
 ## Limits
 
@@ -25,4 +29,4 @@ The release note records an overall positive owner report.
 
 - [Mark II v0.2.0-alpha1 release notes](../sources/om5.v020-alpha1.md)
 
-[Canonical record](../../records/capabilities/om5-ii/om5-ii-v020-alpha1-overall.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/capabilities/om5-ii/om5-ii-v020-alpha1-overall.yaml) · Substantively reviewed: 2026-12-13.

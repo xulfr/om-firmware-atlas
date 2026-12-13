@@ -67,7 +67,7 @@ Caduceus for OM-5 brings back the three Color Profile and three Monochrome Profi
 
 Looks are made in a browser LookLab and copied to the card as one file. In Picture Mode the trash button steps through them, and the chosen look is then kept in the camera. Each Color Profile gets hue, saturation and lightness for 12 colours, a tone curve with Black and White, split toning (a Shadow, Midtone and Highlight Tint) and its own white balance. Live ND32 and ND64 join the camera's Live ND settings.
 
-This is the most experimental project here. v0.2.0-alpha1 runs on the owner's camera, with an overall owner report that leaves out start counts and the on-card checksum. Five earlier builds failed on that camera and were restored, and a v0.2.0 development package boot-looped intermittently before the release. There is no working version for the original OM-5. Read the project's safety page before anything else.
+This is the most experimental project here. v0.2.0-alpha1 is known to be partly broken; the owner withdrew an early report that it worked on the camera. Five earlier builds failed on that camera and were restored, and a v0.2.0 development package boot-looped intermittently before the release. There is no working version for the original OM-5. Read the project's safety page before anything else.
 
 ### What it's working towards
 
@@ -161,7 +161,7 @@ Two stronger Live ND settings after ND16.
 **Black and White tone controls** <span class="pill pill-alpha">Alpha</span>
 { .feature-head #feature-black-and-white-tone-controls }
 
-Per-profile Black and White (−7..+7) on the tone-curve page of Color Profiles 1–3; INFO steps Hi/Sh, Black/White and Mid. Live view updates without a half-press. Covered by the overall owner report.
+Per-profile Black and White (−7..+7) on the tone-curve page of Color Profiles 1–3; INFO steps Hi/Sh, Black/White and Mid. Live view updates without a half-press. Covered only by the withdrawn overall owner report; the release is partly broken.
 
 [OM-5 Mark II](../cameras/om5-ii.md) · since v0.2.0-alpha1 · [Evidence](../capabilities/om5-ii-v020-alpha1-tone.md)
 { .card-meta }
@@ -173,7 +173,7 @@ Per-profile Black and White (−7..+7) on the tone-curve page of Color Profiles 
 **Split toning on the colour wheel** <span class="pill pill-alpha">Alpha</span>
 { .feature-head #feature-split-toning-on-the-colour-wheel }
 
-Shadow, Midtone and Highlight Tint for Color Profiles 1–3, each one of 12 colours; INFO switches the wheel between HSL and Tint. Covered by the overall owner report.
+Shadow, Midtone and Highlight Tint for Color Profiles 1–3, each one of 12 colours; INFO switches the wheel between HSL and Tint. Covered only by the withdrawn overall owner report; the release is partly broken.
 
 [OM-5 Mark II](../cameras/om5-ii.md) · since v0.2.0-alpha1 · [Evidence](../capabilities/om5-ii-v020-alpha1-tone.md)
 { .card-meta }
@@ -218,11 +218,10 @@ The hue page of the colour editor. *Caduceus for OM-5 website.*
 
 - Black and White points, split-tone controls and live-view updates without a half-press.
 - Picture Mode stays open 30 seconds; startup guard on the gamma hook after an intermittent boot loop on a development build.
-- The owner reports that the candidate works perfectly; start counts and the on-card checksum were not reported.
 
 OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-5+%C2%B7+v0.2.0-alpha1)
 
-For E148 firmware 1.1. Verify the file on the card against the checksum in the release notes.
+Known to be partly broken (owner, 2026-12-13); the early report that it worked was withdrawn and what fails is not yet written up. For E148 firmware 1.1. Verify the file on the card against the checksum in the release notes.
 { .release-warning }
 
 </div>
@@ -255,7 +254,7 @@ Experimental. The installer keeps its experimental-build acknowledgement; instal
 
 ## Research notes
 
-The v0.2.0-alpha1 release notes keep the owner's 20 November report that it works; the README stopped quoting that result on 2026-12-07. v0.3.0-dev9 to dev11 boot and work on the owner's camera (2026-12-02); dev12 to dev14 are not camera-tested, and the card-only loader (v0.4.0-dev3) is frozen with its fix checked only in the emulator. Since 2026-12-06 the one roadmap is Caduceus Studio on OMKit, unreleased. The owner has camera-tested parts of it and found restarts, some fixed on the host. At 2026-12-07 nothing after round 9 was camera-confirmed, and on 2026-12-08 the owner paused camera testing until the roadmap work is done.
+v0.2.0-alpha1 is known to be partly broken: on 2026-12-13 the owner withdrew the 20 November report that it worked, and what fails is not yet written up. v0.3.0-dev9 to dev11 boot and work on the owner's camera (2026-12-02); dev12 to dev14 are not camera-tested, and the card-only loader (v0.4.0-dev3) is frozen with its fix checked only in the emulator. Since 2026-12-06 the one roadmap is Caduceus Studio on OMKit, unreleased. The owner has camera-tested parts of it and found restarts, some fixed on the host. At 2026-12-07 nothing after round 9 was camera-confirmed, and on 2026-12-08 the owner paused camera testing until the roadmap work is done.
 
 - [OM-5 Mark II flash space near capacity (#other-firmware 20 Nov, Xulfer): [observed] stock firmware space reported almost completely full, motivating SD-card payload loading.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — open; owner: xulfr.
 - [Unverified cross-body OM-5 Mark II firmware report (#other-firmware 20 Nov, Xulfer): [unverified lead] second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — needs evidence; owner: not assigned here.

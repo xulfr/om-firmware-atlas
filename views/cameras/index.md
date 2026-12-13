@@ -101,7 +101,7 @@ Original E144: several projects have distinct experiments. Mark II results do no
 E148
 { .model-code }
 
-E148: v0.2.0-alpha1 has an overall positive owner report; original OM-5 work is separate.
+E148: v0.2.0-alpha1 is known to be partly broken (owner, 2026-12-13); original OM-5 work is separate.
 
 3 mods or ports, 3 with a release
 { .card-meta }

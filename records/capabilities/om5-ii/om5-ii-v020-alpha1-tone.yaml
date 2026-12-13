@@ -9,7 +9,7 @@ records:
   - source.om5.v020-alpha1
   topics:
   - colour
-  last_reviewed: '2026-11-20'
+  last_reviewed: '2026-12-13'
   camera_id: camera.om5-ii
   firmware_id: firmware.om5-ii-1100
   project_id: project.caduceus-om5
@@ -21,7 +21,8 @@ records:
   implementation: reported
   evidence_refs:
   - evidence.om5-ii-v020-alpha1-owner
-  contradicting_refs: []
+  contradicting_refs:
+  - evidence.om5-ii-v020-alpha1-withdrawn
   limitations:
-  - Covered only by the overall owner report for this release. Earlier development packages showed Highlight Tint
+  - Covered only by the overall owner report for this release, which the owner withdrew on 2026-12-13 (the release is partly broken; what fails is not written up). Earlier development packages showed Highlight Tint
     with no visible effect; the release changed the zone placement and has no separate per-tint camera report.

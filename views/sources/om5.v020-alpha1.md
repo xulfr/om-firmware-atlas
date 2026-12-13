@@ -2,16 +2,16 @@
 
 # Mark II v0.2.0-alpha1 release notes
 
-Owner's overall result, new tone and tint controls, and the expected on-card checksum.
+Release notes: new tone and tint controls and the expected on-card checksum. Since 2026-12-13 they say the release is known to be partly broken; the owner withdrew the early 20 November report that it worked on the camera.
 
-**[Open original source](https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/releases/v0.2.0-alpha1/README.md)**
+**[Open original source](https://github.com/xulfr/caduceus-om5/blob/39d1c6fc17b34b350ff7a09599a99dfb95efe5e6/releases/v0.2.0-alpha1/README.md)**
 
 **Kind:** github file. **Locator:** releases/v0.2.0-alpha1/README.md.
 
-**Revision / release:** `1357ef68b73df6c3636795f5a21d353fb8774110`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-21.
+**Revision / release:** `39d1c6fc17b34b350ff7a09599a99dfb95efe5e6`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Attributed synthesis of upstream documentation.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-13.
