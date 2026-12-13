@@ -6,14 +6,14 @@ records:
   summary: 'Features, supported cameras, stock file check, flashing the loader from the card on the E-PL3, installing the main plugin, moving from fenykl and going back to stock.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-06'
-  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/README.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/leanderkuehnel0/fovea/blob/2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba/README.md
   source_kind: github-file
   upstream_repo: leanderkuehnel0/fovea
-  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  revision: 2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba
   locator: README.md
-  retrieved_on: '2026-12-06'
-  last_checked: '2026-12-06'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -38,14 +38,14 @@ records:
   summary: 'Status table with camera results, USB boots and the card gate, payload rules, the FOVEA.BIN header and per-camera scope.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-06'
-  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/README.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/leanderkuehnel0/fovea/blob/2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba/sdk/README.md
   source_kind: github-file
   upstream_repo: leanderkuehnel0/fovea
-  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  revision: 2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba
   locator: sdk/README.md
-  retrieved_on: '2026-12-06'
-  last_checked: '2026-12-06'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -55,13 +55,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-12-06'
-  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/arch/epl3/target.toml
+  url: https://github.com/leanderkuehnel0/fovea/blob/2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba/sdk/arch/epl3/target.toml
   source_kind: github-file
   upstream_repo: leanderkuehnel0/fovea
-  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  revision: 2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba
   locator: sdk/arch/epl3/target.toml
   retrieved_on: '2026-12-06'
-  last_checked: '2026-12-06'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -87,13 +87,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-12-06'
-  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/arch/epl3/firmware.toml
+  url: https://github.com/leanderkuehnel0/fovea/blob/2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba/sdk/arch/epl3/firmware.toml
   source_kind: github-file
   upstream_repo: leanderkuehnel0/fovea
-  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  revision: 2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba
   locator: sdk/arch/epl3/firmware.toml
   retrieved_on: '2026-12-06'
-  last_checked: '2026-12-06'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -135,13 +135,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-12-06'
-  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/projects/main/main_film_looks.h
+  url: https://github.com/leanderkuehnel0/fovea/blob/2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba/sdk/projects/main/main_film_looks.h
   source_kind: github-file
   upstream_repo: leanderkuehnel0/fovea
-  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  revision: 2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba
   locator: sdk/projects/main/main_film_looks.h
   retrieved_on: '2026-12-06'
-  last_checked: '2026-12-06'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -150,14 +150,14 @@ records:
   summary: 'The image parameters, tone and RGB curves and fitted looks, marking what was measured on the camera and what was built but not yet run there.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-06'
-  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/docs/imgparam.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/leanderkuehnel0/fovea/blob/2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba/sdk/docs/imgparam.md
   source_kind: github-file
   upstream_repo: leanderkuehnel0/fovea
-  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  revision: 2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba
   locator: sdk/docs/imgparam.md
-  retrieved_on: '2026-12-06'
-  last_checked: '2026-12-06'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source

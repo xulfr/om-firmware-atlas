@@ -4,14 +4,14 @@
 
 The image parameters, tone and RGB curves and fitted looks, marking what was measured on the camera and what was built but not yet run there.
 
-**[Open original source](https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/docs/imgparam.md)**
+**[Open original source](https://github.com/leanderkuehnel0/fovea/blob/2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba/sdk/docs/imgparam.md)**
 
 **Kind:** github file. **Locator:** sdk/docs/imgparam.md.
 
-**Revision / release:** `8f11813a61e679b49e33e7a2e58d5a7d983d0d7d`. **Retrieved:** 2026-12-06. **Last source check:** 2026-12-06.
+**Revision / release:** `2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fovea.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/fovea.yaml) · Substantively reviewed: 2026-12-13.

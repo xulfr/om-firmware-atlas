@@ -3,33 +3,33 @@ records:
 - type: source
   id: source.om5.readme
   title: Caduceus OM-5 overview
-  summary: Separate model status, features and project lineage; names v0.2.0-alpha1 (20 November 2026) the current experimental build, with its new controls and the on-card SHA-256 to check before flashing.
+  summary: "Separate model status, features and project lineage; names v0.2.0-alpha1 (20 November 2026) the current experimental build, with its new controls and the on-card SHA-256 to check before flashing. From 2026-12-07 the README no longer quotes the owner's camera result; the release notes still do."
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-05'
-  url: https://github.com/xulfr/caduceus-om5/blob/447ae5450dc15fa9311cee5a1742b8aae083290b/README.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/README.md
   source_kind: github-file
   upstream_repo: xulfr/caduceus-om5
-  revision: 447ae5450dc15fa9311cee5a1742b8aae083290b
+  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
   locator: README.md
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
   id: source.om5.formats
   title: OM-5 Mark II card format
-  summary: OM5F wrapper, names and supported record fields.
+  summary: OM5F wrapper, names and supported record fields; the same LOOKS.BIN goes in OMKIT\CADCOLOR on the unreleased OMKit line.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-17'
-  url: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/docs/FORMATS.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/docs/FORMATS.md
   source_kind: github-file
   upstream_repo: xulfr/caduceus-om5
-  revision: 1357ef68b73df6c3636795f5a21d353fb8774110
+  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
   locator: docs/FORMATS.md
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -100,17 +100,17 @@ records:
 - type: source
   id: source.om5.roadmap
   title: Caduceus OM-5 roadmap
-  summary: Implemented, planned, deferred and open work for the OM-5 Mark II and original OM-5, with the v0.2.0 priorities, the owner's 2026-11-28 choice of OM-3 Caduceus parity as the next step, and a bird-detection AF feasibility note.
+  summary: "The one roadmap from 2026-12-06 (owner): Caduceus Studio on OMKit, full screen from SCP → Picture Mode, as OMKit modules with Caduceus's patch queue. Work rows labelled host, emu, static or camera; owner camera results and restarts, the R4 design rounds, a boot-priority plan, and Live GND and subject detection as later items."
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/xulfr/caduceus-om5/blob/a4a59df2f49527a26f7d901c80fede4b5e162fca/ROADMAP.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/ROADMAP.md
   source_kind: github-file
   upstream_repo: xulfr/caduceus-om5
-  revision: a4a59df2f49527a26f7d901c80fede4b5e162fca
-  locator: 'ROADMAP.md: first priority and second stage'
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
+  locator: "ROADMAP.md: Where it stands; Stabilise; Studio's design"
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   published_on: null
   publication: public
   reuse_note: Attributed summary; statuses are the owner's own.
@@ -169,13 +169,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-12-05'
-  url: https://github.com/xulfr/caduceus-om5/blob/447ae5450dc15fa9311cee5a1742b8aae083290b/docs/archive/HANDOVER-2026-12-03.md
+  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/docs/archive/HANDOVER-2026-12-03.md
   source_kind: github-file
   upstream_repo: xulfr/caduceus-om5
-  revision: 447ae5450dc15fa9311cee5a1742b8aae083290b
+  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
   locator: docs/archive/HANDOVER-2026-12-03.md (HANDOVER.md until 2026-12-03)
   retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
+  last_checked: '2026-12-13'
   published_on: null
   publication: public
   reuse_note: Attributed synthesis of upstream documentation.
@@ -233,21 +233,18 @@ records:
   reuse_note: Attributed synthesis of upstream documentation.
 - type: source
   id: source.om5.v040-dev
-  title: OM-5 Mark II development handover from 2026-12-03
-  summary: 'Camera baseline (v0.2.0-alpha1; v0.3.0-dev9 to dev11 boot and work on the owner''s camera on 2026-12-02;
-    dev12 to dev14 not camera-tested) and the card-only loader: the owner''s design decisions of 2026-12-03, the
-    v0.4.0-dev1 camera diagnosis (restarts, loops or freezes with a non-empty card table, traced to a 14 ms lock), and
-    the emulator-only v0.4.0-dev3 fix awaiting a camera test.'
+  title: OM-5 Mark II development handover (Caduceus Studio on OMKit)
+  summary: "State at 2026-12-07 and 2026-12-08: round 11 (b50) on the owner's camera, nothing since round 9 camera-confirmed; open restarts (R4-12), the boot-priority plan (R4-13) and a host-only graduated ND (L-1); the owner pausing camera tests until the roadmap is done; the card-only v0.4.0 loader frozen. The camera baseline is unchanged: v0.2.0-alpha1, and v0.3.0-dev9 to dev11 on 2026-12-02."
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-05'
-  url: https://github.com/xulfr/caduceus-om5/blob/447ae5450dc15fa9311cee5a1742b8aae083290b/HANDOVER.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/HANDOVER.md
   source_kind: github-file
   upstream_repo: xulfr/caduceus-om5
-  revision: 447ae5450dc15fa9311cee5a1742b8aae083290b
-  locator: 'HANDOVER.md: Camera baseline; Current work: the card-only loader''s lock fix'
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
+  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
+  locator: "HANDOVER.md: current task; 2026-12-08 and 2026-12-07 notes; Camera baseline; Frozen card-only loader work"
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   published_on: null
   publication: public
   reuse_note: Attributed synthesis of upstream documentation.
@@ -259,14 +256,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-12-05'
-  url: https://github.com/xulfr/caduceus-om5/blob/5673a38dfb424664acacd0d3f7b2616ae57485c2/research/OM5II-OMKIT-SPIKE-2026-12-05.md
+  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/research/OM5II-OMKIT-SPIKE-2026-12-05.md
   source_kind: github-file
   upstream_repo: xulfr/caduceus-om5
-  revision: 5673a38dfb424664acacd0d3f7b2616ae57485c2
-  tracked_ref: ccr-d6bfafc5-ozb9od
+  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
   locator: research/OM5II-OMKIT-SPIKE-2026-12-05.md
   retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
+  last_checked: '2026-12-13'
   published_on: null
   publication: public
   reuse_note: Attributed synthesis of upstream documentation.
@@ -306,3 +302,35 @@ records:
   published_on: null
   publication: public
   reuse_note: Attributed synthesis of upstream documentation.
+- type: source
+  id: source.om5.install-omkit
+  title: Install Caduceus on OMKit (OM-5 Mark II)
+  summary: "Experimental, unreleased install guide: OMKit's loader flashed once with OMKit's own tool, then an OMKIT card folder; legacy flashed Caduceus builds must be replaced first."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/docs/INSTALL-OMKIT.md
+  source_kind: github-file
+  upstream_repo: xulfr/caduceus-om5
+  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
+  locator: docs/INSTALL-OMKIT.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.om5.release-notes-draft
+  title: Draft notes for the first OMKit-based alpha (OM-5 Mark II)
+  summary: "Unpublished draft: what the OMKit line is, its features with host, emu, static or camera labels, and the conditions for a release (owner approval, a camera report for the exact package, open stability items closed)."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/docs/RELEASE-NOTES-DRAFT.md
+  source_kind: github-file
+  upstream_repo: xulfr/caduceus-om5
+  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
+  locator: docs/RELEASE-NOTES-DRAFT.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.

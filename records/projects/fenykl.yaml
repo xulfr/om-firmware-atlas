@@ -61,6 +61,15 @@ records:
   - label: E-M10 II DSP core explainer
     url: https://m.atx.name/dsp.html
   features:
+  - name: Custom looks
+    summary: Up to ten extra Picture Modes from a FENYKL.LKS file in the card root, made in the project's looks web
+      editor (tone curve, colour, six-axis hue and saturation, sharpness and white-balance shift; .cube, .xmp and
+      .costyle imports fitted to the look). Read only at power-on. Added on 2026-12-10; the README states no camera
+      test.
+    camera_ids:
+    - camera.em10-ii
+    status: testing
+    source_ref: source.fenykl.readme
   - name: Card-loaded plugins
     summary: A one-time loader patch runs FENYKL.BIN from the card on power-switch and battery-connect boots. Without a
       valid file the camera runs as stock; OK held at power-on runs no payload.

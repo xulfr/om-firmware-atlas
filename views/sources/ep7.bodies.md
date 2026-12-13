@@ -4,11 +4,11 @@
 
 Related projects and method-specific signature comparisons.
 
-**[Open original source](https://github.com/cakelesscoder/caduceus-ep7/blob/1bda928f9740299937e95f37d3d0cbe38220a360/docs/BODIES.md)**
+**[Open original source](https://github.com/cakelesscoder/caduceus-ep7/blob/6ca5b4a8ea33475082374ccedc86dfb7e334f06e/docs/BODIES.md)**
 
 **Kind:** github file. **Locator:** docs/BODIES.md.
 
-**Revision / release:** `1bda928f9740299937e95f37d3d0cbe38220a360`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `6ca5b4a8ea33475082374ccedc86dfb7e334f06e`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

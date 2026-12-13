@@ -3,33 +3,33 @@ records:
 - type: source
   id: source.cem10iv.readme
   title: 'Caduceus for E-M10 Mark IV overview'
-  summary: 'Release status, what the port does, supported body and firmware, build, flash and restore steps, the verification table and the roadmap.'
+  summary: Release status through v0.4.0, what ships, camera-tested and emulator-only labels per feature, build, flash and restore steps, known issues and the roadmap.
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-06'
-  url: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/README.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/README.md
   source_kind: github-file
   upstream_repo: hessius/Caduceus-EM10IV
-  revision: 1c93da53ba44b391168d9a6b3f6b0b29ea76ba96
+  revision: f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8
   locator: README.md
-  retrieved_on: '2026-12-06'
-  last_checked: '2026-12-06'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
   id: source.cem10iv.install
   title: 'Caduceus for E-M10 Mark IV install guide'
-  summary: 'Checks, stock file identity, the turnkey installer and CLI builds, flashing, restore and default features of current builds.'
+  summary: Checks, stock file identity, the turnkey installer and CLI builds, flashing, restore and default features; from v0.4.0 the --gate-b flag is accepted and ignored.
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-06'
-  url: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/docs/INSTALL.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/docs/INSTALL.md
   source_kind: github-file
   upstream_repo: hessius/Caduceus-EM10IV
-  revision: 1c93da53ba44b391168d9a6b3f6b0b29ea76ba96
+  revision: f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8
   locator: docs/INSTALL.md
-  retrieved_on: '2026-12-06'
-  last_checked: '2026-12-06'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -52,17 +52,17 @@ records:
 - type: source
   id: source.cem10iv.hardware
   title: 'Caduceus for E-M10 Mark IV hardware test log'
-  summary: 'Phase 4 camera steps 1 to 6 with package hashes, the v0.1.0 release gates, and the 31-look, combined-build and base-curve follow-ups.'
+  summary: "Phase 4 camera log: steps 1 to 6 and the v0.1.0 gates, then the user-reported camera passes for v0.2.0, the v0.3.0 split tone, section gate and Glow builds, and the v0.4.0 smoke test, with the Color Creator crash evidence."
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-06'
-  url: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/port/docs/test_logs/phase4_hardware.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/port/docs/test_logs/phase4_hardware.md
   source_kind: github-file
   upstream_repo: hessius/Caduceus-EM10IV
-  revision: 1c93da53ba44b391168d9a6b3f6b0b29ea76ba96
+  revision: f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8
   locator: port/docs/test_logs/phase4_hardware.md
-  retrieved_on: '2026-12-06'
-  last_checked: '2026-12-06'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -71,13 +71,64 @@ records:
   summary: 'Addresses located for E140 1.1 with match method and a status of camera-tested, emulator-only or analysis.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-06'
-  url: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/port/docs/address_map.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/port/docs/address_map.md
   source_kind: github-file
   upstream_repo: hessius/Caduceus-EM10IV
-  revision: 1c93da53ba44b391168d9a6b3f6b0b29ea76ba96
+  revision: f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8
   locator: port/docs/address_map.md
-  retrieved_on: '2026-12-06'
-  last_checked: '2026-12-06'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.cem10iv.v020
+  title: Caduceus for E-M10 Mark IV v0.2.0 release notes
+  summary: Full ART-mode UX for film looks with grain, halation and halo-colour sliders, Color Creator looks, and a user-reported camera pass on 2026-12-08.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.2.0
+  source_kind: github-release
+  upstream_repo: hessius/Caduceus-EM10IV
+  revision: v0.2.0
+  locator: release notes
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  published_on: '2026-12-08'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.cem10iv.v030
+  title: Caduceus for E-M10 Mark IV v0.3.0 release notes
+  summary: "Split toning with four on-camera sliders, a Glow row with live-view Bloom, the Control Panel tile, the boot-loop fix (#114) and a 32-look starter pack; Color Creator film sims disabled (#115)."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.3.0
+  source_kind: github-release
+  upstream_repo: hessius/Caduceus-EM10IV
+  revision: v0.3.0
+  locator: release notes
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  published_on: '2026-12-13'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.cem10iv.v040
+  title: Caduceus for E-M10 Mark IV v0.4.0 release notes
+  summary: Lowest S/S, Sharpness Off and an ART Sharpness row, six starter looks; camera passes on 2026-12-13; Color Creator still disabled; IR swap, 4K 150 Mbit/s and vertical-video rotation as build options for v0.4.1.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.4.0
+  source_kind: github-release
+  upstream_repo: hessius/Caduceus-EM10IV
+  revision: v0.4.0
+  locator: release notes
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  published_on: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.

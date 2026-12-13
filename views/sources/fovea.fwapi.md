@@ -4,11 +4,11 @@
 
 Firmware functions and data a plugin may use, with call frames, core scope and the evidence for each.
 
-**[Open original source](https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/arch/epl3/firmware.toml)**
+**[Open original source](https://github.com/leanderkuehnel0/fovea/blob/2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba/sdk/arch/epl3/firmware.toml)**
 
 **Kind:** github file. **Locator:** sdk/arch/epl3/firmware.toml.
 
-**Revision / release:** `8f11813a61e679b49e33e7a2e58d5a7d983d0d7d`. **Retrieved:** 2026-12-06. **Last source check:** 2026-12-06.
+**Revision / release:** `2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba`. **Retrieved:** 2026-12-06. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

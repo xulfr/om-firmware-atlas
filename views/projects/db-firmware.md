@@ -16,7 +16,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [dbv0.4.7](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7), 28 Nov 2026 · **Maintained by** [azqeurio](https://github.com/azqeurio)
+**Type:** mod · **Camera details:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026 · **Maintained by** [azqeurio](https://github.com/azqeurio)
 { .facts }
 
 ## Cameras
@@ -30,7 +30,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** Beta patches include Panasonic aperture rings, Korean menus and Hybrid Shutter. The Mark II-based port’s boot fix has only simulator and emulator results in the release notes.
 { .card-for }
 
-**Get it:** [dbv0.4.7](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7), 28 Nov 2026. See the release notes for this model.
+**Get it:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/om5.md) · [Test results](../research/om5.md#evidence)
@@ -46,7 +46,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** Korean menus, Hybrid Shutter and, since v0.4.6, Quasi LUT looks converted from .cube, .xmp or Lightroom files on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and AF/metering buttons. All beta; the 0.4.7 changes are emulator-tested only.
 { .card-for }
 
-**Get it:** [dbv0.4.7](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7), 28 Nov 2026. See the release notes for this model.
+**Get it:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)
@@ -62,7 +62,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** 4 features, including Korean menus, Quasi-LUT and DBLink and Film grain in Quasi LUT.
 { .card-for }
 
-**Get it:** [dbv0.4.7](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7), 28 Nov 2026. See the release notes for this model.
+**Get it:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/om3.md) · [Test results](../research/om3.md#evidence)
@@ -78,7 +78,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** Listed for this camera: Quasi-LUT and DBLink (beta), Film grain in Quasi LUT (beta), Hybrid Shutter (beta).
 { .card-for }
 
-**Get it:** [dbv0.4.7](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7), 28 Nov 2026. See the release notes for this model.
+**Get it:** [dbv0.4.8](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8), 6 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/ep7.md) · [Test results](../research/ep7.md#evidence)
@@ -108,7 +108,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** v0.4.6 lists Quasi-LUT and most of a new user interface for this body, both beta. The notes give no test result.
 { .card-for }
 
-**Get it:** [dbv0.4.7](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7), 28 Nov 2026. See the release notes for this model.
+**Get it:** [dbv0.4.8](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8), 6 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/em1-iii.md) · [Test results](../research/em1-iii.md#evidence)
@@ -181,7 +181,7 @@ Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LU
 
 Quasi LUT gains film grain (G1 to G3) with a live-view indicator on the OM-3, OM-5 Mark II (and its port to the OM-5), OM-5, E-M1 Mark III, E-M1X and E-P7, in db firmware 0.4.8, which on 2026-12-05 was on the support server but not on the GitHub releases. The notes give no test result for it.
 
-[OM-3](../cameras/om3.md), [OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md), [PEN E-P7](../cameras/ep7.md) · since 0.4.8
+[OM-3](../cameras/om3.md), [OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md), [PEN E-P7](../cameras/ep7.md) · since dbv0.4.8
 { .card-meta }
 
 </div>
@@ -264,6 +264,51 @@ Switches to the electronic shutter on overexposure in P or A mode and, since v0.
 </div>
 
 ## Releases
+
+<div class="release-item" markdown="1">
+
+**[db firmware v0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a)** · 7 Dec 2026
+{ .release-head }
+
+- Korean-only notes. An experimental tracking change for the OM-1 Mark II and its port build, with the author asking for comparisons against stock.
+- A pilot linking Panasonic lens stabilisation on the OM-1, OM-1 Mark II, OM-5, OM-5 Mark II and OM-3 builds; still in development, and the author had no suitable Panasonic lens to test it.
+- A film-camera mode for the OM-5 Mark II and its port, enabled from the wrench menu: ISO, frame count and exposure are set first and the mode lasts until the frames are used up.
+
+OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8a)
+
+OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8a)
+
+OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8a)
+
+Upstream marks these experimental; the notes make no camera-test claim and say the IS pilot may conflict with other features.
+{ .release-warning }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[db firmware v0.4.8 beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8)** · 6 Dec 2026
+{ .release-head }
+
+- A Q-LUT button mode (short press on or off, hold and turn for the list) on the OM-1, OM-1 Mark II, OM-3, OM-5 Mark II and their ports, and on the E-P7, E-M1 III and E-M1X with the new interface; Q-LUT added to the E-M5 III, E-M10 IV, E-M1 II and E-M10 III.
+- Custom white balance down to 1000 to 2500 K, a battery percentage, a button-function unlock for the E-P7 and E-M10 IV, the new interface on the E-M5 III, and an OM-1 Mark II port with 14-bit RAW.
+- Fixes: the E-M10 III and IV Lowest S/S moved to D1 > ISO-Auto Set, the aperture-ring whitelist removed for the E-M10 III and E-M1 II, and the hybrid shutter made exclusive with custom WB.
+- First listed by the support server on 2026-12-04 (source.db.catalog048), with film grain in Quasi LUT.
+
+OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8)
+
+OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8)
+
+OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8)
+
+PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8)
+
+OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8)
+
+Upstream calls this a beta and the English notes make no camera-test claim. The electronic shutter sound is suspended on older bodies and kept only on the OM-1, OM-1 Mark II and OM-3.
+{ .release-warning }
+
+</div>
 
 <div class="release-item" markdown="1">
 
@@ -555,7 +600,7 @@ None catalogued. These links do not assign ownership or imply identical implemen
 
 ## Research notes
 
-The project's support server lists db firmware 0.4.8 (2026-12-04), which adds film grain to Quasi LUT on six bodies including the OM-5 Mark II, OM-3, E-M1 Mark III and E-P7, a tap-to-toggle Quasi LUT button and fixes such as keeping the active Quasi LUT slot after a restart; on 2026-12-05 it was not yet on the GitHub releases. The notes call the new button mode and dial fix emulator-verified and unverified on a camera, and add a boot-loop warning for the E-PL6 build. The latest GitHub release, v0.4.7 beta (2026-11-28), gives Quasi LUT one set of on-screen controls on seven bodies including the OM-5 Mark II, OM-3, E-M1 Mark III and E-P7, and ports the newer user interface to eight bodies; the notes call both emulator-tested and unverified on hardware. Quasi LUT reached the OM-5 Mark II in v0.4.6. The README says the maintainer tests on real OM-1, OM-5 Mark II and E-M10 bodies only; other models are checked in offline simulation.
+The latest GitHub release is v0.4.8a (2026-12-07), with Korean-only notes for an OM-1 Mark II tracking experiment, an untested Panasonic lens IS pilot and a film-camera mode for the OM-5 Mark II. v0.4.8 beta (2026-12-06), first listed by the support server on 2026-12-04, adds a Q-LUT button mode and film grain in Quasi LUT across the newer bodies, Q-LUT on four older ones, an OM-1 Mark II port with 14-bit RAW and the new interface on the E-M5 III; its notes make no camera-test claim. Quasi LUT reached the OM-5 Mark II in v0.4.6. The README says the maintainer tests on real OM-1, OM-5 Mark II and E-M10 bodies only; other models are checked in offline simulation.
 
 ## Sources and record
 
@@ -571,5 +616,7 @@ The project's support server lists db firmware 0.4.8 (2026-12-04), which adds fi
 - [db firmware v0.4.5 beta](../sources/db.release045.md)
 - [db firmware v0.4.6 beta](../sources/db.release046.md)
 - [db firmware README for v0.4.5](../sources/db.readme.md)
+- [db firmware v0.4.8 beta](../sources/db.release048.md)
+- [db firmware v0.4.8a](../sources/db.release048a.md)
 
-[Canonical record](../../records/projects/db-firmware.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/projects/db-firmware.yaml) · Substantively reviewed: 2026-12-13.

@@ -21,15 +21,15 @@ Model E144
 
 Beta patches include Panasonic aperture rings, Korean menus and Hybrid Shutter. The Mark II-based port’s boot fix has only simulator and emulator results in the release notes.
 
-**dbv0.4.7**
+**dbv0.4.8a**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Upstream calls this a beta. The notes mark the new Quasi LUT controls, interface port and AF change as emulator-tested and unverified on hardware.
+Upstream marks these experimental; the notes make no camera-test claim and say the IS pilot may conflict with other features.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7)
+[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

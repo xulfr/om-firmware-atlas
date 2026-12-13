@@ -21,15 +21,15 @@ Model E142
 
 On-camera look editor (HSLFX), 29 film simulations, Colour mix and base curve.
 
-**v0.36.1**
+**v0.37**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Beta. The maintainer's notes report emulator checks for this release, not a camera test. Known issue from v0.36, in XPan (65:24) moving the Profile lever from COLOR or MONO back to the centre can freeze the camera (battery pull needed); switch to 4:3 first. The author warns that flashing modified firmware can crash or brick the camera; never flash an E-P7 build on another body.
+Beta. Known issue #66: in XPan (65:24) or 21:9, moving the Profile lever from COLOR or MONO back to the centre can freeze the camera (battery pull needed); switch to 4:3 first. High Res needs a tripod and merged files do not show in camera playback. The author warns that flashing can brick the camera; never flash an E-P7 build on another body.
 { .release-warning }
 
-[Read release notes](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.36.1)
+[Read release notes](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -55,15 +55,15 @@ Eight Standard 1.2 looks, rendered by the Control Panel's preview. The preview a
 
 Quasi-LUT and DBLink, Film grain in Quasi LUT, Hybrid Shutter.
 
-**dbv0.4.7**
+**dbv0.4.8**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Upstream calls this a beta. The notes mark the new Quasi LUT controls, interface port and AF change as emulator-tested and unverified on hardware.
+Upstream calls this a beta and the English notes make no camera-test claim. The electronic shutter sound is suspended on older bodies and kept only on the OM-1, OM-1 Mark II and OM-3.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7)
+[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

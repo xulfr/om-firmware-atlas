@@ -38,33 +38,33 @@ records:
   - source.caduceus-discord.dev-general
   - source.caduceus-discord.om3-help
   - source.caduceus-discord.general
+  - source.om3.v041-beta8
+  - source.om3.v041-beta9
+  - source.om3.v041
+  - source.om3.v0411
+  - source.om3.v0411-sd
   topics:
   - colour
   - interfaces
   - capture
   - emulation
-  last_reviewed: '2026-12-06'
+  last_reviewed: '2026-12-13'
   url: https://github.com/androidfanman/caduceus-om3
   kind: mod
   camera_ids:
   - camera.om3
   contribution_home: https://github.com/androidfanman/caduceus-om3/issues
-  status_summary: The project's current stable release is v0.40.3 for OM-3 firmware 1.1, camera-tested by the
-    maintainer as v0.40.3-beta4. The newest test release, v0.41-beta7 (2026-12-01), adds Cross and Ticks grid lines,
-    film grain and halation radius carried from LookLab, and films that follow the card; the maintainer reports a
-    camera test of each beta. Film Rolls, introduced in v0.41-beta2, was left out from v0.41-beta5 while it is
-    reworked. The v0.41 betas write photo code om3.2, which older readers need updating for. On 2026-11-25 the owner
-    made the port photo-only.
+  status_summary: The current release is v0.41.1 (2026-12-12) for OM-3 firmware 1.1, in a flashed build and an SD card
+    build that flashes only a small loader; the maintainer reports both camera-tested on 2026-12-12, and the SD card
+    files were re-issued that day to fix restarts with a half-press at switch-on. v0.41 (2026-12-11) replaced v0.40.3
+    and brought Film ISO, peaking from the menu, Dial Swap, Channel Swap and one films file. Film Rolls is still left
+    out while it is reworked, and EVF Style 1 is known to be off centre. On 2026-11-25 the owner made the port
+    photo-only.
   related_projects:
   - project.caduceus-ep7
   - project.om-emu
+  - project.omkit
   work_items:
-  - summary: 'Optional SD-card build (#dev-general 22–23 Nov & #om3-help 25 Nov, androidfanman): proposed pairing a small flashed stub with card-loaded feature code, trading boot speed and card safety against scarce flash space.'
-    state: proposed
-    url: https://discord.gg/fKpcKGsNPY
-    owner: androidfanman
-    source_ref: source.caduceus-discord.dev-general
-    review_status: draft
   - summary: 'Battery drain reports (#dev-general 22–23 Nov, androidfanman & fishku; #om3-help 23 Nov, Yima): early v0.40.x observation of ~21.6% per 100 shots (~460 vs CIPA 590), alongside a v0.40.3-beta4 counter-report of 136 shots over 2 h at −2 °C with 94% left when switched off between shots.'
     state: needs-evidence
     url: https://discord.gg/fKpcKGsNPY
@@ -165,22 +165,47 @@ records:
   - label: Roadmap
     url: https://androidfanman.github.io/caduceus-om3/pages/roadmap/
   features:
+  - name: Peaking from the menu
+    summary: Rows on the camera's MF Assist page keep a button's peaking on at half-press, show it only at half-press,
+      or bring it back by itself after menus and playback.
+    camera_ids:
+    - camera.om3
+    status: released
+    since: v0.41
+    source_ref: source.om3.v041
+  - name: Dials and the Fn lever
+    summary: Dial Swap swaps the dials' jobs; in A a dial can set Auto ISO's slowest shutter speed or highest ISO;
+      each Fn lever position keeps its own Drive and Subject Detection, and from v0.41.1 per custom mode.
+    camera_ids:
+    - camera.om3
+    status: released
+    since: v0.41
+    source_ref: source.om3.v041
+  - name: SD card build
+    summary: The same release with only a small loader flashed; Caduceus is read from OM3MOD on the card at each
+      switch-on, using a method credited to OMKit. Without the card files the camera runs stock until the next
+      switch-on.
+    camera_ids:
+    - camera.om3
+    status: released
+    since: v0.41.1-sd
+    source_ref: source.om3.v0411-sd
   - name: Centre lines in the grid list
     summary: Cross and Ticks join Displayed Grid, to help keep the horizon level; inside the crop in XPan, 21:9 and
       5:4, and shown in video like the camera's own grids.
     camera_ids: &id001
     - camera.om3
-    status: testing
-    since: v0.41-beta4
-    source_ref: source.om3.v041-beta4
+    status: released
+    since: v0.41
+    source_ref: source.om3.v041
   - name: Films that follow the card
     summary: The camera takes a card's LOOKS.BIN whenever its films differ from the camera's own, so swapping cards
       swaps film sets; a LOOKS.BIN left on any card replaces differing films. Film grain, grain size and halation
       radius come with each film from LookLab (CURVES.BIN v2, v0.41-beta6 or later).
     camera_ids: *id001
-    status: testing
-    since: v0.41-beta7
-    source_ref: source.om3.v041-beta7
+    status: released
+    since: v0.41
+    source_ref: source.om3.v041
   - name: Your films in Picture Mode
     summary: FILM 1–20 appear after COLOR 1–4, with their names on the title, quick menu, shooting screen
       and viewfinder.
@@ -306,15 +331,108 @@ records:
     source_ref: source.om3.v041-beta5
     capability_id: capability.om3-film-rolls
   - name: Film ISO
-    summary: A film sim can carry its own ISO (L80, L100 or 200 to 102400), chosen in LookLab and kept on the card; the
-      camera holds it while that film is on in the photo modes and gives your own ISO back without it. On the test
-      branch try/v0.41-beta7, not released. The owner reports it working on the camera on 2026-12-01 and 2026-12-04 in
-      test builds; which shooting modes were tried is not stated.
+    summary: A film sim can carry its own ISO (L80, L100 or 200 to 102400), chosen in LookLab and kept on the card;
+      the camera holds it while that film is on in the photo modes and gives your own ISO back without it. Released in
+      v0.41 after camera tests of the test versions; which shooting modes were tried is not stated.
     camera_ids: *id001
-    status: in-development
-    since: null
-    source_ref: source.om3.film-iso
+    status: released
+    since: v0.41
+    source_ref: source.om3.v041
   releases:
+  - tag: v0.41.1
+    title: Caduceus for OM-3 v0.41.1
+    date: '2026-12-12'
+    url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41.1
+    prerelease: false
+    camera_ids:
+    - camera.om3
+    installation:
+      camera.om3:
+        firmware_id: firmware.om3-1100
+        url: https://github.com/androidfanman/caduceus-om3/blob/11485fc542d0f35c899f94baca44d772adc56bf6/releases/v0.41.1/NOTES.md
+    highlights:
+    - "The Fn lever's Drive and Subject Detection are kept per custom mode (#144): P/A/S/M/B share one set, C1 to C5
+      each have their own."
+    - Camera-tested on 2026-12-12 per the notes.
+    warning: When copying by hand, copy only DCOLYMP and OM3MOD/CODE.BIN. To go back, make v0.41.
+    source_ref: source.om3.v0411
+  - tag: v0.41.1-sd
+    title: Caduceus for OM-3 v0.41.1, SD card release
+    date: '2026-12-12'
+    url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41.1-sd
+    prerelease: false
+    camera_ids:
+    - camera.om3
+    installation:
+      camera.om3:
+        firmware_id: firmware.om3-1100
+        url: https://github.com/androidfanman/caduceus-om3/blob/ceb743e0eb46751db24f12fec8abf27799058bc9/releases/v0.41.1-sd/NOTES.md
+    highlights:
+    - "The same v0.41.1 with only a small loader flashed: a 764-byte hook at the end of start-up reads
+      OM3MOD/CORE.BIN and loads Caduceus from the card about a second after switch-on. The notes credit the method to
+      OMKit."
+    - Without the card files the camera runs stock until the next switch-on. The Frame Art Effect white-frame
+      pictures are not included.
+    - Camera-tested on 2026-12-12 per the notes; re-issued the same day because the first files could restart the
+      camera repeatedly when the shutter was half-pressed at switch-on.
+    warning: Files made before the re-issue must be made again and the loader flashed once more. After flashing the
+      loader, delete DCOLYMP/E1479999.BIN from the card.
+    source_ref: source.om3.v0411-sd
+  - tag: v0.41
+    title: Caduceus for OM-3 v0.41
+    date: '2026-12-11'
+    url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41
+    prerelease: false
+    camera_ids:
+    - camera.om3
+    installation:
+      camera.om3:
+        firmware_id: firmware.om3-1100
+        url: https://github.com/androidfanman/caduceus-om3/blob/9c1aef52ed7ab76e0aa7189bf0056cd9df47e8d0/releases/v0.41/NOTES.md
+    highlights:
+    - The camera-tested v0.41-rc1 build under its release name; the notes say each v0.41 test version was
+      camera-tested.
+    - New Picture Mode pages, Film ISO, peaking rows on the MF Assist page, Drive and Subject Detection per Fn lever
+      position, Dial Swap, ISO-A Lowest S/S and Upper Limit on a dial, Cross and Ticks grids, the whole Border in live
+      view and Channel Swap.
+    - One films file, OM3MOD/FILMS.BIN; a card's films replace the camera's whenever they differ.
+    warning: "Known: EVF Style 1 shifts the view off centre, and RAW Data Edit of a film's RAW once lost its film
+      grain. Film Rolls is not in this version. Firmware up to v0.41-beta9 refuses a CURVES.BIN or FILMS.BIN with
+      Channel Swap set."
+    source_ref: source.om3.v041
+  - tag: v0.41-beta9.1
+    title: Caduceus for OM-3 v0.41-beta9 (test version, updated as b9.1)
+    date: '2026-12-07'
+    url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta9.1
+    prerelease: true
+    camera_ids:
+    - camera.om3
+    installation:
+      camera.om3:
+        firmware_id: firmware.om3-1100
+        url: https://github.com/androidfanman/caduceus-om3/blob/92c33cfdfd4db6f55873ca0f2127c49720caafab/releases/v0.41-beta9/NOTES.md
+    highlights:
+    - Dial Swap as a Button Function choice and ISO-A Lowest S/S on a dial; b9.1 adds ISO-A Upper Limit on a dial.
+    - Camera-tested on an OM-3 on 2026-12-07 per the notes.
+    warning: Test release; v0.40.3 stayed the current version. EVF Style 1 does not work correctly.
+    source_ref: source.om3.v041-beta9
+  - tag: v0.41-beta8
+    title: Caduceus for OM-3 v0.41-beta8 (test version)
+    date: '2026-12-06'
+    url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta8
+    prerelease: true
+    camera_ids:
+    - camera.om3
+    installation:
+      camera.om3:
+        firmware_id: firmware.om3-1100
+        url: https://github.com/androidfanman/caduceus-om3/blob/cb5cb3c5e252253805dec9600965cd0acb63ab87/releases/v0.41-beta8/NOTES.md
+    highlights:
+    - Peaking at half-press and Peaking stays on rows on the MF Assist page, for a button's peaking.
+    - "Each Fn lever position keeps its own Drive and Subject Detection (#31), and the camera side of Film ISO."
+    - Camera-tested on an OM-3 on 2026-12-06 per the notes.
+    warning: Test release; v0.40.3 stayed the current version.
+    source_ref: source.om3.v041-beta8
   - tag: v0.41-beta7
     title: Caduceus for OM-3 v0.41-beta7 (test version)
     date: '2026-12-01'

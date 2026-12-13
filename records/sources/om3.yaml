@@ -3,17 +3,17 @@ records:
 - type: source
   id: source.om3.readme
   title: Caduceus OM-3 overview
-  summary: Current stable release, camera scope, features and owner installation guidance; from 2026-12-04 it warns that on a first install the 20 films are a separate download (LOOKS.BIN), without which Picture Mode has no films.
+  summary: Latest v0.41.1 (2026-12-12) in two builds, firmware and SD card, with the same films and features; feature list, install steps and going back.
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-05'
-  url: https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/README.md
+  last_reviewed: '2026-12-13'
+  url: https://github.com/androidfanman/caduceus-om3/blob/1cd88a1e075923f17bc54a4a40a19871300c6263/README.md
   source_kind: github-file
   upstream_repo: androidfanman/caduceus-om3
-  revision: e08b9f6c4d7ddd8eab2d53c70287648dcd20db62
+  revision: 1cd88a1e075923f17bc54a4a40a19871300c6263
   locator: README.md
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -85,19 +85,18 @@ records:
 - type: source
   id: source.om3.releases
   title: Caduceus OM-3 releases
-  summary: Release notes through test version v0.41-beta7. The project lists v0.40.3 as the current stable release.
+  summary: Release notes through v0.41.1 and its SD card edition v0.41.1-sd (2026-12-12). v0.41 (2026-12-11) replaced v0.40.3 as the current release.
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
+  last_reviewed: '2026-12-13'
   url: https://github.com/androidfanman/caduceus-om3/releases
   source_kind: github-release
   upstream_repo: androidfanman/caduceus-om3
-  revision: v0.41-beta7
-  locator: Release listing through v0.41-beta7; v0.41-beta4 to beta7 reviewed from releases/<tag>/NOTES.md at each tag
-    commit because the release pages could not be fetched on 2026-12-02
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
-  published_on: '2026-12-01'
+  revision: v0.41.1-sd
+  locator: "Release listing through v0.41.1-sd (read 2026-12-13); v0.41-beta8 to v0.41.1-sd also reviewed from releases/<tag>/NOTES.md at each tag commit"
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  published_on: '2026-12-12'
   publication: public
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
@@ -575,3 +574,93 @@ records:
   last_checked: '2026-12-05'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.om3.v041-beta8
+  title: Caduceus for OM-3 v0.41-beta8 notes
+  summary: "Test version adding peaking rows on the MF Assist page, Drive and Subject Detection kept per Fn lever position (#31), and the camera side of Film ISO; the maintainer reports a camera test on 2026-12-06."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/androidfanman/caduceus-om3/blob/cb5cb3c5e252253805dec9600965cd0acb63ab87/releases/v0.41-beta8/NOTES.md
+  source_kind: github-file
+  upstream_repo: androidfanman/caduceus-om3
+  revision: cb5cb3c5e252253805dec9600965cd0acb63ab87
+  tracked_ref: v0.41-beta8
+  locator: releases/v0.41-beta8/NOTES.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  published_on: '2026-12-06'
+- type: source
+  id: source.om3.v041-beta9
+  title: Caduceus for OM-3 v0.41-beta9 notes
+  summary: Test version adding Dial Swap and ISO-A Lowest S/S on a dial, updated as beta9.1 with ISO-A Upper Limit on a dial; camera-tested on an OM-3 on 2026-12-07 per the notes.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/androidfanman/caduceus-om3/blob/92c33cfdfd4db6f55873ca0f2127c49720caafab/releases/v0.41-beta9/NOTES.md
+  source_kind: github-file
+  upstream_repo: androidfanman/caduceus-om3
+  revision: 92c33cfdfd4db6f55873ca0f2127c49720caafab
+  tracked_ref: v0.41-beta9.1
+  locator: releases/v0.41-beta9/NOTES.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  published_on: '2026-12-07'
+- type: source
+  id: source.om3.v041
+  title: Caduceus for OM-3 v0.41 notes
+  summary: "Release of the camera-tested v0.41-rc1 build: new Picture Mode pages, Film ISO, peaking from the menu, Fn lever Drive and Subject Detection, Dial Swap, ISO-A dial limits, Channel Swap and one films file (FILMS.BIN), with fixes and known issues."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/androidfanman/caduceus-om3/blob/9c1aef52ed7ab76e0aa7189bf0056cd9df47e8d0/releases/v0.41/NOTES.md
+  source_kind: github-file
+  upstream_repo: androidfanman/caduceus-om3
+  revision: 9c1aef52ed7ab76e0aa7189bf0056cd9df47e8d0
+  tracked_ref: v0.41
+  locator: releases/v0.41/NOTES.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  published_on: '2026-12-11'
+- type: source
+  id: source.om3.v0411
+  title: Caduceus for OM-3 v0.41.1 notes
+  summary: "Fn lever Drive and Subject Detection kept per custom mode (#144); camera-tested 2026-12-12 per the notes."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/androidfanman/caduceus-om3/blob/11485fc542d0f35c899f94baca44d772adc56bf6/releases/v0.41.1/NOTES.md
+  source_kind: github-file
+  upstream_repo: androidfanman/caduceus-om3
+  revision: 11485fc542d0f35c899f94baca44d772adc56bf6
+  tracked_ref: v0.41.1
+  locator: releases/v0.41.1/NOTES.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  published_on: '2026-12-12'
+- type: source
+  id: source.om3.v0411-sd
+  title: Caduceus for OM-3 v0.41.1-sd notes
+  summary: "SD card edition of v0.41.1: a 764-byte loader hook flashed once, Caduceus read from OM3MOD at each switch-on (method credited to OMKit); re-issued on 2026-12-12 to fix repeated restarts with a half-press at switch-on."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-13'
+  url: https://github.com/androidfanman/caduceus-om3/blob/ceb743e0eb46751db24f12fec8abf27799058bc9/releases/v0.41.1-sd/NOTES.md
+  source_kind: github-file
+  upstream_repo: androidfanman/caduceus-om3
+  revision: ceb743e0eb46751db24f12fec8abf27799058bc9
+  tracked_ref: v0.41.1-sd
+  locator: releases/v0.41.1-sd/NOTES.md
+  retrieved_on: '2026-12-13'
+  last_checked: '2026-12-13'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  published_on: '2026-12-12'

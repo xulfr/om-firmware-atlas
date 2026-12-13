@@ -29,7 +29,7 @@ A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II
 
 ### OM-D E-M10 Mark II { #for-em10-ii }
 
-**For this camera:** 11 features, including Card-loaded plugins, Settings tab L in the Custom menu and Pre-capture.
+**For this camera:** 12 features, including Custom looks, Card-loaded plugins and Settings tab L in the Custom menu.
 { .card-for }
 
 **Get it:** No release for this camera yet.
@@ -59,6 +59,18 @@ fenykl once also targeted the PEN E-PL3. The README says that support ended, wit
 As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
 
 <div class="feature-grid" markdown="1">
+
+<div class="feature-card" markdown="1">
+
+**Custom looks** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-custom-looks }
+
+Up to ten extra Picture Modes from a FENYKL.LKS file in the card root, made in the project's looks web editor (tone curve, colour, six-axis hue and saturation, sharpness and white-balance shift; .cube, .xmp and .costyle imports fitted to the look). Read only at power-on. Added on 2026-12-10; the README states no camera test.
+
+[OM-D E-M10 Mark II](../cameras/em10-ii.md)
+{ .card-meta }
+
+</div>
 
 <div class="feature-card" markdown="1">
 

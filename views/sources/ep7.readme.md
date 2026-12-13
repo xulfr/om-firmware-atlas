@@ -2,16 +2,16 @@
 
 # Caduceus E-P7 overview
 
-Advertised modifications and feature-specific limitations.
+Advertised modifications and feature-specific limitations; latest release v0.37 with the settings update by piratenpanda, which the README calls camera-tested on an E-P7, High Res and ND experimental and RAW only.
 
-**[Open original source](https://github.com/cakelesscoder/caduceus-ep7/blob/1bda928f9740299937e95f37d3d0cbe38220a360/README.md)**
+**[Open original source](https://github.com/cakelesscoder/caduceus-ep7/blob/6ca5b4a8ea33475082374ccedc86dfb7e334f06e/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `1bda928f9740299937e95f37d3d0cbe38220a360`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `6ca5b4a8ea33475082374ccedc86dfb7e334f06e`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/ep7.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/ep7.yaml) · Substantively reviewed: 2026-12-13.

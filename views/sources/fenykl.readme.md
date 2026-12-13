@@ -2,16 +2,16 @@
 
 # fenykl overview and install
 
-Features, supported body and firmware, flashing the loader from the card, the main plugin, the boots that run a payload, going back to stock.
+Features of the E-M10 Mark II 1.4 plugin, including custom looks from FENYKL.LKS (added 2026-12-10), install, settings and the toolchain.
 
-**[Open original source](https://github.com/atx/fenykl/blob/3d676fc60dc9914f3d0954c33279dbf46ba518ac/README.md)**
+**[Open original source](https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `3d676fc60dc9914f3d0954c33279dbf46ba518ac`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `e599654bb5e0b93fa0cdbe1a356670d4d58a6c03`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fenykl.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/fenykl.yaml) · Substantively reviewed: 2026-12-13.

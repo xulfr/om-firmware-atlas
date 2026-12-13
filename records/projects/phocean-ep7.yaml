@@ -1,0 +1,89 @@
+schema_version: 1
+records:
+- type: project
+  id: project.phocean-ep7
+  title: firmware-ep7 (phocean)
+  summary: A small set of byte-level ergonomics patches for the PEN E-P7 1.1, built locally from the official download.
+  source_refs:
+  - source.phocean-ep7.readme
+  - source.phocean-ep7.install
+  - source.phocean-ep7.final-build
+  - source.phocean-ep7.notice
+  - source.phocean-ep7.dial-iso
+  - source.phocean-ep7.jpeg-always
+  topics:
+  - patching
+  - interfaces
+  - capture
+  - tooling
+  last_reviewed: '2026-12-13'
+  url: https://github.com/phocean/omsystem-ep7
+  kind: mod
+  camera_ids:
+  - camera.ep7
+  contribution_home: https://github.com/phocean/omsystem-ep7/issues
+  related_projects:
+  - project.caduceus-ep7
+  - project.oly-fw-analysis
+  status_summary: No release or tag; users build the update file from the repository and OM's own 1.1 download, and the
+    build refuses any output that does not match the pinned hashes. The README says its author has used it daily on one
+    E-P7 on firmware 1.1 and that nothing is guaranteed on another body. The module documents list what each patch has
+    not proven on the camera; the jpeg_always document, last changed on 2026-11-16, still says it was not camera-tested.
+  tagline: Profile lever without the list, JPEG-only COLOR/MONO profiles and a free dial for manual lenses. PEN E-P7.
+  description:
+  - firmware-ep7 is the stock E-P7 1.1 firmware plus a few dozen byte-level edits, by Jean-Christophe Baptiste
+    (phocean). It aims at ergonomics rather than looks. No firmware is distributed; a Go tool downloads the official
+    update, checks its SHA-256, applies the edit lists and builds a matching restore file.
+  - The README says it was written from scratch and is not a fork of Caduceus for the E-P7. Its NOTICE keeps four sets of
+    frozen data bytes from Caduceus (the button-function lists, the LCD tint table and the version label) under
+    Caduceus's Apache-2.0 licence; the rest is GPL-3.0-or-later. fishcu's oly_fw_analysis MN103 emulator is used,
+    as a submodule, only to verify patches.
+  - Each of the project's own modules has a document, a builder and emulator verifiers that run the real firmware
+    routines; the documents separate what was shown in the emulator from what needs the camera.
+  maintainers:
+  - label: phocean
+    url: https://github.com/phocean
+  links:
+  - label: Overview and build
+    url: https://github.com/phocean/omsystem-ep7/blob/61082a9fbac3644578bea4959c1ee39ec36ea96a/README.md
+  - label: Install and going back
+    url: https://github.com/phocean/omsystem-ep7/blob/61082a9fbac3644578bea4959c1ee39ec36ea96a/docs/INSTALL.md
+  - label: Modules, edits and pinned hashes
+    url: https://github.com/phocean/omsystem-ep7/blob/61082a9fbac3644578bea4959c1ee39ec36ea96a/docs/FINAL_BUILD.md
+  features:
+  - name: Profile lever applies the last profile
+    summary: Moving the front Profile Control lever applies the last profile directly instead of opening the list.
+    camera_ids:
+    - camera.ep7
+    status: testing
+    source_ref: source.phocean-ep7.readme
+  - name: JPEG only on COLOR and MONO profiles
+    summary: A COLOR or MONO profile never writes a RAW file, whatever the quality menu says, and saves the first JPEG
+      quality slot (LSF) instead. The module document lists the RAW paths and playback behaviour not proven on the
+      camera.
+    camera_ids:
+    - camera.ep7
+    status: testing
+    source_ref: source.phocean-ep7.jpeg-always
+  - name: Free dial for lenses without contacts in mode M
+    summary: Dial function M/B gains Shutter / Exposure comp; with a lens without contacts the free dial sets ISO or
+      exposure compensation instead of the aperture. Whether the lens test behaves the same on every adapter is not
+      proven.
+    camera_ids:
+    - camera.ep7
+    status: testing
+    source_ref: source.phocean-ep7.dial-iso
+  - name: Longer button-function lists, LCD tint fix and version label
+    summary: Longer lists for the Fn, REC, right and bottom buttons, a corrected rear-screen tint and a phocean 1.1
+      label in Setup > Firmware, using data bytes derived from Caduceus.
+    camera_ids:
+    - camera.ep7
+    status: testing
+    source_ref: source.phocean-ep7.notice
+  - name: Hash-pinned local build and restore file
+    summary: The Go build tool downloads OM's 1.1 update, refuses edits outside declared ranges and writes the update and
+      the stock restore file only if both match the pinned SHA-256.
+    camera_ids:
+    - camera.ep7
+    status: testing
+    source_ref: source.phocean-ep7.final-build

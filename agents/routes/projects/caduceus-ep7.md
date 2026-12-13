@@ -4,11 +4,11 @@
 
 E-P7 modifications and shared-panel/port research.
 
-[Contribution home](https://github.com/cakelesscoder/caduceus-ep7/issues). The latest release is v0.36.1 beta (2026-11-29) for E-P7 firmware 1.1. The changelog reports a known XPan freeze in v0.36 and later, and v0.36 reverses the direction of hand-set Hue values. The v0.35 notes said that release was tested on an E-P7; the v0.36.1 notes report emulator checks, not a camera test. E-M10 IV is a research target seeking physical testing, not a released port.
+[Contribution home](https://github.com/cakelesscoder/caduceus-ep7/issues). The latest release is v0.37 beta (2026-12-11, re-released 2026-12-12) for E-P7 firmware 1.1, a settings update mostly by piratenpanda with bracketing, High Res Shot and ND, spot metering at the AF target and manual-lens settings; its notes say it was camera-tested on an E-P7, with High Res and ND experimental. The changelog still lists the XPan freeze (#66) from v0.36, and v0.36 reversed the direction of hand-set Hue values. E-M10 IV is a research target here; hessius's separate port is released.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-ep7.yaml](../../../records/projects/caduceus-ep7.yaml) | Project scope, related work and contribution destination | 16,574 | ~4,144 |
-| [ep7.yaml](../../../records/sources/ep7.yaml) | Find the relevant source/observation ID; use bounded reads | 6,730 | ~1,683 |
+| [caduceus-ep7.yaml](../../../records/projects/caduceus-ep7.yaml) | Project scope, related work and contribution destination | 18,026 | ~4,507 |
+| [ep7.yaml](../../../records/sources/ep7.yaml) | Find the relevant source/observation ID; use bounded reads | 6,880 | ~1,720 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

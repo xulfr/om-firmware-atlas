@@ -26,7 +26,7 @@ Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
 
 ### PEN E-PL3 { #for-epl3 }
 
-**For this camera:** 9 features, including Card-loaded plugins, Film looks and Looks fitted to Lightroom presets.
+**For this camera:** 10 features, including MySet, Card-loaded plugins and Film looks.
 { .card-for }
 
 **Get it:** No release for this camera yet.
@@ -66,6 +66,18 @@ The README states that most of the code and the reverse engineering were written
 As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
 
 <div class="feature-grid" markdown="1">
+
+<div class="feature-card" markdown="1">
+
+**MySet** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-myset }
+
+fovea's settings follow the E-PL3's Mysets, and P, A, S and M can each recall a Myset after a half-second pause. The README calls it new with a first camera run done (2026-12-06).
+
+[PEN E-PL3](../cameras/epl3.md)
+{ .card-meta }
+
+</div>
 
 <div class="feature-card" markdown="1">
 

@@ -19,7 +19,7 @@ Film simulations, interval shooting, focus peaking and a level gauge for the PEN
 
 </div>
 
-**Type:** mod · **Camera details:** [PEN E-PM2](#for-epm2) · **Latest release:** [v2026.12.02-rc.1 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.02-rc.1), 2 Dec 2026 · **Maintained by** [cfu288](https://github.com/cfu288)
+**Type:** mod · **Camera details:** [PEN E-PM2](#for-epm2) · **Latest release:** [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11), 11 Dec 2026 · **Maintained by** [cfu288](https://github.com/cfu288)
 { .facts }
 
 ## Cameras
@@ -30,10 +30,10 @@ Film simulations, interval shooting, focus peaking and a level gauge for the PEN
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 11 features, including Film simulations, Interval shooting and Level gauge.
+**For this camera:** 12 features, including Mysets on Fn and the top menu, Film simulations and Interval shooting.
 { .card-for }
 
-**Get it:** [v2026.12.02-rc.1 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.02-rc.1), 2 Dec 2026. See the release notes for this model.
+**Get it:** [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11), 11 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/epm2.md) · [Test results](../research/epm2.md#evidence)
@@ -61,6 +61,18 @@ Not every limit can be lifted. A test build that raised the shutter limit to 1/8
 As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
 
 <div class="feature-grid" markdown="1">
+
+<div class="feature-card" markdown="1">
+
+**Mysets on Fn and the top menu** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-mysets-on-fn-and-the-top-menu }
+
+Switch to a saved Myset with one press of Fn, or pick My1 to My4 on the top menu in place of iAUTO.
+
+[PEN E-PM2](../cameras/epm2.md) · since v2026.12.11
+{ .card-meta }
+
+</div>
 
 <div class="feature-card" markdown="1">
 
@@ -172,12 +184,12 @@ An installer option for bodies with a broken image stabilizer (the IS icon blink
 
 <div class="feature-card" markdown="1">
 
-**Snap focus (Preset MF)** <span class="pill pill-testing">Testing</span>
+**Snap focus (Preset MF)** <span class="pill pill-released">Available</span>
 { .feature-head #feature-snap-focus-preset-mf }
 
-An Fn function that switches to MF and drives the lens to a distance set in Custom Menu A; press again for AF. The project calls it experimental; the owner reports it working with the M.Zuiko 17mm F2.8, 45mm F1.8 and 40-150, and other makers' lenses are unknown. From 2026-12-04 the README says it is only in the pre-release 2026.12.02-rc.1 and the command-line install, not in the latest release.
+Fn drives the lens to a preset focus distance so you can shoot without waiting for AF. Released in v2026.12.11; the README says it works with the five Olympus M.Zuiko lenses tested so far and not with Panasonic Lumix lenses.
 
-[PEN E-PM2](../cameras/epm2.md) · since v2026.12.02-rc.1
+[PEN E-PM2](../cameras/epm2.md) · since v2026.12.11
 { .card-meta }
 
 </div>
@@ -197,6 +209,38 @@ A Custom Menu J row, Off by default, that writes EPM2LOG.BIN to the card for dev
 </div>
 
 ## Releases
+
+<div class="release-item" markdown="1">
+
+**[EPM2Mod 2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11)** · 11 Dec 2026
+{ .release-head }
+
+- Mysets on Fn (a toggle) and in place of iAUTO on the top menu (Custom Menu B).
+- Snap focus: Fn drives to a preset focus distance. The notes say it was tested on three Olympus M.Zuiko lenses and accuracy depends on the lens.
+- Film simulations Nostalgic Neg., Classic Neg. and Bleach Bypass, your own .cube LUT, and slot selection that shows the default art filters.
+- Fixes for ART BKT EXIF metadata, the LV Close Up Mode label and SD corruption over USB with Debug Log on; a USB camera shell and on-camera scripts for developers.
+- The notes call it the camera-tested build with the release date put on the Firmware screen, so the released file's checksum differs from the tested build's.
+
+PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.11)
+
+Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk. If the IS icon blinks at power-on the stabilizer is broken; use Disable IBIS in the installer.
+{ .release-warning }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[EPM2Mod 2026.12.11-rc.1](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11-rc.1)** <span class="pill pill-alpha">Pre-release</span> · 11 Dec 2026
+{ .release-head }
+
+- The release candidate of 2026.12.11, on the same commit and with the same notes.
+
+PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.11-rc.1)
+
+Unofficial pre-release for the Olympus PEN E-PM2.
+{ .release-warning }
+
+</div>
 
 <div class="release-item" markdown="1">
 
@@ -373,7 +417,7 @@ Unofficial and for the E-PM2 only; installing is at your own risk.
 
 ## Research notes
 
-The latest final release is v2026.11.30 (build light-box-dial, which the owner reports camera-tested on 28 November), adding Light Box, ART BKT in RAW Data Edit and an installer option to disable a broken stabilizer to the films, interval shooting, level gauge, focus peaking, Lowest S/S and spot metering. Pre-release v2026.12.02-rc.1 carries snap-focus, an experimental Preset MF the owner tested on 2 December with two M.Zuiko lenses. The v2026.11.20 release, whose cold start was slow on some bodies, is no longer published. The project calls the firmware unofficial and at the user's own risk.
+The latest final release is v2026.12.11, which its notes call the camera-tested build. It adds Mysets on Fn and the top menu, snap focus (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix lenses), three more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge, focus peaking, Lowest S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured as not usable on 2026-12-04. The v2026.11.20 release is no longer published. The project calls the firmware unofficial and at the user's own risk.
 
 - [ISO LOW candidate (about ISO 100, as on the E-PL6) needs more camera tests. Two frames on 2026-12-05 gave one stop more exposure with EXIF ISO 100, but cannot rule out a higher sensor gain; M, highlights, ISO Auto, playback information and movie are untested.](https://github.com/cfu288/EPM2Mod/pull/43) — open; owner: not assigned here.
 
@@ -405,5 +449,6 @@ The latest final release is v2026.11.30 (build light-box-dial, which the owner r
 - [E-PM2 snap-focus camera log](../sources/epm2.camera-log-snap-focus.md)
 - [E-PM2 1/8000 s shutter camera log](../sources/epm2.camera-log-ss8000.md)
 - [E-PM2 ISO LOW candidate camera log](../sources/epm2.camera-log-iso-low.md)
+- [EPM2Mod 2026.12.11 release notes](../sources/epm2.v20261211.md)
 
-[Canonical record](../../records/projects/epm2mod.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/projects/epm2mod.yaml) · Substantively reviewed: 2026-12-13.

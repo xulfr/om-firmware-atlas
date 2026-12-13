@@ -2,16 +2,16 @@
 
 # Caduceus OM-3 overview
 
-Current stable release, camera scope, features and owner installation guidance; from 2026-12-04 it warns that on a first install the 20 films are a separate download (LOOKS.BIN), without which Picture Mode has no films.
+Latest v0.41.1 (2026-12-12) in two builds, firmware and SD card, with the same films and features; feature list, install steps and going back.
 
-**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/README.md)**
+**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/1cd88a1e075923f17bc54a4a40a19871300c6263/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `e08b9f6c4d7ddd8eab2d53c70287648dcd20db62`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
+**Revision / release:** `1cd88a1e075923f17bc54a4a40a19871300c6263`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-13.

@@ -4,13 +4,13 @@
 
 Ghidra disassembly and decompiler support for MN10300, AM33 and AM33-2.
 
-[Contribution home](https://github.com/nsud-dev/ghidra-mn103/issues). Built and checked against E-M5 III 1.7 block 0, with the import steps also run on OM-5 1.2. The processor module is not camera-specific; it applies to any body whose main CPU is MN103 (AM33-2).
+[Contribution home](https://github.com/nsud-dev/ghidra-mn103/issues). v1.0.0 (2026-12-11) is the first release, an installable Ghidra extension. It was built and checked against E-M5 III 1.7 block 0, with the import steps also run on OM-5 1.2. The processor module is not camera-specific; it applies to any body whose main CPU is MN103 (AM33-2), and now also opens MN10300 ELF files.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [ghidra-mn103.yaml](../../../records/projects/ghidra-mn103.yaml) | Project scope, related work and contribution destination | 4,206 | ~1,052 |
-| [em5-iii-notes.yaml](../../../records/sources/em5-iii-notes.yaml) | Find the relevant source/observation ID; use bounded reads | 21,669 | ~5,418 |
-| [ep7.yaml](../../../records/sources/ep7.yaml) | Find the relevant source/observation ID; use bounded reads | 6,730 | ~1,683 |
+| [ghidra-mn103.yaml](../../../records/projects/ghidra-mn103.yaml) | Project scope, related work and contribution destination | 5,133 | ~1,284 |
+| [em5-iii-notes.yaml](../../../records/sources/em5-iii-notes.yaml) | Find the relevant source/observation ID; use bounded reads | 22,640 | ~5,660 |
+| [ep7.yaml](../../../records/sources/ep7.yaml) | Find the relevant source/observation ID; use bounded reads | 6,880 | ~1,720 |
 | [external-tools.yaml](../../../records/sources/external-tools.yaml) | Find the relevant source/observation ID; use bounded reads | 2,630 | ~658 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

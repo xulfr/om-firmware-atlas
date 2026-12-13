@@ -4,11 +4,11 @@
 
 What the builder does, the mod list with the owner's camera status per mod, and install steps. On 2026-12-04 the Art Filter stage editor was taken out of it with the return to 1.24.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f/builder/README.md)**
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/fdcc088a0fdc87b0cded9e8eb8cc75011b1d12c8/builder/README.md)**
 
 **Kind:** github file. **Locator:** builder/README.md.
 
-**Revision / release:** `cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
+**Revision / release:** `fdcc088a0fdc87b0cded9e8eb8cc75011b1d12c8`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

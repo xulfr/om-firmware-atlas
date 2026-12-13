@@ -4,11 +4,11 @@
 
 Firmware functions and data a plugin may use, with call frames, sections, core scope and the evidence for each.
 
-**[Open original source](https://github.com/atx/fenykl/blob/3d676fc60dc9914f3d0954c33279dbf46ba518ac/sdk/arch/em10ii/firmware.toml)**
+**[Open original source](https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/arch/em10ii/firmware.toml)**
 
 **Kind:** github file. **Locator:** sdk/arch/em10ii/firmware.toml.
 
-**Revision / release:** `3d676fc60dc9914f3d0954c33279dbf46ba518ac`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `e599654bb5e0b93fa0cdbe1a356670d4d58a6c03`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

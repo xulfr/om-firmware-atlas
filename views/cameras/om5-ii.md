@@ -53,23 +53,23 @@ A look's name on the Picture Mode screen. *Caduceus for OM-5 website.*
 
 ## OMKit { #omkit }
 
-Card-loaded core and modules, Creative profiles (CREATPRF), Film look (FILMLOOK).
+Lenses on stills, Card-loaded core and modules, Creative profiles (CREATPRF).
 
-**v0.2.0** · Stock firmware 1.1
+**v0.3.0** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release. See the camera report for [loader fw1100 (OMKit 0.1.0)](../evidence/om5-ii-omkit-loader.md).
 
-Unofficial; only for the OM-5 Mark II on firmware 1.1. Updating copies the release's OMKIT.INI over the card's, so save your own settings first. Going back to 0.1.0 drops FILMLOOK edits made since the update.
+Unofficial; only for the OM-5 Mark II on firmware 1.1. Copy the DSP and LENS folders with the update or the stills get no effects. The update drops edits of four B&W presets (Tri-X 400, Tri-X 400 HC, Tri-X 400 SHC, Double-X 5222 HC).
 { .release-warning }
 
-[Install guide](https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary } · [Release notes & files](https://github.com/necrostaz/omkit/releases/tag/v0.2.0)
+[Install guide](https://github.com/necrostaz/omkit/blob/37633e39c7a3c647111ba63f62dec944af2f1c07/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary } · [Release notes & files](https://github.com/necrostaz/omkit/releases/tag/v0.3.0)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
+- **Lenses on stills.** A lens item per film-look preset with six types (two monocles, soft focus, pinhole, zone plate and a sieve stop) in four variants, made from the RAW like Bloom and Halation. Off by default; the release notes make no camera-test claim.
 - **Card-loaded core and modules.** A one-time loader patch starts OMKIT\CORE.BIN from the card on every power-on. Updates are file copies; no card, or OK held at power-on, gives a stock camera.
 - **Creative profiles (CREATPRF).** Three colour and three monochrome profiles in the picture mode strip, edited in the camera's own column (12-sector saturation, tone curve, filter, toning, grain); applied to stills, live view and video.
-- **Film look (FILMLOOK).** One picture mode, i-Enhance by default, becomes a film look; the dials step through .ISP presets on the card, 32 bundled, with a tone curve per preset and grain on stills.
 
 </details>
 
@@ -83,15 +83,15 @@ Unofficial; only for the OM-5 Mark II on firmware 1.1. Updating copies the relea
 
 Korean menus, Hybrid Shutter and, since v0.4.6, Quasi LUT looks converted from .cube, .xmp or Lightroom files on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and AF/metering buttons. All beta; the 0.4.7 changes are emulator-tested only.
 
-**dbv0.4.7**
+**dbv0.4.8a**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Upstream calls this a beta. The notes mark the new Quasi LUT controls, interface port and AF change as emulator-tested and unverified on hardware.
+Upstream marks these experimental; the notes make no camera-test claim and say the IS pilot may conflict with other features.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7)
+[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

@@ -4,11 +4,11 @@
 
 Archived development handover (alpha8 to v0.3.0-dev14): owner camera reports for the dev packages of 19 and 20 November (split tone, Black/White, an unchecked-copy boot loop, colour grain shelved), the v0.2.0-alpha1 result, and emulator-only branches of 27 to 29 November (background loading at start-up, a card block, OM-3 parity phase 2).
 
-**[Open original source](https://github.com/xulfr/caduceus-om5/blob/447ae5450dc15fa9311cee5a1742b8aae083290b/docs/archive/HANDOVER-2026-12-03.md)**
+**[Open original source](https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/docs/archive/HANDOVER-2026-12-03.md)**
 
 **Kind:** github file. **Locator:** docs/archive/HANDOVER-2026-12-03.md (HANDOVER.md until 2026-12-03).
 
-**Revision / release:** `447ae5450dc15fa9311cee5a1742b8aae083290b`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
+**Revision / release:** `c3b741522e78fdd0c3ab3821f033c5873dc71668`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-13.
 
 **Publication:** public. Attributed synthesis of upstream documentation.
 

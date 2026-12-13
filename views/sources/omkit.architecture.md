@@ -2,16 +2,16 @@
 
 # OMKit architecture
 
-How the loader, core, driver and modules fit together: card files, boot sequence, hooks, services and failure handling.
+How the loader, core, driver and modules fit together: card files, boot sequence, hooks, services, failure handling, and from 0.3.0 the driver's memory map with lent spare memory under a guard.
 
-**[Open original source](https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/architecture.md)**
+**[Open original source](https://github.com/necrostaz/omkit/blob/37633e39c7a3c647111ba63f62dec944af2f1c07/docs/architecture.md)**
 
 **Kind:** github file. **Locator:** docs/architecture.md.
 
-**Revision / release:** `cc55893a23cefe05b9b0203cc52c7625a0e51114`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `37633e39c7a3c647111ba63f62dec944af2f1c07`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omkit.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/omkit.yaml) · Substantively reviewed: 2026-12-13.

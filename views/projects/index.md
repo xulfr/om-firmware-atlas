@@ -33,13 +33,13 @@ Independent projects by members of the community, each with its own home, mainta
 
 Film looks and a full colour editor, built into the OM SYSTEM OM-3.
 
-Centre lines in the grid list · Films that follow the card · Your films in Picture Mode
+Peaking from the menu · Dials and the Fn lever · SD card build
 { .card-features }
 
 For: OM-3
 { .card-cameras }
 
-Latest: v0.41-beta7 (pre-release), 1 Dec 2026
+Latest: v0.41.1, 12 Dec 2026
 { .card-meta }
 
 </div>
@@ -59,7 +59,7 @@ On-camera look editor (HSLFX) · 29 film simulations · Colour mix and base curv
 For: PEN E-P7
 { .card-cameras }
 
-Latest: v0.36.1, 29 Nov 2026
+Latest: v0.37, 11 Dec 2026
 { .card-meta }
 
 </div>
@@ -93,30 +93,13 @@ Latest: v0.2.0-alpha1 (pre-release), 20 Nov 2026
 
 A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II.
 
-Card-loaded plugins · Settings tab L in the Custom menu · Pre-capture
+Custom looks · Card-loaded plugins · Settings tab L in the Custom menu
 { .card-features }
 
 For: OM-D E-M10 Mark II
 { .card-cameras }
 
 Mod
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md){ .card-title }
-
-Pick firmware mods for the E-M1 Mark III and build your own update file.
-
-Panorama 65:24 · Focus stacking with any lens · Key Line II in black and white
-{ .card-features }
-
-For: OM-D E-M1 Mark III
-{ .card-cameras }
-
-Latest: mod-builder-1.26, 4 Dec 2026
 { .card-meta }
 
 </div>
@@ -133,7 +116,7 @@ Film looks in the ART Filter menu · Film looks on the Color Creator wheel · Sh
 For: OM-D E-M10 Mark IV
 { .card-cameras }
 
-Latest: v0.1.0, 4 Dec 2026
+Latest: v0.4.0, 13 Dec 2026
 { .card-meta }
 
 </div>
@@ -144,13 +127,47 @@ Latest: v0.1.0, 4 Dec 2026
 
 Film simulations, interval shooting, focus peaking and a level gauge for the PEN E-PM2.
 
-Film simulations · Interval shooting · Level gauge
+Mysets on Fn and the top menu · Film simulations · Interval shooting
 { .card-features }
 
 For: PEN E-PM2
 { .card-cameras }
 
-Latest: v2026.12.02-rc.1 (pre-release), 2 Dec 2026
+Latest: v2026.12.11, 11 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[OMKit](omkit.md){ .card-title }
+
+A loader flashed once, then core, modules and settings from the SD card. OM-5 Mark II.
+
+Lenses on stills · Card-loaded core and modules · Creative profiles (CREATPRF)
+{ .card-features }
+
+For: OM-5 Mark II
+{ .card-cameras }
+
+Latest: v0.3.0, 10 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md){ .card-title }
+
+Pick firmware mods for the E-M1 Mark III and build your own update file.
+
+2:1 aspect · Digital Teleconverter 1x, 2x and 3x · Menu highlight colour and overlay transparency
+{ .card-features }
+
+For: OM-D E-M1 Mark III
+{ .card-cameras }
+
+Latest: mod-builder-1.32, 10 Dec 2026
 { .card-meta }
 
 </div>
@@ -167,24 +184,7 @@ Panasonic aperture rings · Korean menus · Quasi-LUT and DBLink
 For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III
 { .card-cameras }
 
-Latest: dbv0.4.7, 28 Nov 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[OMKit](omkit.md){ .card-title }
-
-A loader flashed once, then core, modules and settings from the SD card. OM-5 Mark II.
-
-Card-loaded core and modules · Creative profiles (CREATPRF) · Film look (FILMLOOK)
-{ .card-features }
-
-For: OM-5 Mark II
-{ .card-cameras }
-
-Latest: v0.2.0, 27 Nov 2026
+Latest: dbv0.4.8a, 7 Dec 2026
 { .card-meta }
 
 </div>
@@ -212,10 +212,27 @@ Latest: v94, 24 Nov 2026
 
 Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
 
-Card-loaded plugins · Film looks · Looks fitted to Lightroom presets
+MySet · Card-loaded plugins · Film looks
 { .card-features }
 
 For: PEN E-PL3, OM-D E-M10 Mark II
+{ .card-cameras }
+
+Mod
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[firmware-ep7 (phocean)](phocean-ep7.md){ .card-title }
+
+Profile lever without the list, JPEG-only COLOR/MONO profiles and a free dial for manual lenses. PEN E-P7.
+
+Profile lever applies the last profile · JPEG only on COLOR and MONO profiles · Free dial for lenses without contacts in mode M
+{ .card-features }
+
+For: PEN E-P7
 { .card-cameras }
 
 Mod
@@ -276,6 +293,23 @@ For: OM-D E-M5 Mark III, OM-5, OM-5 Mark II
 { .card-cameras }
 
 Research
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[Ghidra MN103 processor module](ghidra-mn103.md){ .card-title }
+
+Read MN103 camera firmware in Ghidra, with the decompiler.
+
+MN103 disassembly and decompiler · Pointer-register calling convention · Firmware sections and register names
+{ .card-features }
+
+For: OM-D E-M5 Mark III, OM-5, OM-5 Mark II, PEN-F, PEN E-P7
+{ .card-cameras }
+
+Latest: v1.0.0, 11 Dec 2026
 { .card-meta }
 
 </div>
@@ -361,23 +395,6 @@ For: OM-5, OM-3
 { .card-cameras }
 
 Reference
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[Ghidra MN103 processor module](ghidra-mn103.md){ .card-title }
-
-Read MN103 camera firmware in Ghidra, with the decompiler.
-
-MN103 disassembly and decompiler · Pointer-register calling convention · Firmware sections and register names
-{ .card-features }
-
-For: OM-D E-M5 Mark III, OM-5, OM-5 Mark II, PEN-F, PEN E-P7
-{ .card-cameras }
-
-Tool
 { .card-meta }
 
 </div>

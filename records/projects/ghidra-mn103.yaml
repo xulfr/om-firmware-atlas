@@ -10,9 +10,10 @@ records:
   - source.ep7.rea
   - source.gmn103.ptrregs
   - source.tooling.ghidra-rare
+  - source.gmn103.v100
   topics:
   - tooling
-  last_reviewed: '2026-12-06'
+  last_reviewed: '2026-12-13'
   url: https://github.com/nsud-dev/ghidra-mn103
   kind: tool
   camera_ids: &id001
@@ -22,8 +23,9 @@ records:
   - camera.pen-f
   - camera.ep7
   contribution_home: https://github.com/nsud-dev/ghidra-mn103/issues
-  status_summary: Built and checked against E-M5 III 1.7 block 0, with the import steps also run on OM-5 1.2.
-    The processor module is not camera-specific; it applies to any body whose main CPU is MN103 (AM33-2).
+  status_summary: v1.0.0 (2026-12-11) is the first release, an installable Ghidra extension. It was built and checked
+    against E-M5 III 1.7 block 0, with the import steps also run on OM-5 1.2. The processor module is not
+    camera-specific; it applies to any body whose main CPU is MN103 (AM33-2), and now also opens MN10300 ELF files.
   related_projects:
   - project.em5-iii-notes
   tagline: Read MN103 camera firmware in Ghidra, with the decompiler.
@@ -94,3 +96,23 @@ records:
     status: released
     since: null
     source_ref: source.gmn103.readme
+  releases:
+  - tag: v1.0.0
+    title: v1.0.0
+    date: '2026-12-11'
+    url: https://github.com/nsud-dev/ghidra-mn103/releases/tag/v1.0.0
+    prerelease: false
+    camera_ids:
+    - camera.em5-iii
+    - camera.om5
+    - camera.om5-ii
+    - camera.pen-f
+    - camera.ep7
+    highlights:
+    - "First release: a ZIP to install in Ghidra with File > Install Extensions, built with Ghidra 11.4.2 (Java 21)
+      and the newest Ghidra (Java 25)."
+    - Decoding checked against GNU objdump on all 14.1 million instruction positions of a 25 MB camera firmware block
+      and 3.2 million random encodings, with no differences; 64 hand-computed emulator cases and a calling-convention
+      check.
+    - MN10300 ELF files now open with this language.
+    source_ref: source.gmn103.v100
