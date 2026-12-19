@@ -17,6 +17,7 @@ E142 · Stock firmware 1.1 · build 1100
 - [Olympus firmware research](../projects/oly-fw-analysis.md#for-ep7) · [Repository or project home](https://github.com/fishcu/oly_fw_analysis)
 - [OM-Emu](../projects/om-emu.md#for-ep7) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-ep7) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
+- [om-usb](../projects/om-usb.md#for-ep7) · [Repository or project home](https://github.com/r-hg/om-usb)
 
 ## Claims and test evidence { #evidence }
 
@@ -34,9 +35,28 @@ Availability · published release
 
 </div>
 
+<div class="evidence-entry" markdown="1">
+
+**Camera test · reported working** · [E-P7 om-usb 1.0 (U5f): camera and automation tests](../evidence/ep7-om-usb-u5f.md)
+
+partial report · release label only
+{ .observation-meta }
+
+Claim · [E-P7 control from a PC over USB, om-usb 1.0](../capabilities/ep7-om-usb-v10.md)
+
+Project and build · [om-usb](../projects/om-usb.md#for-ep7) / v1.0
+
+Availability · published release
+
+</div>
+
 </div>
 
 Results belong to the named project and package. Emulator output does not establish physical-camera behaviour.
+
+### Other observations
+
+- **Camera test · reported working** · [E-P7 om-usb test builds U5a to U5e: session, live view and recovery](../evidence/ep7-om-usb-u5-test-builds.md)
 
 ## Firmware and technical reference { #platform }
 
@@ -54,6 +74,9 @@ Results belong to the named project and package. Emulator output does not establ
 - [Main program CPU base](../reference/ep7-1100.main-cpu-base.md)
 - [malloc](../reference/ep7-1100.malloc.md)
 - [Property getter](../reference/ep7-1100.property-getter.md)
+- [USB (PTP) command switch](../reference/ep7-1100.ptp-dispatch.md)
+- [USB (PTP) command registration](../reference/ep7-1100.ptp-register.md)
+- [Developer command names (api, starttimer, stoptimer)](../reference/ep7-1100.sdk-command-names.md)
 - [Section 1 free tail](../reference/ep7-1100.section-1-tail.md)
 - [Section loader](../reference/ep7-1100.section-loader.md)
 - [Section descriptor table](../reference/ep7-1100.section-table.md)
@@ -70,5 +93,6 @@ Results belong to the named project and package. Emulator output does not establ
 ## Sources and record
 
 - [Caduceus E-P7 overview](../sources/ep7.readme.md)
+- [om-usb overview](../sources/om-usb.readme.md)
 
 [Canonical record](../../records/cameras/ep7.yaml) · Substantively reviewed: 2026-11-17.

@@ -83,6 +83,7 @@ records:
   - source.fenykl.fwapi
   - source.epm2.slow-boot
   - source.epm2.load-order
+  - source.om-usb.porting
   topics:
   - patching
   - platform
@@ -155,6 +156,11 @@ records:
     project_id: project.epm2mod
     summary: 'E-PM2 1.6: five film simulations'' jump tables also led into segment 2. With it not copied, cold-start-fix
       faulted in 50 of 210 harness cases and film-tables-fix in none.'
+  - method: physical-camera
+    source_ref: source.om-usb.porting
+    project_id: project.om-usb
+    summary: 'E-P7 1.1: one om-usb build restarted at every switch-on because a hook in an early section ran before the
+      later section it called was loaded. The project now tests the loaded flag first.'
   conflicts: []
   upstream_detail: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md
 - type: reference

@@ -1,0 +1,133 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om-usb
+  title: om-usb
+  summary: Controls a PEN E-P7 from a Windows PC over USB while the camera keeps working, with a simulator and a porting guide.
+  source_refs:
+  - source.om-usb.readme
+  - source.om-usb.guide
+  - source.om-usb.acceptance
+  - source.om-usb.protocol
+  - source.om-usb.porting
+  - source.om-usb.integration
+  - source.om-usb.automation
+  - source.om-usb.v10
+  topics:
+  - capture
+  - tooling
+  - patching
+  last_reviewed: '2026-12-19'
+  url: https://github.com/r-hg/om-usb
+  kind: mod
+  camera_ids:
+  - camera.ep7
+  contribution_home: https://github.com/r-hg/om-usb/issues
+  related_projects:
+  - project.caduceus-ep7
+  - project.omkit
+  - project.om-emu
+  - project.em5-iii-notes
+  - project.caduceus-om5
+  - project.caduceus-om3
+  status_summary: First release, 1.0 (firmware build U5f), on 2026-12-19 for the E-P7 on firmware 1.1. The project reports
+    camera tests on one E-P7 and one Windows 11 PC and calls itself lightly tested. No other camera has a build.
+  tagline: PC control of a PEN E-P7 over USB, by hand, by script or with an AI assistant.
+  description:
+  - om-usb adds two USB commands to the stock E-P7 1.1 firmware and pairs them with a Windows program. The camera leaves
+    its USB screen and runs the normal shooting app while the link stays open, so the camera's own buttons and the PC work
+    at the same time.
+  - No firmware is distributed. A builder applies an edit list to the maker's own download and checks the result. A
+    separate tool merges om-usb into another E-P7 mod; the project says no merged build has run on a camera yet.
+  - The porting guide sets out the work in stages with a test for each, and maps where the hooks appear to be in the OM-5
+    1.2, E-M5 Mark III 1.7, E-M1 Mark II 3.7, E-M1 Mark III 1.6 and E-M1X 2.4. Those maps are static matches; nobody has
+    built a port.
+  - The README credits Caduceus for the E-P7 for four edits (15 bytes) and routine names, and OMKit for the USB test loop
+    design.
+  maintainers:
+  - label: r-hg
+    url: https://github.com/r-hg
+  links:
+  - label: Overview and limitations
+    url: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/README.md
+  - label: User guide
+    url: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/GUIDE.md
+  - label: What was tested on a camera
+    url: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/CAMERA-ACCEPTANCE.md
+  - label: Porting guide
+    url: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/PORTING.md
+  - label: Using it with another E-P7 mod
+    url: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/FIRMWARE-INTEGRATION.md
+  features:
+  - name: Buttons, dials and menus from the PC
+    summary: The PC presses the camera's own buttons and walks its menus. Format, reset, erase, pairing and firmware update
+      are refused.
+    camera_ids:
+    - camera.ep7
+    status: released
+    since: v1.0
+    capability_id: capability.ep7-om-usb-v10
+    source_ref: source.om-usb.acceptance
+  - name: Live view, screens and focus boxes on the PC
+    summary: Live view runs on the rear screen and the PC together, with the camera's menus and the focus boxes it picks.
+      Face and movie tracking boxes are not shown.
+    camera_ids:
+    - camera.ep7
+    status: released
+    since: v1.0
+    source_ref: source.om-usb.acceptance
+  - name: Photos, aperture, shutter speed and ISO
+    summary: The PC takes photos, copies and checks them, and sets aperture, shutter speed and ISO for the session.
+    camera_ids:
+    - camera.ep7
+    status: released
+    since: v1.0
+    source_ref: source.om-usb.acceptance
+  - name: Scripts, command line and local web interface
+    summary: Repeatable scripts that read the camera's state before each press, for testing firmware or driving the camera
+      with an AI assistant.
+    camera_ids:
+    - camera.ep7
+    status: released
+    since: v1.0
+    source_ref: source.om-usb.automation
+  - name: Simulator
+    summary: The same app and scripts run against a simulated camera, with no E-P7 or firmware needed.
+    camera_ids:
+    - camera.ep7
+    status: released
+    since: v1.0
+    source_ref: source.om-usb.automation
+  - name: Merging with other E-P7 mods
+    summary: A tool adds om-usb to an existing E-P7 1.1 mod and reports overlaps. The result has not run on a camera.
+    camera_ids:
+    - camera.ep7
+    status: testing
+    since: v1.0
+    source_ref: source.om-usb.integration
+  - name: Shooting mode from the PC and an SD card loader
+    summary: Planned for 1.1. In 1.0 a person turns the mode dial, and every update needs a flash.
+    camera_ids:
+    - camera.ep7
+    status: planned
+    source_ref: source.om-usb.readme
+  releases:
+  - tag: v1.0
+    title: om-usb 1.0
+    date: '2026-12-19'
+    url: https://github.com/r-hg/om-usb/releases/tag/v1.0
+    prerelease: false
+    camera_ids:
+    - camera.ep7
+    installation:
+      camera.ep7:
+        firmware_id: firmware.ep7-1100
+        url: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/GUIDE.md
+    highlights:
+    - First release, firmware build U5f, for the PEN E-P7 on firmware 1.1.
+    - Buttons, menus, live view, screen copies, settings and photos over USB, from an app, a script or an AI assistant.
+    - Includes a simulator, a merge tool for other E-P7 mods and a porting guide with maps for five other cameras.
+    warning: Build it yourself from the official 1.1 file. It changes the camera's firmware, which can permanently damage a
+      camera, and it was tested on one E-P7 only. Pulling the cable while connected restarts the camera. The PC cannot
+      change the shooting mode, open playback or start a video.
+    source_ref: source.om-usb.v10

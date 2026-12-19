@@ -81,8 +81,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/ep7.yaml": {
-      "approx_tokens": 121,
-      "bytes": 482,
+      "approx_tokens": 132,
+      "bytes": 526,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/epl3.yaml": {
@@ -158,6 +158,11 @@
     "records/capabilities/ep7/ep7-hsl.yaml": {
       "approx_tokens": 169,
       "bytes": 673,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/capabilities/ep7/ep7-om-usb.yaml": {
+      "approx_tokens": 329,
+      "bytes": 1313,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/capabilities/epl3/epl3-fovea-loader.yaml": {
@@ -298,6 +303,11 @@
     "records/evidence/fovea.yaml": {
       "approx_tokens": 432,
       "bytes": 1727,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/evidence/om-usb.yaml": {
+      "approx_tokens": 989,
+      "bytes": 3954,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/evidence/om10mi-mods.yaml": {
@@ -470,6 +480,11 @@
       "bytes": 3623,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/projects/om-usb.yaml": {
+      "approx_tokens": 1468,
+      "bytes": 5872,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/projects/om10mi-mods.yaml": {
       "approx_tokens": 2626,
       "bytes": 10503,
@@ -583,6 +598,11 @@
     "records/sources/manual.yaml": {
       "approx_tokens": 170,
       "bytes": 677,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/sources/om-usb.yaml": {
+      "approx_tokens": 1299,
+      "bytes": 5196,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/om10mi-mods.yaml": {

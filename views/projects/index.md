@@ -106,6 +106,23 @@ Mod
 
 <div class="project-card" markdown="1">
 
+[om-usb](om-usb.md){ .card-title }
+
+PC control of a PEN E-P7 over USB, by hand, by script or with an AI assistant.
+
+Buttons, dials and menus from the PC · Live view, screens and focus boxes on the PC · Photos, aperture, shutter speed and ISO
+{ .card-features }
+
+For: PEN E-P7
+{ .card-cameras }
+
+Latest: v1.0, 19 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [Caduceus for E-M10 Mark IV](caduceus-em10-iv.md){ .card-title }
 
 Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.

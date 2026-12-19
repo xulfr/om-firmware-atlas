@@ -38,6 +38,11 @@ Individual observations from physical cameras, emulators and code inspection, wi
 - [E-M5 III 1.7: UVC webcam enumerates and streams](em5-iii-uvc-enumerate-stream.md) · Camera test · reported working · 20 Oct 2026
 - [E-M5 III 1.7: focus stacking with a non-listed lens](em5-iii-focus-stacking-camera.md) · Camera test · reported working · 19 Oct 2026
 
+## PEN E-P7
+
+- [E-P7 om-usb 1.0 (U5f): camera and automation tests](ep7-om-usb-u5f.md) · Camera test · reported working · 19 Dec 2026
+- [E-P7 om-usb test builds U5a to U5e: session, live view and recovery](ep7-om-usb-u5-test-builds.md) · Camera test · reported working · 19 Dec 2026
+
 ## PEN E-PL3
 
 - [E-PL3 fovea loader: developers' camera](epl3-fovea-loader.md) · Camera test · reported working · 6 Dec 2026

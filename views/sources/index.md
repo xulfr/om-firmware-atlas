@@ -244,6 +244,14 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [OM-5 Mark II JP English research overview](jpen.readme.md) | What the resource-only r01 changes, its exact hashes, the installation account and the evidence limits. |
 | [OM-5 Mark II JP English validation and limits](jpen.validation.md) | Offline tests, earlier AI-assisted reviews, om-emu string lookups and updater findings, and what remains unverified, including recovery after a damaged resource. |
 | [Historical manual updates](manual.readme.md) | SD update research and explicitly obsolete static download links. |
+| [om-usb camera test record](om-usb.acceptance.md) | Camera tests on 18 and 19 December 2026 with the build each row used, failures, untested areas and known gaps. |
+| [om-usb automation guide](om-usb.automation.md) | Script steps, command line, local web interface and the simulator. |
+| [om-usb user guide](om-usb.guide.md) | Build from the official E-P7 1.1 download, card update steps, expected package SHA-256, connecting, daily use and going back to stock. |
+| [om-usb with other E-P7 mods](om-usb.integration.md) | Merge tool, the code, memory, task and USB command numbers om-usb uses, and how to resolve overlaps. |
+| [om-usb porting guide](om-usb.porting.md) | Staged port method, rules learned from camera restarts and the hook table for the E-P7 with matches in five other firmwares. |
+| [om-usb USB protocol 2](om-usb.protocol.md) | The two added USB commands, session phases, screen and live view reads, actions and refusals. |
+| [om-usb overview](om-usb.readme.md) | What it does, limitations, supported camera, how the session works, plans for 1.1, licence and credits. |
+| [om-usb 1.0 release notes](om-usb.v10.md) | First release, for the E-P7 on firmware 1.1: scope, limitations and what is not in 1.0. |
 | [om10mi-mods changes](om10mi.changelog.md) | Version history through 94, the known limits of 94 and the User Hue reset on each look's own page. |
 | [om10mi-mods colour wheel guide](om10mi.color-wheel.md) | Colour wheel in Color Creator at the ART dial (since 87): controls, value ranges, mode guide, the moved art filters, the version 94 viewfinder centring and known limits. |
 | [om10mi-mods development and testing method](om10mi.development.md) | Licence boundaries, the build and test workflow, the verification ladder (byte oracle, census, emulation, mutants, dual audits) and a worked example. |

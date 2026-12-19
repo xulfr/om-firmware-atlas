@@ -1,0 +1,95 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.ep7-1100.ptp-register
+  title: USB (PTP) command registration
+  summary: "Where the stock code registers GetDeviceInfo; om-usb adds its two USB commands here."
+  source_refs:
+  - source.om-usb.porting
+  - source.om-usb.acceptance
+  topics:
+  - patching
+  - capture
+  last_reviewed: '2026-12-19'
+  category: hook-site
+  camera_ids:
+  - camera.ep7
+  firmware_ids:
+  - firmware.ep7-1100
+  address:
+    space: runtime-cached
+    value: '0x60c409d0'
+  note: "om-usb uses command numbers 94BC (read) and 94BD (act). The porting guide lists a strong match for this site in the E-M5 Mark III 1.7 and several candidates in four other firmwares."
+  observations:
+  - method: static-analysis
+    source_ref: source.om-usb.porting
+    project_id: project.om-usb
+    summary: "Listed in the hook table as the line that registers GetDeviceInfo."
+  - method: physical-camera
+    source_ref: source.om-usb.acceptance
+    project_id: project.om-usb
+    summary: "om-usb 1.0 sessions, which depend on the two added commands, ran on one E-P7."
+  conflicts: []
+  upstream_detail: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/PORTING.md#every-hook-with-what-we-found
+- type: reference
+  id: reference.ep7-1100.ptp-dispatch
+  title: USB (PTP) command switch
+  summary: "Every incoming USB command passes here before its handler is looked up."
+  source_refs:
+  - source.om-usb.porting
+  - source.om-usb.acceptance
+  topics:
+  - patching
+  - capture
+  last_reviewed: '2026-12-19'
+  category: hook-site
+  camera_ids:
+  - camera.ep7
+  firmware_ids:
+  - firmware.ep7-1100
+  address:
+    space: runtime-cached
+    value: '0x60c45d43'
+  note: "Nearby sites in the same table: maker-command lookup 0x60c45daf, unsupported-command reply 0x60c45ddb, response send 0x60c45e32, cable-pulled store 0x60c45cc7."
+  observations:
+  - method: static-analysis
+    source_ref: source.om-usb.porting
+    project_id: project.om-usb
+    summary: "Listed in the hook table as the command switch, before the handler lookup."
+  - method: physical-camera
+    source_ref: source.om-usb.acceptance
+    project_id: project.om-usb
+    summary: "om-usb 1.0, which hooks this switch, ran USB sessions on one E-P7."
+  conflicts: []
+  upstream_detail: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/PORTING.md#every-hook-with-what-we-found
+- type: reference
+  id: reference.ep7-1100.sdk-command-names
+  title: Developer command names (api, starttimer, stoptimer)
+  summary: "Name table entries for the sdk api developer commands, which om-usb switches off to reuse their code."
+  source_refs:
+  - source.om-usb.integration
+  - source.om-usb.acceptance
+  topics:
+  - patching
+  - tooling
+  last_reviewed: '2026-12-19'
+  category: table
+  camera_ids:
+  - camera.ep7
+  firmware_ids:
+  - firmware.ep7-1100
+  address:
+    space: runtime-cached
+    value: '0x60a9a918'
+  note: "om-usb places code in 0x607da1f4-0x607db964, 0x607e10b8-0x607e1aef, 0x607e2610-0x607e3e91 and 0x607e5410-0x607e67ef. A mod that still uses the sdk api commands, or that space, cannot share a build with it."
+  observations:
+  - method: static-analysis
+    source_ref: source.om-usb.integration
+    project_id: project.om-usb
+    summary: "Lists the three entries, the code ranges behind them and the conflict with mods that use sdk api."
+  - method: physical-camera
+    source_ref: source.om-usb.acceptance
+    project_id: project.om-usb
+    summary: "om-usb 1.0, with its code in this space, ran on one E-P7."
+  conflicts: []
+  upstream_detail: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/FIRMWARE-INTEGRATION.md#3-what-om-usb-uses

@@ -35,7 +35,10 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Dead EVF gamma tables | runtime-cached | `0x601de13c..0x601e3b3c` | free-space | camera-confirmed | [d3] |
 | Section 1 free tail | runtime-cached | `0x602108ec..0x60211000` | free-space | camera-confirmed | [d3] |
 | Settings id table | runtime-cached | `0x604d6c14` | table | single-source | [d5] |
+| Developer command names (api, starttimer, stoptimer) | runtime-cached | `0x60a9a918` | table | camera-confirmed | [d6] |
 | Settings facade vtable | runtime-cached | `0x60acb0dc` | table | single-source | [d5] |
+| USB (PTP) command registration | runtime-cached | `0x60c409d0` | hook-site | camera-confirmed | [d7] |
+| USB (PTP) command switch | runtime-cached | `0x60c45d43` | hook-site | camera-confirmed | [d7] |
 | Card updater task | runtime-cached | `0x60c95bab` | function | camera-confirmed | [d4] |
 | Update file validator | runtime-cached | `0x60c964c1` | function | single-source | [d4] |
 | Section loaded mask | runtime-uncached | `0xa272e420` | data | single-source | [d3] |
@@ -45,5 +48,7 @@ Exact-build facts only: never apply an address to another build or body. Status:
 [d3]: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md#2-the-main-program
 [d4]: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md#1-the-firmware-package
 [d5]: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md#3-the-settings-system
+[d6]: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/FIRMWARE-INTEGRATION.md#3-what-om-usb-uses
+[d7]: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/PORTING.md#every-hook-with-what-we-found
 
-Records: [ep7-1100-boot.yaml](../../../records/reference/ep7-1100-boot.yaml), [ep7-1100-routines.yaml](../../../records/reference/ep7-1100-routines.yaml), [ep7-1100.yaml](../../../records/reference/ep7-1100.yaml), [hazards.yaml](../../../records/reference/hazards.yaml).
+Records: [ep7-1100-boot.yaml](../../../records/reference/ep7-1100-boot.yaml), [ep7-1100-routines.yaml](../../../records/reference/ep7-1100-routines.yaml), [ep7-1100-usb.yaml](../../../records/reference/ep7-1100-usb.yaml), [ep7-1100.yaml](../../../records/reference/ep7-1100.yaml), [hazards.yaml](../../../records/reference/hazards.yaml).
