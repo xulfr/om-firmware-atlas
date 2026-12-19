@@ -38,6 +38,7 @@ features:
   feature.capture.focus-stacking-any-lens: {title: Focus stacking with any lens, topic: capture}
   feature.capture.nd-preview: {title: Live ND live-view simulation, topic: capture}
   feature.connectivity.uvc-webcam: {title: USB webcam (UVC), topic: capture}
+  feature.connectivity.usb-control: {title: Camera control from a PC over USB, topic: capture}
   feature.tooling.debug-shell: {title: Debug shell and network, topic: tooling}
   feature.settings.native-rows-saved: {title: Native menu rows with saved mod settings, topic: patching}
   feature.controls.aperture-ring: {title: Panasonic lens aperture ring, topic: capture}

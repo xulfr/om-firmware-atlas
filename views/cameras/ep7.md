@@ -17,6 +17,34 @@ Model E142
 
 <section class="model-panel" markdown="1">
 
+## om-usb { #om-usb }
+
+Buttons, dials and menus from the PC, Live view, screens and focus boxes on the PC, Photos, aperture, shutter speed and ISO.
+
+**v1.0** · Stock firmware 1.1
+{ .release-scope }
+
+[Camera test · reported working](../evidence/ep7-om-usb-u5f.md) (partial report)
+
+Build it yourself from the official 1.1 file. It changes the camera's firmware, which can permanently damage a camera, and it was tested on one E-P7 only. Pulling the cable while connected restarts the camera. The PC cannot change the shooting mode, open playback or start a video.
+{ .release-warning }
+
+[Install guide](https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/GUIDE.md){ .btn .btn-primary } · [Release notes & files](https://github.com/r-hg/om-usb/releases/tag/v1.0)
+
+<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+
+- **Buttons, dials and menus from the PC.** The PC presses the camera's own buttons and walks its menus. Format, reset, erase, pairing and firmware update are refused.
+- **Live view, screens and focus boxes on the PC.** Live view runs on the rear screen and the PC together, with the camera's menus and the focus boxes it picks. Face and movie tracking boxes are not shown.
+- **Photos, aperture, shutter speed and ISO.** The PC takes photos, copies and checks them, and sets aperture, shutter speed and ISO for the session.
+
+</details>
+
+[Full project details](../projects/om-usb.md#for-ep7)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
 ## Caduceus for E-P7 { #caduceus-ep7 }
 
 On-camera look editor (HSLFX), 29 film simulations, Colour mix and base curve.

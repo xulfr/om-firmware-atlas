@@ -1,0 +1,131 @@
+schema_version: 1
+records:
+- type: source
+  id: source.om-usb.readme
+  title: om-usb overview
+  summary: "What it does, limitations, supported camera, how the session works, plans for 1.1, licence and credits."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-19'
+  url: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/README.md
+  source_kind: github-file
+  upstream_repo: r-hg/om-usb
+  revision: 418933a2fd43934cf792e99baaefdc87105eb316
+  locator: README.md
+  retrieved_on: '2026-12-19'
+  last_checked: '2026-12-19'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.om-usb.guide
+  title: om-usb user guide
+  summary: "Build from the official E-P7 1.1 download, card update steps, expected package SHA-256, connecting, daily use and going back to stock."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-19'
+  url: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/GUIDE.md
+  source_kind: github-file
+  upstream_repo: r-hg/om-usb
+  revision: 418933a2fd43934cf792e99baaefdc87105eb316
+  locator: docs/GUIDE.md
+  retrieved_on: '2026-12-19'
+  last_checked: '2026-12-19'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.om-usb.acceptance
+  title: om-usb camera test record
+  summary: "Camera tests on 18 and 19 December 2026 with the build each row used, failures, untested areas and known gaps."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-19'
+  url: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/CAMERA-ACCEPTANCE.md
+  source_kind: github-file
+  upstream_repo: r-hg/om-usb
+  revision: 418933a2fd43934cf792e99baaefdc87105eb316
+  locator: docs/CAMERA-ACCEPTANCE.md
+  retrieved_on: '2026-12-19'
+  last_checked: '2026-12-19'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.om-usb.protocol
+  title: om-usb USB protocol 2
+  summary: "The two added USB commands, session phases, screen and live view reads, actions and refusals."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-19'
+  url: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/PROTOCOL.md
+  source_kind: github-file
+  upstream_repo: r-hg/om-usb
+  revision: 418933a2fd43934cf792e99baaefdc87105eb316
+  locator: docs/PROTOCOL.md
+  retrieved_on: '2026-12-19'
+  last_checked: '2026-12-19'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.om-usb.porting
+  title: om-usb porting guide
+  summary: "Staged port method, rules learned from camera restarts and the hook table for the E-P7 with matches in five other firmwares."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-19'
+  url: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/PORTING.md
+  source_kind: github-file
+  upstream_repo: r-hg/om-usb
+  revision: 418933a2fd43934cf792e99baaefdc87105eb316
+  locator: docs/PORTING.md
+  retrieved_on: '2026-12-19'
+  last_checked: '2026-12-19'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.om-usb.integration
+  title: om-usb with other E-P7 mods
+  summary: "Merge tool, the code, memory, task and USB command numbers om-usb uses, and how to resolve overlaps."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-19'
+  url: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/FIRMWARE-INTEGRATION.md
+  source_kind: github-file
+  upstream_repo: r-hg/om-usb
+  revision: 418933a2fd43934cf792e99baaefdc87105eb316
+  locator: docs/FIRMWARE-INTEGRATION.md
+  retrieved_on: '2026-12-19'
+  last_checked: '2026-12-19'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.om-usb.automation
+  title: om-usb automation guide
+  summary: "Script steps, command line, local web interface and the simulator."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-19'
+  url: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/automation/README.md
+  source_kind: github-file
+  upstream_repo: r-hg/om-usb
+  revision: 418933a2fd43934cf792e99baaefdc87105eb316
+  locator: automation/README.md
+  retrieved_on: '2026-12-19'
+  last_checked: '2026-12-19'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.om-usb.v10
+  title: om-usb 1.0 release notes
+  summary: "First release, for the E-P7 on firmware 1.1: scope, limitations and what is not in 1.0."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-19'
+  url: https://github.com/r-hg/om-usb/releases/tag/v1.0
+  source_kind: github-release
+  upstream_repo: r-hg/om-usb
+  revision: v1.0
+  locator: release notes
+  retrieved_on: '2026-12-19'
+  last_checked: '2026-12-19'
+  published_on: '2026-12-19'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.

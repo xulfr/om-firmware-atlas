@@ -6,6 +6,7 @@ records:
   summary: 'E142: original Caduceus project and a documented Ghidra/REA setup.'
   source_refs:
   - source.ep7.readme
+  - source.om-usb.readme
   topics: []
   last_reviewed: '2026-11-17'
   aliases:
@@ -21,4 +22,5 @@ records:
   - project.oly-fw-analysis
   - project.om-emu
   - project.ghidra-mn103
+  - project.om-usb
   coverage: initial-review

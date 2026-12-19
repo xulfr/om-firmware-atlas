@@ -213,7 +213,7 @@ E142
 
 E142: original Caduceus project and a documented Ghidra/REA setup.
 
-2 mods or ports, 2 with a release
+3 mods or ports, 3 with a release
 { .card-meta }
 
 </div>
@@ -340,13 +340,13 @@ Highlight and Shadow Control keeps separate values for every picture mode. It ca
 
 <div class="release-item" markdown="1">
 
-**OM-3**
+**PEN E-P7**
 { .release-model }
 
-[Caduceus for OM-3](../projects/caduceus-om3.md) · [v0.42-beta](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42-beta) · 16 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
+[om-usb](../projects/om-usb.md) · [v1.0](https://github.com/r-hg/om-usb/releases/tag/v1.0) · 19 Dec 2026
 { .release-head }
 
-Picture Mode's pages are reordered and drawn in the camera's own look, and Picture Mode can go on a button.
+First release, firmware build U5f, for the PEN E-P7 on firmware 1.1.
 
 </div>
 
