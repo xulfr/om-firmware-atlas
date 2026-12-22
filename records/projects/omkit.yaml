@@ -18,13 +18,14 @@ records:
   - source.omkit.isp-format
   - source.omkit.apps
   - source.omkit.releases
+  - source.omkit.livend
   topics:
   - patching
   - platform
   - colour
   - interfaces
   - tooling
-  last_reviewed: '2026-12-13'
+  last_reviewed: "2026-12-22"
   url: https://github.com/necrostaz/omkit
   kind: mod
   camera_ids:
@@ -36,7 +37,8 @@ records:
     loader patch running on their camera since 2026-10-30, and say the power-lever issue (#2) no longer happens with
     the 0.2.0 release build, though its mechanism is not proven. Wi-Fi and USB start paths are not verified, and the
     project calls itself young software. Caduceus for OM-5 and Caduceus for OM-3's SD card build both build on its
-    loader approach."
+    loader approach. On 2026-12-22 its main branch held unreleased work: Live ND32 and ND64, platform extensions, a hook
+    broker, a faster start and a fix for the profiles' Contrast row, which has no effect in 0.3.0."
   related_projects:
   - project.caduceus-om5
   - project.caduceus-om3
@@ -73,6 +75,20 @@ records:
   - label: OM-5 Mark II platform notes
     url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/README.md
   features:
+  - name: "Live ND32 and ND64"
+    summary: "The LIVEND module adds both steps to Live ND, up to 60 s. OMKit merges all 32 or 64 frames itself, because the camera holds only 16. The developers report test builds on a camera; the module is experimental and not in a release yet."
+    camera_ids:
+    - camera.om5-ii
+    status: in-development
+    since: null
+    source_ref: source.omkit.livend
+  - name: "Platform extensions and hook broker"
+    summary: "Extensions on the card can add hooks, events and services to core; every site they change is declared and checked before their code runs. Contributed from the Caduceus for OM-5 work and not in a release yet."
+    camera_ids:
+    - camera.om5-ii
+    status: in-development
+    since: null
+    source_ref: source.omkit.changelog
   - name: Lenses on stills
     summary: A lens item per film-look preset with six types (two monocles, soft focus, pinhole, zone plate and a
       sieve stop) in four variants, made from the RAW like Bloom and Halation. Off by default; the release notes make

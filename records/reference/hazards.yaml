@@ -249,6 +249,7 @@ records:
   - method: physical-camera
     source_ref: source.em1m3.mods
     project_id: project.em1-iii-mod-builder
-    summary: The author's mod list of 2026-11-24 says the HDR reboot is fixed and camera-tested.
+    summary: The author's mod list of 2026-11-24 said the HDR reboot was fixed and camera-tested; the list of 2026-12-21 keeps
+      only the original camera note.
   conflicts: []
   upstream_detail: https://github.com/dfeldt91-blip/E-M1-Miii/blob/64ebb28d23e4d5aa11d3350774aa9c76a137fea0/tools/patch_sharp_off.py

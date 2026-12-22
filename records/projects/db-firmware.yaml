@@ -19,11 +19,13 @@ records:
   - source.db.readme
   - source.db.release048
   - source.db.release048a
+  - source.db.release050
+  - source.db.release050a
   topics:
   - capture
   - colour
   - patching
-  last_reviewed: '2026-12-13'
+  last_reviewed: "2026-12-22"
   url: https://github.com/azqeurio/om-c-firmware
   kind: mod
   camera_ids:
@@ -34,13 +36,7 @@ records:
   - camera.pen-f
   - camera.em1-iii
   contribution_home: https://github.com/azqeurio/om-c-firmware/issues
-  status_summary: The latest GitHub release is v0.4.8a (2026-12-07), with Korean-only notes for an OM-1 Mark II
-    tracking experiment, an untested Panasonic lens IS pilot and a film-camera mode for the OM-5 Mark II. v0.4.8 beta
-    (2026-12-06), first listed by the support server on 2026-12-04, adds a Q-LUT button mode and film grain in Quasi
-    LUT across the newer bodies, Q-LUT on four older ones, an OM-1 Mark II port with 14-bit RAW and the new interface
-    on the E-M5 III; its notes make no camera-test claim. Quasi LUT reached the OM-5 Mark II in v0.4.6. The README
-    says the maintainer tests on real OM-1, OM-5 Mark II and E-M10 bodies only; other models are checked in offline
-    simulation.
+  status_summary: "The latest release is v0.5.0.a (2026-12-15), a day after 0.5.0. They improve tracking on the OM-1 family and OM-3, extend Panasonic Sync IS, which began as a pilot in 0.4.8.a, and refine the Back to Film mode; the notes call tracking and Sync IS experimental and ask for more checks of lens compatibility and saving. The v0.4.x release pages are no longer published, so links to them do not open. The README says only the OM-1, OM-5 Mark II and E-M10 series are tested on real cameras; every other body is checked by offline simulation. The app no longer downloads the stock firmware."
   related_projects: []
   tagline: Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to new burst
     rates.
@@ -52,9 +48,9 @@ records:
       files on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and
       AF/metering buttons. All beta; the 0.4.7 changes are emulator-tested only."
   - camera_id: camera.pen-f
-    note: "No PEN-F feature is catalogued."
+    note: "The 0.5.0 README lists the Panasonic aperture ring, an infrared red-blue swap and low infrared white balance for the PEN-F. The maintainer checks this body only by offline simulation."
   - camera_id: camera.em1-iii
-    note: "v0.4.6 lists Quasi-LUT and most of a new user interface for this body, both beta. The notes give no test result."
+    note: "The 0.5.0 README lists Quasi LUT, the OM-5 Mark II style interface, Hybrid shutter, a 5 GHz hotspot and focus stacking with any lens for this body. The maintainer checks it only by offline simulation."
   description:
   - db firmware (om-c-firmware) by azqeurio publishes beta firmware patches for a wide range of bodies,
     including the OM-1, OM-1 Mark II, OM-3, OM-5, OM-5 Mark II, E-M1 Mark III, E-M5 Mark III and PEN-F.
@@ -82,6 +78,30 @@ records:
   - label: Releases
     url: https://github.com/azqeurio/om-c-firmware/releases
   features:
+  - name: "Improved tracking"
+    summary: "Replaces C-AF+TR tracking on the OM-1 1.9, OM-1 Mark II 1.3 (and its OM-1 port) and OM-3 1.1, falling back to stock tracking after three read failures. The export asks for a reference file. Marked experimental."
+    camera_ids:
+    - camera.om3
+    status: beta
+    since: dbv0.5
+    source_ref: source.db.release050a
+  - name: "Panasonic Sync IS"
+    summary: "Links Panasonic O.I.S. lenses with body stabilisation, falling back to stock on a communication error. Also on the OM-1 family. Experimental: the notes say lens compatibility and saving need further checks."
+    camera_ids:
+    - camera.om5
+    - camera.om5-ii
+    - camera.om3
+    status: testing
+    since: dbv0.4.8a
+    source_ref: source.db.release050a
+  - name: "Back to Film"
+    summary: "A film-camera mode with ISO, frame count and look set first and a dial wind before each shot, kept until the frames are used up. For the OM-5 Mark II and the Mark II firmware port on the OM-5."
+    camera_ids:
+    - camera.om5-ii
+    - camera.om5
+    status: beta
+    since: dbv0.4.8a
+    source_ref: source.db.readme
   - name: Panasonic aperture rings
     summary: The aperture ring on Panasonic lenses that have one controls the aperture.
     camera_ids:
@@ -181,6 +201,42 @@ records:
     since: dbv0.4.2
     source_ref: source.db.release043b
   releases:
+  - tag: dbv0.5.0.a
+    title: "db firmware v0.5.0.a"
+    date: '2026-12-15'
+    url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a
+    prerelease: false
+    camera_ids:
+    - camera.om5
+    - camera.om5-ii
+    - camera.om3
+    - camera.ep7
+    - camera.pen-f
+    - camera.em1-iii
+    highlights:
+    - "Tracking improvements with subject-detection assist on the OM-1, OM-1 Mark II, its OM-1 port and the OM-3."
+    - "Panasonic Sync IS on the OM-1, OM-1 Mark II, OM-3, OM-5, OM-5 Mark II and both ports."
+    - "Q-LUT opens from the OM-3 creative dial or the E-P7 profile switch; colour grain and monotone on several bodies."
+    - "Fixes shutter sound on hybrid-shutter frames, and a wait that could delay saves on the OM-5 port."
+    warning: "Upstream marks tracking and Sync IS experimental and says Sync IS lens compatibility and saving need further verification. Only the OM-1, OM-5 Mark II and E-M10 series are tested on real cameras."
+    source_ref: source.db.release050a
+  - tag: dbv0.5
+    title: "db firmware 0.5.0"
+    date: '2026-12-14'
+    url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5
+    prerelease: false
+    camera_ids:
+    - camera.om5
+    - camera.om5-ii
+    - camera.om3
+    - camera.ep7
+    - camera.pen-f
+    - camera.em1-iii
+    highlights:
+    - "A new tracker, a Sync IS test for Panasonic lenses on seven profiles, and wider Quasi LUT support."
+    - "The app opens a stock file you supply; it no longer downloads firmware."
+    warning: "The notes say Sync IS is unverified on a camera, and the tracker’s continuation of up to 3 seconds has not been checked on one. E-PL6 aperture-ring support is on hold after boot-loop reports."
+    source_ref: source.db.release050
   - tag: dbv0.4.8a
     title: db firmware v0.4.8a
     date: '2026-12-07'

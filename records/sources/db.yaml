@@ -21,18 +21,18 @@ records:
 - type: source
   id: source.db.releases
   title: db firmware releases
-  summary: Beta release notes through v0.4.8a, in Korean and English.
+  summary: "The listing shows only 0.5.0 (dbv0.5) and 0.5.0.a; every v0.4.x release page is gone. Notes in Korean and English."
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-13'
+  last_reviewed: "2026-12-22"
   url: https://github.com/azqeurio/om-c-firmware/releases
   source_kind: github-release
   upstream_repo: azqeurio/om-c-firmware
-  revision: dbv0.4.8a
-  locator: Release listing, first page, through dbv0.4.8a (read 2026-12-13); dbv0.4.6b, dbv0.4.8 and dbv0.4.8a pages read on 2026-12-13 except dbv0.4.6b
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
-  published_on: '2026-12-07'
+  revision: "dbv0.5.0.a"
+  locator: "Release listing read 2026-12-22, two releases; earlier listing through dbv0.4.8a read 2026-12-13"
+  retrieved_on: "2026-12-22"
+  last_checked: "2026-12-22"
+  published_on: "2026-12-15"
   publication: public
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
@@ -161,18 +161,18 @@ records:
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.db.readme
-  title: db firmware README for v0.4.5
-  summary: Feature list, supported bodies and base firmware, and the maintainer's statement of which bodies are tested on real hardware.
+  title: "db firmware README for v0.5.0"
+  summary: "Features and supported bodies of 0.5.0 (24 bodies, 26 profiles), with known holds, and the maintainer’s statement that only the OM-1, OM-5 Mark II and E-M10 series are tested on real cameras. The app no longer downloads firmware."
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/azqeurio/om-c-firmware/blob/036763267140bb418286d88b6dccb6246d91d7f7/README.md
+  last_reviewed: "2026-12-22"
+  url: https://github.com/azqeurio/om-c-firmware/blob/a1d7bb820fd40c474e184d02873b366c11738afa/README.md
   source_kind: github-file
   upstream_repo: azqeurio/om-c-firmware
-  revision: 036763267140bb418286d88b6dccb6246d91d7f7
-  locator: README.md (Read before using, Features, Supported Cameras)
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
+  revision: a1d7bb820fd40c474e184d02873b366c11738afa
+  locator: "README.md (Read before use, Features, Supported bodies)"
+  retrieved_on: "2026-12-22"
+  last_checked: "2026-12-22"
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -248,3 +248,37 @@ records:
   published_on: '2026-12-07'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.db.release050
+  title: "db firmware 0.5.0"
+  summary: "Improved tracking, Panasonic Sync IS, Back to Film and wider Quasi LUT; the notes say the tracker’s continuation of up to 3 seconds has not been checked on a camera, and Sync IS is unverified on one. Korean and English."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-22'
+  url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5
+  source_kind: github-release
+  upstream_repo: azqeurio/om-c-firmware
+  revision: dbv0.5
+  locator: "release notes"
+  retrieved_on: '2026-12-22'
+  last_checked: '2026-12-22'
+  published_on: '2026-12-14'
+  publication: public
+  reuse_note: "Linked and synthesised; upstream material retains its own terms."
+- type: source
+  id: source.db.release050a
+  title: "db firmware v0.5.0.a"
+  summary: "Experimental tracking for the OM-1, OM-1 Mark II and OM-3, experimental Panasonic Sync IS on seven profiles, a hybrid shutter sound fix, Q-LUT on the OM-3 creative dial and E-P7 switch, and Back to Film winding choices. Korean and English."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-22'
+  url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a
+  source_kind: github-release
+  upstream_repo: azqeurio/om-c-firmware
+  revision: dbv0.5.0.a
+  locator: "release notes"
+  retrieved_on: '2026-12-22'
+  last_checked: '2026-12-22'
+  published_on: '2026-12-15'
+  publication: public
+  reuse_note: "Linked and synthesised; upstream material retains its own terms."

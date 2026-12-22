@@ -18,7 +18,7 @@ Independent projects by members of the community, each with its own home, mainta
 - [Caduceus for OM-5](caduceus-om5.md) · [OM-5 Mark II flash space near capacity (#other-firmware 20 Nov, Xulfer): [observed] stock firmware space reported almost completely full, motivating SD-card payload loading](https://discord.gg/fKpcKGsNPY)
 - [Caduceus for OM-5](caduceus-om5.md) · [Unverified cross-body OM-5 Mark II firmware report (#other-firmware 20 Nov, Xulfer): [unverified lead] second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared](https://discord.gg/fKpcKGsNPY)
 - [EPM2Mod](epm2mod.md) · [ISO LOW candidate (about ISO 100, as on the E-PL6) needs more camera tests. Two frames on 2026-12-05 gave one stop more exposure with EXIF ISO 100, but cannot rule out a higher sensor gain; M, highlights, ISO Auto, playback information and movie are untested](https://github.com/cfu288/EPM2Mod/pull/43)
-- [om10mi-mods](om10mi-mods.md) · [The reporter confirmed immediate freeze and automatic restart during single-shot JPEG + RAW while trying looks, with no reset of User Hue. The exact look and build remain unspecified](https://github.com/Meghnus/om10mi-mods/issues/4)
+- [om10mi-mods](om10mi-mods.md) · [A user's freeze and automatic restart in single-shot JPEG + RAW with looks. The maintainer closed the report on 2026-12-14 after safer code in 88 and 94; no retest is recorded, and the exact look and build remain unspecified](https://github.com/Meghnus/om10mi-mods/issues/4)
 
 ## Camera modifications
 
@@ -33,13 +33,13 @@ Independent projects by members of the community, each with its own home, mainta
 
 Film looks and a full colour editor, built into the OM SYSTEM OM-3.
 
-Peaking from the menu · Dials and the Fn lever · SD card build
+Picture Mode on a button · Black and white films · The look in the photo’s XMP
 { .card-features }
 
 For: OM-3
 { .card-cameras }
 
-Latest: v0.41.1, 12 Dec 2026
+Latest: v0.42-beta (pre-release), 16 Dec 2026
 { .card-meta }
 
 </div>
@@ -110,13 +110,64 @@ Mod
 
 Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
 
-Film looks in the ART Filter menu · Film looks on the Color Creator wheel · Shared LOOKS.BIN, loaded at boot
+Photo borders · XPan and 21:9 · Log video
 { .card-features }
 
 For: OM-D E-M10 Mark IV
 { .card-cameras }
 
-Latest: v0.4.0, 13 Dec 2026
+Latest: v0.5.1, 21 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[om10mi-mods](om10mi-mods.md){ .card-title }
+
+Film looks, a colour wheel, colour editors and a longer video limit for the original OM-D E-M10.
+
+Film grain · Peaking colours · Film looks
+{ .card-features }
+
+For: OM-D E-M10 (Mark I)
+{ .card-cameras }
+
+Latest: v132, 20 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md){ .card-title }
+
+Pick firmware mods for the E-M1 Mark III and build your own update file.
+
+Highlight, Shadow and Midtones per picture mode · Digital Teleconverter 1x, 2x and 3x · Menu highlight colour and overlay transparency
+{ .card-features }
+
+For: OM-D E-M1 Mark III
+{ .card-cameras }
+
+Latest: mod-builder-1.38, 20 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[db firmware / om-c-firmware](db-firmware.md){ .card-title }
+
+Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to new burst rates.
+
+Improved tracking · Panasonic Sync IS · Back to Film
+{ .card-features }
+
+For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III
+{ .card-cameras }
+
+Latest: dbv0.5.0.a, 15 Dec 2026
 { .card-meta }
 
 </div>
@@ -127,7 +178,7 @@ Latest: v0.4.0, 13 Dec 2026
 
 Film simulations, interval shooting, focus peaking and a level gauge for the PEN E-PM2.
 
-Mysets on Fn and the top menu · Film simulations · Interval shooting
+USB webcam · Tethered shooting · Mysets on Fn and the top menu
 { .card-features }
 
 For: PEN E-PM2
@@ -144,64 +195,13 @@ Latest: v2026.12.11, 11 Dec 2026
 
 A loader flashed once, then core, modules and settings from the SD card. OM-5 Mark II.
 
-Lenses on stills · Card-loaded core and modules · Creative profiles (CREATPRF)
+Live ND32 and ND64 · Platform extensions and hook broker · Lenses on stills
 { .card-features }
 
 For: OM-5 Mark II
 { .card-cameras }
 
 Latest: v0.3.0, 10 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md){ .card-title }
-
-Pick firmware mods for the E-M1 Mark III and build your own update file.
-
-2:1 aspect · Digital Teleconverter 1x, 2x and 3x · Menu highlight colour and overlay transparency
-{ .card-features }
-
-For: OM-D E-M1 Mark III
-{ .card-cameras }
-
-Latest: mod-builder-1.32, 10 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[db firmware / om-c-firmware](db-firmware.md){ .card-title }
-
-Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to new burst rates.
-
-Panasonic aperture rings · Korean menus · Quasi-LUT and DBLink
-{ .card-features }
-
-For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III
-{ .card-cameras }
-
-Latest: dbv0.4.8a, 7 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[om10mi-mods](om10mi-mods.md){ .card-title }
-
-Film looks, a colour wheel, colour editors and a longer video limit for the original OM-D E-M10.
-
-Film looks · Per-sector colour editor · Per-look colour editor
-{ .card-features }
-
-For: OM-D E-M10 (Mark I)
-{ .card-cameras }
-
-Latest: v94, 24 Nov 2026
 { .card-meta }
 
 </div>

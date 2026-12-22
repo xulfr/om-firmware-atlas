@@ -2,16 +2,16 @@
 
 # Freezes and reboots with filters (issue 4)
 
-The reporter describes freezes and automatic restarts while taking single-shot JPEG + RAW with looks. Exact look and build unspecified.
+The reporter describes freezes and automatic restarts while taking single-shot JPEG + RAW with looks; exact look and build unspecified. The maintainer asked for a retest on 94 (2026-11-24) and closed the issue as completed on 2026-12-14; no retest is recorded.
 
 **[Open original source](https://github.com/Meghnus/om10mi-mods/issues/4)**
 
-**Kind:** github comment. **Locator:** Issue 4 and replies through 2026-11-22; open.
+**Kind:** github comment. **Locator:** Issue 4 and replies through 2026-11-24; closed 2026-12-14.
 
-**Revision / release:** `Mutable page; no pinned revision`. **Retrieved:** 2026-11-22. **Last source check:** 2026-11-22.
+**Revision / release:** `Mutable page; no pinned revision`. **Retrieved:** 2026-12-22. **Last source check:** 2026-12-22.
 
 **Publication:** public. Public issue paraphrased with attribution; issue text is mutable.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-11-22.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-12-22.

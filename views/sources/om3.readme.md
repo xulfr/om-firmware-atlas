@@ -4,14 +4,14 @@
 
 Latest v0.41.1 (2026-12-12) in two builds, firmware and SD card, with the same films and features; feature list, install steps and going back.
 
-**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/1cd88a1e075923f17bc54a4a40a19871300c6263/README.md)**
+**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/c6dcb822eba60b462d9f1cf650a0b52ada4baae4/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `1cd88a1e075923f17bc54a4a40a19871300c6263`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `c6dcb822eba60b462d9f1cf650a0b52ada4baae4`. **Retrieved:** 2026-12-22. **Last source check:** 2026-12-22.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-22.

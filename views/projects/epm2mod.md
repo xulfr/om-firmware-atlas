@@ -30,7 +30,7 @@ Film simulations, interval shooting, focus peaking and a level gauge for the PEN
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 12 features, including Mysets on Fn and the top menu, Film simulations and Interval shooting.
+**For this camera:** 14 features, including USB webcam, Tethered shooting and Mysets on Fn and the top menu.
 { .card-for }
 
 **Get it:** [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11), 11 Dec 2026. See the release notes for this model.
@@ -61,6 +61,30 @@ Not every limit can be lifted. A test build that raised the shutter limit to 1/8
 As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
 
 <div class="feature-grid" markdown="1">
+
+<div class="feature-card" markdown="1">
+
+**USB webcam** <span class="pill pill-in-development">In development</span>
+{ .feature-head #feature-usb-webcam }
+
+Live view as a 1920 x 1080 webcam on a Mac (macOS 13 or later) over the USB cable, run from the menu bar. In the README after v2026.12.11; not in a release yet.
+
+[PEN E-PM2](../cameras/epm2.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Tethered shooting** <span class="pill pill-in-development">In development</span>
+{ .feature-head #feature-tethered-shooting }
+
+Sends each new photo over USB to a folder on a Mac. In the README after v2026.12.11; not in a release yet.
+
+[PEN E-PM2](../cameras/epm2.md)
+{ .card-meta }
+
+</div>
 
 <div class="feature-card" markdown="1">
 
@@ -417,7 +441,7 @@ Unofficial and for the E-PM2 only; installing is at your own risk.
 
 ## Research notes
 
-The latest final release is v2026.12.11, which its notes call the camera-tested build. It adds Mysets on Fn and the top menu, snap focus (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix lenses), three more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge, focus peaking, Lowest S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured as not usable on 2026-12-04. The v2026.11.20 release is no longer published. The project calls the firmware unofficial and at the user's own risk.
+The latest final release is v2026.12.11, which its notes call the camera-tested build. It adds Mysets on Fn and the top menu, snap focus (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix lenses), three more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge, focus peaking, Lowest S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured as not usable on 2026-12-04. The v2026.11.20 release is no longer published. On 2026-12-22 a webcam and tethered shooting for Macs were on the main branch but not in a release. The project calls the firmware unofficial and at the user's own risk.
 
 - [ISO LOW candidate (about ISO 100, as on the E-PL6) needs more camera tests. Two frames on 2026-12-05 gave one stop more exposure with EXIF ISO 100, but cannot rule out a higher sensor gain; M, highlights, ISO Auto, playback information and movie are untested.](https://github.com/cfu288/EPM2Mod/pull/43) — open; owner: not assigned here.
 
@@ -451,4 +475,4 @@ The latest final release is v2026.12.11, which its notes call the camera-tested 
 - [E-PM2 ISO LOW candidate camera log](../sources/epm2.camera-log-iso-low.md)
 - [EPM2Mod 2026.12.11 release notes](../sources/epm2.v20261211.md)
 
-[Canonical record](../../records/projects/epm2mod.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/projects/epm2mod.yaml) · Substantively reviewed: 2026-12-22.

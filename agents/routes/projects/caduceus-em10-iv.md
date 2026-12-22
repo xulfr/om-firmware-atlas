@@ -2,14 +2,14 @@
 
 # Caduceus for E-M10 Mark IV
 
-A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter or Color Creator; v0.1.0 camera-tested.
+A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter and Color Creator, photo borders and XPan; v0.5.1 is the current release.
 
-[Contribution home](https://github.com/hessius/Caduceus-EM10IV/issues). v0.4.0 (2026-12-13) is the current release, built locally from the official 1.1 file. Its notes report camera passes on 2026-12-13 for Lowest S/S, Sharpness Off and the release image; v0.2.0 and v0.3.0 also report user-reported camera passes. Color Creator film sims have been disabled since v0.3.0 (#115), a Color Creator look with RAW hangs the capture (#117), and one freeze after Bloom-look bursts was not reproduced (#7). IR swap, 4K 150 Mbit/s and vertical-video rotation are off-by-default build options awaiting camera testing for v0.4.1.
+[Contribution home](https://github.com/hessius/Caduceus-EM10IV/issues). v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 file. It passed a short camera test that day (start-up, 4K and Full HD recording, playback); the Noise Filter row, the hidden stock settings and the filename underscore are emulator-only, and no recording past 30 minutes has been tested. v0.5.0 (2026-12-17) passed a fuller, user-reported camera test. Color Creator looks came back in v0.4.1 after the RAW+JPEG capture freeze (#115) was traced to the grain pass and fixed. One freeze after Bloom-look bursts was not reproduced (#7).
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-em10-iv.yaml](../../../records/projects/caduceus-em10-iv.yaml) | Project scope, related work and contribution destination | 10,404 | ~2,601 |
-| [caduceus-em10-iv.yaml](../../../records/sources/caduceus-em10-iv.yaml) | Find the relevant source/observation ID; use bounded reads | 6,029 | ~1,508 |
+| [caduceus-em10-iv.yaml](../../../records/projects/caduceus-em10-iv.yaml) | Project scope, related work and contribution destination | 16,778 | ~4,195 |
+| [caduceus-em10-iv.yaml](../../../records/sources/caduceus-em10-iv.yaml) | Find the relevant source/observation ID; use bounded reads | 9,579 | ~2,395 |
 | [caduceus-em10-iv.yaml](../../../records/evidence/caduceus-em10-iv.yaml) | Find the relevant source/observation ID; use bounded reads | 5,929 | ~1,483 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

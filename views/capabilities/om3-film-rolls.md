@@ -10,7 +10,7 @@ A roll of 24, 36 or 72 exposures fixes film and ISO, counts down, hides review u
 
 With the release's FILMROLL folder in OM3MOD, a roll picked on Picture Mode's film row keeps its film and ISO, counts the frames left, keeps Playback and Image Review off and stops bursts at the last frame, locks the shutter at the end, winds back with the rear dial and is listed in OM3MOD/FILMROLL/ROLLS.TXT. Without the folder the flashed hooks run as stock.
 
-**Availability:** published release. **Implementation basis:** reported.
+**Availability:** withdrawn. **Implementation basis:** reported.
 
 ## Supporting observations
 
@@ -18,7 +18,7 @@ No separate test observation is catalogued. The assertion is attributed to its s
 
 ## Limits
 
-- Left out of v0.41-beta5 and later (from 2026-11-30) while the maintainer reworks it; those builds load no FILMROLL.BIN. The assertion covers beta2 to beta4 only.
+- Left out of v0.41-beta5 and later (from 2026-11-30) and later removed from the firmware and LookLab (2026-12-21 per the roadmap); those builds load no FILMROLL.BIN. The assertion covers beta2 to beta4 only.
 - Maintainer-reported camera tests on the owner's OM-3 (fr9, test 39, fix116-1); no independent report or package-level camera log has been imported.
 - FILMROLL.BIN is built for one firmware build; beta2's file is not loaded by beta3, so card and firmware must match.
 - A "not developed" screen in Playback froze the camera on leaving Playback and was dropped; Playback does nothing during a roll instead.
@@ -32,5 +32,6 @@ No separate test observation is catalogued. The assertion is attributed to its s
 - [Caduceus OM-3 Film Rolls on the SD card, roadmap and lab status](../sources/om3.film-rolls-roadmap.md)
 - [Caduceus for OM-3 v0.41-beta4 (test version)](../sources/om3.v041-beta4.md)
 - [Caduceus for OM-3 v0.41-beta5 (test version)](../sources/om3.v041-beta5.md)
+- [Caduceus OM-3 roadmap](../sources/om3.roadmap.md)
 
-[Canonical record](../../records/capabilities/om3/om3-film-rolls.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/capabilities/om3/om3-film-rolls.yaml) · Substantively reviewed: 2026-12-22.

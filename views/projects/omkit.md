@@ -31,7 +31,7 @@ A loader flashed once, then core, modules and settings from the SD card. OM-5 Ma
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 7 features, including Lenses on stills, Card-loaded core and modules and Creative profiles (CREATPRF).
+**For this camera:** 9 features, including Live ND32 and ND64, Platform extensions and hook broker and Lenses on stills.
 { .card-for }
 
 **Get it:** [v0.3.0](https://github.com/necrostaz/omkit/releases/tag/v0.3.0), 10 Dec 2026 · [Install guide](https://github.com/necrostaz/omkit/blob/37633e39c7a3c647111ba63f62dec944af2f1c07/docs/platform/om5m2/fw1100/install.md)
@@ -60,6 +60,30 @@ The releases have two modules. CREATPRF shows the three Color and three Monochro
 As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
 
 <div class="feature-grid" markdown="1">
+
+<div class="feature-card" markdown="1">
+
+**Live ND32 and ND64** <span class="pill pill-in-development">In development</span>
+{ .feature-head #feature-live-nd32-and-nd64 }
+
+The LIVEND module adds both steps to Live ND, up to 60 s. OMKit merges all 32 or 64 frames itself, because the camera holds only 16. The developers report test builds on a camera; the module is experimental and not in a release yet.
+
+[OM-5 Mark II](../cameras/om5-ii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Platform extensions and hook broker** <span class="pill pill-in-development">In development</span>
+{ .feature-head #feature-platform-extensions-and-hook-broker }
+
+Extensions on the card can add hooks, events and services to core; every site they change is declared and checked before their code runs. Contributed from the Caduceus for OM-5 work and not in a release yet.
+
+[OM-5 Mark II](../cameras/om5-ii.md)
+{ .card-meta }
+
+</div>
 
 <div class="feature-card" markdown="1">
 
@@ -206,7 +230,7 @@ Unofficial; only for the OM-5 Mark II on firmware 1.1. Never interrupt the firmw
 
 ## Research notes
 
-Release v0.3.0 (2026-12-10) for the OM-5 Mark II on firmware 1.1 makes Bloom and Halation from the still's RAW on the camera's image engine and adds per-preset lenses; its notes cite an 84-case emulator suite and make no camera-test claim. v0.2.0 (2026-11-27) and v0.1.0 (2026-11-20) came before. The developers report the loader patch running on their camera since 2026-10-30, and say the power-lever issue (#2) no longer happens with the 0.2.0 release build, though its mechanism is not proven. Wi-Fi and USB start paths are not verified, and the project calls itself young software. Caduceus for OM-5 and Caduceus for OM-3's SD card build both build on its loader approach.
+Release v0.3.0 (2026-12-10) for the OM-5 Mark II on firmware 1.1 makes Bloom and Halation from the still's RAW on the camera's image engine and adds per-preset lenses; its notes cite an 84-case emulator suite and make no camera-test claim. v0.2.0 (2026-11-27) and v0.1.0 (2026-11-20) came before. The developers report the loader patch running on their camera since 2026-10-30, and say the power-lever issue (#2) no longer happens with the 0.2.0 release build, though its mechanism is not proven. Wi-Fi and USB start paths are not verified, and the project calls itself young software. Caduceus for OM-5 and Caduceus for OM-3's SD card build both build on its loader approach. On 2026-12-22 its main branch held unreleased work: Live ND32 and ND64, platform extensions, a hook broker, a faster start and a fix for the profiles' Contrast row, which has no effect in 0.3.0.
 
 ## Sources and record
 
@@ -223,5 +247,6 @@ Release v0.3.0 (2026-12-10) for the OM-5 Mark II on firmware 1.1 makes Bloom and
 - [The .isp picture profile file](../sources/omkit.isp-format.md)
 - [OMKit preset programs](../sources/omkit.apps.md)
 - [OMKit releases](../sources/omkit.releases.md)
+- [OMKit LIVEND module](../sources/omkit.livend.md)
 
-[Canonical record](../../records/projects/omkit.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/projects/omkit.yaml) · Substantively reviewed: 2026-12-22.

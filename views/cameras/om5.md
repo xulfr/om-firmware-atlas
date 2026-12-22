@@ -21,21 +21,21 @@ Model E144
 
 Beta patches include Panasonic aperture rings, Korean menus and Hybrid Shutter. The Mark II-based port’s boot fix has only simulator and emulator results in the release notes.
 
-**dbv0.4.8a**
+**dbv0.5.0.a**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Upstream marks these experimental; the notes make no camera-test claim and say the IS pilot may conflict with other features.
+Upstream marks tracking and Sync IS experimental and says Sync IS lens compatibility and saving need further verification. Only the OM-1, OM-5 Mark II and E-M10 series are tested on real cameras.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a)
+[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
+- **Back to Film.** A film-camera mode with ISO, frame count and look set first and a dial wind before each shot, kept until the frames are used up. For the OM-5 Mark II and the Mark II firmware port on the OM-5.
 - **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture.
 - **Korean menus.** Korean language support on several bodies.
-- **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
 
 </details>
 

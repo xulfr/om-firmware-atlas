@@ -55,15 +55,15 @@ Eight Standard 1.2 looks, rendered by the Control Panel's preview. The preview a
 
 Quasi-LUT and DBLink, Film grain in Quasi LUT, Hybrid Shutter.
 
-**dbv0.4.8**
+**dbv0.5.0.a**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Upstream calls this a beta and the English notes make no camera-test claim. The electronic shutter sound is suspended on older bodies and kept only on the OM-1, OM-1 Mark II and OM-3.
+Upstream marks tracking and Sync IS experimental and says Sync IS lens compatibility and saving need further verification. Only the OM-1, OM-5 Mark II and E-M10 series are tested on real cameras.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8)
+[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

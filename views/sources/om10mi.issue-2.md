@@ -2,16 +2,16 @@
 
 # Caduceus Control Panel export offer (issue 2)
 
-cakelesscoder offers an E-M10 Mark I export from the Caduceus editor; the maintainer accepts in principle and points to the look-file draft.
+cakelesscoder offers an E-M10 Mark I export from the Caduceus editor; the maintainer accepts in principle and points to the look-file draft. Closed as completed on 2026-12-14 without a further comment.
 
 **[Open original source](https://github.com/Meghnus/om10mi-mods/issues/2)**
 
-**Kind:** github comment. **Locator:** Issue 2 by cakelesscoder, opened 2026-11-15; maintainer reply by Meghnus on 2026-11-15.
+**Kind:** github comment. **Locator:** Issue 2 by cakelesscoder, opened 2026-11-15; maintainer reply on 2026-11-15; closed 2026-12-14.
 
-**Revision / release:** `Mutable page; no pinned revision`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `Mutable page; no pinned revision`. **Retrieved:** 2026-12-22. **Last source check:** 2026-12-22.
 
 **Publication:** public. Public issue paraphrased with attribution; issue text is mutable.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-12-22.

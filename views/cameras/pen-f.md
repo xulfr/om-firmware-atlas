@@ -45,15 +45,17 @@ Experimental; recovery from every failure is not guaranteed. Bring saturation va
 
 ## db firmware / om-c-firmware { #db-firmware }
 
-No PEN-F feature is catalogued.
+The 0.5.0 README lists the Panasonic aperture ring, an infrared red-blue swap and low infrared white balance for the PEN-F. The maintainer checks this body only by offline simulation.
 
-**dbv0.3.2**
+**dbv0.5.0.a**
 { .release-scope }
 
-**The release names this camera without saying which features it adds.**
+No camera test recorded for this release.
+
+Upstream marks tracking and Sync IS experimental and says Sync IS lens compatibility and saving need further verification. Only the OM-1, OM-5 Mark II and E-M10 series are tested on real cameras.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.3.2)
+[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
 
 [Full project details](../projects/db-firmware.md#for-pen-f)
 

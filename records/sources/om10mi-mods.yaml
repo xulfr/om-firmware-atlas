@@ -3,17 +3,17 @@ records:
 - type: source
   id: source.om10mi.readme
   title: 'om10mi-mods overview'
-  summary: 'Features of version 94, the colour wheel, the optional look pack builder and its in-browser firmware build, test status per version, known changes and limitations, credits and licences.'
+  summary: "Features of version 132, the replaced looks, the colour wheel, the look pack builder with its 291-look web library, test status per version, limitations, credits and licences."
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/Meghnus/om10mi-mods/blob/c1f31d44bd5fc4b8e468ea0fa0d266d776ffd33d/README.md
+  last_reviewed: "2026-12-22"
+  url: https://github.com/Meghnus/om10mi-mods/blob/a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb/README.md
   source_kind: github-file
   upstream_repo: Meghnus/om10mi-mods
-  revision: c1f31d44bd5fc4b8e468ea0fa0d266d776ffd33d
+  revision: a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb
   locator: README.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: "2026-12-22"
+  last_checked: "2026-12-22"
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -22,14 +22,14 @@ records:
   summary: Install and restore instructions for the original E-M10 on 1.4, plus the recommended User Hue reset.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/INSTALL.md
+  last_reviewed: "2026-12-22"
+  url: https://github.com/Meghnus/om10mi-mods/blob/a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb/INSTALL.md
   source_kind: github-file
   upstream_repo: Meghnus/om10mi-mods
-  revision: c8d72448b8a2981cc995b70230e1619f1a89d39f
+  revision: a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb
   locator: INSTALL.md
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
+  retrieved_on: "2026-12-22"
+  last_checked: "2026-12-22"
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -51,33 +51,33 @@ records:
 - type: source
   id: source.om10mi.changelog
   title: om10mi-mods changes
-  summary: Version history through 94, the known limits of 94 and the User Hue reset on each look's own page.
+  summary: "Version history through 132, with the known limits of 132 and 94 and the User Hue reset on each look’s own page."
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/Meghnus/om10mi-mods/blob/c1f31d44bd5fc4b8e468ea0fa0d266d776ffd33d/CHANGELOG.md
+  last_reviewed: "2026-12-22"
+  url: https://github.com/Meghnus/om10mi-mods/blob/a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb/CHANGELOG.md
   source_kind: github-file
   upstream_repo: Meghnus/om10mi-mods
-  revision: c1f31d44bd5fc4b8e468ea0fa0d266d776ffd33d
+  revision: a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb
   locator: CHANGELOG.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: "2026-12-22"
+  last_checked: "2026-12-22"
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
   id: source.om10mi.notice
   title: 'om10mi-mods notice'
-  summary: 'What the repository does and does not contain, licences and the references the look data is fitted to.'
+  summary: "What the repository does and does not contain, licences and references; since 132 it bundles a CC BY-SA 4.0 look library from the RawTherapee collection."
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/NOTICE
+  last_reviewed: "2026-12-22"
+  url: https://github.com/Meghnus/om10mi-mods/blob/a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb/NOTICE
   source_kind: github-file
   upstream_repo: Meghnus/om10mi-mods
-  revision: c8d72448b8a2981cc995b70230e1619f1a89d39f
+  revision: a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb
   locator: NOTICE
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
+  retrieved_on: "2026-12-22"
+  last_checked: "2026-12-22"
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -99,18 +99,18 @@ records:
 - type: source
   id: source.om10mi.releases
   title: om10mi-mods releases
-  summary: 'Four releases: v94 (2026-11-24), v88 (2026-11-23, pre-release, superseded), v87 (2026-11-21) and v56 (2026-11-10); each has a Windows exe and a Python zip with SHA-256s, and the stock and result SHA-1s.'
+  summary: "Five releases: v132 (2026-12-20, current), v94 (2026-11-24), v88 (2026-11-23, pre-release, superseded), v87 (2026-11-21) and v56 (2026-11-10)."
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-24'
+  last_reviewed: "2026-12-22"
   url: https://github.com/Meghnus/om10mi-mods/releases
   source_kind: github-release
   upstream_repo: Meghnus/om10mi-mods
-  revision: v94
-  locator: Releases page; release v94 at commit 84d4f36365270a9393d0b46b8beeae44a8e3491d; release v88 at commit 04f5184fc8c8a745ad4ec686b3f839177ee2ff4f; release v87 at commit 46874155947715e0d54baabe2df5006376c8bbab; release v56 at commit 20ef8fe846ec432bbfa361b8be3f0edca91d51ee
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
-  published_on: '2026-11-24'
+  revision: "v132"
+  locator: "Releases page and release v132 (tag commit a5f05c1d9defc26f6d9f676f4b0f3d8a43da380d), read 2026-12-22; earlier releases read 2026-11-24"
+  retrieved_on: "2026-12-22"
+  last_checked: "2026-12-22"
+  published_on: "2026-12-20"
   publication: public
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
@@ -133,17 +133,17 @@ records:
 - type: source
   id: source.om10mi.issue-2
   title: 'Caduceus Control Panel export offer (issue 2)'
-  summary: 'cakelesscoder offers an E-M10 Mark I export from the Caduceus editor; the maintainer accepts in principle and points to the look-file draft.'
+  summary: "cakelesscoder offers an E-M10 Mark I export from the Caduceus editor; the maintainer accepts in principle and points to the look-file draft. Closed as completed on 2026-12-14 without a further comment."
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
+  last_reviewed: "2026-12-22"
   url: https://github.com/Meghnus/om10mi-mods/issues/2
   source_kind: github-comment
   upstream_repo: Meghnus/om10mi-mods
   revision: null
-  locator: Issue 2 by cakelesscoder, opened 2026-11-15; maintainer reply by Meghnus on 2026-11-15
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  locator: "Issue 2 by cakelesscoder, opened 2026-11-15; maintainer reply on 2026-11-15; closed 2026-12-14"
+  retrieved_on: "2026-12-22"
+  last_checked: "2026-12-22"
   published_on: '2026-11-15'
   publication: public
   reuse_note: Public issue paraphrased with attribution; issue text is mutable.
@@ -168,18 +168,17 @@ records:
 - type: source
   id: source.om10mi.issue-4
   title: Freezes and reboots with filters (issue 4)
-  summary: The reporter describes freezes and automatic restarts while taking single-shot JPEG + RAW with looks.
-    Exact look and build unspecified.
+  summary: "The reporter describes freezes and automatic restarts while taking single-shot JPEG + RAW with looks; exact look and build unspecified. The maintainer asked for a retest on 94 (2026-11-24) and closed the issue as completed on 2026-12-14; no retest is recorded."
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-22'
+  last_reviewed: "2026-12-22"
   url: https://github.com/Meghnus/om10mi-mods/issues/4
   source_kind: github-comment
   upstream_repo: Meghnus/om10mi-mods
   revision: null
-  locator: Issue 4 and replies through 2026-11-22; open
-  retrieved_on: '2026-11-22'
-  last_checked: '2026-11-22'
+  locator: "Issue 4 and replies through 2026-11-24; closed 2026-12-14"
+  retrieved_on: "2026-12-22"
+  last_checked: "2026-12-22"
   published_on: '2026-11-21'
   publication: public
   reuse_note: Public issue paraphrased with attribution; issue text is mutable.

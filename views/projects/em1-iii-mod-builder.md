@@ -10,13 +10,14 @@ Pick firmware mods for the E-M1 Mark III and build your own update file.
 
 <div class="cta-row" markdown="1">
 
-[Project home](https://github.com/dfeldt91-blip/E-M1-Miii){ .btn .btn-primary }
-[Builder guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f/builder/README.md){ .btn .btn-ghost }
-[Latest release](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.26){ .btn .btn-ghost }
+[Read the install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/93f39dcd74cc836d614153a524b71cf9905d1fab/builder/README.md){ .btn .btn-primary }
+[Project home](https://github.com/dfeldt91-blip/E-M1-Miii){ .btn .btn-ghost }
+[Ask or report issues](https://github.com/dfeldt91-blip/E-M1-Miii){ .btn .btn-ghost }
+[Latest release](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38){ .btn .btn-ghost }
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [mod-builder-1.32](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.32), 10 Dec 2026 · **Maintained by** [dfeldt91-blip](https://github.com/dfeldt91-blip)
+**Type:** mod · **Camera details:** [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [mod-builder-1.38](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38), 20 Dec 2026 · **Maintained by** [dfeldt91-blip](https://github.com/dfeldt91-blip)
 { .facts }
 
 ## Cameras
@@ -27,10 +28,10 @@ Pick firmware mods for the E-M1 Mark III and build your own update file.
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 28 features, including 2:1 aspect, Digital Teleconverter 1x, 2x and 3x and Menu highlight colour and overlay transparency.
+**For this camera:** 29 features, including Highlight, Shadow and Midtones per picture mode, Digital Teleconverter 1x, 2x and 3x and Menu highlight colour and overlay transparency.
 { .card-for }
 
-**Get it:** [mod-builder-1.32](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.32), 10 Dec 2026. See the release notes for this model.
+**Get it:** [mod-builder-1.38](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38), 20 Dec 2026 · [Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/93f39dcd74cc836d614153a524b71cf9905d1fab/builder/README.md)
 { .card-get }
 
 [Mods and installation](../cameras/em1-iii.md) · [Test results](../research/em1-iii.md#evidence)
@@ -44,12 +45,14 @@ The author paused the project on 2026-11-20 and resumed it the next day. From 20
 
 The E-M1 III Mod Builder is a small Mac and Windows app. It downloads the official E-M1 Mark III firmware 1.6 from OM Digital Solutions' update server, checks its SHA-256, lets you tick the mods you want and writes an E1399999.BIN for the camera's card updater. The mods are stored as edit lists, so no OM firmware is kept in the app.
 
-The mods in mod-builder-1.26 cover a 65:24 XPAN aspect, focus stacking with any lens, High Res with flash, art filters and the Digital Teleconverter, a linear Sharpness scale, Saturation −2 as zero saturation, Custom Modes in video, ISO-Auto from 64 up to 25600, a 9-hour recording limit, extra and custom Gradation curves, a plain white Frame effect and an owner name in the menu. Each mod's camera status is the owner's own; most were tried on the owner's camera in numbered test builds.
+The mods cover a 65:24 XPAN aspect, focus stacking with any lens, High Res with flash, art filters and the Digital Teleconverter, a linear Sharpness scale, Saturation −2 as zero saturation, Custom Modes in video, ISO-Auto from 64 up to 25600, a 9-hour recording limit, extra and custom Gradation curves, a plain white Frame effect and an owner name in the menu. Each mod's camera status is the owner's own; most were tried on the owner's camera in numbered test builds.
+
+The author told the Atlas on 2026-11-28 that mods are released once their bugs are worked out, so owners should expect at most minor interface faults, and asks for anything larger to be reported on the project’s GitHub, where feature requests are welcome too. The mod list still marks a few mods as not camera-tested, and 1.37 needed a fix for a reboot; check each mod’s note before ticking it.
 
 ### What it's working towards
 
 - The author's list of unfinished ideas (100 % JPEG quality, 240 fps slow motion, loading looks from the card) is in the repository.
-- The README of 2026-12-04 lists six Custom Picture Profiles replacing the stock ones, per-profile shadow, midtone and highlight settings, proper names and icons for the new tone curves, and full-sensor highlight and shadow metering as work in progress.
+- An HSL colour profile, which the README of 2026-12-21 calls very buggy and not usable; the author plans to stop work on the project after it.
 
 ## Features
 
@@ -59,12 +62,12 @@ As the project describes them. Status is the project's own; linked evidence is t
 
 <div class="feature-card" markdown="1">
 
-**2:1 aspect** <span class="pill pill-released">Available</span>
-{ .feature-head #feature-2-1-aspect }
+**Highlight, Shadow and Midtones per picture mode** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-highlight-shadow-and-midtones-per-picture-mode }
 
-A 2:1 aspect (5184 x 2592) that can be built instead of XPAN 65:24, not with it. The release notes report it camera-tested.
+Highlight & Shadow Control keeps its own three values for each Picture Mode and Art Filter, over a power cycle. The owner reports it working on the camera on 2026-12-18. Diorama is left out since 1.38, after it made the camera reboot in 1.37; Vintage variants share one setting.
 
-[OM-D E-M1 Mark III](../cameras/em1-iii.md) · since mod-builder-1.27
+[OM-D E-M1 Mark III](../cameras/em1-iii.md) · since mod-builder-1.37
 { .card-meta }
 
 </div>
@@ -146,7 +149,7 @@ The arrow keys can take 25 functions for stills and 15 for movies. Not tested on
 **Picture Mode on a custom button** <span class="pill pill-testing">Testing</span>
 { .feature-head #feature-picture-mode-on-a-custom-button }
 
-Adds Picture Mode to the custom-button picker. The mod list of 2026-11-22 had the button cycle i-Enhance to Custom and a five-profile version working in test 1.755; the list in mod-builder-1.24 says it cycles through Art Filters and has no camera note.
+Adds Picture Mode to the custom-button picker. The mod list in 1.38 says the button cycles i-Enhance, Vivid, Natural, Muted, Portrait, Monochrome and Custom; a five-profile version worked on the camera (test 1.755), and Portrait and Custom still need a retest.
 
 [OM-D E-M1 Mark III](../cameras/em1-iii.md) · since mod-builder-1.20
 { .card-meta }
@@ -206,7 +209,7 @@ Sharpness −2 is off and +2 is the stock +2 strength, in even steps. Worked on 
 **Custom Modes in video** <span class="pill pill-released">Available</span>
 { .feature-head #feature-custom-modes-in-video }
 
-Assign to Custom Mode works with the dial on movie, and that C slot opens in video. Worked on the camera (test build 1.681). The mod-builder-1.25 commit says this version left C1–C3 greyed in movie mode, with only C4 usable, and 1.25 fixes it, with C1–C4 assign and recall verified on the camera. mod-builder-1.26 carries the earlier version, while its README lists C1–C4.
+Assign to Custom Mode works with the dial on movie, and that C slot opens in video. The builder guide lists C1 to C4 as verified on the camera. The fix for C1 to C3 first shipped in 1.25, was missing from 1.26 to 1.32, and is back in 1.35.
 
 [OM-D E-M1 Mark III](../cameras/em1-iii.md)
 { .card-meta }
@@ -393,13 +396,69 @@ Replaces i-Finish with a separate monochrome profile. The author reports the pro
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**2:1 aspect** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-2-1-aspect }
+
+A 2:1 aspect (5184 x 2592) that could be built instead of XPAN 65:24. The release notes report it camera-tested. Taken out of the mod list in 1.34; last offered in 1.32, though the README still lists it.
+
+[OM-D E-M1 Mark III](../cameras/em1-iii.md) · since mod-builder-1.27
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Releases
 
 <div class="release-item" markdown="1">
 
-**[E-M1 III Mod Builder 1.32 - New UI](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.32)** · 10 Dec 2026
+**[The E-M1 III Mod Builder App (1.38)](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38)** · 20 Dec 2026
+{ .release-head }
+
+- Fixes the camera rebooting with Diorama I or II in the Super Control Panel when per-mode Highlight and Shadow is built in; Diorama is now left out of that mod.
+- The notes state no camera test of the fix; the README says it should be fixed.
+
+OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.38)
+
+Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
+{ .release-warning }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[E-M1 III Mod Builder 1.37](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.37)** <span class="pill pill-alpha">Pre-release</span> · 19 Dec 2026
+{ .release-head }
+
+- Highlight, Shadow and Midtone settings kept per picture mode; the owner reports a camera test on 2026-12-18.
+
+OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.37)
+
+Superseded by 1.38: with the per-mode Highlight and Shadow mod, Diorama I and II can make the camera reboot. Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
+{ .release-warning }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[E-M1 III Mod Builder 1.35](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.35)** · 16 Dec 2026
+{ .release-head }
+
+- Custom Modes in video builds again and covers C1 to C4; 1.33 and 1.34 were tagged on the way.
+- The 2:1 aspect is no longer offered.
+
+OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.35)
+
+Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
+{ .release-warning }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[E-M1 III Mod Builder 1.32 - New UI](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.32)** <span class="pill pill-alpha">Pre-release</span> · 10 Dec 2026
 { .release-head }
 
 - A new builder interface; the notes say there are no new mods. The README adds that a photo can be uploaded to shape the two custom tone curves.
@@ -414,7 +473,7 @@ Unofficial firmware builder; flashing modified firmware is at your own risk, and
 
 <div class="release-item" markdown="1">
 
-**[E-M1 III Mod Builder mod-builder-1.31](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.31)** · 8 Dec 2026
+**[E-M1 III Mod Builder mod-builder-1.31](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.31)** <span class="pill pill-alpha">Pre-release</span> · 8 Dec 2026
 { .release-head }
 
 - Menu and Super Control Panel highlight colour set from an RGB picker.
@@ -430,7 +489,7 @@ Unofficial firmware builder; flashing modified firmware is at your own risk, and
 
 <div class="release-item" markdown="1">
 
-**[E-M1 III Mod Builder mod-builder-1.28](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.28)** · 7 Dec 2026
+**[E-M1 III Mod Builder mod-builder-1.28](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.28)** <span class="pill pill-alpha">Pre-release</span> · 7 Dec 2026
 { .release-head }
 
 - The Digital Teleconverter button cycles Off, 2x and 3x, with 3x enabled. No test claim in the notes.
@@ -444,7 +503,7 @@ Unofficial firmware builder; flashing modified firmware is at your own risk, and
 
 <div class="release-item" markdown="1">
 
-**[E-M1 III Mod Builder mod-builder-1.27](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.27)** · 6 Dec 2026
+**[E-M1 III Mod Builder mod-builder-1.27](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.27)** <span class="pill pill-alpha">Pre-release</span> · 6 Dec 2026
 { .release-head }
 
 - A 2:1 aspect (5184 x 2592), exclusive with XPAN 65:24.
@@ -459,7 +518,7 @@ Unofficial firmware builder; flashing modified firmware is at your own risk, and
 
 <div class="release-item" markdown="1">
 
-**[E-M1 III Mod Builder mod-builder-1.26](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.26)** · 4 Dec 2026
+**[E-M1 III Mod Builder mod-builder-1.26](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.26)** <span class="pill pill-alpha">Pre-release</span> · 4 Dec 2026
 { .release-head }
 
 - The mod-builder-1.24 set plus Saturation −2 as zero saturation, which the owner reports camera-tested.
@@ -489,7 +548,7 @@ Unofficial firmware builder; the apps are unsigned.
 
 <div class="release-item" markdown="1">
 
-**[E-M1 III Mod Builder mod-builder-1.24](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24)** · 28 Nov 2026
+**[E-M1 III Mod Builder mod-builder-1.24](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24)** <span class="pill pill-alpha">Pre-release</span> · 28 Nov 2026
 { .release-head }
 
 - Adds a mechanical Single checkbox test mod (v2), which greyed Single out on the camera but still showed its row.
@@ -504,7 +563,7 @@ Unofficial firmware builder; the apps are unsigned.
 
 <div class="release-item" markdown="1">
 
-**[E-M1 III Mod Builder mod-builder-1.19](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.19)** · 22 Nov 2026
+**[E-M1 III Mod Builder mod-builder-1.19](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.19)** <span class="pill pill-alpha">Pre-release</span> · 22 Nov 2026
 { .release-head }
 
 - Packages the builder for Windows and macOS, including a universal Mac build.
@@ -556,7 +615,7 @@ Unofficial; flashing modified firmware is at your own risk. The apps are unsigne
 
 ## Research notes
 
-The latest packaged builder is mod-builder-1.32 (2026-12-10) for stock firmware 1.6, a new interface with no new mods. Since 1.26 the author added a camera-tested 2:1 aspect (1.27), a 1x/2x/3x Digital Teleconverter cycle (1.28) and menu highlight colour and overlay transparency, shown in an emulator (1.31). The README of 2026-12-11 says the author is done working on the project until the PEN firmware is released, then will port its features to the E-M1 Mark III. Historical, the author paused and resumed the project between 2026-11-20 and 2026-12-04.
+The latest builder is mod-builder-1.38 (2026-12-20) for stock firmware 1.6. It fixes the Diorama reboot that came with 1.37’s per-mode Highlight and Shadow settings; the README says the fault "should be fixed now". 1.35 fixed Custom Modes in video for C1 to C4, and the 2:1 aspect left the mod list in 1.34. The README of 2026-12-21 says the author will try to finish an HSL colour profile, which is not usable yet, and then stop work on the project. The author paused and resumed it several times before.
 
 - [Multiple Exposure showed no preview between frames 2–3 and 3–4, with a fix in test 1.746. The author removed the mod from the main branch on 2026-11-24 without recording a camera result for that test.](https://github.com/dfeldt91-blip/E-M1-Miii/blob/ae16f3d2836e7273164c7cd3497237117c8b9ff9/docs/FINDINGS.md) — paused; owner: not assigned here.
 
@@ -578,5 +637,10 @@ The latest packaged builder is mod-builder-1.32 (2026-12-10) for stock firmware 
 - [E-M1 III Mod Builder 1.28 release notes](../sources/em1m3.release128.md)
 - [E-M1 III Mod Builder 1.31 release notes](../sources/em1m3.release131.md)
 - [E-M1 III Mod Builder 1.32 release notes](../sources/em1m3.release132.md)
+- [E-M1 III Mod Builder 1.35 release notes](../sources/em1m3.release135.md)
+- [E-M1 III Mod Builder 1.37 release notes](../sources/em1m3.release137.md)
+- [E-M1 III Mod Builder 1.38 release notes](../sources/em1m3.release138.md)
+- [E-M1 III Highlight and Shadow per picture mode](../sources/em1m3.hs-per-mode.md)
+- [E-M1 III author’s note to the Atlas (issue 48)](../sources/em1m3.atlas-issue-48.md)
 
-[Canonical record](../../records/projects/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/projects/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-22.

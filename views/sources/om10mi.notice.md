@@ -2,16 +2,16 @@
 
 # om10mi-mods notice
 
-What the repository does and does not contain, licences and the references the look data is fitted to.
+What the repository does and does not contain, licences and references; since 132 it bundles a CC BY-SA 4.0 look library from the RawTherapee collection.
 
-**[Open original source](https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/NOTICE)**
+**[Open original source](https://github.com/Meghnus/om10mi-mods/blob/a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb/NOTICE)**
 
 **Kind:** github file. **Locator:** NOTICE.
 
-**Revision / release:** `c8d72448b8a2981cc995b70230e1619f1a89d39f`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb`. **Retrieved:** 2026-12-22. **Last source check:** 2026-12-22.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-12-22.

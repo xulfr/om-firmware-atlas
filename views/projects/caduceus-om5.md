@@ -149,7 +149,7 @@ Colour filter, toning, grain and tone, with the filter graphic restored in alpha
 **Live ND32 and ND64** <span class="pill pill-alpha">Alpha</span>
 { .feature-head #feature-live-nd32-and-nd64 }
 
-Two stronger Live ND settings after ND16. Independent firmware notes find the OM-5 II frame table and merge stop at 16 inputs, so these may average only 16 frames; not checked on a camera.
+Two stronger Live ND settings after ND16. Independent firmware notes and OMKit’s developers both find that the OM-5 II holds only 16 frames, so these may average only the first 16; not checked on a camera with this build. OMKit’s own LIVEND module, used by the unreleased line, merges every frame itself.
 
 [OM-5 Mark II](../cameras/om5-ii.md) · [Evidence](../capabilities/om5-ii-alpha12-nd.md)
 { .card-meta }
@@ -254,7 +254,7 @@ Experimental. The installer keeps its experimental-build acknowledgement; instal
 
 ## Research notes
 
-v0.2.0-alpha1 is known to be partly broken: on 2026-12-13 the owner withdrew the 20 November report that it worked, and what fails is not yet written up. v0.3.0-dev9 to dev11 boot and work on the owner's camera (2026-12-02); dev12 to dev14 are not camera-tested, and the card-only loader (v0.4.0-dev3) is frozen with its fix checked only in the emulator. Since 2026-12-06 the one roadmap is Caduceus Studio on OMKit, unreleased. The owner has camera-tested parts of it and found restarts, some fixed on the host. At 2026-12-07 nothing after round 9 was camera-confirmed, and on 2026-12-08 the owner paused camera testing until the roadmap work is done.
+The published v0.2.0-alpha1 is known to be partly broken: on 2026-12-13 the owner withdrew the report that it worked. Current work is Caduceus Studio on OMKit 0.3.0, loaded from the card and unreleased. On 2026-12-18 the owner signed off a debug card (0030) on the OM-5 Mark II with no crashes and everything working; the later card 0034 has only run on the host and in the emulator. Still open: a first start after a USB copy can run the old core, and a shot in the first second or two keeps the camera’s own look. An alpha waits for the owner’s go. The flashed builds and the card-only loader are frozen.
 
 - [OM-5 Mark II flash space near capacity (#other-firmware 20 Nov, Xulfer): [observed] stock firmware space reported almost completely full, motivating SD-card payload loading.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — open; owner: xulfr.
 - [Unverified cross-body OM-5 Mark II firmware report (#other-firmware 20 Nov, Xulfer): [unverified lead] second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — needs evidence; owner: not assigned here.
@@ -266,7 +266,7 @@ v0.2.0-alpha1 is known to be partly broken: on 2026-12-13 the owner withdrew the
 - [Caduceus OM-5 roadmap](../sources/om5.roadmap.md)
 - [Caduceus OM-5 releases](../sources/om5.releases.md)
 - [OM-5 Mark II v0.2.0 development handover](../sources/om5.v020-dev.md)
-- [OM-5 Mark II development handover (Caduceus Studio on OMKit)](../sources/om5.v040-dev.md)
+- [OM-5 Mark II development handover (OMKit 0.3.0 line)](../sources/om5.v040-dev.md)
 - [Mark II v0.2.0-alpha1 release notes](../sources/om5.v020-alpha1.md)
 - [Mark II dev package 0565540a camera report](../sources/om5.dev0565.md)
 - [Color Profile grain note](../sources/om5.cp-grain.md)
@@ -277,4 +277,4 @@ v0.2.0-alpha1 is known to be partly broken: on 2026-12-13 the owner withdrew the
 - [Draft notes for the first OMKit-based alpha (OM-5 Mark II)](../sources/om5.release-notes-draft.md)
 - [Caduceus Discord — #other-firmware](../sources/caduceus-discord.other-firmware.md)
 
-[Canonical record](../../records/projects/caduceus-om5.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/projects/caduceus-om5.yaml) · Substantively reviewed: 2026-12-22.

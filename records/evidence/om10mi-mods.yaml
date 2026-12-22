@@ -44,7 +44,7 @@ records:
   - source.om10mi.changelog
   topics:
   - colour
-  last_reviewed: '2026-11-21'
+  last_reviewed: '2026-12-22'
   camera_id: camera.em10
   firmware_id: null
   project_id: project.om10mi-mods
@@ -66,6 +66,8 @@ records:
     the camera recovered.'
   - Version 87 changelog lists re-entrancy hardening of that code, related to this issue; the reporter has not
     tried 87 or answered when read.
+  - The maintainer asked for a retest on version 94 (2026-11-24) and closed the issue on 2026-12-14; the thread records
+    no retest.
   limitations:
   - No body, firmware or build stated; the reporter had not answered the maintainer's questions when read.
   - The suspected cause is the maintainer's hypothesis, not a confirmed diagnosis; the 87 change is not shown to fix

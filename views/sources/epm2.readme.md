@@ -2,16 +2,16 @@
 
 # EPM2Mod overview
 
-One table of every added feature (film simulations, interval shooting, level gauge, focus peaking, Lowest S/S, spot metering at the AF point, Light Box, ART BKT in RAW Data Edit, Disable IBIS, Mysets on Fn and the top menu, snap focus), the landscape of other Olympus firmware projects, and installer and CLI install steps. Snap focus works with the five Olympus M.Zuiko lenses tested so far and not with Panasonic Lumix lenses.
+One table of every added feature, now including a webcam and tethered shooting over USB on a Mac, plus install steps and how releases are tested. Snap focus works with the five Olympus M.Zuiko lenses tested so far and not with Panasonic Lumix lenses.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/a3c0e9b1687c026a4fa110c884bd408225e9048c/README.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/eb79866eac0ed1f2f69fdb3d1dfecb0b01fcdb3c/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `a3c0e9b1687c026a4fa110c884bd408225e9048c`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `eb79866eac0ed1f2f69fdb3d1dfecb0b01fcdb3c`. **Retrieved:** 2026-12-22. **Last source check:** 2026-12-22.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-22.

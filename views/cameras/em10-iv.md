@@ -19,23 +19,23 @@ Model E140
 
 ## Caduceus for E-M10 Mark IV { #caduceus-em10-iv }
 
-Film looks in the ART Filter menu, Shared LOOKS.BIN, loaded at boot, Diagnostic log.
+Photo borders, XPan and 21:9, Log video.
 
-**v0.4.0** · Stock firmware 1.1
+**v0.5.1** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release. See the camera report for [mvp_film_sims (Phase 4 step 6)](../evidence/em10-iv-caduceus-ladder.md).
 
-Build it yourself from the official 1.1 file; no binaries are attached. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Color Creator film sims stay disabled (#115); a look in Color Creator with RAW recording hangs the capture (#117); a freeze after Bloom-look bursts was seen once (#7).
+Build it yourself from the official 1.1 file; no binaries are attached. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. The Noise Filter row, hidden settings, filename underscore and on-screen recording time above 1:59:18 are emulator-only, and no recording past 30 minutes has been tested.
 { .release-warning }
 
-[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.4.0)
+[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/4ace620a7808d4f1477a1aab36685cdac4dd07de/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
-- **Film looks in the ART Filter menu.** Looks from LOOKS.BIN fill ART1 to ART16 with their I/II/III variations, 31 slots, showing each look's name; unassigned slots keep the stock effect.
-- **Shared LOOKS.BIN, loaded at boot.** The same v3/v4 file and pk1_ share codes as the Caduceus Control Panel; an E-P7 export works as is once copied to EM10MOD. An E140 export target is offered upstream.
-- **Diagnostic log.** With DEBUG.TXT on the card the firmware writes CADLOG.TXT; without it nothing is written.
+- **Photo borders.** A white or black JPEG border in five widths each, with a live-view preview; off until chosen. RAW, video and Color Creator photos get none.
+- **XPan and 21:9.** 65:24 (5184 x 1920) and 21:9 photo formats, with live view, tap-to-focus and menus that follow. No grid lines in live view.
+- **Log video.** Movie mode with Picture Mode Muted records a hidden flat log curve for grading; Muted stills stay stock.
 
 </details>
 

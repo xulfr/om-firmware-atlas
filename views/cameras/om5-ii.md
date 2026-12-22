@@ -83,21 +83,21 @@ Unofficial; only for the OM-5 Mark II on firmware 1.1. Copy the DSP and LENS fol
 
 Korean menus, Hybrid Shutter and, since v0.4.6, Quasi LUT looks converted from .cube, .xmp or Lightroom files on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and AF/metering buttons. All beta; the 0.4.7 changes are emulator-tested only.
 
-**dbv0.4.8a**
+**dbv0.5.0.a**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Upstream marks these experimental; the notes make no camera-test claim and say the IS pilot may conflict with other features.
+Upstream marks tracking and Sync IS experimental and says Sync IS lens compatibility and saving need further verification. Only the OM-1, OM-5 Mark II and E-M10 series are tested on real cameras.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a)
+[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
+- **Back to Film.** A film-camera mode with ISO, frame count and look set first and a dial wind before each shot, kept until the frames are used up. For the OM-5 Mark II and the Mark II firmware port on the OM-5.
 - **Korean menus.** Korean language support on several bodies.
 - **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
-- **Film grain in Quasi LUT.** Quasi LUT gains film grain (G1 to G3) with a live-view indicator on the OM-3, OM-5 Mark II (and its port to the OM-5), OM-5, E-M1 Mark III, E-M1X and E-P7, in db firmware 0.4.8, which on 2026-12-05 was on the support server but not on the GitHub releases. The notes give no test result for it.
 
 </details>
 

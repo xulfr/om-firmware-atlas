@@ -16,7 +16,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026 · **Maintained by** [azqeurio](https://github.com/azqeurio)
+**Type:** mod · **Camera details:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · **Maintained by** [azqeurio](https://github.com/azqeurio)
 { .facts }
 
 ## Cameras
@@ -30,7 +30,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** Beta patches include Panasonic aperture rings, Korean menus and Hybrid Shutter. The Mark II-based port’s boot fix has only simulator and emulator results in the release notes.
 { .card-for }
 
-**Get it:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/om5.md) · [Test results](../research/om5.md#evidence)
@@ -46,7 +46,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** Korean menus, Hybrid Shutter and, since v0.4.6, Quasi LUT looks converted from .cube, .xmp or Lightroom files on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and AF/metering buttons. All beta; the 0.4.7 changes are emulator-tested only.
 { .card-for }
 
-**Get it:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)
@@ -59,10 +59,10 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 4 features, including Korean menus, Quasi-LUT and DBLink and Film grain in Quasi LUT.
+**For this camera:** 6 features, including Improved tracking, Panasonic Sync IS and Korean menus.
 { .card-for }
 
-**Get it:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/om3.md) · [Test results](../research/om3.md#evidence)
@@ -78,7 +78,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** Listed for this camera: Quasi-LUT and DBLink (beta), Film grain in Quasi LUT (beta), Hybrid Shutter (beta).
 { .card-for }
 
-**Get it:** [dbv0.4.8](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8), 6 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/ep7.md) · [Test results](../research/ep7.md#evidence)
@@ -89,11 +89,13 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 
 ### PEN-F { #for-pen-f }
 
-**For this camera:** No PEN-F feature is catalogued.
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** The 0.5.0 README lists the Panasonic aperture ring, an infrared red-blue swap and low infrared white balance for the PEN-F. The maintainer checks this body only by offline simulation.
 { .card-for }
 
-**dbv0.3.2 · The release names this camera without saying which features it adds.** [Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.3.2).
-{ .release-warning }
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+{ .card-get }
 
 [Mods and installation](../cameras/pen-f.md) · [Test results](../research/pen-f.md#evidence)
 
@@ -105,10 +107,10 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** v0.4.6 lists Quasi-LUT and most of a new user interface for this body, both beta. The notes give no test result.
+**For this camera:** The 0.5.0 README lists Quasi LUT, the OM-5 Mark II style interface, Hybrid shutter, a 5 GHz hotspot and focus stacking with any lens for this body. The maintainer checks it only by offline simulation.
 { .card-for }
 
-**Get it:** [dbv0.4.8](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8), 6 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/em1-iii.md) · [Test results](../research/em1-iii.md#evidence)
@@ -137,6 +139,42 @@ v0.4.7 unifies the Quasi LUT controls on seven bodies: a Q1 to Q8 badge in live 
 As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
 
 <div class="feature-grid" markdown="1">
+
+<div class="feature-card" markdown="1">
+
+**Improved tracking** <span class="pill pill-beta">Beta</span>
+{ .feature-head #feature-improved-tracking }
+
+Replaces C-AF+TR tracking on the OM-1 1.9, OM-1 Mark II 1.3 (and its OM-1 port) and OM-3 1.1, falling back to stock tracking after three read failures. The export asks for a reference file. Marked experimental.
+
+[OM-3](../cameras/om3.md) · since dbv0.5
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Panasonic Sync IS** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-panasonic-sync-is }
+
+Links Panasonic O.I.S. lenses with body stabilisation, falling back to stock on a communication error. Also on the OM-1 family. Experimental: the notes say lens compatibility and saving need further checks.
+
+[OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-3](../cameras/om3.md) · since dbv0.4.8a
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Back to Film** <span class="pill pill-beta">Beta</span>
+{ .feature-head #feature-back-to-film }
+
+A film-camera mode with ISO, frame count and look set first and a dial wind before each shot, kept until the frames are used up. For the OM-5 Mark II and the Mark II firmware port on the OM-5.
+
+[OM-5 Mark II](../cameras/om5-ii.md), [OM-5](../cameras/om5.md) · since dbv0.4.8a
+{ .card-meta }
+
+</div>
 
 <div class="feature-card" markdown="1">
 
@@ -264,6 +302,58 @@ Switches to the electronic shutter on overexposure in P or A mode and, since v0.
 </div>
 
 ## Releases
+
+<div class="release-item" markdown="1">
+
+**[db firmware v0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)** · 15 Dec 2026
+{ .release-head }
+
+- Tracking improvements with subject-detection assist on the OM-1, OM-1 Mark II, its OM-1 port and the OM-3.
+- Panasonic Sync IS on the OM-1, OM-1 Mark II, OM-3, OM-5, OM-5 Mark II and both ports.
+- Q-LUT opens from the OM-3 creative dial or the E-P7 profile switch; colour grain and monotone on several bodies.
+- Fixes shutter sound on hybrid-shutter frames, and a wait that could delay saves on the OM-5 port.
+
+OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+PEN-F · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+Upstream marks tracking and Sync IS experimental and says Sync IS lens compatibility and saving need further verification. Only the OM-1, OM-5 Mark II and E-M10 series are tested on real cameras.
+{ .release-warning }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[db firmware 0.5.0](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5)** · 14 Dec 2026
+{ .release-head }
+
+- A new tracker, a Sync IS test for Panasonic lenses on seven profiles, and wider Quasi LUT support.
+- The app opens a stock file you supply; it no longer downloads firmware.
+
+OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5)
+
+OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5)
+
+OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5)
+
+PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5)
+
+PEN-F · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5)
+
+OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5)
+
+The notes say Sync IS is unverified on a camera, and the tracker’s continuation of up to 3 seconds has not been checked on one. E-PL6 aperture-ring support is on hold after boot-loop reports.
+{ .release-warning }
+
+</div>
 
 <div class="release-item" markdown="1">
 
@@ -600,7 +690,7 @@ None catalogued. These links do not assign ownership or imply identical implemen
 
 ## Research notes
 
-The latest GitHub release is v0.4.8a (2026-12-07), with Korean-only notes for an OM-1 Mark II tracking experiment, an untested Panasonic lens IS pilot and a film-camera mode for the OM-5 Mark II. v0.4.8 beta (2026-12-06), first listed by the support server on 2026-12-04, adds a Q-LUT button mode and film grain in Quasi LUT across the newer bodies, Q-LUT on four older ones, an OM-1 Mark II port with 14-bit RAW and the new interface on the E-M5 III; its notes make no camera-test claim. Quasi LUT reached the OM-5 Mark II in v0.4.6. The README says the maintainer tests on real OM-1, OM-5 Mark II and E-M10 bodies only; other models are checked in offline simulation.
+The latest release is v0.5.0.a (2026-12-15), a day after 0.5.0. They improve tracking on the OM-1 family and OM-3, extend Panasonic Sync IS, which began as a pilot in 0.4.8.a, and refine the Back to Film mode; the notes call tracking and Sync IS experimental and ask for more checks of lens compatibility and saving. The v0.4.x release pages are no longer published, so links to them do not open. The README says only the OM-1, OM-5 Mark II and E-M10 series are tested on real cameras; every other body is checked by offline simulation. The app no longer downloads the stock firmware.
 
 ## Sources and record
 
@@ -615,8 +705,10 @@ The latest GitHub release is v0.4.8a (2026-12-07), with Korean-only notes for an
 - [db firmware v0.4.3b beta](../sources/db.release043b.md)
 - [db firmware v0.4.5 beta](../sources/db.release045.md)
 - [db firmware v0.4.6 beta](../sources/db.release046.md)
-- [db firmware README for v0.4.5](../sources/db.readme.md)
+- [db firmware README for v0.5.0](../sources/db.readme.md)
 - [db firmware v0.4.8 beta](../sources/db.release048.md)
 - [db firmware v0.4.8a](../sources/db.release048a.md)
+- [db firmware 0.5.0](../sources/db.release050.md)
+- [db firmware v0.5.0.a](../sources/db.release050a.md)
 
-[Canonical record](../../records/projects/db-firmware.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/projects/db-firmware.yaml) · Substantively reviewed: 2026-12-22.

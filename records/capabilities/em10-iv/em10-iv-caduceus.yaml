@@ -35,10 +35,11 @@ records:
   source_refs:
   - source.cem10iv.hardware
   - source.cem10iv.v010
+  - source.cem10iv.v041
   topics:
   - colour
   - interfaces
-  last_reviewed: '2026-12-06'
+  last_reviewed: '2026-12-22'
   camera_id: camera.em10-iv
   firmware_id: firmware.em10-iv-1100
   project_id: project.caduceus-em10-iv
@@ -53,6 +54,8 @@ records:
   contradicting_refs: []
   limitations:
   - Not in the v0.1.0 release artifact; built from source with --ux color_creator.
+  - Covers this v0.1.0 source build only. Later ART + Color Creator builds froze on RAW+JPEG captures and the looks
+    were left out of v0.3.0 and v0.4.0; v0.4.1 (2026-12-14) released them again with a fix.
   - A 31-look pack is reported on a later Color Creator build without a captured hash; the 32-look pack is
     emulator-only.
   - One tester and one camera; not reproduced by the Atlas.

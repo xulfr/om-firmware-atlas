@@ -4,11 +4,11 @@
 
 Release-centred controls, localisation and other modifications.
 
-[Contribution home](https://github.com/azqeurio/om-c-firmware/issues). The latest GitHub release is v0.4.8a (2026-12-07), with Korean-only notes for an OM-1 Mark II tracking experiment, an untested Panasonic lens IS pilot and a film-camera mode for the OM-5 Mark II. v0.4.8 beta (2026-12-06), first listed by the support server on 2026-12-04, adds a Q-LUT button mode and film grain in Quasi LUT across the newer bodies, Q-LUT on four older ones, an OM-1 Mark II port with 14-bit RAW and the new interface on the E-M5 III; its notes make no camera-test claim. Quasi LUT reached the OM-5 Mark II in v0.4.6. The README says the maintainer tests on real OM-1, OM-5 Mark II and E-M10 bodies only; other models are checked in offline simulation.
+[Contribution home](https://github.com/azqeurio/om-c-firmware/issues). The latest release is v0.5.0.a (2026-12-15), a day after 0.5.0. They improve tracking on the OM-1 family and OM-3, extend Panasonic Sync IS, which began as a pilot in 0.4.8.a, and refine the Back to Film mode; the notes call tracking and Sync IS experimental and ask for more checks of lens compatibility and saving. The v0.4.x release pages are no longer published, so links to them do not open. The README says only the OM-1, OM-5 Mark II and E-M10 series are tested on real cameras; every other body is checked by offline simulation. The app no longer downloads the stock firmware.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [db-firmware.yaml](../../../records/projects/db-firmware.yaml) | Project scope, related work and contribution destination | 19,449 | ~4,863 |
-| [db.yaml](../../../records/sources/db.yaml) | Find the relevant source/observation ID; use bounded reads | 10,577 | ~2,645 |
+| [db-firmware.yaml](../../../records/projects/db-firmware.yaml) | Project scope, related work and contribution destination | 22,494 | ~5,624 |
+| [db.yaml](../../../records/sources/db.yaml) | Find the relevant source/observation ID; use bounded reads | 12,218 | ~3,055 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

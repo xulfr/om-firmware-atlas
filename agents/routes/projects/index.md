@@ -6,14 +6,14 @@ Open only the matching route.
 
 | Route | Scope |
 |---|---|
-| [Caduceus for E-M10 Mark IV](caduceus-em10-iv.md) | A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter or Color Creator; v0.1.0 camera-tested. |
+| [Caduceus for E-M10 Mark IV](caduceus-em10-iv.md) | A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter and Color Creator, photo borders and XPan; v0.5.1 is the current release. |
 | [Caduceus for E-P7](caduceus-ep7.md) | E-P7 modifications and shared-panel/port research. |
 | [Caduceus for OM-3](caduceus-om3.md) | OM-3 looks, colour editing, persistence and research. |
 | [Caduceus for OM-5](caduceus-om5.md) | Separate original OM-5 and Mark II work, strict builders and failures. |
 | [Caduceus port for the original OM-5 (tadejs)](caduceus-om5-tadejs.md) | Original OM-5 1.2 port work on a Caduceus E-P7 fork; camera safety ladder passed, no features released. |
 | [OM-3 downstream experiments](camera-stuff.md) | Downstream experiments intended to send fixes upstream. |
 | [db firmware / om-c-firmware](db-firmware.md) | Release-centred controls, localisation and other modifications. |
-| [E-M1 Mark III Mod Builder](em1-iii-mod-builder.md) | Mod builder for E-M1 III firmware 1.6; the latest is mod-builder-1.26 (2026-12-04), which adds a zero-saturation mod to the 1.24 set. |
+| [E-M1 Mark III Mod Builder](em1-iii-mod-builder.md) | Mod builder for E-M1 III firmware 1.6 with 24 mods; mod-builder-1.38 (2026-12-20) keeps Highlight, Shadow and Midtones per picture mode. |
 | [Oly Firmware Notes and Mods (E-M5 Mark III)](em5-iii-notes.md) | A research wiki on E-M5 III 1.7 firmware and hardware, with advice on how mods can be made. |
 | [EPM2Mod](epm2mod.md) | Firmware mod for the 2012 PEN E-PM2 with film simulations, interval shooting, level gauge and focus peaking. |
 | [fenykl](fenykl.md) | Loader flashed once, then C plugins from the SD card hook the firmware. E-M10 Mark II 1.4. |
@@ -23,7 +23,7 @@ Open only the matching route.
 | [Olympus firmware research](oly-fw-analysis.md) | Foundational firmware work with deep PEN-F coverage. |
 | [OM-Emu](om-emu.md) | Firmware lab, model ports, traces and patch overlays. |
 | [om-emu additions (patch set)](om-emu-additions.md) | Eleven patches for the om-emu emulator that add screen layers and pre-flash crash checks. |
-| [om10mi-mods](om10mi-mods.md) | Firmware mod for the original OM-D E-M10 with 18 film looks, a colour wheel, per-colour and per-look colour editors, an optional look pack builder and a 59:50 video limit. |
+| [om10mi-mods](om10mi-mods.md) | Firmware mod for the original OM-D E-M10 with 18 film looks, film grain, four peaking colours, a colour wheel, colour editors, an optional look pack builder and a 59:50 video limit. |
 | [OM-5 Mark II JP English research](om5-ii-jp-english.md) | English menus on Japanese-market bodies by a resource-only change. |
 | [OMKit](omkit.md) | Loader flashed once; core and modules then run from the SD card. |
 | [firmware-ep7 (phocean)](phocean-ep7.md) | A small set of byte-level ergonomics patches for the PEN E-P7 1.1, built locally from the official download. |

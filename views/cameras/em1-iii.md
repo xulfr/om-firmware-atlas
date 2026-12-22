@@ -19,9 +19,9 @@ Model E139
 
 ## E-M1 Mark III Mod Builder { #em1-iii-mod-builder }
 
-2:1 aspect, Panorama 65:24, Focus stacking with any lens.
+Highlight, Shadow and Midtones per picture mode, Panorama 65:24, Focus stacking with any lens.
 
-**mod-builder-1.32**
+**mod-builder-1.38** · Stock firmware 1.6
 { .release-scope }
 
 No camera test recorded for this release.
@@ -29,11 +29,11 @@ No camera test recorded for this release.
 Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
 { .release-warning }
 
-[Read release notes](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.32)
+[Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/93f39dcd74cc836d614153a524b71cf9905d1fab/builder/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
-- **2:1 aspect.** A 2:1 aspect (5184 x 2592) that can be built instead of XPAN 65:24, not with it. The release notes report it camera-tested.
+- **Highlight, Shadow and Midtones per picture mode.** Highlight & Shadow Control keeps its own three values for each Picture Mode and Art Filter, over a power cycle. The owner reports it working on the camera on 2026-12-18. Diorama is left out since 1.38, after it made the camera reboot in 1.37; Vintage variants share one setting.
 - **Panorama 65:24.** Replaces the 7:6 aspect with 65:24 in the menu, live-view frame, AF areas and raw frame. Worked on the camera (1.5 build). From mod-builder-1.21 it includes the XPAN icons as one option.
 - **Focus stacking with any lens.** Removes the lens check for in-camera focus stacking. Worked on the camera (1.5 build).
 
@@ -47,17 +47,17 @@ Unofficial firmware builder; flashing modified firmware is at your own risk, and
 
 ## db firmware / om-c-firmware { #db-firmware }
 
-v0.4.6 lists Quasi-LUT and most of a new user interface for this body, both beta. The notes give no test result.
+The 0.5.0 README lists Quasi LUT, the OM-5 Mark II style interface, Hybrid shutter, a 5 GHz hotspot and focus stacking with any lens for this body. The maintainer checks it only by offline simulation.
 
-**dbv0.4.8**
+**dbv0.5.0.a**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Upstream calls this a beta and the English notes make no camera-test claim. The electronic shutter sound is suspended on older bodies and kept only on the OM-1, OM-1 Mark II and OM-3.
+Upstream marks tracking and Sync IS experimental and says Sync IS lens compatibility and saving need further verification. Only the OM-1, OM-5 Mark II and E-M10 series are tested on real cameras.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8)
+[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

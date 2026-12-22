@@ -38,7 +38,7 @@ records:
   - patching
   - emulation
   - tooling
-  last_reviewed: '2026-12-13'
+  last_reviewed: "2026-12-22"
   url: https://github.com/cfu288/EPM2Mod
   kind: mod
   camera_ids:
@@ -48,7 +48,8 @@ records:
     Mysets on Fn and the top menu, snap focus (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix
     lenses), three more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge,
     focus peaking, Lowest S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured
-    as not usable on 2026-12-04. The v2026.11.20 release is no longer published. The project calls the firmware
+    as not usable on 2026-12-04. The v2026.11.20 release is no longer published. On 2026-12-22 a webcam and tethered
+    shooting for Macs were on the main branch but not in a release. The project calls the firmware
     unofficial and at the user's own risk.
   related_projects:
   - project.om-emu
@@ -99,6 +100,20 @@ records:
   - label: Landscape of Olympus mods
     url: https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/docs/reference/landscape.md
   features:
+  - name: "USB webcam"
+    summary: "Live view as a 1920 x 1080 webcam on a Mac (macOS 13 or later) over the USB cable, run from the menu bar. In the README after v2026.12.11; not in a release yet."
+    camera_ids:
+    - camera.epm2
+    status: in-development
+    since: null
+    source_ref: source.epm2.readme
+  - name: "Tethered shooting"
+    summary: "Sends each new photo over USB to a folder on a Mac. In the README after v2026.12.11; not in a release yet."
+    camera_ids:
+    - camera.epm2
+    status: in-development
+    since: null
+    source_ref: source.epm2.readme
   - name: Mysets on Fn and the top menu
     summary: Switch to a saved Myset with one press of Fn, or pick My1 to My4 on the top menu in place of iAUTO.
     camera_ids:

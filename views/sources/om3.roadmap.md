@@ -2,16 +2,16 @@
 
 # Caduceus OM-3 roadmap
 
-Planned, done and not-planned work as the owner describes it, including the 2026-11-25 decision that the OM-3 port stays photo-only.
+Planned, done and not-planned work as the owner describes it: the 2026-11-25 decision that the port stays photo-only, and Film Rolls taken out on 2026-12-21, possibly to return reworked.
 
-**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/5f5d972cc326873ebee7c3011651140319a5e474/ROADMAP.md)**
+**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/c6dcb822eba60b462d9f1cf650a0b52ada4baae4/ROADMAP.md)**
 
 **Kind:** github file. **Locator:** ROADMAP.md: colour profiles, lenses, buttons and "Video: not planned".
 
-**Revision / release:** `5f5d972cc326873ebee7c3011651140319a5e474`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `c6dcb822eba60b462d9f1cf650a0b52ada4baae4`. **Retrieved:** 2026-12-22. **Last source check:** 2026-12-22.
 
 **Publication:** public. Attributed summary; statuses are the owner's own.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-22.

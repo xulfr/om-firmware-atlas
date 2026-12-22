@@ -18,7 +18,7 @@ In E-M1 III 1.6 the sharpening routine has an early exit for special jobs, which
 ## Observations
 
 - **Static analysis** ([E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md)): The patch tool's notes trace the reboot to the early-out path, which leaves the slot the stub read unset. Source: [E-M1 III linear Sharpness patch tool](../sources/em1m3.sharp-off.md).
-- **Physical camera** ([E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md)): The author's mod list of 2026-11-24 says the HDR reboot is fixed and camera-tested. Source: [E-M1 III mod pack](../sources/em1m3.mods.md).
+- **Physical camera** ([E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md)): The author's mod list of 2026-11-24 said the HDR reboot was fixed and camera-tested; the list of 2026-12-21 keeps only the original camera note. Source: [E-M1 III mod pack](../sources/em1m3.mods.md).
 
 **[Full detail upstream](https://github.com/dfeldt91-blip/E-M1-Miii/blob/64ebb28d23e4d5aa11d3350774aa9c76a137fea0/tools/patch_sharp_off.py)**
 

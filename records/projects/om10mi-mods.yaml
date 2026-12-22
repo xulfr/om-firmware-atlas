@@ -3,7 +3,7 @@ records:
 - type: project
   id: project.om10mi-mods
   title: om10mi-mods
-  summary: Firmware mod for the original OM-D E-M10 with 18 film looks, a colour wheel, per-colour and per-look colour editors, an optional look pack builder and a 59:50 video limit.
+  summary: "Firmware mod for the original OM-D E-M10 with 18 film looks, film grain, four peaking colours, a colour wheel, colour editors, an optional look pack builder and a 59:50 video limit."
   source_refs:
   - source.om10mi.readme
   - source.om10mi.install
@@ -25,31 +25,25 @@ records:
   - patching
   - interfaces
   - emulation
-  last_reviewed: '2026-12-06'
+  last_reviewed: "2026-12-22"
   url: https://github.com/Meghnus/om10mi-mods
   kind: mod
   camera_ids:
   - camera.em10
   contribution_home: https://github.com/Meghnus/om10mi-mods/issues
-  status_summary: Version 94 is the single current build for the original E-M10 on firmware 1.4. It fixes the RAW
-    Data Edit bank rows that had no effect in pre-release 88 and adds an optional look pack builder. The maintainer
-    reports field tests on one camera; recording past 30 minutes is still unconfirmed. A filter-related reboot report remains open.
-    The reporter closed the Lightroom white-balance display issue after a second look.
+  status_summary: "Version 132 (2026-12-20) is the current build for the original E-M10 on firmware 1.4. It adds film grain in JPEGs, four peaking colours, a split-toned Eterna and a red filter on Acros, and replaces four looks. The maintainer reports field tests on one camera; grain with RAW+JPEG, HDR, bracketing or video is untried, look packs on the 132 base are not camera-tested, and recording past 30 minutes is unconfirmed. The filter-related reboot report (#4) was closed on 2026-12-14 with no retest recorded."
   work_items:
-  - summary: The reporter confirmed immediate freeze and automatic restart during single-shot JPEG + RAW while trying looks, with no reset of User Hue. The exact look and build remain unspecified.
+  - summary: A user's freeze and automatic restart in single-shot JPEG + RAW with looks. The maintainer closed the report
+      on 2026-12-14 after safer code in 88 and 94; no retest is recorded, and the exact look and build remain unspecified.
     state: needs-evidence
     url: https://github.com/Meghnus/om10mi-mods/issues/4
-    owner: null
-  - summary: E-M10 Mark I export from the Caduceus Control Panel, using the draft look file
-    state: proposed
-    url: https://github.com/Meghnus/om10mi-mods/issues/2
     owner: null
   related_projects:
   - project.caduceus-ep7
   - project.oly-fw-analysis
   tagline: Film looks, a colour wheel, colour editors and a longer video limit for the original OM-D E-M10.
   description:
-  - om10mi-mods adds firmware features to the Olympus OM-D E-M10 Mark I (E113) on firmware 1.4. Version 94 has
+  - om10mi-mods adds firmware features to the Olympus OM-D E-M10 Mark I (E113) on firmware 1.4. Version 132 has
     18 film looks, each with its own colour matrix, tone curve and icon, a PEN-F-style colour wheel in Color
     Creator, a per-sector Hue, Saturation and Lightness editor for 12 colours, a colour page for each look, looks in
     RAW Data Edit Custom1 and Custom2, and a video recording limit raised from 29:59 to 59:50. An optional look pack
@@ -84,10 +78,22 @@ records:
   - label: TruePic emulation and test harness (oly-truepic-harness)
     url: https://github.com/Meghnus/oly-truepic-harness/blob/6ab5004aa0f373f3b1019c0ccf20d0f3bf8af8ef/README.md
   features:
+  - name: "Film grain"
+    summary: "A Grainy Film row (Off, +1 to +5) on each colour look’s page. Saved JPEGs only, not live view or RAW; tried in P, A, S and M with single drive and JPEG."
+    camera_ids:
+    - camera.em10
+    status: released
+    since: v132
+    source_ref: source.om10mi.changelog
+  - name: "Peaking colours"
+    summary: "Focus peaking in white, black, yellow or red, kept after power-off."
+    camera_ids:
+    - camera.em10
+    status: released
+    since: v132
+    source_ref: source.om10mi.changelog
   - name: Film looks
-    summary: 18 looks in Picture Mode, the SCP menu, Live View and RAW Data Edit, including Portra 400, Kodachrome
-      64, Ektar 100 and Gold 200, each with its own icon since 87; Contrast, Sharpness, Highlight, Shadow and
-      Gradation act on them.
+    summary: "18 looks in Picture Mode, the SCP menu, Live View and RAW Data Edit, including Portra 400, Kodachrome 64, Ektar 100 and Gold 200. Version 132 replaces Classic Chrome, Classic Neg, Pro Neg Hi and CineStill 800 with Vivid Pop, Teal Orange, Matte Fade and Superia 200, split-tones Eterna and gives Acros a red filter that live view does not show."
     camera_ids: &id001
     - camera.em10
     status: released
@@ -125,15 +131,30 @@ records:
     source_ref: source.om10mi.color-wheel
     capability_id: capability.em10-v87-colour-wheel
   - name: Look pack builder
-    summary: An optional PC tool and browser pages replace looks from a .cube or .xmp file, rename them and reorder
-      the Picture Mode list, working on the image the user built. Since 2026-11-25 the browser page can also build the
-      card file itself from the owner's official firmware, without uploading it. A look is a fitted approximation of
-      the LUT; hiding looks is refused because it is not proven on a camera.
+    summary: "An optional PC tool and browser pages replace looks from a .cube or .xmp file, rename them and reorder the Picture Mode list. The browser page can build the card file from the owner’s official firmware without uploading it, and since 132 offers 291 looks from the RawTherapee collection (CC BY-SA 4.0). Works on 132 or 94; packs on 132 are not camera-tested. A look is a fitted approximation of the LUT."
     camera_ids: *id001
     status: released
     since: v94
     source_ref: source.om10mi.readme
   releases:
+  - tag: v132
+    title: "Version 132: peaking Yellow/Red, film grain, split-toned Eterna, Acros red, 291-look web library"
+    date: '2026-12-20'
+    url: https://github.com/Meghnus/om10mi-mods/releases/tag/v132
+    prerelease: false
+    camera_ids:
+    - camera.em10
+    installation:
+      camera.em10:
+        firmware_id: firmware.em10-1400
+        url: https://github.com/Meghnus/om10mi-mods/blob/a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb/INSTALL.md
+    highlights:
+    - "A Grainy Film row (Off, +1 to +5) on each colour look, for saved JPEGs."
+    - "Focus peaking in white, black, yellow or red."
+    - "Eterna is split-toned, Acros has a red filter, and four look slots are now Vivid Pop, Teal Orange, Matte Fade and Superia 200."
+    - "The look pack builder works on 132 or 94 and offers 291 library looks."
+    warning: "Unofficial, for the E-M10 Mark I on firmware 1.4 only; tested on one body. No warranty. Four looks of version 94 are gone, and look packs on the 132 base are not camera-tested."
+    source_ref: source.om10mi.releases
   - tag: v94
     title: 'Version 94: RAW edit rows fixed, EVF-centred colour wheel, optional look pack builder'
     date: '2026-11-24'

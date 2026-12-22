@@ -19,6 +19,7 @@ In the Color Creator build, hue values below the number of looks apply LOOKS.BIN
 ## Limits
 
 - Not in the v0.1.0 release artifact; built from source with --ux color_creator.
+- Covers this v0.1.0 source build only. Later ART + Color Creator builds froze on RAW+JPEG captures and the looks were left out of v0.3.0 and v0.4.0; v0.4.1 (2026-12-14) released them again with a fix.
 - A 31-look pack is reported on a later Color Creator build without a captured hash; the 32-look pack is emulator-only.
 - One tester and one camera; not reproduced by the Atlas.
 
@@ -26,5 +27,6 @@ In the Color Creator build, hue values below the number of looks apply LOOKS.BIN
 
 - [Caduceus for E-M10 Mark IV hardware test log](../sources/cem10iv.hardware.md)
 - [Caduceus for E-M10 Mark IV v0.1.0 release notes](../sources/cem10iv.v010.md)
+- [Caduceus for E-M10 Mark IV v0.4.1 release notes](../sources/cem10iv.v041.md)
 
-[Canonical record](../../records/capabilities/em10-iv/em10-iv-caduceus.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/capabilities/em10-iv/em10-iv-caduceus.yaml) · Substantively reviewed: 2026-12-22.

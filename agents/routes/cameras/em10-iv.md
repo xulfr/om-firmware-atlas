@@ -14,14 +14,14 @@ Exact ID: `camera.em10-iv`. Codes: E140. [Human status view](../../../views/came
 ## Existing project homes
 
 - [Caduceus for E-P7](../projects/caduceus-ep7.md): E-P7 modifications and shared-panel/port research.
-- [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md): A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter or Color Creator; v0.1.0 camera-tested.
+- [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md): A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter and Color Creator, photo borders and XPan; v0.5.1 is the current release.
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em10-iv-caduceus.yaml](../../../records/capabilities/em10-iv/em10-iv-caduceus.yaml) | Capabilities | 2,455 | ~614 |
+| [em10-iv-caduceus.yaml](../../../records/capabilities/em10-iv/em10-iv-caduceus.yaml) | Capabilities | 2,687 | ~672 |
 
 Compact technical reference for this camera: [reference shard](../reference/em10-iv.md).
 

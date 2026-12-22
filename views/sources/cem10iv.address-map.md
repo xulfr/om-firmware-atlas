@@ -2,16 +2,16 @@
 
 # Caduceus for E-M10 Mark IV address map, E140 1.1
 
-Addresses located for E140 1.1 with match method and a status of camera-tested, emulator-only or analysis.
+Addresses located for E140 1.1 with match method and a status of camera-tested, emulator-only or analysis; the section load order was corrected on 2026-12-15 to 1, 2, 3, 4, 5, 6, 7, 8, 9.
 
-**[Open original source](https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/port/docs/address_map.md)**
+**[Open original source](https://github.com/hessius/Caduceus-EM10IV/blob/4ace620a7808d4f1477a1aab36685cdac4dd07de/port/docs/address_map.md)**
 
 **Kind:** github file. **Locator:** port/docs/address_map.md.
 
-**Revision / release:** `f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `4ace620a7808d4f1477a1aab36685cdac4dd07de`. **Retrieved:** 2026-12-22. **Last source check:** 2026-12-22.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Substantively reviewed: 2026-12-22.

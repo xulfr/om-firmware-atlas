@@ -2,16 +2,16 @@
 
 # om10mi-mods changes
 
-Version history through 94, the known limits of 94 and the User Hue reset on each look's own page.
+Version history through 132, with the known limits of 132 and 94 and the User Hue reset on each look’s own page.
 
-**[Open original source](https://github.com/Meghnus/om10mi-mods/blob/c1f31d44bd5fc4b8e468ea0fa0d266d776ffd33d/CHANGELOG.md)**
+**[Open original source](https://github.com/Meghnus/om10mi-mods/blob/a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb/CHANGELOG.md)**
 
 **Kind:** github file. **Locator:** CHANGELOG.md.
 
-**Revision / release:** `c1f31d44bd5fc4b8e468ea0fa0d266d776ffd33d`. **Retrieved:** 2026-11-25. **Last source check:** 2026-11-25.
+**Revision / release:** `a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb`. **Retrieved:** 2026-12-22. **Last source check:** 2026-12-22.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-12-22.

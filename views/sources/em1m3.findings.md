@@ -2,16 +2,16 @@
 
 # E-M1 III firmware findings
 
-Research notes behind the mods. The Multiple Exposure section was removed with that mod on 2026-11-24. The research notes added in docs/ on 2026-11-29 left the main branch with the return to 1.24 on 2026-12-04 and remain on the branch backup-before-revert-1.24.
+Research notes behind the mods; sections added after 2026-12-04 map the image-parameter builder, the six update-file blocks and Block 0’s functions in firmware 1.6. The Multiple Exposure section was removed with that mod on 2026-11-24.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f/docs/FINDINGS.md)**
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/93f39dcd74cc836d614153a524b71cf9905d1fab/docs/FINDINGS.md)**
 
-**Kind:** github file. **Locator:** docs/FINDINGS.md: Multiple Exposure frames.
+**Kind:** github file. **Locator:** docs/FINDINGS.md.
 
-**Revision / release:** `cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
+**Revision / release:** `93f39dcd74cc836d614153a524b71cf9905d1fab`. **Retrieved:** 2026-12-22. **Last source check:** 2026-12-22.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-22.

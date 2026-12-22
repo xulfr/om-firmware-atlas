@@ -19,23 +19,23 @@ Model E147
 
 ## Caduceus for OM-3 { #caduceus-om3 }
 
-Peaking from the menu, Dials and the Fn lever, SD card build.
+Picture Mode on a button, Black and white films, The look in the photo’s XMP.
 
-**v0.41.1** · Stock firmware 1.1
+**v0.42-beta (pre-release)** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release.
 
-When copying by hand, copy only DCOLYMP and OM3MOD/CODE.BIN. To go back, make v0.41.
+A test version; v0.41.1 stays current. Hue settings in looks you made yourself turn by a different amount, usually a few degrees per step. After flashing, delete DCOLYMP/E1479999.BIN from the card.
 { .release-warning }
 
-[Install guide](https://github.com/androidfanman/caduceus-om3/blob/11485fc542d0f35c899f94baca44d772adc56bf6/releases/v0.41.1/NOTES.md){ .btn .btn-primary } · [Release notes & files](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41.1)
+[Install guide](https://github.com/androidfanman/caduceus-om3/blob/06335ddcf93953fd11f117d64c0cb84f8f334d4e/releases/v0.42-beta/NOTES.md){ .btn .btn-primary } · [Release notes & files](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42-beta)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
-- **Peaking from the menu.** Rows on the camera's MF Assist page keep a button's peaking on at half-press, show it only at half-press, or bring it back by itself after menus and playback.
-- **Dials and the Fn lever.** Dial Swap swaps the dials' jobs; in A a dial can set Auto ISO's slowest shutter speed or highest ISO; each Fn lever position keeps its own Drive and Subject Detection, and from v0.41.1 per custom mode.
-- **SD card build.** The same release with only a small loader flashed; Caduceus is read from OM3MOD on the card at each switch-on, using a method credited to OMKit. Without the card files the camera runs stock until the next switch-on.
+- **Picture Mode on a button.** Picture Mode is a choice in every stills Button Function list; one press opens the screen.
+- **Black and white films.** B&W with no, yellow, orange, red or green filter on the Channel Swap row; Halation and Film Grain stay grey on them.
+- **The look in the photo’s XMP.** Every JPEG shot on COLOR 1 to 4 carries its whole look as readable XMP fields, including curves, colour mix and grain.
 
 ![A Paris street scene at night with warm, soft colour](../../docs/assets/projects/caduceus-om3/film-portra-400.jpg)
 { .hero-image }
@@ -53,23 +53,23 @@ FILM 1, Portra 400, on a sample photo from the project's tour. *Caduceus for OM-
 
 ## db firmware / om-c-firmware { #db-firmware }
 
-Korean menus, Quasi-LUT and DBLink, Film grain in Quasi LUT.
+Improved tracking, Korean menus, Quasi-LUT and DBLink.
 
-**dbv0.4.8a**
+**dbv0.5.0.a**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Upstream marks these experimental; the notes make no camera-test claim and say the IS pilot may conflict with other features.
+Upstream marks tracking and Sync IS experimental and says Sync IS lens compatibility and saving need further verification. Only the OM-1, OM-5 Mark II and E-M10 series are tested on real cameras.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a)
+[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
+- **Improved tracking.** Replaces C-AF+TR tracking on the OM-1 1.9, OM-1 Mark II 1.3 (and its OM-1 port) and OM-3 1.1, falling back to stock tracking after three read failures. The export asks for a reference file. Marked experimental.
 - **Korean menus.** Korean language support on several bodies.
 - **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
-- **Film grain in Quasi LUT.** Quasi LUT gains film grain (G1 to G3) with a live-view indicator on the OM-3, OM-5 Mark II (and its port to the OM-5), OM-5, E-M1 Mark III, E-M1X and E-P7, in db firmware 0.4.8, which on 2026-12-05 was on the support server but not on the GitHub releases. The notes give no test result for it.
 
 </details>
 

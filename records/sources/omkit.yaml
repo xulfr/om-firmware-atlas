@@ -19,17 +19,17 @@ records:
 - type: source
   id: source.omkit.changelog
   title: 'OMKit changelog'
-  summary: "Changelog through 0.3.0 (2026-12-10): Bloom, Halation and lenses made from the RAW on the image engine before develop, the RAWFX EXIF result, the DSP and LENS card folders and their limits; each section is the text of its GitHub release."
+  summary: "Changelog through 0.3.0 (2026-12-10) and, unreleased on 2026-12-22, Live ND32 and ND64, services between modules, a hook broker, platform extensions, named events, a faster start and a fix for the profiles’ Contrast row."
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/necrostaz/omkit/blob/37633e39c7a3c647111ba63f62dec944af2f1c07/CHANGELOG.md
+  last_reviewed: "2026-12-22"
+  url: https://github.com/necrostaz/omkit/blob/ebc0de73016fbde9ba108272a93624e13734dfc8/CHANGELOG.md
   source_kind: github-file
   upstream_repo: necrostaz/omkit
-  revision: 37633e39c7a3c647111ba63f62dec944af2f1c07
+  revision: ebc0de73016fbde9ba108272a93624e13734dfc8
   locator: CHANGELOG.md
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
+  retrieved_on: "2026-12-22"
+  last_checked: "2026-12-22"
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -209,3 +209,19 @@ records:
   published_on: '2026-12-10'
   publication: public
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
+- type: source
+  id: source.omkit.livend
+  title: "OMKit LIVEND module"
+  summary: "Live ND32 and ND64, contributed by Sebastien (sgirard84). The camera holds 16 frames, so OMKit merges the frames itself; test builds on a camera kept 32 of 32 at ND32 and 64 of 64 at ND64. Marked experimental."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-22'
+  url: https://github.com/necrostaz/omkit/blob/ebc0de73016fbde9ba108272a93624e13734dfc8/docs/modules/livend/README.md
+  source_kind: github-file
+  upstream_repo: necrostaz/omkit
+  revision: ebc0de73016fbde9ba108272a93624e13734dfc8
+  locator: "docs/modules/livend/README.md"
+  retrieved_on: '2026-12-22'
+  last_checked: '2026-12-22'
+  publication: public
+  reuse_note: "Linked and synthesised; upstream material retains its own terms."

@@ -2,16 +2,16 @@
 
 # E-M1 III Mod Builder releases
 
-Mac and Windows builder releases through mod-builder-1.32. Tags mod-builder-1.29 and 1.30 (2026-12-08) and the 1.32 test tags have no published release.
+Mac and Windows builder releases through mod-builder-1.38 (2026-12-20). Tags 1.29, 1.30, 1.33, 1.34 and 1.36 are not on the release list. The author now marks 1.37, 1.32 and older builds as pre-releases.
 
 **[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/releases)**
 
-**Kind:** github release. **Locator:** Release listing, first page, through mod-builder-1.32 (read 2026-12-13).
+**Kind:** github release. **Locator:** Release listing, first page, 1.38 down to 1.23 (read 2026-12-22).
 
-**Revision / release:** `mod-builder-1.32`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `mod-builder-1.38`. **Retrieved:** 2026-12-22. **Last source check:** 2026-12-22.
 
 **Publication:** public. Attributed summary of mutable release notes; no code, firmware or executables imported.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-22.

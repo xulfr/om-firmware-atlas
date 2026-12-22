@@ -4,13 +4,13 @@
 
 Separate original OM-5 and Mark II work, strict builders and failures.
 
-[Contribution home](https://github.com/xulfr/caduceus-om5/issues). v0.2.0-alpha1 is known to be partly broken: on 2026-12-13 the owner withdrew the 20 November report that it worked, and what fails is not yet written up. v0.3.0-dev9 to dev11 boot and work on the owner's camera (2026-12-02); dev12 to dev14 are not camera-tested, and the card-only loader (v0.4.0-dev3) is frozen with its fix checked only in the emulator. Since 2026-12-06 the one roadmap is Caduceus Studio on OMKit, unreleased. The owner has camera-tested parts of it and found restarts, some fixed on the host. At 2026-12-07 nothing after round 9 was camera-confirmed, and on 2026-12-08 the owner paused camera testing until the roadmap work is done.
+[Contribution home](https://github.com/xulfr/caduceus-om5/issues). The published v0.2.0-alpha1 is known to be partly broken: on 2026-12-13 the owner withdrew the report that it worked. Current work is Caduceus Studio on OMKit 0.3.0, loaded from the card and unreleased. On 2026-12-18 the owner signed off a debug card (0030) on the OM-5 Mark II with no crashes and everything working; the later card 0034 has only run on the host and in the emulator. Still open: a first start after a USB copy can run the old core, and a shot in the first second or two keeps the camera’s own look. An alpha waits for the owner’s go. The flashed builds and the card-only loader are frozen.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-om5.yaml](../../../records/projects/caduceus-om5.yaml) | Project scope, related work and contribution destination | 10,658 | ~2,665 |
+| [caduceus-om5.yaml](../../../records/projects/caduceus-om5.yaml) | Project scope, related work and contribution destination | 10,712 | ~2,678 |
 | [caduceus-discord.yaml](../../../records/sources/caduceus-discord.yaml) | Find the relevant source/observation ID; use bounded reads | 4,899 | ~1,225 |
-| [om5.yaml](../../../records/sources/om5.yaml) | Find the relevant source/observation ID; use bounded reads | 15,570 | ~3,893 |
+| [om5.yaml](../../../records/sources/om5.yaml) | Find the relevant source/observation ID; use bounded reads | 15,389 | ~3,848 |
 | [caduceus-om5.yaml](../../../records/evidence/caduceus-om5.yaml) | Find the relevant source/observation ID; use bounded reads | 8,615 | ~2,154 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

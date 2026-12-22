@@ -3,7 +3,7 @@ records:
 - type: project
   id: project.caduceus-em10-iv
   title: Caduceus for E-M10 Mark IV
-  summary: A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter or Color Creator; v0.1.0 camera-tested.
+  summary: "A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter and Color Creator, photo borders and XPan; v0.5.1 is the current release."
   source_refs:
   - source.cem10iv.readme
   - source.cem10iv.install
@@ -13,11 +13,15 @@ records:
   - source.cem10iv.v020
   - source.cem10iv.v030
   - source.cem10iv.v040
+  - source.cem10iv.v041
+  - source.cem10iv.v050
+  - source.cem10iv.v051
+  - source.cem10iv.v051-checklist
   topics:
   - colour
   - interfaces
   - patching
-  last_reviewed: '2026-12-13'
+  last_reviewed: "2026-12-22"
   url: https://github.com/hessius/Caduceus-EM10IV
   kind: mod
   camera_ids:
@@ -28,12 +32,7 @@ records:
   - project.om-emu
   - project.caduceus-om3
   - project.caduceus-om5-tadejs
-  status_summary: "v0.4.0 (2026-12-13) is the current release, built locally from the official 1.1 file. Its notes
-    report camera passes on 2026-12-13 for Lowest S/S, Sharpness Off and the release image; v0.2.0 and v0.3.0 also
-    report user-reported camera passes. Color Creator film sims have been disabled since v0.3.0 (#115), a Color
-    Creator look with RAW hangs the capture (#117), and one freeze after Bloom-look bursts was not reproduced (#7). IR
-    swap, 4K 150 Mbit/s and vertical-video rotation are off-by-default build options awaiting camera testing for
-    v0.4.1."
+  status_summary: "v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 file. It passed a short camera test that day (start-up, 4K and Full HD recording, playback); the Noise Filter row, the hidden stock settings and the filename underscore are emulator-only, and no recording past 30 minutes has been tested. v0.5.0 (2026-12-17) passed a fuller, user-reported camera test. Color Creator looks came back in v0.4.1 after the RAW+JPEG capture freeze (#115) was traced to the grain pass and fixed. One freeze after Bloom-look bursts was not reproduced (#7)."
   tagline: Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
   description:
   - hessius's port brings Caduceus for the PEN E-P7 by cakelesscoder to the OM-D E-M10 Mark IV (E140) on firmware
@@ -55,12 +54,68 @@ records:
     url: https://github.com/hessius
   links:
   - label: Install guide
-    url: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/docs/INSTALL.md
+    url: https://github.com/hessius/Caduceus-EM10IV/blob/4ace620a7808d4f1477a1aab36685cdac4dd07de/docs/INSTALL.md
   - label: Hardware test log
-    url: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/port/docs/test_logs/phase4_hardware.md
+    url: https://github.com/hessius/Caduceus-EM10IV/blob/4ace620a7808d4f1477a1aab36685cdac4dd07de/port/docs/test_logs/phase4_hardware.md
   - label: Roadmap tracker
     url: https://github.com/hessius/Caduceus-EM10IV/issues/35
   features:
+  - name: "Photo borders"
+    summary: "A white or black JPEG border in five widths each, with a live-view preview; off until chosen. RAW, video and Color Creator photos get none."
+    camera_ids:
+    - camera.em10-iv
+    status: released
+    since: v0.5.0
+    source_ref: source.cem10iv.v050
+  - name: "XPan and 21:9"
+    summary: "65:24 (5184 x 1920) and 21:9 photo formats, with live view, tap-to-focus and menus that follow. No grid lines in live view."
+    camera_ids:
+    - camera.em10-iv
+    status: released
+    since: v0.5.0
+    source_ref: source.cem10iv.v050
+  - name: "Log video"
+    summary: "Movie mode with Picture Mode Muted records a hidden flat log curve for grading; Muted stills stay stock."
+    camera_ids:
+    - camera.em10-iv
+    status: released
+    since: v0.5.0
+    source_ref: source.cem10iv.v050
+  - name: "Video with looks at full frame rate"
+    summary: "Looks no longer hold 4K 30p to 10 frames per second or less. Video gets the colours and tones, not grain, halation or glow. Sound in the two Diorama slots was fixed in v0.5.1."
+    camera_ids:
+    - camera.em10-iv
+    status: released
+    since: v0.5.0
+    source_ref: source.cem10iv.v050
+  - name: "9-hour video limit"
+    summary: "Raises the 29-minute and 2-hour recording limits to 9 hours; the 4 GB split, battery and heat limits stay. A recording past 30 minutes has not been tested."
+    camera_ids:
+    - camera.em10-iv
+    status: released
+    since: v0.5.1
+    source_ref: source.cem10iv.v051
+  - name: "Noise Filter per look and hidden settings"
+    summary: "A Noise Filter row for ART looks, plus Focus Ring, Lens Info Settings, EV Step and the full Peaking page, which stock hides. The notes label these emulator-only."
+    camera_ids:
+    - camera.em10-iv
+    status: testing
+    since: v0.5.1
+    source_ref: source.cem10iv.v051
+  - name: "Panasonic and Leica aperture ring"
+    summary: "An off-by-default build option for the ring in A and M. Tested in the emulator only; the project asks owners of such a lens to report in #127."
+    camera_ids:
+    - camera.em10-iv
+    status: testing
+    since: v0.5.1
+    source_ref: source.cem10iv.v051
+  - name: "Lowest shutter speed and Sharpness Off"
+    summary: "A Lowest S/S row for ISO-Auto in P and A, and no in-camera sharpening on ART-look stills, with a row to change it."
+    camera_ids:
+    - camera.em10-iv
+    status: released
+    since: v0.4.0
+    source_ref: source.cem10iv.v040
   - name: Film looks in the ART Filter menu
     summary: Looks from LOOKS.BIN fill ART1 to ART16 with their I/II/III variations, 31 slots, showing each look's
       name; unassigned slots keep the stock effect.
@@ -71,11 +126,10 @@ records:
     source_ref: source.cem10iv.v010
     capability_id: capability.em10-iv-caduceus-art-v010
   - name: Film looks on the Color Creator wheel
-    summary: The hue wheel picks a look by index; hues past the last look keep stock Color Creator. A separate
-      source build in v0.1.0, with a white-balance tint fix for active looks.
+    summary: "The colour-only way to use a look: Hue picks it, and Vividness, Highlight and Shadow adjust it. No grain, halation or glow. A separate source build in v0.1.0, disabled in v0.3.0 and v0.4.0 because captures crashed, and on by default since v0.4.1."
     camera_ids: *cem10iv
-    status: testing
-    source_ref: source.cem10iv.v010
+    status: released
+    source_ref: source.cem10iv.v041
     capability_id: capability.em10-iv-caduceus-color-creator
   - name: Shared LOOKS.BIN, loaded at boot
     summary: The same v3/v4 file and pk1_ share codes as the Caduceus Control Panel; an E-P7 export works as is
@@ -85,22 +139,20 @@ records:
     since: v0.1.0
     source_ref: source.cem10iv.readme
   - name: ART Filter and Color Creator together
-    summary: Development builds can put the looks in both places; a user-reported functional pass, without a full
-      edge and stress gate.
+    summary: "The default build puts the looks in both places since v0.4.1; --art-only leaves Color Creator stock."
     camera_ids: *cem10iv
-    status: testing
-    source_ref: source.cem10iv.hardware
+    status: released
+    source_ref: source.cem10iv.v041
   - name: Per-look base curve and LCD tint trim
-    summary: Applies each look's base curve and trims the LCD's green or magenta cast. In default development builds
-      after v0.1.0; a user-reported visual check passed.
+    summary: "Applies each look's base curve and corrects the LCD's magenta cast. On by default since v0.2.0; the README says photos are unaffected by the screen correction."
     camera_ids: *cem10iv
-    status: testing
-    source_ref: source.cem10iv.hardware
+    status: released
+    source_ref: source.cem10iv.v020
   - name: Infrared R/B swap
-    summary: An opt-in swap of red and blue for infrared-converted bodies. Emulator-only; not for a normal camera.
+    summary: "An opt-in swap of red and blue for infrared-converted bodies only; off by default. A v0.4.1 test build passed on camera at group level."
     camera_ids: *cem10iv
-    status: in-development
-    source_ref: source.cem10iv.install
+    status: released
+    source_ref: source.cem10iv.hardware
   - name: Diagnostic log
     summary: With DEBUG.TXT on the card the firmware writes CADLOG.TXT; without it nothing is written.
     camera_ids: *cem10iv
@@ -108,6 +160,60 @@ records:
     since: v0.1.0
     source_ref: source.cem10iv.v010
   releases:
+  - tag: v0.5.1
+    title: "Caduceus for OM-D E-M10 Mark IV v0.5.1"
+    date: '2026-12-21'
+    url: https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1
+    prerelease: false
+    camera_ids:
+    - camera.em10-iv
+    installation:
+      camera.em10-iv:
+        firmware_id: firmware.em10-iv-1100
+        url: https://github.com/hessius/Caduceus-EM10IV/blob/4ace620a7808d4f1477a1aab36685cdac4dd07de/docs/INSTALL.md
+    highlights:
+    - "9-hour video limit, a Noise Filter row per look, an underscore in Edit Filename, and four settings that stock hides."
+    - "Fixes: sound in video with looks in the Diorama slots, and grey instead of tinted Tri-X 400 and HP5 Plus (copy the new LOOKS.BIN)."
+    - "The installer needs only Python 3.9 or newer."
+    - "The release image passed a short camera test on 2026-12-21: start-up, 4K and Full HD recording, and playback."
+    warning: "Build it yourself from the official 1.1 file; no binaries are attached. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. The Noise Filter row, hidden settings, filename underscore and on-screen recording time above 1:59:18 are emulator-only, and no recording past 30 minutes has been tested."
+    source_ref: source.cem10iv.v051
+  - tag: v0.5.0
+    title: "Caduceus for OM-D E-M10 Mark IV v0.5.0"
+    date: '2026-12-17'
+    url: https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.0
+    prerelease: false
+    camera_ids:
+    - camera.em10-iv
+    installation:
+      camera.em10-iv:
+        firmware_id: firmware.em10-iv-1100
+        url: https://github.com/hessius/Caduceus-EM10IV/blob/8fd298120980f62e26d241ea5ea9f8c95e9a66f1/docs/INSTALL.md
+    highlights:
+    - "Photo borders, XPan and 21:9, log video, and looks in video at the full frame rate."
+    - "Glow, Border, Grain and Halation tiles in the Super Control Panel, and the look name in EXIF of JPEG and RAW files."
+    - "A crash logger that saves EM10MOD/CRASH.BIN; saving a real crash has only run in the emulator."
+    - "The notes report the release image camera-tested on 2026-12-17."
+    warning: "Build it yourself from the official 1.1 file; no binaries are attached. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. No sound in video with looks in the two Diorama slots (fixed in v0.5.1); optional 4K 150 Mbit/s clips stutter when played in the camera."
+    source_ref: source.cem10iv.v050
+  - tag: v0.4.1
+    title: "Caduceus for OM-D E-M10 Mark IV v0.4.1"
+    date: '2026-12-14'
+    url: https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.4.1
+    prerelease: false
+    camera_ids:
+    - camera.em10-iv
+    installation:
+      camera.em10-iv:
+        firmware_id: firmware.em10-iv-1100
+        url: https://github.com/hessius/Caduceus-EM10IV/blob/2d5be30105c2aabda44ed89e27579776ae280c7a/docs/INSTALL.md
+    highlights:
+    - "Color Creator looks are back: the RAW+JPEG capture freeze (#115) came from the grain pass running outside the Art modes."
+    - "Vertical videos carry their rotation, so they play upright on computers and phones."
+    - "A rewritten installer asks about each option; 4K 150 Mbit/s and IR swap are off by default."
+    - "The notes report the release image camera-tested on 2026-12-14."
+    warning: "Build it yourself from the official 1.1 file; no binaries are attached. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Starting in ART slot 1.1 can show a leftover stock Art Effect frame (#137); the notes give a settings fix."
+    source_ref: source.cem10iv.v041
   - tag: v0.4.0
     title: Caduceus for OM-D E-M10 Mark IV v0.4.0
     date: '2026-12-13'

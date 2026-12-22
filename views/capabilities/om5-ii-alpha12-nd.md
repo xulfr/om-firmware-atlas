@@ -20,10 +20,12 @@ No separate test observation is catalogued. The assertion is attributed to its s
 
 - An upstream description, not a new camera test.
 - The E-M5 III notes read the OM-5 II 1.1 firmware and find that a menu edit exposes ND32 and ND64 but the frame table still holds at most 16 inputs and the merge accepts 1 to 16, so the shot may average only the first 16 frames. Whether a modified OM-5 II completes such a shot has not been checked.
+- OMKit's LIVEND notes also say the camera holds 16 frames and would lose the rest on its own. LIVEND merges the frames itself; that result is for OMKit and does not carry over to this build.
 
 ## Sources and record
 
 - [Caduceus OM-5 overview](../sources/om5.readme.md)
 - [Live ND on the E-M5 III](../sources/em5n.live-nd.md)
+- [OMKit LIVEND module](../sources/omkit.livend.md)
 
-[Canonical record](../../records/capabilities/om5-ii/om5-ii-alpha12-nd.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/capabilities/om5-ii/om5-ii-alpha12-nd.yaml) · Substantively reviewed: 2026-12-22.

@@ -2,16 +2,16 @@
 
 # db firmware releases
 
-Beta release notes through v0.4.8a, in Korean and English.
+The listing shows only 0.5.0 (dbv0.5) and 0.5.0.a; every v0.4.x release page is gone. Notes in Korean and English.
 
 **[Open original source](https://github.com/azqeurio/om-c-firmware/releases)**
 
-**Kind:** github release. **Locator:** Release listing, first page, through dbv0.4.8a (read 2026-12-13); dbv0.4.6b, dbv0.4.8 and dbv0.4.8a pages read on 2026-12-13 except dbv0.4.6b.
+**Kind:** github release. **Locator:** Release listing read 2026-12-22, two releases; earlier listing through dbv0.4.8a read 2026-12-13.
 
-**Revision / release:** `dbv0.4.8a`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `dbv0.5.0.a`. **Retrieved:** 2026-12-22. **Last source check:** 2026-12-22.
 
 **Publication:** public. Attributed summary of mutable release notes; no code, firmware or executables imported.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/db.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/db.yaml) · Substantively reviewed: 2026-12-22.

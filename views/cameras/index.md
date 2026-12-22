@@ -255,7 +255,7 @@ E122
 
 E122: foundational HSL research; exact internal build identity matters.
 
-2 mods or ports, 2 with a release · dbv0.3.2: The release names this camera without saying which features it adds.
+2 mods or ports, 2 with a release
 { .card-meta }
 
 </div>
@@ -283,10 +283,34 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 **OM-D E-M10 Mark IV**
 { .release-model }
 
-[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md) · [v0.4.0](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.4.0) · 13 Dec 2026
+[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md) · [v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1) · 21 Dec 2026
 { .release-head }
 
-Lowest S/S as a Custom Menu D1 row under ISO-Auto Set (#101), Sharpness Off for stills (#38) and a Sharpness row in the ART submenu (#119).
+9-hour video limit, a Noise Filter row per look, an underscore in Edit Filename, and four settings that stock hides.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**OM-D E-M10 (Mark I)**
+{ .release-model }
+
+[om10mi-mods](../projects/om10mi-mods.md) · [v132](https://github.com/Meghnus/om10mi-mods/releases/tag/v132) · 20 Dec 2026
+{ .release-head }
+
+A Grainy Film row (Off, +1 to +5) on each colour look, for saved JPEGs.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**OM-D E-M1 Mark III**
+{ .release-model }
+
+[E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) · [mod-builder-1.38](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38) · 20 Dec 2026
+{ .release-head }
+
+Fixes the camera rebooting with Diorama I or II in the Super Control Panel when per-mode Highlight and Shadow is built in; Diorama is now left out of that mod.
 
 </div>
 
@@ -295,10 +319,22 @@ Lowest S/S as a Custom Menu D1 row under ISO-Auto Set (#101), Sharpness Off for 
 **OM-3**
 { .release-model }
 
-[Caduceus for OM-3](../projects/caduceus-om3.md) · [v0.41.1](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41.1) · 12 Dec 2026
+[Caduceus for OM-3](../projects/caduceus-om3.md) · [v0.42-beta](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42-beta) · 16 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
 { .release-head }
 
-The Fn lever's Drive and Subject Detection are kept per custom mode (#144): P/A/S/M/B share one set, C1 to C5 each have their own.
+Picture Mode rows reordered, with new pages in the camera’s own look, and Picture Mode on a button.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III**
+{ .release-model }
+
+[db firmware / om-c-firmware](../projects/db-firmware.md) · [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a) · 15 Dec 2026
+{ .release-head }
+
+Tracking improvements with subject-detection assist on the OM-1, OM-1 Mark II, its OM-1 port and the OM-3.
 
 </div>
 
@@ -311,42 +347,6 @@ The Fn lever's Drive and Subject Detection are kept per custom mode (#144): P/A/
 { .release-head }
 
 First release: a ZIP to install in Ghidra with File > Install Extensions, built with Ghidra 11.4.2 (Java 21) and the newest Ghidra (Java 25).
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**PEN E-PM2**
-{ .release-model }
-
-[EPM2Mod](../projects/epm2mod.md) · [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11) · 11 Dec 2026
-{ .release-head }
-
-Mysets on Fn (a toggle) and in place of iAUTO on the top menu (Custom Menu B).
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**PEN E-P7**
-{ .release-model }
-
-[Caduceus for E-P7](../projects/caduceus-ep7.md) · [v0.37](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37) · 11 Dec 2026
-{ .release-head }
-
-A settings update almost all by piratenpanda (PRs #75 to #83): AE and Focus bracketing in P/A/S/M, Spot Metering at the AF target, EV Step and ISO Step, the full Peaking page, Lens Info Settings for manual lenses and Focus Ring direction.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-5 Mark II**
-{ .release-model }
-
-[OMKit](../projects/omkit.md) · [v0.3.0](https://github.com/necrostaz/omkit/releases/tag/v0.3.0) · 10 Dec 2026
-{ .release-head }
-
-Bloom and Halation are now made from the still's RAW on the camera's image engine before it develops, so they pass through the preset's colours and tone curve; Halation is a new red to orange ring around lamps.
 
 </div>
 
