@@ -4,13 +4,13 @@
 
 Separate original OM-5 and Mark II work, strict builders and failures.
 
-[Contribution home](https://github.com/xulfr/caduceus-om5/issues). v0.2.0-alpha1 is known to be partly broken: on 2026-12-13 the owner withdrew the 20 November report that it worked, and what fails is not yet written up. v0.3.0-dev9 to dev11 boot and work on the owner's camera (2026-12-02); dev12 to dev14 are not camera-tested, and the card-only loader (v0.4.0-dev3) is frozen with its fix checked only in the emulator. Since 2026-12-06 the one roadmap is Caduceus Studio on OMKit, unreleased. The owner has camera-tested parts of it and found restarts, some fixed on the host. At 2026-12-07 nothing after round 9 was camera-confirmed, and on 2026-12-08 the owner paused camera testing until the roadmap work is done.
+[Contribution home](https://github.com/xulfr/caduceus-om5/issues). v0.3.0-alpha1 is the current release: Caduceus Studio on OMKit, run from the SD card, for the OM-5 Mark II only. It is an alpha that has run on one camera, the owner's. The earlier flashed builds are superseded; v0.2.0-alpha1 was reported partly broken on 2026-12-13.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-om5.yaml](../../../records/projects/caduceus-om5.yaml) | Project scope, related work and contribution destination | 10,658 | ~2,665 |
+| [caduceus-om5.yaml](../../../records/projects/caduceus-om5.yaml) | Project scope, related work and contribution destination | 9,812 | ~2,453 |
 | [caduceus-discord.yaml](../../../records/sources/caduceus-discord.yaml) | Find the relevant source/observation ID; use bounded reads | 4,899 | ~1,225 |
-| [om5.yaml](../../../records/sources/om5.yaml) | Find the relevant source/observation ID; use bounded reads | 15,570 | ~3,893 |
+| [om5.yaml](../../../records/sources/om5.yaml) | Find the relevant source/observation ID; use bounded reads | 16,312 | ~4,078 |
 | [caduceus-om5.yaml](../../../records/evidence/caduceus-om5.yaml) | Find the relevant source/observation ID; use bounded reads | 8,615 | ~2,154 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

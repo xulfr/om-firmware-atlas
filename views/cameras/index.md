@@ -280,6 +280,18 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 
 <div class="release-item" markdown="1">
 
+**OM-5 Mark II**
+{ .release-model }
+
+[Caduceus for OM-5](../projects/caduceus-om5.md) · [v0.3.0-alpha1](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1) · 22 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
+{ .release-head }
+
+Studio, a recipe editor on the camera, on OMKit's loader and run from the SD card.
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **OM-D E-M10 Mark IV**
 { .release-model }
 
@@ -335,18 +347,6 @@ Mysets on Fn (a toggle) and in place of iAUTO on the top menu (Custom Menu B).
 { .release-head }
 
 A settings update almost all by piratenpanda (PRs #75 to #83): AE and Focus bracketing in P/A/S/M, Spot Metering at the AF target, EV Step and ISO Step, the full Peaking page, Lens Info Settings for manual lenses and Focus Ring direction.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-5 Mark II**
-{ .release-model }
-
-[OMKit](../projects/omkit.md) · [v0.3.0](https://github.com/necrostaz/omkit/releases/tag/v0.3.0) · 10 Dec 2026
-{ .release-head }
-
-Bloom and Halation are now made from the still's RAW on the camera's image engine before it develops, so they pass through the preset's colours and tone curve; Halation is a new red to orange ring around lamps.
 
 </div>
 

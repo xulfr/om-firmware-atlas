@@ -230,9 +230,9 @@ class AtlasTests(unittest.TestCase):
         showcase = pages["views/cameras/om5-ii.md"]
         caduceus = showcase.split("{ #caduceus-om5 }")[1].split("</section>")[0]
         omkit = showcase.split("{ #omkit }")[1].split("</section>")[0]
-        self.assertIn("Colour editor", caduceus)
+        self.assertIn("Studio recipe editor", caduceus)
         self.assertIn("picture-mode-look.png", caduceus)
-        self.assertIn("/docs/INSTALL.md", caduceus)
+        self.assertIn("/docs/INSTALL-OMKIT.md", caduceus)
         self.assertIn("Card-loaded core and modules", omkit)
         self.assertIn("/fw1100/install.md", omkit)
         self.assertNotIn("Card-loaded core and modules", caduceus)
@@ -294,7 +294,8 @@ class AtlasTests(unittest.TestCase):
         showcase = render(self.catalogue)["views/cameras/om5-ii.md"]
         caduceus = showcase.split("{ #caduceus-om5 }")[1].split("</section>")[0]
         omkit = showcase.split("{ #omkit }")[1].split("</section>")[0]
-        self.assertIn("[Camera test · reported working](../evidence/om5-ii-v020-alpha1-owner.md) (partial report)", caduceus)
+        self.assertIn("No camera test recorded for this release.", caduceus)
+        self.assertIn("../evidence/om5-ii-v020-alpha1-withdrawn.md", caduceus)
         self.assertIn("No camera test recorded for this release.", omkit)
         self.assertIn("[loader fw1100 (OMKit 0.1.0)](../evidence/om5-ii-omkit-loader.md)", omkit)
         self.assertEqual(showcase.count("[Report a camera result]"), 1)
@@ -328,7 +329,7 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(dates, sorted(dates, reverse=True))
         page = showcase(self.catalogue, "docs/index.md")
         self.assertIn("(../views/projects/caduceus-om5.md#for-om5-ii)", page)
-        self.assertIn("v0.2.0-alpha1 · test version", page)
+        self.assertIn("v0.3.0-alpha1 · test version", page)
         self.assertIn("(assets/projects/", page)
         for _, picture, _, _ in items:
             self.assertIn(picture["caption"], page)
