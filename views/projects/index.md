@@ -26,6 +26,26 @@ Independent projects by members of the community, each with its own home, mainta
 
 <div class="project-card" markdown="1">
 
+![The OM-5 Mark II Picture Mode screen showing Color Profile 2 with the look Portra 160](../../docs/assets/projects/caduceus-om5/picture-mode-look.png)
+{ .card-image }
+
+[Caduceus for OM-5](caduceus-om5.md){ .card-title }
+
+Looks and a full colour editor for the OM-5 Mark II. Experimental.
+
+Studio recipe editor · Effects in the photo · Color Profiles 1–3 and Monochrome Profiles 1–3
+{ .card-features }
+
+For: OM-5 Mark II
+{ .card-cameras }
+
+Latest: v0.3.0-alpha1 (pre-release), 22 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 ![A Paris street scene at night with warm, soft colour](../../docs/assets/projects/caduceus-om3/film-portra-400.jpg)
 { .card-image }
 
@@ -60,26 +80,6 @@ For: PEN E-P7
 { .card-cameras }
 
 Latest: v0.37, 11 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-![The OM-5 Mark II Picture Mode screen showing Color Profile 2 with the look Portra 160](../../docs/assets/projects/caduceus-om5/picture-mode-look.png)
-{ .card-image }
-
-[Caduceus for OM-5](caduceus-om5.md){ .card-title }
-
-Looks and a full colour editor for the OM-5 Mark II. Experimental.
-
-Color Profiles 1–3 and Monochrome Profiles 1–3 · Custom looks · Colour editor
-{ .card-features }
-
-For: OM-5 Mark II
-{ .card-cameras }
-
-Latest: v0.2.0-alpha1 (pre-release), 20 Nov 2026
 { .card-meta }
 
 </div>

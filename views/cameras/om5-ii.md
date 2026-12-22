@@ -19,23 +19,23 @@ Model E148
 
 ## Caduceus for OM-5 { #caduceus-om5 }
 
-Color Profiles 1–3 and Monochrome Profiles 1–3, Custom looks, Colour editor.
+Studio recipe editor, Effects in the photo, Color Profiles 1–3 and Monochrome Profiles 1–3.
 
-**v0.2.0-alpha1 (pre-release)** · Stock firmware 1.1
+**v0.3.0-alpha1 (pre-release)** · Stock firmware 1.1
 { .release-scope }
 
-[Camera test · reported failure](../evidence/om5-ii-v020-alpha1-withdrawn.md) (partial report) · [Camera test · reported working](../evidence/om5-ii-v020-alpha1-owner.md) (partial report)
+No camera test recorded for this release. See the camera report for [v0.2.0-alpha1](../evidence/om5-ii-v020-alpha1-withdrawn.md).
 
-Known to be partly broken (owner, 2026-12-13); the early report that it worked was withdrawn and what fails is not yet written up. For E148 firmware 1.1. Verify the file on the card against the checksum in the release notes.
+Experimental alpha, run on one camera. A frozen camera does not restart itself; take the battery out. For E148 firmware 1.1 only.
 { .release-warning }
 
-[Install guide](https://github.com/xulfr/caduceus-om5/blob/4c1e0e53ca9bc5ea5005f268d5ba7953dc4a42d1/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/xulfr/caduceus-om5/releases/tag/v0.2.0-alpha1)
+[Install guide](https://github.com/xulfr/caduceus-om5/blob/17c83efaa4d4516607490b77bbba0825d518098e/docs/INSTALL-OMKIT.md){ .btn .btn-primary } · [Release notes & files](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
+- **Studio recipe editor.** Full-screen recipes for colour and monochrome with HSL, colour grade, white balance, tone curve, channel mix and detail, opened from the control panel.
+- **Effects in the photo.** Grain, halation, glow and clarity in the saved JPEG; they do not show on the live screen.
 - **Color Profiles 1–3 and Monochrome Profiles 1–3.** Six hidden Picture Mode slots restored after Color Creator.
-- **Custom looks.** Up to ten looks from LookLab in one LOOKS.BIN; the trash button steps through them and the look's name is shown.
-- **Colour editor.** Hue, saturation and lightness for 12 colours, with a tone curve, Sharpness, Contrast and Shading.
 
 ![The OM-5 Mark II Picture Mode screen showing Color Profile 2 with the look Portra 160](../../docs/assets/projects/caduceus-om5/picture-mode-look.png)
 { .hero-image }

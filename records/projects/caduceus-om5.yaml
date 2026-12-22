@@ -19,25 +19,23 @@ records:
   - source.om5.loader-lock
   - source.om5.install-omkit
   - source.om5.release-notes-draft
+  - source.om5.v030-alpha1
   - source.caduceus-discord.other-firmware
   topics:
   - platform
   - patching
   - colour
   - interfaces
-  last_reviewed: '2026-12-13'
+  last_reviewed: '2026-12-22'
   url: https://github.com/xulfr/caduceus-om5
   kind: mod
   camera_ids:
   - camera.om5
   - camera.om5-ii
   contribution_home: https://github.com/xulfr/caduceus-om5/issues
-  status_summary: "v0.2.0-alpha1 is known to be partly broken: on 2026-12-13 the owner withdrew the 20 November report
-    that it worked, and what fails is not yet written up. v0.3.0-dev9 to dev11 boot and work on the owner's camera
-    (2026-12-02); dev12 to dev14 are not camera-tested, and the card-only loader (v0.4.0-dev3) is frozen with its fix
-    checked only in the emulator. Since 2026-12-06 the one roadmap is Caduceus Studio on OMKit, unreleased. The owner
-    has camera-tested parts of it and found restarts, some fixed on the host. At 2026-12-07 nothing after round 9 was
-    camera-confirmed, and on 2026-12-08 the owner paused camera testing until the roadmap work is done."
+  status_summary: "v0.3.0-alpha1 is the current release: Caduceus Studio on OMKit, run from the SD card, for the OM-5
+    Mark II only. It is an alpha that has run on one camera, the owner's. The earlier flashed builds are superseded;
+    v0.2.0-alpha1 was reported partly broken on 2026-12-13."
   related_projects:
   - project.caduceus-om3
   - project.caduceus-ep7
@@ -62,33 +60,13 @@ records:
   - camera_id: camera.om5
     note: "No working build for this camera. One test build (pre-alpha 1) failed to start on an owner's original OM-5, and OM's firmware was put back from the card. The releases are for the OM-5 Mark II only, and Mark II results do not apply here. Current original OM-5 work is the tadejs port."
   description:
-  - Caduceus for OM-5 brings back the three Color Profile and three Monochrome Profile slots that the
-    OM-5 Mark II's firmware hides, and gives them custom looks and a colour editor in the style of the
-    other Caduceus projects.
-  - Looks are made in a browser LookLab and copied to the card as one file. In Picture Mode the trash
-    button steps through them, and the chosen look is then kept in the camera. Each Color Profile gets
-    hue, saturation and lightness for 12 colours, a tone curve with Black and White, split toning (a
-    Shadow, Midtone and Highlight Tint) and its own white balance. Live ND32 and ND64 join the camera's
-    Live ND settings.
-  - This is the most experimental project here. v0.2.0-alpha1 is known to be partly broken; the owner withdrew
-    an early report that it worked on the camera. Five earlier builds failed on that
-    camera and were restored, and a v0.2.0 development package boot-looped intermittently before the release. There is no working version for
-    the original OM-5. Read the project's safety page before anything else.
+  - Caduceus for OM-5 adds Studio, a full-screen recipe editor, to the OM-5 Mark II, with recipes for colour and
+    monochrome and grain, halation, glow and clarity in the photo.
+  - It runs on OMKit. OMKit's loader patch is flashed once and everything else is files on the SD card.
+  - This is an experimental alpha. A frozen camera does not restart itself and needs its battery taken out. There is
+    no working version for the original OM-5. Read the project's safety page before anything else.
   goals:
-  - A documented camera check of every feature on the OM-5 Mark II, including per-profile white balance,
-    persistence and recovery.
-  - Clarity next; colour grain needs image-pipeline work on an experiment branch, before Glow and Halation.
-  - A second stage for the original OM-5, which has no working build yet.
-  - 'Next, as the owner set on 2026-11-28: parity with Caduceus for OM-3''s Picture Mode controls (Film Rolls out of
-    scope), then one look format and the shared Control Panel. Phase 2 (wheel keys, an H/S/L bar, five tone values in
-    one line, changed marks) is on a branch and emulator-only.'
-  - 'From 2026-12-03, as the owner decided: a small flashed base (the loader, settings data and resources) with
-    everything else loaded from the card, behaving exactly as v0.3.0-dev14 with the card. An alpha follows only once
-    the full card behaves like dev14 on the camera, and with the owner''s approval.'
-  - "From 2026-12-05 and 2026-12-06, as the owner decided: one roadmap, Caduceus Studio on OMKit. Studio opens full
-    screen from SCP → Picture Mode and runs as OMKit modules on OMKit's installed loader, with Caduceus's own core
-    patches. The first OMKit-based alpha waits for the owner's approval, a camera report for the exact package and the
-    open stability items."
+  - Feedback on v0.3.0-alpha1 from owners other than the developer.
   maintainers:
   - label: xulfr
     url: https://github.com/xulfr
@@ -98,10 +76,25 @@ records:
   - label: Safety
     url: https://github.com/xulfr/caduceus-om5/blob/main/docs/SAFETY.md
   - label: Install guide
-    url: https://github.com/xulfr/caduceus-om5/blob/main/docs/INSTALL.md
+    url: https://github.com/xulfr/caduceus-om5/blob/main/docs/INSTALL-OMKIT.md
   - label: LookLab
     url: https://xulfr.github.io/caduceus-om5/looklab/
   features:
+  - name: Studio recipe editor
+    summary: Full-screen recipes for colour and monochrome with HSL, colour grade, white balance, tone curve, channel
+      mix and detail, opened from the control panel.
+    camera_ids:
+    - camera.om5-ii
+    status: alpha
+    since: v0.3.0-alpha1
+    source_ref: source.om5.v030-alpha1
+  - name: Effects in the photo
+    summary: Grain, halation, glow and clarity in the saved JPEG; they do not show on the live screen.
+    camera_ids:
+    - camera.om5-ii
+    status: alpha
+    since: v0.3.0-alpha1
+    source_ref: source.om5.v030-alpha1
   - name: Color Profiles 1–3 and Monochrome Profiles 1–3
     summary: Six hidden Picture Mode slots restored after Color Creator.
     camera_ids:
@@ -174,6 +167,22 @@ records:
     since: v0.2.0-dev
     source_ref: source.om5.cp-grain
   releases:
+  - tag: v0.3.0-alpha1
+    title: Caduceus OM-5 Mark II v0.3.0-alpha1
+    date: '2026-12-22'
+    url: https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1
+    prerelease: true
+    camera_ids: [camera.om5-ii]
+    installation:
+      camera.om5-ii:
+        firmware_id: firmware.om5-ii-1100
+        url: https://github.com/xulfr/caduceus-om5/blob/17c83efaa4d4516607490b77bbba0825d518098e/docs/INSTALL-OMKIT.md
+    highlights:
+    - Studio, a recipe editor on the camera, on OMKit's loader and run from the SD card.
+    - Grain, halation, glow and clarity in the photo.
+    warning: Experimental alpha, run on one camera. A frozen camera does not restart itself; take the battery out.
+      For E148 firmware 1.1 only.
+    source_ref: source.om5.v030-alpha1
   - tag: v0.2.0-alpha1
     title: Caduceus OM-5 Mark II v0.2.0-alpha1
     date: '2026-11-20'

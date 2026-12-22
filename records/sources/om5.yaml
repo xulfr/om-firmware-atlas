@@ -334,3 +334,20 @@ records:
   last_checked: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.om5.v030-alpha1
+  title: Caduceus OM-5 Mark II v0.3.0-alpha1 release notes
+  summary: "Release notes for the first OMKit-based alpha: Studio on OMKit, install route, known issues."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-22'
+  url: https://github.com/xulfr/caduceus-om5/blob/17c83efaa4d4516607490b77bbba0825d518098e/releases/v0.3.0-alpha1/README.md
+  source_kind: github-file
+  upstream_repo: xulfr/caduceus-om5
+  revision: 17c83efaa4d4516607490b77bbba0825d518098e
+  tracked_ref: v0.3.0-alpha1
+  locator: releases/v0.3.0-alpha1/README.md
+  retrieved_on: '2026-12-22'
+  last_checked: '2026-12-22'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
