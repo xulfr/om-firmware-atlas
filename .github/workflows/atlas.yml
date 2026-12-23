@@ -6,7 +6,7 @@ on:
   pull_request:
   workflow_dispatch:
   schedule:
-    - cron: '17 6 * * 1'
+    - cron: '17 6 * * *'
 
 permissions:
   contents: read
@@ -16,8 +16,44 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  observe:
+    name: Daily upstream check
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Open the upstream-data branch
+        run: |
+          if git fetch --depth 1 origin upstream-data; then
+            git worktree add -B upstream-data .build/upstream FETCH_HEAD
+          else
+            git worktree add --orphan -b upstream-data .build/upstream
+          fi
+      - run: python scripts/atlas.py observe
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Save what upstream looks like now
+        # Observations only: this branch holds no records, and nothing here changes main.
+        working-directory: .build/upstream
+        run: |
+          git add --all
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit --quiet -m "Upstream check $(date -u +%F)"
+            git push origin upstream-data
+          fi
+
   validate:
     name: Atlas validation
+    needs: observe
+    # The daily check is skipped on pull requests and pushes, and a failed one must not stop publication.
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -26,6 +62,12 @@ jobs:
           python-version: '3.12'
           cache: pip
       - run: python -m pip install -r requirements.txt
+      - name: Read the latest upstream check
+        # Written daily by the observe job. A build works without it; it only adds "newer release" notices.
+        run: |
+          if git fetch --depth 1 origin upstream-data; then
+            mkdir -p .build/upstream && git archive FETCH_HEAD | tar -x -C .build/upstream
+          fi
       - run: python scripts/atlas.py check
       - run: python -m unittest discover -s tests -v
       - run: python scripts/atlas.py build
@@ -49,7 +91,8 @@ jobs:
 
   freshness:
     name: Source review queue
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    needs: observe
+    if: ${{ !cancelled() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -61,6 +104,12 @@ jobs:
           python-version: '3.12'
           cache: pip
       - run: python -m pip install -r requirements.txt
+      - name: Read the latest upstream check
+        # Written daily by the observe job. A build works without it; it only adds "newer release" notices.
+        run: |
+          if git fetch --depth 1 origin upstream-data; then
+            mkdir -p .build/upstream && git archive FETCH_HEAD | tar -x -C .build/upstream
+          fi
       - run: python scripts/atlas.py freshness --fetch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -78,7 +127,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh label create atlas-update-queue --color F08A3C --description "Weekly source and release check" --force
+          gh label create atlas-update-queue --color F08A3C --description "Daily source and release check" --force
           number=$(gh issue list --label atlas-update-queue --state open --json number --jq '.[0].number')
           if [ -n "$number" ]; then
             gh issue edit "$number" --body-file .build/update-queue.md
@@ -89,7 +138,7 @@ jobs:
   deploy:
     name: Publish GitHub Pages
     needs: validate
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: ${{ !cancelled() && needs.validate.result == 'success' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
     permissions:
       pages: write
