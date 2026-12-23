@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.markone.readme
+  title: Mark One overview
+  summary: What the app does, its current state, firmware changes and building from source.
+  source_kind: github-file
+  repo_id: repo.superhighfives-mark-one
+  path: README.md
+  commit: 877e926fd0e6af4a1aab8e30b907f2dadf949831
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.markone.notes
+  title: Mark One technical notes
+  summary: Findings about E-M5 firmware 2.3, USB, live view and firmware updates, with risks.
+  source_kind: github-file
+  repo_id: repo.superhighfives-mark-one
+  path: NOTES.md
+  commit: 877e926fd0e6af4a1aab8e30b907f2dadf949831
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.markone.build
+  title: Mark One firmware builder
+  summary: Expected SHA-256 of the stock 2.3 file and the edits applied to it.
+  source_kind: github-file
+  repo_id: repo.superhighfives-mark-one
+  path: scripts/build.py
+  commit: 877e926fd0e6af4a1aab8e30b907f2dadf949831
+  last_reviewed: '2026-12-23'

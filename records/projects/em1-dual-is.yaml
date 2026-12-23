@@ -1,0 +1,55 @@
+schema_version: 1
+records:
+- type: project
+  id: project.em1-dual-is
+  title: E-M1 Panasonic Dual I.S.
+  summary: Lets the original E-M1 on 4.6 use its body stabiliser together with a Panasonic lens stabiliser.
+  source_refs:
+  - source.em1dualis.readme
+  - source.em1dualis.guide
+  topics:
+  - capture
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/elenhinan/em1-mft-dual-is
+  kind: mod
+  camera_ids:
+  - camera.em1
+  contribution_home: https://github.com/elenhinan/em1-mft-dual-is/issues
+  related_projects:
+  - project.em1-fwmod
+  status_summary: v1.3 is experimental. It was tried with the Panasonic 45-150mm (Dual I.S. 1) and 30mm macro (Dual I.S.
+    2). Lenses with a stabiliser switch on the barrel and telephoto Dual I.S. 2 lenses are untested.
+  install_guides:
+  - camera_id: camera.em1
+    firmware_id: firmware.em1-4600
+    url: https://github.com/elenhinan/em1-mft-dual-is/blob/main/docs/build-guide.md
+    effort: expert
+    needs: Linux, or Windows with WSL, a charged battery and an SD card. You set up developer tools, build the patch and
+      supply the official firmware file yourself.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
+  tagline: Body and lens stabilisation together with Panasonic lenses on the original OM-D E-M1.
+  description:
+  - 'Stock firmware makes you choose between the body stabiliser and the lens stabiliser. This patch runs both: the lens
+    handles tilt and pan while the body handles roll and shift.'
+  - It is switched with the Lens I.S. Priority setting in the camera's menu. Off is the stock behaviour.
+  - You supply the 4.6 file and build the patch on Linux or Windows WSL. No licence was found in the repository.
+  maintainers:
+  - label: elenhinan
+    url: https://github.com/elenhinan
+  features:
+  - name: Dual I.S. 1
+    summary: The lens takes tilt and pan while the body takes roll and shift; compared in handheld bursts with the 45-150mm.
+    camera_ids:
+    - camera.em1
+    status: testing
+    themes: [stabilisation, lenses]
+    source_ref: source.em1dualis.readme
+  - name: Dual I.S. 2
+    summary: Shares tilt and pan between lens and body. With the one lens tried, it hands them to the body.
+    camera_ids:
+    - camera.em1
+    status: testing
+    themes: [stabilisation, lenses]
+    source_ref: source.em1dualis.readme

@@ -538,6 +538,9 @@ class AtlasTests(unittest.TestCase):
 
     def test_repository_with_vendor_firmware_is_linked_with_a_note(self):
         note = "doesn't endorse sharing firmware"
+        for row in self.catalogue.records.values():
+            if row["type"] == "repo":
+                row["screening"].update(files=False, releases=False)
         pages = render(self.catalogue)
         self.assertNotIn(note, pages["views/projects/omkit.md"] + pages["views/repos/index.md"])
         self.catalogue.records["repo.necrostaz-omkit"]["screening"]["releases"] = True

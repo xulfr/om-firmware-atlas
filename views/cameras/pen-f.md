@@ -10,7 +10,7 @@ Model E122
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [db firmware / om-c-firmware](#db-firmware) · [Olympus firmware research](#oly-fw-analysis)
+On this page: [Caduceus for PEN-F](#caduceus-pen-f) · [db firmware / om-c-firmware](#db-firmware) · [Olympus firmware research](#oly-fw-analysis)
 { .page-jumps }
 
 
@@ -20,6 +20,35 @@ On this page: [db firmware / om-c-firmware](#db-firmware) · [Olympus firmware r
 - **Check the model.** These mods are for the PEN-F only.
 - **Check the firmware.** The mods below start from official firmware 3.1. Your camera's settings show its version.
 
+
+<section class="model-panel" markdown="1">
+
+## Caduceus for PEN-F { #caduceus-pen-f }
+
+**v0.6.1-dof**, 16 Dec 2026 · For official firmware 3.1
+{ .release-scope }
+
+[Install guide](https://github.com/Jezzman12/caduceus-penf/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/Jezzman12/caduceus-penf/releases/tag/v0.6.1-dof)
+
+**What you get**
+
+- **39 film looks.** 29 colour and 10 black and white looks on the front dial, with grain, glow, halation and split toning.
+- **Focus distance and depth of field.** A live distance bar with the depth of field range.
+- **Look names.** The look's name on the screen and in the photo's playback information.
+- [1 more feature](../projects/caduceus-pen-f.md#features)
+
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You double-click a launcher, which downloads the official firmware for you.
+- **Going back to stock.** The launcher also saves the official firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/Jezzman12/caduceus-penf/blob/main/docs/INSTALL.md#7-restore-official-stock-31-firmware)
+
+</div>
+
+[Full project details](../projects/caduceus-pen-f.md#for-pen-f)
+
+</section>
 
 <section class="model-panel" markdown="1">
 
@@ -132,6 +161,8 @@ The guide specifically targets build 3101, not every file labelled 3.1.
 - [db firmware / om-c-firmware](../projects/db-firmware.md#for-pen-f) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
 - [OM-Emu](../projects/om-emu.md#for-pen-f) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-pen-f) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
+- [Caduceus for PEN-F](../projects/caduceus-pen-f.md#for-pen-f) · [Repository or project home](https://github.com/Jezzman12/caduceus-penf)
+- [E-M1 Capture (omcap)](../projects/omcap.md#for-pen-f) · [Repository or project home](https://github.com/HolmHaensel/omcap)
 
 ## Named addresses { #address-list }
 

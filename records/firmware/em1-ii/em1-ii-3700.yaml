@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: firmware
+  id: firmware.em1-ii-3700
+  title: OM-D E-M1 Mark II firmware 3.7
+  summary: Stock update file OLY_E_125_3700_0000_0000.BIN.
+  source_refs:
+  - source.em1iifinal.readme
+  topics:
+  - platform
+  last_reviewed: '2026-12-23'
+  camera_id: camera.em1-ii
+  version: '3.7'
+  internal_build: '3700'
+  container_sha256: 691a8a8e90af75b3848b70856a3a49ef24d72394cdfd2766fa37bdfe6325de70
+  identity_note: SHA-256 of the stock file as published by the project, which does not include the file. Not hashed by
+    the Atlas.

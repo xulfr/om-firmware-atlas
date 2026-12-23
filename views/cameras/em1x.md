@@ -10,6 +10,9 @@ Model E134
 
 <section class="camera-view" id="install" data-view markdown="1">
 
+On this page: [E-M1X Stage13](#em1x-stage13) · [db firmware / om-c-firmware](#db-firmware)
+{ .page-jumps }
+
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
@@ -17,6 +20,34 @@ Model E134
 - **Check the model.** These mods are for the OM-D E-M1X only.
 - **Check the firmware.** The mods below start from official firmware 2.4. Your camera's settings show its version.
 
+
+<section class="model-panel" markdown="1">
+
+## E-M1X Stage13 { #em1x-stage13 }
+
+**v2.3.0**, 13 Dec 2026 · For official firmware 2.4
+{ .release-scope }
+
+[Install guide](https://github.com/bk2gf59w5d-ui/em1x-mod/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/bk2gf59w5d-ui/em1x-mod/releases/tag/v2.3.0)
+
+**What you get**
+
+- **Switchable looks.** Eight look slots on a custom button, loaded from files on the card, added in v2.3.0.
+- **Six built-in looks.** Astia, Portra 400, Classic Neg, Eterna, Polaroid and Cross Process.
+- **Longer video.** Lifts the 29:59 limit. Recording still ends after five files of about 2 GB.
+
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer, or any computer with Python installed, a charged battery and an SD card under 32 GB. The builder downloads the official firmware. The guide is in Chinese, and you start the update by fitting the battery while holding a button.
+- **Going back to stock.** Copy the official 2.4 file to the card and update the same way. [Steps for going back](https://github.com/bk2gf59w5d-ui/em1x-mod/blob/main/docs/INSTALL.md)
+
+</div>
+
+[Full project details](../projects/em1x-stage13.md#for-em1x)
+
+</section>
 
 <section class="model-panel" markdown="1">
 
@@ -71,11 +102,11 @@ No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothin
 
 ### OM-D E-M1X firmware 2.4 { #firmware-em1x-2400 }
 
-Stock E-M1X 2.4 firmware referenced in subject-detection benchmarks and dual-SoC platform notes; container digest not yet recorded here.
+Stock E-M1X 2.4 firmware referenced in subject-detection benchmarks and dual-SoC platform notes.
 
 - **Internal build:** 2400
-- **Container SHA-256:** not recorded
-- **Identity:** Advertised version 2.4 (E_134 2400) from upstream subject-detection notes; full container SHA-256 not yet recorded.
+- **Container SHA-256:** `275995ec4cbe58fc40d0a54f670fd4308e2261584fa4c0b1089206a4250cb712`
+- **Identity:** SHA-256 of the stock file as published by the cited project. Not hashed by the Atlas.
 
 #### Platform
 
@@ -89,6 +120,7 @@ Stock E-M1X 2.4 firmware referenced in subject-detection benchmarks and dual-SoC
 
 - [OM-Emu](../projects/om-emu.md#for-em1x) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [db firmware / om-c-firmware](../projects/db-firmware.md#for-em1x) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
+- [E-M1X Stage13](../projects/em1x-stage13.md#for-em1x) · [Repository or project home](https://github.com/bk2gf59w5d-ui/em1x-mod)
 
 ## Sources and record
 

@@ -31,9 +31,12 @@ CREATE TABLE IF NOT EXISTS calls(fw TEXT, caller INT, site INT, callee INT, kind
 CREATE INDEX IF NOT EXISTS calls_caller ON calls(fw, caller);
 CREATE INDEX IF NOT EXISTS calls_callee ON calls(fw, callee);
 CREATE TABLE IF NOT EXISTS strings(fw TEXT, addr INT, value TEXT, functions TEXT, PRIMARY KEY(fw, addr));
+CREATE INDEX IF NOT EXISTS strings_value ON strings(value);
 CREATE VIRTUAL TABLE IF NOT EXISTS strings_fts USING fts5(fw UNINDEXED, addr UNINDEXED, value);
 CREATE VIRTUAL TABLE IF NOT EXISTS decomp USING fts5(fw UNINDEXED, addr UNINDEXED, name, code,
   tokenize="unicode61 tokenchars '_'");
+CREATE TABLE IF NOT EXISTS ranges(fw TEXT, start INT, end INT, function INT);
+CREATE INDEX IF NOT EXISTS ranges_start ON ranges(fw, start);
 CREATE TABLE IF NOT EXISTS atlas_links(fw TEXT, addr INT, function INT, record_id TEXT, category TEXT, title TEXT,
   path TEXT, relation TEXT);
 """
@@ -44,7 +47,7 @@ CREATE TABLE IF NOT EXISTS documents(id INTEGER PRIMARY KEY, repo TEXT, revision
 CREATE VIRTUAL TABLE IF NOT EXISTS documents_fts USING fts5(repo UNINDEXED, path UNINDEXED, body,
   tokenize="unicode61 tokenchars '_'");
 CREATE TABLE IF NOT EXISTS mentions(repo TEXT, revision TEXT, path TEXT, line INT, address INT, context TEXT,
-  cameras TEXT);
+  cameras TEXT, scope TEXT);
 CREATE INDEX IF NOT EXISTS mentions_address ON mentions(address);
 CREATE TABLE IF NOT EXISTS repositories(repo TEXT PRIMARY KEY, revision TEXT, indexed_at TEXT, files INT,
   licence TEXT);
@@ -58,6 +61,16 @@ def connect(path, schema):
     return db
 
 
+def _migrate_private(db):
+    """An index from before the ranges table: until its export is reloaded, one range per function."""
+    if db.execute('PRAGMA user_version').fetchone()[0] >= 1:
+        return
+    db.execute("INSERT INTO ranges SELECT fw, addr, end, addr FROM functions WHERE end IS NOT NULL AND fw NOT IN "
+               "(SELECT DISTINCT fw FROM ranges)")
+    db.execute('PRAGMA user_version=1')
+    db.commit()
+
+
 def _int(text):
     return int(text, 16) if text else None
 
@@ -69,18 +82,22 @@ def load_firmware(ws, slug, export_dir, inventory, state):
         raise WorkbenchError('%s: no export to index' % slug)
     db = connect(ws.private_index(), PRIVATE_SCHEMA)
     with db:
-        for table in ('functions', 'calls', 'strings', 'atlas_links'):
+        for table in ('functions', 'ranges', 'calls', 'strings', 'atlas_links'):
             db.execute('DELETE FROM %s WHERE fw=?' % table, (slug,))
         db.execute('DELETE FROM strings_fts WHERE fw=?', (slug,))
         db.execute('DELETE FROM decomp WHERE fw=?', (slug,))
-        rows = []
+        rows, ranges = [], []
         with open(export_dir / 'functions.jsonl', encoding='utf-8') as handle:
             for line in handle:
                 r = json.loads(line)
                 rows.append((slug, _int(r['addr']), _int(r.get('end')), r['name'], r['name_source'], r['size'],
                              r['fid_full'], r['fid_specific'], r['fid_units'], r['indirect_calls'],
                              len(r['callers']), len(r['callees']), json.dumps(r['strings']), r['shard']))
+                # exports from before "body" give only the outer extent of a split function
+                ranges.extend((slug, _int(a), _int(b), _int(r['addr'])) for a, b in
+                              r.get('body') or [(r['addr'], r.get('end') or r['addr'])])
         db.executemany('INSERT INTO functions VALUES (%s)' % ','.join('?' * 14), rows)
+        db.executemany('INSERT INTO ranges VALUES (?,?,?,?)', ranges)
 
         def calls():
             with open(export_dir / 'calls.jsonl', encoding='utf-8') as handle:
@@ -99,7 +116,7 @@ def load_firmware(ws, slug, export_dir, inventory, state):
             for shard in sorted(decomp.glob('*.c')):
                 for addr, name, code in split_shard(shard.read_text(encoding='utf-8', errors='replace')):
                     db.execute('INSERT INTO decomp VALUES (?,?,?,?)', (slug, addr, name, code))
-        link_atlas(db, slug)
+        _link_atlas(db, slug)
         db.execute('INSERT OR REPLACE INTO firmware VALUES (?,?,?,?,?,?,?,?,?)', (
             slug, inventory['camera'], inventory['stock_sha256'], meta['program_sha256'],
             inventory['main']['runtime_base'], meta['functions'], meta['decompiled'],
@@ -119,15 +136,44 @@ def split_shard(text):
 
 
 def containing(db, slug, address):
-    """Entry of the function whose body range holds ADDRESS (Ghidra's inferred extent), or None."""
-    row = db.execute('SELECT addr, end FROM functions WHERE fw=? AND addr<=? ORDER BY addr DESC LIMIT 1',
+    """Entry of the function whose body holds ADDRESS (Ghidra's inferred extent), or None. A split function
+    has several ranges, and other functions may sit between them."""
+    row = db.execute('SELECT function, end FROM ranges WHERE fw=? AND start<=? ORDER BY start DESC LIMIT 1',
                      (slug, address)).fetchone()
-    if row and row[1] is not None and address <= row[1]:
-        return row[0]
-    return None
+    return row[0] if row and address <= row[1] else None
 
 
-def link_atlas(db, slug):
+def body(db, slug, entry):
+    """[(start, end)] of one function."""
+    return db.execute('SELECT start, end FROM ranges WHERE fw=? AND function=? ORDER BY start',
+                      (slug, entry)).fetchall()
+
+
+def is_current(ws, slug):
+    """Whether the private index holds exactly the export on disk. Asked of the index itself: a step record
+    travels with a cached snapshot, the index does not."""
+    if not ws.private_index().is_file():
+        return False
+    db = connect(ws.private_index(), PRIVATE_SCHEMA)
+    row = db.execute('SELECT export_meta FROM firmware WHERE id=?', (slug,)).fetchone()
+    db.close()
+    return bool(row) and json.loads(row[0]) == read_json(ws.analysis_dir(slug) / 'export/meta.json')
+
+
+def refresh_links(ws, slug):
+    """Link the Atlas's current records to an indexed firmware. Returns how many links were added or removed."""
+    db = private_db(ws)
+    query = 'SELECT addr, function, record_id, category, title, path, relation FROM atlas_links WHERE fw=?'
+    before = set(db.execute(query, (slug,)))
+    with db:
+        db.execute('DELETE FROM atlas_links WHERE fw=?', (slug,))
+        _link_atlas(db, slug)
+        after = set(db.execute(query, (slug,)))
+    db.close()
+    return len(before ^ after)
+
+
+def _link_atlas(db, slug):
     for row in catalog.address_records(slug):
         address = int(row['address'], 16)
         function = containing(db, slug, address)
@@ -140,14 +186,19 @@ def private_db(ws):
     path = ws.private_index()
     if not path.is_file():
         raise WorkbenchError('no private index yet: run `workbench.py setup` (or restore it from the cache)')
-    return sqlite3.connect(str(path))
+    db = connect(path, PRIVATE_SCHEMA)
+    _migrate_private(db)
+    return db
 
 
 def public_db(ws, create=False):
     path = ws.public_index()
     if not path.is_file() and not create:
-        raise WorkbenchError('no public research index yet: run `workbench.py index-research`')
-    return connect(path, PUBLIC_SCHEMA)
+        raise WorkbenchError('no public research index yet: run `workbench.py index`')
+    db = connect(path, PUBLIC_SCHEMA)
+    if 'scope' not in {row[1] for row in db.execute('PRAGMA table_info(mentions)')}:
+        db.execute('ALTER TABLE mentions ADD COLUMN scope TEXT')  # empty until the repository is re-indexed
+    return db
 
 
 def size_report(ws):

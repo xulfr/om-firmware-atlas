@@ -32,7 +32,8 @@ TOOLS = {
                    {'fw': FW, 'what': WHAT},
                    lambda ws, a: commands.cmd_query(ws, commands._Args(kind='patches', fw=a['fw'], what=a['what']))),
     'wb_search': ('Full-text search: scope decomp (pseudocode), strings (firmware strings) or research '
-                  '(public repositories and the Atlas). SQLite FTS5 syntax.',
+                  '(public repositories and the Atlas), best match first. SQLite FTS5 syntax. With fw, research covers '
+                  'only repositories for that camera.',
                   {'text': {'type': 'string'}, 'scope': {'type': 'string', 'enum': ['decomp', 'strings', 'research']},
                    'fw': FW},
                   lambda ws, a: query.search(ws, a['text'], a.get('scope', 'decomp'), a.get('fw'))),
@@ -64,9 +65,11 @@ def handle(ws, message):
             value = TOOLS[name][2](ws, params.get('arguments') or {})
             return {'jsonrpc': '2.0', 'id': ident, 'result': {
                 'content': [{'type': 'text', 'text': json.dumps(value, indent=1)}], 'isError': False}}
-        except (WorkbenchError, KeyError, ValueError) as exc:
+        except Exception as exc:  # the caller waits for this id: every failure must answer it
+            if not isinstance(exc, (WorkbenchError, KeyError, ValueError)):
+                traceback.print_exc(file=sys.stderr)
             return {'jsonrpc': '2.0', 'id': ident, 'result': {
-                'content': [{'type': 'text', 'text': 'error: %s' % exc}], 'isError': True}}
+                'content': [{'type': 'text', 'text': 'error: %s' % (exc or type(exc).__name__)}], 'isError': True}}
     if method == 'ping':
         return {'jsonrpc': '2.0', 'id': ident, 'result': {}}
     if ident is None:
@@ -78,10 +81,14 @@ def serve(ws, stdin=sys.stdin, stdout=sys.stdout):
     for line in stdin:
         if not line.strip():
             continue
+        ident = None
         try:
-            reply = handle(ws, json.loads(line))
-        except Exception:  # never let one bad request end the session
-            reply = {'jsonrpc': '2.0', 'id': None, 'error': {'code': -32603, 'message': traceback.format_exc()[-500:]}}
+            message = json.loads(line)
+            ident = message.get('id')
+            reply = handle(ws, message)
+        except Exception as exc:  # never let one bad request end the session
+            code = -32700 if isinstance(exc, json.JSONDecodeError) else -32603
+            reply = {'jsonrpc': '2.0', 'id': ident, 'error': {'code': code, 'message': str(exc)[-500:]}}
         if reply is not None:
             stdout.write(json.dumps(reply) + '\n')
             stdout.flush()

@@ -6,24 +6,37 @@ Open only the matching route.
 
 | Route | Scope |
 |---|---|
+| [Caduceus for E-M10 Mark II](caduceus-em10-ii.md) | An experimental Caduceus port for the E-M10 Mark II on 1.4 with 30 film looks and help for manual lenses. |
 | [Caduceus for E-M10 Mark IV](caduceus-em10-iv.md) | A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter or Color Creator, in photos and video. |
+| [Caduceus for E-M5 Mark II](caduceus-em5-ii.md) | A Caduceus port for the E-M5 Mark II on 4.1 with film looks, a focus distance bar, preset manual focus and a screenshot button. |
 | [Caduceus for E-P7](caduceus-ep7.md) | E-P7 modifications and shared-panel/port research. |
 | [Caduceus for OM-3](caduceus-om3.md) | OM-3 looks, colour editing, persistence and research. |
 | [Caduceus for OM-5](caduceus-om5.md) | Separate original OM-5 and Mark II work, strict builders and failures. |
 | [Caduceus port for the original OM-5 (tadejs)](caduceus-om5-tadejs.md) | Original OM-5 1.2 port work on a Caduceus E-P7 fork; camera safety ladder passed, no features released. |
+| [Caduceus for PEN-F](caduceus-pen-f.md) | A Caduceus port for the PEN-F on 3.1 with 39 film looks on the creative dial and a focus distance display. |
 | [OM-3 downstream experiments](camera-stuff.md) | Downstream experiments intended to send fixes upstream. |
 | [db firmware / om-c-firmware](db-firmware.md) | Release-centred controls, localisation and other modifications. |
+| [E-M1 Panasonic Dual I.S.](em1-dual-is.md) | Lets the original E-M1 on 4.6 use its body stabiliser together with a Panasonic lens stabiliser. |
+| [em1-fwmod](em1-fwmod.md) | Small patches for the original E-M1 on 4.6 that you choose one by one, with a test log for each. |
+| [em1II-final-mod](em1-ii-final-mod.md) | Ten menu, button and movie changes for the E-M1 Mark II on 3.7, applied to your own copy of the official file. |
 | [E-M1 Mark III Mod Builder](em1-iii-mod-builder.md) | Mac and Windows app that builds a modified firmware file for the E-M1 Mark III from 24 mods, on stock firmware 1.6. |
+| [E-M1X Stage13](em1x-stage13.md) | Six looks, longer video, focus stacking with more lenses and a wide XPan frame for the E-M1X on 2.4. Documentation in Chinese. |
 | [Oly Firmware Notes and Mods (E-M5 Mark III)](em5-iii-notes.md) | A research wiki on E-M5 III 1.7 firmware and hardware, with advice on how mods can be made. |
+| [E-PL8 film simulations](epl8-film-simulations.md) | Turns the 14 Art Filters of the E-PL8 on 1.1 into film looks and adds instant-film, film-edge and light-leak effects. |
 | [EPM2Mod](epm2mod.md) | Firmware mod for the 2012 PEN E-PM2 with film simulations, interval shooting, level gauge and focus peaking. |
 | [fenykl](fenykl.md) | Loader flashed once, then C plugins from the SD card hook the firmware. E-M10 Mark II 1.4. |
 | [fovea](fovea.md) | A fork of fenykl that keeps the E-PL3 1.6 line, with film looks, grain and shooting aids; partial E-M10 Mark II 1.4 build. |
 | [Ghidra MN103 processor module](ghidra-mn103.md) | Ghidra disassembly and decompiler support for MN10300, AM33 and AM33-2. |
 | [Historical manual update research](manual-update.md) | Historical SD update procedure and model naming. |
+| [Mark One](mark-one.md) | A Mac app and firmware change that turn the original E-M5 into a webcam over one USB cable. |
 | [Olympus firmware research](oly-fw-analysis.md) | Foundational firmware work with deep PEN-F coverage. |
 | [OM-Emu](om-emu.md) | Firmware lab, model ports, traces and patch overlays. |
 | [om-emu additions (patch set)](om-emu-additions.md) | Eleven patches for the om-emu emulator that add screen layers and pre-flash crash checks. |
+| [OM Startrack](om-startrack.md) | Follows the stars with the sensor stabiliser on the OM-1 (1.9) and OM-1 Mark II (1.3), guided by an Android app. |
+| [om-usb](om-usb.md) | Controls a PEN E-P7 from a Windows PC over USB while the camera keeps working, with a simulator and a porting guide. |
 | [om10mi-mods](om10mi-mods.md) | Firmware mod for the original OM-D E-M10 with 18 film looks, a colour wheel, per-colour and per-look colour editors, an optional look pack builder and a 59:50 video limit. |
 | [OM-5 Mark II JP English research](om5-ii-jp-english.md) | English menus on Japanese-market bodies by a resource-only change. |
+| [E-M1 Capture (omcap)](omcap.md) | Controls the original E-M1 from a computer browser over Wi-Fi or USB, on stock firmware. |
 | [OMKit](omkit.md) | Loader flashed once; core and modules then run from the SD card. |
+| [pen-ep-mods](pen-ep-mods.md) | Builds for the E-P1, E-P2 and E-P3 that turn off a broken stabiliser, with film looks and focus aids for the E-P1. |
 | [firmware-ep7 (phocean)](phocean-ep7.md) | A small set of byte-level ergonomics patches for the PEN E-P7 1.1, built locally from the official download. |

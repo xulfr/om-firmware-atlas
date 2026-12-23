@@ -10,7 +10,7 @@ Model E142
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [Caduceus for E-P7](#caduceus-ep7) · [db firmware / om-c-firmware](#db-firmware)
+On this page: [Caduceus for E-P7](#caduceus-ep7) · [db firmware / om-c-firmware](#db-firmware) · [om-usb](#om-usb)
 { .page-jumps }
 
 
@@ -91,6 +91,31 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 </section>
 
+<section class="model-panel" markdown="1">
+
+## om-usb { #om-usb }
+
+**v1.0**, 19 Dec 2026 · For official firmware 1.1
+{ .release-scope }
+
+Build it yourself from the official 1.1 file. It changes the camera's firmware, which can permanently damage a camera, and it was tested on one E-P7 only. Pulling the cable while connected restarts the camera. The PC cannot change the shooting mode, open playback or start a video.
+{ .release-warning }
+
+[Install guide](https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/GUIDE.md){ .btn .btn-primary } · [Release notes & files](https://github.com/r-hg/om-usb/releases/tag/v1.0)
+
+**What you get**
+
+- **Buttons, dials and menus from the PC.** The PC presses the camera's own buttons and walks its menus. Format, reset, erase, pairing and firmware update are refused.
+- **Live view, screens and focus boxes on the PC.** Live view runs on the rear screen and the PC together, with the camera's menus and the focus boxes it picks. Face and movie tracking boxes are not shown.
+- **Photos, aperture, shutter speed and ISO.** The PC takes photos, copies and checks them, and sets aperture, shutter speed and ISO for the session.
+- [2 more features](../projects/om-usb.md#features)
+
+**How it was tested.** [Camera test · reported working](../evidence/ep7-om-usb-u5f.md) (partial report)
+
+[Full project details](../projects/om-usb.md#for-ep7)
+
+</section>
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
@@ -113,8 +138,13 @@ Each result belongs to the project and build in its row. An emulator run does no
 | Finding | Tested | Project and build | Available as |
 |---|---|---|---|
 | [E-P7 HSLFX](../capabilities/ep7-hsl.md) | No test recorded | [Caduceus for E-P7](../projects/caduceus-ep7.md#for-ep7), v0.34a | Published release |
+| [E-P7 control from a PC over USB, om-usb 1.0](../capabilities/ep7-om-usb-v10.md) | [Camera test · reported working](../evidence/ep7-om-usb-u5f.md), partial report | [om-usb](../projects/om-usb.md#for-ep7), v1.0 | Published release |
 
 </div>
+
+### Other observations
+
+- **Camera test · reported working** · [E-P7 om-usb test builds U5a to U5e: session, live view and recovery](../evidence/ep7-om-usb-u5-test-builds.md)
 
 ## Firmware and platform { #platform }
 
@@ -149,6 +179,7 @@ The guide separates container and runtime mappings; full digest is not imported.
 - [Olympus firmware research](../projects/oly-fw-analysis.md#for-ep7) · [Repository or project home](https://github.com/fishcu/oly_fw_analysis)
 - [OM-Emu](../projects/om-emu.md#for-ep7) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-ep7) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
+- [om-usb](../projects/om-usb.md#for-ep7) · [Repository or project home](https://github.com/r-hg/om-usb)
 
 ## Named addresses { #address-list }
 
@@ -156,13 +187,13 @@ Each address belongs to one exact build and never transfers to another.
 
 <div class="filter-bar" data-filter="addresses" hidden>
 <label>Search<input type="search" data-filter-text placeholder="Name or address" autocomplete="off"></label>
-<label>Kind<select data-filter-by="kind"><option value="">All</option><option value="Data">Data</option><option value="Free space">Free space</option><option value="Function">Function</option><option value="Layout">Layout</option><option value="Table">Table</option></select></label>
+<label>Kind<select data-filter-by="kind"><option value="">All</option><option value="Data">Data</option><option value="Free space">Free space</option><option value="Function">Function</option><option value="Hook site">Hook site</option><option value="Layout">Layout</option><option value="Table">Table</option></select></label>
 <p role="status" data-filter-status></p>
 </div>
 
 <div id="addresses" class="stack-table" markdown="1">
 
-### PEN E-P7 firmware 1.1: 14 addresses
+### PEN E-P7 firmware 1.1: 17 addresses
 
 | Name | Address | Kind | Status |
 |---|---|---|---|
@@ -176,7 +207,10 @@ Each address belongs to one exact build and never transfers to another.
 | [Dead EVF gamma tables](../reference/ep7-1100.evf-gamma-tables.md) | `0x601de13c` | Free space | Camera-confirmed |
 | [Section 1 free tail](../reference/ep7-1100.section-1-tail.md) | `0x602108ec` | Free space | Camera-confirmed |
 | [Settings id table](../reference/ep7-1100.sid-table.md) | `0x604d6c14` | Table | Single source |
+| [Developer command names (api, starttimer, stoptimer)](../reference/ep7-1100.sdk-command-names.md) | `0x60a9a918` | Table | Camera-confirmed |
 | [Settings facade vtable](../reference/ep7-1100.settings-facade.md) | `0x60acb0dc` | Table | Single source |
+| [USB (PTP) command registration](../reference/ep7-1100.ptp-register.md) | `0x60c409d0` | Hook site | Camera-confirmed |
+| [USB (PTP) command switch](../reference/ep7-1100.ptp-dispatch.md) | `0x60c45d43` | Hook site | Camera-confirmed |
 | [Card updater task](../reference/ep7-1100.firmup-cli.md) | `0x60c95bab` | Function | Camera-confirmed |
 | [Update file validator](../reference/ep7-1100.update-validator.md) | `0x60c964c1` | Function | Single source |
 | [Section loaded mask](../reference/ep7-1100.loaded-mask.md) | `0xa272e420` | Data | Single source |
@@ -186,6 +220,7 @@ Each address belongs to one exact build and never transfers to another.
 ## Sources and record
 
 - [Caduceus E-P7 overview](../sources/ep7.readme.md)
+- [om-usb overview](../sources/om-usb.readme.md)
 
 [Canonical record](../../records/cameras/ep7.yaml) · Last reviewed 17 Nov 2026.
 

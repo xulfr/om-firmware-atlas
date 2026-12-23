@@ -10,7 +10,16 @@ Model E146
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-There is no finished firmware release to download for this camera yet. [See what is known about its firmware](#research).
+There is no finished firmware release to download for this camera yet. [See what is being worked on](#in-development).
+
+## In development { #in-development }
+
+### OM Startrack { #om-startrack }
+
+Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
+
+[Full project details](../projects/om-startrack.md#for-om1-ii)
+
 
 ## Going back, and getting help { #help }
 
@@ -32,11 +41,11 @@ No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothin
 
 ### OM-1 Mark II firmware 1.3 { #firmware-om1-ii-1300 }
 
-Stock OM-1 Mark II 1.3 firmware referenced in cross-body comparisons and Discord platform analysis; container digest not yet recorded here.
+Stock OM-1 Mark II 1.3 firmware referenced in cross-body comparisons and Discord platform analysis.
 
 - **Internal build:** 1300
-- **Container SHA-256:** not recorded
-- **Identity:** Advertised version 1.3 (E_146 1300) from upstream comparison notes; full container SHA-256 not yet recorded.
+- **Container SHA-256:** `f60b5bbd305e67caf5d1b5e80eb426f6d911de244abb3aaa68f420ef61e05449`
+- **Identity:** SHA-256 of the stock file as published by the cited project. Not hashed by the Atlas.
 
 #### Platform
 
@@ -54,6 +63,7 @@ Stock OM-1 Mark II 1.3 firmware referenced in cross-body comparisons and Discord
 
 - [OM-Emu](../projects/om-emu.md#for-om1-ii) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [Historical manual update research](../projects/manual-update.md#for-om1-ii) · [Repository or project home](https://github.com/iKenndac/om-1-manual-firmware-install)
+- [OM Startrack](../projects/om-startrack.md#for-om1-ii) · [Repository or project home](https://github.com/kingoflolz/om-startrack)
 
 ## Named addresses { #address-list }
 

@@ -1,0 +1,77 @@
+schema_version: 1
+records:
+- type: project
+  id: project.em1-ii-final-mod
+  title: em1II-final-mod
+  summary: Ten menu, button and movie changes for the E-M1 Mark II on 3.7, applied to your own copy of the official file.
+  source_refs:
+  - source.em1iifinal.readme
+  topics:
+  - capture
+  - interfaces
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/Rezurmas/em1ii-final-mod
+  kind: mod
+  camera_ids:
+  - camera.em1-ii
+  contribution_home: https://github.com/Rezurmas/em1ii-final-mod/issues
+  related_projects:
+  - project.em1-iii-mod-builder
+  status_summary: v2.0 (2026-12-20) is the current release. The README says the owner flashed every version on a real E-M1
+    Mark II, and that all ten changes work there. It credits an AI model with the reverse engineering, code, tests and documents.
+  install_guides:
+  - camera_id: camera.em1-ii
+    firmware_id: firmware.em1-ii-3700
+    url: https://github.com/Rezurmas/em1ii-final-mod/blob/main/README.md#how-to-install
+    effort: some-setup
+    needs: 'A Windows computer, or any computer with Python installed, a charged battery and an SD card of 32 GB or less.
+      You run two commands: one fetches the official firmware and one makes the update file.'
+    going_back: First set the changed menu items back to values the official firmware knows, as the guide lists. Then copy
+      the official file to the card and update the same way.
+    checked_on: '2026-12-23'
+  tagline: Ten everyday improvements for the OM-D E-M1 Mark II.
+  description:
+  - Version 2 raises the ISO-Auto limit to 25600, allows a lower ISO-Auto default, adds shorter sleep times, selects up
+    to 1000 pictures in playback and raises the movie limit to 9 hours.
+  - It also lets the right and down arrows take the full list of button functions, and gives the trash key a job while shooting.
+  - The repository holds byte patches only. The patcher checks the official 3.7 file and the finished result, and writes
+    nothing if either is wrong. Some settings must go back to stock values before you return to the official firmware.
+  maintainers:
+  - label: Rezurmas
+    url: https://github.com/Rezurmas
+  features:
+  - name: Wider ISO-Auto range
+    summary: An upper limit of 12800 or 25600 and a default from ISO 64.
+    camera_ids:
+    - camera.em1-ii
+    status: released
+    themes: [exposure]
+    source_ref: source.em1iifinal.readme
+  - name: 9 hour movie limit
+    summary: Replaces the 29 minute or 2 hour limit. Files are still split at 4 GB.
+    camera_ids:
+    - camera.em1-ii
+    status: released
+    themes: [video]
+    source_ref: source.em1iifinal.readme
+  - name: More button functions
+    summary: The right and down arrows take the full list, and the trash key acts as B-Fn1 while shooting.
+    camera_ids:
+    - camera.em1-ii
+    status: released
+    themes: [controls]
+    source_ref: source.em1iifinal.readme
+  - name: Range select in playback
+    summary: Mark a first and last picture to select everything between, up to 1000 pictures.
+    camera_ids:
+    - camera.em1-ii
+    status: released
+    themes: [screens]
+    source_ref: source.em1iifinal.readme
+  - name: Shorter sleep times
+    summary: Sleep after 15 or 30 seconds and automatic power off after 1 minute.
+    camera_ids:
+    - camera.em1-ii
+    status: released
+    source_ref: source.em1iifinal.readme

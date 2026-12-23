@@ -14,7 +14,7 @@ Model E137
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
-- **Check the model.** These mods are for the OM-D E-M5 Mark III only.
+- **Check the model.** These mods are for the OM-D E-M5 Mark III only. The [OM-D E-M5](em5.md) and [OM-D E-M5 Mark II](em5-ii.md) are different cameras.
 - **Check the firmware.** The mods below start from official firmware 1.7. Your camera's settings show its version.
 
 

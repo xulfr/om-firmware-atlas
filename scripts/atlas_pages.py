@@ -1,6 +1,7 @@
 """Pages for people choosing a mod: cameras, the mods gallery, project pages and home-page highlights."""
 from __future__ import annotations
 
+import re
 from html import escape
 
 from atlas_core import GENERATED, TRAIT_CATEGORIES, link, reference_status, slug
@@ -56,7 +57,7 @@ def camera_mods(records, camera):
 def similar_cameras(catalogue, camera):
     """Models an owner could mistake for this one: the same name apart from its Mark."""
     def family(row):
-        return short_name(row["title"]).split(" Mark ")[0]
+        return re.sub(r" \(?Mark .*", "", short_name(row["title"]))
     return [row for row in catalogue.of_type("camera") if row["id"] != camera["id"] and family(row) == family(camera)]
 
 

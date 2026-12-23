@@ -2,19 +2,20 @@
 
 # Olympus OM-D E-M1X
 
-E134: dual-TruePic VIII architecture and subject-detection reference comparisons; no open-source mod release catalogued here.
+E134: dual-TruePic VIII architecture and subject-detection reference comparisons, and a patch builder for 2.4 with looks and longer video.
 
 Exact ID: `camera.em1x`. Codes: E134. [Human status view](../../../views/cameras/em1x.md).
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1x.yaml](../../../records/cameras/em1x.yaml) | Identity and aliases | 510 | ~128 |
-| [em1x-2400.yaml](../../../records/firmware/em1x/em1x-2400.yaml) | OM-D E-M1X firmware 2.4 | 610 | ~153 |
+| [em1x.yaml](../../../records/cameras/em1x.yaml) | Identity and aliases | 548 | ~137 |
+| [em1x-2400.yaml](../../../records/firmware/em1x/em1x-2400.yaml) | OM-D E-M1X firmware 2.4 | 626 | ~157 |
 
 ## Existing project homes
 
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
 - [db firmware / om-c-firmware](../projects/db-firmware.md): Release-centred controls, localisation and other modifications.
+- [E-M1X Stage13](../projects/em1x-stage13.md): Six looks, longer video, focus stacking with more lenses and a wide XPan frame for the E-M1X on 2.4. Documentation in Chinese.
 
 Compact technical reference for this camera: [reference shard](../reference/em1x.md).
 

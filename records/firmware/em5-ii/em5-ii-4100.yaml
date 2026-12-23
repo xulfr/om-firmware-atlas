@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: firmware
+  id: firmware.em5-ii-4100
+  title: OM-D E-M5 Mark II firmware 4.1
+  summary: Stock update file OLY_E_118_4100_0000_0000.BIN.
+  source_refs:
+  - source.cem5ii.readme
+  topics:
+  - platform
+  last_reviewed: '2026-12-23'
+  camera_id: camera.em5-ii
+  version: '4.1'
+  internal_build: '4100'
+  container_sha256: c03050db130b051e446fa08dec1ad6f29afc890308888383428f4938a57edef0
+  identity_note: SHA-256 of the stock file as published by the project, which does not include the file. Not hashed by
+    the Atlas.

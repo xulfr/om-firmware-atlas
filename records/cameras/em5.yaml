@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.em5
+  title: Olympus OM-D E-M5
+  summary: 'E097: the original 2012 E-M5, with a Mac app and firmware change for 2.3 that turn it into a USB webcam.'
+  source_refs:
+  - source.markone.readme
+  topics: []
+  last_reviewed: '2026-12-23'
+  aliases:
+  - E-M5
+  - EM5
+  - E-M5 Mark I
+  - E097
+  model_codes:
+  - E097
+  project_ids:
+  - project.mark-one
+  coverage: initial-review

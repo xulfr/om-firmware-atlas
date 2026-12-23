@@ -1,0 +1,18 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.om1
+  title: OM SYSTEM OM-1
+  summary: The original OM-1, with an experimental star tracker for firmware 1.9 that its author ran on their own camera.
+  source_refs:
+  - source.startrack.readme
+  topics: []
+  last_reviewed: '2026-12-23'
+  aliases:
+  - OM-1
+  - OM1
+  - OM-1 Mark I
+  model_codes: []
+  project_ids:
+  - project.om-startrack
+  coverage: initial-review

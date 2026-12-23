@@ -21,6 +21,8 @@ What one person saw on one build, on a camera, in an emulator or in the code.
 
 | Observation | Result | Camera | Date |
 |---|---|---|---|
+| [E-P7 om-usb 1.0 (U5f): camera and automation tests](../evidence/ep7-om-usb-u5f.md) | Camera test · reported working | PEN E-P7 | 19 Dec 2026 |
+| [E-P7 om-usb test builds U5a to U5e: session, live view and recovery](../evidence/ep7-om-usb-u5-test-builds.md) | Camera test · reported working | PEN E-P7 | 19 Dec 2026 |
 | [Mark II v0.2.0-alpha1: owner withdraws the overall report](../evidence/om5-ii-v020-alpha1-withdrawn.md) | Camera test · reported failure | OM-5 Mark II | 13 Dec 2026 |
 | [E-PL3 fovea loader: developers' camera](../evidence/epl3-fovea-loader.md) | Camera test · reported working | PEN E-PL3 | 6 Dec 2026 |
 | [E-M5 III on OM-5 II-based test firmware: own subject detection network on the image engine](../evidence/em5-iii-subject-detection-camera.md) | Camera test · reported working | OM-D E-M5 Mark III | 6 Dec 2026 |
@@ -91,6 +93,7 @@ What a project says one build does on one camera, with the tests that support or
 | [E-M5 III 1.7 USB webcam (partial port)](../capabilities/em5-iii-uvc-webcam.md) | Oly Firmware Notes and Mods (E-M5 Mark III), unpublished webcam test builds | OM-D E-M5 Mark III | 2 tests |
 | [Card-file debug Wi-Fi shell on stock E-M5 III 1.7](../capabilities/em5-iii-wifi-debug-shell.md) | Olympus firmware research, stock 1.7 with a card settings file | OM-D E-M5 Mark III | 1 test |
 | [E-P7 HSLFX](../capabilities/ep7-hsl.md) | Caduceus for E-P7, v0.34a | PEN E-P7 | None |
+| [E-P7 control from a PC over USB, om-usb 1.0](../capabilities/ep7-om-usb-v10.md) | om-usb, v1.0 | PEN E-P7 | 1 test |
 | [E-PL3 code loaded from the card, fovea loader](../capabilities/epl3-fovea-loader.md) | fovea, fovea-loader (epl3/fovea-loader v3, FNL2 header) | PEN E-PL3 | 1 test |
 | [E-PM2 card-loaded film simulations, films-look-exif](../capabilities/epm2-films-look-exif.md) | EPM2Mod, films-look-exif | PEN E-PM2 | 1 test |
 | [OM-3 Film Rolls from the card, v0.41-beta2 to beta4](../capabilities/om3-film-rolls.md) | Caduceus for OM-3, v0.41-beta2 (fr9 with FILMROLL.BIN of test 39); v0.41-beta3 (fix116-1); v0.41-beta4 (framing-lines-3) | OM-3 | None |
@@ -192,6 +195,9 @@ Everything the Atlas cites, at the version it read.
 | [db firmware v0.4.6 beta](../sources/db.release046.md) | azqeurio/om-c-firmware | 25 Nov 2026 |
 | [db firmware v0.4.8 beta](../sources/db.release048.md) | azqeurio/om-c-firmware | 13 Dec 2026 |
 | [db firmware v0.4.8a](../sources/db.release048a.md) | azqeurio/om-c-firmware | 13 Dec 2026 |
+| [E-M1X Stage13 changelog](../sources/em1xmod.changelog.md) | bk2gf59w5d-ui/em1x-mod | 23 Dec 2026 |
+| [E-M1X Stage13 checks](../sources/em1xmod.checks.md) | bk2gf59w5d-ui/em1x-mod | 23 Dec 2026 |
+| [E-M1X Stage13 overview and install](../sources/em1xmod.readme.md) | bk2gf59w5d-ui/em1x-mod | 23 Dec 2026 |
 | [Caduceus body survey](../sources/ep7.bodies.md) | cakelesscoder/caduceus-ep7 | 13 Dec 2026 |
 | [Caduceus E-P7 changelog at v0.36.1](../sources/ep7.changelog.md) | cakelesscoder/caduceus-ep7 | 13 Dec 2026 |
 | [Caduceus E-P7 overview](../sources/ep7.readme.md) | cakelesscoder/caduceus-ep7 | 13 Dec 2026 |
@@ -249,6 +255,8 @@ Everything the Atlas cites, at the version it read.
 | [E-M1 III mod pack at builder 1.26](../sources/em1m3.mods126.md) | dfeldt91-blip/E-M1-Miii | 5 Dec 2026 |
 | [E-M1 III README, 2026-12-21](../sources/em1m3.readme-1221.md) | dfeldt91-blip/E-M1-Miii | 23 Dec 2026 |
 | [E-M1 III repository status note](../sources/em1m3.readme.md) | dfeldt91-blip/E-M1-Miii | 13 Dec 2026 |
+| [E-M1 Dual I.S. build guide](../sources/em1dualis.guide.md) | elenhinan/em1-mft-dual-is | 23 Dec 2026 |
+| [E-M1 Dual I.S. overview](../sources/em1dualis.readme.md) | elenhinan/em1-mft-dual-is | 23 Dec 2026 |
 | [OM-3 downstream experiment](../sources/fork.readme.md) | fernandezk26/camera-stuff | 17 Nov 2026 |
 | [Finding space for added code](../sources/fishcu.code-space.md) | fishcu/oly_fw_analysis | 18 Nov 2026 |
 | [IDA 4.9 profile](../sources/fishcu.ida.md) | fishcu/oly_fw_analysis | 17 Nov 2026 |
@@ -280,7 +288,24 @@ Everything the Atlas cites, at the version it read.
 | [Caduceus for E-M10 Mark IV v0.4.1 release notes](../sources/cem10iv.v041.md) | hessius/Caduceus-EM10IV | 23 Dec 2026 |
 | [Caduceus for E-M10 Mark IV v0.5.0 release notes](../sources/cem10iv.v050.md) | hessius/Caduceus-EM10IV | 23 Dec 2026 |
 | [Caduceus for E-M10 Mark IV v0.5.1 release notes](../sources/cem10iv.v051.md) | hessius/Caduceus-EM10IV | 23 Dec 2026 |
+| [em1-fwmod builds and hashes](../sources/em1fwmod.builds.md) | HolmHaensel/em1-fwmod | 23 Dec 2026 |
+| [em1-fwmod install guide](../sources/em1fwmod.install.md) | HolmHaensel/em1-fwmod | 23 Dec 2026 |
+| [em1-fwmod overview and patches](../sources/em1fwmod.readme.md) | HolmHaensel/em1-fwmod | 23 Dec 2026 |
+| [em1-fwmod test log](../sources/em1fwmod.tests.md) | HolmHaensel/em1-fwmod | 23 Dec 2026 |
+| [omcap features](../sources/omcap.features.md) | HolmHaensel/omcap | 23 Dec 2026 |
+| [omcap overview](../sources/omcap.readme.md) | HolmHaensel/omcap | 23 Dec 2026 |
+| [omcap setup guide](../sources/omcap.setup.md) | HolmHaensel/omcap | 23 Dec 2026 |
 | [Historical manual updates](../sources/manual.readme.md) | iKenndac/om-1-manual-firmware-install | 17 Nov 2026 |
+| [pen-ep-mods E-P1 2.6 release notes](../sources/penep.v26.md) | Ilia/pen-ep-mods | 23 Dec 2026 |
+| [pen-ep-mods overview and builds](../sources/penep.readme.md) | Ilia/pen-ep-mods | 23 Dec 2026 |
+| [pen-ep-mods stock file hashes](../sources/penep.hashes.md) | Ilia/pen-ep-mods | 23 Dec 2026 |
+| [Caduceus for E-M10 Mark II install guide](../sources/cem10ii.install.md) | jbierling/Caduceus-EM10II | 23 Dec 2026 |
+| [Caduceus for E-M10 Mark II overview and install](../sources/cem10ii.readme.md) | jbierling/Caduceus-EM10II | 23 Dec 2026 |
+| [Caduceus for E-M10 Mark II release notes](../sources/cem10ii.notes.md) | jbierling/Caduceus-EM10II | 23 Dec 2026 |
+| [Caduceus for PEN-F install guide](../sources/cpenf.install.md) | Jezzman12/caduceus-penf | 23 Dec 2026 |
+| [Caduceus for PEN-F overview and install](../sources/cpenf.readme.md) | Jezzman12/caduceus-penf | 23 Dec 2026 |
+| [OM Startrack overview](../sources/startrack.readme.md) | kingoflolz/om-startrack | 23 Dec 2026 |
+| [OM Startrack supported firmware](../sources/startrack.targets.md) | kingoflolz/om-startrack | 23 Dec 2026 |
 | [fovea E-PL3 target description](../sources/fovea.target.md) | leanderkuehnel0/fovea | 13 Dec 2026 |
 | [fovea EXIF notes, E-PL3](../sources/fovea.exif.md) | leanderkuehnel0/fovea | 6 Dec 2026 |
 | [fovea film look table](../sources/fovea.film-looks.md) | leanderkuehnel0/fovea | 13 Dec 2026 |
@@ -308,6 +333,8 @@ Everything the Atlas cites, at the version it read.
 | [om10mi-mods version 132 changes](../sources/om10mi.v132.md) | Meghnus/om10mi-mods | 23 Dec 2026 |
 | [RAW white balance in Lightroom Classic (issue 3)](../sources/om10mi.issue-3.md) | Meghnus/om10mi-mods | 22 Nov 2026 |
 | [Support for E-M10 Mark II? (issue 1)](../sources/om10mi.issue-1.md) | Meghnus/om10mi-mods | 21 Nov 2026 |
+| [E-PL8 film simulations gallery](../sources/epl8film.gallery.md) | myxro/Olympus-E-PL8-firmware-modifying | 23 Dec 2026 |
+| [E-PL8 film simulations overview and install](../sources/epl8film.readme.md) | myxro/Olympus-E-PL8-firmware-modifying | 23 Dec 2026 |
 | [CREATPRF module](../sources/omkit.creatprf.md) | necrostaz/omkit | 2 Dec 2026 |
 | [FILMLOOK module](../sources/omkit.filmlook.md) | necrostaz/omkit | 13 Dec 2026 |
 | [Installing OMKit on the OM-5 Mark II 1.1](../sources/omkit.install.md) | necrostaz/omkit | 13 Dec 2026 |
@@ -425,6 +452,18 @@ Everything the Atlas cites, at the version it read.
 | [firmware-ep7 jpeg_always module](../sources/phocean-ep7.jpeg-always.md) | phocean/omsystem-ep7 | 13 Dec 2026 |
 | [firmware-ep7 NOTICE](../sources/phocean-ep7.notice.md) | phocean/omsystem-ep7 | 13 Dec 2026 |
 | [firmware-ep7 overview](../sources/phocean-ep7.readme.md) | phocean/omsystem-ep7 | 13 Dec 2026 |
+| [om-usb 1.0 release notes](../sources/om-usb.v10.md) | r-hg/om-usb | 19 Dec 2026 |
+| [om-usb automation guide](../sources/om-usb.automation.md) | r-hg/om-usb | 19 Dec 2026 |
+| [om-usb camera test record](../sources/om-usb.acceptance.md) | r-hg/om-usb | 19 Dec 2026 |
+| [om-usb overview](../sources/om-usb.readme.md) | r-hg/om-usb | 19 Dec 2026 |
+| [om-usb porting guide](../sources/om-usb.porting.md) | r-hg/om-usb | 19 Dec 2026 |
+| [om-usb USB protocol 2](../sources/om-usb.protocol.md) | r-hg/om-usb | 19 Dec 2026 |
+| [om-usb user guide](../sources/om-usb.guide.md) | r-hg/om-usb | 19 Dec 2026 |
+| [om-usb with other E-P7 mods](../sources/om-usb.integration.md) | r-hg/om-usb | 19 Dec 2026 |
+| [em1II-final-mod overview and install](../sources/em1iifinal.readme.md) | Rezurmas/em1ii-final-mod | 23 Dec 2026 |
+| [Mark One firmware builder](../sources/markone.build.md) | superhighfives/mark-one | 23 Dec 2026 |
+| [Mark One overview](../sources/markone.readme.md) | superhighfives/mark-one | 23 Dec 2026 |
+| [Mark One technical notes](../sources/markone.notes.md) | superhighfives/mark-one | 23 Dec 2026 |
 | [OM-5 camera ladder log (tadejs)](../sources/tom5.worklog.md) | tadejs/caduceus-om5 | 20 Nov 2026 |
 | [OM-5 port pull request (tadejs)](../sources/tom5.pr1.md) | tadejs/caduceus-om5 | 20 Nov 2026 |
 | [Original OM-5 port notes (tadejs)](../sources/tom5.port.md) | tadejs/caduceus-om5 | 20 Nov 2026 |
@@ -450,6 +489,8 @@ Everything the Atlas cites, at the version it read.
 | [OM-5 Mark II v0.2.0 development handover](../sources/om5.v020-dev.md) | xulfr/caduceus-om5 | 13 Dec 2026 |
 | [OM-5 strict builder](../sources/om5.builder.md) | xulfr/caduceus-om5 | 5 Dec 2026 |
 | [Original OM-5 tester comment](../sources/om5.prealpha1.md) | xulfr/caduceus-om5 | 17 Nov 2026 |
+| [Caduceus for E-M5 Mark II changelog](../sources/cem5ii.changelog.md) | yogihybo/Olympus-EM5ii-Firmware | 23 Dec 2026 |
+| [Caduceus for E-M5 Mark II overview and install](../sources/cem5ii.readme.md) | yogihybo/Olympus-EM5ii-Firmware | 23 Dec 2026 |
 | [Atlas source issue 45, E148 1.1 English in the Japanese slot](../sources/jpen.atlas-issue.md) | github comment | 26 Nov 2026 |
 | [Caduceus Discord server](../sources/caduceus-discord.md) | discord | 6 Dec 2026 |
 | [Caduceus Discord — #central-repo](../sources/caduceus-discord.central-repo.md) | discord | 6 Dec 2026 |

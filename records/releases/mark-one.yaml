@@ -1,0 +1,14 @@
+schema_version: 1
+records:
+- type: release
+  id: release.mark-one.1.0.9
+  project_id: project.mark-one
+  tag: 1.0.9
+  title: 1.0.9
+  date: '2026-11-22'
+  prerelease: false
+  camera_ids:
+  - camera.em5
+  highlights:
+  - Newest tagged version of the Mac app and firmware change
+  source_ref: source.markone.readme

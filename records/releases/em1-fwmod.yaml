@@ -1,0 +1,18 @@
+schema_version: 1
+records:
+- type: release
+  id: release.em1-fwmod.v0.1.0
+  project_id: project.em1-fwmod
+  tag: v0.1.0
+  title: v0.1.0
+  date: '2026-12-16'
+  prerelease: false
+  camera_ids:
+  - camera.em1
+  highlights:
+  - First tagged version of the patch tool
+  source_ref: source.em1fwmod.readme
+  installation:
+    camera.em1:
+      firmware_id: firmware.em1-4600
+      url: https://github.com/HolmHaensel/em1-fwmod/blob/998075a36b50212eca3e36e9401dbc3b60d5b847/INSTALL.md

@@ -1,0 +1,74 @@
+schema_version: 1
+records:
+- type: project
+  id: project.omcap
+  title: E-M1 Capture (omcap)
+  summary: Controls the original E-M1 from a computer browser over Wi-Fi or USB, on stock firmware.
+  source_refs:
+  - source.omcap.readme
+  - source.omcap.setup
+  - source.omcap.features
+  topics:
+  - interfaces
+  - capture
+  - tooling
+  last_reviewed: '2026-12-23'
+  url: https://github.com/HolmHaensel/omcap
+  kind: tool
+  camera_ids:
+  - camera.em1
+  - camera.pen-f
+  contribution_home: https://github.com/HolmHaensel/omcap/issues
+  related_projects:
+  - project.em1-fwmod
+  status_summary: Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F. Windows had not been
+    tried on a real PC. v0.11.0 (2026-12-16) is the newest tag.
+  tagline: Control the original E-M1 from your computer, with no firmware change.
+  description:
+  - The app shows live view in your browser, with tap to focus, exposure settings, playback and saving pictures to the
+    computer. Over USB it can shoot without a card.
+  - It also has a focus aid for stars, film-style looks, noise reduction and a webcam output for OBS. Everything runs
+    on your own computer.
+  - It never writes firmware. The separate em1-fwmod patches add a few extras, such as the battery percentage.
+  maintainers:
+  - label: HolmHaensel
+    url: https://github.com/HolmHaensel
+  links:
+  - label: Setup guide
+    url: https://github.com/HolmHaensel/omcap/blob/998f929ca70155c77b6773f68e927ced15ea9712/docs/setup.md
+  camera_notes:
+  - camera_id: camera.pen-f
+    note: Made for the original E-M1. The README says one user runs it with a PEN-F.
+  features:
+  - name: Remote control with live view
+    summary: Live view, tap to focus and the main settings in a browser, over Wi-Fi or USB.
+    camera_ids:
+    - camera.em1
+    - camera.pen-f
+    status: released
+    themes: [computer]
+    source_ref: source.omcap.readme
+  - name: Shoot without a card
+    summary: Pictures go straight to the computer over USB.
+    camera_ids:
+    - camera.em1
+    - camera.pen-f
+    status: released
+    themes: [computer]
+    source_ref: source.omcap.readme
+  - name: Star focus aid
+    summary: Measures star size; over USB it can focus by itself and lock.
+    camera_ids:
+    - camera.em1
+    - camera.pen-f
+    status: released
+    themes: [focus-aids, computer]
+    source_ref: source.omcap.readme
+  - name: Webcam output
+    summary: A picture for OBS, Zoom and Teams.
+    camera_ids:
+    - camera.em1
+    - camera.pen-f
+    status: released
+    themes: [computer]
+    source_ref: source.omcap.readme

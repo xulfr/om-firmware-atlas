@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: firmware
+  id: firmware.ep3-1600
+  title: PEN E-P3 firmware 1.6
+  summary: Stock update file OLY_E_085_1600_0000_0000.BIN.
+  source_refs:
+  - source.penep.hashes
+  topics:
+  - platform
+  last_reviewed: '2026-12-23'
+  camera_id: camera.ep3
+  version: '1.6'
+  internal_build: '1600'
+  container_sha256: 1fb43cbd58ba5d16672bcf304546c4787c279a29f6eb5c5e7626351a5a2a1e13
+  identity_note: SHA-256 of the stock file as published by the project, which does not include the file. Not hashed by
+    the Atlas.

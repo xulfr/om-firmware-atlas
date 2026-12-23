@@ -1,0 +1,19 @@
+schema_version: 1
+records:
+- type: release
+  id: release.caduceus-em5-ii.v1.1.2
+  project_id: project.caduceus-em5-ii
+  tag: v1.1.2
+  title: 1.1.2
+  date: '2026-12-22'
+  prerelease: false
+  camera_ids:
+  - camera.em5-ii
+  highlights:
+  - Preset MF works with the Panasonic 12-32mm
+  - Safer handling of lenses that do not answer a focus command
+  source_ref: source.cem5ii.changelog
+  installation:
+    camera.em5-ii:
+      firmware_id: firmware.em5-ii-4100
+      url: https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/92db794e880e0315063d75520632d71485cefedd/README.md#install

@@ -69,6 +69,29 @@ records:
     checked_on: '2026-12-23'
     basis: No file with an update-file name in the default branch; release attachments not opened.
 - type: repo
+  id: repo.bk2gf59w5d-ui-em1x-mod
+  full_name: bk2gf59w5d-ui/em1x-mod
+  listing: listed
+  project_ids:
+  - project.em1x-stage13
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says release attachments hold no firmware BIN, only a builder and patches; release attachments not opened
+  watch:
+    branches:
+    - main
+    docs:
+    - README.md
+    - CHANGELOG.md
+    - DISCLAIMER.md
+    - docs/*.md
+    threads: []
+- type: repo
   id: repo.cakelesscoder-caduceus-ep7
   full_name: cakelesscoder/caduceus-ep7
   listing: listed
@@ -109,6 +132,25 @@ records:
     releases: null
     checked_on: '2026-12-23'
     basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.elenhinan-em1-mft-dual-is
+  full_name: elenhinan/em1-mft-dual-is
+  listing: listed
+  project_ids:
+  - project.em1-dual-is
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says no vendor firmware binaries are distributed; release attachments not opened
+  watch:
+    branches:
+    - main
+    docs:
+    - README.md
+    - docs/*.md
+    threads: []
 - type: repo
   id: repo.fernandezk26-camera-stuff
   full_name: fernandezk26/camera-stuff
@@ -166,6 +208,56 @@ records:
     checked_on: '2026-12-23'
     basis: No file with an update-file name in the default branch; release attachments not opened.
 - type: repo
+  id: repo.holmhaensel-em1-fwmod
+  full_name: HolmHaensel/em1-fwmod
+  listing: listed
+  project_ids:
+  - project.em1-fwmod
+  licences:
+  - covers: own work
+    spdx: Apache-2.0
+  - covers: focus-stacking and video-unlimited patches, credited to xdel
+    spdx: null
+    note: Excluded from the licence; see NOTICE.
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says the repository contains no firmware, only offsets, bytes and a script; release attachments not opened
+  watch:
+    branches:
+    - main
+    docs:
+    - README.md
+    - CHANGELOG.md
+    - INSTALL.md
+    - docs/*.md
+    threads: []
+- type: repo
+  id: repo.holmhaensel-omcap
+  full_name: HolmHaensel/omcap
+  listing: listed
+  project_ids:
+  - project.omcap
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among tracked file names; README says the app never writes firmware; release attachments not
+      opened
+  watch:
+    branches:
+    - main
+    docs:
+    - README.md
+    - CHANGELOG.md
+    - FEATURES.md
+    - docs/*.md
+    threads: []
+- type: repo
   id: repo.ikenndac-om-1-manual-firmware-install
   full_name: iKenndac/om-1-manual-firmware-install
   listing: listed
@@ -177,6 +269,96 @@ records:
     releases: null
     checked_on: '2026-12-23'
     basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.ilia-pen-ep-mods
+  full_name: Ilia/pen-ep-mods
+  listing: listed
+  project_ids:
+  - project.pen-ep-mods
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: NOTICE.md says no firmware image or built file is in the repo or its history; README says none is published;
+      release attachments not opened
+  watch:
+    branches:
+    - main
+    docs:
+    - README.md
+    - NOTICE.md
+    - TODO.md
+    - docs/**/*.md
+    threads: []
+- type: repo
+  id: repo.jbierling-caduceus-em10ii
+  full_name: jbierling/Caduceus-EM10II
+  listing: listed
+  project_ids:
+  - project.caduceus-em10-ii
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: false
+    checked_on: '2026-12-23'
+    basis: NOTICE says no Olympus firmware is included; no tags, so no published releases
+  watch:
+    branches:
+    - main
+    docs:
+    - README.md
+    - docs/*.md
+    threads: []
+- type: repo
+  id: repo.jezzman12-caduceus-penf
+  full_name: Jezzman12/caduceus-penf
+  listing: listed
+  project_ids:
+  - project.caduceus-pen-f
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says no firmware binaries are distributed; the release script packs an XOR patch; release attachments
+      not opened
+  watch:
+    branches:
+    - main
+    docs:
+    - README.md
+    - PORTING_ROADMAP.md
+    - docs/*.md
+    threads: []
+- type: repo
+  id: repo.kingoflolz-om-startrack
+  full_name: kingoflolz/om-startrack
+  listing: listed
+  project_ids:
+  - project.om-startrack
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: Tracked binaries are the author's compiled patches and helpers per README, about 0.6 MB in all; release attachments
+      not opened
+  watch:
+    branches:
+    - main
+    docs:
+    - README.md
+    - phone/**/*.md
+    threads: []
 - type: repo
   id: repo.leanderkuehnel0-fovea
   full_name: leanderkuehnel0/fovea
@@ -221,6 +403,28 @@ records:
     releases: null
     checked_on: '2026-12-23'
     basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.myxro-olympus-e-pl8-firmware-modifying
+  full_name: myxro/Olympus-E-PL8-firmware-modifying
+  listing: listed
+  project_ids:
+  - project.epl8-film-simulations
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: false
+    checked_on: '2026-12-23'
+    basis: NOTICE and README say no Olympus firmware is included; no tags, so no published releases
+  watch:
+    branches:
+    - main
+    docs:
+    - README.md
+    - GALLERY.md
+    - docs/*.md
+    threads: []
 - type: repo
   id: repo.necrostaz-omkit
   full_name: necrostaz/omkit
@@ -283,6 +487,74 @@ records:
     checked_on: '2026-12-23'
     basis: No file with an update-file name in the default branch; release attachments not opened.
 - type: repo
+  id: repo.r-hg-om-usb
+  full_name: r-hg/om-usb
+  listing: listed
+  project_ids:
+  - project.om-usb
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says there is no Olympus firmware here; the release workflow packs the PC program; release attachments
+      not opened
+  watch:
+    branches:
+    - main
+    docs:
+    - README.md
+    - CHANGELOG.md
+    - docs/*.md
+    threads: []
+- type: repo
+  id: repo.rezurmas-em1ii-final-mod
+  full_name: Rezurmas/em1ii-final-mod
+  listing: listed
+  project_ids:
+  - project.em1-ii-final-mod
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says the repo holds byte patches only and lists the release as patch, scripts and ZIP; release attachments
+      not opened
+  watch:
+    branches:
+    - main
+    docs:
+    - README.md
+    - docs/*.md
+    threads: []
+- type: repo
+  id: repo.superhighfives-mark-one
+  full_name: superhighfives/mark-one
+  listing: listed
+  project_ids:
+  - project.mark-one
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says nothing from Olympus is in the repo or app; the release guide attaches only the Mac app; release
+      attachments not opened
+  watch:
+    branches:
+    - main
+    docs:
+    - README.md
+    - NOTES.md
+    - TODO.md
+    threads: []
+- type: repo
   id: repo.tadejs-caduceus-om5
   full_name: tadejs/caduceus-om5
   listing: listed
@@ -311,3 +583,28 @@ records:
     releases: null
     checked_on: '2026-12-23'
     basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.yogihybo-olympus-em5ii-firmware
+  full_name: yogihybo/Olympus-EM5ii-Firmware
+  listing: listed
+  project_ids:
+  - project.caduceus-em5-ii
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: NOTICE and README say no Olympus firmware is included; the README install downloads only the source ZIP; release
+      attachments not opened
+  watch:
+    branches:
+    - main
+    docs:
+    - README.md
+    - CHANGELOG.md
+    - NOTICE
+    - docs/*.md
+    - notes/*.md
+    threads: []

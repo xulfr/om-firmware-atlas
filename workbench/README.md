@@ -48,7 +48,8 @@ python workbench/workbench.py status
    restored from it first and then brought up to date.
 
 Selection: `--camera` takes a camera name, Atlas id or model code (`"OM-5 Mark II"`, `om5-ii`, `E148`);
-`--firmware` takes an Atlas firmware id (`om5-ii-1100`). Without either, everything the Atlas lists. Run
+`--firmware` takes an Atlas firmware id (`om5-ii-1100`). Without either, everything the Atlas lists. One
+firmware failing never stops the others; `setup` then lists it as `incomplete` and exits with code 1. Run
 several analyses at once with `--jobs 2` or `3` if memory allows. Interrupted runs resume: rerun the same
 command.
 
@@ -91,9 +92,16 @@ An address argument means the function that contains it. Answers are JSON and la
 | `atlas` | a reviewed Atlas record names this address for this firmware | sourced research |
 | `fid-exact` | equal Ghidra Function ID full and specific hashes | strong candidate, verify |
 | `fid-full` | same instruction shape, different constants | candidate, verify |
-| `string-anchor` | both functions are the only users of the same rare string | candidate, verify |
-| `text-mention` | an address string in a public file of a project for this camera | lead: check the file's firmware version |
+| `string-anchor` | each function is the only user of the same string in its firmware | candidate, verify |
+| `text-mention` | an address string in a public file of a project for this camera | lead: check the file's firmware version, and its `scope` |
 | Gortex `calls`, `similar_to`, `semantically_related` | re-parsed or inferred from pseudocode | navigation only |
+
+A mention's `scope` says how it was tied to the camera. `camera`: the project covers one camera, or the
+file's path or a per-model table (`E147: { ... }`) names it. `project`: the project covers several cameras and
+nothing says which one the address belongs to, so it may be another's. `camera` mentions come first.
+
+`query search` returns the best matches first. With `--scope research`, `--fw` keeps only the repositories
+that cover that camera, the general tools and the Atlas.
 
 Empty results mean "not in the current analysis", never "absent from the firmware".
 
@@ -157,12 +165,17 @@ attached to the session.
 
 ```sh
 $W update                         # new Atlas firmware records, new OM releases, changed research repositories
-$W update --apply                 # re-sync and re-index only the repositories that changed
+$W update --apply                 # refresh links to Atlas records, re-sync and re-index only the repositories that changed
                                   # and list the firmware addresses they newly mention, with the
                                   # analysed function each falls in
 $W update --apply --analyse-new   # also set up firmware records that are new to this workspace
 $W status --remote                # coverage, failures, cache contents and upstream freshness
 ```
+
+`setup` and `index` also refresh the links to Atlas records, so pull the Atlas and rerun either to see new
+records. Seeds and `atlas_` names change only with a new analysis. An analysis exported before December 2026 records
+only the outer extent of a function in several parts; `analyse --firmware ID` exports it
+again, after a new analysis if its seeds changed.
 
 Automation: run `update` on a schedule only where the workspace is private. Never run firmware steps in
 public CI: CI logs, caches and artefacts are public. The Atlas's own scheduled freshness job stays
@@ -184,4 +197,7 @@ bytes or decompiled listings in a record, issue or PR; addresses, names and your
 - [ghidra/](ghidra/): `WbSeed.java` (seeds from Atlas records) and `WbExport.java` (one-pass export).
 - [config/](config/): toolchain pins, labelled observations and analysis overrides.
 - [PLAN.md](PLAN.md), [HANDOVER.md](HANDOVER.md), [VALIDATION.md](VALIDATION.md).
-- Tests: `tests/test_workbench.py` in the Atlas suite (no firmware needed).
+- Tests: `tests/test_workbench.py` in the Atlas suite (no firmware or Ghidra needed), and
+  `tests/test_workbench_pipeline.py`, which runs everything from decoding to a cache round trip on made-up
+  firmware: `OMFW_PIPELINE_TEST=1 python -m unittest tests.test_workbench_pipeline`. It installs the toolchain on
+  first use, then takes under a minute. The Workbench workflow runs it when a pull request touches the workbench.

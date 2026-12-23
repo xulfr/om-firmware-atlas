@@ -17,7 +17,7 @@ On this page: [E-M1 Mark III Mod Builder](#em1-iii-mod-builder) · [db firmware 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
-- **Check the model.** These mods are for the OM-D E-M1 Mark III only.
+- **Check the model.** These mods are for the OM-D E-M1 Mark III only. The [OM-D E-M1](em1.md) and [OM-D E-M1 Mark II](em1-ii.md) are different cameras.
 - **Check the firmware.** The mods below start from official firmware 1.6. Your camera's settings show its version.
 
 

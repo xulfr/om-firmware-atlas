@@ -1,0 +1,82 @@
+schema_version: 1
+records:
+- type: evidence
+  id: evidence.ep7-om-usb-u5f
+  title: 'E-P7 om-usb 1.0 (U5f): camera and automation tests'
+  summary: The project reports control, menus, photos, settings and a return to stock working on one E-P7, with two misses listed.
+  source_refs:
+  - source.om-usb.acceptance
+  - source.om-usb.guide
+  topics:
+  - capture
+  last_reviewed: '2026-12-19'
+  camera_id: camera.ep7
+  firmware_id: firmware.ep7-1100
+  project_id: project.om-usb
+  mod_build: v1.0
+  method: physical-camera
+  provenance: maintainer-summary
+  identity_level: release-label-only
+  package_sha256: null
+  expected_package_sha256: 6f993ae44366cbcb145e733733fd2c5497a8b3b55c4ece54ac3edac316fd6f7b
+  outcome: reported-pass
+  quality: partial
+  reported_on: '2026-12-19'
+  tested_on: null
+  procedure: null
+  coverage:
+  - Switched on cleanly 2 times out of 2 without USB.
+  - The button script passed 17 of 18 runs and the menu script opened and closed all 31 allowed rows in 6 of 6 walks.
+  - Photos were taken and copied with a check in 5 of 5 script runs; ISO set from the PC was right in 6 of 6 photos, and
+    shutter speed and aperture in 5 of 5.
+  - Live view with a fixed ISO ran at about 25 frames a second at ISO 200 and 28 to 30 during a half press.
+  - A failed script closed its menu and recovered 4 times out of 4.
+  - The official firmware was restored and om-usb flashed again, once each way.
+  limitations:
+  - One button press sent straight after a half press was ignored by the camera. The PC program now waits, and 4 of 4 runs
+    then passed.
+  - A shot command took no photo when the camera could not focus in a dark room. Reporting that as a failure was tested on
+    the simulator only.
+  - Several results in the same document come from earlier test builds and are recorded separately.
+  - 'Not tested on a camera: long unattended runs, RAW copies, merged firmware, any other camera or PC.'
+  - The flashed-file hash is not stated; the expected digest is the one the user guide gives for the built package.
+  - One camera and one Windows 11 PC; not reproduced by the Atlas.
+  assumptions:
+  - The document dates the tests to 18 and 19 December 2026 without a date per row; reported_on is the release date.
+- type: evidence
+  id: evidence.ep7-om-usb-u5-test-builds
+  title: 'E-P7 om-usb test builds U5a to U5e: session, live view and recovery'
+  summary: Test builds before 1.0 are reported to hold a shared session, long live view, video and recovery from a PC crash.
+  source_refs:
+  - source.om-usb.acceptance
+  topics:
+  - capture
+  last_reviewed: '2026-12-19'
+  camera_id: camera.ep7
+  firmware_id: firmware.ep7-1100
+  project_id: project.om-usb
+  mod_build: U5a to U5e (test builds before v1.0)
+  method: physical-camera
+  provenance: maintainer-summary
+  identity_level: release-label-only
+  package_sha256: null
+  expected_package_sha256: null
+  outcome: reported-pass
+  quality: partial
+  reported_on: '2026-12-19'
+  tested_on: null
+  procedure: null
+  coverage:
+  - U5a switched on cleanly 5 times out of 5.
+  - The camera's buttons and the PC worked together, with menus opened from either side (U5b, U5c).
+  - Live view ran for 5 minutes at 29.8 frames a second, and a video was recorded while connected (U5c).
+  - The session recovered after the PC program crashed (U5d).
+  - Focus boxes for a half press on the camera appeared on the PC (U5e).
+  limitations:
+  - The document says these builds differ from each other and from U5f by a few bytes; the rows were not all repeated on
+    U5f.
+  - Pulling the cable while connected restarted the camera (U5c); the project calls this normal.
+  - One 15.7 second pause at a first half press was seen once, with no known cause and no build named.
+  - No package hashes are given for these builds. One camera; not reproduced by the Atlas.
+  assumptions:
+  - The document dates the tests to 18 and 19 December 2026 without a date per row; reported_on is the release date.

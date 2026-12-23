@@ -110,6 +110,20 @@ Latest: v1.0.0, 11 Dec 2026
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="OM-D E-M1|PEN-F" markdown="1">
+
+[E-M1 Capture (omcap)](../projects/omcap.md){ .card-title }
+
+Control the original E-M1 from your computer, with no firmware change.
+
+For: OM-D E-M1, PEN-F
+{ .card-cameras }
+
+Latest: v0.11.0, 16 Dec 2026
+{ .card-meta }
+
+</div>
+
 </div>
 
 - [Research workbench](https://github.com/xulfr/om-firmware-atlas/blob/main/workbench/README.md): analyse firmware on your own computer and link it to these records.

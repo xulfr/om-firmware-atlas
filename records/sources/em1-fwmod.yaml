@@ -1,0 +1,38 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em1fwmod.readme
+  title: em1-fwmod overview and patches
+  summary: Each patch with its origin, effect and test status, plus credits and licence limits.
+  source_kind: github-file
+  repo_id: repo.holmhaensel-em1-fwmod
+  path: README.md
+  commit: 998075a36b50212eca3e36e9401dbc3b60d5b847
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em1fwmod.install
+  title: em1-fwmod install guide
+  summary: Putting the file on the camera and going back.
+  source_kind: github-file
+  repo_id: repo.holmhaensel-em1-fwmod
+  path: INSTALL.md
+  commit: 998075a36b50212eca3e36e9401dbc3b60d5b847
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em1fwmod.builds
+  title: em1-fwmod builds and hashes
+  summary: Stock file and build hashes.
+  source_kind: github-file
+  repo_id: repo.holmhaensel-em1-fwmod
+  path: docs/builds.md
+  commit: 998075a36b50212eca3e36e9401dbc3b60d5b847
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em1fwmod.tests
+  title: em1-fwmod test log
+  summary: What was tried on which body, per patch.
+  source_kind: github-file
+  repo_id: repo.holmhaensel-em1-fwmod
+  path: docs/test-log.md
+  commit: 998075a36b50212eca3e36e9401dbc3b60d5b847
+  last_reviewed: '2026-12-23'

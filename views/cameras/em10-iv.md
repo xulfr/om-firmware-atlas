@@ -17,7 +17,7 @@ On this page: [Caduceus for E-M10 Mark IV](#caduceus-em10-iv) · [db firmware / 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
-- **Check the model.** These mods are for the OM-D E-M10 Mark IV only. The [OM-D E-M10 Mark II](em10-ii.md) is a different camera.
+- **Check the model.** These mods are for the OM-D E-M10 Mark IV only. The [OM-D E-M10 (Mark I)](em10.md) and [OM-D E-M10 Mark II](em10-ii.md) are different cameras.
 - **Check the firmware.** The mods below start from official firmware 1.1. Your camera's settings show its version.
 
 

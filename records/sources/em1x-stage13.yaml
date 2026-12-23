@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em1xmod.readme
+  title: E-M1X Stage13 overview and install
+  summary: Features, limits, building, stock and result hashes, and flashing; in Chinese.
+  source_kind: github-file
+  repo_id: repo.bk2gf59w5d-ui-em1x-mod
+  path: README.md
+  commit: e8a4dfa0d0b217bbe4f19c3b448e62b775ee0de4
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em1xmod.changelog
+  title: E-M1X Stage13 changelog
+  summary: Changes in each version.
+  source_kind: github-file
+  repo_id: repo.bk2gf59w5d-ui-em1x-mod
+  path: CHANGELOG.md
+  commit: e8a4dfa0d0b217bbe4f19c3b448e62b775ee0de4
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em1xmod.checks
+  title: E-M1X Stage13 checks
+  summary: Hash, emulator and builder checks, and what was not verified; in Chinese.
+  source_kind: github-file
+  repo_id: repo.bk2gf59w5d-ui-em1x-mod
+  path: docs/VERIFICATION.md
+  commit: e8a4dfa0d0b217bbe4f19c3b448e62b775ee0de4
+  last_reviewed: '2026-12-23'

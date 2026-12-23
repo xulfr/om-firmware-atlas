@@ -8,7 +8,7 @@ Exact ID: `camera.pen-f`. Codes: E122. [Human status view](../../../views/camera
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [pen-f.yaml](../../../records/cameras/pen-f.yaml) | Identity and aliases | 453 | ~114 |
+| [pen-f.yaml](../../../records/cameras/pen-f.yaml) | Identity and aliases | 498 | ~125 |
 | [pen-f-3101.yaml](../../../records/firmware/pen-f/pen-f-3101.yaml) | PEN-F firmware 3.1 | 519 | ~130 |
 
 ## Existing project homes
@@ -17,6 +17,8 @@ Exact ID: `camera.pen-f`. Codes: E122. [Human status view](../../../views/camera
 - [db firmware / om-c-firmware](../projects/db-firmware.md): Release-centred controls, localisation and other modifications.
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md): Ghidra disassembly and decompiler support for MN10300, AM33 and AM33-2.
+- [Caduceus for PEN-F](../projects/caduceus-pen-f.md): A Caduceus port for the PEN-F on 3.1 with 39 film looks on the creative dial and a focus distance display.
+- [E-M1 Capture (omcap)](../projects/omcap.md): Controls the original E-M1 from a computer browser over Wi-Fi or USB, on stock firmware.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 

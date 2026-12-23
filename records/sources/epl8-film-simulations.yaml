@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.epl8film.readme
+  title: E-PL8 film simulations overview and install
+  summary: Looks, effects, changes in p140, install, recovery and known limits.
+  source_kind: github-file
+  repo_id: repo.myxro-olympus-e-pl8-firmware-modifying
+  path: README.md
+  commit: de2e3b2ccfc09306ed71852e7e8fd93b265b1b9e
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.epl8film.gallery
+  title: E-PL8 film simulations gallery
+  summary: Every look and effect on the same scene.
+  source_kind: github-file
+  repo_id: repo.myxro-olympus-e-pl8-firmware-modifying
+  path: GALLERY.md
+  commit: de2e3b2ccfc09306ed71852e7e8fd93b265b1b9e
+  last_reviewed: '2026-12-23'

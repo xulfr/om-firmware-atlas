@@ -1,0 +1,44 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om-startrack
+  title: OM Startrack
+  summary: Follows the stars with the sensor stabiliser on the OM-1 (1.9) and OM-1 Mark II (1.3), guided by an Android
+    app.
+  source_refs:
+  - source.startrack.readme
+  - source.startrack.targets
+  topics:
+  - capture
+  - interfaces
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/kingoflolz/om-startrack
+  kind: mod
+  camera_ids:
+  - camera.om1
+  - camera.om1-ii
+  contribution_home: https://github.com/kingoflolz/om-startrack/issues
+  related_projects:
+  - project.om-emu
+  status_summary: The author reports testing the generated firmware on their own cameras. The code is described as AI
+    generated. v0.1.0 (2026-11-18) is the only tag.
+  tagline: Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
+  description:
+  - The camera finds stars, an Android phone works out where it points, and the stabiliser then moves the sensor to follow
+    the sky during the exposure.
+  - You need your own official firmware file and Linux to build the update. The Android app has to be built from source.
+  - The README warns that this firmware could permanently brick the camera or damage it physically. It calls the repository
+    a snapshot of a side project, with no support or new features to expect.
+  maintainers:
+  - label: kingoflolz
+    url: https://github.com/kingoflolz
+  features:
+  - name: Star tracking
+    summary: Moves the stabilised sensor to follow the stars, using star positions solved on a phone.
+    camera_ids:
+    - camera.om1
+    - camera.om1-ii
+    status: research
+    themes: [stabilisation]
+    source_ref: source.startrack.readme

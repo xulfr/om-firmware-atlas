@@ -38,6 +38,7 @@ features:
   feature.capture.focus-stacking-any-lens: {title: Focus stacking with any lens, topic: capture}
   feature.capture.nd-preview: {title: Live ND live-view simulation, topic: capture}
   feature.connectivity.uvc-webcam: {title: USB webcam (UVC), topic: capture}
+  feature.connectivity.usb-control: {title: Camera control from a PC over USB, topic: capture}
   feature.tooling.debug-shell: {title: Debug shell and network, topic: tooling}
   feature.settings.native-rows-saved: {title: Native menu rows with saved mod settings, topic: patching}
   feature.controls.aperture-ring: {title: Panasonic lens aperture ring, topic: capture}
@@ -92,6 +93,8 @@ themes:
   controls: {title: Buttons and dials, summary: "More functions on more buttons."}
   lenses: {title: Lens support, summary: "Aperture rings and lenses without electronic contacts."}
   infrared: {title: Infrared, summary: "Red and blue swapped in the camera, for converted bodies."}
+  stabilisation: {title: Stabilisation and star tracking, summary: "Changes to how the sensor and lens hold the picture still."}
+  computer: {title: "Webcam and computer control", summary: "Use the camera from a computer, over USB or Wi-Fi."}
   subject-detection: {title: Subject detection and tracking, summary: "Autofocus that recognises or follows a subject."}
   screens: {title: Screens and menus, summary: "What the display shows and how the menus look."}
   languages: {title: Languages, summary: "Menus in languages the camera did not ship with."}
