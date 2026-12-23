@@ -17,6 +17,40 @@ Model E122
 
 <section class="model-panel" markdown="1">
 
+## db firmware / om-c-firmware { #db-firmware }
+
+v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a lower infrared white-balance range for this body, checked by offline simulation only.
+
+**dbv0.5.0.a** · Stock firmware 3.1
+{ .release-scope }
+
+No camera test recorded for this release.
+
+The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
+{ .release-warning }
+
+[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official firmware file, because the app no longer downloads it.
+- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
+
+</div>
+
+<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+
+- **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+
+</details>
+
+[Full project details](../projects/db-firmware.md#for-pen-f)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
 ## Olympus firmware research { #oly-fw-analysis }
 
 Publishes the PEN-F HSL patch as alpha releases: hue and lightness added to the 12-colour saturation editor in COLOR1–3. The project asks for a firsthand hardware report before publishing a flashable patch.
@@ -29,7 +63,7 @@ No camera test recorded for this release.
 Experimental; recovery from every failure is not guaranteed. Bring saturation values within −5 to +5 before downgrading.
 { .release-warning }
 
-[Read release notes](https://github.com/fishcu/oly_fw_analysis/releases/tag/alpha-20261017)
+[Read release notes](https://github.com/fishcu/oly_fw_analysis/releases/tag/alpha-20261017) · No separate install guide is recorded. Look for instructions in the release notes.
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -38,33 +72,6 @@ Experimental; recovery from every failure is not guaranteed. Bring saturation va
 </details>
 
 [Full project details](../projects/oly-fw-analysis.md#for-pen-f)
-
-</section>
-
-<section class="model-panel" markdown="1">
-
-## db firmware / om-c-firmware { #db-firmware }
-
-v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a lower infrared white-balance range for this body, checked by offline simulation only.
-
-**dbv0.5.0.a**
-{ .release-scope }
-
-No camera test recorded for this release.
-
-The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
-{ .release-warning }
-
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
-- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
-
-</details>
-
-[Full project details](../projects/db-firmware.md#for-pen-f)
 
 </section>
 

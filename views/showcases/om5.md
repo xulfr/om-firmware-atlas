@@ -4,8 +4,8 @@
 
 [Mods and installation](../cameras/om5.md)
 
+- [db firmware / om-c-firmware](../cameras/om5.md#db-firmware){ #db-firmware }
+
 - [Caduceus for OM-5](../cameras/om5.md#caduceus-om5){ #caduceus-om5 }
 
 - [Caduceus port for the original OM-5 (tadejs)](../cameras/om5.md#caduceus-om5-tadejs){ #caduceus-om5-tadejs }
-
-- [db firmware / om-c-firmware](../cameras/om5.md#db-firmware){ #db-firmware }

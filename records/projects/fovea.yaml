@@ -33,6 +33,15 @@ records:
     stock file they supply. The README calls it experimental software that can brick the camera. The SDK reports the
     loader and the main plugin working on an E-PL3 on 1.6; several image-pipeline features, including the looks
     fitted to Lightroom presets, are marked built but not yet run on the camera.
+  install_guides:
+  - camera_id: camera.epl3
+    firmware_id: firmware.epl3-1600
+    url: https://github.com/leanderkuehnel0/fovea/blob/main/README.md#install-on-the-e-pl3
+    effort: expert
+    needs: Linux or macOS, a terminal, your own copy of the official firmware and about 3.5 GB of build tools. The author
+      says to use only a camera you can afford to lose.
+    going_back: Remove FOVEA.BIN from the card for stock behaviour. The guide has no separate steps for removing the loader.
+    checked_on: '2026-12-23'
   tagline: Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
   camera_notes:
   - camera_id: camera.em10-ii

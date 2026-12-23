@@ -10,7 +10,7 @@ Film looks, a colour wheel, colour editors and a longer video limit for the orig
 
 <div class="cta-row" markdown="1">
 
-[Read the install guide](https://github.com/Meghnus/om10mi-mods/blob/a5f05c1d9defc26f6d9f676f4b0f3d8a43da380d/INSTALL.md){ .btn .btn-primary }
+[Read the install guide](https://github.com/Meghnus/om10mi-mods/blob/main/INSTALL.md){ .btn .btn-primary }
 [Project home](https://github.com/Meghnus/om10mi-mods){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/Meghnus/om10mi-mods/issues){ .btn .btn-ghost }
 [Colour wheel guide](https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/docs/GUIDE-COLOR-WHEEL.md){ .btn .btn-ghost }
@@ -35,7 +35,7 @@ Film looks, a colour wheel, colour editors and a longer video limit for the orig
 **For this camera:** 7 features, including Film grain and peaking colours, Film looks and Per-sector colour editor.
 { .card-for }
 
-**Get it:** [v132](https://github.com/Meghnus/om10mi-mods/releases/tag/v132), 20 Dec 2026 · [Install guide](https://github.com/Meghnus/om10mi-mods/blob/a5f05c1d9defc26f6d9f676f4b0f3d8a43da380d/INSTALL.md)
+**Get it:** [v132](https://github.com/Meghnus/om10mi-mods/releases/tag/v132), 20 Dec 2026 · [Install guide](https://github.com/Meghnus/om10mi-mods/blob/main/INSTALL.md)
 { .card-get }
 
 [Mods and installation](../cameras/em10.md) · [Test results](../research/em10.md#evidence)

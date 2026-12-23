@@ -21,7 +21,7 @@ Model E101
 
 Mysets on Fn and the top menu, Film simulations, Interval shooting.
 
-**v2026.12.11**
+**v2026.12.11** · Stock firmware 1.6
 { .release-scope }
 
 No camera test recorded for this release. See the camera report for [film-tables-fix](../evidence/epm2-film-tables-fix.md).
@@ -29,7 +29,14 @@ No camera test recorded for this release. See the camera report for [film-tables
 Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk. If the IS icon blinks at power-on the stabilizer is broken; use Disable IBIS in the installer.
 { .release-warning }
 
-[Read release notes](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11)
+[Install guide](https://github.com/cfu288/EPM2Mod/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11)
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download a program and follow the steps.** A Windows, macOS or Linux computer, a charged battery and an SD card. An installer opens in your browser and guides you.
+- **Going back to stock.** Choose "Olympus original" in the installer, then update the camera from the card the same way. The guide includes a settings reset. [Steps for going back](https://github.com/cfu288/EPM2Mod/blob/main/docs/user/install.md#restore-original-firmware)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

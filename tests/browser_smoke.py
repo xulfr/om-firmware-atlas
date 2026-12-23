@@ -62,14 +62,20 @@ def owner_journey(page, base, phone):
     expect(page.locator(".search-models article:visible")).to_have_count(2)
     search.press("Enter")
     expect(page).to_have_url(base + "views/cameras/om5-ii/")
+    search.fill("uninstall")
+    expect(page.locator(".search-answers article:visible")).to_have_count(1)
+    search.press("Enter")
+    expect(page).to_have_url(base + "before-you-install/#going-back")
+    page.goto(base + "views/cameras/om5-ii/")
+    open_search(page)
     search.fill("OM-5 Mark II")
     expect(page.locator(".search-models article:visible")).to_have_count(1)
     search.press("Enter")
     expect(page).to_have_url(base + "views/cameras/om5-ii/")
 
     page.goto(base + "views/cameras/om5/")
-    expect(page.get_by_role("link", name="Install guide", exact=True)).to_have_count(0)
-    expect(page.get_by_role("link", name="Read release notes")).to_be_visible()
+    expect(page.locator(".model-panel").get_by_text("Going back to stock")).to_be_visible()
+    expect(page.locator("#in-development ~ p").get_by_role("link", name="Install guide")).to_have_count(0)
     expect(page.get_by_role("heading", name="In development")).to_be_visible()
 
     if phone:

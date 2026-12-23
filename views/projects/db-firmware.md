@@ -10,7 +10,8 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 
 <div class="cta-row" markdown="1">
 
-[Project home](https://github.com/azqeurio/om-c-firmware){ .btn .btn-primary }
+[Read the install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary }
+[Project home](https://github.com/azqeurio/om-c-firmware){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/azqeurio/om-c-firmware/issues){ .btn .btn-ghost }
 [How to use the app](https://github.com/azqeurio/om-c-firmware/blob/a1d7bb820fd40c474e184d02873b366c11738afa/README.md#how-to-use){ .btn .btn-ghost }
 [Status and full feature table](https://db-firmware-support.vercel.app/overview){ .btn .btn-ghost }
@@ -32,7 +33,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** Beta patches include Panasonic aperture rings, Korean menus and Hybrid Shutter. The Mark II-based port’s boot fix has only simulator and emulator results in the release notes.
 { .card-for }
 
-**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/om5.md) · [Test results](../research/om5.md#evidence)
@@ -48,7 +49,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** Korean menus, Hybrid Shutter and, since v0.4.6, Quasi LUT looks converted from .cube, .xmp or Lightroom files on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and AF/metering buttons. All beta; the 0.4.7 changes are emulator-tested only.
 { .card-for }
 
-**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)
@@ -64,7 +65,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** 6 features, including Subject tracking change, Panasonic aperture rings and Korean menus.
 { .card-for }
 
-**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/om3.md) · [Test results](../research/om3.md#evidence)
@@ -80,7 +81,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** 5 features, including OM-5 Mark II interface port, Panasonic aperture rings and Quasi-LUT and DBLink.
 { .card-for }
 
-**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/ep7.md) · [Test results](../research/ep7.md#evidence)
@@ -96,7 +97,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a lower infrared white-balance range for this body, checked by offline simulation only.
 { .card-for }
 
-**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/pen-f.md) · [Test results](../research/pen-f.md#evidence)
@@ -112,7 +113,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter, the aperture ring and a 5 GHz hotspot for this body, checked by offline simulation only.
 { .card-for }
 
-**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/em1-iii.md) · [Test results](../research/em1-iii.md#evidence)
@@ -128,7 +129,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter and ISO-Auto up to 25600 for this body, checked by offline simulation only.
 { .card-for }
 
-**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/em1x.md) · [Test results](../research/em1x.md#evidence)
@@ -144,7 +145,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, the infrared red-blue swap and a battery percentage for this body, checked by offline simulation only.
 { .card-for }
 
-**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/em5-iii.md) · [Test results](../research/em5-iii.md#evidence)
@@ -160,7 +161,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port and a battery percentage for this body. The maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given.
 { .card-for }
 
-**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/em10-iv.md) · [Test results](../research/em10-iv.md#evidence)
@@ -176,7 +177,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a minimum shutter speed for ISO-Auto. The maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given.
 { .card-for }
 
-**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/em10-ii.md) · [Test results](../research/em10-ii.md#evidence)
@@ -192,7 +193,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a minimum shutter speed for ISO-Auto. The maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given.
 { .card-for }
 
-**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/em10.md) · [Test results](../research/em10.md#evidence)

@@ -10,7 +10,7 @@ A loader flashed once, then core, modules and settings from the SD card. OM-5 Ma
 
 <div class="cta-row" markdown="1">
 
-[Read the install guide](https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary }
+[Read the install guide](https://github.com/necrostaz/omkit/blob/main/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary }
 [Project home](https://github.com/necrostaz/omkit){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/necrostaz/omkit/issues){ .btn .btn-ghost }
 [The loader patch](https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/patch.md){ .btn .btn-ghost }
@@ -34,7 +34,7 @@ A loader flashed once, then core, modules and settings from the SD card. OM-5 Ma
 **For this camera:** 9 features, including Live ND32 and ND64 (LIVEND), Filters and favourites for film looks and Lenses on stills.
 { .card-for }
 
-**Get it:** [v0.4.0](https://github.com/necrostaz/omkit/releases/tag/v0.4.0), 23 Dec 2026 · [Install guide](https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/platform/om5m2/fw1100/install.md)
+**Get it:** [v0.4.0](https://github.com/necrostaz/omkit/releases/tag/v0.4.0), 23 Dec 2026 · [Install guide](https://github.com/necrostaz/omkit/blob/main/docs/platform/om5m2/fw1100/install.md)
 { .card-get }
 
 [Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)

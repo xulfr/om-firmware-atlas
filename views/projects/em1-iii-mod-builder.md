@@ -10,7 +10,9 @@ Pick firmware mods for the E-M1 Mark III and build your own update file.
 
 <div class="cta-row" markdown="1">
 
-[Project home](https://github.com/dfeldt91-blip/E-M1-Miii){ .btn .btn-primary }
+[Read the install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md){ .btn .btn-primary }
+[Project home](https://github.com/dfeldt91-blip/E-M1-Miii){ .btn .btn-ghost }
+[Ask or report issues](https://github.com/dfeldt91-blip/E-M1-Miii){ .btn .btn-ghost }
 [Builder guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/c9ba022f7243cabfc0e0f942f7312ed4d44fc962/builder/README.md){ .btn .btn-ghost }
 [All releases](https://github.com/dfeldt91-blip/E-M1-Miii/releases){ .btn .btn-ghost }
 
@@ -30,7 +32,7 @@ Pick firmware mods for the E-M1 Mark III and build your own update file.
 **For this camera:** 29 features, including Highlight and Shadow per picture mode, 2:1 aspect and Digital Teleconverter 1x, 2x and 3x.
 { .card-for }
 
-**Get it:** [mod-builder-1.38](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38), 20 Dec 2026. See the release notes for this model.
+**Get it:** [mod-builder-1.38](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38), 20 Dec 2026 · [Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md)
 { .card-get }
 
 [Mods and installation](../cameras/em1-iii.md) · [Test results](../research/em1-iii.md#evidence)

@@ -49,6 +49,16 @@ records:
     state: paused
     url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/ae16f3d2836e7273164c7cd3497237117c8b9ff9/docs/FINDINGS.md
     owner: null
+  install_guides:
+  - camera_id: camera.em1-iii
+    firmware_id: firmware.em1-iii-1600
+    url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md
+    effort: easy
+    needs: A Windows or macOS computer, a charged battery and an SD card. You download an app and tick the changes you want.
+      The app is unsigned, so your computer will warn you.
+    going_back: Build again in the app with no changes ticked, then update the camera from the card the same way.
+    going_back_url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md#install-on-the-camera
+    checked_on: '2026-12-23'
   tagline: Pick firmware mods for the E-M1 Mark III and build your own update file.
   description:
   - The author paused the project on 2026-11-20 and resumed it the next day. From 2026-11-30 the README said they would rather not continue and would work on it sporadically, when inspired, describing the firmware as fully functional, and that Microsoft flags the app as a virus, which the author called a false positive. That notice was gone from the README by 2026-12-04, which again lists what the author is working on.
