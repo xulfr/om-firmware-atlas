@@ -1,0 +1,18 @@
+{
+ "branches": [
+  "em10ii",
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "leanderkuehnel0/fovea",
+ "head": "2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba",
+ "head_date": "2026-12-06",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.leanderkuehnel0-fovea",
+ "schema_version": 1,
+ "tags": []
+}

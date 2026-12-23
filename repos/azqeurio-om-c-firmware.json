@@ -1,0 +1,70 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "azqeurio/om-c-firmware",
+ "head": "a1d7bb820fd40c474e184d02873b366c11738afa",
+ "head_date": "2026-12-13",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-15",
+   "files": [
+    {
+     "digest": "sha256:e6bf4b414b123b7eee80af589ba8077a96c49e928c4220778277e3249c39fcd9",
+     "name": "FirmwareStudio-0.5.0.a-macOS-AppleSilicon.zip",
+     "size": 127296709
+    },
+    {
+     "digest": "sha256:cef98c08ec5713d50f490eab92a798582608df99958fafda6c03b3383aed2c5f",
+     "name": "FirmwareStudio-0.5.0.a-Windows-x64.zip",
+     "size": 112052841
+    }
+   ],
+   "prerelease": false,
+   "tag": "dbv0.5.0.a"
+  },
+  {
+   "date": "2026-12-14",
+   "files": [
+    {
+     "digest": "sha256:22566378c9699ce828093029183ecfafe5ad20d670c068b3a71fe109f0432f72",
+     "name": "DBFirmware-macOS-AppleSilicon-0.5.0.zip",
+     "size": 125475002
+    },
+    {
+     "digest": "sha256:8bd9519ad4911916751a30843cca3e15c50f70b695d95e70253d13894280167b",
+     "name": "FirmwareStudio-0.5.0-R78-Windows.zip",
+     "size": 116186153
+    },
+    {
+     "digest": "sha256:a847788bbdb185a2f356b8f0b3bfc444fc7c0589ae327930eaf3281c1aff9c7e",
+     "name": "SHA256SUMS.txt",
+     "size": 209
+    }
+   ],
+   "prerelease": false,
+   "tag": "dbv0.5"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.azqeurio-om-c-firmware",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "a1d7bb820fd40c474e184d02873b366c11738afa",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "name": "dbv0.5.0.a"
+  },
+  {
+   "commit": "a1d7bb820fd40c474e184d02873b366c11738afa",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "name": "dbv0.5"
+  }
+ ]
+}

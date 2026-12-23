@@ -1,0 +1,78 @@
+{
+ "branches": [
+  "codex/clean-home-extension-seeding",
+  "ghidra-rare",
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "aleph-void/ghidra-mn103-extension",
+ "head": "32d7ce4d79dfd4c16c064e48858b2f087f165c4e",
+ "head_date": "2026-10-26",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-10-27",
+   "files": [
+    {
+     "digest": "sha256:c350bbafe5c562b6a482a27d5e679ed1b2935801e877adaff0798ff457ecc775",
+     "name": "ghidra_12.1.3_PUBLIC_20261027_MN10300.zip",
+     "size": 225020
+    },
+    {
+     "digest": "sha256:ac91296fcdaaf0529244d6bf608d911ceada3b560c77485a4dca4cd83f5aed96",
+     "name": "ghidra_12.1.4_PUBLIC_20261027_MN10300.zip",
+     "size": 225022
+    },
+    {
+     "digest": "sha256:d48d3f5068b08d94f71375047cf8c2bb323ebaa40e2375a63135ed4d0095d90b",
+     "name": "ghidra_12.2_PUBLIC_20261027_MN10300.zip",
+     "size": 225019
+    },
+    {
+     "digest": "sha256:0d2186c16b7fe1e8ec31b834e141f3dd37c8ba1975f2fff3eb012f3c512a7b56",
+     "name": "SHA256SUMS",
+     "size": 322
+    }
+   ],
+   "prerelease": false,
+   "tag": "ghidra-rare-v1.0.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.aleph-void-ghidra-mn103-extension",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "32d7ce4d79dfd4c16c064e48858b2f087f165c4e",
+   "date": "2026-10-26",
+   "first_seen": "2026-12-23",
+   "name": "ghidra-rare-v1.0.0"
+  },
+  {
+   "commit": "7efe3cca15580ac928d56969b66c2fbcbe6e3ea4",
+   "date": "2026-07-19",
+   "first_seen": "2026-12-23",
+   "name": "v0.8.0-rc1"
+  },
+  {
+   "commit": "d90e9e45243a27c51d7958a83c13c43d2f8db75e",
+   "date": "2026-06-21",
+   "first_seen": "2026-12-23",
+   "name": "v0.7.0-rc3"
+  },
+  {
+   "commit": "522df666ef89f1ad5499ad456b9be19bb1792d82",
+   "date": "2026-06-21",
+   "first_seen": "2026-12-23",
+   "name": "v0.7.0-rc2"
+  },
+  {
+   "commit": "c3ca52d7f6f0d8fa2dac7561d91b3d945f344742",
+   "date": "2026-06-21",
+   "first_seen": "2026-12-23",
+   "name": "v0.7.0-rc1"
+  }
+ ]
+}

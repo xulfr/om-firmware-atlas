@@ -1,0 +1,65 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "fishcu/oly_fw_analysis",
+ "head": "d565cb664d3bc37f883f844a3a0c9620efe018e4",
+ "head_date": "2026-11-14",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-10-18",
+   "files": [
+    {
+     "digest": "sha256:75bbaf526d7e0d24a0c745fac7db6aa0325826d7b6096c34397a7b19e74288a3",
+     "name": "PEN-F-HSL-alpha-20261017.zip",
+     "size": 28670579
+    },
+    {
+     "digest": "sha256:194038ab6378067d6893ed40569f3e136fc38b26261ea1e9c5ccacc898857bab",
+     "name": "PEN-F-HSL-alpha-20261017.zip.sha256",
+     "size": 95
+    }
+   ],
+   "prerelease": true,
+   "tag": "alpha-20261017"
+  },
+  {
+   "date": "2026-10-18",
+   "files": [
+    {
+     "digest": "sha256:8c2c058c57ce6bc2804055c59a431c336d747ac5212fb9fd9c3672cb23497045",
+     "name": "PEN-F-HSL-alpha-20261013.zip",
+     "size": 28665639
+    },
+    {
+     "digest": "sha256:3e0a00f908f5aa314f3a5013f4ced26e5afd801972e46486b35024a630eabe73",
+     "name": "PEN-F-HSL-alpha-20261013.zip.sha256",
+     "size": 95
+    }
+   ],
+   "prerelease": true,
+   "tag": "alpha-20261013"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.fishcu-oly-fw-analysis",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "5ebe1cb0f5139399237675220486f3c78822661f",
+   "date": "2026-10-18",
+   "first_seen": "2026-12-23",
+   "name": "alpha-20261017"
+  },
+  {
+   "commit": "f34f8cb64b0be4d4b54a5098fea608fc71203d79",
+   "date": "2026-10-18",
+   "first_seen": "2026-12-23",
+   "name": "alpha-20261013"
+  }
+ ]
+}

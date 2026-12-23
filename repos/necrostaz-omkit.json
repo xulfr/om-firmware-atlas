@@ -1,0 +1,112 @@
+{
+ "branches": [
+  "develop",
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "necrostaz/omkit",
+ "head": "46af8e351810993ffecbe7e736ecc3cae64e859b",
+ "head_date": "2026-12-23",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-23",
+   "files": [
+    {
+     "digest": "sha256:d42694b69e55472cadc8d6d09b5ea9b50501af6c72671e995e8790112200f93a",
+     "name": "OMKit-0.4.0-om5m2-fw1100.zip",
+     "size": 2995259
+    },
+    {
+     "digest": "sha256:9b109349d599928ccc7c948a8570fc85602bca28d021f8f7271382830e20ef3c",
+     "name": "OMKit-0.4.0-om5m2-fw1100.zip.sha256",
+     "size": 95
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.4.0"
+  },
+  {
+   "date": "2026-12-10",
+   "files": [
+    {
+     "digest": "sha256:8098fd8569a58ab52cca55dc5b9c28c65a2cc0ccc2bc7eb08f4f95014f99d18b",
+     "name": "OMKit-0.3.0-om5m2-fw1100.zip",
+     "size": 2942740
+    },
+    {
+     "digest": "sha256:b873b1aee3dfcb57c1af825a20f0bcf190eb644dd0a55c659dbc2b3a9eef1c4e",
+     "name": "OMKit-0.3.0-om5m2-fw1100.zip.sha256",
+     "size": 95
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.3.0"
+  },
+  {
+   "date": "2026-11-27",
+   "files": [
+    {
+     "digest": "sha256:b637a850ad6180b64c8a9aa2a05d3c4115b2762a031e09d8b71a8666b8ee99f6",
+     "name": "OMKit-0.2.0-om5m2-fw1100.zip",
+     "size": 2828166
+    },
+    {
+     "digest": "sha256:e9a6f45db19488b15c0010df86a9e5b1cca48b21e79dd884b9de7f5ef25960f4",
+     "name": "OMKit-0.2.0-om5m2-fw1100.zip.sha256",
+     "size": 95
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.2.0"
+  },
+  {
+   "date": "2026-11-20",
+   "files": [
+    {
+     "digest": "sha256:e793783fe1064509c88a5efb928cf08f9f434471e1e3d231da4c49a1541a2ded",
+     "name": "OMKit-0.1.0-om5m2-fw1100.zip",
+     "size": 2808459
+    },
+    {
+     "digest": "sha256:f5f4944fe5324384a182efe364a004d1819dfbd8d2723843952d45d46c864e20",
+     "name": "OMKit-0.1.0-om5m2-fw1100.zip.sha256",
+     "size": 95
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.necrostaz-omkit",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "46af8e351810993ffecbe7e736ecc3cae64e859b",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-23",
+   "name": "v0.4.0"
+  },
+  {
+   "commit": "37633e39c7a3c647111ba63f62dec944af2f1c07",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-23",
+   "name": "v0.3.0"
+  },
+  {
+   "commit": "cc55893a23cefe05b9b0203cc52c7625a0e51114",
+   "date": "2026-11-27",
+   "first_seen": "2026-12-23",
+   "name": "v0.2.0"
+  },
+  {
+   "commit": "22b3f102d35dad68cde98fe5843155a5848bf016",
+   "date": "2026-11-20",
+   "first_seen": "2026-12-23",
+   "name": "v0.1.0"
+  }
+ ]
+}

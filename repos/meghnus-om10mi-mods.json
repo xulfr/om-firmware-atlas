@@ -1,0 +1,134 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "Meghnus/om10mi-mods",
+ "head": "a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb",
+ "head_date": "2026-12-20",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-20",
+   "files": [
+    {
+     "digest": "sha256:7ec7a920ac0b702a3c714448b4dee41908d0594310b291d0368a2f9dae2917f0",
+     "name": "om10mi-build.exe",
+     "size": 8637160
+    },
+    {
+     "digest": "sha256:216909cc34565a2597903bc1af166d24cd01fa907b82fbe542b3db0eee722a5c",
+     "name": "om10mi-mods-v132.zip",
+     "size": 4596300
+    }
+   ],
+   "prerelease": false,
+   "tag": "v132"
+  },
+  {
+   "date": "2026-11-24",
+   "files": [
+    {
+     "digest": "sha256:2fd1ae3fa82e3ab268e3fbf5e84a1e376dd5126add8c0b89a716d5159328d402",
+     "name": "om10mi-build.exe",
+     "size": 8535284
+    },
+    {
+     "digest": "sha256:0eb0d207f0814f7ab569c2c5155a9cfff76e8ae8b21d28748515c5ae7a3bb9dc",
+     "name": "om10mi-mods-v94.zip",
+     "size": 3672742
+    }
+   ],
+   "prerelease": false,
+   "tag": "v94"
+  },
+  {
+   "date": "2026-11-23",
+   "files": [
+    {
+     "digest": "sha256:2e224aa9b6905046c506e34c465f25eeb20998145b56f193f016d3b00db47d98",
+     "name": "om10mi-build.exe",
+     "size": 8535225
+    },
+    {
+     "digest": "sha256:53a4909facb1a37847bec302431dddd09acc92edc609aec8bccc687d56c82309",
+     "name": "om10mi-mods-v88.zip",
+     "size": 1254801
+    }
+   ],
+   "prerelease": true,
+   "tag": "v88"
+  },
+  {
+   "date": "2026-11-21",
+   "files": [
+    {
+     "digest": "sha256:087cba6f55fd93894be655ff9e971f2e1f943a18ce34a1cdb237d823d5d21e24",
+     "name": "om10mi-build.exe",
+     "size": 8534011
+    },
+    {
+     "digest": "sha256:17a9e099c3ac9bccd853bf643db7ef397e4bc5dbf7fe74dc0d6cb2a3bccb8405",
+     "name": "om10mi-mods-v87.zip",
+     "size": 1252148
+    }
+   ],
+   "prerelease": false,
+   "tag": "v87"
+  },
+  {
+   "date": "2026-11-10",
+   "files": [
+    {
+     "digest": "sha256:a1a1d664a8670d457b0f4db2bace7fd6b8e8702a19af1906cadcb929efb303e1",
+     "name": "om10mi-build.exe",
+     "size": 8524567
+    },
+    {
+     "digest": "sha256:d4ac1ef3d94fcf492185c431ed3cf61ad451901d3dcb7c01c9d5930efb609665",
+     "name": "om10mi-mods-v56.zip",
+     "size": 81608
+    }
+   ],
+   "prerelease": false,
+   "tag": "v56"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.meghnus-om10mi-mods",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "a5f05c1d9defc26f6d9f676f4b0f3d8a43da380d",
+   "date": "2026-12-20",
+   "first_seen": "2026-12-23",
+   "name": "v132"
+  },
+  {
+   "commit": "84d4f36365270a9393d0b46b8beeae44a8e3491d",
+   "date": "2026-11-24",
+   "first_seen": "2026-12-23",
+   "name": "v94"
+  },
+  {
+   "commit": "04f5184fc8c8a745ad4ec686b3f839177ee2ff4f",
+   "date": "2026-11-23",
+   "first_seen": "2026-12-23",
+   "name": "v88"
+  },
+  {
+   "commit": "46874155947715e0d54baabe2df5006376c8bbab",
+   "date": "2026-11-21",
+   "first_seen": "2026-12-23",
+   "name": "v87"
+  },
+  {
+   "commit": "20ef8fe846ec432bbfa361b8be3f0edca91d51ee",
+   "date": "2026-11-10",
+   "first_seen": "2026-12-23",
+   "name": "v56"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "nsud-dev/ghidra-mn103",
+ "head": "9e305675d6e2f414bf7c8ff8c2a76487738e011b",
+ "head_date": "2026-12-11",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-11",
+   "files": [
+    {
+     "digest": "sha256:812aa8d985fcdcdbd10d21353e6cde0971498381ff41ff4b24df8f78489eabb2",
+     "name": "ghidra_11.4.2_PUBLIC_20261211_MN103.zip",
+     "size": 386597
+    },
+    {
+     "digest": "sha256:b01f773a2c436586af029cbfb1af536a246524922edc439f48e256215102f114",
+     "name": "ghidra_12.2_PUBLIC_20261211_MN103.zip",
+     "size": 386838
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.nsud-dev-ghidra-mn103",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "9e305675d6e2f414bf7c8ff8c2a76487738e011b",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-23",
+   "name": "v1.0.0"
+  }
+ ]
+}

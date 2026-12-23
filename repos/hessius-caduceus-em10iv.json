@@ -1,0 +1,134 @@
+{
+ "branches": [
+  "chore/cleanup-main-post-v050",
+  "chore/v050-public-checkpoint",
+  "claude/project-thread-96f6h6",
+  "claude/project-thread-9cbfoh",
+  "claude/project-thread-icizgn",
+  "claude/project-thread-lv4beh",
+  "claude/project-thread-o8to25",
+  "claude/project-thread-ov7cmv",
+  "claude/project-thread-v3fjed",
+  "docs/v0.5.1-plan",
+  "feat/v050-log-flat",
+  "feat/v050-probe-rs",
+  "feat/v050-rc10",
+  "feat/v050-rc6",
+  "feat/v050-space-gates",
+  "feat/v050-xpan",
+  "main",
+  "release/v0.5.0",
+  "research/v050-hybrid-shutter",
+  "research/v050-space-sources"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "hessius/Caduceus-EM10IV",
+ "head": "4ace620a7808d4f1477a1aab36685cdac4dd07de",
+ "head_date": "2026-12-21",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-22",
+   "files": [],
+   "prerelease": true,
+   "tag": "v0.5.2-rc1"
+  },
+  {
+   "date": "2026-12-21",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.5.1"
+  },
+  {
+   "date": "2026-12-17",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.5.0"
+  },
+  {
+   "date": "2026-12-14",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.4.1"
+  },
+  {
+   "date": "2026-12-13",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.4.0"
+  },
+  {
+   "date": "2026-12-13",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.3.0"
+  },
+  {
+   "date": "2026-12-08",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.2.0"
+  },
+  {
+   "date": "2026-12-04",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.hessius-caduceus-em10iv",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "634c597835060f225c1f31e34ef3134dfab35fd4",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "name": "v0.5.2-rc1"
+  },
+  {
+   "commit": "4ace620a7808d4f1477a1aab36685cdac4dd07de",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-23",
+   "name": "v0.5.1"
+  },
+  {
+   "commit": "8fd298120980f62e26d241ea5ea9f8c95e9a66f1",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-23",
+   "name": "v0.5.0"
+  },
+  {
+   "commit": "7e5487479c64201ffdbf3cfcdb312488398b509c",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-23",
+   "name": "v0.4.1"
+  },
+  {
+   "commit": "093c5b51168434ccd2b8fe79879c52cc84b1dc5e",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "name": "v0.4.0"
+  },
+  {
+   "commit": "0c0203ea1507fed4dbfe179df2a625b322ee4a3a",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "name": "v0.3.0"
+  },
+  {
+   "commit": "fdf9318ddb9cf4d349bd47b272b4440300f13517",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-23",
+   "name": "v0.2.0"
+  },
+  {
+   "commit": "0c205a57ab4f5c5076072f9cd986fdc6dc1e1432",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-23",
+   "name": "v0.1.0"
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "cakelesscoder/caduceus-ep7",
+ "head": "6ca5b4a8ea33475082374ccedc86dfb7e334f06e",
+ "head_date": "2026-12-11",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-11",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.37"
+  },
+  {
+   "date": "2026-11-29",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.36.1"
+  },
+  {
+   "date": "2026-11-28",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.36"
+  },
+  {
+   "date": "2026-11-28",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.35.1"
+  },
+  {
+   "date": "2026-11-23",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.35"
+  },
+  {
+   "date": "2026-11-15",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.34"
+  },
+  {
+   "date": "2026-11-15",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.34a"
+  },
+  {
+   "date": "2026-11-15",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.33a"
+  },
+  {
+   "date": "2026-11-14",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.33"
+  },
+  {
+   "date": "2026-11-14",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.32b"
+  },
+  {
+   "date": "2026-11-13",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.32"
+  },
+  {
+   "date": "2026-11-13",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.32a"
+  },
+  {
+   "date": "2026-11-11",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.31d"
+  },
+  {
+   "date": "2026-11-10",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.31c"
+  },
+  {
+   "date": "2026-11-10",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.31b"
+  },
+  {
+   "date": "2026-11-09",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.31"
+  },
+  {
+   "date": "2026-11-09",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.30"
+  },
+  {
+   "date": "2026-11-09",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.31a"
+  },
+  {
+   "date": "2026-11-07",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.29"
+  },
+  {
+   "date": "2026-11-07",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.28"
+  },
+  {
+   "date": "2026-11-07",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.27"
+  },
+  {
+   "date": "2026-11-07",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.26"
+  },
+  {
+   "date": "2026-11-07",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.29a"
+  },
+  {
+   "date": "2026-11-05",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.25"
+  },
+  {
+   "date": "2026-11-04",
+   "files": [],
+   "prerelease": true,
+   "tag": "v0.24"
+  },
+  {
+   "date": "2026-11-03",
+   "files": [],
+   "prerelease": true,
+   "tag": "v0.23"
+  },
+  {
+   "date": "2026-11-03",
+   "files": [],
+   "prerelease": true,
+   "tag": "v0.22"
+  },
+  {
+   "date": "2026-11-02",
+   "files": [],
+   "prerelease": true,
+   "tag": "v0.20"
+  },
+  {
+   "date": "2026-11-02",
+   "files": [],
+   "prerelease": true,
+   "tag": "v0.19"
+  },
+  {
+   "date": "2026-11-02",
+   "files": [],
+   "prerelease": true,
+   "tag": "v0.18"
+  },
+  {
+   "date": "2026-11-01",
+   "files": [],
+   "prerelease": true,
+   "tag": "v0.16"
+  },
+  {
+   "date": "2026-11-01",
+   "files": [],
+   "prerelease": true,
+   "tag": "v0.15"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.cakelesscoder-caduceus-ep7",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "6ca5b4a8ea33475082374ccedc86dfb7e334f06e",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-23",
+   "name": "v0.37"
+  },
+  {
+   "commit": "1bda928f9740299937e95f37d3d0cbe38220a360",
+   "date": "2026-11-29",
+   "first_seen": "2026-12-23",
+   "name": "v0.36.1"
+  },
+  {
+   "commit": "8ae9ffaea6c0d46c4a1bed789e0bb5ae3ff0394c",
+   "date": "2026-11-29",
+   "first_seen": "2026-12-23",
+   "name": "v0.36"
+  },
+  {
+   "commit": "235294cb5fa6afbe7adc0aa63a45cb6b91df63a9",
+   "date": "2026-11-29",
+   "first_seen": "2026-12-23",
+   "name": "v0.35.1"
+  },
+  {
+   "commit": "7ae6366e1c48a5557f586728c2148f71ee61016f",
+   "date": "2026-11-23",
+   "first_seen": "2026-12-23",
+   "name": "v0.35"
+  },
+  {
+   "commit": "a0c351f5398a4e7b69738103bda3e5c92f81971d",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-23",
+   "name": "v0.34a"
+  },
+  {
+   "commit": "b00e0616e86d733865929a1f4a1bbffd18fe3e43",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-23",
+   "name": "v0.34"
+  },
+  {
+   "commit": "400037f2e6fbb38a9b6dcb82b360973d6f0dc61d",
+   "date": "2026-11-15",
+   "first_seen": "2026-12-23",
+   "name": "v0.33a"
+  },
+  {
+   "commit": "599b0870f374637343a6b20cac1ae8021e1f859e",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-23",
+   "name": "v0.33"
+  },
+  {
+   "commit": "04276efa0adba5504b653c8b42f2ffaa2aa7084d",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-23",
+   "name": "v0.32b"
+  },
+  {
+   "commit": "6678ed3970e63bdea6c360d1ae9a8d608662c00d",
+   "date": "2026-11-13",
+   "first_seen": "2026-12-23",
+   "name": "v0.32a"
+  },
+  {
+   "commit": "60181bf33b8324d1502db341da221628a0c5f31a",
+   "date": "2026-11-13",
+   "first_seen": "2026-12-23",
+   "name": "v0.32"
+  },
+  {
+   "commit": "e4b8756df951707d1875480a3d0a018698902acb",
+   "date": "2026-11-12",
+   "first_seen": "2026-12-23",
+   "name": "v0.31d"
+  },
+  {
+   "commit": "a7a49a94595fcb15ebb89f46b346e02d9846450f",
+   "date": "2026-11-10",
+   "first_seen": "2026-12-23",
+   "name": "v0.31c"
+  },
+  {
+   "commit": "78dbbc433ba0d04f1c31376937a98abede881526",
+   "date": "2026-11-10",
+   "first_seen": "2026-12-23",
+   "name": "v0.31b"
+  },
+  {
+   "commit": "57b10f3d5fdafdb52a6c86e0c302f18a9384661a",
+   "date": "2026-11-10",
+   "first_seen": "2026-12-23",
+   "name": "v0.31a"
+  },
+  {
+   "commit": "db7d3e458deb1445eab35306ee19898c67fca9c6",
+   "date": "2026-11-10",
+   "first_seen": "2026-12-23",
+   "name": "v0.31"
+  },
+  {
+   "commit": "34676c43243fa7f8e68c469c4c3a2e7d9af0a9b1",
+   "date": "2026-11-09",
+   "first_seen": "2026-12-23",
+   "name": "v0.30"
+  },
+  {
+   "commit": "cde9ee54f91d874a2d0eaca5189665d24dc7677f",
+   "date": "2026-11-08",
+   "first_seen": "2026-12-23",
+   "name": "v0.29a"
+  },
+  {
+   "commit": "d5ff5a5830b25c04b94aef0433e5a833b85b48a9",
+   "date": "2026-11-07",
+   "first_seen": "2026-12-23",
+   "name": "v0.29"
+  },
+  {
+   "commit": "4ed84fdac3f44b11507cb1ddc996fcc9fb0eac3f",
+   "date": "2026-11-07",
+   "first_seen": "2026-12-23",
+   "name": "v0.28"
+  },
+  {
+   "commit": "13657058ebbde8fd9c547ba9b675fc93f4d8bbf1",
+   "date": "2026-11-07",
+   "first_seen": "2026-12-23",
+   "name": "v0.27"
+  },
+  {
+   "commit": "998cfe7a9a799cf80fda4d982fb3cf7e683ed3c5",
+   "date": "2026-11-07",
+   "first_seen": "2026-12-23",
+   "name": "v0.26"
+  },
+  {
+   "commit": "7b4276000c200caa3fa67a1d8120f28f67630570",
+   "date": "2026-11-06",
+   "first_seen": "2026-12-23",
+   "name": "v0.25"
+  },
+  {
+   "commit": "10f6e69dbb5e2a15154588350a982cbe3f5f4941",
+   "date": "2026-11-05",
+   "first_seen": "2026-12-23",
+   "name": "v0.24"
+  },
+  {
+   "commit": "faf3375b7203150ca04f434de5b76e9f5790d2ae",
+   "date": "2026-11-05",
+   "first_seen": "2026-12-23",
+   "name": "v0.23"
+  },
+  {
+   "commit": "bafe9dd3de65944f2ed340cf56e1f068bf55e04f",
+   "date": "2026-11-03",
+   "first_seen": "2026-12-23",
+   "name": "v0.22"
+  },
+  {
+   "commit": "e8b84ada76e3f3f162ad494d1e60adda3b8815b9",
+   "date": "2026-11-03",
+   "first_seen": "2026-12-23",
+   "name": "v0.21"
+  },
+  {
+   "commit": "7d42c1f258737b7196c6b17cec5d643b5080ece6",
+   "date": "2026-11-02",
+   "first_seen": "2026-12-23",
+   "name": "v0.20"
+  },
+  {
+   "commit": "d104f568562920a740c0f258095b4f152e3dc127",
+   "date": "2026-11-02",
+   "first_seen": "2026-12-23",
+   "name": "v0.19"
+  },
+  {
+   "commit": "1c4b5a753945199bbcba82e0d77d13a3477f328a",
+   "date": "2026-11-02",
+   "first_seen": "2026-12-23",
+   "name": "v0.18"
+  },
+  {
+   "commit": "9c7d01ab7cfbdf2c29d455db050f166a8fd78a88",
+   "date": "2026-11-02",
+   "first_seen": "2026-12-23",
+   "name": "v0.16"
+  },
+  {
+   "commit": "25d88b544fb951322c9db86c2e821cb63c19a0fd",
+   "date": "2026-11-02",
+   "first_seen": "2026-12-23",
+   "name": "v0.15"
+  },
+  {
+   "commit": "a2fc9b27804a0199ddb2f1179addaab77e6b93d1",
+   "date": "2026-11-01",
+   "first_seen": "2026-12-23",
+   "name": "v0.6"
+  },
+  {
+   "commit": "b91a101273555d07b3d204caed7051f789b70e7e",
+   "date": "2026-11-01",
+   "first_seen": "2026-12-23",
+   "name": "v0.5"
+  },
+  {
+   "commit": "61e3358af83d3877b3cddbd4d36a8d6058169eff",
+   "date": "2026-11-01",
+   "first_seen": "2026-12-23",
+   "name": "v0.4"
+  },
+  {
+   "commit": "e7fafe054f549685f1620e67c238d462a79f3eda",
+   "date": "2026-11-01",
+   "first_seen": "2026-12-23",
+   "name": "v0.3"
+  },
+  {
+   "commit": "f9dc5d99fb1ecfad51dc26a37f4c0907d3f5f4e1",
+   "date": "2026-11-01",
+   "first_seen": "2026-12-23",
+   "name": "v0.1"
+  }
+ ]
+}

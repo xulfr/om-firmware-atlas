@@ -1,0 +1,107 @@
+{
+ "branches": [
+  "halation/v0.40-radius",
+  "main",
+  "sdload/v0.25.1",
+  "sdload/v0.26.1",
+  "wbrecall/v0.26.3",
+  "wbrecall/v0.26.5"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "fernandezk26/camera-stuff",
+ "head": "47903fddb08731d8bb662093138de92d15f66743",
+ "head_date": "2026-11-09",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.fernandezk26-camera-stuff",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "ed9aa21271913f65a166e262d6323b14e585597d",
+   "date": "2026-11-09",
+   "first_seen": "2026-12-23",
+   "name": "v0.26.1.1"
+  },
+  {
+   "commit": "c0d64559e17ff6235dc5fad2c076bc03d06c8bf1",
+   "date": "2026-11-09",
+   "first_seen": "2026-12-23",
+   "name": "v0.26.1"
+  },
+  {
+   "commit": "0c808dd96a8b5002a17a937c9c936d55fe9ff92e",
+   "date": "2026-11-09",
+   "first_seen": "2026-12-23",
+   "name": "v0.26"
+  },
+  {
+   "commit": "a4ff74bd68fd81b377d2ec9a5fec7e6c323eab8c",
+   "date": "2026-11-09",
+   "first_seen": "2026-12-23",
+   "name": "v0.25.1"
+  },
+  {
+   "commit": "514a3513ce60cb23adcae2d05c5426efa4d6a039",
+   "date": "2026-11-09",
+   "first_seen": "2026-12-23",
+   "name": "v0.25"
+  },
+  {
+   "commit": "015947a6977d8e73351e7144910acf9fbb90c5d3",
+   "date": "2026-11-08",
+   "first_seen": "2026-12-23",
+   "name": "v0.24.1"
+  },
+  {
+   "commit": "a0cac420f847d6b6843bee170b33179843a4d306",
+   "date": "2026-11-08",
+   "first_seen": "2026-12-23",
+   "name": "v0.24"
+  },
+  {
+   "commit": "301d361529978e1a11681988e7f137d3407810ee",
+   "date": "2026-11-07",
+   "first_seen": "2026-12-23",
+   "name": "v0.22"
+  },
+  {
+   "commit": "6c02ee6b6b3ce29b9dd96bae19b93fe2c3003717",
+   "date": "2026-11-06",
+   "first_seen": "2026-12-23",
+   "name": "v0.21"
+  },
+  {
+   "commit": "daa453bfa05f9191f7e681b81f2ff7f1da7745eb",
+   "date": "2026-11-05",
+   "first_seen": "2026-12-23",
+   "name": "v0.20"
+  },
+  {
+   "commit": "daa453bfa05f9191f7e681b81f2ff7f1da7745eb",
+   "date": "2026-11-05",
+   "first_seen": "2026-12-23",
+   "name": "v0.19"
+  },
+  {
+   "commit": "d1df75663d7c5dbb9728e5bcead89a4719782719",
+   "date": "2026-11-05",
+   "first_seen": "2026-12-23",
+   "name": "v0.18"
+  },
+  {
+   "commit": "27fa89f5e1a8a68e81a455e4a695ae3462c5680e",
+   "date": "2026-11-05",
+   "first_seen": "2026-12-23",
+   "name": "v0.17"
+  },
+  {
+   "commit": "cd9a0b46968f4f96c20f353c8085047bce4434e2",
+   "date": "2026-11-05",
+   "first_seen": "2026-12-23",
+   "name": "v0.16"
+  }
+ ]
+}

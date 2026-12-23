@@ -1,0 +1,17 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "aabramovsky/om5-ii-jp-english-research",
+ "head": "2ee2d5964b60f03fede1cb75dfe0e78719856804",
+ "head_date": "2026-11-26",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.aabramovsky-om5-ii-jp-english-research",
+ "schema_version": 1,
+ "tags": []
+}

@@ -1,0 +1,17 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "phocean/omsystem-ep7",
+ "head": "61082a9fbac3644578bea4959c1ee39ec36ea96a",
+ "head_date": "2026-12-07",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.phocean-omsystem-ep7",
+ "schema_version": 1,
+ "tags": []
+}

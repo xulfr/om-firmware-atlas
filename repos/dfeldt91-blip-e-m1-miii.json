@@ -1,0 +1,732 @@
+{
+ "branches": [
+  "main",
+  "menu-highlight-color",
+  "test/curve-preview",
+  "update/current-main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "dfeldt91-blip/E-M1-Miii",
+ "head": "01cfa048d7cae0e748669e55293f48ccf0eed9d4",
+ "head_date": "2026-12-23",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-20",
+   "files": [
+    {
+     "digest": "sha256:2073f3414bea9a1403f92cadb2f6922972b0601e2fec59fa38dee3d8235f2562",
+     "name": "E-M1-III-Mod-Builder-mac-apple-silicon.zip",
+     "size": 16088108
+    },
+    {
+     "digest": "sha256:ff3ef83c5f54e341f8dd7d065e69c12ce8d96a8a0422170cf453ee8ec58ad35a",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 17497591
+    },
+    {
+     "digest": "sha256:39a94164a86a22889e7405a04f91afb7ca61ff7e327a63502398fa8f8b722316",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 29505790
+    },
+    {
+     "digest": "sha256:4d0bf3055707633e4d2e293a3fd9db4c90b27c78ce2a023aa29cddac6fd19941",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 19515481
+    }
+   ],
+   "prerelease": false,
+   "tag": "mod-builder-1.38"
+  },
+  {
+   "date": "2026-12-19",
+   "files": [
+    {
+     "digest": "sha256:108d05f6d5b867dbb4d9165ae5998c0248890f3f6d5e9ad2ffd11022741f85b0",
+     "name": "E-M1-III-Mod-Builder-mac-apple-silicon.zip",
+     "size": 16087820
+    },
+    {
+     "digest": "sha256:498ae8141af996f393ba00f8e73ed07f02629b3d59fc5d25d1139c8b6a8843b7",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 17499210
+    },
+    {
+     "digest": "sha256:d0a99393778b749737afadbd47e2fb779c6f6fc2cb7d668110505b4d53152a46",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 29506421
+    },
+    {
+     "digest": "sha256:206a1827eff96e788af971516e1e22ad3959ba689d35bce9d13e42cc70827e3d",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 19515608
+    }
+   ],
+   "prerelease": true,
+   "tag": "mod-builder-1.37"
+  },
+  {
+   "date": "2026-12-16",
+   "files": [
+    {
+     "digest": "sha256:32e824816ad848196ea8a03e6e719fb16028e80fa9319f5671faee14fb0c7943",
+     "name": "E-M1-III-Mod-Builder-mac-apple-silicon.zip",
+     "size": 16086644
+    },
+    {
+     "digest": "sha256:d2c58489a022774d59c0f2cb71d68b238ef1e84a579116d636220e685d6af40a",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 17498520
+    },
+    {
+     "digest": "sha256:258a3765036f1347f7b785714edade46e955a480eb3b07bfd801641ce778fd69",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 29504646
+    },
+    {
+     "digest": "sha256:4f767653a9320975aef2b0bd22808ce4abb2a9b5d3d537511f80c85a17f61f7e",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 19515287
+    }
+   ],
+   "prerelease": false,
+   "tag": "mod-builder-1.35"
+  },
+  {
+   "date": "2026-12-10",
+   "files": [
+    {
+     "digest": "sha256:d33489a3016f229b985b8d737372cbee3b0171568d843462ecfea41817ef8f24",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 18271735
+    },
+    {
+     "digest": "sha256:ab8bd73a1a7c15723e06dd42a5478847f1adff9fc9eee37aaf82d7719afc2845",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 30279382
+    },
+    {
+     "digest": "sha256:7ba13941880bf8b27249889e0c1434026477110c02d1ad6e2d6538596de88432",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 20284681
+    }
+   ],
+   "prerelease": true,
+   "tag": "mod-builder-1.32"
+  },
+  {
+   "date": "2026-12-08",
+   "files": [
+    {
+     "digest": "sha256:7e924bb2d818d4500bec3eedb6e130967fb0bee9d13f61703ed41130da5e975c",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 18264511
+    },
+    {
+     "digest": "sha256:18ea118986d20c5aa07e3ad93ce23954aeebeea7f3b93e2acd908f0649ca8c78",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 30271565
+    },
+    {
+     "digest": "sha256:157ca712560ac598c6fdff6dd7a71f846eb7b4a221037dc4f660eacb2a29a51c",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 20277572
+    }
+   ],
+   "prerelease": true,
+   "tag": "mod-builder-1.31"
+  },
+  {
+   "date": "2026-12-07",
+   "files": [
+    {
+     "digest": "sha256:3e0c71f667c17575a1a5952b4b72037844370b8636acf05d0e74a767fa187314",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 18250397
+    },
+    {
+     "digest": "sha256:7fd35672f6114437473c1e559bd0ecbc6824c96310caa59528576f5402b43f1a",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 30255913
+    },
+    {
+     "digest": "sha256:8442ca507e97933fe30392d1b7bde36dfef2ae97d711873fddb9561b1c3edb8d",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 20263614
+    }
+   ],
+   "prerelease": true,
+   "tag": "mod-builder-1.28"
+  },
+  {
+   "date": "2026-12-06",
+   "files": [
+    {
+     "digest": "sha256:b39c429d4fd6e48912c78ad659bbb537e66830b76b5399aa0afaa23cce94f5d7",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 18250279
+    },
+    {
+     "digest": "sha256:edf06472c903a5c163850d3c7d26a5af373b9d0d9ba596fa863113f50feed983",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 30204211
+    },
+    {
+     "digest": "sha256:dc330bc52f5f6ba8a951b845880b7e9e8fd11fb7b370a5e98483a0906c02708d",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 20261346
+    }
+   ],
+   "prerelease": true,
+   "tag": "mod-builder-1.27"
+  },
+  {
+   "date": "2026-12-04",
+   "files": [
+    {
+     "digest": "sha256:90441989c63df6de4dd765c27b5debfd7baafad4459d918b3bae5e78b934ff51",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 17482665
+    },
+    {
+     "digest": "sha256:11d12294154cf7fa4594d54cda75d57f67bb9249280e3ac1ab1b498e54537ce4",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 29490666
+    },
+    {
+     "digest": "sha256:e07d3f3dee0e071b5632a45cffc9956a3584429cb0f443f4325037f24c22be61",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 19498986
+    }
+   ],
+   "prerelease": true,
+   "tag": "mod-builder-1.26"
+  },
+  {
+   "date": "2026-11-28",
+   "files": [
+    {
+     "digest": "sha256:dc856cf23a1f156413334de42922c5e44003eece5547d94e7910b05d2db7a1f1",
+     "name": "E-M1-III-Mod-Builder-mac-apple-silicon.zip",
+     "size": 16071243
+    },
+    {
+     "digest": "sha256:fb9870dc6d8e1829f40b4cd5a3c6228cd1e6cf69a0b363a45b3730bc8e8bf055",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 17482484
+    },
+    {
+     "digest": "sha256:bffb56d9106515ca605f6812f305eba6a8f12c7c90e1cd4b65ce1af106b62368",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 29489306
+    },
+    {
+     "digest": "sha256:1290eb139aa1a4605e70a881ed7915c0a50042edce8729d0eb2e1ac56d001725",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 19497064
+    }
+   ],
+   "prerelease": true,
+   "tag": "mod-builder-1.24"
+  },
+  {
+   "date": "2026-11-28",
+   "files": [
+    {
+     "digest": "sha256:fcc734756967a327fb6e679c344f75f32b78a06d8c04cd32e204649e16a92dbc",
+     "name": "E-M1-III-Mod-Builder-mac-apple-silicon.zip",
+     "size": 16016875
+    },
+    {
+     "digest": "sha256:0f2a9f3cb06c6f828e326b459dbf307c4885eb2b6f58fceae237d255dfdcc328",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 17481586
+    },
+    {
+     "digest": "sha256:69d3704fc6cc48cab57f8efb9143a41a1d1c46ec58a2e4a63c95986a7184ac8a",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 29487680
+    },
+    {
+     "digest": "sha256:bc0ed1bfc426c23283fdb826e422b61414d5dd60d86252c152d75e580021dbd0",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 19497162
+    }
+   ],
+   "prerelease": true,
+   "tag": "mod-builder-1.23"
+  },
+  {
+   "date": "2026-11-28",
+   "files": [
+    {
+     "digest": "sha256:6d8f2ed83ac0ae07e7a75d0c6d85a72b48471e2edd0ba4ae7cc96f467dc7fa40",
+     "name": "E-M1-III-Mod-Builder-mac-apple-silicon.zip",
+     "size": 16064319
+    },
+    {
+     "digest": "sha256:3cfa30b4cd8f3515466823164303a0fc55e5cb57e59cefaa16225b25a84b3222",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 17475520
+    },
+    {
+     "digest": "sha256:c8cb0bba08b8ef87055787b8505b55c7e876f1d728789902e9720ca91973ea07",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 29482548
+    },
+    {
+     "digest": "sha256:6d44959a094ac8520820d56eadb65c4f410eba1f34a7b398589b20e1149c3fe8",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 19492976
+    }
+   ],
+   "prerelease": true,
+   "tag": "mod-builder-1.22"
+  },
+  {
+   "date": "2026-11-28",
+   "files": [
+    {
+     "digest": "sha256:2ff6d8731a46aa1068d41f438350c6b75c96e183c5abe9acaa1cd722e85ccae2",
+     "name": "E-M1-III-Mod-Builder-mac-apple-silicon.zip",
+     "size": 16009979
+    },
+    {
+     "digest": "sha256:5b904acff783ec44034e2b4c47517d40b35166fb4b88874934c49533cfdf1dd3",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 17476134
+    },
+    {
+     "digest": "sha256:6744dd03047be8dd5ee60fd5959ab25fe0f666e1e4c2dcac4428cad56f77741e",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 29483292
+    },
+    {
+     "digest": "sha256:8e554b7effcdb10982875e72d47ff99a5e6b96cff79327f60fe8b0768d3f353c",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 19492198
+    }
+   ],
+   "prerelease": true,
+   "tag": "mod-builder-1.21"
+  },
+  {
+   "date": "2026-11-27",
+   "files": [
+    {
+     "digest": "sha256:57abbbe2da65b3e6eddef17db99055d9b54455803a5a6e1b0e75a8ea5501f958",
+     "name": "E-M1-III-Mod-Builder-mac-apple-silicon.zip",
+     "size": 16064796
+    },
+    {
+     "digest": "sha256:a2349882ec166a752ea627781765abd75b5ed34c7388406f76c24ed7965eecad",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 17476873
+    },
+    {
+     "digest": "sha256:d2437006874c570a014caa71a6495d3c3f3154df9cb7aeeed28db27bc7b4e2e2",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 29484038
+    },
+    {
+     "digest": "sha256:ae8ade0819a15a15f7cc4aec4ac57860f504690cfa1c2a5517a0db0304c7c1f8",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 19492175
+    }
+   ],
+   "prerelease": true,
+   "tag": "mod-builder-1.20"
+  },
+  {
+   "date": "2026-11-25",
+   "files": [
+    {
+     "digest": "sha256:04935bbeb7dec19ae69fa45fe6fe2987044cb08c67f8aa3ae079ef1a2e6f521f",
+     "name": "E-M1-III-Mod-Builder-mac-apple-silicon.zip",
+     "size": 16004070
+    },
+    {
+     "digest": "sha256:c8ee30ad73d2bbe5a20a05ae014beafb67546f5a9c825063ba878da37739b5d6",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 17471394
+    },
+    {
+     "digest": "sha256:02de306a2c59f1b2a54e9ac61de7509b67719e438c5f93fc6174363566bde7b2",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 29475739
+    },
+    {
+     "digest": "sha256:b05cef87ef432c35f04fdb13078057a027e578cdc20f9a374d35d612b7a11519",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 19486979
+    }
+   ],
+   "prerelease": true,
+   "tag": "E-M1-Miii-Mod-Builder-TEST"
+  },
+  {
+   "date": "2026-11-25",
+   "files": [
+    {
+     "digest": "sha256:1b3269a2c855f480bcd6edb0be5af3f9cc039d899a5899a5d450c4bb07b49729",
+     "name": "E-M1-III-Mod-Builder-mac-apple-silicon.zip",
+     "size": 16064391
+    },
+    {
+     "digest": "sha256:d4f361db5ec6e4a5fcae2de1d11d1dadf581401fa1d68ac12d53096db938fad6",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 17476765
+    },
+    {
+     "digest": "sha256:177d199dcc00969aa67e6965962a081b0bb4b9229729b8127f8754e14254761b",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 29483612
+    },
+    {
+     "digest": "sha256:a567feffb8abb89b8e9ae8ef2f06eca70d9945e529cf94df41dfe9aaf2bb6310",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 19493817
+    }
+   ],
+   "prerelease": true,
+   "tag": "E-M1-III-Mod-Builder-New-UI"
+  },
+  {
+   "date": "2026-11-22",
+   "files": [
+    {
+     "digest": "sha256:f45238b826cf4f2b795c881a91b5ad8e17ed55966b2b620ebc9a22f99b32ad19",
+     "name": "E-M1-III-Mod-Builder-mac-apple-silicon.zip",
+     "size": 16130976
+    },
+    {
+     "digest": "sha256:1fe9ab2fecc4cb5703d0b3d3334d80f5affdb54c43cac79a67aded205011f6ca",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 17542513
+    },
+    {
+     "digest": "sha256:34b640eea4fc71b830c8e3c04299186ecb3a04f73ac5a77573eef79e31c32ec5",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 29549735
+    },
+    {
+     "digest": "sha256:ae059b967be421d839a5c321da44b67b4e1ba78c44b86b177b754c7d1d8e6b7e",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 19557971
+    }
+   ],
+   "prerelease": true,
+   "tag": "mod-builder-1.19"
+  },
+  {
+   "date": "2026-11-21",
+   "files": [
+    {
+     "digest": "sha256:3d672c249444d7b0d36e0b7ace7066393b485af77561c99435cb843178629bf8",
+     "name": "E-M1-III-Mod-Builder-mac-apple-silicon.zip",
+     "size": 16127580
+    },
+    {
+     "digest": "sha256:d56d1b9391260895b318cc7754c0b3322b8ab366fcdc3413ac9a06cffbffbd0a",
+     "name": "E-M1-III-Mod-Builder-mac-intel.zip",
+     "size": 17539684
+    },
+    {
+     "digest": "sha256:4cdfbfe5c34b535e1f2def456dd8cc35e626b9455d9a089a196abd340b149a97",
+     "name": "E-M1-III-Mod-Builder-mac-universal.zip",
+     "size": 29545325
+    },
+    {
+     "digest": "sha256:8fa26e3e7f2bb4b8458f456e326605fd8afa482b12684009c56830a60c5b2a16",
+     "name": "E-M1-III-Mod-Builder-windows.zip",
+     "size": 19555533
+    }
+   ],
+   "prerelease": true,
+   "tag": "mod-builder-1.18"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.dfeldt91-blip-e-m1-miii",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "c9ba022f7243cabfc0e0f942f7312ed4d44fc962",
+   "date": "2026-12-20",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.38"
+  },
+  {
+   "commit": "7053bf0e0d19125e38ff2fda447ecc31e6b23fc4",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.37"
+  },
+  {
+   "commit": "b550aebac6c9384618dad653458f83a367b5922b",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.36"
+  },
+  {
+   "commit": "9c3461c361c2990b44d234386024d29240b60f0e",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.35"
+  },
+  {
+   "commit": "2e5a1a28fc302a30570911e69632f6dbbf77158d",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.34"
+  },
+  {
+   "commit": "a8243675ac010f006bfe42329d937953dd7e3631",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.33"
+  },
+  {
+   "commit": "2655768f2f95f4ad2cb2f1ea26f0fcde59786fbc",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.32-test4"
+  },
+  {
+   "commit": "0d7fae7c5cda33f3673d162da34dd9eb09fec5a6",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.32-test3"
+  },
+  {
+   "commit": "8818f45e2317a6267bfef01f6f049e5938688375",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.32-test2"
+  },
+  {
+   "commit": "a41098194e8ad3f45acd8b1e2c7bb60029df15ef",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.32-test"
+  },
+  {
+   "commit": "06b4bb0a5455a3fa0d781ca938a0b9adabe45c8b",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.32"
+  },
+  {
+   "commit": "09bb172e332083e5484bad7f5c539fef49717a40",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.31"
+  },
+  {
+   "commit": "5522afdc140eb8f2cfbfdf39c9380fb56ddca4fb",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.30"
+  },
+  {
+   "commit": "036b12c33dcdd9f8491d874bbefd890c4149699b",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.29"
+  },
+  {
+   "commit": "e57ac7e795576c230ab32bd0f6debc873c4f4a10",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.28"
+  },
+  {
+   "commit": "2d61aef6e27f118db06544c6bca38b21ccc50957",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-23",
+   "name": "dtc-cycle-v1"
+  },
+  {
+   "commit": "0ba9090bc11d7b0c38a673b60feacc01bf7f4dfe",
+   "date": "2026-12-06",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.27"
+  },
+  {
+   "commit": "2343b02245232ece432129d93174e6a24a0120dc",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.26"
+  },
+  {
+   "commit": "66e4af86d319aa3fede413bcb3b008b12dda7c61",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.25"
+  },
+  {
+   "commit": "06b16910117dde3831beead9f12deadd3d6a171a",
+   "date": "2026-11-28",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.24"
+  },
+  {
+   "commit": "0c9026512f67b8bb95ed758dd6053af7cd9e9c20",
+   "date": "2026-11-28",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.23"
+  },
+  {
+   "commit": "08ce8180ca993ec8079b3780f7e9351f5fec6616",
+   "date": "2026-11-28",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.22"
+  },
+  {
+   "commit": "4878c2ef1a54e4d579dc546fabf043946e6db486",
+   "date": "2026-11-28",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.21"
+  },
+  {
+   "commit": "a1f851f60fe32d5aa3f73387027571671e00d6ba",
+   "date": "2026-11-27",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.20"
+  },
+  {
+   "commit": "af30c100232298cefdda85c3fc763a0b81cf2d09",
+   "date": "2026-11-24",
+   "first_seen": "2026-12-23",
+   "name": "test-build"
+  },
+  {
+   "commit": "ae6145ce3566ea1f97d72467d0044bbb0c8ca974",
+   "date": "2026-11-24",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-no-multiexp"
+  },
+  {
+   "commit": "9fd138bb8535b3062824180657a87b091bc7b0d2",
+   "date": "2026-11-24",
+   "first_seen": "2026-12-23",
+   "name": "E-M1-Miii-Mod-Builder-TEST"
+  },
+  {
+   "commit": "64ebb28d23e4d5aa11d3350774aa9c76a137fea0",
+   "date": "2026-11-24",
+   "first_seen": "2026-12-23",
+   "name": "E-M1-III-Mod-Builder-New-UI"
+  },
+  {
+   "commit": "ba87b5f4358b6ee518cf133676d69698db6ef83e",
+   "date": "2026-11-21",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.19"
+  },
+  {
+   "commit": "dabf1d15f5627077316a3b62107219b1c1b553c2",
+   "date": "2026-11-20",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.18"
+  },
+  {
+   "commit": "9f4a9548909291f433d820b10b0f238fc64097b1",
+   "date": "2026-11-18",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.17"
+  },
+  {
+   "commit": "0fc3c180d96c9655ce156a71e40d2056244b71f5",
+   "date": "2026-11-18",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.16"
+  },
+  {
+   "commit": "59046cfd5bafdcfe03c67965126584c4ff5001a1",
+   "date": "2026-11-17",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.15"
+  },
+  {
+   "commit": "50a979480c612f1c03ecb7ac2615675d9c661f54",
+   "date": "2026-11-17",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.14"
+  },
+  {
+   "commit": "122f35524b1347886847e348defd5559e7b4c56f",
+   "date": "2026-11-17",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.13"
+  },
+  {
+   "commit": "1d7bc792d722f2685ab8e214b312b7290b27314f",
+   "date": "2026-11-17",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.12"
+  },
+  {
+   "commit": "c36680716bfaafc804b324bf4261200fcfee6013",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.8"
+  },
+  {
+   "commit": "7054ebee4375ab0884692d29768d11d605cd9fbc",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.7"
+  },
+  {
+   "commit": "f9aae0adaf90e9ea9160a1273919e15f00685181",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.6"
+  },
+  {
+   "commit": "58e09bea840b0850fe4e23e970cdf8647f546722",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.5"
+  },
+  {
+   "commit": "7a31645c2f9fa17b3b7d8dfedbc6ff26f8db4d68",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.4"
+  },
+  {
+   "commit": "9f4a4b3a4e6e5e12fa6ce1ac84c600940d7f507e",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.3"
+  },
+  {
+   "commit": "54e8094ce08f6e3f05791173ca1d0e1b952ffcd7",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.2"
+  },
+  {
+   "commit": "bc2faed313ef697ee5c9713bd8626a66f7e86476",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.11"
+  },
+  {
+   "commit": "c00c092b1557f3da3eac075f0d086b2df07f5da0",
+   "date": "2026-11-15",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.1"
+  },
+  {
+   "commit": "a1f011194e33051c9b227a4a93e9a3cce00cdf6c",
+   "date": "2026-11-15",
+   "first_seen": "2026-12-23",
+   "name": "mod-builder-1.0"
+  }
+ ]
+}

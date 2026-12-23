@@ -1,0 +1,2384 @@
+{
+ "branches": [
+  "claude/project-thread-8nunui",
+  "claude/project-thread-bwrc20",
+  "claude/project-thread-dj64af",
+  "claude/project-thread-ziwc3n",
+  "docs/124-first-start-after-update",
+  "docs/design-language",
+  "docs/releases-from-main",
+  "docs/repo-settings",
+  "experiment/film-wb-w1",
+  "experiment/firmware-space-probe",
+  "experiment/firmware-space-probe-256k",
+  "experiment/firmware-space-probe-64k",
+  "experiment/firmware-space-probe-gx4",
+  "experiment/grain-cpu-colour",
+  "experiment/halation-h0",
+  "experiment/halation-h1",
+  "experiment/halation-h2",
+  "experiment/left-dial-remap",
+  "experiment/pr152-camera-photos",
+  "experiment/shading-probe-s1",
+  "experiment/split-tone-probe",
+  "experiment/v0.23-alpha-test-build",
+  "feature/arrow-hold-functions-v2",
+  "feature/button-color-profiles",
+  "feature/camera-graded-films",
+  "feature/channel-swap-row",
+  "feature/color-processing",
+  "feature/crop-built-in",
+  "feature/debug-log",
+  "feature/even-hue-steps",
+  "feature/film-iso",
+  "feature/films-file",
+  "feature/films-in-camera",
+  "feature/fn-lever-31",
+  "feature/fn-lever-custom-modes",
+  "feature/incamera-editor",
+  "feature/level-gauge",
+  "feature/looklab-features",
+  "feature/looklab-film-iso",
+  "feature/looklab-films-file",
+  "feature/looklab-library",
+  "feature/looklab-recipes",
+  "feature/looklab-site-rebuild",
+  "feature/lut-import",
+  "feature/peaking-menu",
+  "feature/photo-code-4",
+  "feature/photo-xmp",
+  "feature/preview-camera-match",
+  "feature/row-pages-band",
+  "feature/sd-card-loader",
+  "feature/sd-crop-start",
+  "feature/sd-load-wait",
+  "feature/tool-camera-layout",
+  "feature/v0.27-buttons",
+  "feature/v0.28-halation",
+  "feature/v0.28-space",
+  "fix/c-mode-film-star",
+  "fix/color-menu-text",
+  "fix/dial-marks-evf-styles-198",
+  "fix/film-star-mismatch",
+  "fix/hsl-start-on-hue",
+  "fix/install-zip-sd",
+  "fix/issue-184-aspect-scp",
+  "fix/level-box-race",
+  "fix/level-down-up",
+  "fix/looklab-lr-profiles",
+  "fix/v0.41-hook-list",
+  "main",
+  "release/v0.41.1-sd",
+  "research/debug-log",
+  "try/v0.30.4",
+  "try/v0.40-alpha",
+  "try/v0.40-beta",
+  "try/v0.40.3-beta",
+  "try/v0.40.3-beta2",
+  "try/v0.40.3-beta3",
+  "try/v0.40.3-beta4",
+  "try/v0.41-alpha",
+  "try/v0.41-beta",
+  "try/v0.41-beta2",
+  "try/v0.41-beta3",
+  "try/v0.41-beta4",
+  "try/v0.41-beta5",
+  "try/v0.41-beta6",
+  "try/v0.41-beta7",
+  "try/v0.41-beta8",
+  "try/v0.41-beta9"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "androidfanman/caduceus-om3",
+ "head": "02f1feabcf6caede04fdabf682178aec236c6d78",
+ "head_date": "2026-12-23",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-16",
+   "files": [
+    {
+     "digest": "sha256:6b68beb183917466c7b48f12417fc69f298daa3f3e127d313e2d90c9ff84c4bc",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 253742
+    },
+    {
+     "digest": "sha256:748959f8bd935bbc7e4f22aeae769e75cfc317ea1b71d2700bac2b901a319a13",
+     "name": "caduceus-om3-v0.42-beta-install.zip",
+     "size": 253004
+    },
+    {
+     "digest": "sha256:9115d44360c72472988b44dd10ac0ad99033fcbc84031493a488358cc8f87c6e",
+     "name": "CODE.BIN",
+     "size": 2880
+    },
+    {
+     "digest": "sha256:eb79777bd2c5d3807f28bdad4e51e6f07ac4688931f3dffb24e8496c771888ee",
+     "name": "DEBUG.TXT",
+     "size": 588
+    },
+    {
+     "digest": "sha256:58ba8948f6958a99050e3e2ffeccce7a93a79e480a2827ceb11a798d4c7f5577",
+     "name": "FILMS.BIN",
+     "size": 2112
+    },
+    {
+     "digest": "sha256:c7e9d1bab27e9f231542530c73950552a73cb2116337d0b256c868256db47ee2",
+     "name": "patch.json",
+     "size": 1145140
+    },
+    {
+     "digest": "sha256:1b93ab9974ae9f5eef0ccc0a8e402bb89c69d3fc88159bb9c94f264f64f0ac6e",
+     "name": "sd.json",
+     "size": 17160
+    },
+    {
+     "digest": "sha256:024f65ea9df6f454af65fa8b99befbf077149c12cb95f7af62cec772e6387e72",
+     "name": "SHA256SUMS",
+     "size": 1656
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.42-beta"
+  },
+  {
+   "date": "2026-12-12",
+   "files": [
+    {
+     "digest": "sha256:ad2da70a0d223fce79deecdc8ed9b5d5a99a4f263855932d43f3d5a4635f408c",
+     "name": "caduceus-om3-v0.41.1-sd-install.zip",
+     "size": 244100
+    },
+    {
+     "digest": "sha256:e951a4f653c839b8089c9d571766caf60461f216036fa19f6c6af396c00ed12a",
+     "name": "CODE.BIN",
+     "size": 2880
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:58ba8948f6958a99050e3e2ffeccce7a93a79e480a2827ceb11a798d4c7f5577",
+     "name": "FILMS.BIN",
+     "size": 2112
+    },
+    {
+     "digest": "sha256:c3b1ffdb9e78602811cbcb7a314bd51f310f5d442cffd4010af6c43cc30b4566",
+     "name": "patch.json",
+     "size": 1050800
+    },
+    {
+     "digest": "sha256:e81aa86ca8e9fb3dd00b75b197c24cba1d30020d345fbc92ebe28c476413328f",
+     "name": "sd.json",
+     "size": 16452
+    },
+    {
+     "digest": "sha256:80a64006c0cda0a88f1c27f105209ed57c444d7cc2d4ccc91de4d5bb73c3e9e5",
+     "name": "SHA256SUMS",
+     "size": 1233
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.41.1-sd"
+  },
+  {
+   "date": "2026-12-12",
+   "files": [
+    {
+     "digest": "sha256:4867fb68038c913a946579624b26b9dd79d27b0b6ed813eda51207c789ee579c",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 251778
+    },
+    {
+     "digest": "sha256:f58bae47d8ba1bf8d90058d16df77adc1bbe138ac7439c46ae16506759f12ded",
+     "name": "caduceus-om3-v0.41.1-install.zip",
+     "size": 238104
+    },
+    {
+     "digest": "sha256:e951a4f653c839b8089c9d571766caf60461f216036fa19f6c6af396c00ed12a",
+     "name": "CODE.BIN",
+     "size": 2880
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:58ba8948f6958a99050e3e2ffeccce7a93a79e480a2827ceb11a798d4c7f5577",
+     "name": "FILMS.BIN",
+     "size": 2112
+    },
+    {
+     "digest": "sha256:c3b1ffdb9e78602811cbcb7a314bd51f310f5d442cffd4010af6c43cc30b4566",
+     "name": "patch.json",
+     "size": 1050800
+    },
+    {
+     "digest": "sha256:c94864720ee1428a2a923a39c8ae93a2e43e3307450fe1072ec3aa1fcda38c99",
+     "name": "SHA256SUMS",
+     "size": 965
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.41.1"
+  },
+  {
+   "date": "2026-12-11",
+   "files": [
+    {
+     "digest": "sha256:4867fb68038c913a946579624b26b9dd79d27b0b6ed813eda51207c789ee579c",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 251778
+    },
+    {
+     "digest": "sha256:33549326b981733ae7fa29ebb8f0b95442cc92c893b58a722a9633a2da9b3d03",
+     "name": "caduceus-om3-v0.41-install.zip",
+     "size": 233436
+    },
+    {
+     "digest": "sha256:786e2c9f6568a69c3455e5016ab9ca61f3e146de0b21fd7b3a4fd53d663f526f",
+     "name": "CODE.BIN",
+     "size": 2880
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:58ba8948f6958a99050e3e2ffeccce7a93a79e480a2827ceb11a798d4c7f5577",
+     "name": "FILMS.BIN",
+     "size": 2112
+    },
+    {
+     "digest": "sha256:af07a810644fdd3d17e92462794ad77e12a6b494d2c8584da8cdc75f9af5c8c1",
+     "name": "patch.json",
+     "size": 1048715
+    },
+    {
+     "digest": "sha256:669700d1ec0b9bb83c40043b3c60b17c8f80db1d804f471cdb6ec0b9598dee30",
+     "name": "SHA256SUMS",
+     "size": 1032
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.41"
+  },
+  {
+   "date": "2026-12-07",
+   "files": [
+    {
+     "digest": "sha256:4867fb68038c913a946579624b26b9dd79d27b0b6ed813eda51207c789ee579c",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 251778
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:614ef71e0c187138a551c050d0a5975912eeea92f0436194915d8092f5ef0e4e",
+     "name": "ISOLOCK.BIN",
+     "size": 2880
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:d2d77eb2be01f36a0731dcefdcceae4394bec23d4075ae38cde14b597f388d25",
+     "name": "patch.json",
+     "size": 1046371
+    },
+    {
+     "digest": "sha256:7bb1f9e08d10f905f481e4667de56b0f710188facc98d93a3a53ac7fb27e3ecb",
+     "name": "SHA256SUMS",
+     "size": 1254
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.41-beta9.1"
+  },
+  {
+   "date": "2026-12-11",
+   "files": [
+    {
+     "digest": "sha256:4867fb68038c913a946579624b26b9dd79d27b0b6ed813eda51207c789ee579c",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 251778
+    },
+    {
+     "digest": "sha256:3f796bb7ddb343bf9c5027b10d8b9538706f98aa37f1286598eb470b2cc85971",
+     "name": "caduceus-om3-v0.41-beta9-install.zip",
+     "size": 229932
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:d2d77eb2be01f36a0731dcefdcceae4394bec23d4075ae38cde14b597f388d25",
+     "name": "patch.json",
+     "size": 1046371
+    },
+    {
+     "digest": "sha256:7bb1f9e08d10f905f481e4667de56b0f710188facc98d93a3a53ac7fb27e3ecb",
+     "name": "SHA256SUMS",
+     "size": 1254
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.41-beta9"
+  },
+  {
+   "date": "2026-12-07",
+   "files": [
+    {
+     "digest": "sha256:4867fb68038c913a946579624b26b9dd79d27b0b6ed813eda51207c789ee579c",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 251778
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ea9bd9ca89e27400efabf08fe83aa40d8e93fec83a66d4e30a6bb1490374d237",
+     "name": "ISOLOCK.BIN",
+     "size": 2880
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:dfc8073cf908fc34751b3769b63ce8d41b5dc1c569a84c8f25edb74a46c981a4",
+     "name": "patch.json",
+     "size": 995406
+    },
+    {
+     "digest": "sha256:38ea665b6ef23ed9b94aa0f62669413b0d0d33f5e6d67aa5fd426917c363c554",
+     "name": "SHA256SUMS",
+     "size": 1254
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.41-beta8"
+  },
+  {
+   "date": "2026-12-02",
+   "files": [
+    {
+     "digest": "sha256:4867fb68038c913a946579624b26b9dd79d27b0b6ed813eda51207c789ee579c",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 251778
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:eb29ab97f9c0464be272e044c0a1721baa02630811cfb256a0a0b1534b2f8bfe",
+     "name": "patch.json",
+     "size": 978611
+    },
+    {
+     "digest": "sha256:7d6cbec2ce3fa442c7dce278250ae773dd56a427985c823c4063c012ccaf79a1",
+     "name": "SHA256SUMS",
+     "size": 1067
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.41-beta7"
+  },
+  {
+   "date": "2026-12-01",
+   "files": [
+    {
+     "digest": "sha256:4867fb68038c913a946579624b26b9dd79d27b0b6ed813eda51207c789ee579c",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 251778
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:466c4f2ca40cf9073399234c1f05cef8acb90d72c96c2a1364c3a3c9656608f3",
+     "name": "patch.json",
+     "size": 978597
+    },
+    {
+     "digest": "sha256:e41db6ba49e6b3cdee983c7ce0259d149b4530e6597ff07068d7694b34eaddb5",
+     "name": "SHA256SUMS",
+     "size": 1067
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.41-beta6"
+  },
+  {
+   "date": "2026-12-01",
+   "files": [
+    {
+     "digest": "sha256:4867fb68038c913a946579624b26b9dd79d27b0b6ed813eda51207c789ee579c",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 251778
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:6d16a6d15c14c5243d6862c8dfd80379d0c296e3801c1a3b2cded8c08102c31f",
+     "name": "patch.json",
+     "size": 978282
+    },
+    {
+     "digest": "sha256:f7fb22f09f0943725d8d4c764cc5f7ba6f0fb0dffa58339d8c2f5113670f5cee",
+     "name": "SHA256SUMS",
+     "size": 1067
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.41-beta5"
+  },
+  {
+   "date": "2026-11-27",
+   "files": [
+    {
+     "digest": "sha256:4867fb68038c913a946579624b26b9dd79d27b0b6ed813eda51207c789ee579c",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 251778
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ab3b527fa64cf9980316486856799f976a279a60aa3b147c98bed69a7b24918f",
+     "name": "FILMROLL.zip",
+     "size": 80818
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:0612e31948d02d3eb5b8d938f971dd15d44b2c1171b76f45e9e47365008f9dba",
+     "name": "patch.json",
+     "size": 1240278
+    },
+    {
+     "digest": "sha256:5d38a4383d4b95b8b61c1082d5f636e3fe9145e86be2de223bf2dd913fb51dd9",
+     "name": "SHA256SUMS",
+     "size": 1754
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.41-beta4"
+  },
+  {
+   "date": "2026-11-26",
+   "files": [
+    {
+     "digest": "sha256:4867fb68038c913a946579624b26b9dd79d27b0b6ed813eda51207c789ee579c",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 251778
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:c388de52288cc4754dd77d6b613348cbb0bf17757f13cbeae0f0dec88446d64d",
+     "name": "FILMROLL.zip",
+     "size": 80818
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:2f13f6f6db5948f9553fdecf0682780489faa5bebfca58d817ce6bc96b760016",
+     "name": "patch.json",
+     "size": 1237203
+    },
+    {
+     "digest": "sha256:3bb5ac805e1be8067dca12318a80ec2183c35242a6af0f0f28a2b736fe431996",
+     "name": "SHA256SUMS",
+     "size": 1754
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.41-beta3"
+  },
+  {
+   "date": "2026-11-26",
+   "files": [
+    {
+     "digest": "sha256:4867fb68038c913a946579624b26b9dd79d27b0b6ed813eda51207c789ee579c",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 251778
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:60a811cde0d9f8af14cde25d642fd1616b7eda74ba549ac5aa2a20cdcda46555",
+     "name": "FILMROLL.zip",
+     "size": 80813
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:d5f4cfc426c846dba8df4eb9a9a144f2b0512a923a87f5f883eaf9fbb7715621",
+     "name": "patch.json",
+     "size": 1237191
+    },
+    {
+     "digest": "sha256:beb799013f35d331cc971041e5d53d106a425e178a962bc8ef60be13c7369574",
+     "name": "SHA256SUMS",
+     "size": 1705
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.41-beta2"
+  },
+  {
+   "date": "2026-11-24",
+   "files": [
+    {
+     "digest": "sha256:4867fb68038c913a946579624b26b9dd79d27b0b6ed813eda51207c789ee579c",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 251778
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:669921dd0816370641d24fc533c0271a8899b03aa9dc973ea42b96c63da500e7",
+     "name": "patch.json",
+     "size": 1235629
+    },
+    {
+     "digest": "sha256:0f1413117a6590c294fa61cda0f629877bff7ff9c967728981948656b8105daf",
+     "name": "SHA256SUMS",
+     "size": 1094
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.41-beta"
+  },
+  {
+   "date": "2026-11-23",
+   "files": [
+    {
+     "digest": "sha256:3df63a941f6ce7a5ea617f475ec140d043f37288559755f1110c14b7c8e0af06",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 249084
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:13256ee9b97dd2f6f23e76a0a9e92f2f3b89f441330164ae5ba8c3641a12aaa0",
+     "name": "patch.json",
+     "size": 958281
+    },
+    {
+     "digest": "sha256:4f3f94a51753e67b46c15692ab87b3d3c9567a514281715761e9f4f07d9968a8",
+     "name": "SHA256SUMS",
+     "size": 1064
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.40.3"
+  },
+  {
+   "date": "2026-11-23",
+   "files": [
+    {
+     "digest": "sha256:3df63a941f6ce7a5ea617f475ec140d043f37288559755f1110c14b7c8e0af06",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 249084
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:4bdd4124d1802d7406788e58730f09ae9565d2bbc2f36d98da5abd929ed8a0be",
+     "name": "patch.json",
+     "size": 1226355
+    },
+    {
+     "digest": "sha256:e4395e261b47adafd1d64477155feee67b089af53b0f1708169b82b3ab456c96",
+     "name": "SHA256SUMS",
+     "size": 1064
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.41-alpha"
+  },
+  {
+   "date": "2026-11-21",
+   "files": [
+    {
+     "digest": "sha256:3df63a941f6ce7a5ea617f475ec140d043f37288559755f1110c14b7c8e0af06",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 249084
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:b392b9852c866a4fcc89f4c561ccb9787750725ec2280876ccb1a9f790cb175e",
+     "name": "patch.json",
+     "size": 958379
+    },
+    {
+     "digest": "sha256:33e3ba54368c800520f240a805448a1d146c57868a5720e4e44b6b2004d57796",
+     "name": "SHA256SUMS",
+     "size": 1064
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.40.3-beta4"
+  },
+  {
+   "date": "2026-11-21",
+   "files": [
+    {
+     "digest": "sha256:3df63a941f6ce7a5ea617f475ec140d043f37288559755f1110c14b7c8e0af06",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 249084
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:28fc07609605c9a7e9a77e9d775b824c1e8b902d42cdc20d93183953e5802922",
+     "name": "patch.json",
+     "size": 962042
+    },
+    {
+     "digest": "sha256:a6247e778ed0d9278fa5689e2d71312f2fe883065fe61717ccf81984894363e9",
+     "name": "SHA256SUMS",
+     "size": 1064
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.40.3-beta3"
+  },
+  {
+   "date": "2026-11-20",
+   "files": [
+    {
+     "digest": "sha256:3df63a941f6ce7a5ea617f475ec140d043f37288559755f1110c14b7c8e0af06",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 249084
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:76c6f68777cd8251d7c50aac6f8e9e13654c593777c80c4e9ba6a55bf5edd33c",
+     "name": "patch.json",
+     "size": 955520
+    },
+    {
+     "digest": "sha256:9407444a4fb21fce91d639490b3948135a64fe95a115356d30fd698d6a41e5e0",
+     "name": "SHA256SUMS",
+     "size": 1064
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.40.3-beta"
+  },
+  {
+   "date": "2026-11-20",
+   "files": [
+    {
+     "digest": "sha256:3df63a941f6ce7a5ea617f475ec140d043f37288559755f1110c14b7c8e0af06",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 249084
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:7b27b9d7f2a3486210f175fa0449fd7079fe956463031ee538955869a99804b5",
+     "name": "patch.json",
+     "size": 911211
+    },
+    {
+     "digest": "sha256:c3f6d69ad17b38994b3909a17a43d5494f7235df5abc5a5474a90ba69521085a",
+     "name": "SHA256SUMS",
+     "size": 1064
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.40.2"
+  },
+  {
+   "date": "2026-11-19",
+   "files": [
+    {
+     "digest": "sha256:3df63a941f6ce7a5ea617f475ec140d043f37288559755f1110c14b7c8e0af06",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 249084
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:33e1ceced5febf0360c604c3521340a34f727763f1378d22ebeb6ef92730cdd0",
+     "name": "patch.json",
+     "size": 910510
+    },
+    {
+     "digest": "sha256:d45d119af1585ab349f674db9ffd969933fcbc5f168f6561a76e70d1c2203f6e",
+     "name": "SHA256SUMS",
+     "size": 1062
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.40.1"
+  },
+  {
+   "date": "2026-11-19",
+   "files": [
+    {
+     "digest": "sha256:3df63a941f6ce7a5ea617f475ec140d043f37288559755f1110c14b7c8e0af06",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 249084
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:eb38c70dbdb8b35a033bc31edec20c321bd15aabe25f60d9dff76c6b88ea2dcb",
+     "name": "patch.json",
+     "size": 907422
+    },
+    {
+     "digest": "sha256:d3a45bb5891681faf57236c1cca067e271708f437db0bcf8127d29b1eb02cb29",
+     "name": "SHA256SUMS",
+     "size": 1058
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.40"
+  },
+  {
+   "date": "2026-11-19",
+   "files": [
+    {
+     "digest": "sha256:3df63a941f6ce7a5ea617f475ec140d043f37288559755f1110c14b7c8e0af06",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 249084
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:eb2e73638d6751c85507bfcec6c3f99d7810a6ae187a926bec9c8981826f3358",
+     "name": "patch.json",
+     "size": 907287
+    },
+    {
+     "digest": "sha256:0e694bb0271e270f04318dd4fd5dfd190af00b05890e0d3227afa18364f7a586",
+     "name": "SHA256SUMS",
+     "size": 1058
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.40-beta3"
+  },
+  {
+   "date": "2026-11-19",
+   "files": [
+    {
+     "digest": "sha256:3df63a941f6ce7a5ea617f475ec140d043f37288559755f1110c14b7c8e0af06",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 249084
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:aa1b8c287b8c7abcd53faa78a179421870e1d0628ec9cf64c64d52c654f98e1c",
+     "name": "patch.json",
+     "size": 901105
+    },
+    {
+     "digest": "sha256:e15bfe14220dfda1b46812a6ca2bf3bf7b523633e217003dc89c48d8e5aebabc",
+     "name": "SHA256SUMS",
+     "size": 1086
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.40-beta2"
+  },
+  {
+   "date": "2026-11-19",
+   "files": [
+    {
+     "digest": "sha256:54057014f9a5c36641778c4a934b764b4420d2e753a1e054d0b4e23ff2e28e10",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 248636
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:1fcd4a656fb6d3926b799b6be181059a475131e1d698a29fb6ca72ba809a08a7",
+     "name": "patch.json",
+     "size": 900843
+    },
+    {
+     "digest": "sha256:fcff13097700e85f694e72190838349aca016cc0ad572376cd595023203baac5",
+     "name": "SHA256SUMS",
+     "size": 1064
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.40-beta"
+  },
+  {
+   "date": "2026-11-18",
+   "files": [
+    {
+     "digest": "sha256:54057014f9a5c36641778c4a934b764b4420d2e753a1e054d0b4e23ff2e28e10",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 248636
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:eb1b244179d426bce4abf7329624344771ea2375c3a8f1a3fa7ef72f97981da5",
+     "name": "patch.json",
+     "size": 870208
+    },
+    {
+     "digest": "sha256:2512a1aefefd2f3db7e2e8687311372afea56c71163010d55a0aee3802331763",
+     "name": "SHA256SUMS",
+     "size": 1064
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.40-alpha"
+  },
+  {
+   "date": "2026-11-17",
+   "files": [
+    {
+     "digest": "sha256:54057014f9a5c36641778c4a934b764b4420d2e753a1e054d0b4e23ff2e28e10",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 248636
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:8af09ad9a2b9276db1eb357fc70592f277f862876fadb518ea2af473da40574b",
+     "name": "patch.json",
+     "size": 819740
+    },
+    {
+     "digest": "sha256:b293a777057a91b1f8268aff7469ae5981c25c21a26b67a079cef8b3f2f656a7",
+     "name": "SHA256SUMS",
+     "size": 1064
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.30.4-alpha"
+  },
+  {
+   "date": "2026-11-16",
+   "files": [
+    {
+     "digest": "sha256:54057014f9a5c36641778c4a934b764b4420d2e753a1e054d0b4e23ff2e28e10",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 248636
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:381074a3b0ca9a1ab7c4efe61e806aa41b2830021bd59a8b0fe8f29e4f22c2be",
+     "name": "patch.json",
+     "size": 801206
+    },
+    {
+     "digest": "sha256:0f5213d8837daba90ae79a9e169ed6253e927ef179125c8df319d8a39ac85a51",
+     "name": "SHA256SUMS",
+     "size": 1064
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.30.3"
+  },
+  {
+   "date": "2026-11-16",
+   "files": [
+    {
+     "digest": "sha256:54057014f9a5c36641778c4a934b764b4420d2e753a1e054d0b4e23ff2e28e10",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 248636
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:df575fc7af0cd962b3449dcf1b7245dbefe13d78c0439fbb780e0529d3c46405",
+     "name": "patch.json",
+     "size": 794588
+    },
+    {
+     "digest": "sha256:4eaddaeb23f567b73fbffb77da06dff1a8f6c9a3edc9ce12ad460403b0325ce9",
+     "name": "SHA256SUMS",
+     "size": 1064
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.30.2"
+  },
+  {
+   "date": "2026-11-16",
+   "files": [
+    {
+     "digest": "sha256:54057014f9a5c36641778c4a934b764b4420d2e753a1e054d0b4e23ff2e28e10",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 248636
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:dfdd1ffd623e3a768a1d10299ec845fa6892592bf32bd85c9487e1c2bb230010",
+     "name": "patch.json",
+     "size": 794397
+    },
+    {
+     "digest": "sha256:50f5329b5474e574fdc0ddb3a083d02d76b0e7b11b619d0dc83edfbc6d01d80a",
+     "name": "SHA256SUMS",
+     "size": 1064
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.30.1"
+  },
+  {
+   "date": "2026-11-16",
+   "files": [
+    {
+     "digest": "sha256:54057014f9a5c36641778c4a934b764b4420d2e753a1e054d0b4e23ff2e28e10",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 248636
+    },
+    {
+     "digest": "sha256:4c009f9c0e2f62f00bf5eb994b13c031ce34d3f2f2f7526d5d563ba8ac352291",
+     "name": "CURVES.BIN",
+     "size": 432
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:c2b4fd0bbc9f5c99a7b0e4101c056b58a0d3d28388dec425e9cdc7fac77e3a2a",
+     "name": "patch.json",
+     "size": 794318
+    },
+    {
+     "digest": "sha256:715ca0d5753b8f8b30a434b8d528ea06e0bebba2412e8ce150ad54f9f419cec0",
+     "name": "SHA256SUMS",
+     "size": 1059
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.30"
+  },
+  {
+   "date": "2026-11-15",
+   "files": [
+    {
+     "digest": "sha256:54057014f9a5c36641778c4a934b764b4420d2e753a1e054d0b4e23ff2e28e10",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 248636
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:63f79db68aed1fb49533a0a601410b02178eac0a2a0e35c5519bfbb21988c138",
+     "name": "patch.json",
+     "size": 694510
+    },
+    {
+     "digest": "sha256:0b6579f41bce3ac51c4da0da09bc0fa89f0c43652fd09ad8efda1e21277b282e",
+     "name": "SHA256SUMS",
+     "size": 871
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.29.5"
+  },
+  {
+   "date": "2026-11-15",
+   "files": [
+    {
+     "digest": "sha256:54057014f9a5c36641778c4a934b764b4420d2e753a1e054d0b4e23ff2e28e10",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 248636
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:8c8968e4fe06b090f019818ddcf34e49519014474f67b21994e4126d883802c3",
+     "name": "patch.json",
+     "size": 664813
+    },
+    {
+     "digest": "sha256:c3f769617c8b68c28eb8140791c9d239a272de1901f8c93200f5b3063835742d",
+     "name": "SHA256SUMS",
+     "size": 871
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.29.4"
+  },
+  {
+   "date": "2026-11-14",
+   "files": [
+    {
+     "digest": "sha256:54057014f9a5c36641778c4a934b764b4420d2e753a1e054d0b4e23ff2e28e10",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 248636
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:f40a6e9cbaa43812aaf90bdae23020d9bbd86a47df29eb1d554b610055a37711",
+     "name": "patch.json",
+     "size": 665399
+    },
+    {
+     "digest": "sha256:2c7e8cb3a42699742efcb3042a52c941cf41dacf1b722dc0b47f9ab14a6e55e0",
+     "name": "SHA256SUMS",
+     "size": 871
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.29.3"
+  },
+  {
+   "date": "2026-11-14",
+   "files": [
+    {
+     "digest": "sha256:54057014f9a5c36641778c4a934b764b4420d2e753a1e054d0b4e23ff2e28e10",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 248636
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:0f8be2d78b306d97629a9f995f24ee30e7e4b18cb1b3106ed5e22182eb13a068",
+     "name": "patch.json",
+     "size": 659102
+    },
+    {
+     "digest": "sha256:37d232200d810fc3c4f3f08ffa0c7c25bbbaa0af742d138e6acdc98f062881cc",
+     "name": "SHA256SUMS",
+     "size": 871
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.29.2"
+  },
+  {
+   "date": "2026-11-13",
+   "files": [
+    {
+     "digest": "sha256:54057014f9a5c36641778c4a934b764b4420d2e753a1e054d0b4e23ff2e28e10",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 248636
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:4be019e4ef19a44c2822d14e1b424aef06a161e4a64449abcee2e9f510fcbbe4",
+     "name": "patch.json",
+     "size": 652589
+    },
+    {
+     "digest": "sha256:02687c55815214ee68c148cdf03889189303777c15041007c383c888da3480d8",
+     "name": "SHA256SUMS",
+     "size": 871
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.29.1"
+  },
+  {
+   "date": "2026-11-13",
+   "files": [
+    {
+     "digest": "sha256:54057014f9a5c36641778c4a934b764b4420d2e753a1e054d0b4e23ff2e28e10",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 248636
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:ee3f1bdef6083ffcfbf88e1c9617adbea10af0594d03424214baf5ed1cd70365",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:dac27cc2095e1ca72a2a3fa47e83a945f0e0774b4c8df3a3cf00745406c649a6",
+     "name": "patch.json",
+     "size": 652476
+    },
+    {
+     "digest": "sha256:e8cb84c010dc3d15a3a5f83dbc129317c02d5d232629c81c072a6935e78aa5d6",
+     "name": "SHA256SUMS",
+     "size": 861
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.29"
+  },
+  {
+   "date": "2026-11-13",
+   "files": [
+    {
+     "digest": "sha256:54057014f9a5c36641778c4a934b764b4420d2e753a1e054d0b4e23ff2e28e10",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 248636
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:8073a978ea214a6cd7675e6583c5a112c73364d6a92922490e86ce162004556b",
+     "name": "GUIDES.BIN",
+     "size": 13416
+    },
+    {
+     "digest": "sha256:eac8eb47930e3939652a8c3a5e79880f64e331a7d133938f938ae0ad5653ef99",
+     "name": "LABELS.BIN",
+     "size": 14764
+    },
+    {
+     "digest": "sha256:b03b895a0ec9635382a99b0f7ed924f0f63e7b73accf0cf9d6c194e05abd03f0",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:3ca05727220e88253c5681d4eea89e1fa6647fbb253c3fb181776f5a2393fd46",
+     "name": "patch.json",
+     "size": 566159
+    },
+    {
+     "digest": "sha256:b38f868e115fd31db958d894ec6ec791a3f4903cfbb04f0fb4b21df586949af4",
+     "name": "SHA256SUMS",
+     "size": 986
+    },
+    {
+     "digest": "sha256:a5cd04e91f202688af7a2f195b48f99dff326945390ae7df85db913c307a6655",
+     "name": "TONES.BIN",
+     "size": 8380
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.28"
+  },
+  {
+   "date": "2026-11-13",
+   "files": [
+    {
+     "digest": "sha256:54057014f9a5c36641778c4a934b764b4420d2e753a1e054d0b4e23ff2e28e10",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 248636
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:b7b6dabbbbf611c581c4518ca08899306e47496c2ecc411190a9066936ba7ad6",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:3af1b3052e6dfdf680bae0d3eef885b9ce981b6925529056b91c951786f05173",
+     "name": "patch.json",
+     "size": 652485
+    },
+    {
+     "digest": "sha256:41e017251f06cd8e3b4b8fa5a3f6753f9b110915a91660fa3c3113b2c5fa3374",
+     "name": "SHA256SUMS",
+     "size": 847
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.29-beta"
+  },
+  {
+   "date": "2026-11-12",
+   "files": [
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:84236d92b2dedb4623d2444e2da1200120861b505ad5f12962ac203db23f878b",
+     "name": "GUIDES.BIN",
+     "size": 13416
+    },
+    {
+     "digest": "sha256:eac8eb47930e3939652a8c3a5e79880f64e331a7d133938f938ae0ad5653ef99",
+     "name": "LABELS.BIN",
+     "size": 14764
+    },
+    {
+     "digest": "sha256:b03b895a0ec9635382a99b0f7ed924f0f63e7b73accf0cf9d6c194e05abd03f0",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:393c3a6b3b3f88788e88710569c2d5485a25bc2feba108c27f00b97a853e7fa4",
+     "name": "patch.json",
+     "size": 565089
+    },
+    {
+     "digest": "sha256:e241d0413e483aa313c0dee3500f678946a3fbf8d422423949a81cfb28013919",
+     "name": "SHA256SUMS",
+     "size": 837
+    },
+    {
+     "digest": "sha256:a5cd04e91f202688af7a2f195b48f99dff326945390ae7df85db913c307a6655",
+     "name": "TONES.BIN",
+     "size": 8380
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.28-alpha"
+  },
+  {
+   "date": "2026-11-11",
+   "files": [
+    {
+     "digest": "sha256:a0f7d8a85913a3d4ced6ff7fa4d2efad8eef069881b1c96a81167a9c99b9a866",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 246355
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:32f490d1ff19988c69fd5df73abe9e2739759abbb9841316c181414c52b901e7",
+     "name": "GUIDES.BIN",
+     "size": 13248
+    },
+    {
+     "digest": "sha256:d6c1b4aba6f6e731ea92cfccc11792da99131f08a3a11debf68193789668583c",
+     "name": "LABELS.BIN",
+     "size": 12160
+    },
+    {
+     "digest": "sha256:b03b895a0ec9635382a99b0f7ed924f0f63e7b73accf0cf9d6c194e05abd03f0",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:7d34185c205cd6e5afe808b7a0c5eec8bb5f5b1b495d7e7d8a9c2c0a70f7a44a",
+     "name": "patch.json",
+     "size": 649226
+    },
+    {
+     "digest": "sha256:5f47309f5d97c15409a465fce2352186b308d7c38004c54bf8685a41fc6eeb72",
+     "name": "SHA256SUMS",
+     "size": 986
+    },
+    {
+     "digest": "sha256:a5cd04e91f202688af7a2f195b48f99dff326945390ae7df85db913c307a6655",
+     "name": "TONES.BIN",
+     "size": 8380
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.27.1"
+  },
+  {
+   "date": "2026-11-11",
+   "files": [
+    {
+     "digest": "sha256:815e066a49e92bcb6138e699a31057af2ed408a4bb879d51fa4d04b719d6fe79",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 15217
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:99473777abc9b7f2528186abdbbe1c651e30665b93c1065dd0e8f20710b699a5",
+     "name": "GUIDES.BIN",
+     "size": 13248
+    },
+    {
+     "digest": "sha256:d6c1b4aba6f6e731ea92cfccc11792da99131f08a3a11debf68193789668583c",
+     "name": "LABELS.BIN",
+     "size": 12160
+    },
+    {
+     "digest": "sha256:b03b895a0ec9635382a99b0f7ed924f0f63e7b73accf0cf9d6c194e05abd03f0",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:529d75303e381cc261a522125ac143ee87c13cec2bfd52743aaea3d90583ce9c",
+     "name": "patch.json",
+     "size": 649427
+    },
+    {
+     "digest": "sha256:a463390a8989bea1e77d431baa400a03038cc8db9e0f28435aeb537cf730c4f1",
+     "name": "SHA256SUMS",
+     "size": 986
+    },
+    {
+     "digest": "sha256:a5cd04e91f202688af7a2f195b48f99dff326945390ae7df85db913c307a6655",
+     "name": "TONES.BIN",
+     "size": 8380
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.27"
+  },
+  {
+   "date": "2026-11-10",
+   "files": [
+    {
+     "digest": "sha256:92b6791941d9aedcb582383bdffaf75ddb5fa877ed2cee5439bdf71aa5a7222b",
+     "name": "GUIDES.BIN",
+     "size": 13248
+    },
+    {
+     "digest": "sha256:d6c1b4aba6f6e731ea92cfccc11792da99131f08a3a11debf68193789668583c",
+     "name": "LABELS.BIN",
+     "size": 12160
+    },
+    {
+     "digest": "sha256:26998eeb1950512ccb4a9c19fb5578eed0479c73caec11607301b8f7cc60989d",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:cb35edbe0767995a46d69eb833bea51dafb3bbd0fbe4d1e958cc287abb5d27f6",
+     "name": "patch.json",
+     "size": 153295
+    },
+    {
+     "digest": "sha256:eb17b02d216091166c675d3a023401fa28cc30a5930c95cf72f54cb79d60b10b",
+     "name": "SHA256SUMS",
+     "size": 694
+    },
+    {
+     "digest": "sha256:a5cd04e91f202688af7a2f195b48f99dff326945390ae7df85db913c307a6655",
+     "name": "TONES.BIN",
+     "size": 8380
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.26.2"
+  },
+  {
+   "date": "2026-11-09",
+   "files": [
+    {
+     "digest": "sha256:d2476a5407fde9f5922b6d193bcbc8f67830aff887e8b3eab748f10c8ebb0ac7",
+     "name": "GUIDES.BIN",
+     "size": 13216
+    },
+    {
+     "digest": "sha256:d6c1b4aba6f6e731ea92cfccc11792da99131f08a3a11debf68193789668583c",
+     "name": "LABELS.BIN",
+     "size": 12160
+    },
+    {
+     "digest": "sha256:26998eeb1950512ccb4a9c19fb5578eed0479c73caec11607301b8f7cc60989d",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:585cbbd4b342b460ff1aad25cd14cab28a2196dd82572fd92a510d99aa8468ca",
+     "name": "patch.json",
+     "size": 150477
+    },
+    {
+     "digest": "sha256:6b141d14e7ab2ab4a8df7484645083bdcb31cd93ada62506ddb9374fe1a32446",
+     "name": "SHA256SUMS",
+     "size": 694
+    },
+    {
+     "digest": "sha256:a5cd04e91f202688af7a2f195b48f99dff326945390ae7df85db913c307a6655",
+     "name": "TONES.BIN",
+     "size": 8380
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.26.1"
+  },
+  {
+   "date": "2026-11-09",
+   "files": [
+    {
+     "digest": "sha256:1189c811a300d0b9df437774c0a8043c246c43e47e9f1c42ecd893d3bea55f3b",
+     "name": "GUIDES.BIN",
+     "size": 13216
+    },
+    {
+     "digest": "sha256:d6c1b4aba6f6e731ea92cfccc11792da99131f08a3a11debf68193789668583c",
+     "name": "LABELS.BIN",
+     "size": 12160
+    },
+    {
+     "digest": "sha256:e742c70b2ed8371e95ab0a62c119e24c8d0988b8ce2352eea4a7188f88b190a9",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:e09bc353fe8d68e24e14ca225b42866e4ceb2f976285940573dcf989b8fb0d9d",
+     "name": "patch.json",
+     "size": 150508
+    },
+    {
+     "digest": "sha256:98cd4e0233271b97b6dc4839a88ab79df5bc7546bcfa920eab71c1269e4a7f7a",
+     "name": "SHA256SUMS",
+     "size": 687
+    },
+    {
+     "digest": "sha256:a5cd04e91f202688af7a2f195b48f99dff326945390ae7df85db913c307a6655",
+     "name": "TONES.BIN",
+     "size": 8380
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.26"
+  },
+  {
+   "date": "2026-11-09",
+   "files": [
+    {
+     "digest": "sha256:1edf66bd08a03d4825794ee1d033058c1b0b0937407329c6714a3838bada558a",
+     "name": "GUIDES.BIN",
+     "size": 16308
+    },
+    {
+     "digest": "sha256:d6c1b4aba6f6e731ea92cfccc11792da99131f08a3a11debf68193789668583c",
+     "name": "LABELS.BIN",
+     "size": 12160
+    },
+    {
+     "digest": "sha256:b7e4262a96f4b08a73e419e44d01800fdfb2b01c42dfd742ee7fd8d35bddc6d1",
+     "name": "LOOKS.BIN",
+     "size": 1632
+    },
+    {
+     "digest": "sha256:6a715f2254df333a0d4de904804aeaa6a16430bccc86ed7799872f608f02b61b",
+     "name": "patch.json",
+     "size": 147718
+    },
+    {
+     "digest": "sha256:dda45c35b6b2c8979110ec7d3c54978d2b9b39351b9a5c49ac1f92c17a410069",
+     "name": "SHA256SUMS",
+     "size": 604
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.25"
+  },
+  {
+   "date": "2026-11-08",
+   "files": [
+    {
+     "digest": "sha256:112e8f93421a57de0f9e7946e3b828ef419960c36d9b72673318fde51d14ee9d",
+     "name": "GUIDES.BIN",
+     "size": 14148
+    },
+    {
+     "digest": "sha256:903af75b4fb1757529d72f5ab825f06e664eb05e254eb44708e638af9ca4fc70",
+     "name": "LABELS.BIN",
+     "size": 7306
+    },
+    {
+     "digest": "sha256:36d0e4c15a4e2461856f59bf6400cc5fb12f260c4fd4968938deaf9ab441fa83",
+     "name": "patch.json",
+     "size": 143766
+    },
+    {
+     "digest": "sha256:532b1e75d3a3764f8542f3e255299923aff472aa776dc3127dab6a218800cf19",
+     "name": "SHA256SUMS",
+     "size": 463
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.24.1"
+  },
+  {
+   "date": "2026-11-07",
+   "files": [
+    {
+     "digest": "sha256:bb81a87ca8f7e89ab1a822152718a5b859f0d5b0e21477d9a90f1dc9081a4faf",
+     "name": "GUIDES.BIN",
+     "size": 15716
+    },
+    {
+     "digest": "sha256:6932bfb806aeb5dd7f62076b7aab348463f15a4ef0585d73dc62701bf32cf90e",
+     "name": "LABELS.BIN",
+     "size": 7036
+    },
+    {
+     "digest": "sha256:7527b0fc417a7fab051c41ea7bc4a0bc5bd99fb434db0ee620e170c635bead0a",
+     "name": "patch.json",
+     "size": 19672
+    },
+    {
+     "digest": "sha256:2bb4dace18ff77a32def5a141621af8767a3206ad9fcff8f6d027f5352e27409",
+     "name": "SHA256SUMS",
+     "size": 463
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.22"
+  },
+  {
+   "date": "2026-11-07",
+   "files": [
+    {
+     "digest": "sha256:d991fecd4f479a9ce2387d3f93a3fa3547bc1de9da5fd57080b69a536f25a6de",
+     "name": "GUIDES.BIN",
+     "size": 15676
+    },
+    {
+     "digest": "sha256:73a28cb97682ed1598d77c46d6c6a7de7cf979365a51fbf83c8c1b00a801c6ea",
+     "name": "LABELS.BIN",
+     "size": 6496
+    },
+    {
+     "digest": "sha256:e68bc85f96aaa2106bdbbb919c6935140f2068310d8b341021e5891c4a8ebc4c",
+     "name": "patch.json",
+     "size": 19551
+    },
+    {
+     "digest": "sha256:9eb112c187ecb1f94e5b136c2deb77b5e6f4e4bee4c083ebfc326bb511ab2a48",
+     "name": "SHA256SUMS",
+     "size": 463
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.21"
+  },
+  {
+   "date": "2026-11-06",
+   "files": [
+    {
+     "digest": "sha256:ea1b900997ae5a70c433145b8380b289577b7cc7032412d0c165713a8611a5fd",
+     "name": "GUIDES.BIN",
+     "size": 13368
+    },
+    {
+     "digest": "sha256:4fdee1ffb12020f6fc77a15793cd37a0ede97f52fcb797450dab7e3156e57326",
+     "name": "LABELS.BIN",
+     "size": 5686
+    },
+    {
+     "digest": "sha256:d8026092d50e47ab5121860760658b7997b9d3cf007ec2e861350cf389127aaf",
+     "name": "patch.json",
+     "size": 18971
+    },
+    {
+     "digest": "sha256:016efcd1056b4520e25094dcd49065255e8c7ccfdf7e7a29279a9b47f3eb562d",
+     "name": "SHA256SUMS",
+     "size": 414
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.20"
+  },
+  {
+   "date": "2026-11-06",
+   "files": [
+    {
+     "digest": "sha256:fdbc7c1fa1165f2379625535ffb8b97047ee606c8cf16472a912cd0d9cf56e0c",
+     "name": "GUIDES.BIN",
+     "size": 12960
+    },
+    {
+     "digest": "sha256:34af791fc711abc7de5127e556325ee2795a55347444ee93e621468de97fea94",
+     "name": "patch.json",
+     "size": 17727
+    },
+    {
+     "digest": "sha256:9f7a5e09ba7e2b970553519c559e96bf4347856cbdcdd99189aace7cb85a45b0",
+     "name": "SHA256SUMS",
+     "size": 330
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.19"
+  },
+  {
+   "date": "2026-11-05",
+   "files": [
+    {
+     "digest": "sha256:54f86f6326d9878c4328efd40f4b1a706bae6738dbd90a72a2c7d03c3aaffee1",
+     "name": "GUIDES.BIN",
+     "size": 13576
+    },
+    {
+     "digest": "sha256:ebc169f9874c227d4c65b0067f6c3e5268f9d94821e56401b3aa5a75dbdcf1d7",
+     "name": "patch.json",
+     "size": 20634
+    },
+    {
+     "digest": "sha256:4962eabe645da875ffb84e177b8817b6b748a8c2e10850ba8ed5daa137a30220",
+     "name": "SHA256SUMS",
+     "size": 330
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.18"
+  },
+  {
+   "date": "2026-11-05",
+   "files": [
+    {
+     "digest": "sha256:54f86f6326d9878c4328efd40f4b1a706bae6738dbd90a72a2c7d03c3aaffee1",
+     "name": "GUIDES.BIN",
+     "size": 13576
+    },
+    {
+     "digest": "sha256:c31149a1735199e7c2ebaf82b4bc88f4a2849ffcb82dc1842ba6ab77128fdce2",
+     "name": "patch.json",
+     "size": 20623
+    },
+    {
+     "digest": "sha256:5a375795407dacbbc954a087c51028d04694a8db944c29e19908b571663472ab",
+     "name": "SHA256SUMS",
+     "size": 330
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.17"
+  },
+  {
+   "date": "2026-11-05",
+   "files": [
+    {
+     "digest": "sha256:54f86f6326d9878c4328efd40f4b1a706bae6738dbd90a72a2c7d03c3aaffee1",
+     "name": "GUIDES.BIN",
+     "size": 13576
+    },
+    {
+     "digest": "sha256:228195b3bf86ab973f97e597b0c027fb67e49c3382b60fa30354f2015ac7e928",
+     "name": "patch.json",
+     "size": 19909
+    },
+    {
+     "digest": "sha256:78fbc5c79e3a459865e22843784be048971d45216469e901819494efe2e2af2c",
+     "name": "SHA256SUMS",
+     "size": 330
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.16"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.androidfanman-caduceus-om3",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "06335ddcf93953fd11f117d64c0cb84f8f334d4e",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-23",
+   "name": "v0.42-beta"
+  },
+  {
+   "commit": "ceb743e0eb46751db24f12fec8abf27799058bc9",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-23",
+   "name": "v0.41.1-sd"
+  },
+  {
+   "commit": "11485fc542d0f35c899f94baca44d772adc56bf6",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-23",
+   "name": "v0.41.1"
+  },
+  {
+   "commit": "9c1aef52ed7ab76e0aa7189bf0056cd9df47e8d0",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-23",
+   "name": "v0.41"
+  },
+  {
+   "commit": "92c33cfdfd4db6f55873ca0f2127c49720caafab",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-23",
+   "name": "v0.41-beta9.1"
+  },
+  {
+   "commit": "71f9d8b3d5809871335d734e7679c53fe9d1b431",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-23",
+   "name": "v0.41-beta9"
+  },
+  {
+   "commit": "cb5cb3c5e252253805dec9600965cd0acb63ab87",
+   "date": "2026-12-06",
+   "first_seen": "2026-12-23",
+   "name": "v0.41-beta8"
+  },
+  {
+   "commit": "aa3b17b44e07877ef5a191da9bb77b64a7df4347",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-23",
+   "name": "v0.41-beta7"
+  },
+  {
+   "commit": "ee43ff1459705dc7306ec3249ddb54f180a8c4f3",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-23",
+   "name": "v0.41-beta6"
+  },
+  {
+   "commit": "79c677c911b2fded30bbf6f832b34c87ac6e90e6",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-23",
+   "name": "v0.41-beta5"
+  },
+  {
+   "commit": "66c41670b1abff2885d440d910d103dbfa8eadbe",
+   "date": "2026-11-27",
+   "first_seen": "2026-12-23",
+   "name": "v0.41-beta4"
+  },
+  {
+   "commit": "c038fa6491d13f21908d3f06fe097b35fac553dc",
+   "date": "2026-11-26",
+   "first_seen": "2026-12-23",
+   "name": "v0.41-beta3"
+  },
+  {
+   "commit": "c82deeaa0cd510d1a13efa0b988495dfc6451cbe",
+   "date": "2026-11-26",
+   "first_seen": "2026-12-23",
+   "name": "v0.41-beta2"
+  },
+  {
+   "commit": "27f155364d6b445ee72f647793e91e0cfad1b23f",
+   "date": "2026-11-24",
+   "first_seen": "2026-12-23",
+   "name": "v0.41-beta"
+  },
+  {
+   "commit": "8876a94774602de44fb2c93bc65001593574d3e7",
+   "date": "2026-11-23",
+   "first_seen": "2026-12-23",
+   "name": "v0.41-alpha"
+  },
+  {
+   "commit": "ffe1de9b1d83d5abfb59387eb2e9a8f0926c1090",
+   "date": "2026-11-23",
+   "first_seen": "2026-12-23",
+   "name": "v0.40.3"
+  },
+  {
+   "commit": "45706369aa922dfeeccf7d60a9721e0b9f3fcc43",
+   "date": "2026-11-21",
+   "first_seen": "2026-12-23",
+   "name": "v0.40.3-beta4"
+  },
+  {
+   "commit": "5a74a6074a96488dbf2ce03e13a370586a93ff6d",
+   "date": "2026-11-21",
+   "first_seen": "2026-12-23",
+   "name": "v0.40.3-beta3"
+  },
+  {
+   "commit": "42ec22c6ca5fa9e5b1b5ec7460e4a4ae6309c1f5",
+   "date": "2026-11-20",
+   "first_seen": "2026-12-23",
+   "name": "v0.40.3-beta2"
+  },
+  {
+   "commit": "ceb6d17ea83a465c49704eb82a1ae83cbbe91b46",
+   "date": "2026-11-20",
+   "first_seen": "2026-12-23",
+   "name": "v0.40.3-beta"
+  },
+  {
+   "commit": "9fc2dc1411e15cca898654842b710dc00f3a0817",
+   "date": "2026-11-19",
+   "first_seen": "2026-12-23",
+   "name": "v0.40.2"
+  },
+  {
+   "commit": "69e3438e087a8f5620c222b36c2d765b0ee6046b",
+   "date": "2026-11-19",
+   "first_seen": "2026-12-23",
+   "name": "v0.40.1"
+  },
+  {
+   "commit": "ad6c7a54605f10bd5a2b5a80406247a44a2c3da1",
+   "date": "2026-11-19",
+   "first_seen": "2026-12-23",
+   "name": "v0.40-beta3"
+  },
+  {
+   "commit": "bce5bd5973f33f1ff56a62bed012b2ebfc339037",
+   "date": "2026-11-19",
+   "first_seen": "2026-12-23",
+   "name": "v0.40"
+  },
+  {
+   "commit": "d0bfd036cbea00e7e494c7be3c04a28f2c44f806",
+   "date": "2026-11-18",
+   "first_seen": "2026-12-23",
+   "name": "v0.40-beta2"
+  },
+  {
+   "commit": "3e33405cb8367f450469f62ef698c495102b5f8b",
+   "date": "2026-11-18",
+   "first_seen": "2026-12-23",
+   "name": "v0.40-beta"
+  },
+  {
+   "commit": "a2551d07eb540e2defdaa2e8387e3826a36229e8",
+   "date": "2026-11-17",
+   "first_seen": "2026-12-23",
+   "name": "v0.40-alpha"
+  },
+  {
+   "commit": "6609debd11ef38eee5cbc7c6c11f402dff9f30ff",
+   "date": "2026-11-17",
+   "first_seen": "2026-12-23",
+   "name": "v0.30.4-alpha"
+  },
+  {
+   "commit": "ad6863119b809b56bfc834624d592c628d47a3f1",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-23",
+   "name": "v0.30.3"
+  },
+  {
+   "commit": "ff37083807253e538ddc80a878a720e14972e706",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-23",
+   "name": "v0.30.2"
+  },
+  {
+   "commit": "91ca69d9985145ff10b6d945a9d0be0ee8db5369",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-23",
+   "name": "v0.30.1"
+  },
+  {
+   "commit": "5320b9c70883bc65dafbd1139cda598206f9dc11",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-23",
+   "name": "v0.30"
+  },
+  {
+   "commit": "c209b69210d6fd5906c14ef57675760e7db914d9",
+   "date": "2026-11-15",
+   "first_seen": "2026-12-23",
+   "name": "v0.29.5"
+  },
+  {
+   "commit": "79fb57e57ae7a34328c9248a2280e39eb1671a7e",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-23",
+   "name": "v0.29.4"
+  },
+  {
+   "commit": "450bfa20977d6d6158404b3d76d1f9449d7892ba",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-23",
+   "name": "v0.29.3"
+  },
+  {
+   "commit": "f3f68ea672113bc1185d2936ebe140741f71ada8",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-23",
+   "name": "v0.29.2"
+  },
+  {
+   "commit": "38a2ffa3ccefc61b927a1cd5538af708b53f0878",
+   "date": "2026-11-13",
+   "first_seen": "2026-12-23",
+   "name": "v0.29.1"
+  },
+  {
+   "commit": "5d039de79112f8164e84d45c4ceaaf77d5980d68",
+   "date": "2026-11-13",
+   "first_seen": "2026-12-23",
+   "name": "v0.29-beta"
+  },
+  {
+   "commit": "9928b0a64ca98f8b4490300bbf7b0192eafa8b18",
+   "date": "2026-11-13",
+   "first_seen": "2026-12-23",
+   "name": "v0.29"
+  },
+  {
+   "commit": "d78705a506a81a590ddca508a1e61409be03cd1a",
+   "date": "2026-11-12",
+   "first_seen": "2026-12-23",
+   "name": "v0.28-alpha"
+  },
+  {
+   "commit": "4d19d3d8b4b54aeac8c39de530ee3cbab2badf60",
+   "date": "2026-11-12",
+   "first_seen": "2026-12-23",
+   "name": "v0.28"
+  },
+  {
+   "commit": "a36eba96f5f38dd516dea91ca8e23d79971a6e0d",
+   "date": "2026-11-11",
+   "first_seen": "2026-12-23",
+   "name": "v0.27.1"
+  },
+  {
+   "commit": "9b15f00f651b27ddc82d644e12208b6bd53bfbdf",
+   "date": "2026-11-11",
+   "first_seen": "2026-12-23",
+   "name": "v0.27"
+  },
+  {
+   "commit": "f958fdb702455c26decfae6bf1919b1058067c8e",
+   "date": "2026-11-09",
+   "first_seen": "2026-12-23",
+   "name": "v0.26.2"
+  },
+  {
+   "commit": "c0d64559e17ff6235dc5fad2c076bc03d06c8bf1",
+   "date": "2026-11-09",
+   "first_seen": "2026-12-23",
+   "name": "v0.26.1"
+  },
+  {
+   "commit": "0c808dd96a8b5002a17a937c9c936d55fe9ff92e",
+   "date": "2026-11-09",
+   "first_seen": "2026-12-23",
+   "name": "v0.26"
+  },
+  {
+   "commit": "514a3513ce60cb23adcae2d05c5426efa4d6a039",
+   "date": "2026-11-09",
+   "first_seen": "2026-12-23",
+   "name": "v0.25"
+  },
+  {
+   "commit": "015947a6977d8e73351e7144910acf9fbb90c5d3",
+   "date": "2026-11-08",
+   "first_seen": "2026-12-23",
+   "name": "v0.24.1"
+  },
+  {
+   "commit": "a0cac420f847d6b6843bee170b33179843a4d306",
+   "date": "2026-11-08",
+   "first_seen": "2026-12-23",
+   "name": "v0.24"
+  },
+  {
+   "commit": "301d361529978e1a11681988e7f137d3407810ee",
+   "date": "2026-11-07",
+   "first_seen": "2026-12-23",
+   "name": "v0.22"
+  },
+  {
+   "commit": "6c02ee6b6b3ce29b9dd96bae19b93fe2c3003717",
+   "date": "2026-11-06",
+   "first_seen": "2026-12-23",
+   "name": "v0.21"
+  },
+  {
+   "commit": "daa453bfa05f9191f7e681b81f2ff7f1da7745eb",
+   "date": "2026-11-05",
+   "first_seen": "2026-12-23",
+   "name": "v0.20"
+  },
+  {
+   "commit": "daa453bfa05f9191f7e681b81f2ff7f1da7745eb",
+   "date": "2026-11-05",
+   "first_seen": "2026-12-23",
+   "name": "v0.19"
+  },
+  {
+   "commit": "d1df75663d7c5dbb9728e5bcead89a4719782719",
+   "date": "2026-11-05",
+   "first_seen": "2026-12-23",
+   "name": "v0.18"
+  },
+  {
+   "commit": "27fa89f5e1a8a68e81a455e4a695ae3462c5680e",
+   "date": "2026-11-05",
+   "first_seen": "2026-12-23",
+   "name": "v0.17"
+  },
+  {
+   "commit": "cd9a0b46968f4f96c20f353c8085047bce4434e2",
+   "date": "2026-11-05",
+   "first_seen": "2026-12-23",
+   "name": "v0.16"
+  }
+ ]
+}

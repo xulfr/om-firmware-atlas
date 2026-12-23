@@ -1,0 +1,540 @@
+{
+ "branches": [
+  "chore/host-housekeeping",
+  "chore/todo-and-audit-ends",
+  "ci/drop-unused-apt-sources",
+  "ci/flash-sign",
+  "ci/release-checks-parallel",
+  "ci/scope-pr-checks",
+  "cli/allow-setting-161",
+  "cli/camconnect",
+  "cli/camera-flash",
+  "cli/camera-state",
+  "cli/root-entry",
+  "docs/agy-flash-review",
+  "docs/landscape-2026-12-21",
+  "docs/pr-template-demo",
+  "docs/readme-emulator",
+  "docs/readme-testing-reword",
+  "docs/release-prep",
+  "docs/webcam-camera-log",
+  "exp/rawtherapee-develop",
+  "exp/usb-flash-check",
+  "exp/usb-reboot-probe",
+  "feat/allow-proven-cmds",
+  "feat/app-review-fixes",
+  "feat/camera-api",
+  "feat/camera-extension",
+  "feat/lut-camera-check",
+  "feat/lut-camera-check-mtp",
+  "feat/lut-camera-mtp",
+  "feat/myset-cycle",
+  "feat/rawtherapee-films",
+  "feat/release-panel-10",
+  "feat/site-docs",
+  "feat/usb-flash-mtp",
+  "feat/usb-live-view",
+  "feat/usb-switch",
+  "feat/webcam-12-screen-task",
+  "feat/webcam-controls",
+  "fix/camera-log-read-only",
+  "fix/ci-firmware-scope",
+  "fix/dmg-attach-wait",
+  "fix/hookcheck-host-test",
+  "fix/lut-fit",
+  "fix/lut-fit-reland",
+  "fix/lut-haldclut",
+  "fix/pin-hole-film-wb",
+  "fix/pre-release-review",
+  "fix/screen-usb-screen-only",
+  "fix/soak-044",
+  "fix/storage-open-session",
+  "fix/webcam-screen-dark",
+  "fix/wrap-stall",
+  "local/webcam-7-pin-hole-wb",
+  "local/webcam-mac-session",
+  "main",
+  "pr-media/site-docs",
+  "pr-media/webcam-controls",
+  "rebuild/camera-foundation",
+  "rebuild/webcam",
+  "revert/lut-fit-until-camera",
+  "test/run-side-effects",
+  "test/webcam-5-regression"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "cfu288/EPM2Mod",
+ "head": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+ "head_date": "2026-12-23",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-11",
+   "files": [
+    {
+     "digest": "sha256:3c7d38387e8206b674cf6a0dc8521211de31e257e5669a6f2e410e5be7ca27c1",
+     "name": "EPM2Mod-2026.12.11.dmg",
+     "size": 797142
+    },
+    {
+     "digest": "sha256:cdef9c6d6b57712b7bb23ad3c5a2a2522cdef929143afded8af1246e8f1af339",
+     "name": "EPM2Mod-2026.12.11.zip",
+     "size": 628874
+    }
+   ],
+   "prerelease": false,
+   "tag": "v2026.12.11"
+  },
+  {
+   "date": "2026-12-11",
+   "files": [
+    {
+     "digest": "sha256:505a036bb05493005ef7d7b9b74fe8cd22ff5cda9d43316ce3173bc6d23989fd",
+     "name": "EPM2Mod-2026.12.11-rc.1.dmg",
+     "size": 797104
+    },
+    {
+     "digest": "sha256:b2a602db5524a3b2c2e7741c8626fc197b398e9e61e60c374ccbbd3d4a8938f0",
+     "name": "EPM2Mod-2026.12.11-rc.1.zip",
+     "size": 630367
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.12.11-rc.1"
+  },
+  {
+   "date": "2026-12-02",
+   "files": [
+    {
+     "digest": "sha256:036c76ed4a3e1d26fb2e74a411cfa519424572543420e6bb64ea756bbde1889f",
+     "name": "EPM2Mod-2026.12.02-rc.1.dmg",
+     "size": 838255
+    },
+    {
+     "digest": "sha256:99acd78aafb5ec5be5727a34316ba93a24efe7fb19d86aaace3019b74602c5f4",
+     "name": "EPM2Mod-2026.12.02-rc.1.zip",
+     "size": 504113
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.12.02-rc.1"
+  },
+  {
+   "date": "2026-11-30",
+   "files": [
+    {
+     "digest": "sha256:dada57a81e0f95e8bb54b70ea7cc1a3df7a715eabc3d5cb1613d8284409498e8",
+     "name": "EPM2Mod-2026.11.30.dmg",
+     "size": 830061
+    },
+    {
+     "digest": "sha256:b65c649f8d0aa68186255494ffaa76a315b42cb375e8e519743cd28e85b1aa2d",
+     "name": "EPM2Mod-2026.11.30.zip",
+     "size": 490916
+    }
+   ],
+   "prerelease": false,
+   "tag": "v2026.11.30"
+  },
+  {
+   "date": "2026-11-30",
+   "files": [
+    {
+     "digest": "sha256:2b4edbe727e43dbfabc9b2a050560adbbf7281e3e566c956c9f72a6add659d98",
+     "name": "EPM2Mod-2026.11.30-rc.1.dmg",
+     "size": 830274
+    },
+    {
+     "digest": "sha256:dbcdbff0acc9ec03d0919316f42d8a238ef22f5670423eef109b804c7d61c194",
+     "name": "EPM2Mod-2026.11.30-rc.1.zip",
+     "size": 492140
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.30-rc.1"
+  },
+  {
+   "date": "2026-11-29",
+   "files": [
+    {
+     "digest": "sha256:30d2314cfced32e4a73a444c5f6ff03f13948a5100521956e55b15e1b87cc41c",
+     "name": "EPM2Mod-2026.11.29-rc.2.dmg",
+     "size": 839908
+    },
+    {
+     "digest": "sha256:8294a449bd9d81743a2fef1b64404de5d000cdcf7cb339c284425e414b3b7b1b",
+     "name": "EPM2Mod-2026.11.29-rc.2.zip",
+     "size": 491981
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.29-rc.2"
+  },
+  {
+   "date": "2026-11-29",
+   "files": [
+    {
+     "digest": "sha256:9e379613d755a925d254f9cf1e3702fb05fafc4aadd824e838858b28e8476051",
+     "name": "EPM2Mod-2026.11.29-rc.1.dmg",
+     "size": 848087
+    },
+    {
+     "digest": "sha256:a59438d51b3c6a3923e9c33d182e64d45469ec8fb8ea93da3d14330a2539cb40",
+     "name": "EPM2Mod-2026.11.29-rc.1.zip",
+     "size": 491025
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.29-rc.1"
+  },
+  {
+   "date": "2026-11-28",
+   "files": [
+    {
+     "digest": "sha256:37d70015e9b9dadab4d9cf695e3791f73b6ff5b1c468ec133ee5a7ed7e93234b",
+     "name": "EPM2Mod-2026.11.28-rc.1.dmg",
+     "size": 863782
+    },
+    {
+     "digest": "sha256:d8eaf0534bcc6fc98f3b0848d23e23988af7f73f3efa0cec3181f5f013ca5ac8",
+     "name": "EPM2Mod-2026.11.28-rc.1.zip",
+     "size": 484920
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.28-rc.1"
+  },
+  {
+   "date": "2026-11-25",
+   "files": [
+    {
+     "digest": "sha256:202d2fd8e962ea70636887369c54513961872c032ce6e907edc487d62883d239",
+     "name": "EPM2Mod-2026.11.25-rc.1.dmg",
+     "size": 1189767
+    },
+    {
+     "digest": "sha256:fa59a9bd4ab3d731a8bc4f6686c063c068ed849541517b26323291eefecacbe1",
+     "name": "EPM2Mod-2026.11.25-rc.1.zip",
+     "size": 471706
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.25-rc.1"
+  },
+  {
+   "date": "2026-11-23",
+   "files": [
+    {
+     "digest": "sha256:db2b3029027e37969f4bada6548c250d69e64076b8028f9bb47cb56737c67a62",
+     "name": "EPM2Mod-2026.11.20.dmg",
+     "size": 1185507
+    },
+    {
+     "digest": "sha256:d078804aebbd0ea23b194f9517a6f4d48991c34196b259589263911a74ecdb68",
+     "name": "EPM2Mod-2026.11.20.zip",
+     "size": 466531
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.20-rc.6"
+  },
+  {
+   "date": "2026-11-22",
+   "files": [
+    {
+     "digest": "sha256:22e80be5cf2bfe1f1d41965381fca01e1b479527f15875ac843269c79e9449d8",
+     "name": "EPM2Mod-2026.11.20-rc.5.dmg",
+     "size": 1169258
+    },
+    {
+     "digest": "sha256:931c4bbd8e55ef04d1306f70680007a65c2f54509aec962aedd54c26cf1f51ef",
+     "name": "EPM2Mod-2026.11.20-rc.5.zip",
+     "size": 466186
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.20-rc.5"
+  },
+  {
+   "date": "2026-11-22",
+   "files": [
+    {
+     "digest": "sha256:8c10ef6c9e65d88ace23cc1cc448b265bc5a6d7d3fbcefbc2cbee6ef7e47f4e2",
+     "name": "EPM2Mod-2026.11.20-rc.4.dmg",
+     "size": 1169233
+    },
+    {
+     "digest": "sha256:4fca6f909457a0a65ff0768c29e45a85667db137430ce4ce1e41e9c03ccc3649",
+     "name": "EPM2Mod-2026.11.20-rc.4.zip",
+     "size": 466265
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.20-rc.4"
+  },
+  {
+   "date": "2026-11-22",
+   "files": [
+    {
+     "digest": "sha256:443bbfea161c1262406408690abb1b0023a4f0fff42b4cfd2593431fb4558902",
+     "name": "EPM2Mod-2026.11.20-rc.3.zip",
+     "size": 466095
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.20-rc.3"
+  },
+  {
+   "date": "2026-11-22",
+   "files": [
+    {
+     "digest": "sha256:25540fecc9608bc6d599a90d286df11a16c8250cf96b2a5bef1541e26972e925",
+     "name": "EPM2Mod-2026.11.20-pana-ring-probe.1.dmg",
+     "size": 1171180
+    },
+    {
+     "digest": "sha256:a3afce4ce4dceaabb345f333f0923a058236a966808036168b23689ebd8fea87",
+     "name": "EPM2Mod-2026.11.20-pana-ring-probe.1.zip",
+     "size": 472079
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.20-pana-ring-probe.1"
+  },
+  {
+   "date": "2026-11-21",
+   "files": [
+    {
+     "digest": "sha256:1dfda57f376be66a3eff98b4f78cddb3a4d73df50b4f53b37435af78725fa87b",
+     "name": "EPM2Mod-2026.11.20-rc.2.zip",
+     "size": 463701
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.20-rc.2"
+  },
+  {
+   "date": "2026-11-20",
+   "files": [
+    {
+     "digest": "sha256:9dc4c9e3b4bee3f3e5dc99b1fad891f93119aaed0352f3d31e474107811ccfcf",
+     "name": "EPM2Mod-2026.11.20-rc.1.zip",
+     "size": 484201
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.20-rc.1"
+  },
+  {
+   "date": "2026-11-20",
+   "files": [
+    {
+     "digest": "sha256:333f57006d212df2f159872c3a056629e62bf17323ffdc5c91ab850c41ba272a",
+     "name": "EPM2Mod-2026.11.19-rc.4.zip",
+     "size": 463539
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.19-rc.4"
+  },
+  {
+   "date": "2026-11-19",
+   "files": [
+    {
+     "digest": "sha256:fce2a28128b5535d79e0722f394ad7ec2cc253c7ed7dda66bcd9f7ce341c2917",
+     "name": "EPM2Mod-2026.11.19-rc.3.zip",
+     "size": 463539
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.19-rc.3"
+  },
+  {
+   "date": "2026-11-19",
+   "files": [
+    {
+     "digest": "sha256:82f2d723e48e843b65135126f86399b917e2af325f1f33aa89083e8e27e17838",
+     "name": "EPM2Mod-2026.11.19-rc.2.zip",
+     "size": 454292
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.19-rc.2"
+  },
+  {
+   "date": "2026-11-19",
+   "files": [
+    {
+     "digest": "sha256:0265c253896381f5acb33e99046141a46f4f5fa621449c481617b10290783a96",
+     "name": "EPM2Mod-2026.11.19-rc.1.zip",
+     "size": 428142
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.19-rc.1"
+  },
+  {
+   "date": "2026-11-18",
+   "files": [
+    {
+     "digest": "sha256:b9632fb9c7ba8878f14feaa2d029ff359561a049962bfed746e142c2868e3c86",
+     "name": "EPM2Mod-2026.11.18-rc.2.zip",
+     "size": 420477
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.18-rc.2"
+  },
+  {
+   "date": "2026-11-18",
+   "files": [
+    {
+     "digest": "sha256:d3cf87276f625d6d8efef167952378cca9166c07c8ca7b965bee44c338123a82",
+     "name": "EPM2Mod-2026.11.18-rc.1.zip",
+     "size": 471686
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.11.18-rc.1"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.cfu288-epm2mod",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "a7ece33b011ce9a948b757597bc4677ae87e0cdf",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-23",
+   "name": "v2026.12.11-rc.1"
+  },
+  {
+   "commit": "a7ece33b011ce9a948b757597bc4677ae87e0cdf",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-23",
+   "name": "v2026.12.11"
+  },
+  {
+   "commit": "1a491e2a341a667bee605d041252389e422f36c3",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-23",
+   "name": "v2026.12.02-rc.1"
+  },
+  {
+   "commit": "c08e82b6ba545e8e888bbed54927a00a0864f5ab",
+   "date": "2026-11-29",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.30-rc.1"
+  },
+  {
+   "commit": "c08e82b6ba545e8e888bbed54927a00a0864f5ab",
+   "date": "2026-11-29",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.30"
+  },
+  {
+   "commit": "a1fb3de2ac391fe3f88f00152f8d3ea047fd9e96",
+   "date": "2026-11-29",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.29-rc.2"
+  },
+  {
+   "commit": "dacf24409b7cb6d40d43baddf8b9bab862180e6f",
+   "date": "2026-11-28",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.29-rc.1"
+  },
+  {
+   "commit": "276b479292e54f748e1ceeaf71fead3875d1e353",
+   "date": "2026-11-28",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.28-rc.1"
+  },
+  {
+   "commit": "3b6827892ed4f031a72acb7fec4496aaf9a29348",
+   "date": "2026-11-25",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.25-rc.1"
+  },
+  {
+   "commit": "a7a9ce5b64036d8c37e759c3e0eb61b63843deed",
+   "date": "2026-11-23",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.20-rc.6"
+  },
+  {
+   "commit": "dd28ebcfa02c109dd55f168894e69d3a874a2bec",
+   "date": "2026-11-22",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.20-rc.5"
+  },
+  {
+   "commit": "ea9916923bca73c8c99dd46cfb40981cd3201497",
+   "date": "2026-11-22",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.20-rc.4"
+  },
+  {
+   "commit": "116da4b04eaa09ad7a2b8bdc960cfdadb51629f1",
+   "date": "2026-11-22",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.20-rc.3"
+  },
+  {
+   "commit": "475486f4d581d090162ea9f733fb31e05bc6e08a",
+   "date": "2026-11-22",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.20-pana-ring-probe.1"
+  },
+  {
+   "commit": "b34b832030933bebb22e8caa8d225c4dac4663d5",
+   "date": "2026-11-21",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.20-rc.2"
+  },
+  {
+   "commit": "40a1b0241a85f0d93828cf6aa8d9b276a672e893",
+   "date": "2026-11-20",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.20-rc.1"
+  },
+  {
+   "commit": "287ee15adfaa53094086ad69be22fc6857549fa5",
+   "date": "2026-11-20",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.19-rc.4"
+  },
+  {
+   "commit": "04cf4374febc8a64d82f7de57592b7d28c30cfe2",
+   "date": "2026-11-19",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.19-rc.3"
+  },
+  {
+   "commit": "032a3d0d227f159c36f2fd98c3a78ea77d3a0098",
+   "date": "2026-11-19",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.19-rc.2"
+  },
+  {
+   "commit": "6d0be90bb79131c1258a2094c91ab8a28775f9e7",
+   "date": "2026-11-19",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.19-rc.1"
+  },
+  {
+   "commit": "cd6fcbf5ca1beb14aae23c318780674272a1a8d0",
+   "date": "2026-11-18",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.18-rc.2"
+  },
+  {
+   "commit": "a353172e051104dd38991807bf6dfe5cbd3c8d59",
+   "date": "2026-11-18",
+   "first_seen": "2026-12-23",
+   "name": "v2026.11.18-rc.1"
+  }
+ ]
+}

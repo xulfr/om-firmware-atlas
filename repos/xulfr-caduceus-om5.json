@@ -1,0 +1,85 @@
+{
+ "branches": [
+  "ccr-dd0c03c5-xb0xh1",
+  "claude/busy-goodall-rmy6ce",
+  "claude/cp-grain-experiment",
+  "claude/gracious-hawking-m2yccw",
+  "claude/project-thread-0067n2",
+  "claude/project-thread-6kpmhg",
+  "claude/project-thread-6w48dv",
+  "claude/project-thread-6z22f0",
+  "claude/project-thread-78tko0",
+  "claude/project-thread-by5158",
+  "claude/project-thread-c31l1v",
+  "claude/project-thread-egvqa4",
+  "claude/project-thread-i7uf63",
+  "claude/project-thread-iuzlez",
+  "claude/project-thread-l4t1xk",
+  "claude/project-thread-mnb854",
+  "claude/project-thread-qrkgxt",
+  "claude/project-thread-sgr7pu",
+  "claude/project-thread-tkhbc9",
+  "claude/project-thread-ubf7yn",
+  "claude/project-thread-xponuh",
+  "claude/project-thread-zmngwl",
+  "looklab-cube-groundwork",
+  "main",
+  "xulfr-patch-1"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "xulfr/caduceus-om5",
+ "head": "e1c6904d320be1418fcc07aa96caf2d1bffe972e",
+ "head_date": "2026-12-22",
+ "observed_on": "2026-12-23",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-22",
+   "files": [
+    {
+     "digest": "sha256:1b41dcbb6b29e6ff7365057fa995d27890dc18c01877bd4e5f0a1e399660d94c",
+     "name": "caduceus-om5-v0.3.0-alpha1-card.zip",
+     "size": 3021203
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.3.0-alpha1"
+  },
+  {
+   "date": "2026-11-20",
+   "files": [],
+   "prerelease": true,
+   "tag": "v0.2.0-alpha1"
+  },
+  {
+   "date": "2026-11-16",
+   "files": [],
+   "prerelease": true,
+   "tag": "v0.1.0-alpha12"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.xulfr-caduceus-om5",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "ac2a0e07b91d3a84c031b75602a951ab3e7b18db",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "name": "v0.3.0-alpha1"
+  },
+  {
+   "commit": "4c1e0e53ca9bc5ea5005f268d5ba7953dc4a42d1",
+   "date": "2026-11-20",
+   "first_seen": "2026-12-23",
+   "name": "v0.2.0-alpha1"
+  },
+  {
+   "commit": "ff4967d93f9b0dd20da0aa7fefc46a87fa4b80da",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-23",
+   "name": "v0.1.0-alpha12"
+  }
+ ]
+}
