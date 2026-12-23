@@ -2,16 +2,16 @@
 
 # LookLab import and preview updates
 
-Upstream changelog for LookLab's multi-photo previews, card curves and recipe JSON, saved film sims, kept photos, photo code om3.2 and the Film Rolls export of 2026-11-26.
+Upstream changelog, with LookLab's multi-photo previews, card curves, recipe JSON, saved film sims and kept photos. The Film Rolls export was removed on 2026-12-21.
 
-**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/b189b954e70ed0f8c26be6db03c8841f247b7f51/CHANGELOG.md)**
+**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/CHANGELOG.md)**
 
 **Kind:** github file. **Locator:** CHANGELOG.md.
 
-**Revision / release:** `b189b954e70ed0f8c26be6db03c8841f247b7f51`. **Retrieved:** 2026-11-26. **Last source check:** 2026-11-26.
+**Revision / release:** `02f1feabcf6caede04fdabf682178aec236c6d78`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-26.
+[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-23.

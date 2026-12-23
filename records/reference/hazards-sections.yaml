@@ -242,3 +242,28 @@ records:
     summary: '[observed] OM-5 Mark II bootloader was readable and lacked write protection; boot ROM recovery access remains
       unknown.'
   conflicts: []
+- type: reference
+  id: reference.hazard.bare-cache-invalidate
+  title: Avoid the bare data-cache invalidate
+  summary: Discarding the data cache without writing it back can lose other pending writes.
+  topics:
+  - patching
+  last_reviewed: '2026-12-23'
+  category: hazard
+  firmware_ids:
+  - firmware.om5-ii-1100
+  - firmware.em5-iii-1700
+  note: The call is at 0x608442e6 on the OM-5 Mark II 1.1 and 0x61206a60 on the E-M5 III 1.7. On the OM-5 Mark II use the
+    clean and invalidate at 0x60844232 instead.
+  consequence: Lost writes, and possibly a restart.
+  symptoms:
+  - symptom.restart-in-use
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.gotchas
+    project_id: project.em5-iii-notes
+    summary: Read in both firmware files; the notes refuse the call in their mod checker. OMKit reports a camera reset during
+      a test on CPU 1, which the notes have not reproduced.
+  conflicts: []
+  detail:
+    source_ref: source.em5n.gotchas

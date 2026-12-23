@@ -21,15 +21,15 @@ Model E140
 
 Film looks in video, XPan 65:24 and 21:9, Film looks in the ART Filter menu.
 
-**v0.5.1** · Stock firmware 1.1
+**v0.5.2-rc1 (pre-release)** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release. See the camera report for [mvp_film_sims (Phase 4 step 6)](../evidence/em10-iv-caduceus-ladder.md).
 
-Build it yourself from the official 1.1 file. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Recording past 30 minutes is not tested, and time-lapse movies get no looks (#161).
+A test version: the notes say neither exact image had been flashed, and "For everyday use, stay on v0.5.1". The installer at this tag still builds v0.5.1.
 { .release-warning }
 
-[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1)
+[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc1)
 
 <div class="install-facts" markdown="1">
 

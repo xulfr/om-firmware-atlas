@@ -446,6 +446,7 @@ class AtlasTests(unittest.TestCase):
             self.upstream_repo(root, {"map.md": "# Map\n\nNew words.\n\n## Hooks\n\nAt 0x60012345.\n", "old.md": None})
             state = source_state(source, read)
             self.assertEqual(state["state"], "file-changed")
+            self.assertEqual(source_state(dict(source, tracked_ref=commit), read)["state"], "file-unchanged", "kept as history")
             self.assertIsNone(fact_state(row, source, state, read, {}))
             self.assertIn("no longer on the page", fact_state(dict(row, address=dict(value="0x60099999")), source, state, read, {}))
             self.assertIn("section gone-now has gone", fact_state(dict(row, detail=dict(section="gone-now")), source, state, read, {}))

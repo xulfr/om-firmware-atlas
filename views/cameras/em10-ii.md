@@ -42,6 +42,7 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 - **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
 - **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+- **Slowest shutter speed for ISO-Auto.** Sets the shutter speed at which ISO-Auto starts to raise ISO, on six older bodies.
 
 </details>
 

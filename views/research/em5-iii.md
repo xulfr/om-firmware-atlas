@@ -299,6 +299,7 @@ Results belong to the named project and package. Emulator output does not establ
 - [WB_MOV task entry](../reference/em5-iii-1700.wb-mov-task.md)
 - [Wi-Fi shell command handler](../reference/em5-iii-1700.wifi-shell-handler.md)
 - [Start or stop the ARM co-processor only between shots](../reference/hazard.arm-power-mid-shot.md)
+- [Avoid the bare data-cache invalidate](../reference/hazard.bare-cache-invalidate.md)
 - [Write card files with 8.3 names from cached heap buffers](../reference/hazard.card-file-names.md)
 - [Keep CPU reads of image memory below 0xc0000000](../reference/hazard.cpu-read-high-ram.md)
 - [Check image-engine records against the bridge's limits](../reference/hazard.engine-record-refused.md)

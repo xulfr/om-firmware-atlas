@@ -13,10 +13,10 @@ A loader flashed once, then core, modules and settings from the SD card. OM-5 Ma
 [Read the install guide](https://github.com/necrostaz/omkit/blob/main/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary }
 [Project home](https://github.com/necrostaz/omkit){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/necrostaz/omkit/issues){ .btn .btn-ghost }
-[The loader patch](https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/patch.md){ .btn .btn-ghost }
-[Architecture](https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/architecture.md){ .btn .btn-ghost }
-[Module SDK](https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/sdk.md){ .btn .btn-ghost }
-[OM-5 Mark II platform notes](https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/README.md){ .btn .btn-ghost }
+[The loader patch](https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/platform/om5m2/fw1100/patch.md){ .btn .btn-ghost }
+[Architecture](https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/architecture.md){ .btn .btn-ghost }
+[Module SDK](https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/sdk.md){ .btn .btn-ghost }
+[OM-5 Mark II platform notes](https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/platform/om5m2/README.md){ .btn .btn-ghost }
 
 </div>
 
@@ -31,7 +31,7 @@ A loader flashed once, then core, modules and settings from the SD card. OM-5 Ma
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 9 features, including Live ND32 and ND64 (LIVEND), Filters and favourites for film looks and Lenses on stills.
+**For this camera:** 11 features, including Live ND32 and ND64 (LIVEND), Filters and favourites for film looks and Lenses on stills.
 { .card-for }
 
 **Get it:** [v0.4.0](https://github.com/necrostaz/omkit/releases/tag/v0.4.0), 23 Dec 2026 · [Install guide](https://github.com/necrostaz/omkit/blob/main/docs/platform/om5m2/fw1100/install.md)
@@ -165,6 +165,30 @@ A public API table, headers and an example module HELLO for writing modules that
 ISP player, ISP fitter (.cube look to preset) and ISP neurofit (preset from RAW files and film scans, driven by an AI agent), run on a computer.
 
 [OM-5 Mark II](../cameras/om5-ii.md) · since v0.1.0
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Safe mode** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-safe-mode }
+
+Hold INFO while switching on to start OMKit without its modules, or OK to start the stock camera.
+
+[OM-5 Mark II](../cameras/om5-ii.md) · since v0.4.0
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Extensions and shared hooks** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-extensions-and-shared-hooks }
+
+Modules can share one hook, offer services to each other and add support for the camera from files in OMKIT\EXT. A checker script tests hook sites before a build runs.
+
+[OM-5 Mark II](../cameras/om5-ii.md) · since v0.4.0
 { .card-meta }
 
 </div>

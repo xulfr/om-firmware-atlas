@@ -17,8 +17,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/overview.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.container
@@ -47,8 +47,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/live-nd.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.gmn103.readme
@@ -69,8 +69,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/firmware/boot-and-sections.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.memory-map
@@ -79,8 +79,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/memory-map.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.recovery
@@ -89,8 +89,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/firmware/recovery.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.image-engine
@@ -99,8 +99,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/image-engine.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.sensor
@@ -149,8 +149,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/wifi-debug-shell.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.webcam
@@ -169,8 +169,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/reference/gotchas.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.patching
@@ -199,8 +199,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/bodies/comparison.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.hhhr
@@ -209,8 +209,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/hhhr.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.live-gnd
@@ -240,8 +240,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/af-detect.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.gmn103.ptrregs
@@ -284,9 +284,9 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/guides/drawing-to-the-screen.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
   published_on: null
-  last_reviewed: '2026-12-13'
+  last_reviewed: '2026-12-23'
   reuse_note: Attributed synthesis of upstream documentation.
 - type: source
   id: source.em5n.card-mods
@@ -296,8 +296,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/card-mods.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.display-controller
@@ -307,8 +307,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/vsc-display-controller.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.is-controller
@@ -340,4 +340,5 @@ records:
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/patches/focus-stacking-any-lens.md
   commit: 27aec486fe9c6732e35cc5ed575f0aa9a41193b4
+  tracked_ref: 27aec486fe9c6732e35cc5ed575f0aa9a41193b4
   last_reviewed: '2026-12-13'

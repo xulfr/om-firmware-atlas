@@ -31,7 +31,7 @@ Film simulations, interval shooting, focus peaking and a level gauge for the PEN
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 12 features, including Mysets on Fn and the top menu, Film simulations and Interval shooting.
+**For this camera:** 14 features, including Mysets on Fn and the top menu, Film simulations and Interval shooting.
 { .card-for }
 
 **Get it:** [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11), 11 Dec 2026 · [Install guide](https://github.com/cfu288/EPM2Mod/blob/main/README.md#install)
@@ -55,7 +55,7 @@ Not every limit can be lifted. A test build that raised the shutter limit to 1/8
 ### What it's working towards
 
 - Add Effects on film simulations, and a higher movie bit rate without the 29-minute limit.
-- The other E-PL6 additions, such as a small AF target and ISO LOW (a candidate since 2026-12-04), and a simple on-camera editor.
+- The other E-PL6 additions, such as a small AF target, and a simple on-camera editor.
 
 ## Features
 
@@ -201,6 +201,30 @@ Fn drives the lens to a preset focus distance so you can shoot without waiting f
 { .feature-head #feature-debug-log }
 
 A Custom Menu J row, Off by default, that writes EPM2LOG.BIN to the card for developers.
+
+[PEN E-PM2](../cameras/epm2.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Webcam for Mac** <span class="pill pill-in-development">In development</span>
+{ .feature-head #feature-webcam-for-mac }
+
+Streams 1920 x 1080 live view at 30 frames a second to video apps on a Mac over USB, with its own menu bar app. The build passed its camera test on 2026-12-15 but is not in a final release yet.
+
+[PEN E-PM2](../cameras/epm2.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Tethered shooting for Mac** <span class="pill pill-in-development">In development</span>
+{ .feature-head #feature-tethered-shooting-for-mac }
+
+Sends each photo over the USB cable to a folder on a Mac as you shoot. Newer than the v2026.12.11 release.
 
 [PEN E-PM2](../cameras/epm2.md)
 { .card-meta }
@@ -419,9 +443,9 @@ Unofficial and for the E-PM2 only; installing is at your own risk.
 
 ## Research notes
 
-The latest final release is v2026.12.11, which its notes call the camera-tested build. It adds Mysets on Fn and the top menu, snap focus (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix lenses), three more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge, focus peaking, Lowest S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured as not usable on 2026-12-04. The v2026.11.20 release is no longer published. The project calls the firmware unofficial and at the user's own risk.
+The latest final release is v2026.12.11, which its notes call the camera-tested build. It adds Mysets on Fn and the top menu, snap focus (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix lenses), three more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge, focus peaking, Lowest S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured as not usable on 2026-12-04. The v2026.11.20 release is no longer published. The project calls the firmware unofficial and at the user's own risk. Work since then adds a webcam and tethered shooting for a Mac, which are not in a final release yet.
 
-- [ISO LOW candidate (about ISO 100, as on the E-PL6) needs more camera tests. Two frames on 2026-12-05 gave one stop more exposure with EXIF ISO 100, but cannot rule out a higher sensor gain; M, highlights, ISO Auto, playback information and movie are untested.](https://github.com/cfu288/EPM2Mod/pull/43) — open; owner: not assigned here.
+- [ISO LOW (about ISO 100, as on the E-PL6) was taken out of the release build on 2026-12-10. The E-P5 design worked on the camera but costs highlights in the RAW; a design using the ISO 200 gain hung the camera on bursts, and a third gives JPEGs 0.2 to 0.7 stop too dark.](https://github.com/cfu288/EPM2Mod/pull/43) — paused; owner: not assigned here.
 
 ## Sources and record
 
@@ -452,5 +476,7 @@ The latest final release is v2026.12.11, which its notes call the camera-tested 
 - [E-PM2 1/8000 s shutter camera log](../sources/epm2.camera-log-ss8000.md)
 - [E-PM2 ISO LOW candidate camera log](../sources/epm2.camera-log-iso-low.md)
 - [EPM2Mod 2026.12.11 release notes](../sources/epm2.v20261211.md)
+- [EPM2Mod webcam guide](../sources/epm2.guide-webcam.md)
+- [EPM2Mod tethered shooting guide](../sources/epm2.guide-tethered.md)
 
-[Canonical record](../../records/projects/epm2mod.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/projects/epm2mod.yaml) · Substantively reviewed: 2026-12-23.

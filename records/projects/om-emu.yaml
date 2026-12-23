@@ -9,11 +9,12 @@ records:
   - source.emu.architecture
   - source.emu.readme-current
   - source.emu.modelcheck-nov19
+  - source.emu.mcp
   topics:
   - emulation
   - platform
   - tooling
-  last_reviewed: '2026-12-13'
+  last_reviewed: '2026-12-23'
   url: https://github.com/flatpanda/om-emu
   kind: emulator
   camera_ids: &id001
@@ -27,10 +28,10 @@ records:
   - camera.em1-iii
   - camera.em5-iii
   contribution_home: https://github.com/flatpanda/om-emu/issues
-  status_summary: These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what
-    results establish. Since 2026-12-04 the shutter and record buttons run through the firmware's own shooting tasks,
-    with AF, per-frame exposure work and the capture still stood in, and from 2026-12-06 the image engine is emulated
-    with a port of atx's fenykl (MIT).
+  status_summary: These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results
+    establish. Since 2026-12-04 the shutter and record buttons run through the firmware's own shooting tasks, with AF, per-frame
+    exposure work and the capture still stood in, and from 2026-12-06 the image engine is emulated with a port of atx's
+    fenykl (MIT). On 2026-12-23 the project added 76 lens models and a server that lets AI tools drive a camera.
   related_projects:
   - project.oly-fw-analysis
   - project.fenykl
@@ -95,3 +96,14 @@ records:
     status: released
     since: null
     source_ref: source.emu.modelcheck-nov19
+  - name: Lens models
+    status: released
+    summary: Mount one of 76 lenses in the lab, by brand, with its own apertures; the player pages list them in a menu.
+    camera_ids: []
+    source_ref: source.emu.readme-current
+  - name: MCP server for AI tools
+    status: released
+    summary: 'Lets an AI coding tool drive an emulated camera one step at a time: start it, press a key, look at the display
+      and read settings or memory. Added on 2026-12-23.'
+    camera_ids: []
+    source_ref: source.emu.mcp

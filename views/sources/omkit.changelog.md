@@ -2,16 +2,16 @@
 
 # OMKit changelog
 
-Changelog through 0.3.0 (2026-12-10): Bloom, Halation and lenses made from the RAW on the image engine before develop, the RAWFX EXIF result, the DSP and LENS card folders and their limits; each section is the text of its GitHub release.
+Changelog through 0.4.0 (2026-12-23); each section is the text of its GitHub release.
 
-**[Open original source](https://github.com/necrostaz/omkit/blob/37633e39c7a3c647111ba63f62dec944af2f1c07/CHANGELOG.md)**
+**[Open original source](https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/CHANGELOG.md)**
 
 **Kind:** github file. **Locator:** CHANGELOG.md.
 
-**Revision / release:** `37633e39c7a3c647111ba63f62dec944af2f1c07`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `46af8e351810993ffecbe7e736ecc3cae64e859b`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omkit.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/omkit.yaml) · Substantively reviewed: 2026-12-23.

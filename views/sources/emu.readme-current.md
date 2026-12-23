@@ -2,16 +2,16 @@
 
 # OM-Emu overview (current)
 
-Current browser player, 18-port model-check coverage, native card file systems and per-model display limits.
+Browser player, coverage of 18 ports, 76 lens models, native card file systems and display limits per model.
 
-**[Open original source](https://github.com/flatpanda/om-emu/blob/931d1a4992d5d2e97b6aece9bdb0b2c9c773f61f/README.md)**
+**[Open original source](https://github.com/flatpanda/om-emu/blob/75333b9eb9158986d0d8054c1b997501914cb361/README.md)**
 
 **Kind:** github file. **Locator:** README.md: introduction, What works today, body table.
 
-**Revision / release:** `931d1a4992d5d2e97b6aece9bdb0b2c9c773f61f`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `75333b9eb9158986d0d8054c1b997501914cb361`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Attributed summary; no firmware or code imported.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-12-23.

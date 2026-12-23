@@ -75,13 +75,13 @@ records:
   - label: Install guide
     url: https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/platform/om5m2/fw1100/install.md
   - label: The loader patch
-    url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/patch.md
+    url: https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/platform/om5m2/fw1100/patch.md
   - label: Architecture
-    url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/architecture.md
+    url: https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/architecture.md
   - label: Module SDK
-    url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/sdk.md
+    url: https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/sdk.md
   - label: OM-5 Mark II platform notes
-    url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/README.md
+    url: https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/platform/om5m2/README.md
   features:
   - name: Live ND32 and ND64 (LIVEND)
     summary: Two stronger Live ND steps from a separate module by sgirard84, marked experimental by the project.
@@ -151,3 +151,18 @@ records:
     status: released
     since: v0.1.0
     source_ref: source.omkit.apps
+  - name: Safe mode
+    status: released
+    since: v0.4.0
+    summary: Hold INFO while switching on to start OMKit without its modules, or OK to start the stock camera.
+    camera_ids:
+    - camera.om5-ii
+    source_ref: source.omkit.architecture
+  - name: Extensions and shared hooks
+    status: released
+    since: v0.4.0
+    summary: Modules can share one hook, offer services to each other and add support for the camera from files in OMKIT\EXT.
+      A checker script tests hook sites before a build runs.
+    camera_ids:
+    - camera.om5-ii
+    source_ref: source.omkit.architecture

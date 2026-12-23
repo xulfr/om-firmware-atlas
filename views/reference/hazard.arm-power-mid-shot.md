@@ -19,10 +19,10 @@ Change ARM power only at an Idle or Standby state change. Keep image buffers out
 
 - **Physical camera** ([Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)): On the E-M5 III both a start in a shooting state and a stop in a shot hook reset the camera; start and stop at Idle were safe. Source: [Gotchas](../sources/em5n.gotchas.md).
 
-**[Full detail upstream](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/reference/gotchas.md#corrected-beliefs)**
+**[Full detail upstream](https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/reference/gotchas.md#corrected-beliefs)**
 
 ## Sources and record
 
 - [Gotchas](../sources/em5n.gotchas.md)
 
-[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Substantively reviewed: 2026-12-23.

@@ -4,14 +4,14 @@
 
 Addresses, hooks and test history for the OM-3 1.1 port, with camera-proven sites marked.
 
-**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/5f5d972cc326873ebee7c3011651140319a5e474/docs/DEVELOPER_NOTES.md)**
+**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/docs/DEVELOPER_NOTES.md)**
 
 **Kind:** github file. **Locator:** docs/DEVELOPER_NOTES.md: Proven on the camera.
 
-**Revision / release:** `5f5d972cc326873ebee7c3011651140319a5e474`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `02f1feabcf6caede04fdabf682178aec236c6d78`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Named addresses and short attributed notes only; derivations and code stay upstream.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-23.

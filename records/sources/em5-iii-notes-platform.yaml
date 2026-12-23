@@ -8,8 +8,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/power-block.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.serial-port
@@ -61,8 +61,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/open-gate.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.histogram
@@ -71,8 +71,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/histogram.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.failure-patterns
@@ -115,6 +115,6 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/image-engine.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  last_reviewed: '2026-12-23'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.

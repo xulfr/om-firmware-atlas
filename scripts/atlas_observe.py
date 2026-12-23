@@ -94,9 +94,10 @@ def snapshot(repo, git, previous, today, fetcher):
 
 
 def source_state(source, git):
-    """Compare a cited file with the same path at the head of the branch or tag it follows."""
+    """Compare a cited file with the same path at the head of the branch or tag it follows. A source that
+    names its own commit there is kept as history, so it only reports whether that commit still exists."""
     ref = source.get("tracked_ref")
-    head = next((found.strip() for name in ((f"refs/heads/{ref}", f"refs/tags/{ref}") if ref else ("HEAD",))
+    head = next((found.strip() for name in ((f"refs/heads/{ref}", f"refs/tags/{ref}", *([ref] if ref == source["commit"] else [])) if ref else ("HEAD",))
                  if (found := git("rev-parse", "--verify", "--quiet", name + "^{commit}"))), None)
     if not head:
         return dict(state="ref-missing", note=f"The tracked branch or tag {ref} no longer exists.")

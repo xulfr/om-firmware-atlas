@@ -211,7 +211,7 @@ Test builds enumerate as a UVC webcam and stream a generated picture; live view 
 **Handheld High Res (port from the OM-5)** <span class="pill pill-research">Research</span>
 { .feature-head #feature-handheld-high-res-port-from-the-om-5 }
 
-How the OM-5 takes a hand-held High Res shot and how far a port to the E-M5 III got. Its four image-engine programs load and the helper processor starts on the camera. Whether they compose a correct picture was not proven when the research closed on 2026-11-24.
+How the OM-5 takes a hand-held High Res shot and how far a port to the E-M5 III got: its four programs load and the helper processor can be started, but they never ran on real frames before the work closed on 2026-11-24. A separate shot on test firmware based on the OM-5 II was taken and combined on the E-M5 III.
 
 [OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-5](../cameras/om5.md)
 { .card-meta }
@@ -283,7 +283,7 @@ Whether the sensor, image pipeline, encoder and stabiliser could record video fr
 **Live RGB histogram** <span class="pill pill-research">Research</span>
 { .feature-head #feature-live-rgb-histogram }
 
-How the stock live and playback histograms are measured, and what a live red, green and blue histogram needs. The OM-5 has the same histogram code. An experiment on the E-M5 III showed the three curves on the camera but does not yet run cleanly beside the stock drawing.
+Both stock live curves measure brightness, one for the whole picture and one for a smaller area; review also measures red, green and blue. An experiment drew three colour curves on the E-M5 III but flickered beside the stock drawing. A later change ran in the emulator only.
 
 [OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-5](../cameras/om5.md)
 { .card-meta }
@@ -403,9 +403,9 @@ Sound recording for movies and voice memos, and playback of beeps, shutter sound
 **Maintenance layer** <span class="pill pill-research">Research</span>
 { .feature-head #feature-maintenance-layer }
 
-The service data kept next to the settings, how faults are recorded, and the service menus that use it. Read only, nothing written.
+The service data kept next to the settings, how faults are recorded and the service menus. It now covers the sales region code, which appears to lock the Language row on OM-5 Mark II bodies sold in Japan. Read only, nothing written.
 
-[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+[OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-5 Mark II](../cameras/om5-ii.md)
 { .card-meta }
 
 </div>
@@ -752,4 +752,4 @@ A research wiki with advice on mods. It ships no mods, builds, firmware or decom
 - [Sweep panorama](../sources/em5n.panorama.md)
 - [Cameras](../sources/em5n.cameras.md)
 
-[Canonical record](../../records/projects/em5-iii-notes.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/projects/em5-iii-notes.yaml) · Substantively reviewed: 2026-12-23.

@@ -82,7 +82,7 @@ records:
   - source.em5n.wifi-shell
   topics:
   - tooling
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   camera_id: camera.em5-iii
   firmware_id: firmware.em5-iii-1700
   project_id: project.oly-fw-analysis
@@ -96,10 +96,12 @@ records:
   - evidence.em5-iii-wifi-shell-camera
   contradicting_refs: []
   limitations:
-  - 'Method and discovery: Olympus firmware research (oly_fw_analysis); a forum user first reported it on the E-M5
-    III.'
+  - 'Method and discovery: Olympus firmware research (oly_fw_analysis); a forum user first reported it on the E-M5 III.'
   - The E-M5 III camera report comes from the E-M5 III firmware notes.
   - The network has no password; one shell connection per power-on.
+  - 'Turning it off is not proven: a stock E-M5 III user reports that the open network setting stayed after the file was
+    removed and the camera restarted. The notes have not checked this.'
+  - The same user reports that the camera cannot shoot with the file on the card; the notes shot normally on their own camera.
 - type: capability
   id: capability.em5-iii-uvc-webcam
   title: E-M5 III 1.7 USB webcam (partial port)

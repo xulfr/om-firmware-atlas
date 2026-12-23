@@ -1,6 +1,24 @@
 schema_version: 1
 records:
 - type: release
+  id: release.caduceus-em10-iv.v0.5.2-rc1
+  project_id: project.caduceus-em10-iv
+  tag: v0.5.2-rc1
+  title: Caduceus for OM-D E-M10 Mark IV v0.5.2-rc1 (test version)
+  date: '2026-12-22'
+  prerelease: true
+  camera_ids:
+  - camera.em10-iv
+  highlights:
+  - 'More button choices: the Delete and Super Control Panel buttons can be assigned, with new button actions and a shutter-button
+    option in video.'
+  - The look recipe is written into each JPEG, and the aperture ring on Panasonic lenses is on by default. The ring was
+    camera-tested with a DJI 15 mm lens only.
+  - A main and an experimental build. The experimental one can save custom modes, which overwrites the stored ones.
+  warning: 'A test version: the notes say neither exact image had been flashed, and "For everyday use, stay on v0.5.1".
+    The installer at this tag still builds v0.5.1.'
+  source_ref: source.cem10iv.v052rc1
+- type: release
   id: release.caduceus-em10-iv.v0.5.1
   project_id: project.caduceus-em10-iv
   tag: v0.5.1

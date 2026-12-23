@@ -78,7 +78,7 @@ records:
   - patching
   - tooling
   - capture
-  last_reviewed: '2026-12-13'
+  last_reviewed: '2026-12-23'
   url: https://github.com/nsud-dev/olympus-firmware-notes
   kind: research
   camera_ids:
@@ -231,9 +231,9 @@ records:
     source_ref: source.em5n.webcam
     capability_id: capability.em5-iii-uvc-webcam
   - name: Handheld High Res (port from the OM-5)
-    summary: How the OM-5 takes a hand-held High Res shot and how far a port to the E-M5 III got. Its four
-      image-engine programs load and the helper processor starts on the camera. Whether they compose a correct
-      picture was not proven when the research closed on 2026-11-24.
+    summary: 'How the OM-5 takes a hand-held High Res shot and how far a port to the E-M5 III got: its four programs load
+      and the helper processor can be started, but they never ran on real frames before the work closed on 2026-11-24. A
+      separate shot on test firmware based on the OM-5 II was taken and combined on the E-M5 III.'
     camera_ids:
     - camera.em5-iii
     - camera.om5
@@ -287,9 +287,9 @@ records:
     since: null
     source_ref: source.em5n.open-gate
   - name: Live RGB histogram
-    summary: How the stock live and playback histograms are measured, and what a live red, green and blue histogram
-      needs. The OM-5 has the same histogram code. An experiment on the E-M5 III showed the three curves on the camera but does not yet run cleanly beside the stock
-      drawing.
+    summary: Both stock live curves measure brightness, one for the whole picture and one for a smaller area; review also
+      measures red, green and blue. An experiment drew three colour curves on the E-M5 III but flickered beside the stock
+      drawing. A later change ran in the emulator only.
     camera_ids:
     - camera.em5-iii
     - camera.om5
@@ -361,9 +361,12 @@ records:
     since: null
     source_ref: source.em5n.audio
   - name: Maintenance layer
-    summary: The service data kept next to the settings, how faults are recorded, and the service menus that use it. Read only, nothing written.
+    summary: The service data kept next to the settings, how faults are recorded and the service menus. It now covers the
+      sales region code, which appears to lock the Language row on OM-5 Mark II bodies sold in Japan. Read only, nothing
+      written.
     camera_ids:
     - camera.em5-iii
+    - camera.om5-ii
     status: research
     since: null
     source_ref: source.em5n.maintenance

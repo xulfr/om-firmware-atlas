@@ -136,7 +136,7 @@ Film looks in video · XPan 65:24 and 21:9 · Nine-hour video limit
 For: OM-D E-M10 Mark IV
 { .card-cameras }
 
-Latest: v0.5.1, 21 Dec 2026
+Latest: v0.5.2-rc1 (pre-release), 22 Dec 2026
 { .card-meta }
 
 </div>
@@ -269,7 +269,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 Subject tracking change · OM-5 Mark II interface port · Back to Film
 { .card-features }
 
-For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III, OM-D E-M1X, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, OM-D E-M10 Mark II, OM-D E-M10 (Mark I)
+For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III, OM-D E-M1X, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, OM-D E-M10 Mark II, OM-D E-M10 (Mark I), OM-1, OM-1 Mark II, OM-D E-M1 Mark II, OM-D E-M1, OM-D E-M5 Mark II, OM-D E-M5, PEN E-PL8
 { .card-cameras }
 
 Latest: dbv0.5.0.a, 15 Dec 2026
@@ -621,6 +621,5 @@ Reference
 - [Caduceus for OM-3](caduceus-om3.md) · [Stock OM-3 Wi-Fi boot freeze (#general 25 Nov, fishku): stock firmware bug (not caused by Caduceus) where tapping the Wi-Fi icon immediately after boot freezes the camera](https://discord.gg/fKpcKGsNPY)
 - [Caduceus for OM-5](caduceus-om5.md) · [OM-5 Mark II flash space near capacity (#other-firmware 20 Nov, Xulfer): [observed] stock firmware space reported almost completely full, motivating SD-card payload loading](https://discord.gg/fKpcKGsNPY)
 - [Caduceus for OM-5](caduceus-om5.md) · [Unverified cross-body OM-5 Mark II firmware report (#other-firmware 20 Nov, Xulfer): [unverified lead] second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared](https://discord.gg/fKpcKGsNPY)
-- [EPM2Mod](epm2mod.md) · [ISO LOW candidate (about ISO 100, as on the E-PL6) needs more camera tests. Two frames on 2026-12-05 gave one stop more exposure with EXIF ISO 100, but cannot rule out a higher sensor gain; M, highlights, ISO Auto, playback information and movie are untested](https://github.com/cfu288/EPM2Mod/pull/43)
 - [om10mi-mods](om10mi-mods.md) · [The reporter confirmed immediate freeze and automatic restart during single-shot JPEG + RAW while trying looks, with no reset of User Hue. The exact look and build remain unspecified](https://github.com/Meghnus/om10mi-mods/issues/4)
 

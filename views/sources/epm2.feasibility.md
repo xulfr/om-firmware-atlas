@@ -2,16 +2,16 @@
 
 # E-PM2 feasibility and real limits
 
-Measured limits, resources, recovery record and what is feasible, each labelled verified, inferred or unknown; from 2026-12-04 the 1/4000 s shutter limit is measured on two bodies.
+Measured limits, resources, recovery record and what is feasible, each labelled verified, inferred or unknown, with the state of every feature including the webcam and tethered shooting.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/docs/dev/feasibility.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/3e519f19fc02129d877cd02f4be1353f6099b01b/docs/dev/feasibility.md)**
 
 **Kind:** github file. **Locator:** docs/dev/feasibility.md.
 
-**Revision / release:** `6e5ade9e45dcccefc7f4c80b666a591192142b98`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
+**Revision / release:** `3e519f19fc02129d877cd02f4be1353f6099b01b`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-23.

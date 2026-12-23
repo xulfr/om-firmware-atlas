@@ -17,14 +17,14 @@ Pack and checksum into a buffer before the lock and only copy inside it. That a 
 
 ## Observations
 
-- **Emulator** ([Caduceus for OM-3](../projects/caduceus-om3.md)): OM-Emu counted 212,851 instructions masked per save; packing first cut it to 10,062. Source: [OM-3 research notebook](../sources/om3.notes.md).
+- **Emulator** ([Caduceus for OM-3](../projects/caduceus-om3.md)): OM-Emu counted 212,851 instructions masked per save; packing first cut it to 10,062. Source: [OM-3 note: per-film RGB curves](../sources/om3.note-rgb-curves.md).
 - **Emulator** ([OM-Emu](../projects/om-emu.md)): Recorded the count and that the camera test passed after the change; proposes per-step masked counts. Source: [OM-Emu study of Caduceus OM-3](../sources/emu.caduceus-om3.md).
 
-**[Full detail upstream](https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/research/NOTES.md#per-film-r--g--b-tone-curves-build-2026-11-15-featurergb-curves-emulator-only)**
+**[Full detail upstream](https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/2026-11-15-per-film-r-g-b-tone-curves-build.md)**
 
 ## Sources and record
 
-- [OM-3 research notebook](../sources/om3.notes.md)
+- [OM-3 note: per-film RGB curves](../sources/om3.note-rgb-curves.md)
 - [OM-Emu study of Caduceus OM-3](../sources/emu.caduceus-om3.md)
 
-[Canonical record](../../records/reference/hazards-om3.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/reference/hazards-om3.yaml) · Substantively reviewed: 2026-12-23.

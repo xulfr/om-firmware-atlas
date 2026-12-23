@@ -4,14 +4,14 @@
 
 Reference for the c3d task, the OpenVG/EGL library, draw kinds, renderer interface and command lists.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/c3d-gpu.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/c3d-gpu.md)**
 
 **Kind:** github file. **Locator:** docs/hardware/c3d-gpu.md.
 
-**Revision / release:** `0a5472fbd546ac69480eff6fd57a3f2babc8eed7`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `eece56a34d817cc688fc03363ba4c4b93edd5f05`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Written by the notes' author; docs CC BY 4.0, tools MIT per the repo licences.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-drawing.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/em5-iii-notes-drawing.yaml) · Substantively reviewed: 2026-12-23.

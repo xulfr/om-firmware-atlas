@@ -15,13 +15,17 @@ Compact, sourced facts that projects and agents reuse: named addresses for one e
 | Rule | Cameras | Status |
 |---|---|---|
 | [Start or stop the ARM co-processor only between shots](hazard.arm-power-mid-shot.md) | OM-D E-M5 Mark III | Camera-confirmed |
+| [Avoid the bare data-cache invalidate](hazard.bare-cache-invalidate.md) | OM-5 Mark II, OM-D E-M5 Mark III | Single source |
 | [Write card files with 8.3 names from cached heap buffers](hazard.card-file-names.md) | OM-D E-M5 Mark III | Camera-confirmed |
 | [Stop card writes once a USB cable has been seen](hazard.card-writes-under-usb-storage.md) | OM-D E-M10 Mark II, PEN E-PL3 | Camera-confirmed |
 | [Check hook targets in the built image, not in each patch's own bytes](hazard.check-built-image.md) | PEN E-PM2 | Single source |
 | [Keep CPU reads of image memory below 0xc0000000](hazard.cpu-read-high-ram.md) | OM-D E-M5 Mark III | Camera-confirmed |
 | [Avoid heavy mod work on switch-on or dial turns, and keep half-press lean](hazard.defer-work-to-half-press.md) | OM-3 | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Blank 0xff areas that the E-M1 III uses as memory at start-up](hazard.em1-iii-boot-pools.md) | OM-D E-M1 Mark III | Camera-confirmed |
 | [Check image-engine records against the bridge's limits](hazard.engine-record-refused.md) | OM-D E-M5 Mark III | Camera-confirmed |
 | [Take section bounds from the loader, not from 0xFF runs](hazard.ff-is-not-free.md) | OM-3, OM-5 Mark II, PEN-F | Camera-confirmed |
+| [Do not write a film's white balance shift into the camera's own fine-tunes](hazard.fine-tune-swap.md) | OM-3 | Camera-confirmed |
+| [Guide pictures can use palette entries 0 to 127 only](hazard.guide-palette-128.md) | OM-3 | Camera-confirmed |
 | [A hook must work on every path through the routine it patches](hazard.hook-early-out-paths.md) | OM-D E-M1 Mark III | Camera-confirmed |
 | [Do not rely on the in-camera updater to reject every malformed image](hazard.inactive-flasher-checks.md) | PEN-F | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Test start-up changes after a long power-off, not a quick restart](hazard.kept-ram-hides-cold-start.md) | PEN E-PM2 | Camera-confirmed |
@@ -52,6 +56,7 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 **Fails to start, restarts or loops at power-on**
 
 - [Check hook targets in the built image, not in each patch's own bytes](hazard.check-built-image.md): PEN E-PM2 (single source)
+- [Blank 0xff areas that the E-M1 III uses as memory at start-up](hazard.em1-iii-boot-pools.md): OM-D E-M1 Mark III (camera-confirmed)
 - [Take section bounds from the loader, not from 0xFF runs](hazard.ff-is-not-free.md): OM-3, OM-5 Mark II, PEN-F (camera-confirmed)
 - [Do not rely on the in-camera updater to reject every malformed image](hazard.inactive-flasher-checks.md): PEN-F (draft, unverified (discord))
 - [Test start-up changes after a long power-off, not a quick restart](hazard.kept-ram-hides-cold-start.md): PEN E-PM2 (camera-confirmed)
@@ -72,8 +77,10 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 **Restarts or crashes when a feature runs**
 
 - [Start or stop the ARM co-processor only between shots](hazard.arm-power-mid-shot.md): OM-D E-M5 Mark III (camera-confirmed)
+- [Avoid the bare data-cache invalidate](hazard.bare-cache-invalidate.md): OM-5 Mark II, OM-D E-M5 Mark III (single source)
 - [Keep CPU reads of image memory below 0xc0000000](hazard.cpu-read-high-ram.md): OM-D E-M5 Mark III (camera-confirmed)
 - [Avoid heavy mod work on switch-on or dial turns, and keep half-press lean](hazard.defer-work-to-half-press.md): OM-3 (draft, unverified (discord))
+- [Do not write a film's white balance shift into the camera's own fine-tunes](hazard.fine-tune-swap.md): OM-3 (camera-confirmed)
 - [A hook must work on every path through the routine it patches](hazard.hook-early-out-paths.md): OM-D E-M1 Mark III (camera-confirmed)
 - [Reuse a dormant menu slot rather than growing fixed-length menu arrays](hazard.menu-array-length-loops.md): OM-D E-M10 Mark II (draft, unverified (discord))
 - [Never CPU-read an image buffer through its raw descriptor address](hazard.raw-image-buffer-read.md): PEN E-P7 (camera-confirmed)
@@ -95,6 +102,7 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 
 - [Write card files with 8.3 names from cached heap buffers](hazard.card-file-names.md): OM-D E-M5 Mark III (camera-confirmed)
 - [Stop card writes once a USB cable has been seen](hazard.card-writes-under-usb-storage.md): OM-D E-M10 Mark II, PEN E-PL3 (camera-confirmed)
+- [Guide pictures can use palette entries 0 to 127 only](hazard.guide-palette-128.md): OM-3 (camera-confirmed)
 - [Reuse a dormant menu slot rather than growing fixed-length menu arrays](hazard.menu-array-length-loops.md): OM-D E-M10 Mark II (draft, unverified (discord))
 - [Point OSD picture descriptors into the heap](hazard.osd-pictures-in-heap.md): OM-3 (camera-confirmed)
 - [Runtime card loaders run too late to alter boot layouts or early IBIS init](hazard.runtime-loader-after-boot-layout.md): OM-D E-M5 Mark III, OM-D E-M10 Mark II (draft, unverified (discord))
@@ -150,6 +158,21 @@ Hardware and layout facts per stock firmware build.
 | Wi-Fi controller MCU | [BCM43362 with internal Cortex-M3 (blob loaded at boot)](em10-ii-1400.wifi-mcu.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |  |  |  |  |  |  |  |  |
 | Face-detection hardware block | [Fixed Omron face-detection block (not reconfigurable)](em10-ii-1400.face-detect-block.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |  |  |  |  |  |  |  |  |
 | Hardware watchdog | [Auto-reboot hardware watchdog](em10-ii-1400.watchdog.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |  |  |  |  |  |  |  |  |
+
+## Olympus OM-D E-M1 Mark III, E-M1 Mark III firmware 1.6, build 1600
+
+| Name | Address | Category | Status |
+|---|---|---|---|
+| [Main program address range](em1-iii-1600.main-code-base.md) | `0x60021020` | layout | Single source |
+| [Flash reader](em1-iii-1600.flash-reader.md) | `0x60022454` | function | Single source |
+| [Debug printf](em1-iii-1600.debug-printf.md) | `0x6002372a` | function | Single source |
+| [Task dispatcher](em1-iii-1600.task-dispatcher.md) | `0x60038885` | function | Single source |
+| [Property getter](em1-iii-1600.property-getter.md) | `0x6005fa9c` | function | Single source |
+| [strcmp](em1-iii-1600.strcmp.md) | `0x600ee604` | function | Single source |
+| [Image effect applier](em1-iii-1600.image-effect-applier.md) | `0x6039d792` | function | Single source |
+| [Trace logger](em1-iii-1600.trace-logger.md) | `0x614a4fd9` | function | Single source |
+| [Debug shell code](em1-iii-1600.debug-shell.md) | `0x615cfc00` | layout | Single source |
+| [Image parameter dump](em1-iii-1600.image-parameter-dump.md) | `0x615e078a` | function | Single source |
 
 ## Olympus OM-D E-M10 Mark II, E-M10 Mark II firmware 1.4, build 1400
 
@@ -358,23 +381,40 @@ Hardware and layout facts per stock firmware build.
 
 | Name | Address | Category | Status |
 |---|---|---|---|
+| [Time since power-on](om3-1100.clock.md) | `0x60023c0d` | function | Camera-confirmed |
 | [malloc](om3-1100.malloc.md) | `0x60024068` | function | Camera-confirmed |
 | [free](om3-1100.free.md) | `0x6002409a` | function | Camera-confirmed |
 | [Section descriptor table](om3-1100.section-table.md) | `0x60029b28` | table | Corroborated |
 | [Section loader](om3-1100.section-loader.md) | `0x60045ed5` | function | Corroborated |
 | [Settings getter (active profile)](om3-1100.profile-getter.md) | `0x60063380` | function | Camera-confirmed |
+| [Write back the data cache](om3-1100.cache-write-back.md) | `0x60070e69` | function | Single source |
 | [Lock (masks interrupts)](om3-1100.interrupt-lock.md) | `0x60075f73` | function | Corroborated |
 | [Section 1 free tail](om3-1100.section-1-tail.md) | `0x6031e910` | free space | Camera-confirmed |
 | [Software timer table](om3-1100.timer-table.md) | `0x6036f984` | data | Single source |
 | [GUI state word pointer](om3-1100.gui-state-pointer.md) | `0x603713a4` | data | Camera-confirmed |
+| [Font table](om3-1100.font-table.md) | `0x603794ec` | table | Camera-confirmed |
 | [Setting getter by id](om3-1100.setting-getter.md) | `0x603f0111` | function | Single source |
 | [Half-press hook](om3-1100.half-press-hook.md) | `0x60415216` | hook site | Camera-confirmed |
+| [RGB gamma curve copier](om3-1100.gamma-copier.md) | `0x605169a4` | function | Single source |
 | [Hue/lightness builder call site](om3-1100.hue-lightness-call.md) | `0x60518615` | hook site | Camera-confirmed |
+| [Setting validator table](om3-1100.setting-validators.md) | `0x6061912c` | table | Single source |
+| [Image Aspect setting and its hidden values](om3-1100.image-aspect-setting.md) | `0x6061b670` | data | Camera-confirmed |
+| [The 12 colour areas](om3-1100.colour-areas.md) | `0x606ba608` | table | Camera-confirmed |
 | [fopen](om3-1100.fopen.md) | `0x608d4d22` | function | Camera-confirmed |
 | [fclose](om3-1100.fclose.md) | `0x608d4d2b` | function | Camera-confirmed |
+| [fwrite](om3-1100.fwrite.md) | `0x608d4da9` | function | Camera-confirmed |
 | [fread](om3-1100.fread.md) | `0x608d4eb7` | function | Camera-confirmed |
+| [ftell](om3-1100.ftell.md) | `0x608d4f47` | function | Camera-confirmed |
+| [fseek](om3-1100.fseek.md) | `0x608d4fb1` | function | Camera-confirmed |
 | [Section 4 free tail](om3-1100.section-4-tail.md) | `0x60a8f088` | free space | Single source |
 | [Section 6 post-end gap and remaining code space](om3-1100.section-6-gap.md) | `0x60f49800` | free space | Disputed <span class="pill pill-draft" data-review-status="draft">Draft</span> |
+| [Facade setting setter](om3-1100.setting-setter.md) | `0x61085d05` | function | Camera-confirmed |
+| [Draw text](om3-1100.draw-text.md) | `0x610e7818` | function | Camera-confirmed |
+| [Build and send an interface message](om3-1100.gui-message.md) | `0x610f48c3` | function | Single source |
+| [Interface picture by id](om3-1100.picture-lookup.md) | `0x610f5611` | function | Camera-confirmed |
+| [Interface string by id](om3-1100.string-getter.md) | `0x610f56a6` | function | Camera-confirmed |
+| [Interface state dispatcher](om3-1100.gui-state-dispatch.md) | `0x610f5f88` | function | Single source |
+| [Set palette entries](om3-1100.set-palette.md) | `0x610f717b` | function | Single source |
 | [Start a software timer](om3-1100.timer-start.md) | `0x612970e8` | function | Camera-confirmed |
 | [Touch timer re-arm](om3-1100.touch-timer-rearm.md) | `0x612a8db3` | hook site | Camera-confirmed |
 | [Screen factory table](om3-1100.screen-factory.md) | `0x615025d8` | table | Single source |
@@ -402,6 +442,7 @@ Hardware and layout facts per stock firmware build.
 | [Section 2 tail filler](om5-ii-1100.section-2-tail.md) | `0x605af4c0` | free space | Camera-confirmed |
 | [Section 5 loaded range](om5-ii-1100.section-5.md) | `0x60843000` | layout | Single source |
 | [Picture editor setting read](om5-ii-1100.editor-read.md) | `0x6091c66d` | hook site | Single source |
+| [Japan-only language check](om5-ii-1100.japan-only-check.md) | `0x6091fa32` | function | Single source |
 | [Section 7 loaded range](om5-ii-1100.section-7.md) | `0x60cbe800` | layout | Single source |
 | [Update component kind dispatch](om5-ii-1100.update-dispatch.md) | `0x60ce6aa5` | function | Single source |
 | [Section 9 flag word](om5-ii-1100.section-9-flag.md) | `0x615ee7c0` | data | Camera-confirmed |

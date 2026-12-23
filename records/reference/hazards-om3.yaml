@@ -6,7 +6,7 @@ records:
   summary: Long work between the firmware lock and unlock runs with interrupts off.
   topics:
   - patching
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: hazard
   firmware_ids:
   - firmware.om3-1100
@@ -17,7 +17,7 @@ records:
   - symptom.freeze
   observations:
   - method: emulator
-    source_ref: source.om3.notes
+    source_ref: source.om3.note-rgb-curves
     project_id: project.caduceus-om3
     summary: OM-Emu counted 212,851 instructions masked per save; packing first cut it to 10,062.
   - method: emulator
@@ -26,8 +26,7 @@ records:
     summary: Recorded the count and that the camera test passed after the change; proposes per-step masked counts.
   conflicts: []
   detail:
-    source_ref: source.om3.notes
-    section: per-film-r--g--b-tone-curves-build-2026-11-15-featurergb-curves-emulator-only
+    source_ref: source.om3.note-rgb-curves
 - type: reference
   id: reference.hazard.osd-pictures-in-heap
   title: Point OSD picture descriptors into the heap
@@ -35,7 +34,7 @@ records:
   topics:
   - interfaces
   - patching
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: hazard
   firmware_ids:
   - firmware.om3-1100
@@ -46,13 +45,12 @@ records:
   - symptom.wrong-output
   observations:
   - method: physical-camera
-    source_ref: source.om3.notes
+    source_ref: source.om3.note-dial-label
     project_id: project.caduceus-om3
     summary: A test build with a descriptor at 0x60f9... blanked the menu; heap descriptors work.
   conflicts: []
   detail:
-    source_ref: source.om3.notes
-    section: issue-64-the-wheels-dial-label-names-the-page-2026-11-16-featuredial-label-per-page-camera-tested
+    source_ref: source.om3.note-dial-label
 - type: reference
   id: reference.hazard.defer-work-to-half-press
   title: Avoid heavy mod work on switch-on or dial turns, and keep half-press lean
@@ -106,3 +104,48 @@ records:
     summary: '[observed] Even when remapped to Fn in menus, firmware registers power as on; modifying power-lever logic
       risks breaking power on/off.'
   conflicts: []
+- type: reference
+  id: reference.hazard.guide-palette-128
+  title: Guide pictures can use palette entries 0 to 127 only
+  summary: On the OM-3 an index of 128 or more wraps round to index and 0x7f.
+  topics:
+  - interfaces
+  last_reviewed: '2026-12-23'
+  category: hazard
+  firmware_ids:
+  - firmware.om3-1100
+  note: Applies to the guide layer the row pages draw on.
+  consequence: Parts of a picture appear in the wrong colours.
+  symptoms:
+  - symptom.wrong-output
+  observations:
+  - method: physical-camera
+    source_ref: source.om3.note-palette
+    project_id: project.caduceus-om3
+    summary: Seen on the camera with a USB probe on 2026-12-14.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-palette
+- type: reference
+  id: reference.hazard.fine-tune-swap
+  title: Do not write a film's white balance shift into the camera's own fine-tunes
+  summary: Swapping the values at a dial turn or film pick restarted the OM-3.
+  topics:
+  - patching
+  - colour
+  last_reviewed: '2026-12-23'
+  category: hazard
+  firmware_ids:
+  - firmware.om3-1100
+  note: Keep the shift in the film's own slot and leave the camera's settings alone.
+  consequence: The camera restarts during shooting.
+  symptoms:
+  - symptom.restart-in-use
+  observations:
+  - method: physical-camera
+    source_ref: source.om3.note-tone-colour
+    project_id: project.caduceus-om3
+    summary: Test builds that swapped the values restarted; builds with separate shifts passed.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-tone-colour

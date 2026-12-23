@@ -36,10 +36,10 @@ records:
   camera_ids:
   - camera.em1-iii
   contribution_home: https://github.com/dfeldt91-blip/E-M1-Miii
-  status_summary: The latest packaged builder is mod-builder-1.38 (2026-12-20) for stock firmware 1.6. Since 1.32 it gained
-    Highlight and Shadow per picture mode, which the author reports camera-tested, brought back Custom Modes C1 to C4 in
-    video and dropped the 2:1 aspect. The README of 2026-12-21 still offers 2:1, and says an HSL colour profile is very
-    buggy and not usable; the author plans to stop after it.
+  status_summary: 'On hold since 2026-12-23: the README says the author no longer has access to the AI model used for the
+    work and cannot pay for more. The latest packaged builder is mod-builder-1.38 (2026-12-20) for stock firmware 1.6. It
+    has Highlight and Shadow per picture mode, which the author reports camera-tested, and Custom Modes C1 to C4 in video;
+    the 2:1 aspect was dropped. The README calls the HSL colour profile very buggy and not usable.'
   related_projects:
   - project.caduceus-ep7
   - project.oly-fw-analysis
@@ -61,13 +61,23 @@ records:
     checked_on: '2026-12-23'
   tagline: Pick firmware mods for the E-M1 Mark III and build your own update file.
   description:
-  - The author paused the project on 2026-11-20 and resumed it the next day. From 2026-11-30 the README said they would rather not continue and would work on it sporadically, when inspired, describing the firmware as fully functional, and that Microsoft flags the app as a virus, which the author called a false positive. That notice was gone from the README by 2026-12-04, which again lists what the author is working on.
-  - The E-M1 III Mod Builder is a small Mac and Windows app. It downloads the official E-M1 Mark III firmware 1.6 from OM Digital Solutions' update server, checks its SHA-256, lets you tick the mods you want and writes an E1399999.BIN for the camera's card updater. The mods are stored as edit lists, so no OM firmware is kept in the app.
-  - The mods cover a 65:24 XPAN aspect, focus stacking with any lens, High Res with flash, art filters and the Digital Teleconverter, a linear Sharpness scale, Saturation −2 as zero saturation, Custom Modes in video, ISO-Auto from 64 up to 25600, a 9-hour recording limit, extra and custom Gradation curves, Highlight and Shadow per picture mode, a plain white Frame effect and an owner name in the menu. Each mod's camera status is the owner's own; most were tried on the owner's camera in numbered test builds.
+  - The author paused the project on 2026-11-20 and resumed it the next day. From 2026-11-30 the README said they would
+    rather not continue and would work on it sporadically, when inspired, describing the firmware as fully functional, and
+    that Microsoft flags the app as a virus, which the author called a false positive. That notice was gone from the README
+    by 2026-12-04, which again lists what the author is working on. On 2026-12-23 the README put the project on hold again.
+  - The E-M1 III Mod Builder is a small Mac and Windows app. It downloads the official E-M1 Mark III firmware 1.6 from OM
+    Digital Solutions' update server, checks its SHA-256, lets you tick the mods you want and writes an E1399999.BIN for
+    the camera's card updater. The mods are stored as edit lists, so no OM firmware is kept in the app.
+  - The mods cover a 65:24 XPAN aspect, focus stacking with any lens, High Res with flash, art filters and the Digital Teleconverter,
+    a linear Sharpness scale, Saturation −2 as zero saturation, Custom Modes in video, ISO-Auto from 64 up to 25600, a 9-hour
+    recording limit, extra and custom Gradation curves, Highlight and Shadow per picture mode, a plain white Frame effect
+    and an owner name in the menu. Each mod's camera status is the owner's own; most were tried on the owner's camera in
+    numbered test builds.
   goals:
-  - The author's list of unfinished ideas (100 % JPEG quality, 240 fps slow motion, loading looks from the card) is in the repository.
-  - A colour (HSL) profile, which the README of 2026-12-21 calls very buggy and not usable yet. The author plans to finish the project after it.
-  - The README of 2026-12-04 listed six Custom Picture Profiles replacing the stock ones, per-profile shadow, midtone and highlight settings, proper names and icons for the new tone curves, and full-sensor highlight and shadow metering as work in progress.
+  - 'PEN-F colour profiles on the E-M1 Mark III. On 2026-12-23 the author puts the port at 90 percent: the profiles work
+    on the camera with saturation for 12 colours, but have no menu yet. Hue and brightness were planned next.'
+  - The author's list of unfinished ideas (100 % JPEG quality, 240 fps slow motion, loading looks from the card) is in the
+    repository.
   maintainers:
   - label: dfeldt91-blip
     url: https://github.com/dfeldt91-blip
@@ -290,3 +300,10 @@ records:
     status: released
     since: mod-builder-1.19
     source_ref: source.em1m3.mods119
+  - name: PEN-F colour profiles
+    status: in-development
+    summary: The author reports the PEN-F's colour profiles working on the camera with saturation for 12 colours, but without
+      a menu. Not in any packaged builder. On hold since 2026-12-23.
+    camera_ids:
+    - camera.em1-iii
+    source_ref: source.em1m3.readme

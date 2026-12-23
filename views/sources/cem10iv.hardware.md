@@ -2,16 +2,16 @@
 
 # Caduceus for E-M10 Mark IV hardware test log
 
-Phase 4 camera log: steps 1 to 6 and the v0.1.0 gates, then the user-reported camera passes for v0.2.0, the v0.3.0 split tone, section gate and Glow builds, and the v0.4.0 smoke test, with the Color Creator crash evidence.
+Camera log from the first ladder steps to December 2026, with the maintainer's results per build. It traces the Color Creator freezes (#115) to the grain effect on Color Creator photos and records one freeze with a Bloom look.
 
-**[Open original source](https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/port/docs/test_logs/phase4_hardware.md)**
+**[Open original source](https://github.com/hessius/Caduceus-EM10IV/blob/4ace620a7808d4f1477a1aab36685cdac4dd07de/port/docs/test_logs/phase4_hardware.md)**
 
 **Kind:** github file. **Locator:** port/docs/test_logs/phase4_hardware.md.
 
-**Revision / release:** `f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `4ace620a7808d4f1477a1aab36685cdac4dd07de`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Substantively reviewed: 2026-12-23.

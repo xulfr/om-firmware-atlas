@@ -8,29 +8,27 @@ records:
   source_kind: github-file
   repo_id: repo.necrostaz-omkit
   path: README.md
-  commit: 37633e39c7a3c647111ba63f62dec944af2f1c07
-  last_reviewed: '2026-12-13'
+  commit: 46af8e351810993ffecbe7e736ecc3cae64e859b
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.omkit.changelog
   title: OMKit changelog
-  summary: 'Changelog through 0.3.0 (2026-12-10): Bloom, Halation and lenses made from the RAW on the image engine before
-    develop, the RAWFX EXIF result, the DSP and LENS card folders and their limits; each section is the text of its GitHub
-    release.'
+  summary: Changelog through 0.4.0 (2026-12-23); each section is the text of its GitHub release.
   source_kind: github-file
   repo_id: repo.necrostaz-omkit
   path: CHANGELOG.md
-  commit: 37633e39c7a3c647111ba63f62dec944af2f1c07
-  last_reviewed: '2026-12-13'
+  commit: 46af8e351810993ffecbe7e736ecc3cae64e859b
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.omkit.architecture
   title: OMKit architecture
-  summary: 'How the loader, core, driver and modules fit together: card files, boot sequence, hooks, services, failure handling,
-    and from 0.3.0 the driver''s memory map with lent spare memory under a guard.'
+  summary: 'How the loader, core, driver and modules fit together: card files, boot sequence, hook broker, services and
+    events, platform extensions, failure handling and the safe mode of 0.4.0.'
   source_kind: github-file
   repo_id: repo.necrostaz-omkit
   path: docs/architecture.md
-  commit: 37633e39c7a3c647111ba63f62dec944af2f1c07
-  last_reviewed: '2026-12-13'
+  commit: 46af8e351810993ffecbe7e736ecc3cae64e859b
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.omkit.patch
   title: OMKit loader patch for OM-5 Mark II 1.1
@@ -78,18 +76,18 @@ records:
   source_kind: github-file
   repo_id: repo.necrostaz-omkit
   path: docs/platform/om5m2/fw1100/system.md
-  commit: 37633e39c7a3c647111ba63f62dec944af2f1c07
-  last_reviewed: '2026-12-13'
+  commit: 46af8e351810993ffecbe7e736ecc3cae64e859b
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.omkit.filmlook
   title: FILMLOOK module
-  summary: Film look in one picture mode slot, .ISP presets on the card, the column order tone curve, lens, Bloom, Halation
-    and grain (FILMLOOK 1.14, core API 21), settings, store and limits.
+  summary: Film look in one picture mode slot, .ISP presets on the card, the column of settings with the colour filter and
+    favourites of 0.4.0, store and limits (FILMLOOK 1.15).
   source_kind: github-file
   repo_id: repo.necrostaz-omkit
   path: docs/modules/filmlook/README.md
-  commit: 37633e39c7a3c647111ba63f62dec944af2f1c07
-  last_reviewed: '2026-12-13'
+  commit: 46af8e351810993ffecbe7e736ecc3cae64e859b
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.omkit.creatprf
   title: CREATPRF module
@@ -97,8 +95,8 @@ records:
   source_kind: github-file
   repo_id: repo.necrostaz-omkit
   path: docs/modules/creatprf/README.md
-  commit: cc55893a23cefe05b9b0203cc52c7625a0e51114
-  last_reviewed: '2026-12-02'
+  commit: 46af8e351810993ffecbe7e736ecc3cae64e859b
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.omkit.isp-format
   title: The .isp picture profile file
@@ -106,8 +104,8 @@ records:
   source_kind: github-file
   repo_id: repo.necrostaz-omkit
   path: docs/formats/isp.md
-  commit: 37633e39c7a3c647111ba63f62dec944af2f1c07
-  last_reviewed: '2026-12-13'
+  commit: 46af8e351810993ffecbe7e736ecc3cae64e859b
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.omkit.apps
   title: OMKit preset programs

@@ -2,16 +2,16 @@
 
 # Install Caduceus on OMKit (OM-5 Mark II)
 
-Experimental, unreleased install guide: OMKit's loader flashed once with OMKit's own tool, then an OMKIT card folder; legacy flashed Caduceus builds must be replaced first.
+Install guide for v0.3.0-alpha1: flash OMKit's loader once, then copy the OMKIT folder to the card. Older flashed Caduceus builds must be replaced first.
 
-**[Open original source](https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/docs/INSTALL-OMKIT.md)**
+**[Open original source](https://github.com/xulfr/caduceus-om5/blob/e1c6904d320be1418fcc07aa96caf2d1bffe972e/docs/INSTALL-OMKIT.md)**
 
 **Kind:** github file. **Locator:** docs/INSTALL-OMKIT.md.
 
-**Revision / release:** `c3b741522e78fdd0c3ab3821f033c5873dc71668`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `e1c6904d320be1418fcc07aa96caf2d1bffe972e`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-23.

@@ -9,240 +9,242 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Rule | Status | Detail |
 |---|---|---|
 | Start or stop the ARM co-processor only between shots | camera-confirmed | [d1] |
-| Write card files with 8.3 names from cached heap buffers | camera-confirmed | [d2] |
-| Keep CPU reads of image memory below 0xc0000000 | camera-confirmed | [d3] |
-| Check image-engine records against the bridge's limits | camera-confirmed | [d4] |
-| Never write to the logical flash range | corroborated | [d5] |
+| Avoid the bare data-cache invalidate | single-source | [d2] |
+| Write card files with 8.3 names from cached heap buffers | camera-confirmed | [d3] |
+| Keep CPU reads of image memory below 0xc0000000 | camera-confirmed | [d4] |
+| Check image-engine records against the bridge's limits | camera-confirmed | [d5] |
+| Never write to the logical flash range | corroborated | [d6] |
 | Runtime card loaders run too late to alter boot layouts or early IBIS init | draft | — |
-| Only call code in a section that has already loaded | camera-confirmed | [d5] |
-| A code patch refreshes only the patching core's I-cache | single-source | [d6] |
-| A hung task does not trigger the watchdog | camera-confirmed | [d7] |
-| Give added shooting states a handler for every event they can receive | camera-confirmed | [d8] |
+| Only call code in a section that has already loaded | camera-confirmed | [d6] |
+| A code patch refreshes only the patching core's I-cache | single-source | [d7] |
+| A hung task does not trigger the watchdog | camera-confirmed | [d8] |
+| Give added shooting states a handler for every event they can receive | camera-confirmed | [d9] |
 
 ## firmware.em5-iii-1700: platform and built-in features
 
 | Fact | Value | Status | Detail |
 |---|---|---|---|
-| Image processor generation | TruePic VIII | single-source | [d9] |
-| Main CPU | MN103/AM33-2, cores CPU0 to CPU2 | single-source | [d9] |
-| ARM co-processor | Cortex-A9, Linux 4.4 | single-source | [d9] |
-| Image memory class | 1 GB (image buffer map 924 MB) | single-source | [d9] |
-| Update file magic | OE 13 70 | single-source | [d9] |
-| Firmware blocks | 5 | single-source | [d9] |
-| Main program compression | None | single-source | [d9] |
-| Wi-Fi chip | CYW43455 | single-source | [d9] |
-| Live ND | Partial: Plumbing compiled in but off; no DSP jobs or states | single-source | [d10] |
-| USB webcam (UVC) | Absent | single-source | [d11] |
-| Live GND | Absent | single-source | [d12] |
-| Handheld High Res Shot | Partial: Tripod High Res only; ARM hhhr helper present | single-source | [d13] |
-| Starry Sky AF | Absent | single-source | [d14] |
-| AI subject detection AF | Absent | single-source | [d9] |
+| Image processor generation | TruePic VIII | single-source | [d10] |
+| Main CPU | MN103/AM33-2, cores CPU0 to CPU2 | single-source | [d10] |
+| ARM co-processor | Cortex-A9, Linux 4.4 | single-source | [d10] |
+| Image memory class | 1 GB (image buffer map 924 MB) | single-source | [d10] |
+| Update file magic | OE 13 70 | single-source | [d10] |
+| Firmware blocks | 5 | single-source | [d10] |
+| Main program compression | None | single-source | [d10] |
+| Wi-Fi chip | CYW43455 | single-source | [d10] |
+| Live ND | Partial: Plumbing compiled in but off; no DSP jobs or states | single-source | [d11] |
+| USB webcam (UVC) | Absent | single-source | [d12] |
+| Live GND | Absent | single-source | [d13] |
+| Handheld High Res Shot | Partial: Tripod High Res only; ARM hhhr helper present | single-source | [d14] |
+| Starry Sky AF | Absent | single-source | [d15] |
+| AI subject detection AF | Absent | single-source | [d10] |
 
 ## firmware.em5-iii-1700
 
 | Name | Space | Address | Kind | Status | Detail |
 |---|---|---|---|---|---|
-| Main CPU base | runtime-cached | `0x60021020` | layout | camera-confirmed | [d15] |
-| Boot main stub | runtime-cached | `0x600210f9` | function | single-source | [d16] |
-| NAND logical to physical page | runtime-cached | `0x600217a9` | function | single-source | [d17] |
-| NAND read pages | runtime-cached | `0x600218c1` | function | single-source | [d17] |
-| NAND read blocks | runtime-cached | `0x60021ada` | function | single-source | [d17] |
-| NAND init | runtime-cached | `0x6002209e` | function | single-source | [d17] |
-| Boot copy routine | runtime-cached | `0x60022180` | function | single-source | [d16] |
-| Watchdog set | runtime-cached | `0x600226e1` | function | single-source | [d18] |
-| Hardware tick counter | runtime-cached | `0x60022e5c` | function | camera-confirmed | [d19] |
-| malloc | runtime-cached | `0x600232c5` | function | single-source | [d20] |
-| Section table | runtime-cached | `0x600272a4` | table | single-source | [d21] |
-| Always-ready range copied by the boot stub | runtime-cached | `0x60030000..0x600d0800` | layout | camera-confirmed | [d22] |
-| Current task id | runtime-cached | `0x600317b4` | function | single-source | [d19] |
-| Sleep (milliseconds) | runtime-cached | `0x60036eeb` | function | single-source | [d19] |
-| Interrupt-context test | runtime-cached | `0x600386ae` | function | single-source | [d19] |
-| Interrupt level handler table | runtime-cached | `0x6003c354` | table | single-source | [d23] |
-| CPU1 static task table | runtime-cached | `0x6003c460` | table | single-source | [d24] |
-| CPU2 static task table | runtime-cached | `0x6003d544` | table | single-source | [d24] |
-| Start-up stage 0 | runtime-cached | `0x60045103` | function | single-source | [d16] |
-| Start-up stage 1 | runtime-cached | `0x60045841` | function | single-source | [d16] |
-| Section ready test | runtime-cached | `0x60045d92` | function | single-source | [d22] |
-| Section loader switch | runtime-cached | `0x60045dc5` | function | single-source | [d21] |
-| Section loader | runtime-cached | `0x60045e2e` | function | single-source | [d25] |
-| Take a lock with timeout | runtime-cached | `0x60051679` | function | single-source | [d19] |
-| Give a lock back | runtime-cached | `0x6005174e` | function | single-source | [d20] |
-| Sleep (d0 milliseconds) | runtime-cached | `0x60051a24` | function | single-source | [d20] |
-| Create a task | runtime-cached | `0x60051d55` | function | single-source | [d20] |
-| CPU0 interrupt controller set-up | runtime-cached | `0x6005210b` | function | single-source | [d23] |
-| CPUCONN post | runtime-cached | `0x60053d86` | function | single-source | [d26] |
-| CPU0 inter-core handler | runtime-cached | `0x60053f11` | function | single-source | [d27] |
-| ARM console input loop | runtime-cached | `0x600570bd` | function | single-source | [d28] |
-| sys_callrequest | runtime-cached | `0x6005730b` | function | single-source | [d27] |
-| CPUCALL call service | runtime-cached | `0x600576e2` | function | single-source | [d26] |
-| ARM image loader | runtime-cached | `0x60058c3c` | function | single-source | [d28] |
-| Convert an address for the image engine | runtime-cached | `0x600590c9` | function | single-source | [d19] |
-| ARM power manager call | runtime-cached | `0x6005978d` | function | single-source | [d28] |
-| Settings store save | runtime-cached | `0x6005aaaf` | function | single-source | [d29] |
-| Property getter | runtime-cached | `0x6005ce6b` | function | single-source | [d30] |
-| Fatal error | runtime-cached | `0x6005f9c9` | function | single-source | [d20] |
-| Write back and invalidate the data cache | runtime-cached | `0x600644ae` | function | single-source | [d20] |
-| Image address range check | runtime-cached | `0x60064634` | function | single-source | [d20] |
-| Enter a critical section | runtime-cached | `0x60069e11` | function | single-source | [d19] |
-| Leave a critical section | runtime-cached | `0x60069e5a` | function | single-source | [d20] |
-| NMI handler | runtime-cached | `0x60069f5a` | function | single-source | [d18] |
-| Create a timer | runtime-cached | `0x6006be97` | function | camera-confirmed | [d19] |
-| Serial driver init | runtime-cached | `0x6006e7aa` | function | single-source | [d31] |
-| Flash write guard | runtime-cached | `0x600c4680` | function | single-source | [d32] |
-| Gap before section 1 | runtime-cached | `0x600d0800..0x600de000` | free-space | single-source | [d22] |
-| Shutter shell lsnc start | runtime-cached | `0x600e7a11` | function | single-source | [d33] |
-| Stabiliser reply handler | runtime-cached | `0x601146f2` | function | single-source | [d34] |
-| Stabiliser command submit | runtime-cached | `0x60116bc5` | function | single-source | [d34] |
-| Key state | runtime-cached | `0x60120227` | function | single-source | [d20] |
-| Simulated key press | runtime-cached | `0x60120327` | function | single-source | [d35] |
-| Sensor packet sender | runtime-cached | `0x60148165` | function | single-source | [d36] |
-| Sensor set-up loader | runtime-cached | `0x6015a42a` | function | single-source | [d36] |
-| STB_SEQ task entry | runtime-cached | `0x6017dfc3` | function | single-source | [d30] |
-| STBD_POST | runtime-cached | `0x6017ebda` | function | single-source | [d37] |
-| DISP request switch | runtime-cached | `0x6017f904` | function | single-source | [d38] |
-| display_update_through_image | runtime-cached | `0x601907cb` | function | single-source | [d39] |
-| display_vscdrv_update_set_through_addr | runtime-cached | `0x60194e50` | function | single-source | [d38] |
-| touchpanel_main | runtime-cached | `0x60197536` | function | single-source | [d31] |
-| Touch event read | runtime-cached | `0x60198ed2` | function | single-source | [d31] |
-| FastEndCb | runtime-cached | `0x6019c68c` | function | single-source | [d20] |
-| User shell executor | runtime-cached | `0x6019c8d8` | function | single-source | [d40] |
-| Firmware update service start | runtime-cached | `0x6019de8a` | function | single-source | [d25] |
-| Stabiliser packet table | runtime-cached | `0x601b6598` | table | single-source | [d34] |
-| User shell command table | runtime-cached | `0x601fbe38` | table | camera-confirmed | [d41] |
-| Sensor mode request sender | runtime-cached | `0x601fce30` | function | camera-confirmed | [d42] |
-| Lens-type check | runtime-cached | `0x60206a03` | function | single-source | [d43] |
-| Panasonic lens status check | runtime-cached | `0x6020d094` | function | single-source | [d44] |
-| Lens serial block open | runtime-cached | `0x6021c34c` | function | single-source | [d43] |
-| disp shell command table | runtime-cached | `0x60253784` | table | single-source | [d45] |
-| Display controller register name table | runtime-cached | `0x60253888` | table | single-source | [d45] |
-| Image-engine job setter table | runtime-cached | `0x60257b88` | table | camera-confirmed | [d46] |
-| eglGetProcAddress table | runtime-cached | `0x6028c1d4` | table | single-source | [d47] |
-| Shooting-state event dispatcher | runtime-cached | `0x602a0f90` | function | camera-confirmed | [d8] |
-| seq_set_next_state | runtime-cached | `0x602a1341` | function | single-source | [d48] |
-| No-op state event handler | runtime-cached | `0x602a14bb` | function | camera-confirmed | [d8] |
-| Standby take handler | runtime-cached | `0x602b255f` | function | single-source | [d48] |
-| StlTake | runtime-cached | `0x602b34c6` | function | single-source | [d33] |
-| Picture mode loader | runtime-cached | `0x602bccd3` | function | single-source | [d49] |
-| Setting getter | runtime-cached | `0x602e69f9` | function | single-source | [d50] |
-| Menu setting getter | runtime-cached | `0x602e6a02` | hook-site | camera-confirmed | [d51] |
-| Setting lookup | runtime-cached | `0x602e6b2a` | function | single-source | [d52] |
-| Submit an image-engine job | runtime-cached | `0x603185eb` | function | camera-confirmed | [d4] |
-| Raw size set-up | runtime-cached | `0x60318eed` | function | single-source | [d53] |
-| MVR request send | runtime-cached | `0x60320515` | function | single-source | [d54] |
-| MVR_ENC task | runtime-cached | `0x60344f67` | function | single-source | [d54] |
-| MVR_MAIN task | runtime-cached | `0x6034804e` | function | single-source | [d54] |
-| WB_MOV task entry | runtime-cached | `0x60352daf` | function | single-source | [d30] |
-| Photo develop tone check and ROM-to-RAM tone table lead | runtime-cached | `0x6036f16e` | hook-site | draft | [d49] |
-| Movie recording size switch | runtime-cached | `0x603ecf4b` | function | single-source | [d55] |
-| AVM_FILE_MAIN task | runtime-cached | `0x603f1fa5` | function | single-source | [d54] |
-| TAKE_EXPOSE task entry | runtime-cached | `0x60442be9` | function | single-source | [d30] |
-| Shooting state table | runtime-cached | `0x6044f9e4` | table | camera-confirmed | [d56] |
-| COLOR table | runtime-cached | `0x605229cc` | table | single-source | [d49] |
-| Movie bitrate rows | runtime-cached | `0x6053da84` | table | single-source | [d55] |
-| Frame pool table | runtime-cached | `0x6053e158` | table | single-source | [d57] |
-| Section 3 slack | runtime-cached | `0x605d4000..0x605da800` | free-space | camera-confirmed | [d58] |
-| fopen (card file) | runtime-cached | `0x60631f63` | function | single-source | [d19] |
-| fclose (card file) | runtime-cached | `0x60631f6c` | function | single-source | [d19] |
-| fwrite (card file) | runtime-cached | `0x60631fe8` | function | camera-confirmed | [d19] |
-| fread (card file) | runtime-cached | `0x606320f2` | function | camera-confirmed | [d19] |
-| ftell (card file) | runtime-cached | `0x60632180` | function | single-source | [d20] |
-| fseek (card file) | runtime-cached | `0x606321ea` | function | single-source | [d20] |
-| Focus stacking lens check | runtime-cached | `0x6065e5d6` | function | camera-confirmed | [d59] |
-| Audio codec bus sender | runtime-cached | `0x60794674` | function | single-source | [d60] |
-| Section 4 slack | runtime-cached | `0x6079d800..0x607b6800` | free-space | camera-confirmed | [d61] |
-| Audio converter interrupt handler | runtime-cached | `0x607bb643` | function | single-source | [d60] |
-| Disp_Start_Histogram_Calculation | runtime-cached | `0x608dc23b` | function | single-source | [d38] |
-| start_usb_firmup | runtime-cached | `0x609ee601` | function | single-source | [d62] |
-| EGL set-up | runtime-cached | `0x60c26187` | function | single-source | [d39] |
-| GcCreate | runtime-cached | `0x60c92194` | function | single-source | [d63] |
-| GUI string lookup | runtime-cached | `0x60c9350c` | hook-site | camera-confirmed | [d51] |
-| GPIInitPlatform | runtime-cached | `0x60c93eee` | function | single-source | [d63] |
-| GPISetPalette | runtime-cached | `0x60c94f90` | function | single-source | [d63] |
-| Show the drawn GUI layers (gpiUpdateDisplay) | runtime-cached | `0x60c9588b` | function | single-source | [d64] |
-| GPISetOsdOrder | runtime-cached | `0x60c95b1b` | function | single-source | [d63] |
-| c3d_exe command table | runtime-cached | `0x60e55ab8` | table | single-source | [d47] |
-| Menu tab descriptors | runtime-cached | `0x610938b0` | table | single-source | [d52] |
-| Menu option descriptors | runtime-cached | `0x610d02b8` | table | single-source | [d52] |
-| eglSwapBuffers | runtime-cached | `0x6119e454` | function | single-source | [d39] |
-| Discard a cache range | runtime-cached | `0x61206803` | function | single-source | [d65] |
-| Start the debug Wi-Fi network | runtime-cached | `0x6122e9f6` | function | camera-confirmed | [d66] |
-| Wi-Fi shell command handler | runtime-cached | `0x6122ec89` | function | single-source | [d67] |
-| USB PID selection | runtime-cached | `0x6129ece5` | function | single-source | [d62] |
-| play_load_header_exec | runtime-cached | `0x612b8815` | function | single-source | [d68] |
-| play_load_thumb_exec | runtime-cached | `0x612b8e01` | function | single-source | [d68] |
-| play_load_prim_exec | runtime-cached | `0x612b90c1` | function | single-source | [d68] |
-| Playback load kind table | runtime-cached | `0x613b443c` | table | single-source | [d68] |
-| Space after section 10 | runtime-cached | `0x61478000..0x61480000` | free-space | camera-confirmed | [d61] |
-| User settings image (store 50) | runtime-cached | `0x623d1000..0x62411000` | data | camera-confirmed | [d29] |
-| Section ready bits | runtime-uncached | `0xa26565c0` | data | camera-confirmed | [d22] |
+| Main CPU base | runtime-cached | `0x60021020` | layout | camera-confirmed | [d16] |
+| Boot main stub | runtime-cached | `0x600210f9` | function | single-source | [d17] |
+| NAND logical to physical page | runtime-cached | `0x600217a9` | function | single-source | [d18] |
+| NAND read pages | runtime-cached | `0x600218c1` | function | single-source | [d18] |
+| NAND read blocks | runtime-cached | `0x60021ada` | function | single-source | [d18] |
+| NAND init | runtime-cached | `0x6002209e` | function | single-source | [d18] |
+| Boot copy routine | runtime-cached | `0x60022180` | function | single-source | [d17] |
+| Watchdog set | runtime-cached | `0x600226e1` | function | single-source | [d19] |
+| Hardware tick counter | runtime-cached | `0x60022e5c` | function | camera-confirmed | [d20] |
+| malloc | runtime-cached | `0x600232c5` | function | single-source | [d21] |
+| Section table | runtime-cached | `0x600272a4` | table | single-source | [d22] |
+| Always-ready range copied by the boot stub | runtime-cached | `0x60030000..0x600d0800` | layout | camera-confirmed | [d23] |
+| Current task id | runtime-cached | `0x600317b4` | function | single-source | [d20] |
+| Sleep (milliseconds) | runtime-cached | `0x60036eeb` | function | single-source | [d20] |
+| Interrupt-context test | runtime-cached | `0x600386ae` | function | single-source | [d20] |
+| Interrupt level handler table | runtime-cached | `0x6003c354` | table | single-source | [d24] |
+| CPU1 static task table | runtime-cached | `0x6003c460` | table | single-source | [d25] |
+| CPU2 static task table | runtime-cached | `0x6003d544` | table | single-source | [d25] |
+| Start-up stage 0 | runtime-cached | `0x60045103` | function | single-source | [d17] |
+| Start-up stage 1 | runtime-cached | `0x60045841` | function | single-source | [d17] |
+| Section ready test | runtime-cached | `0x60045d92` | function | single-source | [d23] |
+| Section loader switch | runtime-cached | `0x60045dc5` | function | single-source | [d22] |
+| Section loader | runtime-cached | `0x60045e2e` | function | single-source | [d26] |
+| Take a lock with timeout | runtime-cached | `0x60051679` | function | single-source | [d20] |
+| Give a lock back | runtime-cached | `0x6005174e` | function | single-source | [d21] |
+| Sleep (d0 milliseconds) | runtime-cached | `0x60051a24` | function | single-source | [d21] |
+| Create a task | runtime-cached | `0x60051d55` | function | single-source | [d21] |
+| CPU0 interrupt controller set-up | runtime-cached | `0x6005210b` | function | single-source | [d24] |
+| CPUCONN post | runtime-cached | `0x60053d86` | function | single-source | [d27] |
+| CPU0 inter-core handler | runtime-cached | `0x60053f11` | function | single-source | [d28] |
+| ARM console input loop | runtime-cached | `0x600570bd` | function | single-source | [d29] |
+| sys_callrequest | runtime-cached | `0x6005730b` | function | single-source | [d28] |
+| CPUCALL call service | runtime-cached | `0x600576e2` | function | single-source | [d27] |
+| ARM image loader | runtime-cached | `0x60058c3c` | function | single-source | [d29] |
+| Convert an address for the image engine | runtime-cached | `0x600590c9` | function | single-source | [d20] |
+| ARM power manager call | runtime-cached | `0x6005978d` | function | single-source | [d29] |
+| Settings store save | runtime-cached | `0x6005aaaf` | function | single-source | [d30] |
+| Property getter | runtime-cached | `0x6005ce6b` | function | single-source | [d31] |
+| Fatal error | runtime-cached | `0x6005f9c9` | function | single-source | [d21] |
+| Write back and invalidate the data cache | runtime-cached | `0x600644ae` | function | single-source | [d21] |
+| Image address range check | runtime-cached | `0x60064634` | function | single-source | [d21] |
+| Enter a critical section | runtime-cached | `0x60069e11` | function | single-source | [d20] |
+| Leave a critical section | runtime-cached | `0x60069e5a` | function | single-source | [d21] |
+| NMI handler | runtime-cached | `0x60069f5a` | function | single-source | [d19] |
+| Create a timer | runtime-cached | `0x6006be97` | function | camera-confirmed | [d20] |
+| Serial driver init | runtime-cached | `0x6006e7aa` | function | single-source | [d32] |
+| Flash write guard | runtime-cached | `0x600c4680` | function | single-source | [d33] |
+| Gap before section 1 | runtime-cached | `0x600d0800..0x600de000` | free-space | single-source | [d23] |
+| Shutter shell lsnc start | runtime-cached | `0x600e7a11` | function | single-source | [d34] |
+| Stabiliser reply handler | runtime-cached | `0x601146f2` | function | single-source | [d35] |
+| Stabiliser command submit | runtime-cached | `0x60116bc5` | function | single-source | [d35] |
+| Key state | runtime-cached | `0x60120227` | function | single-source | [d21] |
+| Simulated key press | runtime-cached | `0x60120327` | function | single-source | [d36] |
+| Sensor packet sender | runtime-cached | `0x60148165` | function | single-source | [d37] |
+| Sensor set-up loader | runtime-cached | `0x6015a42a` | function | single-source | [d37] |
+| STB_SEQ task entry | runtime-cached | `0x6017dfc3` | function | single-source | [d31] |
+| STBD_POST | runtime-cached | `0x6017ebda` | function | single-source | [d38] |
+| DISP request switch | runtime-cached | `0x6017f904` | function | single-source | [d39] |
+| display_update_through_image | runtime-cached | `0x601907cb` | function | single-source | [d40] |
+| display_vscdrv_update_set_through_addr | runtime-cached | `0x60194e50` | function | single-source | [d39] |
+| touchpanel_main | runtime-cached | `0x60197536` | function | single-source | [d32] |
+| Touch event read | runtime-cached | `0x60198ed2` | function | single-source | [d32] |
+| FastEndCb | runtime-cached | `0x6019c68c` | function | single-source | [d21] |
+| User shell executor | runtime-cached | `0x6019c8d8` | function | single-source | [d41] |
+| Firmware update service start | runtime-cached | `0x6019de8a` | function | single-source | [d26] |
+| Stabiliser packet table | runtime-cached | `0x601b6598` | table | single-source | [d35] |
+| User shell command table | runtime-cached | `0x601fbe38` | table | camera-confirmed | [d42] |
+| Sensor mode request sender | runtime-cached | `0x601fce30` | function | camera-confirmed | [d43] |
+| Lens-type check | runtime-cached | `0x60206a03` | function | single-source | [d44] |
+| Panasonic lens status check | runtime-cached | `0x6020d094` | function | single-source | [d45] |
+| Lens serial block open | runtime-cached | `0x6021c34c` | function | single-source | [d44] |
+| disp shell command table | runtime-cached | `0x60253784` | table | single-source | [d46] |
+| Display controller register name table | runtime-cached | `0x60253888` | table | single-source | [d46] |
+| Image-engine job setter table | runtime-cached | `0x60257b88` | table | camera-confirmed | [d47] |
+| eglGetProcAddress table | runtime-cached | `0x6028c1d4` | table | single-source | [d48] |
+| Shooting-state event dispatcher | runtime-cached | `0x602a0f90` | function | camera-confirmed | [d9] |
+| seq_set_next_state | runtime-cached | `0x602a1341` | function | single-source | [d49] |
+| No-op state event handler | runtime-cached | `0x602a14bb` | function | camera-confirmed | [d9] |
+| Standby take handler | runtime-cached | `0x602b255f` | function | single-source | [d49] |
+| StlTake | runtime-cached | `0x602b34c6` | function | single-source | [d34] |
+| Picture mode loader | runtime-cached | `0x602bccd3` | function | single-source | [d50] |
+| Setting getter | runtime-cached | `0x602e69f9` | function | single-source | [d51] |
+| Menu setting getter | runtime-cached | `0x602e6a02` | hook-site | camera-confirmed | [d52] |
+| Setting lookup | runtime-cached | `0x602e6b2a` | function | single-source | [d53] |
+| Submit an image-engine job | runtime-cached | `0x603185eb` | function | camera-confirmed | [d5] |
+| Raw size set-up | runtime-cached | `0x60318eed` | function | single-source | [d54] |
+| MVR request send | runtime-cached | `0x60320515` | function | single-source | [d55] |
+| MVR_ENC task | runtime-cached | `0x60344f67` | function | single-source | [d55] |
+| MVR_MAIN task | runtime-cached | `0x6034804e` | function | single-source | [d55] |
+| WB_MOV task entry | runtime-cached | `0x60352daf` | function | single-source | [d31] |
+| Photo develop tone check and ROM-to-RAM tone table lead | runtime-cached | `0x6036f16e` | hook-site | draft | [d50] |
+| Movie recording size switch | runtime-cached | `0x603ecf4b` | function | single-source | [d56] |
+| AVM_FILE_MAIN task | runtime-cached | `0x603f1fa5` | function | single-source | [d55] |
+| TAKE_EXPOSE task entry | runtime-cached | `0x60442be9` | function | single-source | [d31] |
+| Shooting state table | runtime-cached | `0x6044f9e4` | table | camera-confirmed | [d57] |
+| COLOR table | runtime-cached | `0x605229cc` | table | single-source | [d50] |
+| Movie bitrate rows | runtime-cached | `0x6053da84` | table | single-source | [d56] |
+| Frame pool table | runtime-cached | `0x6053e158` | table | single-source | [d58] |
+| Section 3 slack | runtime-cached | `0x605d4000..0x605da800` | free-space | camera-confirmed | [d59] |
+| fopen (card file) | runtime-cached | `0x60631f63` | function | single-source | [d20] |
+| fclose (card file) | runtime-cached | `0x60631f6c` | function | single-source | [d20] |
+| fwrite (card file) | runtime-cached | `0x60631fe8` | function | camera-confirmed | [d20] |
+| fread (card file) | runtime-cached | `0x606320f2` | function | camera-confirmed | [d20] |
+| ftell (card file) | runtime-cached | `0x60632180` | function | single-source | [d21] |
+| fseek (card file) | runtime-cached | `0x606321ea` | function | single-source | [d21] |
+| Focus stacking lens check | runtime-cached | `0x6065e5d6` | function | camera-confirmed | [d60] |
+| Audio codec bus sender | runtime-cached | `0x60794674` | function | single-source | [d61] |
+| Section 4 slack | runtime-cached | `0x6079d800..0x607b6800` | free-space | camera-confirmed | [d62] |
+| Audio converter interrupt handler | runtime-cached | `0x607bb643` | function | single-source | [d61] |
+| Disp_Start_Histogram_Calculation | runtime-cached | `0x608dc23b` | function | single-source | [d39] |
+| start_usb_firmup | runtime-cached | `0x609ee601` | function | single-source | [d63] |
+| EGL set-up | runtime-cached | `0x60c26187` | function | single-source | [d40] |
+| GcCreate | runtime-cached | `0x60c92194` | function | single-source | [d64] |
+| GUI string lookup | runtime-cached | `0x60c9350c` | hook-site | camera-confirmed | [d52] |
+| GPIInitPlatform | runtime-cached | `0x60c93eee` | function | single-source | [d64] |
+| GPISetPalette | runtime-cached | `0x60c94f90` | function | single-source | [d64] |
+| Show the drawn GUI layers (gpiUpdateDisplay) | runtime-cached | `0x60c9588b` | function | single-source | [d65] |
+| GPISetOsdOrder | runtime-cached | `0x60c95b1b` | function | single-source | [d64] |
+| c3d_exe command table | runtime-cached | `0x60e55ab8` | table | single-source | [d48] |
+| Menu tab descriptors | runtime-cached | `0x610938b0` | table | single-source | [d53] |
+| Menu option descriptors | runtime-cached | `0x610d02b8` | table | single-source | [d53] |
+| eglSwapBuffers | runtime-cached | `0x6119e454` | function | single-source | [d40] |
+| Discard a cache range | runtime-cached | `0x61206803` | function | single-source | [d66] |
+| Start the debug Wi-Fi network | runtime-cached | `0x6122e9f6` | function | camera-confirmed | [d67] |
+| Wi-Fi shell command handler | runtime-cached | `0x6122ec89` | function | single-source | [d68] |
+| USB PID selection | runtime-cached | `0x6129ece5` | function | single-source | [d63] |
+| play_load_header_exec | runtime-cached | `0x612b8815` | function | single-source | [d69] |
+| play_load_thumb_exec | runtime-cached | `0x612b8e01` | function | single-source | [d69] |
+| play_load_prim_exec | runtime-cached | `0x612b90c1` | function | single-source | [d69] |
+| Playback load kind table | runtime-cached | `0x613b443c` | table | single-source | [d69] |
+| Space after section 10 | runtime-cached | `0x61478000..0x61480000` | free-space | camera-confirmed | [d62] |
+| User settings image (store 50) | runtime-cached | `0x623d1000..0x62411000` | data | camera-confirmed | [d30] |
+| Section ready bits | runtime-uncached | `0xa26565c0` | data | camera-confirmed | [d23] |
 
-[d1]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/reference/gotchas.md#corrected-beliefs
-[d2]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/reference/gotchas.md#cache-and-card-files
-[d3]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/reference/gotchas.md#memory-and-buffers
-[d4]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/image-engine.md#safe-submission
-[d5]: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md
-[d6]: https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/README.md#hooks
-[d7]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/boot-and-sections.md#boot-order-and-why-hooks-need-a-guard
-[d8]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/live-nd-port-layers.md#join-points-found-on-the-camera
-[d9]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
-[d10]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-nd.md#what-the-e-m5-iii-already-has
-[d11]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/webcam.md
-[d12]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-gnd.md#live-gnd-by-body
-[d13]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/hhhr.md#on-the-e-m5-iii
-[d14]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/starry-sky-af.md#feature-on-newer-bodies
-[d15]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/boot-and-sections.md#addresses
-[d16]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/boot-and-sections.md#address-reference
-[d17]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/memory-and-storage.md#address-reference
-[d18]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/power-block.md#address-reference
-[d19]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#useful-routines-by-address
-[d20]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#address-reference
-[d21]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/memory-map.md#address-reference
-[d22]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/boot-and-sections.md#sections-load-in-the-background
-[d23]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/interrupts-timers-dma.md#address-reference
-[d24]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/os-and-framework.md#address-reference
-[d25]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/recovery.md#address-reference
-[d26]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/cpu1-cpu2.md#address-reference
-[d27]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/soc-overview.md#address-reference
-[d28]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/arm-coprocessor.md#address-reference
-[d29]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/saved-settings-and-menu-rows.md#where-the-values-live
-[d30]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/exposure.md#address-reference
-[d31]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/small-devices.md#address-reference
-[d32]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/recovery.md#flash-map-and-what-an-update-writes
-[d33]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/shutter.md#address-reference
-[d34]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/stabiliser.md#address-reference
-[d35]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/wifi-debug-shell.md#simulated-button-presses
-[d36]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/sensor-link.md#address-reference
-[d37]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/flash.md#address-reference
-[d38]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/display.md#address-reference
-[d39]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/graphics-pipeline.md#address-reference
-[d40]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/shell-commands.md#address-reference
-[d41]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/wifi-debug-shell.md#first-camera-test
-[d42]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/sensor.md#sensor-mode-requests
-[d43]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/lens-communication.md#address-reference
-[d44]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/sync-is-panasonic.md#address-reference
-[d45]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/vsc-display-controller.md#address-reference
-[d46]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/image-engine.md#the-parameter-window-at-0x9d000000
-[d47]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/c3d-gpu.md#address-reference
-[d48]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/shooting-sequencer.md#address-reference
-[d49]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/pen-f-profiles.md#address-reference
-[d50]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/cpp-shooting-layer.md#address-reference
-[d51]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/saved-settings-and-menu-rows.md#how-the-menu-rows-are-added
-[d52]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/settings-and-menus.md#address-reference
-[d53]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/sensor.md#address-reference
-[d54]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/movie-stack.md#address-reference
-[d55]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/movie.md#address-reference
-[d56]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/shooting-sequencer.md#the-state-table
-[d57]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/reference/gotchas.md#address-reference
-[d58]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/saved-settings-and-menu-rows.md#where-the-code-goes-the-boot-lesson
-[d59]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/patches/focus-stacking-any-lens.md#the-function
-[d60]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/audio.md#address-reference
-[d61]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/memory-map.md#spare-space-for-our-code
-[d62]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/usb.md#address-reference
-[d63]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/osd-drawing.md#address-reference
-[d64]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/osd-drawing.md#the-draw-calls
-[d65]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/caches.md#address-reference
-[d66]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/wifi-debug-shell.md#start-up-from-the-card-file
-[d67]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/wifi-debug-shell.md#address-reference
-[d68]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/playback.md#address-reference
+[d1]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/reference/gotchas.md#corrected-beliefs
+[d2]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/reference/gotchas.md
+[d3]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/reference/gotchas.md#cache-and-card-files
+[d4]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/reference/gotchas.md#memory-and-buffers
+[d5]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/image-engine.md#safe-submission
+[d6]: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md
+[d7]: https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/README.md#hooks
+[d8]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/boot-and-sections.md#boot-order-and-why-hooks-need-a-guard
+[d9]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/live-nd-port-layers.md#join-points-found-on-the-camera
+[d10]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/bodies/comparison.md
+[d11]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/live-nd.md#what-the-e-m5-iii-already-has
+[d12]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/webcam.md
+[d13]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-gnd.md#live-gnd-by-body
+[d14]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/hhhr.md#on-the-e-m5-iii
+[d15]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/starry-sky-af.md#feature-on-newer-bodies
+[d16]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/boot-and-sections.md#addresses
+[d17]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/boot-and-sections.md#address-reference
+[d18]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/memory-and-storage.md#address-reference
+[d19]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/power-block.md#address-reference
+[d20]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#useful-routines-by-address
+[d21]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#address-reference
+[d22]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/memory-map.md#address-reference
+[d23]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/boot-and-sections.md#sections-load-in-the-background
+[d24]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/interrupts-timers-dma.md#address-reference
+[d25]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/os-and-framework.md#address-reference
+[d26]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/recovery.md#address-reference
+[d27]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/cpu1-cpu2.md#address-reference
+[d28]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/soc-overview.md#address-reference
+[d29]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/arm-coprocessor.md#address-reference
+[d30]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/saved-settings-and-menu-rows.md#where-the-values-live
+[d31]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/exposure.md#address-reference
+[d32]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/small-devices.md#address-reference
+[d33]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/recovery.md#flash-map-and-what-an-update-writes
+[d34]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/shutter.md#address-reference
+[d35]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/stabiliser.md#address-reference
+[d36]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/wifi-debug-shell.md#simulated-button-presses
+[d37]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/sensor-link.md#address-reference
+[d38]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/flash.md#address-reference
+[d39]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/display.md#address-reference
+[d40]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/graphics-pipeline.md#address-reference
+[d41]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/shell-commands.md#address-reference
+[d42]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/wifi-debug-shell.md#first-camera-test
+[d43]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/sensor.md#sensor-mode-requests
+[d44]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/lens-communication.md#address-reference
+[d45]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/sync-is-panasonic.md#address-reference
+[d46]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/vsc-display-controller.md#address-reference
+[d47]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/image-engine.md#the-parameter-window-at-0x9d000000
+[d48]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/c3d-gpu.md#address-reference
+[d49]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/shooting-sequencer.md#address-reference
+[d50]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/pen-f-profiles.md#address-reference
+[d51]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/cpp-shooting-layer.md#address-reference
+[d52]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/saved-settings-and-menu-rows.md#how-the-menu-rows-are-added
+[d53]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/settings-and-menus.md#address-reference
+[d54]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/sensor.md#address-reference
+[d55]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/movie-stack.md#address-reference
+[d56]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/movie.md#address-reference
+[d57]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/shooting-sequencer.md#the-state-table
+[d58]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/reference/gotchas.md#address-reference
+[d59]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/saved-settings-and-menu-rows.md#where-the-code-goes-the-boot-lesson
+[d60]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/patches/focus-stacking-any-lens.md#the-function
+[d61]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/audio.md#address-reference
+[d62]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/memory-map.md#spare-space-for-our-code
+[d63]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/usb.md#address-reference
+[d64]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/osd-drawing.md#address-reference
+[d65]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/osd-drawing.md#the-draw-calls
+[d66]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/caches.md#address-reference
+[d67]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/wifi-debug-shell.md#start-up-from-the-card-file
+[d68]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/wifi-debug-shell.md#address-reference
+[d69]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/playback.md#address-reference
 
 Records: [em5-iii-1700-boot.yaml](../../../records/reference/em5-iii-1700-boot.yaml), [em5-iii-1700-capture.yaml](../../../records/reference/em5-iii-1700-capture.yaml), [em5-iii-1700-drawing.yaml](../../../records/reference/em5-iii-1700-drawing.yaml), [em5-iii-1700-notes-capture-1.yaml](../../../records/reference/em5-iii-1700-notes-capture-1.yaml), [em5-iii-1700-notes-capture-2.yaml](../../../records/reference/em5-iii-1700-notes-capture-2.yaml), [em5-iii-1700-notes-colour.yaml](../../../records/reference/em5-iii-1700-notes-colour.yaml), [em5-iii-1700-notes-display-1.yaml](../../../records/reference/em5-iii-1700-notes-display-1.yaml), [em5-iii-1700-notes-display-2.yaml](../../../records/reference/em5-iii-1700-notes-display-2.yaml), [em5-iii-1700-notes-interfaces.yaml](../../../records/reference/em5-iii-1700-notes-interfaces.yaml), [em5-iii-1700-notes-platform-1.yaml](../../../records/reference/em5-iii-1700-notes-platform-1.yaml), [em5-iii-1700-notes-platform-2.yaml](../../../records/reference/em5-iii-1700-notes-platform-2.yaml), [em5-iii-1700-notes-platform-3.yaml](../../../records/reference/em5-iii-1700-notes-platform-3.yaml), [em5-iii-1700-notes-tooling.yaml](../../../records/reference/em5-iii-1700-notes-tooling.yaml), [em5-iii-1700-platform.yaml](../../../records/reference/em5-iii-1700-platform.yaml), [em5-iii-1700-routines.yaml](../../../records/reference/em5-iii-1700-routines.yaml), [em5-iii-1700-settings.yaml](../../../records/reference/em5-iii-1700-settings.yaml), [hazards-em10-ii.yaml](../../../records/reference/hazards-em10-ii.yaml), [hazards-em5-iii.yaml](../../../records/reference/hazards-em5-iii.yaml), [hazards-sections.yaml](../../../records/reference/hazards-sections.yaml), [hazards.yaml](../../../records/reference/hazards.yaml).

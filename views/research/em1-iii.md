@@ -28,6 +28,17 @@ No feature-level assertion is catalogued yet. This is a coverage gap, not a find
 
 ### Build-specific reference
 
+- [Debug printf](../reference/em1-iii-1600.debug-printf.md)
+- [Debug shell code](../reference/em1-iii-1600.debug-shell.md)
+- [Flash reader](../reference/em1-iii-1600.flash-reader.md)
+- [Image effect applier](../reference/em1-iii-1600.image-effect-applier.md)
+- [Image parameter dump](../reference/em1-iii-1600.image-parameter-dump.md)
+- [Main program address range](../reference/em1-iii-1600.main-code-base.md)
+- [Property getter](../reference/em1-iii-1600.property-getter.md)
+- [strcmp](../reference/em1-iii-1600.strcmp.md)
+- [Task dispatcher](../reference/em1-iii-1600.task-dispatcher.md)
+- [Trace logger](../reference/em1-iii-1600.trace-logger.md)
+- [Blank 0xff areas that the E-M1 III uses as memory at start-up](../reference/hazard.em1-iii-boot-pools.md)
 - [A hook must work on every path through the routine it patches](../reference/hazard.hook-early-out-paths.md)
 
 [Community and discussion](../../docs/community.md){ #talk }
