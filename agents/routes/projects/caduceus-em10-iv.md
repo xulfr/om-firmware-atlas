@@ -8,7 +8,7 @@ A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART F
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-em10-iv.yaml](../../../records/projects/caduceus-em10-iv.yaml) | Project scope, related work and contribution destination | 14,754 | ~3,689 |
+| [caduceus-em10-iv.yaml](../../../records/projects/caduceus-em10-iv.yaml) | Project scope, related work and contribution destination | 15,423 | ~3,856 |
 | [caduceus-em10-iv.yaml](../../../records/sources/caduceus-em10-iv.yaml) | Find the relevant source/observation ID; use bounded reads | 8,710 | ~2,178 |
 | [caduceus-em10-iv.yaml](../../../records/evidence/caduceus-em10-iv.yaml) | Find the relevant source/observation ID; use bounded reads | 5,929 | ~1,483 |
 

@@ -10,7 +10,7 @@ Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color 
 
 <div class="cta-row" markdown="1">
 
-[Read the install guide](https://github.com/hessius/Caduceus-EM10IV/blob/4ace620a7808d4f1477a1aab36685cdac4dd07de/docs/INSTALL.md){ .btn .btn-primary }
+[Read the install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md){ .btn .btn-primary }
 [Project home](https://github.com/hessius/Caduceus-EM10IV){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/hessius/Caduceus-EM10IV/issues){ .btn .btn-ghost }
 [Hardware test log](https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/port/docs/test_logs/phase4_hardware.md){ .btn .btn-ghost }
@@ -32,7 +32,7 @@ Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color 
 **For this camera:** 10 features, including Film looks in video, XPan 65:24 and 21:9 and Nine-hour video limit.
 { .card-for }
 
-**Get it:** [v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1), 21 Dec 2026 · [Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/4ace620a7808d4f1477a1aab36685cdac4dd07de/docs/INSTALL.md)
+**Get it:** [v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1), 21 Dec 2026 · [Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md)
 { .card-get }
 
 [Mods and installation](../cameras/em10-iv.md) · [Test results](../research/em10-iv.md#evidence)

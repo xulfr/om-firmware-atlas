@@ -289,8 +289,7 @@ class AtlasTests(unittest.TestCase):
         self.assertIn(latest_release(self.catalogue.records["project.db-firmware"], "camera.om5")["tag"], showcase)
         self.assertIn("No camera test recorded for this release.", showcase)
         self.assertIn("## In development", showcase)
-        self.assertIn("Read release notes", showcase)
-        self.assertNotIn("[Install guide]", showcase)
+        self.assertNotIn("[Install guide]", showcase.split("## In development")[1])
         self.assertNotIn("## Claims and test evidence", showcase)
 
     def test_owner_page_keeps_camera_report_scoped_to_its_release_label(self):
@@ -305,6 +304,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_installation_cannot_point_to_another_camera_or_transfer_to_a_new_release(self):
         project = self.catalogue.records["project.caduceus-om5"]
+        del project["install_guides"]
         current = latest_release(project)
         later = dict(current, tag="next")
         del later["installation"]
@@ -317,6 +317,52 @@ class AtlasTests(unittest.TestCase):
         current["installation"]["camera.om5-ii"]["firmware_id"] = "firmware.om5-1200"
         self.assertTrue(any("references stock firmware for a different camera" in error
                             for error in self.catalogue.validate()))
+
+    def test_project_install_guide_serves_new_releases_but_not_limited_or_mismatched_ones(self):
+        from atlas_generate import install_guide
+        project = copy.deepcopy(self.catalogue.records["project.caduceus-om5"])
+        camera = "camera.om5-ii"
+        current = project["install_guides"][0]
+        release = copy.deepcopy(latest_release(project, camera))
+        exact = release["installation"][camera]
+        self.assertIs(install_guide(project, camera, release), current)
+        exact["firmware_id"] = "firmware.om5-ii-9999"
+        self.assertIs(install_guide(project, camera, release), exact)
+        del release["installation"]
+        self.assertIs(install_guide(project, camera, release), current)
+        release["camera_limits"] = {camera: "reported-not-working"}
+        self.assertIsNone(install_guide(project, camera, release))
+        self.assertIsNone(install_guide(project, "camera.om5", None))
+
+    def test_install_guides_name_one_matching_camera_each(self):
+        project = self.catalogue.records["project.omkit"]
+        guide = project["install_guides"][0]
+        guide["firmware_id"] = "firmware.om5-1200"
+        project["install_guides"].append(dict(guide, camera_id="camera.om3"))
+        project["install_guides"].append(dict(guide))
+        errors = "\n".join(self.catalogue.validate())
+        self.assertIn("references stock firmware for a different camera", errors)
+        self.assertIn("names a camera outside the project", errors)
+        self.assertIn("keep one install guide per camera", errors)
+
+    def test_camera_tested_research_is_shown_apart_from_downloads(self):
+        pages = render(self.catalogue)
+        self.assertIn("There is no finished firmware release to download", pages["views/cameras/epl3.md"])
+        page = pages["views/cameras/em5-iii.md"].split("{ #research-highlights }")[1]
+        self.assertIn("**Focus stacking with any lens.**", page)
+        self.assertIn("They are research, not downloads.", page)
+        self.assertNotIn("[Install guide]", page)
+
+    def test_search_sections_name_their_page_and_forwarding_pages_are_left_out(self):
+        from atlas import label_search_sections
+        docs = [{"location": "a/", "title": "Page", "text": ""}, {"location": "a/#s", "title": "Sources", "text": ""},
+                {"location": "a/#page", "title": "Page", "text": ""}, {"location": "views/showcases/x/", "title": "X", "text": ""}]
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "search_index.json"
+            path.write_text(json.dumps({"config": {}, "docs": docs}), encoding="utf-8")
+            label_search_sections(path)
+            titles = [doc["title"] for doc in json.loads(path.read_text(encoding="utf-8"))["docs"]]
+        self.assertEqual(titles, ["Page", "Page: Sources", "Page"])
 
     def test_homepage_showcase_is_camera_scoped_and_honest_about_status(self):
         from atlas_generate import atlas_counts, showcase, showcase_items

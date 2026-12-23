@@ -8,7 +8,7 @@ Loader flashed once; core and modules then run from the SD card.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [omkit.yaml](../../../records/projects/omkit.yaml) | Project scope, related work and contribution destination | 11,229 | ~2,808 |
+| [omkit.yaml](../../../records/projects/omkit.yaml) | Project scope, related work and contribution destination | 11,895 | ~2,974 |
 | [omkit.yaml](../../../records/sources/omkit.yaml) | Find the relevant source/observation ID; use bounded reads | 10,525 | ~2,632 |
 | [omkit.yaml](../../../records/evidence/omkit.yaml) | Find the relevant source/observation ID; use bounded reads | 2,273 | ~569 |
 

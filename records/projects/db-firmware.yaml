@@ -45,6 +45,95 @@ records:
     Panasonic stabilisation link is unverified on a camera. The E-PL6 aperture-ring patch is on hold after boot-loop
     reports. All releases before v0.5.0 were gone from GitHub on 2026-12-23.
   related_projects: []
+  install_guides:
+  - camera_id: camera.om5
+    firmware_id: firmware.om5-1200
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
+  - camera_id: camera.om5-ii
+    firmware_id: firmware.om5-ii-1100
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
+  - camera_id: camera.om3
+    firmware_id: firmware.om3-1100
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
+  - camera_id: camera.ep7
+    firmware_id: firmware.ep7-1100
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
+  - camera_id: camera.pen-f
+    firmware_id: firmware.pen-f-3101
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
+  - camera_id: camera.em1-iii
+    firmware_id: firmware.em1-iii-1600
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
+  - camera_id: camera.em1x
+    firmware_id: firmware.em1x-2400
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
+  - camera_id: camera.em5-iii
+    firmware_id: firmware.em5-iii-1700
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
+  - camera_id: camera.em10-iv
+    firmware_id: firmware.em10-iv-1100
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
+  - camera_id: camera.em10-ii
+    firmware_id: firmware.em10-ii-1400
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
+  - camera_id: camera.em10
+    firmware_id: firmware.em10-1400
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
   tagline: Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to new burst
     rates.
   camera_notes:
