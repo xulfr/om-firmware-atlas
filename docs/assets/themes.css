@@ -1,0 +1,96 @@
+/* OM Firmware Atlas — colours. This is the only file that sets them.
+
+   Light mode uses one of four day schemes; dark mode is always Darkroom.
+   To change the site's default day scheme, edit DEFAULT_SCHEME at the top of overrides/main.html.
+   Readers can pick another in the footer; their choice stays in their browser.
+
+   Three grounds per scheme:
+     sky    the header and the top of the home page
+     page   everything people read (--bg, --ink, --muted, --line, --panel, --accent)
+     band   the "before you install" strip
+   Keep text at 4.5:1 or better on its ground when changing a value (tests/test_site_theme.py checks). */
+
+:root {
+  color-scheme: light;
+  /* Chart: a nautical chart's sky blue, sand and magenta. */
+  --sky: #bfe3ee; --sky-ink: #13242e; --sky-muted: #2f4b58; --sky-shadow: #97c5d4;
+  --bg: #fbfbf2; --bg-raise: #f3f1e2; --panel: #ffffff; --panel-2: #f3f1e2;
+  --line: #dcd9c5; --line-strong: #b9b59c;
+  --ink: #13242e; --ink-2: #253944; --muted: #4c5c64;
+  --accent: #c40f72; --accent-strong: #9d0a5a; --accent-ink: #ffffff;
+  --accent-soft: #fbe6ef; --accent-line: #e08db8;
+  --cool: #0f5f7c; --good: #1c6b3f; --warn: #7d5200; --fail: #a80a61;
+  --band: #c40f72; --band-ink: #ffffff;
+  --sand: #e8cf9b; --sand-ink: #13242e; --sand-muted: #4a4530; --sand-line: #a98d55;
+  --foot: #13242e; --foot-ink: #d5e6ec; --foot-strong: #ffffff; --foot-line: #345061;
+  --leather: #13242e; --leather-1: #21394a; --leather-2: #0b171f;
+  --metal-1: #fdfdf8; --metal-2: #b6b4a4; --plate: #13242e;
+  --screen: #0b171f; --screen-ink: #f4f7f6; --screen-line: #2b4250; --screen-pick: #c40f72; --screen-pick-ink: #ffffff;
+  --sea: #bfe3ee; --sea-ink: #13242e; --sea-muted: #2f4b58; --land: #fbfbf2; --peak: #dfbb80; --contour: #a8551b; --coast: #13242e; --route: #c40f72; --pin: #c40f72;
+}
+:root[data-scheme="studio"] {
+  --sky: #ffffff; --sky-ink: #14181f; --sky-muted: #505864; --sky-shadow: #d9dde2;
+  --bg: #ffffff; --bg-raise: #eceff2; --panel: #ffffff; --panel-2: #eceff2;
+  --line: #d5dae0; --line-strong: #a9b1ba;
+  --ink: #14181f; --ink-2: #2b323c; --muted: #505864;
+  --accent: #1b4fe0; --accent-strong: #133bab; --accent-ink: #ffffff;
+  --accent-soft: #e8eefd; --accent-line: #8fa9f0;
+  --cool: #0f5f7c; --good: #1c6b3f; --warn: #7d5200; --fail: #c21f2b;
+  --band: #1b4fe0; --band-ink: #ffffff;
+  --sand: #eceff2; --sand-ink: #14181f; --sand-muted: #4a525d; --sand-line: #a9b1ba;
+  --foot: #14181f; --foot-ink: #c9d0d8; --foot-strong: #ffffff; --foot-line: #3a424d;
+  --leather: #22262c; --leather-1: #32373e; --leather-2: #15181c;
+  --metal-1: #fbfcfc; --metal-2: #b4bac0; --plate: #2a2d2e;
+  --screen: #0c0e11; --screen-ink: #f6f7f8; --screen-line: #343a42; --screen-pick: #1b4fe0; --screen-pick-ink: #ffffff;
+  --sea: #dfe7f7; --sea-ink: #14181f; --sea-muted: #46505e; --land: #ffffff; --peak: #c9d6f5; --contour: #4a68b8; --coast: #14181f; --route: #1b4fe0; --pin: #1b4fe0;
+}
+:root[data-scheme="tan"] {
+  --sky: #efe9e1; --sky-ink: #2a1710; --sky-muted: #6a4e40; --sky-shadow: #cfc3b5;
+  --bg: #fbf7f1; --bg-raise: #f1e8dc; --panel: #ffffff; --panel-2: #f1e8dc;
+  --line: #e0d3c3; --line-strong: #bda892;
+  --ink: #2a1710; --ink-2: #41291f; --muted: #6a4e40;
+  --accent: #9a4519; --accent-strong: #753110; --accent-ink: #ffffff;
+  --accent-soft: #f8e6d8; --accent-line: #d9a27e;
+  --cool: #1f5f63; --good: #2f6532; --warn: #7d5200; --fail: #a32a16;
+  --band: #8c4a28; --band-ink: #ffffff;
+  --sand: #2a1710; --sand-ink: #fff6ec; --sand-muted: #dcc3b1; --sand-line: #6b4a39;
+  --foot: #1c0e09; --foot-ink: #dcc3b1; --foot-strong: #fff6ec; --foot-line: #55382a;
+  --leather: #8c4a28; --leather-1: #a05a35; --leather-2: #743a1d;
+  --metal-1: #fafafa; --metal-2: #b3b2ae; --plate: #3b2a20;
+  --screen: #160b07; --screen-ink: #fff6ec; --screen-line: #4a3024; --screen-pick: #f2b27c; --screen-pick-ink: #2a1710;
+  --sea: #4b2d20; --sea-ink: #fff6ec; --sea-muted: #e6cfbf; --land: #f3e6d5; --peak: #c98a5c; --contour: #7a4022; --coast: #1c0e09; --route: #ffb27a; --pin: #b5440f;
+}
+:root[data-scheme="green"] {
+  --sky: #e3e9e2; --sky-ink: #0f2a20; --sky-muted: #45594f; --sky-shadow: #bccabf;
+  --bg: #f8faf6; --bg-raise: #e8eee6; --panel: #ffffff; --panel-2: #e8eee6;
+  --line: #d3ddd2; --line-strong: #a3b5a8;
+  --ink: #0f2a20; --ink-2: #213d32; --muted: #45594f;
+  --accent: #1a6b4c; --accent-strong: #0f4c35; --accent-ink: #ffffff;
+  --accent-soft: #e0f0e6; --accent-line: #86b89f;
+  --cool: #1d5d78; --good: #1a6b4c; --warn: #7a5400; --fail: #a3261c;
+  --band: #ffd23f; --band-ink: #0f2a20;
+  --sand: #0f2a20; --sand-ink: #f3f8f2; --sand-muted: #b4c9bd; --sand-line: #3b5f50;
+  --foot: #091c15; --foot-ink: #b4c9bd; --foot-strong: #f3f8f2; --foot-line: #2c4c3f;
+  --leather: #1d5a43; --leather-1: #2a6d53; --leather-2: #134332;
+  --metal-1: #fafbfa; --metal-2: #aeb6b1; --plate: #1d3a2e;
+  --screen: #07150f; --screen-ink: #f3f8f2; --screen-line: #274639; --screen-pick: #ffd23f; --screen-pick-ink: #0f2a20;
+  --sea: #1d4a3a; --sea-ink: #f3f8f2; --sea-muted: #c6d9cd; --land: #eef3e2; --peak: #a9c78f; --contour: #3c6b45; --coast: #091c15; --route: #ffd23f; --pin: #1a6b4c;
+}
+/* Darkroom: the safelight. Dark mode for every day scheme. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --sky: #7d0d07; --sky-ink: #fff5ef; --sky-muted: #f6cbc2; --sky-shadow: #4d0603;
+  --bg: #170303; --bg-raise: #210605; --panel: #2b0906; --panel-2: #38100c;
+  --line: #4d1c16; --line-strong: #7b3a31;
+  --ink: #fff5ef; --ink-2: #f3dbd3; --muted: #e3bab1;
+  --accent: #ff8d80; --accent-strong: #ffb3a9; --accent-ink: #210403;
+  --accent-soft: #3d0f0b; --accent-line: #96433a;
+  --cool: #ffc4a3; --good: #ffd9a0; --warn: #ffc56b; --fail: #ff8d80;
+  --band: #b5160b; --band-ink: #ffffff;
+  --sand: #170303; --sand-ink: #fff5ef; --sand-muted: #e9b8ae; --sand-line: #6b2a22;
+  --foot: #0c0101; --foot-ink: #e3bab1; --foot-strong: #fff5ef; --foot-line: #4d1c16;
+  --leather: #1a0403; --leather-1: #341009; --leather-2: #0c0101;
+  --metal-1: #8b8480; --metal-2: #37302d; --plate: #fff5ef;
+  --screen: #0c0101; --screen-ink: #fff5ef; --screen-line: #4d1c16; --screen-pick: #ff8d80; --screen-pick-ink: #210403;
+  --sea: #5c0b06; --sea-ink: #fff5ef; --sea-muted: #f6cbc2; --land: #f4d9d0; --peak: #d0685a; --contour: #8a1a10; --coast: #0c0101; --route: #ff8d80; --pin: #b5160b;
+}
