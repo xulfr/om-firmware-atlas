@@ -18,4 +18,5 @@ records:
   - E134
   project_ids:
   - project.om-emu
+  - project.db-firmware
   coverage: discovery-only

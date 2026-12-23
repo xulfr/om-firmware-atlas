@@ -24,4 +24,5 @@ records:
   - project.ghidra-mn103
   - project.oly-fw-analysis
   - project.om-emu
+  - project.db-firmware
   coverage: initial-review

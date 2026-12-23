@@ -43,12 +43,13 @@ records:
   - source.om3.v041
   - source.om3.v0411
   - source.om3.v0411-sd
+  - source.om3.v042-beta
   topics:
   - colour
   - interfaces
   - capture
   - emulation
-  last_reviewed: '2026-12-13'
+  last_reviewed: '2026-12-23'
   url: https://github.com/androidfanman/caduceus-om3
   kind: mod
   camera_ids:
@@ -59,7 +60,7 @@ records:
     files were re-issued that day to fix restarts with a half-press at switch-on. v0.41 (2026-12-11) replaced v0.40.3
     and brought Film ISO, peaking from the menu, Dial Swap, Channel Swap and one films file. Film Rolls is still left
     out while it is reworked, and EVF Style 1 is known to be off centre. On 2026-11-25 the owner made the port
-    photo-only.
+    photo-only. A test version, v0.42-beta (2026-12-16), is newer; its notes keep v0.41.1 as the current version.
   related_projects:
   - project.caduceus-ep7
   - project.om-emu
@@ -339,6 +340,25 @@ records:
     since: v0.41
     source_ref: source.om3.v041
   releases:
+  - tag: v0.42-beta
+    title: Caduceus for OM-3 v0.42-beta (test version)
+    date: '2026-12-16'
+    url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42-beta
+    prerelease: true
+    camera_ids:
+    - camera.om3
+    installation:
+      camera.om3:
+        firmware_id: firmware.om3-1100
+        url: https://github.com/androidfanman/caduceus-om3/blob/06335ddcf93953fd11f117d64c0cb84f8f334d4e/releases/v0.42-beta/NOTES.md
+    highlights:
+    - Picture Mode's pages are reordered and drawn in the camera's own look, and Picture Mode can go on a button.
+    - Five black and white films in Channel Swap, and hue steps that turn every colour by the same amount.
+    - Each JPEG shot on COLOR 1 to 4 carries its whole look in the photo's XMP. A Level Gauge choice adds a horizon line.
+    - One release holds the flashed build and the SD card build. Camera-tested on 2026-12-16 as both, per the notes.
+    warning: "A test version: the notes keep v0.41.1 as the current version. Hue settings in looks you made yourself turn by a
+      new amount. The launcher asks before replacing your own films; after flashing, delete DCOLYMP/E1479999.BIN."
+    source_ref: source.om3.v042-beta
   - tag: v0.41.1
     title: Caduceus for OM-3 v0.41.1
     date: '2026-12-12'

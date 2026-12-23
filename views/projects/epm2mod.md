@@ -305,13 +305,14 @@ Unofficial pre-release for the Olympus PEN E-PM2.
 
 <div class="release-item" markdown="1">
 
-**[EPM2Mod 2026.11.20](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.20)** · 23 Nov 2026
+**EPM2Mod 2026.11.20** · 23 Nov 2026
 { .release-head }
 
 - The final release of the 2026.11.20 installer, with the films, interval shooting, level gauge, MF focus peaking, Lowest S/S Setting and Debug Log of the release candidates.
 - A Mac disk image, or a zip for Windows and Linux, opens a page that writes the card.
 
-PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.11.20)
+No longer on GitHub (checked 2 Dec 2026). Kept here as history.
+{ .release-scope }
 
 Unofficial firmware, only for the Olympus PEN E-PM2. On some bodies a cold start after about a minute off takes about 10 s (GitHub issue 6); the fix is in 2026.11.25-rc.1. The tag and release were no longer published by 2026-12-02.
 { .release-warning }

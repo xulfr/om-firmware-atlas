@@ -101,7 +101,7 @@ Original E144: several projects have distinct experiments. Mark II results do no
 E148
 { .model-code }
 
-E148: v0.2.0-alpha1 is known to be partly broken (owner, 2026-12-13); original OM-5 work is separate.
+E148: Caduceus Studio runs from the SD card on OMKit as a test version; original OM-5 work is separate.
 
 3 mods or ports, 3 with a release
 { .card-meta }
@@ -137,7 +137,7 @@ E113
 
 E113 (2014): one mod built for firmware 1.4 and field-tested on one owner body; distinct from the E-M10 Mark II and Mark IV.
 
-1 mod or port, 1 with a release
+2 mods or ports, 2 with a release
 { .card-meta }
 
 </div>
@@ -151,7 +151,7 @@ E120
 
 E120: a card-loaded plugin project for firmware 1.4, tested by its maintainer on one body, and a partial build in its fork fovea; distinct from the E-M10 Mark I and Mark IV.
 
-2 mods or ports, none released yet
+3 mods or ports, 1 with a release
 { .card-meta }
 
 </div>
@@ -165,7 +165,7 @@ E140
 
 E140: a Caduceus port with a camera-tested release for firmware 1.1, plus emulator coverage and port research.
 
-2 mods or ports, 1 with a release
+3 mods or ports, 2 with a release
 { .card-meta }
 
 </div>
@@ -179,7 +179,7 @@ E134
 
 E134: dual-TruePic VIII architecture and subject-detection reference comparisons; no open-source mod release catalogued here.
 
-No mods catalogued · discovery only
+1 mod or port, 1 with a release · discovery only
 { .card-meta }
 
 </div>
@@ -193,7 +193,7 @@ E137
 
 E137: firmware 1.7 studied in depth; focus stacking with any lens, a Live ND port and the card-file debug shell tested on one camera.
 
-No mods catalogued
+1 mod or port, 1 with a release
 { .card-meta }
 
 </div>
@@ -255,7 +255,7 @@ E122
 
 E122: foundational HSL research; exact internal build identity matters.
 
-2 mods or ports, 2 with a release · dbv0.3.2: The release names this camera without saying which features it adds.
+2 mods or ports, 2 with a release
 { .card-meta }
 
 </div>
@@ -283,6 +283,18 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 **OM-5 Mark II**
 { .release-model }
 
+[OMKit](../projects/omkit.md) · [v0.4.0](https://github.com/necrostaz/omkit/releases/tag/v0.4.0) · 23 Dec 2026
+{ .release-head }
+
+A Color filter and its Level for black and white film looks, and favourite presets.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**OM-5 Mark II**
+{ .release-model }
+
 [Caduceus for OM-5](../projects/caduceus-om5.md) · [v0.3.0-alpha1](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1) · 22 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
 { .release-head }
 
@@ -295,10 +307,34 @@ Studio, a recipe editor on the camera, on OMKit's loader and run from the SD car
 **OM-D E-M10 Mark IV**
 { .release-model }
 
-[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md) · [v0.4.0](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.4.0) · 13 Dec 2026
+[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md) · [v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1) · 21 Dec 2026
 { .release-head }
 
-Lowest S/S as a Custom Menu D1 row under ISO-Auto Set (#101), Sharpness Off for stills (#38) and a Sharpness row in the ART submenu (#119).
+Video recording limit raised to nine hours, an underscore in file names and a Noise Filter setting per look.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**OM-D E-M10 (Mark I)**
+{ .release-model }
+
+[om10mi-mods](../projects/om10mi-mods.md) · [v132](https://github.com/Meghnus/om10mi-mods/releases/tag/v132) · 20 Dec 2026
+{ .release-head }
+
+Film grain on the colour looks, in saved JPEGs only.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**OM-D E-M1 Mark III**
+{ .release-model }
+
+[E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) · [mod-builder-1.38](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38) · 20 Dec 2026
+{ .release-head }
+
+Highlight and Shadow Control keeps separate values for every picture mode. It came in 1.36, was moved in 1.37 and leaves out the Diorama filter from 1.38. The author reports a camera test on 2026-12-18.
 
 </div>
 
@@ -307,46 +343,10 @@ Lowest S/S as a Custom Menu D1 row under ISO-Auto Set (#101), Sharpness Off for 
 **OM-3**
 { .release-model }
 
-[Caduceus for OM-3](../projects/caduceus-om3.md) · [v0.41.1](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41.1) · 12 Dec 2026
+[Caduceus for OM-3](../projects/caduceus-om3.md) · [v0.42-beta](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42-beta) · 16 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
 { .release-head }
 
-The Fn lever's Drive and Subject Detection are kept per custom mode (#144): P/A/S/M/B share one set, C1 to C5 each have their own.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-D E-M5 Mark III, OM-5, OM-5 Mark II, PEN-F, PEN E-P7**
-{ .release-model }
-
-[Ghidra MN103 processor module](../projects/ghidra-mn103.md) · [v1.0.0](https://github.com/nsud-dev/ghidra-mn103/releases/tag/v1.0.0) · 11 Dec 2026
-{ .release-head }
-
-First release: a ZIP to install in Ghidra with File > Install Extensions, built with Ghidra 11.4.2 (Java 21) and the newest Ghidra (Java 25).
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**PEN E-PM2**
-{ .release-model }
-
-[EPM2Mod](../projects/epm2mod.md) · [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11) · 11 Dec 2026
-{ .release-head }
-
-Mysets on Fn (a toggle) and in place of iAUTO on the top menu (Custom Menu B).
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**PEN E-P7**
-{ .release-model }
-
-[Caduceus for E-P7](../projects/caduceus-ep7.md) · [v0.37](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37) · 11 Dec 2026
-{ .release-head }
-
-A settings update almost all by piratenpanda (PRs #75 to #83): AE and Focus bracketing in P/A/S/M, Spot Metering at the AF target, EV Step and ISO Step, the full Peaking page, Lens Info Settings for manual lenses and Focus Ring direction.
+Picture Mode's pages are reordered and drawn in the camera's own look, and Picture Mode can go on a button.
 
 </div>
 

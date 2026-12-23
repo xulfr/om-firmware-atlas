@@ -2,13 +2,13 @@
 
 # OM SYSTEM OM-5 Mark II
 
-E148: v0.2.0-alpha1 is known to be partly broken (owner, 2026-12-13); original OM-5 work is separate.
+E148: Caduceus Studio runs from the SD card on OMKit as a test version; original OM-5 work is separate.
 
 Exact ID: `camera.om5-ii`. Codes: E148. [Human status view](../../../views/cameras/om5-ii.md).
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om5-ii.yaml](../../../records/cameras/om5-ii.yaml) | Identity and aliases | 596 | ~149 |
+| [om5-ii.yaml](../../../records/cameras/om5-ii.yaml) | Identity and aliases | 598 | ~150 |
 | [om5-ii-1100.yaml](../../../records/firmware/om5-ii/om5-ii-1100.yaml) | om5-ii firmware 1.1, build 1100 | 758 | ~190 |
 
 ## Existing project homes

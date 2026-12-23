@@ -3,3 +3,5 @@
 # Olympus OM-D E-M1X showcase
 
 [Mods and installation](../cameras/em1x.md)
+
+- [db firmware / om-c-firmware](../cameras/em1x.md#db-firmware){ #db-firmware }
