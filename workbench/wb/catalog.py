@@ -9,6 +9,7 @@ import yaml
 
 from .common import ATLAS, CONFIG, WorkbenchError, read_json
 
+ATLAS_REPO = 'xulfr/om-firmware-atlas'
 NAME = re.compile(r'[^A-Za-z0-9_]')
 
 
@@ -156,6 +157,7 @@ def research_repositories():
         match = re.match(r'https://github\.com/([^/]+/[^/#?]+)', record.get('url') or '')
         if match:
             add(match.group(1), projects=record['id'])
+    add(ATLAS_REPO)  # this checkout is searched too, whether or not a source cites it
     names = {r['id']: r['full_name'] for r in _records('repos')}
     for record in _records('sources'):
         if record.get('repo_id') in names and record.get('publication', 'public') == 'public':

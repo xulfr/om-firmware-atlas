@@ -70,6 +70,8 @@ class CatalogueTests(unittest.TestCase):
         names = {r['repo'].lower() for r in catalog.research_repositories()}
         self.assertIn('xulfr/caduceus-om5', names)
         self.assertIn('nsud-dev/olympus-firmware-notes', names)
+        self.assertIn(catalog.ATLAS_REPO, names)  # the Atlas searches itself
+        self.assertIn(catalog.ATLAS_REPO, repos.for_cameras({'camera.om3'}))
 
 
 class ContainerTests(unittest.TestCase):

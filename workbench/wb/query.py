@@ -17,7 +17,6 @@ import sqlite3
 from . import catalog, repos, store
 from .common import WorkbenchError
 
-ATLAS_REPO = 'xulfr/om-firmware-atlas'
 PATCH_PATH = re.compile(r'(patch|hook|edit|release|mods?[/_.]|asm|\.s$|\.S$|build)', re.I)
 
 
@@ -191,7 +190,7 @@ def research(ws, fw, entry, db=None, patches_only=False):
     rows.sort(key=lambda r: r[7] != 'camera')  # stable: repository order within each scope
     mentions = []
     for repo, revision, path, line, address, context, cameras, scope in rows:
-        if camera not in (cameras or '').split(',') and not (repo == ATLAS_REPO and scope != 'camera'):
+        if camera not in (cameras or '').split(',') and not (repo == catalog.ATLAS_REPO and scope != 'camera'):
             continue  # an address in another camera's project is a different coordinate system
         if store.containing(db, fw, address) not in (entry, None):
             continue  # another function between the parts of this one

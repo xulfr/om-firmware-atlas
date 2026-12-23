@@ -39,7 +39,7 @@ def entries(names=()):
 
 
 def local_path(ws, entry):
-    if entry['repo'].lower() == 'xulfr/om-firmware-atlas':
+    if entry['repo'].lower() == catalog.ATLAS_REPO:
         return ATLAS  # the Atlas indexes itself from this checkout
     return ws.repos_dir() / catalog.repo_path(entry)
 
