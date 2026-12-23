@@ -8,6 +8,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import urllib.error
 from pathlib import Path
 from unittest import mock
 
@@ -140,6 +141,27 @@ class PrivacyTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder, mock.patch.object(cache, 'visibility', return_value='public'):
             with self.assertRaises(WorkbenchError):
                 cache.require_private(Workspace(folder), 'https://github.com/example/public')
+
+    def test_cache_checks_the_visibility_of_the_exact_repository(self):
+        asked = []
+
+        def github(url, timeout):  # owner/my.cache is public; any other name is a 404, as for a private one
+            asked.append(url)
+            if url == 'https://api.github.com/repos/owner/my.cache':
+                return io.BytesIO(b'{"private": false}')
+            raise urllib.error.HTTPError(url, 404, 'Not Found', {}, None)
+
+        with mock.patch.object(cache.urllib.request, 'urlopen', github):
+            for url in ('https://github.com/owner/my.cache', 'https://github.com/owner/my.cache.git',
+                        'https://github.com/owner/my.cache/', 'https://github.com/owner/my.cache.git/'):
+                self.assertEqual(cache.visibility(url), 'public', url)
+            self.assertEqual(cache.visibility('https://github.com/owner/plain-name.git'), 'private')
+            self.assertEqual(asked[-1], 'https://api.github.com/repos/owner/plain-name')
+            asked.clear()
+            for url in ('https://github.com/owner/my.cache/tree/main', 'https://github.com/owner/my.cache?tab=readme',
+                        'https://github.com/owner', 'git@github.com:owner/my.cache.git'):
+                self.assertEqual(cache.visibility(url), 'unknown', url)  # not guessed: needs confirmation
+            self.assertEqual(asked, [])
 
     def test_cache_needs_confirmation_when_visibility_is_unknown(self):
         with tempfile.TemporaryDirectory() as folder, mock.patch.object(cache, 'visibility', return_value='unknown'), \
