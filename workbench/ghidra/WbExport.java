@@ -49,6 +49,17 @@ public class WbExport extends GhidraScript {
         return b.append(']').toString();
     }
 
+    /** The address ranges of a function in several pieces: other functions can sit between them. */
+    static String body(Function f) {
+        if (f.getBody().getNumAddressRanges() < 2) return "";
+        StringBuilder b = new StringBuilder(",\"body\":[");
+        for (AddressRange r : f.getBody()) {
+            if (b.charAt(b.length() - 1) == ']') b.append(',');
+            b.append('[').append(q(hex(r.getMinAddress()))).append(',').append(q(hex(r.getMaxAddress()))).append(']');
+        }
+        return b.append(']').toString();
+    }
+
     static Writer open(File f) throws IOException {
         return new BufferedWriter(new OutputStreamWriter(new FileOutputStream(f), StandardCharsets.UTF_8), 1 << 16);
     }
@@ -144,6 +155,7 @@ public class WbExport extends GhidraScript {
                          + ",\"size\":" + f.getBody().getNumAddresses()
                          + ",\"end\":" + q(hex(f.getBody().getMaxAddress()))
                          + ",\"ranges\":" + f.getBody().getNumAddressRanges()
+                         + body(f)
                          + ",\"thunk\":" + f.isThunk()
                          + ",\"fid_full\":" + q(full) + ",\"fid_specific\":" + q(specific) + ",\"fid_units\":" + units
                          + ",\"callees\":" + arr(callees) + ",\"callers\":" + arr(callers)
