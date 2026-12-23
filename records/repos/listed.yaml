@@ -1,0 +1,313 @@
+schema_version: 1
+records:
+- type: repo
+  id: repo.aabramovsky-om5-ii-jp-english-research
+  full_name: aabramovsky/om5-ii-jp-english-research
+  listing: listed
+  project_ids:
+  - project.om5-ii-jp-english
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.aleph-void-ghidra-mn103-extension
+  full_name: aleph-void/ghidra-mn103-extension
+  listing: listed
+  project_ids:
+  - project.ghidra-mn103
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.androidfanman-caduceus-om3
+  full_name: androidfanman/caduceus-om3
+  listing: listed
+  project_ids:
+  - project.caduceus-om3
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.atx-fenykl
+  full_name: atx/fenykl
+  listing: listed
+  project_ids:
+  - project.fenykl
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.azqeurio-om-c-firmware
+  full_name: azqeurio/om-c-firmware
+  listing: listed
+  project_ids:
+  - project.db-firmware
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.cakelesscoder-caduceus-ep7
+  full_name: cakelesscoder/caduceus-ep7
+  listing: listed
+  project_ids:
+  - project.caduceus-ep7
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened. It keeps a zip of db
+      firmware v0.3.0, which was not opened.
+- type: repo
+  id: repo.cfu288-epm2mod
+  full_name: cfu288/EPM2Mod
+  listing: listed
+  project_ids:
+  - project.epm2mod
+  licences:
+  - covers: the authors' code and text
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.dfeldt91-blip-e-m1-miii
+  full_name: dfeldt91-blip/E-M1-Miii
+  listing: listed
+  project_ids:
+  - project.em1-iii-mod-builder
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.fernandezk26-camera-stuff
+  full_name: fernandezk26/camera-stuff
+  listing: listed
+  project_ids:
+  - project.camera-stuff
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.fishcu-oly-fw-analysis
+  full_name: fishcu/oly_fw_analysis
+  listing: listed
+  project_ids:
+  - project.oly-fw-analysis
+  licences:
+  - covers: original contributions
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.flatpanda-om-emu
+  full_name: flatpanda/om-emu
+  listing: listed
+  project_ids:
+  - project.om-emu
+  licences:
+  - covers: om-emu's own code and documentation
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.hessius-caduceus-em10iv
+  full_name: hessius/Caduceus-EM10IV
+  listing: listed
+  project_ids:
+  - project.caduceus-em10-iv
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.ikenndac-om-1-manual-firmware-install
+  full_name: iKenndac/om-1-manual-firmware-install
+  listing: listed
+  project_ids:
+  - project.manual-update
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.leanderkuehnel0-fovea
+  full_name: leanderkuehnel0/fovea
+  listing: listed
+  project_ids:
+  - project.fovea
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.meghnus-oly-truepic-harness
+  full_name: Meghnus/oly-truepic-harness
+  listing: listed
+  project_ids:
+  - project.om10mi-mods
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.meghnus-om10mi-mods
+  full_name: Meghnus/om10mi-mods
+  listing: listed
+  project_ids:
+  - project.om10mi-mods
+  licences:
+  - covers: code and documentation
+    spdx: Apache-2.0
+  - covers: look data
+    spdx: CC-BY-NC-SA-4.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.necrostaz-omkit
+  full_name: necrostaz/omkit
+  listing: listed
+  project_ids:
+  - project.omkit
+  licences:
+  - covers: code
+    spdx: Apache-2.0
+  - covers: documentation
+    spdx: CC-BY-4.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.nsud-dev-ghidra-mn103
+  full_name: nsud-dev/ghidra-mn103
+  listing: listed
+  project_ids:
+  - project.ghidra-mn103
+  licences:
+  - covers: repository
+    spdx: GPL-3.0-or-later
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.nsud-dev-olympus-firmware-notes
+  full_name: nsud-dev/olympus-firmware-notes
+  listing: listed
+  project_ids:
+  - project.em5-iii-notes
+  - project.om-emu-additions
+  licences:
+  - covers: documentation
+    spdx: CC-BY-4.0
+  - covers: tools
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.phocean-omsystem-ep7
+  full_name: phocean/omsystem-ep7
+  listing: listed
+  project_ids:
+  - project.phocean-ep7
+  licences:
+  - covers: repository
+    spdx: GPL-3.0-or-later
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.
+- type: repo
+  id: repo.tadejs-caduceus-om5
+  full_name: tadejs/caduceus-om5
+  listing: listed
+  project_ids:
+  - project.caduceus-om5-tadejs
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened. It keeps a zip of db
+      firmware v0.3.0, which was not opened.
+- type: repo
+  id: repo.xulfr-caduceus-om5
+  full_name: xulfr/caduceus-om5
+  listing: listed
+  project_ids:
+  - project.caduceus-om5
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No file with an update-file name in the default branch; release attachments not opened.

@@ -19,7 +19,7 @@ Every picture the camera has shown points into the heap (0xa2...). OM-Emu draws 
 
 - **Physical camera** ([Caduceus for OM-3](../projects/caduceus-om3.md)): A test build with a descriptor at 0x60f9... blanked the menu; heap descriptors work. Source: [OM-3 research notebook](../sources/om3.notes.md).
 
-**[Full detail upstream](https://github.com/androidfanman/caduceus-om3/blob/e32363a01aef5f0119e750f35bc96644e6d9b4eb/research/NOTES.md#issue-64-the-wheels-dial-label-names-the-page-2026-11-16-featuredial-label-per-page-camera-tested)**
+**[Full detail upstream](https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/research/NOTES.md#issue-64-the-wheels-dial-label-names-the-page-2026-11-16-featuredial-label-per-page-camera-tested)**
 
 ## Sources and record
 

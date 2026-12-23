@@ -18,6 +18,8 @@ An entry summarises what its source says, with the date it was checked. A listin
 
 Modifying camera firmware can stop a camera from working, void its warranty and lose photos or settings. Anything you download, build or install from a linked project is at your own risk and under that project's own terms. Ask the project's maintainers for support, not the Atlas.
 
+Some linked repositories include Olympus or OM SYSTEM firmware files. The Atlas links to them for the work they document, says so on their pages and doesn't endorse sharing firmware. It never links straight to a firmware file.
+
 If you think a listed source should not be here, or an entry misrepresents it, [open an issue](https://github.com/xulfr/om-firmware-atlas/issues/new).
 
 ## Read next

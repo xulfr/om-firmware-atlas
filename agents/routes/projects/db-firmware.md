@@ -8,7 +8,8 @@ Release-centred controls, localisation and other modifications.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [db-firmware.yaml](../../../records/projects/db-firmware.yaml) | Project scope, related work and contribution destination | 30,434 | ~7,609 |
-| [db.yaml](../../../records/sources/db.yaml) | Find the relevant source/observation ID; use bounded reads | 11,692 | ~2,923 |
+| [db-firmware.yaml](../../../records/projects/db-firmware.yaml) | Project scope, related work and contribution destination | 17,710 | ~4,428 |
+| [db-firmware.yaml](../../../records/releases/db-firmware.yaml) | Releases, newest first, with install details and warnings | 12,361 | ~3,091 |
+| [db.yaml](../../../records/sources/db.yaml) | Find the relevant source/observation ID; use bounded reads | 8,637 | ~2,160 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

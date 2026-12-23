@@ -4,6 +4,8 @@
 
 Independent projects by members of the community, each with its own home, maintainers and support route. Features are described as each project describes them. A listing does not imply endorsement.
 
+[All repositories](../repos/index.md), including ones found but not reviewed yet.
+
 ## Camera modifications
 
 <div class="project-grid" markdown="1">

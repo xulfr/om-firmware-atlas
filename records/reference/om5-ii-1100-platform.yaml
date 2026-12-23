@@ -4,14 +4,10 @@ records:
   id: reference.om5-ii-1100.image-processor
   title: Image processor generation, OM-5 Mark II 1.1
   summary: 'Image processor generation for OM-5 Mark II 1.1: TruePic IX.'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5-ii
   firmware_ids:
   - firmware.om5-ii-1100
   trait: trait.image-processor
@@ -23,19 +19,16 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 Mark II 1.1.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-ii-1100.main-cpu
   title: Main CPU, OM-5 Mark II 1.1
   summary: 'Main CPU for OM-5 Mark II 1.1: MN103/AM33-2, cores CPU0 to CPU2.'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5-ii
   firmware_ids:
   - firmware.om5-ii-1100
   trait: trait.main-cpu
@@ -47,19 +40,16 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 Mark II 1.1.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-ii-1100.arm-coprocessor
   title: ARM co-processor, OM-5 Mark II 1.1
   summary: 'ARM co-processor for OM-5 Mark II 1.1: Cortex-A9, Linux 5.10.'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5-ii
   firmware_ids:
   - firmware.om5-ii-1100
   trait: trait.arm-coprocessor
@@ -71,19 +61,16 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 Mark II 1.1.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-ii-1100.memory-class
   title: Image memory class, OM-5 Mark II 1.1
   summary: 'Image memory class for OM-5 Mark II 1.1: 1 GB (same layout as the OM-5).'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5-ii
   firmware_ids:
   - firmware.om5-ii-1100
   trait: trait.memory-class
@@ -95,19 +82,16 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 Mark II 1.1.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-ii-1100.container-magic
   title: Update file magic, OM-5 Mark II 1.1
   summary: 'Update file magic for OM-5 Mark II 1.1: OE 14 80.'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5-ii
   firmware_ids:
   - firmware.om5-ii-1100
   trait: trait.container-magic
@@ -119,19 +103,16 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 Mark II 1.1.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-ii-1100.firmware-blocks
   title: Firmware blocks, OM-5 Mark II 1.1
   summary: 'Firmware blocks for OM-5 Mark II 1.1: 5.'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5-ii
   firmware_ids:
   - firmware.om5-ii-1100
   trait: trait.firmware-blocks
@@ -143,19 +124,16 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 Mark II 1.1.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-ii-1100.main-compression
   title: Main program compression, OM-5 Mark II 1.1
   summary: 'Main program compression for OM-5 Mark II 1.1: Two LZ4 sections.'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5-ii
   firmware_ids:
   - firmware.om5-ii-1100
   trait: trait.main-compression
@@ -167,19 +145,16 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 Mark II 1.1.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-ii-1100.wifi-chip
   title: Wi-Fi chip, OM-5 Mark II 1.1
   summary: 'Wi-Fi chip for OM-5 Mark II 1.1: CYW43439.'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5-ii
   firmware_ids:
   - firmware.om5-ii-1100
   trait: trait.wifi-chip
@@ -191,7 +166,8 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 Mark II 1.1.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-ii-1100.native-nd
   title: Live ND in stock OM-5 Mark II 1.1
@@ -203,8 +179,6 @@ records:
   - capture
   last_reviewed: '2026-11-18'
   category: native-feature
-  camera_ids:
-  - camera.om5-ii
   firmware_ids:
   - firmware.om5-ii-1100
   feature_id: feature.capture.nd
@@ -221,12 +195,14 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-nd.md#other-cameras
+  detail:
+    source_ref: source.em5n.live-nd
+    section: other-cameras
 - type: reference
   id: reference.om5-ii-1100.native-live-gnd
   title: Live GND in stock OM-5 Mark II 1.1
-  summary: Live GND is partly present in stock OM-5 Mark II 1.1. Settings and UI only; the shooting API methods
-    are empty stubs.
+  summary: Live GND is partly present in stock OM-5 Mark II 1.1. Settings and UI only; the shooting API methods are empty
+    stubs.
   source_refs:
   - source.em5n.comparison
   - source.em5n.live-gnd
@@ -234,8 +210,6 @@ records:
   - capture
   last_reviewed: '2026-12-07'
   category: native-feature
-  camera_ids:
-  - camera.om5-ii
   firmware_ids:
   - firmware.om5-ii-1100
   feature_id: feature.capture.live-gnd
@@ -246,26 +220,23 @@ records:
   - method: static-analysis
     source_ref: source.em5n.live-gnd
     project_id: project.em5-iii-notes
-    summary: 'Live GND on OM-5 Mark II 1.1: partly present (Settings and UI only; the shooting API methods are empty
-      stubs).'
+    summary: 'Live GND on OM-5 Mark II 1.1: partly present (Settings and UI only; the shooting API methods are empty stubs).'
   - method: static-analysis
     source_ref: source.em5n.comparison
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-gnd.md#live-gnd-by-body
+  detail:
+    source_ref: source.em5n.live-gnd
+    section: live-gnd-by-body
 - type: reference
   id: reference.om5-ii-1100.native-hhhr
   title: Handheld High Res Shot in stock OM-5 Mark II 1.1
   summary: Handheld High Res Shot is built in in stock OM-5 Mark II 1.1. Jobs 14 and 15 changed from the OM-5.
-  source_refs:
-  - source.em5n.comparison
   topics:
   - capture
   last_reviewed: '2026-11-18'
   category: native-feature
-  camera_ids:
-  - camera.om5-ii
   firmware_ids:
   - firmware.om5-ii-1100
   feature_id: feature.capture.hhhr
@@ -278,19 +249,16 @@ records:
     project_id: project.em5-iii-notes
     summary: 'Handheld High Res Shot on OM-5 Mark II 1.1: built in (Jobs 14 and 15 changed from the OM-5).'
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-ii-1100.native-starry-sky-af
   title: Starry Sky AF in stock OM-5 Mark II 1.1
   summary: Starry Sky AF is built in in stock OM-5 Mark II 1.1. Adds start triggers.
-  source_refs:
-  - source.em5n.comparison
   topics:
   - capture
   last_reviewed: '2026-11-18'
   category: native-feature
-  camera_ids:
-  - camera.om5-ii
   firmware_ids:
   - firmware.om5-ii-1100
   feature_id: feature.capture.starry-sky-af
@@ -303,21 +271,16 @@ records:
     project_id: project.em5-iii-notes
     summary: 'Starry Sky AF on OM-5 Mark II 1.1: built in (Adds start triggers).'
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-ii-1100.native-subject-detect
   title: AI subject detection AF in stock OM-5 Mark II 1.1
-  summary: AI subject detection AF is present as dormant code in stock OM-5 Mark II 1.1. Code and menu present,
-    not reachable.
-  source_refs:
-  - source.em5n.af-detect
-  - source.em5n.comparison
+  summary: AI subject detection AF is present as dormant code in stock OM-5 Mark II 1.1. Code and menu present, not reachable.
   topics:
   - capture
   last_reviewed: '2026-11-18'
   category: native-feature
-  camera_ids:
-  - camera.om5-ii
   firmware_ids:
   - firmware.om5-ii-1100
   feature_id: feature.capture.subject-detect
@@ -334,19 +297,16 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/af-detect.md
+  detail:
+    source_ref: source.em5n.af-detect
 - type: reference
   id: reference.om5-ii-1100.native-uvc-webcam
   title: USB webcam (UVC) in stock OM-5 Mark II 1.1
   summary: USB webcam (UVC) is built in in stock OM-5 Mark II 1.1.
-  source_refs:
-  - source.em5n.comparison
   topics:
   - capture
   last_reviewed: '2026-11-18'
   category: native-feature
-  camera_ids:
-  - camera.om5-ii
   firmware_ids:
   - firmware.om5-ii-1100
   feature_id: feature.connectivity.uvc-webcam
@@ -358,4 +318,5 @@ records:
     project_id: project.em5-iii-notes
     summary: 'USB webcam (UVC) on OM-5 Mark II 1.1: built in.'
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison

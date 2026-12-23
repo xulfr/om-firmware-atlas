@@ -4,15 +4,11 @@ records:
   id: reference.ep7-1100.main-cpu-base
   title: Main program CPU base
   summary: Runtime base of the decoded main program.
-  source_refs:
-  - source.ep7.guide
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: layout
-  camera_ids: &id001
-  - camera.ep7
-  firmware_ids: &id002
+  firmware_ids:
   - firmware.ep7-1100
   address:
     space: runtime-cached
@@ -24,19 +20,18 @@ records:
     project_id: project.caduceus-ep7
     summary: Stated in the E-P7 firmware guide.
   conflicts: []
-  upstream_detail: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md
+  detail:
+    source_ref: source.ep7.guide
 - type: reference
   id: reference.ep7-1100.main-container
   title: Main container address
   summary: Where the main program sits in the update container.
-  source_refs:
-  - source.ep7.guide
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: layout
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.ep7-1100
   address:
     space: container
     value: '0x406a0020'
@@ -47,4 +42,5 @@ records:
     project_id: project.caduceus-ep7
     summary: Stated in the E-P7 firmware guide.
   conflicts: []
-  upstream_detail: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md
+  detail:
+    source_ref: source.ep7.guide

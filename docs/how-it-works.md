@@ -70,7 +70,7 @@ This example is illustrative. It follows the [source ingestion workflow](../agen
 2. **Identify it exactly.** For a repository, the agent or contributor records the specific commit. For a release or comment, they record its URL and date, plus a fingerprint of the text (a SHA-256 digest) where that helps later checks. They look at releases, branches, issues and reports, not just the README. They do not run the project's code or binaries.
 3. **Check what already exists.** Follow the project or camera route, read the affected record files, and look for an open PR that already covers the source.
 4. **Synthesise the useful part.** Decide whether the source is new, confirms an existing record, corrects one, contradicts one, or adds nothing. Keep the exact camera, firmware and build. Keep limitations and failures. Keep the date of the report separate from the date of the test.
-5. **Update records.** Add a `source` record and update or add `evidence`, `capability` or `project` records. For example, an owner report becomes an `evidence` record with `method: physical-camera`, its own `outcome`, and `quality: partial` if steps, hashes or a test date are missing.
+5. **Update records.** Add a `source` record (and a `repo` record if the repository is new), then update or add `evidence`, `capability`, `release` or `project` records. For example, an owner report becomes an `evidence` record with `method: physical-camera`, its own `outcome`, and `quality: partial` if steps, hashes or a test date are missing.
 6. **Generate.** Run `python scripts/atlas.py generate`. This rewrites the affected pages in `views/` and routes in `agents/routes/`.
 7. **Validate.** Run the checks, tests and build listed under [Contributing](#contributing-locally). Then open the built pages and read them as a visitor would.
 8. **Open a PR.** Describe the sources and revisions, which claims changed, what is still missing or in conflict, which pages are affected and which checks ran. The [PR template](https://github.com/xulfr/om-firmware-atlas/blob/main/.github/pull_request_template.md) asks for exactly this.
@@ -105,7 +105,7 @@ These are real messages from the checker:
 | Editing a generated camera page by hand | `Generated drift: views/cameras/om3.md; run python scripts/atlas.py generate and commit the result.` |
 | Moving an original OM-5 failure report onto the OM-5 Mark II | `capability.om5-prealpha1-start: evidence.om5-prealpha1-boot has different camera_id; select matching evidence or narrow the assertion.` |
 | Marking a report `complete` when no test date is known | `evidence.om5-prealpha1-boot: complete physical report requires tested_on; mark quality partial if unknown.` |
-| Linking a GitHub file on `main` instead of a fixed commit | `source.om3.readme: pin github-file URL and revision to the same full 40-character commit.` |
+| Citing a GitHub file on `main` instead of a fixed commit | `records/sources/om3.yaml [source.om3.readme] commit: 'main' does not match '^[0-9a-f]{40}$'` |
 | Removing the only source from an evidence record | `evidence.om5-prealpha1-boot: add a source_refs entry; do not publish an unsourced assertion.` |
 | Adding a link to a page that does not exist | `docs/about.md: broken local link missing.md; fix the target or add its canonical file.` |
 

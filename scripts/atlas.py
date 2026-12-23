@@ -306,7 +306,7 @@ def freshness(catalogue, fetch=False, today=None, fetcher=get_remote):
 
 
 QUEUE_PROMPT = """Read AGENTS.md and follow agents/start.md in xulfr/om-firmware-atlas, using the freshness job.
-Work through this update queue: for each new release, read its notes and add it to the project's releases
+Work through this update queue: for each new release, read its notes and add it to records/releases/ for the project
 (and features, if it adds or changes one); for each changed source, review it and update the records it supports.
 Keep claims attributed and scoped, regenerate, run the checks, tests and build, and open one focused PR.
 Do not approve or merge it."""

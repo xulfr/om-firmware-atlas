@@ -4,23 +4,18 @@ records:
   id: reference.om3-1100.hue-lightness-call
   title: Hue/lightness builder call site
   summary: Where the colour stage calls the hue/lightness builder; Caduceus hooks here.
-  source_refs:
-  - source.om3.devnotes
-  - source.emu.caduceus-om3
   topics:
   - colour
   - patching
   last_reviewed: '2026-11-18'
   category: hook-site
-  camera_ids: &id001
-  - camera.om3
-  firmware_ids: &id002
+  firmware_ids:
   - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x60518615'
-  note: A single call into the builder at 0x60518381; execution resumes at 0x6051861a. Runtime addresses
-    are the decoded main plus 0x60021020.
+  note: A single call into the builder at 0x60518381; execution resumes at 0x6051861a. Runtime addresses are the decoded
+    main plus 0x60021020.
   observations:
   - method: physical-camera
     source_ref: source.om3.devnotes
@@ -29,23 +24,22 @@ records:
   - method: static-analysis
     source_ref: source.emu.caduceus-om3
     project_id: project.om-emu
-    summary: "Disassembled as the COLOR stage's call of the HSL builder 0x60518381."
+    summary: Disassembled as the COLOR stage's call of the HSL builder 0x60518381.
   conflicts: []
-  upstream_detail: https://github.com/androidfanman/caduceus-om3/blob/78a809e163d96f468d796c7f5b42a9846e43b19b/docs/DEVELOPER_NOTES.md#proven-on-the-camera
+  detail:
+    source_ref: source.om3.devnotes
+    section: proven-on-the-camera
 - type: reference
   id: reference.om3-1100.half-press-hook
   title: Half-press hook
   summary: A shutter half-press path used to run code once the card is ready.
-  source_refs:
-  - source.om3.devnotes
-  - source.emu.caduceus-om3
   topics:
   - patching
   - capture
   last_reviewed: '2026-11-18'
   category: hook-site
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x60415216'
@@ -58,27 +52,25 @@ records:
   - method: emulator
     source_ref: source.emu.caduceus-om3
     project_id: project.om-emu
-    summary: 'The call site ran at each shutter event in a lab session.'
+    summary: The call site ran at each shutter event in a lab session.
   conflicts: []
-  upstream_detail: https://github.com/androidfanman/caduceus-om3/blob/78a809e163d96f468d796c7f5b42a9846e43b19b/docs/DEVELOPER_NOTES.md#proven-on-the-camera
+  detail:
+    source_ref: source.om3.devnotes
+    section: proven-on-the-camera
 - type: reference
   id: reference.om3-1100.profile-getter
   title: Settings getter (active profile)
   summary: Stock settings getter; with setting 63153 it returns the active colour profile.
-  source_refs:
-  - source.om3.devnotes
-  - source.emu.caduceus-om3
   topics:
   - colour
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x60063380'
-  note: With setting id 63153 it returns 1 to 4 for COLOR1 to COLOR4. The same getter reads the white-balance
-    shift keys.
+  note: With setting id 63153 it returns 1 to 4 for COLOR1 to COLOR4. The same getter reads the white-balance shift keys.
   observations:
   - method: physical-camera
     source_ref: source.om3.devnotes
@@ -87,22 +79,21 @@ records:
   - method: static-analysis
     source_ref: source.emu.caduceus-om3
     project_id: project.om-emu
-    summary: "Matched to the E-M1 II camera-state read by OM-Emu's port table; called capture-safe there."
+    summary: Matched to the E-M1 II camera-state read by OM-Emu's port table; called capture-safe there.
   conflicts: []
-  upstream_detail: https://github.com/androidfanman/caduceus-om3/blob/78a809e163d96f468d796c7f5b42a9846e43b19b/docs/DEVELOPER_NOTES.md#proven-on-the-camera
+  detail:
+    source_ref: source.om3.devnotes
+    section: proven-on-the-camera
 - type: reference
   id: reference.om3-1100.malloc
   title: malloc
   summary: Stock heap allocator, class 1 pool.
-  source_refs:
-  - source.om3.devnotes
-  - source.emu.caduceus-om3
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x60024068'
@@ -115,22 +106,21 @@ records:
   - method: emulator
     source_ref: source.emu.caduceus-om3
     project_id: project.om-emu
-    summary: 'Runs as stock in the lab as the allocator for the uncached pools.'
+    summary: Runs as stock in the lab as the allocator for the uncached pools.
   conflicts: []
-  upstream_detail: https://github.com/androidfanman/caduceus-om3/blob/78a809e163d96f468d796c7f5b42a9846e43b19b/docs/DEVELOPER_NOTES.md#proven-on-the-camera
+  detail:
+    source_ref: source.om3.devnotes
+    section: proven-on-the-camera
 - type: reference
   id: reference.om3-1100.free
   title: free
   summary: Stock heap free, the counterpart of malloc.
-  source_refs:
-  - source.om3.devnotes
-  - source.emu.caduceus-om3
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x6002409a'
@@ -143,22 +133,22 @@ records:
   - method: emulator
     source_ref: source.emu.caduceus-om3
     project_id: project.om-emu
-    summary: 'Runs as stock in the lab, freeing blocks from that allocator.'
+    summary: Runs as stock in the lab, freeing blocks from that allocator.
   conflicts: []
-  upstream_detail: https://github.com/androidfanman/caduceus-om3/blob/78a809e163d96f468d796c7f5b42a9846e43b19b/docs/DEVELOPER_NOTES.md#proven-on-the-camera
+  detail:
+    source_ref: source.om3.devnotes
+    section: proven-on-the-camera
 - type: reference
   id: reference.om3-1100.fopen
   title: fopen
   summary: Stock file open on the memory card.
-  source_refs:
-  - source.om3.devnotes
   topics:
   - platform
   - interfaces
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x608d4d22'
@@ -169,20 +159,20 @@ records:
     project_id: project.caduceus-om3
     summary: Used by the camera-proven card probe in the OM-3 developer notes.
   conflicts: []
-  upstream_detail: https://github.com/androidfanman/caduceus-om3/blob/78a809e163d96f468d796c7f5b42a9846e43b19b/docs/DEVELOPER_NOTES.md#proven-on-the-camera
+  detail:
+    source_ref: source.om3.devnotes
+    section: proven-on-the-camera
 - type: reference
   id: reference.om3-1100.fread
   title: fread
   summary: Stock file read from the memory card.
-  source_refs:
-  - source.om3.devnotes
   topics:
   - platform
   - interfaces
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x608d4eb7'
@@ -193,20 +183,20 @@ records:
     project_id: project.caduceus-om3
     summary: Used by the camera-proven card probe in the OM-3 developer notes.
   conflicts: []
-  upstream_detail: https://github.com/androidfanman/caduceus-om3/blob/78a809e163d96f468d796c7f5b42a9846e43b19b/docs/DEVELOPER_NOTES.md#proven-on-the-camera
+  detail:
+    source_ref: source.om3.devnotes
+    section: proven-on-the-camera
 - type: reference
   id: reference.om3-1100.fclose
   title: fclose
   summary: Stock file close on the memory card.
-  source_refs:
-  - source.om3.devnotes
   topics:
   - platform
   - interfaces
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x608d4d2b'
@@ -217,26 +207,24 @@ records:
     project_id: project.caduceus-om3
     summary: Used by the camera-proven card probe in the OM-3 developer notes.
   conflicts: []
-  upstream_detail: https://github.com/androidfanman/caduceus-om3/blob/78a809e163d96f468d796c7f5b42a9846e43b19b/docs/DEVELOPER_NOTES.md#proven-on-the-camera
+  detail:
+    source_ref: source.om3.devnotes
+    section: proven-on-the-camera
 - type: reference
   id: reference.om3-1100.section-1-tail
   title: Section 1 free tail
   summary: Unused 0xFF bytes at the end of section 1, which loads first.
-  source_refs:
-  - source.om3.devnotes
-  - source.fishcu.code-space
   topics:
   - patching
   last_reviewed: '2026-11-18'
   category: free-space
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x6031e910'
     end: '0x6031f000'
-  note: Caduceus uses 0x6031e920 to 0x6031ebf0. Other projects should check its code-space use before
-    claiming bytes here.
+  note: Caduceus uses 0x6031e920 to 0x6031ebf0. Other projects should check its code-space use before claiming bytes here.
   observations:
   - method: physical-camera
     source_ref: source.om3.devnotes
@@ -245,10 +233,12 @@ records:
   - method: static-analysis
     source_ref: source.fishcu.code-space
     project_id: project.oly-fw-analysis
-    summary: 'FF suffix 0x6031e910..0x6031f000 lies inside the loaded range 0x60134000..0x6031f000.'
+    summary: FF suffix 0x6031e910..0x6031f000 lies inside the loaded range 0x60134000..0x6031f000.
   - method: emulator
     source_ref: source.fishcu.code-space
     project_id: project.oly-fw-analysis
-    summary: 'Native load and reload tests keep added bytes here under modelled storage.'
+    summary: Native load and reload tests keep added bytes here under modelled storage.
   conflicts: []
-  upstream_detail: https://github.com/androidfanman/caduceus-om3/blob/78a809e163d96f468d796c7f5b42a9846e43b19b/docs/DEVELOPER_NOTES.md#proven-on-the-camera
+  detail:
+    source_ref: source.om3.devnotes
+    section: proven-on-the-camera
