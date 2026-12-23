@@ -1,0 +1,22 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.em5-ii
+  title: Olympus OM-D E-M5 Mark II
+  summary: 'E118: a Caduceus port for firmware 4.1 with film looks, preset manual focus and extra menu options, tested
+    on a camera by its author.'
+  source_refs:
+  - source.cem5ii.readme
+  topics: []
+  last_reviewed: '2026-12-23'
+  aliases:
+  - E-M5 II
+  - E-M5 Mark II
+  - E-M5II
+  - EM5II
+  - E118
+  model_codes:
+  - E118
+  project_ids:
+  - project.caduceus-em5-ii
+  coverage: initial-review

@@ -4,6 +4,8 @@
 
 [Mods and installation](../cameras/em10-ii.md)
 
+- [Caduceus for E-M10 Mark II](../cameras/em10-ii.md#caduceus-em10-ii){ #caduceus-em10-ii }
+
 - [db firmware / om-c-firmware](../cameras/em10-ii.md#db-firmware){ #db-firmware }
 
 - [fenykl](../cameras/em10-ii.md#fenykl){ #fenykl }

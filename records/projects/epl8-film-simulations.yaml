@@ -1,0 +1,60 @@
+schema_version: 1
+records:
+- type: project
+  id: project.epl8-film-simulations
+  title: E-PL8 film simulations
+  summary: Turns the 14 Art Filters of the E-PL8 on 1.1 into film looks and adds instant-film, film-edge and light-leak
+    effects.
+  source_refs:
+  - source.epl8film.readme
+  - source.epl8film.gallery
+  topics:
+  - colour
+  - display
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/myxro/Olympus-E-PL8-firmware-modifying
+  kind: mod
+  camera_ids:
+  - camera.epl8
+  contribution_home: https://github.com/myxro/Olympus-E-PL8-firmware-modifying/issues
+  related_projects:
+  - project.caduceus-ep7
+  status_summary: Build p140 is the current patch. The author tuned the looks over twelve rounds of test shots. The repository
+    has no tags or releases.
+  install_guides:
+  - camera_id: camera.epl8
+    firmware_id: firmware.epl8-1100
+    url: https://github.com/myxro/Olympus-E-PL8-firmware-modifying/blob/main/README.md#install
+    effort: some-setup
+    needs: A computer with Python installed, a charged battery and an SD card. You must already have the official firmware
+      file, then you run one command.
+    going_back: Copy the official file to the card and update the same way. Keep a card with it ready before you start.
+    going_back_url: https://github.com/myxro/Olympus-E-PL8-firmware-modifying/blob/main/README.md#recovery
+    checked_on: '2026-12-23'
+  tagline: Film looks and film-style effects in place of the PEN E-PL8's Art Filters.
+  description:
+  - Each Art Filter slot becomes a plain film look with its own name and icon, based on Fujifilm film simulations and Kodak
+    Gold. Many have ISO 200, 400 or 800 versions, and the faster ones add grain.
+  - New effects include instant-film frames, film-edge borders, light leaks, expired film, halation and an orange date stamp.
+  - The patch file holds only the project's own bytes and is applied to your copy of the official 1.1 file. The repository
+    also has a gallery, research notes and the tools.
+  maintainers:
+  - label: myxro
+    url: https://github.com/myxro
+  links:
+  - label: Gallery
+    url: https://github.com/myxro/Olympus-E-PL8-firmware-modifying/blob/de2e3b2ccfc09306ed71852e7e8fd93b265b1b9e/GALLERY.md
+  features:
+  - name: Film looks
+    summary: 14 slots with looks such as Provia, Velvia, Classic Chrome, Acros and Kodak Gold.
+    camera_ids:
+    - camera.epl8
+    status: released
+    source_ref: source.epl8film.readme
+  - name: Film-style effects
+    summary: Instant-film frames, film edges, light leaks, expired film, halation and a date stamp, usable with every look.
+    camera_ids:
+    - camera.epl8
+    status: released
+    source_ref: source.epl8film.readme

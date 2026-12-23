@@ -8,6 +8,7 @@ records:
   - source.em5n.subject-detection
   - source.harness.compatibility
   - source.emu.blobs
+  - source.em1xmod.readme
   topics:
   - platform
   last_reviewed: '2026-12-23'
@@ -15,4 +16,4 @@ records:
   version: '2.4'
   internal_build: '2400'
   container_sha256: 275995ec4cbe58fc40d0a54f670fd4308e2261584fa4c0b1089206a4250cb712
-  identity_note: Advertised version 2.4 (E_134 2400) from upstream subject-detection notes; SHA-256 of OLY_E_134_2400_0000_0000.BIN as published in om-emu's blob list. Not hashed by the Atlas.
+  identity_note: Advertised version 2.4 (E_134 2400) from upstream subject-detection notes; SHA-256 of OLY_E_134_2400_0000_0000.BIN as published independently by two of the cited projects. Not hashed by the Atlas.

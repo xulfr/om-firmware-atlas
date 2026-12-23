@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.cpenf.readme
+  title: Caduceus for PEN-F overview and install
+  summary: Features with test status, install steps and use.
+  source_kind: github-file
+  repo_id: repo.jezzman12-caduceus-penf
+  path: README.md
+  commit: 45f711aafdf13d996f4afaa34d7de3277caf4647
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.cpenf.install
+  title: Caduceus for PEN-F install guide
+  summary: Install steps, troubleshooting and restoring stock 3.1.
+  source_kind: github-file
+  repo_id: repo.jezzman12-caduceus-penf
+  path: docs/INSTALL.md
+  commit: 45f711aafdf13d996f4afaa34d7de3277caf4647
+  last_reviewed: '2026-12-23'

@@ -1,0 +1,31 @@
+schema_version: 1
+records:
+- type: capability
+  id: capability.ep7-om-usb-v10
+  title: E-P7 control from a PC over USB, om-usb 1.0
+  summary: With om-usb 1.0 a Windows PC presses buttons, walks menus, sets exposure and takes and copies photos while the camera stays usable.
+  source_refs:
+  - source.om-usb.acceptance
+  - source.om-usb.protocol
+  - source.om-usb.v10
+  topics:
+  - capture
+  - tooling
+  last_reviewed: '2026-12-19'
+  camera_id: camera.ep7
+  firmware_id: firmware.ep7-1100
+  project_id: project.om-usb
+  mod_build: v1.0
+  feature_id: feature.connectivity.usb-control
+  assertion: In om-usb 1.0 a Windows PC can press the camera's buttons and dials, open allowed menu rows, set aperture,
+    shutter speed and ISO, take a photo and copy it over USB, and then hand the camera back.
+  availability: published-release
+  implementation: reported
+  evidence_refs:
+  - evidence.ep7-om-usb-u5f
+  contradicting_refs: []
+  limitations:
+  - One E-P7 and one Windows 11 PC, tested by the maintainer; not reproduced by the Atlas.
+  - The PC cannot change the shooting mode, open playback or start a video in 1.0.
+  - Files can be listed and copied only outside a session, so copying hands the camera back and reconnects.
+  - Users build the package locally; the user guide gives the expected digest to compare.

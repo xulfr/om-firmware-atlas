@@ -14,6 +14,7 @@ E146 · Stock firmware 1.3 · build 1300
 
 - [OM-Emu](../projects/om-emu.md#for-om1-ii) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [Historical manual update research](../projects/manual-update.md#for-om1-ii) · [Repository or project home](https://github.com/iKenndac/om-1-manual-firmware-install)
+- [OM Startrack](../projects/om-startrack.md#for-om1-ii) · [Repository or project home](https://github.com/kingoflolz/om-startrack)
 
 ## Claims and test evidence { #evidence }
 

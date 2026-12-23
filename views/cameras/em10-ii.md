@@ -51,6 +51,28 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 ## In development { #in-development }
 
+### Caduceus for E-M10 Mark II { #caduceus-em10-ii }
+
+30 film looks and manual lens help for the OM-D E-M10 Mark II.
+
+- **Film looks.** 14 full looks in the Art Filter places and 30 on Color Creator as colour only.
+- **Manual lens list.** Stores ten lenses and writes the marked one into new photos.
+- **Screenshot button.** Saves the camera's screen to the card.
+- **Lens correction button.** Turns distortion and colour fringe correction off and on.
+
+No release is published, so you build this yourself.
+
+[Install guide](https://github.com/jbierling/Caduceus-EM10II/blob/main/docs/INSTALL.md){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card, plus a spare card for the rescue file. You type a few commands, which also download the official firmware.
+- **Going back to stock.** Every build also makes a rescue file with the official firmware. Update from the rescue card the same way. [Steps for going back](https://github.com/jbierling/Caduceus-EM10II/blob/main/README.md#going-back-to-normal)
+
+</div>
+
+[Full project details](../projects/caduceus-em10-ii.md#for-em10-ii)
+
 ### fenykl { #fenykl }
 
 A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II.

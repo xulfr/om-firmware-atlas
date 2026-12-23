@@ -16,6 +16,8 @@ E122 · Stock firmware 3.1 · build 3101
 - [db firmware / om-c-firmware](../projects/db-firmware.md#for-pen-f) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
 - [OM-Emu](../projects/om-emu.md#for-pen-f) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-pen-f) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
+- [Caduceus for PEN-F](../projects/caduceus-pen-f.md#for-pen-f) · [Repository or project home](https://github.com/Jezzman12/caduceus-penf)
+- [E-M1 Capture (omcap)](../projects/omcap.md#for-pen-f) · [Repository or project home](https://github.com/HolmHaensel/omcap)
 
 ## Claims and test evidence { #evidence }
 

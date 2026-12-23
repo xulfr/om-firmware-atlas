@@ -13,20 +13,104 @@ The GitHub repositories behind the Atlas. A listing is not an endorsement or a r
 | [androidfanman/caduceus-om3](https://github.com/androidfanman/caduceus-om3) | [Caduceus for OM-3](../projects/caduceus-om3.md) | Apache-2.0 |
 | [atx/fenykl](https://github.com/atx/fenykl) | [fenykl](../projects/fenykl.md) | MIT |
 | [azqeurio/om-c-firmware](https://github.com/azqeurio/om-c-firmware) | [db firmware / om-c-firmware](../projects/db-firmware.md) | None stated |
+| [bk2gf59w5d-ui/em1x-mod](https://github.com/bk2gf59w5d-ui/em1x-mod) | [E-M1X Stage13](../projects/em1x-stage13.md) | MIT |
 | [cakelesscoder/caduceus-ep7](https://github.com/cakelesscoder/caduceus-ep7) | [Caduceus for E-P7](../projects/caduceus-ep7.md) | Apache-2.0 |
 | [cfu288/EPM2Mod](https://github.com/cfu288/EPM2Mod) | [EPM2Mod](../projects/epm2mod.md) | MIT |
 | [dfeldt91-blip/E-M1-Miii](https://github.com/dfeldt91-blip/E-M1-Miii) | [E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) | None stated |
+| [elenhinan/em1-mft-dual-is](https://github.com/elenhinan/em1-mft-dual-is) | [E-M1 Panasonic Dual I.S.](../projects/em1-dual-is.md) | None stated |
 | [fernandezk26/camera-stuff](https://github.com/fernandezk26/camera-stuff) | [OM-3 downstream experiments](../projects/camera-stuff.md) | Apache-2.0 |
 | [fishcu/oly_fw_analysis](https://github.com/fishcu/oly_fw_analysis) | [Olympus firmware research](../projects/oly-fw-analysis.md) | Apache-2.0 |
 | [flatpanda/om-emu](https://github.com/flatpanda/om-emu) | [OM-Emu](../projects/om-emu.md) | MIT |
 | [hessius/Caduceus-EM10IV](https://github.com/hessius/Caduceus-EM10IV) | [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md) | Apache-2.0 |
+| [HolmHaensel/em1-fwmod](https://github.com/HolmHaensel/em1-fwmod) | [em1-fwmod](../projects/em1-fwmod.md) | Apache-2.0 (own work); No standard licence (focus-stacking and video-unlimited patches, credited to xdel) |
+| [HolmHaensel/omcap](https://github.com/HolmHaensel/omcap) | [E-M1 Capture (omcap)](../projects/omcap.md) | GPL-3.0 |
 | [iKenndac/om-1-manual-firmware-install](https://github.com/iKenndac/om-1-manual-firmware-install) | [Historical manual update research](../projects/manual-update.md) | None stated |
+| [Ilia/pen-ep-mods](https://github.com/Ilia/pen-ep-mods) | [pen-ep-mods](../projects/pen-ep-mods.md) | MIT |
+| [jbierling/Caduceus-EM10II](https://github.com/jbierling/Caduceus-EM10II) | [Caduceus for E-M10 Mark II](../projects/caduceus-em10-ii.md) | Apache-2.0 |
+| [Jezzman12/caduceus-penf](https://github.com/Jezzman12/caduceus-penf) | [Caduceus for PEN-F](../projects/caduceus-pen-f.md) | Apache-2.0 |
+| [kingoflolz/om-startrack](https://github.com/kingoflolz/om-startrack) | [OM Startrack](../projects/om-startrack.md) | Apache-2.0 |
 | [leanderkuehnel0/fovea](https://github.com/leanderkuehnel0/fovea) | [fovea](../projects/fovea.md) | MIT |
 | [Meghnus/oly-truepic-harness](https://github.com/Meghnus/oly-truepic-harness) | [om10mi-mods](../projects/om10mi-mods.md) | Apache-2.0 |
 | [Meghnus/om10mi-mods](https://github.com/Meghnus/om10mi-mods) | [om10mi-mods](../projects/om10mi-mods.md) | Apache-2.0 (code and documentation); CC-BY-NC-SA-4.0 (look data) |
+| [myxro/Olympus-E-PL8-firmware-modifying](https://github.com/myxro/Olympus-E-PL8-firmware-modifying) | [E-PL8 film simulations](../projects/epl8-film-simulations.md) | Apache-2.0 |
 | [necrostaz/omkit](https://github.com/necrostaz/omkit) | [OMKit](../projects/omkit.md) | Apache-2.0 (code); CC-BY-4.0 (documentation) |
 | [nsud-dev/ghidra-mn103](https://github.com/nsud-dev/ghidra-mn103) | [Ghidra MN103 processor module](../projects/ghidra-mn103.md) | GPL-3.0-or-later |
 | [nsud-dev/olympus-firmware-notes](https://github.com/nsud-dev/olympus-firmware-notes) | [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md), [om-emu additions (patch set)](../projects/om-emu-additions.md) | CC-BY-4.0 (documentation); MIT (tools) |
 | [phocean/omsystem-ep7](https://github.com/phocean/omsystem-ep7) | [firmware-ep7 (phocean)](../projects/phocean-ep7.md) | GPL-3.0-or-later |
+| [r-hg/om-usb](https://github.com/r-hg/om-usb) | [om-usb](../projects/om-usb.md) | Apache-2.0 |
+| [Rezurmas/em1ii-final-mod](https://github.com/Rezurmas/em1ii-final-mod) | [em1II-final-mod](../projects/em1-ii-final-mod.md) | MIT |
+| [superhighfives/mark-one](https://github.com/superhighfives/mark-one) | [Mark One](../projects/mark-one.md) | MIT |
 | [tadejs/caduceus-om5](https://github.com/tadejs/caduceus-om5) | [Caduceus port for the original OM-5 (tadejs)](../projects/caduceus-om5-tadejs.md) | Apache-2.0 |
 | [xulfr/caduceus-om5](https://github.com/xulfr/caduceus-om5) | [Caduceus for OM-5](../projects/caduceus-om5.md) | Apache-2.0 |
+| [yogihybo/Olympus-EM5ii-Firmware](https://github.com/yogihybo/Olympus-EM5ii-Firmware) | [Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md) | Apache-2.0 |
+
+## Found, not reviewed yet
+
+These were found by searching and only screened. Nobody has checked their claims for the Atlas, and the test column repeats what each author says.
+
+| Repository | What it is | Cameras | Tested |
+|---|---|---|---|
+| [aceeedev/om-viewer](https://github.com/aceeedev/om-viewer) | Website that shows which picture settings an OM camera used for a JPEG. | Not specific | Notes or tools, nothing to install |
+| [adrian3/olympus-e-m10-mark-iii-battery-icon-fix](https://github.com/adrian3/olympus-e-m10-mark-iii-battery-icon-fix) | Hides the full-battery icon for clean HDMI video on the E-M10 Mark III (1.2). Includes camera firmware files. | EM10-III | Tested on a camera, says the author |
+| [aglotero/NINA.Plugin.OMCamera](https://github.com/aglotero/NINA.Plugin.OMCamera) | OM and Olympus camera driver for the N.I.N.A. astronomy program. | OM-1 Mark II | Notes or tools, nothing to install |
+| [avold1/om-tether](https://github.com/avold1/om-tether) | Browser-based control of the OM-5 Mark II over Wi-Fi. | OM-5 Mark II | Notes or tools, nothing to install |
+| [azqeurio/db_link](https://github.com/azqeurio/db_link) | Android companion app with USB tethering, from the db firmware author. | Not specific | Notes or tools, nothing to install |
+| [BlueRibbonBeer/om1-color-profiles](https://github.com/BlueRibbonBeer/om1-color-profiles) | Five colour-wheel profiles and extra crop shapes for the OM-1 (1.9), including the OM-1 II port. In Chinese. | OM-1 | Tested on a camera, says the author |
+| [bobczan/omcap](https://github.com/bobczan/omcap) | Adds E-M1 Mark II support, Windows notes and a phone layout to omcap. | OM-D E-M1 Mark II | Notes or tools, nothing to install |
+| [buburun/caduceus-om3](https://github.com/buburun/caduceus-om3) | OM-3 fork with film sets and a higher H.265 bitrate option. | OM-3 | Tested on a camera, says the author |
+| [cfu288/om-emu](https://github.com/cfu288/om-emu) | om-emu work for the E-PM2 and a model of the data cache. | PEN E-PM2 | Notes or tools, nothing to install |
+| [citymacro/epl2-mod](https://github.com/citymacro/epl2-mod) | Focus peaking for the PEN E-PL2 on 1.4. | EPL2 | Tested on a camera, says the author |
+| [cmdada/em10-fw](https://github.com/cmdada/em10-fw) | Deep notes, an emulator, a card-based plugin loader and a FreeRTOS port for the original E-M10 (1.4). | OM-D E-M10 (Mark I) | No test stated |
+| [CoralHymn/em10-fw-zh](https://github.com/CoralHymn/em10-fw-zh) | Chinese version of cmdada's E-M10 loader and plugins, with an interactive Windows build. | OM-D E-M10 (Mark I) | No test stated |
+| [CoralHymn/EM10-OpenFW](https://github.com/CoralHymn/EM10-OpenFW) | Emulator and minimal open firmware for the original E-M10. In Chinese. | OM-D E-M10 (Mark I) | The author says not to install it |
+| [Cribug2022/open-em1m3](https://github.com/Cribug2022/open-em1m3) | E-M1 Mark III builder with look switching and a Windows LUT editor. In Chinese. Includes camera firmware files. | OM-D E-M1 Mark III | Tested on a camera, says the author |
+| [crombach/caduceus-om3](https://github.com/crombach/caduceus-om3) | Very active OM-3 fork on photo speed, halation and menu work; most branches look aimed upstream. | OM-3 | Tested on a camera, says the author |
+| [Don-Tat/om-cine](https://github.com/Don-Tat/om-cine) | Video-focused OM-3 fork: colour profiles, HEVC and monitoring tools. | OM-3 | Tested in an emulator only, says the author |
+| [dpolarov/olympus-view-and-delete](https://github.com/dpolarov/olympus-view-and-delete) | Wi-Fi photo browser and manager for Android, Windows, macOS and the web. | Not specific | Notes or tools, nothing to install |
+| [emudojo/caduceus](https://github.com/emudojo/caduceus) | E-M1 Mark II port of Caduceus with card-loaded looks and 65:24 and 21:9 shapes, on a side branch. | OM-D E-M1 Mark II | Tested on a camera, says the author |
+| [FamousMaslina/EXS-Harness](https://github.com/FamousMaslina/EXS-Harness) | Emulator for very old SPARC and ST20 cameras such as the Olympus C-2 and C-720. | C2, C720UZ | Notes or tools, nothing to install |
+| [FamousMaslina/EXSpark](https://github.com/FamousMaslina/EXSpark) | RAW, manual controls and scripting for the 2001-era C-2 compact. Includes camera firmware files. | C2 | Tested on a camera, says the author |
+| [harshmandan/em5ii-fw](https://github.com/harshmandan/em5ii-fw) | Early research on colour profiles for the E-M5 Mark II. | OM-D E-M5 Mark II | Tested in an emulator only, says the author |
+| [hexonMD/om5-usb-tether](https://github.com/hexonMD/om5-usb-tether) | USB tethering for the original OM-5, whose menus hide that mode. | OM-5 | Tested on a camera, says the author |
+| [Jakob-zett/fenykl-film-recipes](https://github.com/Jakob-zett/fenykl-film-recipes) | Fuji-style film recipes on one button for the E-M10 Mark II, as a fenykl plugin. Research is in olympus-film-recipes-lab. | OM-D E-M10 Mark II | Tested on a camera, says the author |
+| [JDui/oly_fw_analysis_ep7](https://github.com/JDui/oly_fw_analysis_ep7) | E-P7 mod with a colour wheel, automatic dynamic range and handheld RAW stacking. In Chinese. Includes camera firmware files. | PEN E-P7 | No test stated |
+| [jinl1874/em12-firmware](https://github.com/jinl1874/em12-firmware) | The most feature-rich E-M1 Mark II mod found: XPan, colour wheel, looks and shutter sounds. In Chinese. Includes camera firmware files. | OM-D E-M1 Mark II | Tested on a camera, says the author |
+| [joergmlpts/olympus-wifi](https://github.com/joergmlpts/olympus-wifi) | Python tool for live view, remote control and downloads over Wi-Fi. | Not specific | Notes or tools, nothing to install |
+| [JuiceLee999/caduceus-epl9](https://github.com/JuiceLee999/caduceus-epl9) | E-PL9 port of Caduceus: look patch, recovery research and E-PL9 support in the look editor. | EPL9 | Not tested, says the author |
+| [KingArthur10/Olympus_E-500](https://github.com/KingArthur10/Olympus_E-500) | Long exposure-bracketing sequences for the 2005 E-500 DSLR. | E500 | Tested on a camera, says the author |
+| [Knix6593/om-firmware-index](https://github.com/Knix6593/om-firmware-index) | Searchable list of official firmware files for Olympus and OM cameras, with test results for the official links. | Not specific | Notes or tools, nothing to install |
+| [kterui9019/oly_fw_analysis](https://github.com/kterui9019/oly_fw_analysis) | PEN-F tone curves, shading and film grain for colour profiles. | PEN-F | Tested on a camera, says the author |
+| [kylemsguy/oly_fw_analysis](https://github.com/kylemsguy/oly_fw_analysis) | E-M1 Mark II (3.7) patches for focus stacking, recording limit and Pro Capture lens limits. | OM-D E-M1 Mark II | Not tested, says the author |
+| [lomagnin/om-emu](https://github.com/lomagnin/om-emu) | 76 lens models and TG-5 and TG-7 zoom for om-emu. | TG5, TG7 | Notes or tools, nothing to install |
+| [matozoid/om-emu](https://github.com/matozoid/om-emu) | Adds the original E-M10 to om-emu. | OM-D E-M10 (Mark I) | Notes or tools, nothing to install |
+| [meukmachine/em10_mk1](https://github.com/meukmachine/em10_mk1) | Firmware and interface documentation for the original E-M10, with large symbol maps. | OM-D E-M10 (Mark I) | Notes or tools, nothing to install |
+| [MrJoshMurray/ep1-film-mod](https://github.com/MrJoshMurray/ep1-film-mod) | Six film looks for the PEN E-P1. Its looks were later taken into pen-ep-mods. | PEN E-P1 | No test stated |
+| [MrJoshMurray/ep1-no-ibis-mod](https://github.com/MrJoshMurray/ep1-no-ibis-mod) | Hides the blinking stabiliser warning on E-P1 bodies with a broken stabiliser. | PEN E-P1 | Tested on a camera, says the author |
+| [muen-labs/em1-2-firmware-hack](https://github.com/muen-labs/em1-2-firmware-hack) | English-label build of em12-firmware and a red recording frame for the E-M1 Mark II. Includes camera firmware files. | OM-D E-M1 Mark II | Tested on a camera, says the author |
+| [n0p/om-tether](https://github.com/n0p/om-tether) | Linux tethering over USB and Wi-Fi, reimplementing the OM Capture protocol. | OM-1 Mark II | Notes or tools, nothing to install |
+| [nico2525nn/omlight](https://github.com/nico2525nn/omlight) | Lightweight Android alternative to OI.Share. In Japanese. | Not specific | Notes or tools, nothing to install |
+| [nivag8899/olympus-em1m3-research](https://github.com/nivag8899/olympus-em1m3-research) | Early notes on the E-M1 Mark III firmware format and custom looks. In Chinese. | OM-D E-M1 Mark III | Notes or tools, nothing to install |
+| [norcms/tg7-unlocked](https://github.com/norcms/tg7-unlocked) | Manual exposure for the Tough TG-7. In Chinese. Includes camera firmware files. | TG7 | Tested on a camera, says the author |
+| [nsud-dev/preflash-mn103](https://github.com/nsud-dev/preflash-mn103) | Checks a modified E-M5 Mark III (1.7) file for known start-up faults before it is flashed. | OM-D E-M5 Mark III | Notes or tools, nothing to install |
+| [ofo10/Fovea-Film](https://github.com/ofo10/Fovea-Film) | 161 film looks, film effects and a browser patcher for the PEN E-PL3, built on fovea. | PEN E-PL3 | No test stated |
+| [piratenpanda/caduceus-ep7](https://github.com/piratenpanda/caduceus-ep7) | About twenty separate E-P7 features, such as custom modes, a RAW histogram and focus bracketing. | PEN E-P7 | No test stated |
+| [Pixel-Meister/olympus-sp550uz-re](https://github.com/Pixel-Meister/olympus-sp550uz-re) | Hardware and firmware reference for the SP-550UZ, a much older ARM-based compact. | SP550UZ | Notes or tools, nothing to install |
+| [pongallery/OMD-Add-on-Firmware](https://github.com/pongallery/OMD-Add-on-Firmware) | Early tone experiments for the E-M10 Mark III (1.2), based on om10mi-mods. | EM10-III | Tested on a camera, says the author |
+| [przestaw/OM-5-firmware-patches](https://github.com/przestaw/OM-5-firmware-patches) | Written notes on OM-5 (1.2) lens communication and stabilisation. Contains no patches despite its name. | OM-5 | Notes or tools, nothing to install |
+| [radialmonster/orf-cleanroom](https://github.com/radialmonster/orf-cleanroom) | Documentation and decoder for compressed Olympus RAW files. | Not specific | Notes or tools, nothing to install |
+| [rafaelfrancisco-dev/fenykl](https://github.com/rafaelfrancisco-dev/fenykl) | PEN E-PL8 port of the fenykl plugin loader, on branch epl8. | PEN E-PL8 | Tested on a camera, says the author |
+| [RemeraLl1/epl9-lab](https://github.com/RemeraLl1/epl9-lab) | Film look and updater research for the PEN E-PL9, with a local builder. | EPL9 | Not tested, says the author |
+| [RigacciOrg/oly-remote](https://github.com/RigacciOrg/oly-remote) | Open-source Android remote control. | Not specific | Notes or tools, nothing to install |
+| [roxsoulee/OM3-Recipe-Studio](https://github.com/roxsoulee/OM3-Recipe-Studio) | Windows recipe editor for the OM-3. Free, but source is not published. | OM-3 | Notes or tools, nothing to install |
+| [SengokuCola/Nostalgia-OM](https://github.com/SengokuCola/Nostalgia-OM) | Film rolls developed inside the OM-3 from RAW data, plus an early E-P1 version. In Chinese; began as a fork of Caduceus for OM-3. | OM-3, PEN E-P1 | Tested on a camera, says the author |
+| [sgirard84/omkit](https://github.com/sgirard84/omkit) | Live GND module for OMKit, on branch feature/live-gnd. | OM-5 Mark II | Tested on a camera, says the author |
+| [skykery/em5-shutter-fix](https://github.com/skykery/em5-shutter-fix) | Two-byte patch that keeps an original E-M5 usable after its first shutter curtain fails. | OM-D E-M5 | Tested on a camera, says the author |
+| [SmilingChaosCloud/olyom-isp-bench](https://github.com/SmilingChaosCloud/olyom-isp-bench) | Browser bench that imitates PEN-F style sharpening, colour and tone. | PEN-F | Notes or tools, nothing to install |
+| [sympho-ru/olympus-e-pl3-research](https://github.com/sympho-ru/olympus-e-pl3-research) | Evidence-first map of PEN E-PL3 1.6 firmware with hashes and decoded ranges. | PEN E-PL3 | Notes or tools, nothing to install |
+| [thrains0220-byte/ep5-fw-reverse](https://github.com/thrains0220-byte/ep5-fw-reverse) | PEN E-P5 (1.8) reverse engineering and film look experiments. In Chinese. | EP5 | Tested on a camera, says the author |
+| [tsmkirby/oly_fw_analysis](https://github.com/tsmkirby/oly_fw_analysis) | OM-3 autofocus research: different AF settings while AF-ON is held. | OM-3 | The author says not to install it |
+| [WaltNara/om3-minigame](https://github.com/WaltNara/om3-minigame) | Games, a selectable shutter sound and a 2x playback enhancer for the OM-3, built on Caduceus. | OM-3 | Tested on a camera, says the author |
+| [xx25/xz1-childlock](https://github.com/xx25/xz1-childlock) | Child lock for the XZ-1 compact, and a way to update its firmware from Linux. | XZ1 | Tested on a camera, says the author |
+| [yogihybo/om-emu](https://github.com/yogihybo/om-emu) | Lets an AI assistant drive om-emu, including its debugger. | OM-D E-M5 Mark II | Notes or tools, nothing to install |
+
+Some repositories include Olympus or OM SYSTEM firmware files. The Atlas links to them for the work they document and doesn't endorse sharing firmware.

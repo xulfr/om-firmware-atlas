@@ -1,0 +1,76 @@
+schema_version: 1
+records:
+- type: source
+  id: source.om-usb.readme
+  title: om-usb overview
+  summary: What it does, limitations, supported camera, how the session works, plans for 1.1, licence and credits.
+  source_kind: github-file
+  repo_id: repo.r-hg-om-usb
+  path: README.md
+  commit: 418933a2fd43934cf792e99baaefdc87105eb316
+  last_reviewed: '2026-12-19'
+- type: source
+  id: source.om-usb.guide
+  title: om-usb user guide
+  summary: Build from the official E-P7 1.1 download, card update steps, expected package SHA-256, connecting, daily use
+    and going back to stock.
+  source_kind: github-file
+  repo_id: repo.r-hg-om-usb
+  path: docs/GUIDE.md
+  commit: 418933a2fd43934cf792e99baaefdc87105eb316
+  last_reviewed: '2026-12-19'
+- type: source
+  id: source.om-usb.acceptance
+  title: om-usb camera test record
+  summary: Camera tests on 18 and 19 December 2026 with the build each row used, failures, untested areas and known gaps.
+  source_kind: github-file
+  repo_id: repo.r-hg-om-usb
+  path: docs/CAMERA-ACCEPTANCE.md
+  commit: 418933a2fd43934cf792e99baaefdc87105eb316
+  last_reviewed: '2026-12-19'
+- type: source
+  id: source.om-usb.protocol
+  title: om-usb USB protocol 2
+  summary: The two added USB commands, session phases, screen and live view reads, actions and refusals.
+  source_kind: github-file
+  repo_id: repo.r-hg-om-usb
+  path: docs/PROTOCOL.md
+  commit: 418933a2fd43934cf792e99baaefdc87105eb316
+  last_reviewed: '2026-12-19'
+- type: source
+  id: source.om-usb.porting
+  title: om-usb porting guide
+  summary: Staged port method, rules learned from camera restarts and the hook table for the E-P7 with matches in five other
+    firmwares.
+  source_kind: github-file
+  repo_id: repo.r-hg-om-usb
+  path: docs/PORTING.md
+  commit: 418933a2fd43934cf792e99baaefdc87105eb316
+  last_reviewed: '2026-12-19'
+- type: source
+  id: source.om-usb.integration
+  title: om-usb with other E-P7 mods
+  summary: Merge tool, the code, memory, task and USB command numbers om-usb uses, and how to resolve overlaps.
+  source_kind: github-file
+  repo_id: repo.r-hg-om-usb
+  path: docs/FIRMWARE-INTEGRATION.md
+  commit: 418933a2fd43934cf792e99baaefdc87105eb316
+  last_reviewed: '2026-12-19'
+- type: source
+  id: source.om-usb.automation
+  title: om-usb automation guide
+  summary: Script steps, command line, local web interface and the simulator.
+  source_kind: github-file
+  repo_id: repo.r-hg-om-usb
+  path: automation/README.md
+  commit: 418933a2fd43934cf792e99baaefdc87105eb316
+  last_reviewed: '2026-12-19'
+- type: source
+  id: source.om-usb.v10
+  title: om-usb 1.0 release notes
+  summary: 'First release, for the E-P7 on firmware 1.1: scope, limitations and what is not in 1.0.'
+  source_kind: github-release
+  repo_id: repo.r-hg-om-usb
+  tag: v1.0
+  published_on: '2026-12-19'
+  last_reviewed: '2026-12-19'

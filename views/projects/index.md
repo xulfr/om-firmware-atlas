@@ -109,6 +109,23 @@ Latest: v0.4.0, 23 Dec 2026
 
 <div class="project-card" markdown="1">
 
+[Caduceus for E-M5 Mark II](caduceus-em5-ii.md){ .card-title }
+
+Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark II.
+
+Film looks on Color Creator · Preset MF · Focus distance bar
+{ .card-features }
+
+For: OM-D E-M5 Mark II
+{ .card-cameras }
+
+Latest: v1.1.2, 22 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [Caduceus for E-M10 Mark IV](caduceus-em10-iv.md){ .card-title }
 
 Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
@@ -143,6 +160,23 @@ Latest: v132, 20 Dec 2026
 
 <div class="project-card" markdown="1">
 
+[em1II-final-mod](em1-ii-final-mod.md){ .card-title }
+
+Ten everyday improvements for the OM-D E-M1 Mark II.
+
+Wider ISO-Auto range · 9 hour movie limit · More button functions
+{ .card-features }
+
+For: OM-D E-M1 Mark II
+{ .card-cameras }
+
+Latest: v2.0, 20 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [E-M1 Mark III Mod Builder](em1-iii-mod-builder.md){ .card-title }
 
 Pick firmware mods for the E-M1 Mark III and build your own update file.
@@ -154,6 +188,74 @@ For: OM-D E-M1 Mark III
 { .card-cameras }
 
 Latest: mod-builder-1.38, 20 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[om-usb](om-usb.md){ .card-title }
+
+PC control of a PEN E-P7 over USB, by hand, by script or with an AI assistant.
+
+Buttons, dials and menus from the PC · Live view, screens and focus boxes on the PC · Photos, aperture, shutter speed and ISO
+{ .card-features }
+
+For: PEN E-P7
+{ .card-cameras }
+
+Latest: v1.0, 19 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[E-M1 Panasonic Dual I.S.](em1-dual-is.md){ .card-title }
+
+Body and lens stabilisation together with Panasonic lenses on the original OM-D E-M1.
+
+Dual I.S. 1 · Dual I.S. 2
+{ .card-features }
+
+For: OM-D E-M1
+{ .card-cameras }
+
+Latest: v1.3, 17 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[em1-fwmod](em1-fwmod.md){ .card-title }
+
+Pick-and-choose firmware patches for the original OM-D E-M1.
+
+Focus stacking with any lens · Higher 1080p bitrate · Assignable arrow buttons
+{ .card-features }
+
+For: OM-D E-M1
+{ .card-cameras }
+
+Latest: v0.1.0, 16 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[Caduceus for PEN-F](caduceus-pen-f.md){ .card-title }
+
+39 film looks and a focus distance display for the PEN-F.
+
+39 film looks · Focus distance and depth of field · Look names
+{ .card-features }
+
+For: PEN-F
+{ .card-cameras }
+
+Latest: v0.6.1-dof, 16 Dec 2026
 { .card-meta }
 
 </div>
@@ -177,6 +279,23 @@ Latest: dbv0.5.0.a, 15 Dec 2026
 
 <div class="project-card" markdown="1">
 
+[E-M1X Stage13](em1x-stage13.md){ .card-title }
+
+Six looks, longer video and wider focus stacking for the OM-D E-M1X.
+
+Switchable looks · Six built-in looks · Longer video
+{ .card-features }
+
+For: OM-D E-M1X
+{ .card-cameras }
+
+Latest: v2.3.0, 13 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [EPM2Mod](epm2mod.md){ .card-title }
 
 Film simulations, interval shooting, focus peaking and a level gauge for the PEN E-PM2.
@@ -188,6 +307,40 @@ For: PEN E-PM2
 { .card-cameras }
 
 Latest: v2026.12.11, 11 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[pen-ep-mods](pen-ep-mods.md){ .card-title }
+
+Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
+
+Stabiliser off · Film looks · Focus peaking and zebra
+{ .card-features }
+
+For: PEN E-P1, PEN E-P2, PEN E-P3
+{ .card-cameras }
+
+Latest: e-p1-v2.6, 8 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[Mark One](mark-one.md){ .card-title }
+
+Use the original OM-D E-M5 as a Mac webcam over USB.
+
+USB webcam · Webcam choice on the camera · Updates over USB
+{ .card-features }
+
+For: OM-D E-M5
+{ .card-cameras }
+
+Latest: 1.0.9, 22 Nov 2026
 { .card-meta }
 
 </div>
@@ -242,6 +395,40 @@ Experimental fork
 
 <div class="project-card" markdown="1">
 
+[OM Startrack](om-startrack.md){ .card-title }
+
+Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
+
+Star tracking
+{ .card-features }
+
+For: OM-1, OM-1 Mark II
+{ .card-cameras }
+
+Mod
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[E-PL8 film simulations](epl8-film-simulations.md){ .card-title }
+
+Film looks and film-style effects in place of the PEN E-PL8's Art Filters.
+
+Film looks · Film-style effects
+{ .card-features }
+
+For: PEN E-PL8
+{ .card-cameras }
+
+Mod
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [Caduceus port for the original OM-5 (tadejs)](caduceus-om5-tadejs.md){ .card-title }
 
 Groundwork for bringing Caduceus to the original OM-5. Not released.
@@ -253,6 +440,23 @@ For: OM-5
 { .card-cameras }
 
 Experimental fork
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[Caduceus for E-M10 Mark II](caduceus-em10-ii.md){ .card-title }
+
+30 film looks and manual lens help for the OM-D E-M10 Mark II.
+
+Film looks · Manual lens list · Screenshot button
+{ .card-features }
+
+For: OM-D E-M10 Mark II
+{ .card-cameras }
+
+Mod
 { .card-meta }
 
 </div>
@@ -279,6 +483,23 @@ For: OM-D E-M5 Mark III, OM-5, OM-5 Mark II
 { .card-cameras }
 
 Research
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[E-M1 Capture (omcap)](omcap.md){ .card-title }
+
+Control the original E-M1 from your computer, with no firmware change.
+
+Remote control with live view · Shoot without a card · Star focus aid
+{ .card-features }
+
+For: OM-D E-M1, PEN-F
+{ .card-cameras }
+
+Latest: v0.11.0, 16 Dec 2026
 { .card-meta }
 
 </div>

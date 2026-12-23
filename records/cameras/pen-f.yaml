@@ -19,4 +19,6 @@ records:
   - project.db-firmware
   - project.om-emu
   - project.ghidra-mn103
+  - project.caduceus-pen-f
+  - project.omcap
   coverage: initial-review

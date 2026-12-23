@@ -8,7 +8,7 @@ Exact ID: `camera.ep7`. Codes: E142. [Human status view](../../../views/cameras/
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [ep7.yaml](../../../records/cameras/ep7.yaml) | Identity and aliases | 482 | ~121 |
+| [ep7.yaml](../../../records/cameras/ep7.yaml) | Identity and aliases | 526 | ~132 |
 | [ep7-1100.yaml](../../../records/firmware/ep7/ep7-1100.yaml) | ep7 firmware 1.1, build 1100 | 476 | ~119 |
 
 ## Existing project homes
@@ -18,12 +18,14 @@ Exact ID: `camera.ep7`. Codes: E142. [Human status view](../../../views/cameras/
 - [Olympus firmware research](../projects/oly-fw-analysis.md): Foundational firmware work with deep PEN-F coverage.
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md): Ghidra disassembly and decompiler support for MN10300, AM33 and AM33-2.
+- [om-usb](../projects/om-usb.md): Controls a PEN E-P7 from a Windows PC over USB while the camera keeps working, with a simulator and a porting guide.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [ep7-hsl.yaml](../../../records/capabilities/ep7/ep7-hsl.yaml) | Capabilities | 673 | ~169 |
+| [ep7-om-usb.yaml](../../../records/capabilities/ep7/ep7-om-usb.yaml) | Capabilities | 1,313 | ~329 |
 
 Compact technical reference for this camera: [reference shard](../reference/ep7.md).
 

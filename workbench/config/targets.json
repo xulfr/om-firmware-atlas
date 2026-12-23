@@ -6,6 +6,14 @@
     "em1-iii-1600": {"runtime_base": "0x60021020", "runtime_base_source": "workbench-inferred: string-pointer score 0.108 at 0x60021020, at most 0.005 elsewhere"},
     "om3-1100": {"runtime_base": "0x60021020", "runtime_base_source": "workbench-inferred: string-pointer score 0.051 at 0x60021020, at most 0.004 elsewhere; Atlas OM-3 boot records use 0x6002xxxx runtime addresses"},
     "om5-ii-1100": {"runtime_base": "0x60021020", "runtime_base_source": "caduceus-om5 tools/om5ii_boot_audit.py BASE (the expanded main image's address); string-pointer score 0.106"},
-    "em1x-2400": {"runtime_base": "0x60021020", "runtime_base_source": "olympus-firmware-notes comparison-technical.md: shared block0 base address across post-E-M5 I bodies"}
+    "em1x-2400": {"runtime_base": "0x60021020", "runtime_base_source": "olympus-firmware-notes comparison-technical.md: shared block0 base address across post-E-M5 I bodies"},
+    "em5-ii-4100": {"runtime_base": "0x60021020", "runtime_base_source": "Olympus-EM5ii-Firmware cc_profiles/build_and_patch.py BASE"},
+    "ep1-1402": {"runtime_base": "0x6f191420", "runtime_base_source": "pen-ep-mods bodies/e-p1/NOTES.md, block 0 runtime base"},
+    "ep2-1302": {"runtime_base": "0x6f181420", "runtime_base_source": "pen-ep-mods bodies/e-p2/NOTES.md, block 0 runtime base"},
+    "ep3-1600": {"runtime_base": "0x6e601420", "runtime_base_source": "pen-ep-mods bodies/e-p3/NOTES.md, block 0 runtime base"},
+    "em1-ii-3700": {"runtime_base": "0x60021020", "runtime_base_source": "em1ii-final-mod README.md, load address of block 0"},
+    "em5-2300": {"runtime_base": "0x7e421020", "runtime_base_source": "mark-one NOTES.md, runtime base of main.bin"},
+    "epl8-1100": {"runtime_base": "0x7d971020", "runtime_base_source": "E-PL8 firmware findings, main program base"},
+    "em1-4600": {"runtime_base": "0x6daf1020", "runtime_base_source": "em1-mft-dual-is docs/camera-patch.md, section 0 runtime address"}
   }
 }
