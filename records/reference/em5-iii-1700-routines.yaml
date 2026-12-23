@@ -4,15 +4,11 @@ records:
   id: reference.em5-iii-1700.tick-counter
   title: Hardware tick counter
   summary: Free-running counter at 1 microsecond per count.
-  source_refs:
-  - source.em5n.mn103
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: &id001
-  - camera.em5-iii
-  firmware_ids: &id002
+  firmware_ids:
   - firmware.em5-iii-1700
   address:
     space: runtime-cached
@@ -24,19 +20,19 @@ records:
     project_id: project.em5-iii-notes
     summary: Rate confirmed at 1 microsecond per count on the camera.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#useful-routines-by-address
+  detail:
+    source_ref: source.em5n.mn103
+    section: useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.sleep-ms
   title: Sleep (milliseconds)
   summary: Task sleep in milliseconds.
-  source_refs:
-  - source.em5n.mn103
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x60036eeb'
@@ -47,25 +43,24 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed among routines called by the notes' own code.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#useful-routines-by-address
+  detail:
+    source_ref: source.em5n.mn103
+    section: useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.timer-create
   title: Create a timer
   summary: 'Stock timer service: one-shot or periodic callback after a number of milliseconds.'
-  source_refs:
-  - source.em5n.mn103
-  - source.em5n.webcam
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x6006be97'
-  note: 'Arguments: mode, milliseconds, callback, argument. Modes 0 and 128 (periodic) use 12 hardware channels;
-    a null callback is fatal.'
+  note: 'Arguments: mode, milliseconds, callback, argument. Modes 0 and 128 (periodic) use 12 hardware channels; a null
+    callback is fatal.'
   observations:
   - method: static-analysis
     source_ref: source.em5n.mn103
@@ -76,20 +71,20 @@ records:
     project_id: project.em5-iii-notes
     summary: A periodic 34 ms timer paced a USB test stream at 21.6 fps.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#useful-routines-by-address
+  detail:
+    source_ref: source.em5n.mn103
+    section: useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.in-interrupt
   title: Interrupt-context test
   summary: Returns 0 in task context and non-zero in an interrupt handler.
-  source_refs:
-  - source.em5n.mn103
   topics:
   - platform
   - patching
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x600386ae'
@@ -100,19 +95,19 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the routine.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#useful-routines-by-address
+  detail:
+    source_ref: source.em5n.mn103
+    section: useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.task-id
   title: Current task id
   summary: Returns the id of the running task.
-  source_refs:
-  - source.em5n.mn103
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x600317b4'
@@ -123,19 +118,19 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the routine.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#useful-routines-by-address
+  detail:
+    source_ref: source.em5n.mn103
+    section: useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.critical-enter
   title: Enter a critical section
   summary: Returns a token; leave with the matching routine at 0x60069e5a.
-  source_refs:
-  - source.em5n.mn103
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x60069e11'
@@ -146,19 +141,19 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the routine pair.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#useful-routines-by-address
+  detail:
+    source_ref: source.em5n.mn103
+    section: useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.lock-take
   title: Take a lock with timeout
   summary: Stock lock take; give back with the routine at 0x6005174e.
-  source_refs:
-  - source.em5n.mn103
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x60051679'
@@ -169,20 +164,20 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the routine pair.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#useful-routines-by-address
+  detail:
+    source_ref: source.em5n.mn103
+    section: useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.fopen
   title: fopen (card file)
   summary: Opens a file on the card.
-  source_refs:
-  - source.em5n.mn103
   topics:
   - platform
   - patching
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x60631f63'
@@ -193,20 +188,20 @@ records:
     project_id: project.em5-iii-notes
     summary: Frame layout read from the routine.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#useful-routines-by-address
+  detail:
+    source_ref: source.em5n.mn103
+    section: useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.fclose
   title: fclose (card file)
   summary: Closes a card file.
-  source_refs:
-  - source.em5n.mn103
   topics:
   - platform
   - patching
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x60631f6c'
@@ -217,20 +212,20 @@ records:
     project_id: project.em5-iii-notes
     summary: Frame layout read from the routine.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#useful-routines-by-address
+  detail:
+    source_ref: source.em5n.mn103
+    section: useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.fwrite
   title: fwrite (card file)
   summary: Writes to an open card file.
-  source_refs:
-  - source.em5n.gotchas
   topics:
   - platform
   - patching
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x60631fe8'
@@ -241,20 +236,20 @@ records:
     project_id: project.em5-iii-notes
     summary: Card logs written with it are read back correctly.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#useful-routines-by-address
+  detail:
+    source_ref: source.em5n.mn103
+    section: useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.fread
   title: fread (card file)
   summary: Reads from an open card file.
-  source_refs:
-  - source.em5n.gotchas
   topics:
   - platform
   - patching
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x606320f2'
@@ -265,20 +260,20 @@ records:
     project_id: project.em5-iii-notes
     summary: Request files read with it on the camera.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#useful-routines-by-address
+  detail:
+    source_ref: source.em5n.mn103
+    section: useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.engine-address
   title: Convert an address for the image engine
   summary: Masks a CPU address into the image engine's address space.
-  source_refs:
-  - source.em5n.mn103
   topics:
   - platform
   - capture
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x600590c9'
@@ -289,20 +284,20 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the routine.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#useful-routines-by-address
+  detail:
+    source_ref: source.em5n.mn103
+    section: useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.setting-getter
   title: Setting getter
   summary: Stock getter for camera settings by setting id.
-  source_refs:
-  - source.em5n.focus-stacking
   topics:
   - platform
   - colour
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids: *id001
-  firmware_ids: *id002
+  firmware_ids:
+  - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x602e69f9'
@@ -313,4 +308,6 @@ records:
     project_id: project.em5-iii-notes
     summary: Used to find every read of a setting for the shot-count work.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/cpp-shooting-layer.md#address-reference
+  detail:
+    source_ref: source.em5n.cpp-shooting-layer
+    section: address-reference

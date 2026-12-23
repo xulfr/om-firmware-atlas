@@ -27,7 +27,7 @@ Put code a hook calls in the hook's own section or one loaded earlier, or guard 
 - **Physical camera** ([EPM2Mod](../projects/epm2mod.md)): On a body with about 10 s cold starts, a contributor's build with that code moved into segment 1 started at once after 60 s off. The project's fix build passed on the owner's bodies, which never showed the fault. Source: [EPM2Mod slow cold start investigation](../sources/epm2.slow-boot.md).
 - **Emulator** ([EPM2Mod](../projects/epm2mod.md)): E-PM2 1.6: five film simulations' jump tables also led into segment 2. With it not copied, cold-start-fix faulted in 50 of 210 harness cases and film-tables-fix in none. Source: [E-PM2 load order, space and open risks](../sources/epm2.load-order.md).
 
-**[Full detail upstream](https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md)**
+**[Full detail upstream](https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md)**
 
 ## Sources and record
 

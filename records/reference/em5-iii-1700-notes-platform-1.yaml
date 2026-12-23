@@ -4,14 +4,10 @@ records:
   id: reference.em5-iii-1700.boot-main-stub
   title: Boot main stub
   summary: Main routine of the block0 boot stub.
-  source_refs:
-  - source.em5n.boot
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: function
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
@@ -24,19 +20,17 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/boot-and-sections.md#address-reference
+  detail:
+    source_ref: source.em5n.boot
+    section: address-reference
 - type: reference
   id: reference.em5-iii-1700.boot-copy-routine
   title: Boot copy routine
   summary: Copy routine the boot stub uses for its copies.
-  source_refs:
-  - source.em5n.boot
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: function
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
@@ -49,19 +43,17 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/boot-and-sections.md#address-reference
+  detail:
+    source_ref: source.em5n.boot
+    section: address-reference
 - type: reference
   id: reference.em5-iii-1700.startup-stage-0
   title: Start-up stage 0
   summary: First start-up stage after the boot stub.
-  source_refs:
-  - source.em5n.boot
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: function
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
@@ -74,19 +66,17 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/boot-and-sections.md#address-reference
+  detail:
+    source_ref: source.em5n.boot
+    section: address-reference
 - type: reference
   id: reference.em5-iii-1700.startup-stage-1
   title: Start-up stage 1
   summary: Second start-up stage.
-  source_refs:
-  - source.em5n.boot
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: function
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
@@ -99,175 +89,157 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/boot-and-sections.md#address-reference
+  detail:
+    source_ref: source.em5n.boot
+    section: address-reference
 - type: reference
   id: reference.em5-iii-1700.section-loader
   title: Section loader
   summary: Loads block0 sections 1 to 10 in the background after boot.
-  source_refs:
-  - source.em5n.recovery
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: function
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x60045e2e'
-  note: 'From the address reference of the notes'' Recovery: technical notes page. Block0 runtime address, base
-    0x60021020.'
+  note: 'From the address reference of the notes'' Recovery: technical notes page. Block0 runtime address, base 0x60021020.'
   observations:
   - method: static-analysis
     source_ref: source.em5n.recovery
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/recovery.md#address-reference
+  detail:
+    source_ref: source.em5n.recovery
+    section: address-reference
 - type: reference
   id: reference.em5-iii-1700.section-loader-switch
   title: Section loader switch
   summary: Switch at the end of the section loader.
-  source_refs:
-  - source.em5n.memory-map
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: function
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x60045dc5'
-  note: 'From the address reference of the notes'' Memory map: technical notes page. Block0 runtime address, base
-    0x60021020.'
+  note: 'From the address reference of the notes'' Memory map: technical notes page. Block0 runtime address, base 0x60021020.'
   observations:
   - method: static-analysis
     source_ref: source.em5n.memory-map
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/memory-map.md#address-reference
+  detail:
+    source_ref: source.em5n.memory-map
+    section: address-reference
 - type: reference
   id: reference.em5-iii-1700.section-table
   title: Section table
   summary: The firmware's own table of block0 sections and their ranges.
-  source_refs:
-  - source.em5n.memory-map
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: table
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x600272a4'
-  note: 'From the address reference of the notes'' Memory map: technical notes page. Block0 runtime address, base
-    0x60021020.'
+  note: 'From the address reference of the notes'' Memory map: technical notes page. Block0 runtime address, base 0x60021020.'
   observations:
   - method: static-analysis
     source_ref: source.em5n.memory-map
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/memory-map.md#address-reference
+  detail:
+    source_ref: source.em5n.memory-map
+    section: address-reference
 - type: reference
   id: reference.em5-iii-1700.firmup-srv-start
   title: Firmware update service start
   summary: Starts the FIRMUP_SRV update task during start-up (USRSTART5).
-  source_refs:
-  - source.em5n.recovery
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: function
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x6019de8a'
-  note: 'From the address reference of the notes'' Recovery: technical notes page. Block0 runtime address, base
-    0x60021020.'
+  note: 'From the address reference of the notes'' Recovery: technical notes page. Block0 runtime address, base 0x60021020.'
   observations:
   - method: static-analysis
     source_ref: source.em5n.recovery
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/recovery.md#address-reference
+  detail:
+    source_ref: source.em5n.recovery
+    section: address-reference
 - type: reference
   id: reference.em5-iii-1700.cpu1-task-table
   title: CPU1 static task table
   summary: Static task table of the second MN103 core (73 tasks).
-  source_refs:
-  - source.em5n.serial-port
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: table
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x6003c460'
-  note: 'From the address reference of the notes'' Operating system and framework: technical notes page. Block0
-    runtime address, base 0x60021020.'
+  note: 'From the address reference of the notes'' Operating system and framework: technical notes page. Block0 runtime
+    address, base 0x60021020.'
   observations:
   - method: static-analysis
     source_ref: source.em5n.serial-port
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/os-and-framework.md#address-reference
+  detail:
+    source_ref: source.em5n.serial-port
+    section: address-reference
 - type: reference
   id: reference.em5-iii-1700.cpu2-task-table
   title: CPU2 static task table
   summary: Static task table of the third MN103 core (29 tasks).
-  source_refs:
-  - source.em5n.serial-port
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: table
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
     space: runtime-cached
     value: '0x6003d544'
-  note: 'From the address reference of the notes'' Operating system and framework: technical notes page. Block0
-    runtime address, base 0x60021020.'
+  note: 'From the address reference of the notes'' Operating system and framework: technical notes page. Block0 runtime
+    address, base 0x60021020.'
   observations:
   - method: static-analysis
     source_ref: source.em5n.serial-port
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/os-and-framework.md#address-reference
+  detail:
+    source_ref: source.em5n.serial-port
+    section: address-reference
 - type: reference
   id: reference.em5-iii-1700.fatal-error
   title: Fatal error
   summary: Stock fatal error routine.
-  source_refs:
-  - source.em5n.mn103
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: function
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
@@ -280,19 +252,17 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#address-reference
+  detail:
+    source_ref: source.em5n.mn103
+    section: address-reference
 - type: reference
   id: reference.em5-iii-1700.critical-leave
   title: Leave a critical section
   summary: Ends a critical section, taking the token its enter call returned.
-  source_refs:
-  - source.em5n.mn103
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: function
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
@@ -305,19 +275,17 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#address-reference
+  detail:
+    source_ref: source.em5n.mn103
+    section: address-reference
 - type: reference
   id: reference.em5-iii-1700.lock-give
   title: Give a lock back
   summary: Releases a lock taken with the lock-take routine.
-  source_refs:
-  - source.em5n.mn103
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: function
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
@@ -330,19 +298,17 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#address-reference
+  detail:
+    source_ref: source.em5n.mn103
+    section: address-reference
 - type: reference
   id: reference.em5-iii-1700.task-create
   title: Create a task
   summary: Stock task creation routine.
-  source_refs:
-  - source.em5n.mn103
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: function
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
@@ -355,19 +321,17 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#address-reference
+  detail:
+    source_ref: source.em5n.mn103
+    section: address-reference
 - type: reference
   id: reference.em5-iii-1700.sleep-d0-ms
   title: Sleep (d0 milliseconds)
   summary: Task sleep for d0 milliseconds.
-  source_refs:
-  - source.em5n.mn103
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: function
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
@@ -380,19 +344,17 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#address-reference
+  detail:
+    source_ref: source.em5n.mn103
+    section: address-reference
 - type: reference
   id: reference.em5-iii-1700.key-state
   title: Key state
   summary: Returns the state of the camera's keys.
-  source_refs:
-  - source.em5n.mn103
   topics:
   - platform
   last_reviewed: '2026-11-29'
   category: function
-  camera_ids:
-  - camera.em5-iii
   firmware_ids:
   - firmware.em5-iii-1700
   address:
@@ -405,4 +367,6 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#address-reference
+  detail:
+    source_ref: source.em5n.mn103
+    section: address-reference

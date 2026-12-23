@@ -52,16 +52,16 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Free DRAM gap | runtime-uncached | `0xa3456d74..0xa3791000` | free-space | camera-confirmed | [d12] |
 
 [d1]: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/safety/CODE_SPACE.md#om-3-v22-precedent
-[d2]: https://github.com/xulfr/caduceus-om5/blob/a72851a4ada5eab8eed02f7a06afd7f9297bbe81/research/OM5II-STARTUP-FIX-2026-11-06.md
-[d3]: https://github.com/xulfr/caduceus-om5/blob/a72851a4ada5eab8eed02f7a06afd7f9297bbe81/research/OM5II-IMAGE-STORE-FAULT-2026-11-11.md
-[d4]: https://github.com/xulfr/caduceus-om5/blob/a72851a4ada5eab8eed02f7a06afd7f9297bbe81/research/OM5II-STOCK-SECTION7.md#build-boundary
+[d2]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-STARTUP-FIX-2026-11-06.md
+[d3]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-IMAGE-STORE-FAULT-2026-11-11.md
+[d4]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-STOCK-SECTION7.md#build-boundary
 [d5]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
 [d6]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-nd.md#other-cameras
 [d7]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-gnd.md#live-gnd-by-body
 [d8]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/af-detect.md
 [d9]: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/patch.md#2-where-it-hooks
-[d10]: https://github.com/xulfr/caduceus-om5/blob/a72851a4ada5eab8eed02f7a06afd7f9297bbe81/research/OM5II-BRICK-RISK.md#hook-and-edit-map
-[d11]: https://github.com/xulfr/caduceus-om5/blob/a72851a4ada5eab8eed02f7a06afd7f9297bbe81/research/OM5II-BRICK-RISK.md#risk-register
-[d12]: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/system.md#13-the-omkit-area
+[d10]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-BRICK-RISK.md#hook-and-edit-map
+[d11]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-BRICK-RISK.md#risk-register
+[d12]: https://github.com/necrostaz/omkit/blob/37633e39c7a3c647111ba63f62dec944af2f1c07/docs/platform/om5m2/fw1100/system.md#13-the-omkit-area
 
 Records: [hazards-sections.yaml](../../../records/reference/hazards-sections.yaml), [hazards.yaml](../../../records/reference/hazards.yaml), [om5-ii-1100-loader.yaml](../../../records/reference/om5-ii-1100-loader.yaml), [om5-ii-1100-platform.yaml](../../../records/reference/om5-ii-1100-platform.yaml), [om5-ii-1100.yaml](../../../records/reference/om5-ii-1100.yaml).

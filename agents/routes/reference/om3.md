@@ -56,17 +56,17 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Section copied mask | runtime-uncached | `0xa32de590` | data | corroborated | [d9] |
 
 [d1]: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/safety/CODE_SPACE.md#om-3-v22-precedent
-[d2]: https://github.com/androidfanman/caduceus-om3/blob/e32363a01aef5f0119e750f35bc96644e6d9b4eb/research/NOTES.md#issue-64-the-wheels-dial-label-names-the-page-2026-11-16-featuredial-label-per-page-camera-tested
-[d3]: https://github.com/xulfr/caduceus-om5/blob/a72851a4ada5eab8eed02f7a06afd7f9297bbe81/research/OM5II-STARTUP-FIX-2026-11-06.md
-[d4]: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md
-[d5]: https://github.com/androidfanman/caduceus-om3/blob/e32363a01aef5f0119e750f35bc96644e6d9b4eb/research/NOTES.md#per-film-r--g--b-tone-curves-build-2026-11-15-featurergb-curves-emulator-only
+[d2]: https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/research/NOTES.md#issue-64-the-wheels-dial-label-names-the-page-2026-11-16-featuredial-label-per-page-camera-tested
+[d3]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-STARTUP-FIX-2026-11-06.md
+[d4]: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md
+[d5]: https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/research/NOTES.md#per-film-r--g--b-tone-curves-build-2026-11-15-featurergb-curves-emulator-only
 [d6]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-gnd.md#donor-choice
-[d7]: https://github.com/androidfanman/caduceus-om3/blob/78a809e163d96f468d796c7f5b42a9846e43b19b/docs/DEVELOPER_NOTES.md#proven-on-the-camera
-[d8]: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#21-the-section-table-and-the-loaders-end-words
-[d9]: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#22-the-copied-mask-and-its-single-writer
-[d10]: https://github.com/androidfanman/caduceus-om3/blob/e32363a01aef5f0119e750f35bc96644e6d9b4eb/research/NOTES.md#75-picture-mode-closes-after-30-s-idle-not-8-s-2026-11-17-experimentfilm-page-timeout-fix-camera-tested
-[d11]: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#83-what-in-their-recent-work-is-useful-to-om-emu
-[d12]: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#27-the-creative-dial-and-the-settings-getters
-[d13]: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#25-store-ms-tail
+[d7]: https://github.com/androidfanman/caduceus-om3/blob/5f5d972cc326873ebee7c3011651140319a5e474/docs/DEVELOPER_NOTES.md#proven-on-the-camera
+[d8]: https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/analysis/caduceus-om3/README.md#21-the-section-table-and-the-loaders-end-words
+[d9]: https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/analysis/caduceus-om3/README.md#22-the-copied-mask-and-its-single-writer
+[d10]: https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/research/NOTES.md#75-picture-mode-closes-after-30-s-idle-not-8-s-2026-11-17-experimentfilm-page-timeout-fix-camera-tested
+[d11]: https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/analysis/caduceus-om3/README.md#83-what-in-their-recent-work-is-useful-to-om-emu
+[d12]: https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/analysis/caduceus-om3/README.md#27-the-creative-dial-and-the-settings-getters
+[d13]: https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/analysis/caduceus-om3/README.md#25-store-ms-tail
 
 Records: [hazards-om3.yaml](../../../records/reference/hazards-om3.yaml), [hazards-sections.yaml](../../../records/reference/hazards-sections.yaml), [hazards.yaml](../../../records/reference/hazards.yaml), [om3-1100-boot.yaml](../../../records/reference/om3-1100-boot.yaml), [om3-1100-gui.yaml](../../../records/reference/om3-1100-gui.yaml), [om3-1100-platform.yaml](../../../records/reference/om3-1100-platform.yaml), [om3-1100.yaml](../../../records/reference/om3-1100.yaml).

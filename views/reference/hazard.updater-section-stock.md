@@ -19,7 +19,7 @@ Preserve the stored span at main-payload offset 0xc9d7e0, and preferably section
 
 - **Static analysis** ([Caduceus for OM-5](../projects/caduceus-om5.md)): FIRMUP_CLI is inside section 7; the builder can preserve the stored spans. Source: [OM-5 Mark II stock section 7](../sources/om5.section7.md).
 
-**[Full detail upstream](https://github.com/xulfr/caduceus-om5/blob/a72851a4ada5eab8eed02f7a06afd7f9297bbe81/research/OM5II-STOCK-SECTION7.md#build-boundary)**
+**[Full detail upstream](https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-STOCK-SECTION7.md#build-boundary)**
 
 ## Sources and record
 

@@ -1,0 +1,90 @@
+schema_version: 1
+records:
+- type: release
+  id: release.om10mi-mods.v132
+  project_id: project.om10mi-mods
+  tag: v132
+  title: 'Version 132: film grain, peaking colours and new looks'
+  date: '2026-12-20'
+  prerelease: false
+  camera_ids:
+  - camera.em10
+  installation:
+    camera.em10:
+      firmware_id: firmware.em10-1400
+      url: https://github.com/Meghnus/om10mi-mods/blob/a5f05c1d9defc26f6d9f676f4b0f3d8a43da380d/INSTALL.md
+  highlights:
+  - Film grain on the colour looks, in saved JPEGs only.
+  - Focus peaking in white, black, yellow or red.
+  - Eterna is split-toned, Acros has a red filter, and Vivid Pop, Teal Orange, Matte Fade and Superia 200 replace four looks.
+  - Built and tested on the maintainer's camera. The builder can still make version 94.
+  warning: Unofficial, for the E-M10 Mark I on firmware 1.4 only; made and tested on a single body. Grain is untried with
+    RAW+JPEG, HDR, bracketing and video, and look packs on this version are not camera-tested. The ART dial no longer reaches
+    the stock art filters.
+  source_ref: source.om10mi.v132
+- type: release
+  id: release.om10mi-mods.v94
+  project_id: project.om10mi-mods
+  tag: v94
+  title: 'Version 94: RAW edit rows fixed, EVF-centred colour wheel, optional look pack builder'
+  date: '2026-11-24'
+  prerelease: false
+  camera_ids:
+  - camera.em10
+  installation:
+    camera.em10:
+      firmware_id: firmware.em10-1400
+      url: https://github.com/Meghnus/om10mi-mods/blob/84d4f36365270a9393d0b46b8beeae44a8e3491d/INSTALL.md
+  highlights:
+  - The RAW Data Edit Custom1 and Custom2 Sector, Hue, Sat and Light rows now change the developed picture.
+  - The colour wheel is roughly centred in the viewfinder, and white balance can be set inside Color Creator.
+  - The SCP Contrast, Sharpness and Saturation follow each look's own rows.
+  - An optional look pack builder makes looks from your own .cube or .xmp files.
+  warning: Unofficial, for the E-M10 Mark I on firmware 1.4 only; made and tested on a single body. No warranty; installing
+    custom firmware is risky. The ART dial no longer reaches the stock art filters.
+  source_ref: source.om10mi.releases
+- type: release
+  id: release.om10mi-mods.v88
+  project_id: project.om10mi-mods
+  tag: v88
+  title: 'Version 88: per-look colour pages'
+  date: '2026-11-23'
+  prerelease: true
+  camera_ids:
+  - camera.em10
+  highlights:
+  - Each colour look gets its own User Hue page from Picture Mode's right arrow; User Hue Reset moved there.
+  warning: Superseded pre-release. Its RAW Data Edit Sector, Hue, Sat and Light rows had little or no effect, fixed in 94.
+  source_ref: source.om10mi.releases
+- type: release
+  id: release.om10mi-mods.v87
+  project_id: project.om10mi-mods
+  tag: v87
+  title: 'Version 87: colour wheel + own look icons'
+  date: '2026-11-21'
+  prerelease: false
+  camera_ids:
+  - camera.em10
+  highlights:
+  - Colour wheel in Color Creator at the ART dial, with an on-screen key hint and a COLOR WHEEL mode guide.
+  - Own icons for Portra 400, Kodachrome 64, Ektar 100 and Gold 200.
+  - Contrast/Gradation code on looks made safe when two images are processed at once (related to issue 4).
+  - Pop-up message frames use the correct graphic again; the builder makes version 87 only.
+  warning: Superseded by 94. Unofficial, for the E-M10 Mark I on firmware 1.4 only; tested on one body. No warranty; installing
+    custom firmware is risky. The ART dial no longer reaches the stock art filters.
+  source_ref: source.om10mi.releases
+- type: release
+  id: release.om10mi-mods.v56
+  project_id: project.om10mi-mods
+  tag: v56
+  title: Look pack 56 for the Olympus OM-D E-M10 Mark I (firmware 1.4)
+  date: '2026-11-10'
+  prerelease: false
+  camera_ids:
+  - camera.em10
+  highlights:
+  - Four new looks (Portra 400, Kodachrome 64, Ektar 100, Gold 200) and per-bank editing rows in RAW Data Edit.
+  - Builder for Windows (exe, no Python) or any system (zip, Python 3.10+); downloads and checks the stock file.
+  warning: Unofficial, for the E-M10 Mark I on firmware 1.4 only; tested on one body. Do not flash on any other model. Installing
+    is at your own risk.
+  source_ref: source.om10mi.releases

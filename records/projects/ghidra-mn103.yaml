@@ -96,23 +96,3 @@ records:
     status: released
     since: null
     source_ref: source.gmn103.readme
-  releases:
-  - tag: v1.0.0
-    title: v1.0.0
-    date: '2026-12-11'
-    url: https://github.com/nsud-dev/ghidra-mn103/releases/tag/v1.0.0
-    prerelease: false
-    camera_ids:
-    - camera.em5-iii
-    - camera.om5
-    - camera.om5-ii
-    - camera.pen-f
-    - camera.ep7
-    highlights:
-    - "First release: a ZIP to install in Ghidra with File > Install Extensions, built with Ghidra 11.4.2 (Java 21)
-      and the newest Ghidra (Java 25)."
-    - Decoding checked against GNU objdump on all 14.1 million instruction positions of a 25 MB camera firmware block
-      and 3.2 million random encodings, with no differences; 64 hand-computed emulator cases and a calling-convention
-      check.
-    - MN10300 ELF files now open with this language.
-    source_ref: source.gmn103.v100
