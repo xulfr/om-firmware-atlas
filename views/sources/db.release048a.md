@@ -4,7 +4,7 @@
 
 Korean-only notes: experimental tracking changes for the OM-1 Mark II and its port, a pilot linking Panasonic lens IS on OM-1, OM-1 Mark II, OM-5, OM-5 Mark II and OM-3 builds that the author could not test, and a film-camera mode for the OM-5 Mark II and its port.
 
-**[Open original source](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a)**
+No longer available upstream (checked 23 Dec 2026). The original address was `https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a`.
 
 **Kind:** github release. **Locator:** release notes.
 

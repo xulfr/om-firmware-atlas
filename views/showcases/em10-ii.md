@@ -4,6 +4,8 @@
 
 [Mods and installation](../cameras/em10-ii.md)
 
+- [db firmware / om-c-firmware](../cameras/em10-ii.md#db-firmware){ #db-firmware }
+
 - [fenykl](../cameras/em10-ii.md#fenykl){ #fenykl }
 
 - [fovea](../cameras/em10-ii.md#fovea){ #fovea }

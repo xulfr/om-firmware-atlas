@@ -10,7 +10,8 @@ Film simulations, interval shooting, focus peaking and a level gauge for the PEN
 
 <div class="cta-row" markdown="1">
 
-[Project home](https://github.com/cfu288/EPM2Mod){ .btn .btn-primary }
+[Read the install guide](https://github.com/cfu288/EPM2Mod/blob/main/README.md#install){ .btn .btn-primary }
+[Project home](https://github.com/cfu288/EPM2Mod){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/cfu288/EPM2Mod/issues){ .btn .btn-ghost }
 [Film simulation comparison](https://cfu288.github.io/EPM2Mod/films){ .btn .btn-ghost }
 [Panasonic aperture-ring debug build](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.20-pana-ring-probe.1){ .btn .btn-ghost }
@@ -33,7 +34,7 @@ Film simulations, interval shooting, focus peaking and a level gauge for the PEN
 **For this camera:** 12 features, including Mysets on Fn and the top menu, Film simulations and Interval shooting.
 { .card-for }
 
-**Get it:** [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11), 11 Dec 2026. See the release notes for this model.
+**Get it:** [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11), 11 Dec 2026 · [Install guide](https://github.com/cfu288/EPM2Mod/blob/main/README.md#install)
 { .card-get }
 
 [Mods and installation](../cameras/epm2.md) · [Test results](../research/epm2.md#evidence)
@@ -305,13 +306,14 @@ Unofficial pre-release for the Olympus PEN E-PM2.
 
 <div class="release-item" markdown="1">
 
-**[EPM2Mod 2026.11.20](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.20)** · 23 Nov 2026
+**EPM2Mod 2026.11.20** · 23 Nov 2026
 { .release-head }
 
 - The final release of the 2026.11.20 installer, with the films, interval shooting, level gauge, MF focus peaking, Lowest S/S Setting and Debug Log of the release candidates.
 - A Mac disk image, or a zip for Windows and Linux, opens a page that writes the card.
 
-PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.11.20)
+No longer on GitHub (checked 2 Dec 2026). Kept here as history.
+{ .release-scope }
 
 Unofficial firmware, only for the Olympus PEN E-PM2. On some bodies a cold start after about a minute off takes about 10 s (GitHub issue 6); the fix is in 2026.11.25-rc.1. The tag and release were no longer published by 2026-12-02.
 { .release-warning }

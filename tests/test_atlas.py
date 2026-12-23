@@ -124,8 +124,9 @@ class AtlasTests(unittest.TestCase):
 
         report = freshness(self.catalogue, fetch=True, today=dt.date(2026, 11, 18), fetcher=unavailable)
         self.assertTrue(all(
-            row["state"] == ("unsupported" if self.catalogue.records[row["id"]]["source_kind"] == "discord" else "check-failed")
-            for row in report["sources"]
+            row["state"] == ("removed-upstream" if source.get("removed_upstream")
+                             else "unsupported" if source["source_kind"] == "discord" else "check-failed")
+            for row in report["sources"] for source in [self.catalogue.records[row["id"]]]
         ))
         self.assertEqual(before, self.catalogue.records)
 
@@ -175,6 +176,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_pinned_release_is_checked_against_its_own_notes(self):
         source = copy.deepcopy(self.catalogue.records["source.db.release041"])
+        self.assertEqual(inspect_remote(source, self.fake_github({}))["state"], "removed-upstream")
+        del source["removed_upstream"]
         body = "Reviewed notes"
         source["content_sha256"] = hashlib.sha256(body.encode()).hexdigest()
         newer = {"/releases?per_page=1": [{"tag_name": "dbv9.9", "body": "later"}]}
@@ -286,8 +289,7 @@ class AtlasTests(unittest.TestCase):
         self.assertIn(latest_release(self.catalogue.records["project.db-firmware"], "camera.om5")["tag"], showcase)
         self.assertIn("No camera test recorded for this release.", showcase)
         self.assertIn("## In development", showcase)
-        self.assertIn("Read release notes", showcase)
-        self.assertNotIn("[Install guide]", showcase)
+        self.assertNotIn("[Install guide]", showcase.split("## In development")[1])
         self.assertNotIn("## Claims and test evidence", showcase)
 
     def test_owner_page_keeps_camera_report_scoped_to_its_release_label(self):
@@ -302,6 +304,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_installation_cannot_point_to_another_camera_or_transfer_to_a_new_release(self):
         project = self.catalogue.records["project.caduceus-om5"]
+        del project["install_guides"]
         current = latest_release(project)
         later = dict(current, tag="next")
         del later["installation"]
@@ -314,6 +317,52 @@ class AtlasTests(unittest.TestCase):
         current["installation"]["camera.om5-ii"]["firmware_id"] = "firmware.om5-1200"
         self.assertTrue(any("references stock firmware for a different camera" in error
                             for error in self.catalogue.validate()))
+
+    def test_project_install_guide_serves_new_releases_but_not_limited_or_mismatched_ones(self):
+        from atlas_generate import install_guide
+        project = copy.deepcopy(self.catalogue.records["project.caduceus-om5"])
+        camera = "camera.om5-ii"
+        current = project["install_guides"][0]
+        release = copy.deepcopy(latest_release(project, camera))
+        exact = release["installation"][camera]
+        self.assertIs(install_guide(project, camera, release), current)
+        exact["firmware_id"] = "firmware.om5-ii-9999"
+        self.assertIs(install_guide(project, camera, release), exact)
+        del release["installation"]
+        self.assertIs(install_guide(project, camera, release), current)
+        release["camera_limits"] = {camera: "reported-not-working"}
+        self.assertIsNone(install_guide(project, camera, release))
+        self.assertIsNone(install_guide(project, "camera.om5", None))
+
+    def test_install_guides_name_one_matching_camera_each(self):
+        project = self.catalogue.records["project.omkit"]
+        guide = project["install_guides"][0]
+        guide["firmware_id"] = "firmware.om5-1200"
+        project["install_guides"].append(dict(guide, camera_id="camera.om3"))
+        project["install_guides"].append(dict(guide))
+        errors = "\n".join(self.catalogue.validate())
+        self.assertIn("references stock firmware for a different camera", errors)
+        self.assertIn("names a camera outside the project", errors)
+        self.assertIn("keep one install guide per camera", errors)
+
+    def test_camera_tested_research_is_shown_apart_from_downloads(self):
+        pages = render(self.catalogue)
+        self.assertIn("There is no finished firmware release to download", pages["views/cameras/epl3.md"])
+        page = pages["views/cameras/em5-iii.md"].split("{ #research-highlights }")[1]
+        self.assertIn("**Focus stacking with any lens.**", page)
+        self.assertIn("They are research, not downloads.", page)
+        self.assertNotIn("[Install guide]", page)
+
+    def test_search_sections_name_their_page_and_forwarding_pages_are_left_out(self):
+        from atlas import label_search_sections
+        docs = [{"location": "a/", "title": "Page", "text": ""}, {"location": "a/#s", "title": "Sources", "text": ""},
+                {"location": "a/#page", "title": "Page", "text": ""}, {"location": "views/showcases/x/", "title": "X", "text": ""}]
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "search_index.json"
+            path.write_text(json.dumps({"config": {}, "docs": docs}), encoding="utf-8")
+            label_search_sections(path)
+            titles = [doc["title"] for doc in json.loads(path.read_text(encoding="utf-8"))["docs"]]
+        self.assertEqual(titles, ["Page", "Page: Sources", "Page"])
 
     def test_homepage_showcase_is_camera_scoped_and_honest_about_status(self):
         from atlas_generate import atlas_counts, showcase, showcase_items
@@ -340,8 +389,43 @@ class AtlasTests(unittest.TestCase):
         self.assertNotIn("project.caduceus-om5", [p["id"] for p, *_ in showcase_items(self.catalogue)])
         self.assertIn(f"{len(self.original.of_type('project'))} projects", atlas_counts(self.original))
 
+    @staticmethod
+    def published_again(project):
+        for release in project["releases"]:
+            release.pop("removed_upstream", None)
+
+    def test_removed_release_is_history_not_an_offer(self):
+        project = self.catalogue.records["project.db-firmware"]
+        gone = next(r for r in project["releases"] if r.get("removed_upstream"))
+        project["releases"] = [r for r in project["releases"] if r.get("removed_upstream")]
+        self.assertIsNone(latest_release(project))
+        pages = render(self.catalogue)
+        self.assertNotIn(f"]({gone['url']})", pages["views/projects/db-firmware.md"])
+        self.assertIn("No longer on GitHub", pages["views/projects/db-firmware.md"])
+        self.assertNotIn(gone["url"], pages["views/cameras/om5-ii.md"])
+        self.assertNotIn(f"]({gone['url']})", pages["views/sources/" + gone["source_ref"].removeprefix("source.") + ".md"])
+        gone["removed_upstream"] = "2026-12-01"
+        self.assertTrue(any("disagree on removed_upstream" in e for e in self.catalogue.validate()))
+
+    def test_latest_link_must_open_the_newest_release(self):
+        project = self.catalogue.records["project.em1-iii-mod-builder"]
+        project["links"].append({"label": "Latest release", "url": project["releases"][1]["url"]})
+        self.assertTrue(any("not the newest recorded release" in e for e in self.catalogue.validate()))
+        project["links"][-1]["url"] = project["releases"][0]["url"]
+        self.assertEqual(self.catalogue.validate(), [])
+
+    def test_upstream_detail_must_open_a_cited_file(self):
+        row = next(r for r in self.catalogue.of_type("reference") if "/docs/reference/gotchas.md" in (r["upstream_detail"] or ""))
+        row["upstream_detail"] = row["upstream_detail"].replace("gotchas.md", "gotchas-technical.md")
+        self.assertTrue(any("no source record cites" in e for e in self.catalogue.validate()))
+
+    def test_deleted_branch_is_reported_as_such(self):
+        source = self.catalogue.records["source.tom5.port"]
+        self.assertEqual(inspect_remote(source, self.fake_github({}))["state"], "ref-missing")
+
     def test_latest_release_is_chronological_and_camera_specific(self):
         project = copy.deepcopy(self.catalogue.records["project.db-firmware"])
+        self.published_again(project)
         # Start from dbv0.4.6 so later releases do not change the scenario: OM-3 skips it for an older shared release.
         project["releases"] = project["releases"][next(i for i, r in enumerate(project["releases"]) if r["tag"] == "dbv0.4.6"):]
         release = latest_release(project)
@@ -368,6 +452,7 @@ class AtlasTests(unittest.TestCase):
     def test_failed_build_warning_reaches_install_decisions(self):
         project = self.catalogue.records["project.db-firmware"]
         # Recreate the catalogue before the follow-up releases.
+        self.published_again(project)
         failed_index = next(i for i, r in enumerate(project["releases"]) if r["tag"] == "dbv0.4.3")
         project["releases"] = project["releases"][failed_index:]
         failed_date = project["releases"][0]["date"]

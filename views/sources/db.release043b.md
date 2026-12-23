@@ -4,7 +4,7 @@
 
 Adds infrared channel swap and power-cycle persistence for Hybrid Shutter and Quasi-LUT on their listed targets.
 
-**[Open original source](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.3b)**
+No longer available upstream (checked 23 Dec 2026). The original address was `https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.3b`.
 
 **Kind:** github release. **Locator:** GitHub release notes for dbv0.4.3b.
 

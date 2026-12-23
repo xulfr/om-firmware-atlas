@@ -8,7 +8,7 @@ Loader flashed once, then C plugins from the SD card hook the firmware. E-M10 Ma
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [fenykl.yaml](../../../records/projects/fenykl.yaml) | Project scope, related work and contribution destination | 7,374 | ~1,844 |
+| [fenykl.yaml](../../../records/projects/fenykl.yaml) | Project scope, related work and contribution destination | 8,014 | ~2,004 |
 | [caduceus-discord.yaml](../../../records/sources/caduceus-discord.yaml) | Find the relevant source/observation ID; use bounded reads | 4,899 | ~1,225 |
 | [fenykl.yaml](../../../records/sources/fenykl.yaml) | Find the relevant source/observation ID; use bounded reads | 11,112 | ~2,778 |
 | [fenykl.yaml](../../../records/evidence/fenykl.yaml) | Find the relevant source/observation ID; use bounded reads | 3,299 | ~825 |

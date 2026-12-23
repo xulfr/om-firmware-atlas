@@ -19,27 +19,69 @@ Model E140
 
 ## Caduceus for E-M10 Mark IV { #caduceus-em10-iv }
 
-Film looks in the ART Filter menu, Shared LOOKS.BIN, loaded at boot, Diagnostic log.
+Film looks in video, XPan 65:24 and 21:9, Film looks in the ART Filter menu.
 
-**v0.4.0** · Stock firmware 1.1
+**v0.5.1** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release. See the camera report for [mvp_film_sims (Phase 4 step 6)](../evidence/em10-iv-caduceus-ladder.md).
 
-Build it yourself from the official 1.1 file; no binaries are attached. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Color Creator film sims stay disabled (#115); a look in Color Creator with RAW recording hangs the capture (#117); a freeze after Bloom-look bursts was seen once (#7).
+Build it yourself from the official 1.1 file. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Recording past 30 minutes is not tested, and time-lapse movies get no looks (#161).
 { .release-warning }
 
-[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.4.0)
+[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You first fetch the official firmware with a command from the project README, then double-click a launcher.
+- **Going back to stock.** The launcher also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md#6-restore-to-stock--uninstall)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
+- **Film looks in video.** Looks apply to video at the full frame rate since v0.5.0; grain, glow and the other effects are for photos only. Time-lapse movies get no looks (#161).
+- **XPan 65:24 and 21:9.** Two wide aspect ratios for stills. The grid lines are missing in XPan.
 - **Film looks in the ART Filter menu.** Looks from LOOKS.BIN fill ART1 to ART16 with their I/II/III variations, 31 slots, showing each look's name; unassigned slots keep the stock effect.
-- **Shared LOOKS.BIN, loaded at boot.** The same v3/v4 file and pk1_ share codes as the Caduceus Control Panel; an E-P7 export works as is once copied to EM10MOD. An E140 export target is offered upstream.
-- **Diagnostic log.** With DEBUG.TXT on the card the firmware writes CADLOG.TXT; without it nothing is written.
 
 </details>
 
 [Full project details](../projects/caduceus-em10-iv.md#for-em10-iv)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
+## db firmware / om-c-firmware { #db-firmware }
+
+v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port and a battery percentage for this body. The maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given.
+
+**dbv0.5.0.a** · Stock firmware 1.1
+{ .release-scope }
+
+No camera test recorded for this release.
+
+The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
+{ .release-warning }
+
+[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official firmware file, because the app no longer downloads it.
+- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
+
+</div>
+
+<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+
+- **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
+- **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+
+</details>
+
+[Full project details](../projects/db-firmware.md#for-em10-iv)
 
 </section>
 

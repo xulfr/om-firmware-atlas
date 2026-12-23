@@ -12,4 +12,66 @@ Model E137
 <span id="features"></span><span id="projects"></span>
 
 
-No community firmware release is catalogued for this camera.
+**[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
+{ .install-note }
+
+<section class="model-panel" markdown="1">
+
+## db firmware / om-c-firmware { #db-firmware }
+
+v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, the infrared red-blue swap and a battery percentage for this body, checked by offline simulation only.
+
+**dbv0.5.0.a** · Stock firmware 1.7
+{ .release-scope }
+
+No camera test recorded for this release.
+
+The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
+{ .release-warning }
+
+[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official firmware file, because the app no longer downloads it.
+- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
+
+</div>
+
+<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+
+- **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
+- **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+
+</details>
+
+[Full project details](../projects/db-firmware.md#for-em5-iii)
+
+</section>
+
+## What researchers have running { #research-highlights }
+
+These ran on a real camera in test builds. They are research, not downloads.
+
+### Oly Firmware Notes and Mods (E-M5 Mark III) { #em5-iii-notes }
+
+How the E-M5 Mark III firmware works, and how much of its design newer bodies share.
+
+- **Focus stacking with any lens.** Replacing one two-byte branch in the lens check removes the per-lens focus-stacking flag check. [Camera test · reported working](../evidence/em5-iii-focus-stacking-camera.md)
+- **Live ND (port from the OM-5).** Test builds take a full Live ND shot from one press; not released. [Camera test · reported working](../evidence/em5-iii-live-nd-photo.md)
+- **Live ND live-view simulation (port from the OM-5).** Test builds show the Live ND blur in live view, averaged by image-engine job 12. [Camera test · reported working](../evidence/em5-iii-live-nd-preview.md)
+- **Color / Monochrome Profile editor.** Test builds make the hidden Color and Monochrome Profile modes selectable and editable on the camera; edits show in live view and photos. [Camera test · reported working](../evidence/em5-iii-profile-editor-camera.md)
+- **USB webcam (parked).** Test builds enumerate as a UVC webcam and stream a picture; live view over USB does not work. [Camera test · reported working](../evidence/em5-iii-uvc-enumerate-stream.md)
+- **Own subject detection on the image engine.** The authors' own network program and bird model run beside live view and drive C-AF to a detected bird in test firmware; tracking is not finished and nothing is released. [Camera test · reported working](../evidence/em5-iii-subject-detection-camera.md)
+
+![The Color Profile editor over a generated lake scene. A colour is picked on the wheel, its hue and lightness sliders move, then the side bar steps down to the tone curve and five points are moved into an S curve](../../docs/assets/projects/em5-iii-notes/profile-editor-animation.webp)
+{ .hero-image }
+
+Editing a colour profile, in the om-emu emulator with our c3d patches. The hue, saturation and lightness row and the free tone curve are our own additions. In the emulator the curve type and the raised points were set by writing the settings directly, because two dial steps don't work there. *olympus-firmware-notes; om-emu by its contributors (MIT); generated backdrop, no photo.*
+{ .image-caption }
+
+[See everything this project covers](../projects/em5-iii-notes.md#for-em5-iii)
+
+
+[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+)

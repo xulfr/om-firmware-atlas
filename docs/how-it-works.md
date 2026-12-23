@@ -147,7 +147,8 @@ Every Monday at 06:17 UTC, GitHub runs the Atlas workflow on a schedule.
 - Runs `python scripts/atlas.py freshness --fetch`, which compares each source with its current upstream state without running any upstream code. It reports one of several states for each source, for example:
     - `file-changed`: a pinned repository file differs at the head of its branch (the default branch, or the branch or tag the source names in `tracked_ref`); `file-unchanged` means the repository moved but that file did not, and `file-missing` that it moved or was removed
     - `new-release`: the releases page lists a newer release, including test versions
-    - `text-changed`: the notes of the pinned release, or a comment, differ from the recorded fingerprint; `release-missing` means that release is no longer published
+    - `text-changed`: the notes of the pinned release, or a comment, differ from the recorded fingerprint; `release-missing` means that release is no longer published, and `ref-missing` that a tracked branch or tag was deleted
+    - `removed-upstream`: a release already recorded as removed; it is kept as history and not queued again
     - `thread-updated`: an issue or pull-request thread has had activity since the last check
     - `reachable`: a non-GitHub link answered
     - `check-failed`: the check could not complete

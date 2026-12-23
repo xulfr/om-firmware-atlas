@@ -10,13 +10,16 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 
 <div class="cta-row" markdown="1">
 
-[Project home](https://github.com/azqeurio/om-c-firmware){ .btn .btn-primary }
+[Read the install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary }
+[Project home](https://github.com/azqeurio/om-c-firmware){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/azqeurio/om-c-firmware/issues){ .btn .btn-ghost }
+[How to use the app](https://github.com/azqeurio/om-c-firmware/blob/a1d7bb820fd40c474e184d02873b366c11738afa/README.md#how-to-use){ .btn .btn-ghost }
+[Status and full feature table](https://db-firmware-support.vercel.app/overview){ .btn .btn-ghost }
 [Releases](https://github.com/azqeurio/om-c-firmware/releases){ .btn .btn-ghost }
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026 · **Maintained by** [azqeurio](https://github.com/azqeurio)
+**Type:** mod · **Camera details:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M1 Mark III](#for-em1-iii), [OM-D E-M1X](#for-em1x), [OM-D E-M5 Mark III](#for-em5-iii), [OM-D E-M10 Mark IV](#for-em10-iv), [OM-D E-M10 Mark II](#for-em10-ii), [OM-D E-M10 (Mark I)](#for-em10) · **Latest release:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · **Maintained by** [azqeurio](https://github.com/azqeurio)
 { .facts }
 
 ## Cameras
@@ -30,7 +33,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** Beta patches include Panasonic aperture rings, Korean menus and Hybrid Shutter. The Mark II-based port’s boot fix has only simulator and emulator results in the release notes.
 { .card-for }
 
-**Get it:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/om5.md) · [Test results](../research/om5.md#evidence)
@@ -46,7 +49,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** Korean menus, Hybrid Shutter and, since v0.4.6, Quasi LUT looks converted from .cube, .xmp or Lightroom files on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and AF/metering buttons. All beta; the 0.4.7 changes are emulator-tested only.
 { .card-for }
 
-**Get it:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)
@@ -59,10 +62,10 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 4 features, including Korean menus, Quasi-LUT and DBLink and Film grain in Quasi LUT.
+**For this camera:** 6 features, including Subject tracking change, Panasonic aperture rings and Korean menus.
 { .card-for }
 
-**Get it:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/om3.md) · [Test results](../research/om3.md#evidence)
@@ -75,10 +78,10 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** Listed for this camera: Quasi-LUT and DBLink (beta), Film grain in Quasi LUT (beta), Hybrid Shutter (beta).
+**For this camera:** 5 features, including OM-5 Mark II interface port, Panasonic aperture rings and Quasi-LUT and DBLink.
 { .card-for }
 
-**Get it:** [dbv0.4.8](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8), 6 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/ep7.md) · [Test results](../research/ep7.md#evidence)
@@ -89,11 +92,13 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 
 ### PEN-F { #for-pen-f }
 
-**For this camera:** No PEN-F feature is catalogued.
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a lower infrared white-balance range for this body, checked by offline simulation only.
 { .card-for }
 
-**dbv0.3.2 · The release names this camera without saying which features it adds.** [Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.3.2).
-{ .release-warning }
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
+{ .card-get }
 
 [Mods and installation](../cameras/pen-f.md) · [Test results](../research/pen-f.md#evidence)
 
@@ -105,22 +110,104 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** v0.4.6 lists Quasi-LUT and most of a new user interface for this body, both beta. The notes give no test result.
+**For this camera:** v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter, the aperture ring and a 5 GHz hotspot for this body, checked by offline simulation only.
 { .card-for }
 
-**Get it:** [dbv0.4.8](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8), 6 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/em1-iii.md) · [Test results](../research/em1-iii.md#evidence)
 
 </div>
 
+<div class="model-panel" markdown="1">
+
+### OM-D E-M1X { #for-em1x }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter and ISO-Auto up to 25600 for this body, checked by offline simulation only.
+{ .card-for }
+
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
+{ .card-get }
+
+[Mods and installation](../cameras/em1x.md) · [Test results](../research/em1x.md#evidence)
+
+</div>
+
+<div class="model-panel" markdown="1">
+
+### OM-D E-M5 Mark III { #for-em5-iii }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, the infrared red-blue swap and a battery percentage for this body, checked by offline simulation only.
+{ .card-for }
+
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
+{ .card-get }
+
+[Mods and installation](../cameras/em5-iii.md) · [Test results](../research/em5-iii.md#evidence)
+
+</div>
+
+<div class="model-panel" markdown="1">
+
+### OM-D E-M10 Mark IV { #for-em10-iv }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port and a battery percentage for this body. The maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given.
+{ .card-for }
+
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
+{ .card-get }
+
+[Mods and installation](../cameras/em10-iv.md) · [Test results](../research/em10-iv.md#evidence)
+
+</div>
+
+<div class="model-panel" markdown="1">
+
+### OM-D E-M10 Mark II { #for-em10-ii }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a minimum shutter speed for ISO-Auto. The maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given.
+{ .card-for }
+
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
+{ .card-get }
+
+[Mods and installation](../cameras/em10-ii.md) · [Test results](../research/em10-ii.md#evidence)
+
+</div>
+
+<div class="model-panel" markdown="1">
+
+### OM-D E-M10 (Mark I) { #for-em10 }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a minimum shutter speed for ISO-Auto. The maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given.
+{ .card-for }
+
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
+{ .card-get }
+
+[Mods and installation](../cameras/em10.md) · [Test results](../research/em10.md#evidence)
+
+</div>
+
 
 ## About
 
-db firmware (om-c-firmware) by azqeurio publishes beta firmware patches for a wide range of bodies, including the OM-1, OM-1 Mark II, OM-3, OM-5, OM-5 Mark II, E-M1 Mark III, E-M5 Mark III and PEN-F. The repository's README is minimal; the release notes, partly in Korean, describe each version.
+From v0.5.0 the app no longer downloads firmware. The owner supplies the official file, and the app checks its hash, patches it on the PC and writes the card folder. By 2026-12-23 every release before v0.5.0 had been removed from GitHub, so the older versions below are kept as history only.
 
-Recent releases list aperture-ring support for Panasonic lenses, extra burst rates on the OM-1, a 5 GHz hotspot, the electronic shutter sound through the speaker, Korean menus and, in v0.4.1, a Quasi-LUT feature with transfer to the camera through DBLink.
+db firmware (om-c-firmware) by azqeurio publishes beta firmware patches for a wide range of bodies, including the OM-1, OM-1 Mark II, OM-3, OM-5, OM-5 Mark II, E-M1 Mark III, E-M5 Mark III and PEN-F. The README describes the features and lists them by body, in English and Korean.
+
+The 0.4 releases listed aperture-ring support for Panasonic lenses, extra burst rates on the OM-1, a 5 GHz hotspot, the electronic shutter sound through the speaker, Korean menus and, in v0.4.1, a Quasi-LUT feature with transfer to the camera through DBLink.
 
 The author owns only some of the supported bodies and says the patch can't be guaranteed to work on every model. v0.4.1 lists known issues for the OM-5 build.
 
@@ -140,12 +227,60 @@ As the project describes them. Status is the project's own; linked evidence is t
 
 <div class="feature-card" markdown="1">
 
+**Subject tracking change** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-subject-tracking-change }
+
+Replaces C-AF+TR tracking with a tracker the project calls STAPLE; with subject detection on, the stock detector finds the subject. The project says holding on through a short detection drop is not yet checked on a camera.
+
+[OM-3](../cameras/om3.md) · since dbv0.5.0.a
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**OM-5 Mark II interface port** <span class="pill pill-beta">Beta</span>
+{ .feature-head #feature-om-5-mark-ii-interface-port }
+
+Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
+
+[OM-D E-M1X](../cameras/em1x.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md), [OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-D E-M10 Mark IV](../cameras/em10-iv.md), [PEN E-P7](../cameras/ep7.md) · since dbv0.5.0.a
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Back to Film** <span class="pill pill-beta">Beta</span>
+{ .feature-head #feature-back-to-film }
+
+A film-camera mode in the wrench menu: ISO, frame count, look and shooting mode are chosen first, and the rear dial must be wound before each shot. The OM-5 needs the project's Mark II port, which it marks as a test.
+
+[OM-5 Mark II](../cameras/om5-ii.md), [OM-5](../cameras/om5.md) · since dbv0.4.8a
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Infrared red-blue swap** <span class="pill pill-beta">Beta</span>
+{ .feature-head #feature-infrared-red-blue-swap }
+
+Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-D E-M10 Mark IV](../cameras/em10-iv.md), [OM-D E-M10 Mark II](../cameras/em10-ii.md), [OM-D E-M10 (Mark I)](../cameras/em10.md), [PEN-F](../cameras/pen-f.md) · since dbv0.5.0.a
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
 **Panasonic aperture rings** <span class="pill pill-beta">Beta</span>
 { .feature-head #feature-panasonic-aperture-rings }
 
-The aperture ring on Panasonic lenses that have one controls the aperture.
+The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
 
-[OM-5](../cameras/om5.md) · [Evidence](../capabilities/om5-db-aperture.md)
+[OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-3](../cameras/om3.md), [PEN E-P7](../cameras/ep7.md), [PEN-F](../cameras/pen-f.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md), [OM-D E-M1X](../cameras/em1x.md), [OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-D E-M10 Mark IV](../cameras/em10-iv.md), [OM-D E-M10 Mark II](../cameras/em10-ii.md), [OM-D E-M10 (Mark I)](../cameras/em10.md) · [Evidence](../capabilities/om5-db-aperture.md)
 { .card-meta }
 
 </div>
@@ -267,18 +402,52 @@ Switches to the electronic shutter on overexposure in P or A mode and, since v0.
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a)** · 7 Dec 2026
+**[db firmware v0.5.0](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)** · 15 Dec 2026
+{ .release-head }
+
+- A Windows and Apple silicon Mac app for 24 bodies. It opens the stock firmware file you supply, checks its hash and writes the card folder; it no longer downloads firmware.
+- Quasi LUT on 14 profiles, now including the E-M5 Mark III and E-M10 Mark IV, with looks swapped on the SD card.
+- The OM-5 Mark II interface on eight older bodies, Hybrid Shutter on nine and the Panasonic aperture ring on 24.
+- A changed subject tracker on the OM-1 series and OM-3, and an infrared red-blue swap on 16 older bodies.
+
+OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+PEN-F · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+OM-D E-M1X · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1X+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+OM-D E-M5 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+OM-D E-M10 Mark IV · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+OM-D E-M10 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+OM-D E-M10 (Mark I) · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+%28Mark+I%29+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+
+The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
+{ .release-warning }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**db firmware v0.4.8a** · 7 Dec 2026
 { .release-head }
 
 - Korean-only notes. An experimental tracking change for the OM-1 Mark II and its port build, with the author asking for comparisons against stock.
 - A pilot linking Panasonic lens stabilisation on the OM-1, OM-1 Mark II, OM-5, OM-5 Mark II and OM-3 builds; still in development, and the author had no suitable Panasonic lens to test it.
 - A film-camera mode for the OM-5 Mark II and its port, enabled from the wrench menu: ISO, frame count and exposure are set first and the mode lasts until the frames are used up.
 
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8a)
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8a)
-
-OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8a)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 Upstream marks these experimental; the notes make no camera-test claim and say the IS pilot may conflict with other features.
 { .release-warning }
@@ -287,7 +456,7 @@ Upstream marks these experimental; the notes make no camera-test claim and say t
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.4.8 beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8)** · 6 Dec 2026
+**db firmware v0.4.8 beta** · 6 Dec 2026
 { .release-head }
 
 - A Q-LUT button mode (short press on or off, hold and turn for the list) on the OM-1, OM-1 Mark II, OM-3, OM-5 Mark II and their ports, and on the E-P7, E-M1 III and E-M1X with the new interface; Q-LUT added to the E-M5 III, E-M10 IV, E-M1 II and E-M10 III.
@@ -295,15 +464,8 @@ Upstream marks these experimental; the notes make no camera-test claim and say t
 - Fixes: the E-M10 III and IV Lowest S/S moved to D1 > ISO-Auto Set, the aperture-ring whitelist removed for the E-M10 III and E-M1 II, and the hybrid shutter made exclusive with custom WB.
 - First listed by the support server on 2026-12-04 (source.db.catalog048), with film grain in Quasi LUT.
 
-OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8)
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8)
-
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8)
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8)
-
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.8)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 Upstream calls this a beta and the English notes make no camera-test claim. The electronic shutter sound is suspended on older bodies and kept only on the OM-1, OM-1 Mark II and OM-3.
 { .release-warning }
@@ -312,22 +474,15 @@ Upstream calls this a beta and the English notes make no camera-test claim. The 
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.4.7 beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7)** · 28 Nov 2026
+**db firmware v0.4.7 beta** · 28 Nov 2026
 { .release-head }
 
 - Quasi LUT gets the same controls on seven bodies, including the OM-5 Mark II: a Q1 to Q8 badge, a selection bar on hold Q plus dial, and a short-press overlay for LUT, base, grain and sharpness.
 - Ports the OM-5 Mark II / OM-1 style interface to eight bodies, among them the E-P7, E-M5 Mark III and E-M10 Mark IV, and adds dial functions for the OM-5 Mark II's Flash/drive and AF/Meter buttons.
 - Reports focus stacking with any lens working on the Mark II-based OM-1 and repackaged for 13 profiles.
 
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.7)
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.7)
-
-OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.7)
-
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.7)
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.7)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 Upstream calls this a beta. The notes mark the new Quasi LUT controls, interface port and AF change as emulator-tested and unverified on hardware.
 { .release-warning }
@@ -336,20 +491,15 @@ Upstream calls this a beta. The notes mark the new Quasi LUT controls, interface
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.4.6 beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.6)** · 25 Nov 2026
+**db firmware v0.4.6 beta** · 25 Nov 2026
 { .release-head }
 
 - Lists Quasi-LUT for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7.
 - Ports most of a new user interface to the E-M1 Mark III, in the Korean notes' words.
 - Removes the lens restriction on focus stacking on bodies that support it.
 
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.6)
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.6)
-
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.6)
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.6)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 Upstream calls this a beta. The notes give no test result, on a camera or in simulation, for these changes.
 { .release-warning }
@@ -358,12 +508,13 @@ Upstream calls this a beta. The notes give no test result, on a camera or in sim
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.4.5 beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.5)** · 23 Nov 2026
+**db firmware v0.4.5 beta** · 23 Nov 2026
 { .release-head }
 
 - Reports a fix for OI Share connections on the Mark II-based OM-5 port.
 
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.5)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 Upstream calls this a beta. The notes list one bug fix and no physical-camera result; the maintainer does not own an original OM-5.
 { .release-warning }
@@ -372,20 +523,15 @@ Upstream calls this a beta. The notes list one bug fix and no physical-camera re
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.4.4b beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.4b)** · 22 Nov 2026
+**db firmware v0.4.4b beta** · 22 Nov 2026
 { .release-head }
 
 - Reports a fix for the double restart with Hybrid Shutter on the OM-5, OM-5 Mark II, E-M1 III, E-M1X and E-P7.
 - Reports Super Control Panel drive mode and Wi-Fi fixes for the OM-5 port, and shortcut button, AF Home and Korean font fixes for E-P7 1.1.
 - Reports fixes for Quasi-LUT’s startup menu state, Panasonic aperture rings, electronic shutter sound in MF and Auto ISO minimum shutter speed in P/A.
 
-OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.4b)
-
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.4b)
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.4b)
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.4b)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 Upstream calls this a beta. The notes provide no physical-camera results for the claimed fixes.
 { .release-warning }
@@ -394,13 +540,14 @@ Upstream calls this a beta. The notes provide no physical-camera results for the
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.4.4 beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.4)** · 21 Nov 2026
+**db firmware v0.4.4 beta** · 21 Nov 2026
 { .release-head }
 
 - Reports a fix for the Mark II-based OM-5 port’s black screen at boot.
 - Raises the burst buffer for the OM-1 Mark II port on the original OM-1 from 80 to 85 frames.
 
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.4)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 The OM-5 boot fix was checked in CPU simulation and an emulator. The maintainer asked testers to keep stock recovery firmware and reported no physical-camera test.
 { .release-warning }
@@ -409,7 +556,7 @@ The OM-5 boot fix was checked in CPU simulation and an emulator. The maintainer 
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.4.3b beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.3b)** · 21 Nov 2026
+**db firmware v0.4.3b beta** · 21 Nov 2026
 { .release-head }
 
 - The maintainer adds Hybrid Shutter mode persistence on supported bodies and Quasi-LUT persistence on the OM-3 and listed OM-1 variants.
@@ -417,16 +564,11 @@ The OM-5 boot fix was checked in CPU simulation and an emulator. The maintainer 
 
 
 
-**OM-5:** The project reports that this build does not work on this camera. [Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.3b).
+**OM-5:** The project reports that this build does not work on this camera.
 { .release-warning }
 
-OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.3b)
-
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.3b)
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.3b)
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.3b)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 The release still lists the Mark II-based OM-5 port as broken.
 { .release-warning }
@@ -435,7 +577,7 @@ The release still lists the Mark II-based OM-5 port as broken.
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.4.3 beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.3)** · 21 Nov 2026
+**db firmware v0.4.3 beta** · 21 Nov 2026
 { .release-head }
 
 - Hybrid Shutter in S and M mode switches to the electronic shutter below the slowest mechanical speed; P and A switch on overexposure.
@@ -443,16 +585,11 @@ The release still lists the Mark II-based OM-5 port as broken.
 
 
 
-**OM-5:** The project reports that this build does not work on this camera. **OM-5 Mark II:** The project reports that this build does not work on this camera. [Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.3).
+**OM-5:** The project reports that this build does not work on this camera. **OM-5 Mark II:** The project reports that this build does not work on this camera.
 { .release-warning }
 
-OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.3)
-
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.3)
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.3)
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.3)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 The maintainer calls this a beta. No test procedure, results or hashes are given.
 { .release-warning }
@@ -461,18 +598,15 @@ The maintainer calls this a beta. No test procedure, results or hashes are given
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.4.2 beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.2)** · 20 Nov 2026
+**db firmware v0.4.2 beta** · 20 Nov 2026
 { .release-head }
 
 - Adds Hybrid Shutter on supported bodies, including the OM-3 and OM-5 Mark II.
 - The maintainer reports fixes for OM-5 Fn buttons, Wi-Fi, USB, vertical grip support and board-revision compatibility.
 - Adds 10 fps mechanical burst and S-OVF to the OM-5 build based on Mark II firmware.
 
-OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.2)
-
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.2)
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.2)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 The maintainer calls this a beta. The release notes give no test procedure or results for these changes.
 { .release-warning }
@@ -481,20 +615,15 @@ The maintainer calls this a beta. The release notes give no test procedure or re
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.4.1 beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.1)** · 16 Nov 2026
+**db firmware v0.4.1 beta** · 16 Nov 2026
 { .release-head }
 
 - Korean support and a Quasi-LUT feature with DBLink transfer.
 - An OM-1 Mark II firmware port for the OM-1.
 - Fixes overexposure in 14-bit High Res on the OM-1 port.
 
-OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.1)
-
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.1)
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.1)
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.1)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 Known issues on the OM-5 build: battery drain, Fn buttons, Wi-Fi and gyroscope. The author can't guarantee it works on every model.
 { .release-warning }
@@ -503,18 +632,13 @@ Known issues on the OM-5 build: battery drain, Fn buttons, Wi-Fi and gyroscope. 
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.4.0 beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.0)** · 11 Nov 2026
+**db firmware v0.4.0 beta** · 11 Nov 2026
 { .release-head }
 
 - Aperture-ring patch for Panasonic lenses, 5 GHz hotspot and E-P7 features.
 
-OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.0)
-
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.0)
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.0)
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.4.0)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 Two added features reset the camera's settings; save your menus first.
 { .release-warning }
@@ -523,7 +647,7 @@ Two added features reset the camera's settings; save your menus first.
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.3.2 beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.3.2)** · 31 Oct 2026
+**db firmware v0.3.2 beta** · 31 Oct 2026
 { .release-head }
 
 - Adds the OM-5 Mark II, with Korean menus.
@@ -531,63 +655,47 @@ Two added features reset the camera's settings; save your menus first.
 
 
 
-**PEN-F:** The release names this camera without saying which features it adds. [Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.3.2).
+**PEN-F:** The release names this camera without saying which features it adds.
 { .release-warning }
 
-OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.3.2)
-
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.3.2)
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.3.2)
-
-PEN-F · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.3.2)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 </div>
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.3.1.b beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.3.1.b)** · 30 Oct 2026
+**db firmware v0.3.1.b beta** · 30 Oct 2026
 { .release-head }
 
 - Adds the OM-5 Mark II to the tested list.
 
-OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.3.1.b)
-
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.3.1.b)
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.3.1.b)
-
-PEN-F · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.3.1.b)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 </div>
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.3.1 beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.3.1beta)** · 28 Oct 2026
+**db firmware v0.3.1 beta** · 28 Oct 2026
 { .release-head }
 
 - Korean menus on several bodies, aperture-ring patch and extra burst rates.
 
-OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.3.1beta)
-
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.3.1beta)
-
-PEN-F · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.3.1beta)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 </div>
 
 <div class="release-item" markdown="1">
 
-**[db firmware v0.3 beta](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.3.0)** · 26 Oct 2026
+**db firmware v0.3 beta** · 26 Oct 2026
 { .release-head }
 
 - Fixes shutter-sound settings and the macOS build.
 
-OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.3.0)
-
-OM-5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.3.0)
-
-PEN-F · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.3.0)
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
 
 </div>
 
@@ -600,10 +708,11 @@ None catalogued. These links do not assign ownership or imply identical implemen
 
 ## Research notes
 
-The latest GitHub release is v0.4.8a (2026-12-07), with Korean-only notes for an OM-1 Mark II tracking experiment, an untested Panasonic lens IS pilot and a film-camera mode for the OM-5 Mark II. v0.4.8 beta (2026-12-06), first listed by the support server on 2026-12-04, adds a Q-LUT button mode and film grain in Quasi LUT across the newer bodies, Q-LUT on four older ones, an OM-1 Mark II port with 14-bit RAW and the new interface on the E-M5 III; its notes make no camera-test claim. Quasi LUT reached the OM-5 Mark II in v0.4.6. The README says the maintainer tests on real OM-1, OM-5 Mark II and E-M10 bodies only; other models are checked in offline simulation.
+The current release is v0.5.0 (tag dbv0.5.0.a, 2026-12-15) for 24 bodies. The README says the maintainer tests on real OM-1, OM-5 Mark II and E-M10 series bodies only; other models are checked in offline simulation, and the Panasonic stabilisation link is unverified on a camera. The E-PL6 aperture-ring patch is on hold after boot-loop reports. All releases before v0.5.0 were gone from GitHub on 2026-12-23.
 
 ## Sources and record
 
+- [db firmware README for v0.5.0](../sources/db.readme050.md)
 - [db firmware support server, 0.4.8 notes](../sources/db.catalog048.md)
 - [db firmware support server, v0.4.7 notes and feature catalogue](../sources/db.catalog047.md)
 - [db firmware v0.4.1 release](../sources/db.release041.md)
@@ -619,4 +728,4 @@ The latest GitHub release is v0.4.8a (2026-12-07), with Korean-only notes for an
 - [db firmware v0.4.8 beta](../sources/db.release048.md)
 - [db firmware v0.4.8a](../sources/db.release048a.md)
 
-[Canonical record](../../records/projects/db-firmware.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/projects/db-firmware.yaml) · Substantively reviewed: 2026-12-23.

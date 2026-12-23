@@ -29,7 +29,14 @@ No camera test recorded for this release. See the camera report for [v0.2.0-alph
 Experimental alpha, run on one camera. A frozen camera does not restart itself; take the battery out. For E148 firmware 1.1 only.
 { .release-warning }
 
-[Install guide](https://github.com/xulfr/caduceus-om5/blob/17c83efaa4d4516607490b77bbba0825d518098e/docs/INSTALL-OMKIT.md){ .btn .btn-primary } · [Release notes & files](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1)
+[Install guide](https://github.com/xulfr/caduceus-om5/blob/main/docs/INSTALL-OMKIT.md){ .btn .btn-primary } · [Release notes & files](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** About 20 minutes, a computer with Python installed, a card reader, a charged battery and an SD card. Owners of an older Caduceus build have extra steps first.
+- **Going back to stock.** Remove the OMKIT folder from the card for stock behaviour. To remove the loader too, install the restore file the program saved. [Steps for going back](https://github.com/xulfr/caduceus-om5/blob/main/docs/RETURN-TO-STOCK.md)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -53,23 +60,30 @@ A look's name on the Picture Mode screen. *Caduceus for OM-5 website.*
 
 ## OMKit { #omkit }
 
-Lenses on stills, Card-loaded core and modules, Creative profiles (CREATPRF).
+Filters and favourites for film looks, Lenses on stills, Card-loaded core and modules.
 
-**v0.3.0** · Stock firmware 1.1
+**v0.4.0** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release. See the camera report for [loader fw1100 (OMKit 0.1.0)](../evidence/om5-ii-omkit-loader.md).
 
-Unofficial; only for the OM-5 Mark II on firmware 1.1. Copy the DSP and LENS folders with the update or the stills get no effects. The update drops edits of four B&W presets (Tri-X 400, Tri-X 400 HC, Tri-X 400 SHC, Double-X 5222 HC).
+Unofficial; only for the OM-5 Mark II on firmware 1.1. Update CORE.BIN, the MODULES files and OMKIT.INI together. Copying the new presets drops the camera's edits and favourites of the 31 refitted ones, so note them first.
 { .release-warning }
 
-[Install guide](https://github.com/necrostaz/omkit/blob/37633e39c7a3c647111ba63f62dec944af2f1c07/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary } · [Release notes & files](https://github.com/necrostaz/omkit/releases/tag/v0.3.0)
+[Install guide](https://github.com/necrostaz/omkit/blob/main/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary } · [Release notes & files](https://github.com/necrostaz/omkit/releases/tag/v0.4.0)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows, macOS or Linux computer with Python installed, a charged battery and an SD card. The guide is long but covers every step.
+- **Going back to stock.** Remove the OMKIT folder from the card for stock behaviour. To remove the loader too, install the original file the tool saved. [Steps for going back](https://github.com/necrostaz/omkit/blob/main/docs/platform/om5m2/fw1100/install.md#8-going-back-to-the-stock-firmware)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
+- **Filters and favourites for film looks.** A Color filter and its Level for black and white looks, and favourite presets, set in the camera's own column.
 - **Lenses on stills.** A lens item per film-look preset with six types (two monocles, soft focus, pinhole, zone plate and a sieve stop) in four variants, made from the RAW like Bloom and Halation. Off by default; the release notes make no camera-test claim.
 - **Card-loaded core and modules.** A one-time loader patch starts OMKIT\CORE.BIN from the card on every power-on. Updates are file copies; no card, or OK held at power-on, gives a stock camera.
-- **Creative profiles (CREATPRF).** Three colour and three monochrome profiles in the picture mode strip, edited in the camera's own column (12-sector saturation, tone curve, filter, toning, grain); applied to stills, live view and video.
 
 </details>
 
@@ -83,26 +97,46 @@ Unofficial; only for the OM-5 Mark II on firmware 1.1. Copy the DSP and LENS fol
 
 Korean menus, Hybrid Shutter and, since v0.4.6, Quasi LUT looks converted from .cube, .xmp or Lightroom files on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and AF/metering buttons. All beta; the 0.4.7 changes are emulator-tested only.
 
-**dbv0.4.8a**
+**dbv0.5.0.a** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release.
 
-Upstream marks these experimental; the notes make no camera-test claim and say the IS pilot may conflict with other features.
+The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a)
+[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official firmware file, because the app no longer downloads it.
+- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
+- **Back to Film.** A film-camera mode in the wrench menu: ISO, frame count, look and shooting mode are chosen first, and the rear dial must be wound before each shot. The OM-5 needs the project's Mark II port, which it marks as a test.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
 - **Korean menus.** Korean language support on several bodies.
-- **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
-- **Film grain in Quasi LUT.** Quasi LUT gains film grain (G1 to G3) with a live-view indicator on the OM-3, OM-5 Mark II (and its port to the OM-5), OM-5, E-M1 Mark III, E-M1X and E-P7, in db firmware 0.4.8, which on 2026-12-05 was on the support server but not on the GitHub releases. The notes give no test result for it.
 
 </details>
 
 [Full project details](../projects/db-firmware.md#for-om5-ii)
 
 </section>
+
+## What researchers have running { #research-highlights }
+
+These ran on a real camera in test builds. They are research, not downloads.
+
+### OM-5 Mark II JP English research { #om5-ii-jp-english }
+
+English menus on a Japanese-market OM-5 Mark II, by changing only its language resources.
+
+- **English menus in the Japanese slot.** Replacing only component 0101 points the Japanese slot at English text; one owner reports English menus on a Japanese-market body. [Camera test · reported working](../evidence/om5-ii-jp-english-r01.md)
+
+[See everything this project covers](../projects/om5-ii-jp-english.md#for-om5-ii)
+
 
 [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+)

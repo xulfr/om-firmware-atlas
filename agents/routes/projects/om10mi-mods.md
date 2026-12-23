@@ -4,12 +4,12 @@
 
 Firmware mod for the original OM-D E-M10 with 18 film looks, a colour wheel, per-colour and per-look colour editors, an optional look pack builder and a 59:50 video limit.
 
-[Contribution home](https://github.com/Meghnus/om10mi-mods/issues). Version 94 is the single current build for the original E-M10 on firmware 1.4. It fixes the RAW Data Edit bank rows that had no effect in pre-release 88 and adds an optional look pack builder. The maintainer reports field tests on one camera; recording past 30 minutes is still unconfirmed. A filter-related reboot report remains open. The reporter closed the Lightroom white-balance display issue after a second look.
+[Contribution home](https://github.com/Meghnus/om10mi-mods/issues). Version 132 (2026-12-20) is the current build for the original E-M10 on firmware 1.4. It adds film grain on JPEGs, four peaking colours and four new looks. The maintainer reports field tests on one camera; recording past 30 minutes is still unconfirmed, and look packs built on version 132 are not camera-tested. A filter-related reboot report remains open. The reporter closed the Lightroom white-balance display issue after a second look.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om10mi-mods.yaml](../../../records/projects/om10mi-mods.yaml) | Project scope, related work and contribution destination | 10,503 | ~2,626 |
-| [om10mi-mods.yaml](../../../records/sources/om10mi-mods.yaml) | Find the relevant source/observation ID; use bounded reads | 11,067 | ~2,767 |
+| [om10mi-mods.yaml](../../../records/projects/om10mi-mods.yaml) | Project scope, related work and contribution destination | 12,679 | ~3,170 |
+| [om10mi-mods.yaml](../../../records/sources/om10mi-mods.yaml) | Find the relevant source/observation ID; use bounded reads | 11,960 | ~2,990 |
 | [om10mi-mods.yaml](../../../records/evidence/om10mi-mods.yaml) | Find the relevant source/observation ID; use bounded reads | 7,605 | ~1,902 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

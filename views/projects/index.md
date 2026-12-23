@@ -4,22 +4,6 @@
 
 Independent projects by members of the community, each with its own home, maintainers and support route. Features are described as each project describes them. A listing does not imply endorsement.
 
-## Open research questions
-
-- [Caduceus for E-P7](caduceus-ep7.md) · [E-M10 IV target needs physical-camera evidence](https://github.com/cakelesscoder/caduceus-ep7/issues/21)
-- [Caduceus for OM-3](caduceus-om3.md) · [Battery drain reports (#dev-general 22–23 Nov, androidfanman & fishku; #om3-help 23 Nov, Yima): early v0.40.x observation of ~21.6% per 100 shots (~460 vs CIPA 590), alongside a v0.40.3-beta4 counter-report of 136 shots over 2 h at −2 °C with 94% left when switched off between shots](https://discord.gg/fKpcKGsNPY)
-- [Caduceus for OM-3](caduceus-om3.md) · [Cold start-up speed (#om3-help 23 Nov, Yima): start-up reported about 2× slower than stock on v0.40.3-beta4](https://discord.gg/fKpcKGsNPY)
-- [Caduceus for OM-3](caduceus-om3.md) · [Clock reset after flashing (#om3-help 17 Nov, DavidFromPhila, Fanatic): v0.3x builds showed orange "ymd" and dated files 2025-01-01 after an update](https://discord.gg/fKpcKGsNPY)
-- [Caduceus for OM-3](caduceus-om3.md) · [Video crash and recovery (#om3-help 17 Nov): v0.30.x video crash recovered by running S&Q mode until power-off](https://discord.gg/fKpcKGsNPY)
-- [Caduceus for OM-3](caduceus-om3.md) · [Refusal to power off (#om3-help 22 Nov): v0.40.2 build refused to switch off and needed a battery pull](https://discord.gg/fKpcKGsNPY)
-- [Caduceus for OM-3](caduceus-om3.md) · [EVF eye-sensor boot loop (#om3-help 22 Nov, Xulfer): ~v0.40.3-beta boot-looped when powered on with an eye at the EVF and loaded normally after switching to the rear screen](https://discord.gg/fKpcKGsNPY)
-- [Caduceus for OM-3](caduceus-om3.md) · [Aspect-menu ghost rows (#dev-general 19 Nov, nerdyjem): ghost 4:3 entries and a blank info column appeared in the aspect menu with the new crops on v0.40-beta](https://discord.gg/fKpcKGsNPY)
-- [Caduceus for OM-3](caduceus-om3.md) · [Stock OM-3 Wi-Fi boot freeze (#general 25 Nov, fishku): stock firmware bug (not caused by Caduceus) where tapping the Wi-Fi icon immediately after boot freezes the camera](https://discord.gg/fKpcKGsNPY)
-- [Caduceus for OM-5](caduceus-om5.md) · [OM-5 Mark II flash space near capacity (#other-firmware 20 Nov, Xulfer): [observed] stock firmware space reported almost completely full, motivating SD-card payload loading](https://discord.gg/fKpcKGsNPY)
-- [Caduceus for OM-5](caduceus-om5.md) · [Unverified cross-body OM-5 Mark II firmware report (#other-firmware 20 Nov, Xulfer): [unverified lead] second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared](https://discord.gg/fKpcKGsNPY)
-- [EPM2Mod](epm2mod.md) · [ISO LOW candidate (about ISO 100, as on the E-PL6) needs more camera tests. Two frames on 2026-12-05 gave one stop more exposure with EXIF ISO 100, but cannot rule out a higher sensor gain; M, highlights, ISO Auto, playback information and movie are untested](https://github.com/cfu288/EPM2Mod/pull/43)
-- [om10mi-mods](om10mi-mods.md) · [The reporter confirmed immediate freeze and automatic restart during single-shot JPEG + RAW while trying looks, with no reset of User Hue. The exact look and build remain unspecified](https://github.com/Meghnus/om10mi-mods/issues/4)
-
 ## Camera modifications
 
 <div class="project-grid" markdown="1">
@@ -59,7 +43,7 @@ Peaking from the menu · Dials and the Fn lever · SD card build
 For: OM-3
 { .card-cameras }
 
-Latest: v0.41.1, 12 Dec 2026
+Latest: v0.42-beta (pre-release), 16 Dec 2026
 { .card-meta }
 
 </div>
@@ -106,17 +90,85 @@ Mod
 
 <div class="project-card" markdown="1">
 
+[OMKit](omkit.md){ .card-title }
+
+A loader flashed once, then core, modules and settings from the SD card. OM-5 Mark II.
+
+Live ND32 and ND64 (LIVEND) · Filters and favourites for film looks · Lenses on stills
+{ .card-features }
+
+For: OM-5 Mark II
+{ .card-cameras }
+
+Latest: v0.4.0, 23 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [Caduceus for E-M10 Mark IV](caduceus-em10-iv.md){ .card-title }
 
 Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
 
-Film looks in the ART Filter menu · Film looks on the Color Creator wheel · Shared LOOKS.BIN, loaded at boot
+Film looks in video · XPan 65:24 and 21:9 · Nine-hour video limit
 { .card-features }
 
 For: OM-D E-M10 Mark IV
 { .card-cameras }
 
-Latest: v0.4.0, 13 Dec 2026
+Latest: v0.5.1, 21 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[om10mi-mods](om10mi-mods.md){ .card-title }
+
+Film looks, a colour wheel, colour editors and a longer video limit for the original OM-D E-M10.
+
+Film grain and peaking colours · Film looks · Per-sector colour editor
+{ .card-features }
+
+For: OM-D E-M10 (Mark I)
+{ .card-cameras }
+
+Latest: v132, 20 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md){ .card-title }
+
+Pick firmware mods for the E-M1 Mark III and build your own update file.
+
+Highlight and Shadow per picture mode · 2:1 aspect · Digital Teleconverter 1x, 2x and 3x
+{ .card-features }
+
+For: OM-D E-M1 Mark III
+{ .card-cameras }
+
+Latest: mod-builder-1.38, 20 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[db firmware / om-c-firmware](db-firmware.md){ .card-title }
+
+Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to new burst rates.
+
+Subject tracking change · OM-5 Mark II interface port · Back to Film
+{ .card-features }
+
+For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III, OM-D E-M1X, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, OM-D E-M10 Mark II, OM-D E-M10 (Mark I)
+{ .card-cameras }
+
+Latest: dbv0.5.0.a, 15 Dec 2026
 { .card-meta }
 
 </div>
@@ -134,74 +186,6 @@ For: PEN E-PM2
 { .card-cameras }
 
 Latest: v2026.12.11, 11 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[OMKit](omkit.md){ .card-title }
-
-A loader flashed once, then core, modules and settings from the SD card. OM-5 Mark II.
-
-Lenses on stills · Card-loaded core and modules · Creative profiles (CREATPRF)
-{ .card-features }
-
-For: OM-5 Mark II
-{ .card-cameras }
-
-Latest: v0.3.0, 10 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md){ .card-title }
-
-Pick firmware mods for the E-M1 Mark III and build your own update file.
-
-2:1 aspect · Digital Teleconverter 1x, 2x and 3x · Menu highlight colour and overlay transparency
-{ .card-features }
-
-For: OM-D E-M1 Mark III
-{ .card-cameras }
-
-Latest: mod-builder-1.32, 10 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[db firmware / om-c-firmware](db-firmware.md){ .card-title }
-
-Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to new burst rates.
-
-Panasonic aperture rings · Korean menus · Quasi-LUT and DBLink
-{ .card-features }
-
-For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III
-{ .card-cameras }
-
-Latest: dbv0.4.8a, 7 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[om10mi-mods](om10mi-mods.md){ .card-title }
-
-Film looks, a colour wheel, colour editors and a longer video limit for the original OM-D E-M10.
-
-Film looks · Per-sector colour editor · Per-look colour editor
-{ .card-features }
-
-For: OM-D E-M10 (Mark I)
-{ .card-cameras }
-
-Latest: v94, 24 Nov 2026
 { .card-meta }
 
 </div>
@@ -400,4 +384,20 @@ Reference
 </div>
 
 </div>
+
+## Open research questions
+
+- [Caduceus for E-P7](caduceus-ep7.md) · [E-M10 IV target needs physical-camera evidence](https://github.com/cakelesscoder/caduceus-ep7/issues/21)
+- [Caduceus for OM-3](caduceus-om3.md) · [Battery drain reports (#dev-general 22–23 Nov, androidfanman & fishku; #om3-help 23 Nov, Yima): early v0.40.x observation of ~21.6% per 100 shots (~460 vs CIPA 590), alongside a v0.40.3-beta4 counter-report of 136 shots over 2 h at −2 °C with 94% left when switched off between shots](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-3](caduceus-om3.md) · [Cold start-up speed (#om3-help 23 Nov, Yima): start-up reported about 2× slower than stock on v0.40.3-beta4](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-3](caduceus-om3.md) · [Clock reset after flashing (#om3-help 17 Nov, DavidFromPhila, Fanatic): v0.3x builds showed orange "ymd" and dated files 2025-01-01 after an update](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-3](caduceus-om3.md) · [Video crash and recovery (#om3-help 17 Nov): v0.30.x video crash recovered by running S&Q mode until power-off](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-3](caduceus-om3.md) · [Refusal to power off (#om3-help 22 Nov): v0.40.2 build refused to switch off and needed a battery pull](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-3](caduceus-om3.md) · [EVF eye-sensor boot loop (#om3-help 22 Nov, Xulfer): ~v0.40.3-beta boot-looped when powered on with an eye at the EVF and loaded normally after switching to the rear screen](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-3](caduceus-om3.md) · [Aspect-menu ghost rows (#dev-general 19 Nov, nerdyjem): ghost 4:3 entries and a blank info column appeared in the aspect menu with the new crops on v0.40-beta](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-3](caduceus-om3.md) · [Stock OM-3 Wi-Fi boot freeze (#general 25 Nov, fishku): stock firmware bug (not caused by Caduceus) where tapping the Wi-Fi icon immediately after boot freezes the camera](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-5](caduceus-om5.md) · [OM-5 Mark II flash space near capacity (#other-firmware 20 Nov, Xulfer): [observed] stock firmware space reported almost completely full, motivating SD-card payload loading](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-5](caduceus-om5.md) · [Unverified cross-body OM-5 Mark II firmware report (#other-firmware 20 Nov, Xulfer): [unverified lead] second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared](https://discord.gg/fKpcKGsNPY)
+- [EPM2Mod](epm2mod.md) · [ISO LOW candidate (about ISO 100, as on the E-PL6) needs more camera tests. Two frames on 2026-12-05 gave one stop more exposure with EXIF ISO 100, but cannot rule out a higher sensor gain; M, highlights, ISO Auto, playback information and movie are untested](https://github.com/cfu288/EPM2Mod/pull/43)
+- [om10mi-mods](om10mi-mods.md) · [The reporter confirmed immediate freeze and automatic restart during single-shot JPEG + RAW while trying looks, with no reset of User Hue. The exact look and build remain unspecified](https://github.com/Meghnus/om10mi-mods/issues/4)
 

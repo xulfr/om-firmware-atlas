@@ -247,10 +247,18 @@
   <dialog class="search-dialog" id="search-dialog" aria-label="Search the Atlas">
     <form method="dialog" class="search-box" role="search">
       <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-      <input type="search" id="mkdocs-search-query" placeholder="Search cameras, projects, firmware, evidence…" autocomplete="off" aria-label="Search terms">
+      <input type="search" id="mkdocs-search-query" placeholder="Search cameras, mods, features, how-tos…" autocomplete="off" aria-label="Search terms">
       <button type="button" class="search-close" aria-label="Close search">Close</button>
     </form>
     <div class="search-scroll">
+      <div class="search-answers" aria-label="Quick answers" hidden>
+        {% for answer in config.extra.atlas_answers %}
+        <article data-words="{{ answer.words | join('|') | e }}" hidden>
+          <h3><a href="{{ answer.url | url }}">{{ answer.title }}</a></h3>
+          <p>{{ answer.text }}</p>
+        </article>
+        {% endfor %}
+      </div>
       <div class="search-models" aria-label="Matching cameras" hidden>
         {% for camera in config.extra.atlas_cameras %}
         <article data-model="{{ ([camera.title] + camera.aliases + camera.codes) | join('|') | e }}" hidden>
@@ -263,7 +271,7 @@
         </article>
         {% endfor %}
       </div>
-      <div id="mkdocs-search-results" class="search-results" data-no-results-text="No matching pages yet. Try a camera model code such as E148."></div>
+      <div id="mkdocs-search-results" class="search-results" data-no-results-text="No other pages match. Try a camera name such as OM-3, or a feature such as film looks."></div>
     </div>
   </dialog>
   {%- endif %}

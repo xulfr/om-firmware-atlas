@@ -164,26 +164,87 @@
       models.hidden = modelCards.every(function (card) { return card.hidden; });
     }
 
-    // The search plugin emits page and section results separately. Keep useful sections and suppress duplicate titles.
-    new MutationObserver(function () {
-      var seen = new Set();
-      searchResults.querySelectorAll('article').forEach(function (article) {
+    /* Plain-language answers for the words owners use, from atlas_answers in mkdocs.yml. */
+    var answers = dialog.querySelector('.search-answers');
+    var answerCards = Array.from(answers.querySelectorAll('article'));
+    function plainWords(text) {
+      return ' ' + text.toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+    }
+    function showAnswers() {
+      var query = plainWords(input.value);
+      answerCards.forEach(function (card) {
+        card.hidden = !card.dataset.words.split('|').some(function (words) { return query.includes(plainWords(words)); });
+      });
+      answers.hidden = answerCards.every(function (card) { return card.hidden; });
+    }
+
+    /* The search plugin lists every page and section that contains any word, by text score alone. Put titles that
+       match the query first, then guides, cameras and projects above individual records. Show one entry per page. */
+    var pageRank = { cameras: 0, projects: 0, research: 1, community: 1, firmware: 2, capabilities: 2, evidence: 3, reference: 3, sources: 4 };
+    var SHOWN = 12;
+    var CONSIDERED = 150;
+    var stopWords = ['the', 'and', 'for', 'how', 'can', 'what', 'with', 'from', 'my', 'to', 'a', 'on', 'in', 'of', 'do', 'i', 'is'];
+    var resultsObserver = new MutationObserver(function () { orderResults(); });
+    function orderResults() {
+      resultsObserver.disconnect();
+      var words = plainWords(input.value).trim().split(' ').filter(function (word) { return word && !stopWords.includes(word); });
+      var entries = Array.from(searchResults.querySelectorAll('article')).map(function (article, order) {
         var link = article.querySelector('h3 a');
         var path = new URL(link.href).pathname;
-        var match = path.match(/\/views\/([^/]+)/);
-        var kind = match ? resultKinds[match[1]] : /\/knowledge\//.test(path) ? 'Guide' : '';
-        var key = path + '\n' + link.textContent.trim().toLowerCase();
-        article.hidden = (match && match[1] === 'showcases') || seen.has(key);
-        seen.add(key);
-        if (kind && !article.querySelector('.search-kind')) {
+        var section = (path.match(/\/views\/([^/]+)/) || [])[1];
+        var title = plainWords(link.textContent);
+        return {
+          article: article, path: path, order: order, section: section, whole: !new URL(link.href).hash,
+          kind: section ? resultKinds[section] : /\/knowledge\//.test(path) ? 'Guide' : '',
+          titled: words.length && words.every(function (word) { return title.includes(' ' + word); }) ? 0 : 1,
+          rank: section ? pageRank[section] : 0
+        };
+      }).filter(function (entry) {
+        var keep = entry.section !== 'showcases' && entry.order < CONSIDERED;
+        if (!keep) entry.article.remove();
+        return keep;
+      });
+      entries.sort(function (a, b) { return a.titled - b.titled || a.rank - b.rank || a.order - b.order; });
+      /* When the page's own title matches, link the page rather than whichever of its sections scored best. */
+      var wholePages = {};
+      entries.forEach(function (entry) { if (entry.whole && !entry.titled) wholePages[entry.path] = entry; });
+      var answered = answerCards.filter(function (card) { return !card.hidden; }).map(function (card) { return card.querySelector('a').href; });
+      var seen = new Set();
+      var shown = [];
+      entries.forEach(function (entry) {
+        var better = wholePages[entry.path];
+        if (seen.has(entry.path) || (better && better !== entry) || answered.includes(entry.article.querySelector('h3 a').href)) {
+          entry.article.remove();
+          return;
+        }
+        seen.add(entry.path);
+        shown.push(entry);
+        if (entry.kind && !entry.article.querySelector('.search-kind')) {
           var label = document.createElement('span');
           label.className = 'search-kind';
-          label.textContent = kind;
-          article.prepend(label);
+          label.textContent = entry.kind;
+          entry.article.prepend(label);
         }
+        entry.article.hidden = shown.length > SHOWN;
+        searchResults.appendChild(entry.article);
       });
-    }).observe(searchResults, { childList: true });
+      if (shown.length > SHOWN) {
+        var more = document.createElement('button');
+        more.type = 'button';
+        more.className = 'search-more';
+        more.textContent = 'Show ' + (shown.length - SHOWN) + ' more';
+        more.addEventListener('click', function () {
+          shown.forEach(function (entry) { entry.article.hidden = false; });
+          more.remove();
+          shown[SHOWN].article.querySelector('a').focus();
+        });
+        searchResults.appendChild(more);
+      }
+      resultsObserver.observe(searchResults, { childList: true });
+    }
+    resultsObserver.observe(searchResults, { childList: true });
 
+    input.addEventListener('input', showAnswers);
     input.addEventListener('input', showModelMatches);
     dialog.addEventListener('click', function (event) { if (event.target === dialog) dialog.close(); });
     dialog.querySelector('.search-close').addEventListener('click', function () { dialog.close(); });
@@ -194,13 +255,15 @@
         matches[0].querySelector('a').focus();
         return;
       }
-      var first = matches.length === 1 ? matches[0].querySelector('a') : searchResults.querySelector('article:not([hidden]) a');
+      var first = matches.length === 1 ? matches[0].querySelector('a')
+        : answers.querySelector('article:not([hidden]) a') || searchResults.querySelector('article:not([hidden]) a');
       if (input.value.trim() && first) location.href = first.href;
     });
     var initialQuery = new URLSearchParams(location.search).get('q');
     if (initialQuery !== null) {
       input.value = initialQuery;
       showModelMatches();
+      showAnswers();
       openSearch();
     }
   }

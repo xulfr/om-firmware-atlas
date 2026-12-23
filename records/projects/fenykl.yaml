@@ -36,6 +36,17 @@ records:
   status_summary: No release; the README calls it an early-stage experimental project, not ready for care-free users.
     The maintainer runs the loader and the main plugin on one E-M10 Mark II on firmware 1.4; the SDK's status table
     dates each camera run and names the parts that ran only in its simulator.
+  install_guides:
+  - camera_id: camera.em10-ii
+    firmware_id: firmware.em10-ii-1400
+    url: https://github.com/atx/fenykl/blob/master/README.md#how-to-install-on-the-e-m10-mark-ii
+    effort: expert
+    needs: Linux, a terminal, your own copy of the official firmware and about 3.5 GB of build tools. The author says it is
+      not ready for care-free users.
+    going_back: Install the official firmware from the card the same way. Without its file on the card, the camera behaves
+      as stock.
+    going_back_url: https://github.com/atx/fenykl/blob/master/README.md#how-to-install-on-the-e-m10-mark-ii
+    checked_on: '2026-12-23'
   tagline: A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II.
   description:
   - fenykl is a firmware mod infrastructure for the Olympus OM-D E-M10 Mark II on body firmware 1.4. The camera is

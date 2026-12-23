@@ -21,4 +21,5 @@ records:
   - project.fenykl
   - project.fovea
   - project.om-emu
+  - project.db-firmware
   coverage: initial-review

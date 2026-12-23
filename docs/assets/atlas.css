@@ -300,6 +300,14 @@ kbd {
 .search-close { min-height: 44px; padding: 0 .5rem; border: 0; background: none; color: var(--ink); font: inherit; cursor: pointer; }
 .search-scroll { overflow-y: auto; }
 .search-models, .search-results { padding: 8px; }
+.search-answers { padding: 8px; border-bottom: 1px solid var(--line); }
+.search-answers article { padding: 12px 14px; border-radius: 12px; }
+.search-answers article:hover, .search-answers article:focus-within { background: var(--panel-2); }
+.search-answers h3 { margin: 0 0 3px; font: 650 1rem var(--display); }
+.search-answers h3 a { color: var(--ink); }
+.search-answers p { margin: 0; font-size: .85rem; color: var(--muted); }
+.search-more { margin: 4px 14px 10px; min-height: 44px; padding: 0 1rem; border: 1px solid var(--line-strong); border-radius: 999px; background: none; color: var(--ink); font: inherit; cursor: pointer; }
+.install-facts { margin-top: 1rem; font-size: .95rem; }
 .search-models { border-bottom: 1px solid var(--line); }
 .search-models article { padding: 12px 14px; }
 .search-models h3 { margin: 0 0 3px; font: 700 1rem var(--display); }
