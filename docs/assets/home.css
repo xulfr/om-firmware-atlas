@@ -104,9 +104,11 @@
 .films-head, .films-compare { margin-inline: var(--edge); }
 .films-head p { margin: 0; color: var(--muted); }
 .prose .print-line { list-style: none; display: flex; gap: 18px; margin: 28px 0 0; padding: 0 var(--edge) 18px; overflow-x: auto; border-top: 3px solid var(--line-strong); scrollbar-width: thin; scrollbar-color: var(--accent) transparent; }
-.print-line li { flex: none; margin: -10px 0 0; transform-origin: 50% 0; animation: sway 5s ease-in-out infinite; }
-.print-line li:nth-child(2n) { animation-duration: 6.2s; animation-delay: -2s; }
-@keyframes sway { 0%, 100% { transform: rotate(-1.3deg); } 50% { transform: rotate(1.3deg); } }
+.print-line li { flex: none; margin: -10px 0 0; transform-origin: 50% 0; }
+/* The prints swing once as they come into view, then hang still. */
+.is-swinging li { animation: swing 3.6s ease-in-out; }
+.is-swinging li:nth-child(2n) { animation-duration: 4.4s; }
+@keyframes swing { 0%, 100% { transform: none; } 12% { transform: rotate(-3deg); } 35% { transform: rotate(2.2deg); } 58% { transform: rotate(-1.3deg); } 80% { transform: rotate(.6deg); } }
 .print { display: block; width: 180px; padding: 0; border: 0; background: none; font: 600 1.05rem var(--body); text-align: left; cursor: pointer; }
 .print .peg { display: block; position: relative; z-index: 1; width: 12px; height: 36px; margin: 0 auto -14px; border-radius: 2px; background: #d9b27c; }
 .print-paper { display: block; padding: 9px 9px 6px; background: #fff; color: #17191a; box-shadow: 0 2px 8px rgba(0, 0, 0, .22); transition: background .2s, color .2s; }
@@ -173,6 +175,6 @@
   .finding-list span { grid-column: 2; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .cam-slide, .print-line li, .pin-ring, .map-route { animation: none !important; }
+  .cam-slide, .is-swinging li, .pin-ring, .map-route { animation: none !important; }
   .map-pin:is(:hover, :focus-visible, .is-match) .pin-ring { opacity: 1; }
 }

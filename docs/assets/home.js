@@ -2,7 +2,18 @@
 (function () {
   var still = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-  /* The camera: arrows and OK step through the screens. It moves on by itself until someone touches it. */
+  /* Run a one-time movement when its part of the page comes into view. */
+  function whenSeen(element, start) {
+    if (!('IntersectionObserver' in window)) return;
+    var watcher = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      start();
+      watcher.disconnect();
+    }, { threshold: .3 });
+    watcher.observe(element);
+  }
+
+  /* The camera: arrows and OK step through the screens. It goes round once by itself, unless someone touches it. */
   document.querySelectorAll('[data-camera-back]').forEach(function (camera) {
     var slides = camera.querySelectorAll('[data-slide]');
     var captions = camera.querySelectorAll('[data-caption]');
@@ -33,8 +44,9 @@
       new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; }).observe(camera);
     }
     captionBox.setAttribute('aria-live', 'off');
-    setInterval(function () {
-      if (!touched && visible && !still.matches && !document.hidden && !camera.matches(':hover')) show(1);
+    var timer = setInterval(function () {
+      if (touched || turns >= slides.length) { stop(); clearInterval(timer); return; }
+      if (visible && !still.matches && !document.hidden && !camera.matches(':hover')) show(1);
     }, 6000);
   });
 
@@ -69,19 +81,14 @@
         pin.classList.toggle('is-dimmed', Boolean(field.value.trim()) && !match);
       });
     });
-    if ('IntersectionObserver' in window) {
-      var watcher = new IntersectionObserver(function (entries) {
-        if (!entries[0].isIntersecting) return;
-        map.classList.add('is-drawing');
-        watcher.disconnect();
-      }, { threshold: .3 });
-      watcher.observe(map.querySelector('.map'));
-    }
+    whenSeen(map.querySelector('.map'), function () { map.classList.add('is-drawing'); });
   }
 
   /* Film looks: tap a hanging print to put it beside the original. */
   document.querySelectorAll('[data-films]').forEach(function (films) {
     var prints = films.querySelectorAll('[data-look]');
+    var line = films.querySelector('.print-line');
+    whenSeen(line, function () { line.classList.add('is-swinging'); });
     prints.forEach(function (print) {
       print.addEventListener('click', function () {
         prints.forEach(function (other) { other.setAttribute('aria-pressed', String(other === print)); });
