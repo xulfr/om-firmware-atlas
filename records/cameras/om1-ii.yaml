@@ -3,7 +3,7 @@ records:
 - type: camera
   id: camera.om1-ii
   title: OM SYSTEM OM-1 Mark II
-  summary: 'E146: TruePic X platform comparisons, emulator coverage and Discord firmware research leads; no open-source mod release catalogued here.'
+  summary: 'E146: TruePic X platform comparisons, emulator coverage and Discord firmware research leads, and an experimental star tracker for 1.3.'
   source_refs:
   - source.em5n.comparison
   - source.harness.compatibility
@@ -20,4 +20,5 @@ records:
   project_ids:
   - project.om-emu
   - project.manual-update
+  - project.om-startrack
   coverage: discovery-only

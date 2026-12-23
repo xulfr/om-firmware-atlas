@@ -1,0 +1,101 @@
+schema_version: 1
+records:
+- type: project
+  id: project.pen-ep-mods
+  title: pen-ep-mods
+  summary: Builds for the E-P1, E-P2 and E-P3 that turn off a broken stabiliser, with film looks and focus aids for the
+    E-P1.
+  source_refs:
+  - source.penep.readme
+  - source.penep.hashes
+  - source.penep.v26
+  topics:
+  - capture
+  - colour
+  - display
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/Ilia/pen-ep-mods
+  kind: mod
+  camera_ids:
+  - camera.ep1
+  - camera.ep2
+  - camera.ep3
+  contribution_home: https://github.com/Ilia/pen-ep-mods/issues
+  related_projects:
+  - project.epm2mod
+  - project.fovea
+  - project.fenykl
+  - project.om-emu
+  status_summary: E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 1.4 and E-P3 1.8. E-P3
+    1.9 and 1.10 are marked untested. The README says going back to stock is not yet tested on a camera for any of these
+    bodies.
+  tagline: Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
+  description:
+  - 'The main use is a body whose stabiliser has failed: these builds do not start it, which removes the blinking icon
+    and gives sharp photos. The E-P2 and E-P3 builds switch stabilisation off for good, so they are only for a broken
+    one. On the E-P1, versions 2.5 and later follow the camera''s own stabiliser setting.'
+  - The E-P1 has the most work. Version 2.6 adds film looks from the SD card, focus peaking, zebra stripes and 5:4, 21:9
+    and XPan formats.
+  - You build each file from the official firmware, which the tools download and check. The project asks you to flash
+    the unmodified stock file first, to test the card update on your body.
+  maintainers:
+  - label: Ilia
+    url: https://github.com/Ilia
+  camera_notes:
+  - camera_id: camera.ep2
+    note: One build, 1.4, which switches the stabiliser off for good. Use it only if yours is broken. Film looks and
+      focus aids are planned.
+  - camera_id: camera.ep3
+    note: Build 1.8 switches the stabiliser off for good, so use it only if yours is broken, and adds a Portra 400 look.
+      Later builds are marked untested.
+  features:
+  - name: Stabiliser off
+    summary: Stops a broken stabiliser from being started, for sharp photos and no blinking icon.
+    camera_ids:
+    - camera.ep1
+    - camera.ep2
+    - camera.ep3
+    status: released
+    source_ref: source.penep.readme
+  - name: Film looks
+    summary: Looks from the SD card in the Art Filter slots and in P, A, S and M.
+    camera_ids:
+    - camera.ep1
+    status: released
+    source_ref: source.penep.readme
+  - name: Focus peaking and zebra
+    summary: Coloured edges in manual focus and stripes on bright areas.
+    camera_ids:
+    - camera.ep1
+    status: released
+    source_ref: source.penep.readme
+  - name: 5:4, 21:9 and XPan formats
+    summary: Extra aspect ratios with their own live view frame; the raw file stays full size.
+    camera_ids:
+    - camera.ep1
+    status: released
+    source_ref: source.penep.readme
+  - name: Portra 400 look
+    summary: Replaces the Cross Process filter; the author was still judging the look.
+    camera_ids:
+    - camera.ep3
+    status: testing
+    source_ref: source.penep.readme
+  releases:
+  - tag: e-p1-v2.6
+    title: E-P1 2.6
+    date: '2026-12-08'
+    url: https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6
+    prerelease: false
+    camera_ids:
+    - camera.ep1
+    highlights:
+    - Look name saved in the photo
+    - Peaking level and zebra
+    - 5:4, 21:9 and XPan formats
+    source_ref: source.penep.v26
+    installation:
+      camera.ep1:
+        firmware_id: firmware.ep1-1402
+        url: https://github.com/Ilia/pen-ep-mods/blob/3add2f36403f260405cb98a8dfdec47cfe79816a/README.md#quick-start

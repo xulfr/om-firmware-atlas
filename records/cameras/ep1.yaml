@@ -1,0 +1,21 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.ep1
+  title: Olympus PEN E-P1
+  summary: 'E068: builds for firmware 1.4 that turn off a broken stabiliser and add film looks and focus peaking, tested
+    on a camera by their author.'
+  source_refs:
+  - source.penep.readme
+  topics: []
+  last_reviewed: '2026-12-23'
+  aliases:
+  - E-P1
+  - EP1
+  - PEN E-P1
+  - E068
+  model_codes:
+  - E068
+  project_ids:
+  - project.pen-ep-mods
+  coverage: initial-review

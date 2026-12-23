@@ -1,0 +1,50 @@
+schema_version: 1
+records:
+- type: source
+  id: source.markone.readme
+  title: Mark One overview
+  summary: What the app does, its current state, firmware changes and building from source.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/superhighfives/mark-one/blob/877e926fd0e6af4a1aab8e30b907f2dadf949831/README.md
+  source_kind: github-file
+  upstream_repo: superhighfives/mark-one
+  revision: 877e926fd0e6af4a1aab8e30b907f2dadf949831
+  locator: README.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.markone.notes
+  title: Mark One technical notes
+  summary: Findings about E-M5 firmware 2.3, USB, live view and firmware updates, with risks.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/superhighfives/mark-one/blob/877e926fd0e6af4a1aab8e30b907f2dadf949831/NOTES.md
+  source_kind: github-file
+  upstream_repo: superhighfives/mark-one
+  revision: 877e926fd0e6af4a1aab8e30b907f2dadf949831
+  locator: NOTES.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.markone.build
+  title: Mark One firmware builder
+  summary: Expected SHA-256 of the stock 2.3 file and the edits applied to it.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/superhighfives/mark-one/blob/877e926fd0e6af4a1aab8e30b907f2dadf949831/scripts/build.py
+  source_kind: github-file
+  upstream_repo: superhighfives/mark-one
+  revision: 877e926fd0e6af4a1aab8e30b907f2dadf949831
+  locator: scripts/build.py
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.

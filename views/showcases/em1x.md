@@ -4,4 +4,6 @@
 
 [Mods and installation](../cameras/em1x.md)
 
+- [E-M1X Stage13](../cameras/em1x.md#em1x-stage13){ #em1x-stage13 }
+
 - [db firmware / om-c-firmware](../cameras/em1x.md#db-firmware){ #db-firmware }

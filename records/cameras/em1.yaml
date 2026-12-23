@@ -1,0 +1,25 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.em1
+  title: Olympus OM-D E-M1
+  summary: 'E109: the original 2013 E-M1, with computer control on stock firmware, small optional patches and Panasonic
+    Dual I.S. support for 4.6.'
+  source_refs:
+  - source.em1dualis.readme
+  - source.em1fwmod.readme
+  - source.omcap.readme
+  topics: []
+  last_reviewed: '2026-12-23'
+  aliases:
+  - E-M1
+  - EM1
+  - E-M1 Mark I
+  - E109
+  model_codes:
+  - E109
+  project_ids:
+  - project.em1-dual-is
+  - project.em1-fwmod
+  - project.omcap
+  coverage: initial-review

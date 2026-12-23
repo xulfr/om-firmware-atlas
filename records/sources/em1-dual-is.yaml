@@ -1,0 +1,34 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em1dualis.readme
+  title: E-M1 Dual I.S. overview
+  summary: Tested lenses, status, comparison results, building and use.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/elenhinan/em1-mft-dual-is/blob/67bc232339ab7cc6862b4b0cc8895b6007d921b4/README.md
+  source_kind: github-file
+  upstream_repo: elenhinan/em1-mft-dual-is
+  revision: 67bc232339ab7cc6862b4b0cc8895b6007d921b4
+  locator: README.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.em1dualis.guide
+  title: E-M1 Dual I.S. build guide
+  summary: Setting up Windows WSL, building, checking the stock file, patching and flashing.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/elenhinan/em1-mft-dual-is/blob/67bc232339ab7cc6862b4b0cc8895b6007d921b4/docs/build-guide.md
+  source_kind: github-file
+  upstream_repo: elenhinan/em1-mft-dual-is
+  revision: 67bc232339ab7cc6862b4b0cc8895b6007d921b4
+  locator: docs/build-guide.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.

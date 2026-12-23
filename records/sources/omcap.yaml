@@ -1,0 +1,50 @@
+schema_version: 1
+records:
+- type: source
+  id: source.omcap.readme
+  title: omcap overview
+  summary: Highlights, quick start, what works over Wi-Fi and USB, speed and safety.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/HolmHaensel/omcap/blob/998f929ca70155c77b6773f68e927ced15ea9712/README.md
+  source_kind: github-file
+  upstream_repo: HolmHaensel/omcap
+  revision: 998f929ca70155c77b6773f68e927ced15ea9712
+  locator: README.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.omcap.setup
+  title: omcap setup guide
+  summary: Requirements, connecting over Wi-Fi and USB, and options.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/HolmHaensel/omcap/blob/998f929ca70155c77b6773f68e927ced15ea9712/docs/setup.md
+  source_kind: github-file
+  upstream_repo: HolmHaensel/omcap
+  revision: 998f929ca70155c77b6773f68e927ced15ea9712
+  locator: docs/setup.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.omcap.features
+  title: omcap features
+  summary: Every feature with its test status.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/HolmHaensel/omcap/blob/998f929ca70155c77b6773f68e927ced15ea9712/FEATURES.md
+  source_kind: github-file
+  upstream_repo: HolmHaensel/omcap
+  revision: 998f929ca70155c77b6773f68e927ced15ea9712
+  locator: FEATURES.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.

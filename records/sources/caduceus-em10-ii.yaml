@@ -1,0 +1,50 @@
+schema_version: 1
+records:
+- type: source
+  id: source.cem10ii.readme
+  title: Caduceus for E-M10 Mark II overview and install
+  summary: Looks, features, install, use and what was checked on a camera.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/jbierling/Caduceus-EM10II/blob/f7089896cb1034bf0151d6e23a44f07a073dab6e/README.md
+  source_kind: github-file
+  upstream_repo: jbierling/Caduceus-EM10II
+  revision: f7089896cb1034bf0151d6e23a44f07a073dab6e
+  locator: README.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.cem10ii.install
+  title: Caduceus for E-M10 Mark II install guide
+  summary: Checks, install steps and what to do if something goes wrong.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/jbierling/Caduceus-EM10II/blob/f7089896cb1034bf0151d6e23a44f07a073dab6e/docs/INSTALL.md
+  source_kind: github-file
+  upstream_repo: jbierling/Caduceus-EM10II
+  revision: f7089896cb1034bf0151d6e23a44f07a073dab6e
+  locator: docs/INSTALL.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.cem10ii.notes
+  title: Caduceus for E-M10 Mark II release notes
+  summary: Changes and checks in each version.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/jbierling/Caduceus-EM10II/blob/f7089896cb1034bf0151d6e23a44f07a073dab6e/docs/RELEASE_NOTES.md
+  source_kind: github-file
+  upstream_repo: jbierling/Caduceus-EM10II
+  revision: f7089896cb1034bf0151d6e23a44f07a073dab6e
+  locator: docs/RELEASE_NOTES.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.

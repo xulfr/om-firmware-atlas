@@ -17,6 +17,31 @@ Model E134
 
 <section class="model-panel" markdown="1">
 
+## E-M1X Stage13 { #em1x-stage13 }
+
+Switchable looks, Six built-in looks, Longer video.
+
+**v2.3.0**
+{ .release-scope }
+
+No camera test recorded for this release.
+
+[Read release notes](https://github.com/bk2gf59w5d-ui/em1x-mod/releases/tag/v2.3.0)
+
+<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+
+- **Switchable looks.** Eight look slots on a custom button, loaded from files on the card, added in v2.3.0.
+- **Six built-in looks.** Astia, Portra 400, Classic Neg, Eterna, Polaroid and Cross Process.
+- **Longer video.** Lifts the 29:59 limit. Recording still ends after five files of about 2 GB.
+
+</details>
+
+[Full project details](../projects/em1x-stage13.md#for-em1x)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
 ## db firmware / om-c-firmware { #db-firmware }
 
 v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter and ISO-Auto up to 25600 for this body, checked by offline simulation only.

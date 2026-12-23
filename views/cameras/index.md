@@ -16,6 +16,10 @@ Choose your exact model to see its firmware projects and release status.
 
 <div class="finder-results" markdown="1">
 
+[OM-D E-M1 · E109](em1.md){ data-names="Olympus OM-D E-M1|E-M1|EM1|E-M1 Mark I|E109|E109" }
+
+[OM-D E-M1 Mark II · E125](em1-ii.md){ data-names="Olympus OM-D E-M1 Mark II|E-M1 II|E-M1 Mark II|E-M1II|EM1II|E125|E125" }
+
 [OM-D E-M1 Mark III · E139](em1-iii.md){ data-names="Olympus OM-D E-M1 Mark III|E-M1 III|E-M1 Mark III|EM1III|E139|E139" }
 
 [OM-D E-M10 (Mark I) · E113](em10.md){ data-names="Olympus OM-D E-M10 (Mark I)|E-M10|E-M10 Mark I|E-M10 I|EM10|E113|E113" }
@@ -26,13 +30,27 @@ Choose your exact model to see its firmware projects and release status.
 
 [OM-D E-M1X · E134](em1x.md){ data-names="Olympus OM-D E-M1X|E-M1X|EM1X|E134|E134" }
 
+[OM-D E-M5 · E097](em5.md){ data-names="Olympus OM-D E-M5|E-M5|EM5|E-M5 Mark I|E097|E097" }
+
+[OM-D E-M5 Mark II · E118](em5-ii.md){ data-names="Olympus OM-D E-M5 Mark II|E-M5 II|E-M5 Mark II|E-M5II|EM5II|E118|E118" }
+
 [OM-D E-M5 Mark III · E137](em5-iii.md){ data-names="Olympus OM-D E-M5 Mark III|E-M5 III|E-M5 Mark III|EM5III|EM5 Mk3|E137|E137" }
+
+[PEN E-P1 · E068](ep1.md){ data-names="Olympus PEN E-P1|E-P1|EP1|PEN E-P1|E068|E068" }
+
+[PEN E-P2 · E070](ep2.md){ data-names="Olympus PEN E-P2|E-P2|EP2|PEN E-P2|E070|E070" }
+
+[PEN E-P3 · E085](ep3.md){ data-names="Olympus PEN E-P3|E-P3|EP3|PEN E-P3|E085|E085" }
 
 [PEN E-P7 · E142](ep7.md){ data-names="Olympus PEN E-P7|E-P7|EP7|PEN E-P7|E142|E142" }
 
 [PEN E-PL3 · E086](epl3.md){ data-names="Olympus PEN E-PL3|E-PL3|PEN Lite E-PL3|EPL3|E086|E086" }
 
+[PEN E-PL8 · E126](epl8.md){ data-names="Olympus PEN E-PL8|E-PL8|EPL8|PEN Lite E-PL8|E126|E126" }
+
 [PEN E-PM2 · E101](epm2.md){ data-names="Olympus PEN E-PM2|E-PM2|PEN mini E-PM2|EPM2|E101|E101" }
+
+[OM-1](om1.md){ data-names="OM SYSTEM OM-1|OM-1|OM1|OM-1 Mark I" }
 
 [OM-1 Mark II · E146](om1-ii.md){ data-names="OM SYSTEM OM-1 Mark II|OM-1 II|OM-1 Mark II|OM1II|E146|E146" }
 
@@ -54,14 +72,28 @@ Choose your exact model to see its firmware projects and release status.
 
 <div class="camera-card" markdown="1">
 
+[OM-1](om1.md){ .card-title }
+
+
+{ .model-code }
+
+The original OM-1, with an experimental star tracker for firmware 1.9 that its author ran on their own camera.
+
+1 mod or port, none released yet
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
 [OM-1 Mark II](om1-ii.md){ .card-title }
 
 E146
 { .model-code }
 
-E146: TruePic X platform comparisons, emulator coverage and Discord firmware research leads; no open-source mod release catalogued here.
+E146: TruePic X platform comparisons, emulator coverage and Discord firmware research leads, and an experimental star tracker for 1.3.
 
-No mods catalogued · discovery only
+1 mod or port, none released yet · discovery only
 { .card-meta }
 
 </div>
@@ -116,6 +148,34 @@ E148: Caduceus Studio runs from the SD card on OMKit as a test version; original
 
 <div class="camera-card" markdown="1">
 
+[OM-D E-M1](em1.md){ .card-title }
+
+E109
+{ .model-code }
+
+E109: the original 2013 E-M1, with computer control on stock firmware, small optional patches and Panasonic Dual I.S. support for 4.6.
+
+2 mods or ports, 2 with a release
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[OM-D E-M1 Mark II](em1-ii.md){ .card-title }
+
+E125
+{ .model-code }
+
+E125: ten everyday menu and button changes for firmware 3.7, tested on a camera by their author.
+
+1 mod or port, 1 with a release
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
 [OM-D E-M1 Mark III](em1-iii.md){ .card-title }
 
 E139
@@ -151,7 +211,7 @@ E120
 
 E120: a card-loaded plugin project for firmware 1.4, tested by its maintainer on one body, and a partial build in its fork fovea; distinct from the E-M10 Mark I and Mark IV.
 
-3 mods or ports, 1 with a release
+4 mods or ports, 1 with a release
 { .card-meta }
 
 </div>
@@ -177,9 +237,37 @@ E140: a Caduceus port with a camera-tested release for firmware 1.1, plus emulat
 E134
 { .model-code }
 
-E134: dual-TruePic VIII architecture and subject-detection reference comparisons; no open-source mod release catalogued here.
+E134: dual-TruePic VIII architecture and subject-detection reference comparisons, and a patch builder for 2.4 with looks and longer video.
 
-1 mod or port, 1 with a release · discovery only
+2 mods or ports, 2 with a release · discovery only
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[OM-D E-M5](em5.md){ .card-title }
+
+E097
+{ .model-code }
+
+E097: the original 2012 E-M5, with a Mac app and firmware change for 2.3 that turn it into a USB webcam.
+
+1 mod or port, 1 with a release
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[OM-D E-M5 Mark II](em5-ii.md){ .card-title }
+
+E118
+{ .model-code }
+
+E118: a Caduceus port for firmware 4.1 with film looks, preset manual focus and extra menu options, tested on a camera by its author.
+
+1 mod or port, 1 with a release
 { .card-meta }
 
 </div>
@@ -203,6 +291,48 @@ E137: firmware 1.7 studied in depth; focus stacking with any lens, a Live ND por
 ## Olympus PEN
 
 <div class="camera-grid" markdown="1">
+
+<div class="camera-card" markdown="1">
+
+[PEN E-P1](ep1.md){ .card-title }
+
+E068
+{ .model-code }
+
+E068: builds for firmware 1.4 that turn off a broken stabiliser and add film looks and focus peaking, tested on a camera by their author.
+
+1 mod or port, 1 with a release
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[PEN E-P2](ep2.md){ .card-title }
+
+E070
+{ .model-code }
+
+E070: one build for firmware 1.3 that turns off a broken stabiliser, tested on a camera by its author.
+
+1 mod or port, none released yet
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[PEN E-P3](ep3.md){ .card-title }
+
+E085
+{ .model-code }
+
+E085: builds for firmware 1.6 that turn off a broken stabiliser and add a Portra 400 look, tested on a camera by their author.
+
+1 mod or port, none released yet
+{ .card-meta }
+
+</div>
 
 <div class="camera-card" markdown="1">
 
@@ -234,6 +364,20 @@ E086: one card-loaded plugin project for firmware 1.6, with camera results repor
 
 <div class="camera-card" markdown="1">
 
+[PEN E-PL8](epl8.md){ .card-title }
+
+E126
+{ .model-code }
+
+E126: film looks and film-style effects in the Art Filter slots for firmware 1.1.
+
+1 mod or port, none released yet
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
 [PEN E-PM2](epm2.md){ .card-title }
 
 E101
@@ -255,7 +399,7 @@ E122
 
 E122: foundational HSL research; exact internal build identity matters.
 
-2 mods or ports, 2 with a release
+3 mods or ports, 3 with a release
 { .card-meta }
 
 </div>
@@ -304,6 +448,18 @@ Studio, a recipe editor on the camera, on OMKit's loader and run from the SD car
 
 <div class="release-item" markdown="1">
 
+**OM-D E-M5 Mark II**
+{ .release-model }
+
+[Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md) · [v1.1.2](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.1.2) · 22 Dec 2026
+{ .release-head }
+
+Preset MF works with the Panasonic 12-32mm
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **OM-D E-M10 Mark IV**
 { .release-model }
 
@@ -328,25 +484,13 @@ Film grain on the colour looks, in saved JPEGs only.
 
 <div class="release-item" markdown="1">
 
-**OM-D E-M1 Mark III**
+**OM-D E-M1 Mark II**
 { .release-model }
 
-[E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) · [mod-builder-1.38](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38) · 20 Dec 2026
+[em1II-final-mod](../projects/em1-ii-final-mod.md) · [v2.0](https://github.com/Rezurmas/em1ii-final-mod/releases/tag/v2.0) · 20 Dec 2026
 { .release-head }
 
-Highlight and Shadow Control keeps separate values for every picture mode. It came in 1.36, was moved in 1.37 and leaves out the Diorama filter from 1.38. The author reports a camera test on 2026-12-18.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**PEN E-P7**
-{ .release-model }
-
-[om-usb](../projects/om-usb.md) · [v1.0](https://github.com/r-hg/om-usb/releases/tag/v1.0) · 19 Dec 2026
-{ .release-head }
-
-First release, firmware build U5f, for the PEN E-P7 on firmware 1.1.
+9 hour movie limit
 
 </div>
 

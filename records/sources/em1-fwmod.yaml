@@ -1,0 +1,66 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em1fwmod.readme
+  title: em1-fwmod overview and patches
+  summary: Each patch with its origin, effect and test status, plus credits and licence limits.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/HolmHaensel/em1-fwmod/blob/998075a36b50212eca3e36e9401dbc3b60d5b847/README.md
+  source_kind: github-file
+  upstream_repo: HolmHaensel/em1-fwmod
+  revision: 998075a36b50212eca3e36e9401dbc3b60d5b847
+  locator: README.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.em1fwmod.install
+  title: em1-fwmod install guide
+  summary: Putting the file on the camera and going back.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/HolmHaensel/em1-fwmod/blob/998075a36b50212eca3e36e9401dbc3b60d5b847/INSTALL.md
+  source_kind: github-file
+  upstream_repo: HolmHaensel/em1-fwmod
+  revision: 998075a36b50212eca3e36e9401dbc3b60d5b847
+  locator: INSTALL.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.em1fwmod.builds
+  title: em1-fwmod builds and hashes
+  summary: Stock file and build hashes.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/HolmHaensel/em1-fwmod/blob/998075a36b50212eca3e36e9401dbc3b60d5b847/docs/builds.md
+  source_kind: github-file
+  upstream_repo: HolmHaensel/em1-fwmod
+  revision: 998075a36b50212eca3e36e9401dbc3b60d5b847
+  locator: docs/builds.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.em1fwmod.tests
+  title: em1-fwmod test log
+  summary: What was tried on which body, per patch.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/HolmHaensel/em1-fwmod/blob/998075a36b50212eca3e36e9401dbc3b60d5b847/docs/test-log.md
+  source_kind: github-file
+  upstream_repo: HolmHaensel/em1-fwmod
+  revision: 998075a36b50212eca3e36e9401dbc3b60d5b847
+  locator: docs/test-log.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.

@@ -22,4 +22,5 @@ records:
   - project.fovea
   - project.om-emu
   - project.db-firmware
+  - project.caduceus-em10-ii
   coverage: initial-review

@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: firmware
+  id: firmware.ep1-1402
+  title: E-P1 firmware 1.4, build 1402
+  summary: Stock update file OLY_E_068_1402_0000_0000.BIN.
+  source_refs:
+  - source.penep.hashes
+  topics:
+  - platform
+  last_reviewed: '2026-12-23'
+  camera_id: camera.ep1
+  version: '1.4'
+  internal_build: '1402'
+  container_sha256: 5d132d8482714294a8157f3dc857a93550fdd9a3c3e2cb42714daf4c2dcbe654
+  identity_note: SHA-256 of the stock file as published by the project, which does not include the file. Not hashed by
+    the Atlas.

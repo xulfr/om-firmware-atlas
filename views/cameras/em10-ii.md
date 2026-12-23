@@ -44,6 +44,10 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 ## In development { #in-development }
 
+### Caduceus for E-M10 Mark II { #caduceus-em10-ii }
+
+[Full project details](../projects/caduceus-em10-ii.md#for-em10-ii)
+
 ### fenykl { #fenykl }
 
 [Full project details](../projects/fenykl.md#for-em10-ii)

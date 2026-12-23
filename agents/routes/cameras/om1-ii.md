@@ -2,19 +2,20 @@
 
 # OM SYSTEM OM-1 Mark II
 
-E146: TruePic X platform comparisons, emulator coverage and Discord firmware research leads; no open-source mod release catalogued here.
+E146: TruePic X platform comparisons, emulator coverage and Discord firmware research leads, and an experimental star tracker for 1.3.
 
 Exact ID: `camera.om1-ii`. Codes: E146. [Human status view](../../../views/cameras/om1-ii.md).
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om1-ii.yaml](../../../records/cameras/om1-ii.yaml) | Identity and aliases | 542 | ~136 |
-| [om1-ii-1300.yaml](../../../records/firmware/om1-ii/om1-ii-1300.yaml) | om1-ii firmware 1.3, build 1300 | 611 | ~153 |
+| [om1-ii.yaml](../../../records/cameras/om1-ii.yaml) | Identity and aliases | 565 | ~142 |
+| [om1-ii-1300.yaml](../../../records/firmware/om1-ii/om1-ii-1300.yaml) | om1-ii firmware 1.3, build 1300 | 637 | ~160 |
 
 ## Existing project homes
 
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
 - [Historical manual update research](../projects/manual-update.md): Historical SD update procedure and model naming.
+- [OM Startrack](../projects/om-startrack.md): Follows the stars with the sensor stabiliser on the OM-1 (1.9) and OM-1 Mark II (1.3), guided by an Android app.
 
 Compact technical reference for this camera: [reference shard](../reference/om1-ii.md).
 

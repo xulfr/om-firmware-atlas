@@ -17,6 +17,31 @@ Model E122
 
 <section class="model-panel" markdown="1">
 
+## Caduceus for PEN-F { #caduceus-pen-f }
+
+39 film looks, Focus distance and depth of field, Look names.
+
+**v0.6.1-dof** · Stock firmware 3.1
+{ .release-scope }
+
+No camera test recorded for this release.
+
+[Install guide](https://github.com/Jezzman12/caduceus-penf/blob/45f711aafdf13d996f4afaa34d7de3277caf4647/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/Jezzman12/caduceus-penf/releases/tag/v0.6.1-dof)
+
+<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+
+- **39 film looks.** 29 colour and 10 black and white looks on the front dial, with grain, glow, halation and split toning.
+- **Focus distance and depth of field.** A live distance bar with the depth of field range.
+- **Look names.** The look's name on the screen and in the photo's playback information.
+
+</details>
+
+[Full project details](../projects/caduceus-pen-f.md#for-pen-f)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
 ## Olympus firmware research { #oly-fw-analysis }
 
 Publishes the PEN-F HSL patch as alpha releases: hue and lightness added to the 12-colour saturation editor in COLOR1–3. The project asks for a firsthand hardware report before publishing a flashable patch.

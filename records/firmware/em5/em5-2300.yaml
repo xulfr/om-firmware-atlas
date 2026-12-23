@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: firmware
+  id: firmware.em5-2300
+  title: E-M5 firmware 2.3, build 2300
+  summary: Stock update file OLY_E_097_2300_0000_0000.BIN.
+  source_refs:
+  - source.markone.build
+  topics:
+  - platform
+  last_reviewed: '2026-12-23'
+  camera_id: camera.em5
+  version: '2.3'
+  internal_build: '2300'
+  container_sha256: cb158dbdd8092856e8060354b008369f7d33dff32a1204e966ef0d5bce85e535
+  identity_note: SHA-256 of the stock file as published by the project, which does not include the file. Not hashed by
+    the Atlas.
