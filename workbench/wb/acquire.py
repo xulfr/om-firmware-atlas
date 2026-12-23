@@ -64,15 +64,23 @@ def acquire(ws, target, stock_dirs=(), download=True):
     if not download:
         raise WorkbenchError('%s not found locally (searched %s)' % (target['stock_file'],
                                                                      ', '.join(map(str, searched))))
-    name, url = offered(target['model_code'])
+    try:
+        name, url = offered(target['model_code'])
+    except (OSError, ET.ParseError) as exc:
+        raise WorkbenchError("OM's update server did not answer for %s (%s): try again, or pass --stock-dir"
+                             % (target['stock_file'], exc))
     if name != target['stock_file']:
         raise WorkbenchError('OM now offers %r for %s, not %s: obtain that file another way and pass --stock-dir'
                              % (name, target['model_code'], target['stock_file']))
     log('downloading %s from %s' % (name, url.split('/')[2]))
     partial = destination.with_name(destination.name + '.part')
-    with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Olympus'}), timeout=600) as r, \
-            open(partial, 'wb') as handle:
-        shutil.copyfileobj(r, handle, 1 << 20)
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Olympus'}), timeout=600) as r, \
+                open(partial, 'wb') as handle:
+            shutil.copyfileobj(r, handle, 1 << 20)
+    except OSError as exc:
+        partial.unlink(missing_ok=True)
+        raise WorkbenchError('download of %s failed: %s' % (name, exc))
     try:
         result = _verify(target, partial)
     except WorkbenchError:
@@ -90,6 +98,6 @@ def offers(targets):
             name, _ = offered(target['model_code'])
             rows.append({'firmware': target['id'], 'atlas_file': target['stock_file'], 'offered_file': name,
                          'new_release': bool(name and name != target['stock_file'])})
-        except OSError as exc:
+        except (OSError, ET.ParseError) as exc:
             rows.append({'firmware': target['id'], 'error': str(exc)})
     return rows

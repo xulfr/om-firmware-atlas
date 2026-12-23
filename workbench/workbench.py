@@ -37,11 +37,10 @@ def main(argv=None):
     except WorkbenchError as exc:
         log('ERROR: ' + str(exc))
         return 1
-    if isinstance(result, int):
-        return result
+    result, code = result if isinstance(result, tuple) else (None, result) if isinstance(result, int) else (result, 0)
     if result is not None:
         print(json.dumps(result, indent=2, sort_keys=True))
-    return 0
+    return code
 
 
 if __name__ == '__main__':

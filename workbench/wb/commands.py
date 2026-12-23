@@ -1,7 +1,6 @@
-"""Command-line commands. Each returns a JSON-able result or an exit code."""
+"""Command-line commands. Each returns a JSON-able result, an exit code, or both as (result, exit code)."""
 from concurrent.futures import ThreadPoolExecutor
 import os
-import sqlite3
 import time
 
 from . import acquire, analyse, cache, catalog, gortex, query, repos, store, toolchain
@@ -24,13 +23,7 @@ def _complete(ws, slug):
 
 
 def _related_repos(targets):
-    cameras = {t['camera_id'] for t in targets}
-    chosen = []
-    for entry in catalog.research_repositories():
-        project_cameras = {c for p in entry['projects'] for c in repos._project_cameras(p)}
-        if entry['repo'].lower() == 'xulfr/om-firmware-atlas' or project_cameras & cameras or not project_cameras:
-            chosen.append(entry['repo'])
-    return chosen
+    return repos.for_cameras({t['camera_id'] for t in targets})
 
 
 # ---------------------------------------------------------------- setup and analysis
@@ -89,7 +82,7 @@ def cmd_setup(ws, args):
                                                            if (report.get(key) or {}).get('gortex') == 'restored'}))
     report['seconds'] = round(time.time() - started)
     write_json(ws.root / 'last-setup.json', report)
-    return report
+    return report, int(any(isinstance(row, dict) for row in report['firmware'].values()))
 
 
 def _try(action):
@@ -115,7 +108,8 @@ def cmd_analyse(ws, args):
 
     with ThreadPoolExecutor(max_workers=args.jobs) as pool:
         results = list(pool.map(one, targets))
-    return {r['firmware']: {s: v.get('status') for s, v in r['steps'].items()} for r in results}
+    report = {r['firmware']: {s: v.get('status') for s, v in r['steps'].items()} for r in results}
+    return report, int(any(status != 'done' for steps in report.values() for status in steps.values()))
 
 
 def cmd_index(ws, args):
@@ -129,14 +123,13 @@ def cmd_index(ws, args):
             continue
         directory = ws.analysis_dir(slug)
         state = State(ws, slug)
-        export_meta = read_json(directory / 'export/meta.json')
-        fingerprint = '%s:%s' % (export_meta['program_sha256'], export_meta['functions'])
-        if state.done('index', fingerprint) and ws.private_index().is_file():
-            result['private'][slug] = 'up to date'
+        if store.is_current(ws, slug):
+            changed = store.refresh_links(ws, slug)
+            result['private'][slug] = 'up to date' + ('; %d Atlas links changed' % changed if changed else '')
             continue
         started = time.time()
         meta = store.load_firmware(ws, slug, directory / 'export', read_json(directory / 'inventory.json'), state.data)
-        state.record('index', 'done', fingerprint, seconds=round(time.time() - started))
+        state.record('index', 'done', seconds=round(time.time() - started))
         result['private'][slug] = {'functions': meta['functions'], 'seconds': round(time.time() - started)}
     if not args.no_research:
         names = args.repo or _related_repos(targets)
@@ -196,7 +189,10 @@ def cmd_update(ws, args):
         report['om_server'] = [r for r in acquire.offers(targets) if r.get('new_release') or r.get('error')]
         report['research'] = [r for r in repos.freshness(ws) if r.get('changed_upstream') or r.get('error')
                               or not r.get('indexed_revision')]
+    code = 0
     if args.apply:
+        report['atlas_links_changed'] = {t['id']: store.refresh_links(ws, t['id']) for t in targets
+                                         if _complete(ws, t['id']) and store.is_current(ws, t['id'])}
         changed = [r['repo'] for r in report.get('research', []) if not r.get('error')]
         applied = {}
         if changed:
@@ -208,11 +204,11 @@ def cmd_update(ws, args):
                 applied[entry['repo']]['new_addresses'] = _new_mentions(ws, entry, before)
         report['applied_research'] = applied
         if args.analyse_new and report['firmware_not_set_up']:
-            report['applied_firmware'] = cmd_setup(ws, _Args(
+            report['applied_firmware'], code = cmd_setup(ws, _Args(
                 firmware=report['firmware_not_set_up'], camera=None, force=False, no_cache=False,
                 stock_dir=args.stock_dir, no_download=False, threads=None, jobs=1, save=args.save,
                 no_research=True, no_gortex=True, firmware_graph=False))
-    return report
+    return report, code
 
 
 def _mention_set(ws, repo):
@@ -226,7 +222,7 @@ def _new_mentions(ws, entry, before, limit=50):
     """Address mentions the update added, each mapped to the containing function in every analysed firmware
     of the repository's cameras: what an upstream change means for the firmware already studied."""
     added = sorted(_mention_set(ws, entry['repo']) - before)
-    cameras = {c for p in entry['projects'] for c in repos._project_cameras(p)}
+    cameras = repos.cameras_of(entry)
     slugs = [t['id'] for t in catalog.targets().values() if t['camera_id'] in cameras and _complete(ws, t['id'])]
     result = []
     try:
@@ -267,10 +263,7 @@ def cmd_query(ws, args):
         db.close()
         return query.research(ws, args.fw, entry, patches_only=True)
     if kind == 'search':
-        try:
-            return query.search(ws, args.what, args.scope, args.fw)
-        except sqlite3.OperationalError as exc:
-            raise WorkbenchError('search syntax: %s (quote phrases, e.g. \'"LOOKS.BIN"\')' % exc)
+        return query.search(ws, args.what, args.scope, args.fw)
     raise WorkbenchError('unknown query ' + kind)
 
 
@@ -289,6 +282,9 @@ def cmd_cache(ws, args):
         return {'remote': 'configured in %s (not in any repository)' % (ws.root / 'cache.json'), 'visibility': seen}
     targets = _selection(args)
     if args.action == 'save':
+        missing = [t['id'] for t in targets if not _complete(ws, t['id'])]
+        if len(missing) == len(targets) or (missing and (args.firmware or args.camera)):
+            raise WorkbenchError('nothing saved; not analysed and exported here: ' + ', '.join(missing))
         return {t['id']: cache.save(ws, t['id']) for t in targets if _complete(ws, t['id'])}
     if args.action == 'restore':
         return {t['id']: 'restored' if cache.restore(ws, t) == 0 else 'no compatible snapshot' for t in targets}

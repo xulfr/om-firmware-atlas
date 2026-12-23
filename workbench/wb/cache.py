@@ -391,7 +391,7 @@ def save_bundle(ws, kind, keep=2):
         source = gortex.private_sources(ws)
         manifest['firmware'] = sorted(p.name for p in source.iterdir() if p.is_dir()) if source.is_dir() else []
         if not manifest['firmware']:
-            raise WorkbenchError('no firmware in the private Gortex graph (workbench.py index --gortex first)')
+            raise WorkbenchError('no firmware in the private Gortex graph (workbench.py index --firmware-graph first)')
         manifest['program_sha256'] = {fw: read_json(ws.analysis_dir(fw) / 'export/meta.json')['program_sha256']
                                       for fw in manifest['firmware']}
         gortex.stop(ws, 'private')
@@ -439,7 +439,7 @@ def restore_bundle(ws, kind):
         _extract(work, manifest, snapshot['branch'], staging)
         same_place = manifest['workspace_root'] == str(ws.root)
         result = {'branch': snapshot['branch'], 'gortex': 'restored' if same_place else
-                  'not reused: built for %s; rebuild with `index --gortex`' % manifest['workspace_root']}
+                  'not reused: built for %s; rebuild with `index` (`--firmware-graph` for pseudocode)' % manifest['workspace_root']}
         if kind == 'research':
             entries = {e['repo']: e for e in repos.entries()}
             for repo, revision in manifest['repositories'].items():
