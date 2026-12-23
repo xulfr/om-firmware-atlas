@@ -104,7 +104,7 @@ def camera_back(catalogue):
         camera = short_name(catalogue.records[camera_id]["title"])
         slides += f'<div class="cam-slide" data-slide{hidden}>{screen}</div>\n'
         captions += (f'<div class="cam-caption" data-caption{hidden}>\n'
-                     f'<h2><a href="{page_url(project, "for-" + slug(camera_id))}">{text(project["title"])}</a></h2>\n'
+                     f'<p class="cam-title"><a href="{page_url(project, "for-" + slug(camera_id))}">{text(project["title"])}</a></p>\n'
                      f'<p class="cam-scope">{text(camera)} · {text(showcase_scope(project, release))}</p>\n'
                      f'<p>{text(project.get("tagline") or project["summary"])}</p>\n'
                      f'<p class="cam-credit">{text(note)}</p>\n</div>\n')

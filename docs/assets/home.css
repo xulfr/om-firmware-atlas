@@ -45,8 +45,8 @@
 .cam-pad button:focus-visible { outline: 3px solid var(--accent-line); outline-offset: 2px; }
 .cam-captions { min-height: 12rem; padding: 30px 4px 0; }
 .cam-caption[hidden] { display: none; }
-.home-prose .cam-caption h2 { margin: 0; font-size: clamp(1.5rem, 2.6vw, 2rem); }
 .prose .cam-caption p { margin: .3rem 0 0; max-width: 70ch; }
+.prose .cam-caption p.cam-title { margin: 0; font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 700; line-height: 1.15; }
 .prose .cam-scope { font-weight: 600; }
 .prose .cam-credit { font-size: .95rem; color: var(--muted); }
 .prose .home-hero .cam-credit { color: var(--sky-muted); }
