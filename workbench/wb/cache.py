@@ -43,7 +43,8 @@ def configure(ws, url, confirmed_private=False):
 
 def visibility(url):
     """'private', 'public' or 'unknown', from GitHub's API (a private repo is 404 to the anonymous)."""
-    match = re.match(r'https://github\.com/([^/]+)/([^/.]+)', url or '')
+    # The whole URL must parse: a partly read name asks about another repository, whose 404 looks private.
+    match = re.fullmatch(r'https://github\.com/([\w-]+)/([\w.-]+?)(?:\.git)?/?', url or '')
     if not match:
         return 'unknown'
     try:
