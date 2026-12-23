@@ -4,7 +4,7 @@
 
 Release-centred feature claims and named limitations, not an independent camera audit.
 
-**[Open original source](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.1)**
+No longer available upstream (checked 23 Dec 2026). The original address was `https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.1`.
 
 **Kind:** github release. **Locator:** Main Features, Known Issues and Tested on Real Cameras; release 446625269.
 

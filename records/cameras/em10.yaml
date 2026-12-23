@@ -19,4 +19,5 @@ records:
   - E113
   project_ids:
   - project.om10mi-mods
+  - project.db-firmware
   coverage: initial-review

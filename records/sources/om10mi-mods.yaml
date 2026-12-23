@@ -254,3 +254,21 @@ records:
   last_checked: '2026-12-06'
   publication: public
   reuse_note: Linked and synthesised; Apache-2.0 per the repository licence.
+- type: source
+  id: source.om10mi.v132
+  title: om10mi-mods version 132 changes
+  summary: "Split-toned Eterna, a red filter on Acros, four peaking colours, film grain on JPEGs and four replaced looks; built and tested on the owner's camera, with look packs on the 132 base not camera-tested."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/Meghnus/om10mi-mods/blob/a5f05c1d9defc26f6d9f676f4b0f3d8a43da380d/CHANGELOG.md
+  source_kind: github-file
+  upstream_repo: Meghnus/om10mi-mods
+  revision: a5f05c1d9defc26f6d9f676f4b0f3d8a43da380d
+  tracked_ref: v132
+  locator: CHANGELOG.md (132, current release)
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  published_on: '2026-12-20'
+  publication: public
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.

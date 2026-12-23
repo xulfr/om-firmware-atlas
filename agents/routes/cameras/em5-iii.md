@@ -8,7 +8,7 @@ Exact ID: `camera.em5-iii`. Codes: E137. [Human status view](../../../views/came
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em5-iii.yaml](../../../records/cameras/em5-iii.yaml) | Identity and aliases | 602 | ~151 |
+| [em5-iii.yaml](../../../records/cameras/em5-iii.yaml) | Identity and aliases | 626 | ~157 |
 | [em5-iii-1700.yaml](../../../records/firmware/em5-iii/em5-iii-1700.yaml) | E-M5 Mark III firmware 1.7, build 1700 | 682 | ~171 |
 
 ## Existing project homes
@@ -17,6 +17,7 @@ Exact ID: `camera.em5-iii`. Codes: E137. [Human status view](../../../views/came
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md): Ghidra disassembly and decompiler support for MN10300, AM33 and AM33-2.
 - [Olympus firmware research](../projects/oly-fw-analysis.md): Foundational firmware work with deep PEN-F coverage.
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
+- [db firmware / om-c-firmware](../projects/db-firmware.md): Release-centred controls, localisation and other modifications.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 

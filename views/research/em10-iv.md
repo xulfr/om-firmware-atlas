@@ -15,6 +15,7 @@ E140 · Stock firmware 1.1 · build 1100
 - [Caduceus for E-P7](../projects/caduceus-ep7.md#for-em10-iv) · [Repository or project home](https://github.com/cakelesscoder/caduceus-ep7)
 - [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv) · [Repository or project home](https://github.com/hessius/Caduceus-EM10IV)
 - [OM-Emu](../projects/om-emu.md#for-em10-iv) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [db firmware / om-c-firmware](../projects/db-firmware.md#for-em10-iv) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
 
 ## Claims and test evidence { #evidence }
 
