@@ -14,7 +14,8 @@ from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'workbench'))
-from wb import acquire, analyse, cache, catalog, commands, container, mcp, query, repos, store, toolchain  # noqa: E402
+from wb import (acquire, addressmap, analyse, cache, catalog, commands, container, health, mcp, query,  # noqa: E402
+                repos, store, toolchain)
 from wb.common import State, Workspace, WorkbenchError, write_json  # noqa: E402
 
 
@@ -307,11 +308,19 @@ class FailureTests(WorkspaceCase):
     def test_incomplete_setup_exits_with_an_error(self):
         args = commands._Args(firmware=['om3-1100'], camera=None, force=False, no_cache=True, stock_dir=None,
                               no_download=True, threads=None, jobs=1, save=False, no_research=True, no_gortex=True,
-                              firmware_graph=False)
+                              firmware_graph=False, research_only=False)
         with mock.patch.object(toolchain, 'ensure_ghidra'), mock.patch.object(Path, 'home', return_value=self.ws.root):
             report, code = commands.cmd_setup(self.ws, args)
         self.assertEqual(code, 1)
         self.assertIn('acquire', report['firmware']['om3-1100']['incomplete'])
+
+    def test_update_can_set_up_new_firmware(self):
+        args = commands._Args(offline=True, apply=True, analyse_new=True, save=False, stock_dir=None)
+        with mock.patch.object(toolchain, 'ensure_ghidra'), mock.patch.object(
+                analyse, 'run_target', side_effect=lambda ws, t, *a: {'firmware': t['id'], 'steps': {}}):
+            report, code = commands.cmd_update(self.ws, args)
+        self.assertEqual(set(report['applied_firmware']['firmware'].values()), {'generated'})
+        self.assertEqual(code, 0)
 
     def test_saving_what_was_never_analysed_is_an_error(self):
         args = commands._Args(action='save', firmware=['om3-1100'], camera=None)
@@ -378,6 +387,143 @@ class MentionScopeTests(unittest.TestCase):
         self.assertLessEqual(len(context), repos.CONTEXT)
 
 
+class AddressMapTests(WorkspaceCase):
+    MODELS = """export const MODELS = {
+  E143: {
+    name: 'OM-1', bin: 'OLY_E_143_1900_0000_0000.BIN', version: '1.9',
+    image_base: 0x60021020,
+  },
+  E147: {
+    name: 'OM-3', bin: 'OLY_E_147_1100_0000_0000.BIN', version: '1.1',
+    image_base: 0x60021020,
+  },
+  E142: {
+    name: 'E-P7', bin: 'OLY_E_142_1100_0000_0000.BIN', version: '1.1',
+    image_base: 0x60020020,
+  },
+};
+"""
+    TABLE = """export const PORTS = {
+  E147: {
+    0x50000100: 0x50000200, 0xa0000000: 0xa0000010, 0x50000300: null,
+  },
+  E142: {
+    0x50000100: 0x50000400,
+  },
+};
+export const FACTS = {
+  E147: {
+    0x50000100: 0x50009999,
+  },
+};
+"""
+
+    def setUp(self):
+        super().setUp()
+        repo = Path(self.ws.root) / 'repo'
+        (repo / 'emu/src/fw').mkdir(parents=True)
+        (repo / 'emu/src/fw/ports.mjs').write_text(self.TABLE)
+        (repo / 'emu/src/fw/models.mjs').write_text(self.MODELS)
+        self.repo, self.db = repo, store.public_db(self.ws, create=True)
+        self.addCleanup(self.db.close)
+        addressmap.index(self.db, 'flatpanda/om-emu', 'r', repo)
+        self.db.commit()
+
+    def test_tables_become_runtime_addresses_of_named_files(self):
+        rows = {(m, hex(ref), hex(a)) for m, ref, a in self.db.execute('SELECT model, ref, address FROM address_map')}
+        self.assertEqual(rows, {
+            ('E147', '0x60021120', '0x60021220'), ('E147', '0xa0000000', '0xa0000010'),
+            ('E142', '0x60021120', '0x60020420'),
+            ('E143', '0x60021120', '0x60021120'), ('E143', '0xa0000000', '0xa0000000')})
+
+    def test_map_answers_without_an_analysis(self):
+        found = query.address_map(self.ws, 'om3-1100', '0x60021220')['items'][0]['counterparts']
+        self.assertEqual({(c['firmware'], c['address']) for c in found}, {(None, '0x60021120'), ('ep7-1100', '0x60020420')})
+        missing = query.address_map(self.ws, 'om3-1100', '0x60021300')
+        self.assertEqual((missing['items'], missing['nearest_mapped']), ([], ['0x60021220', '0xa0000010']))
+
+    def test_a_moved_table_is_reported(self):
+        (self.repo / 'emu/src/fw/ports.mjs').unlink()
+        with self.assertRaisesRegex(WorkbenchError, 'address-maps.json'):
+            addressmap.index(self.db, 'flatpanda/om-emu', 'r', self.repo)
+
+    def test_mapped_function_is_a_candidate(self):
+        write_export(self.ws, 'om3-1100', [('0x60021200', '0x60021230', 'here', ())])
+        write_export(self.ws, 'ep7-1100', [('0x60020400', '0x60020430', 'there', ())])
+        index(self.ws, 'om3-1100', 'ep7-1100')
+        found = query.equivalents(self.ws, 'om3-1100', 'here')['candidates']
+        self.assertEqual([(c['firmware'], c['name']) for c in found], [('ep7-1100', 'there')])
+        self.assertTrue(found[0]['evidence'][0].startswith('address-map: 0x60021220 = 0x60020420'))
+
+    def test_mentions_in_load_addresses_are_found(self):
+        write_export(self.ws, 'om3-1100', [('0x60021200', '0x60021230', 'here', ())])
+        index(self.ws, 'om3-1100')
+        self.db.execute("INSERT INTO mentions VALUES ('flatpanda/om-emu', 'r', 'E147.md', 1, ?, 'at 0x50000200', "
+                        "'camera.om3', 'camera')", (0x50000200,))
+        self.db.commit()
+        found = query.research(self.ws, 'om3-1100', 0x60021200)['mentions']
+        self.assertEqual([m['address'] for m in found], ['0x60021220'])
+
+
+class DataUserTests(WorkspaceCase):
+    def test_users_of_a_table_and_a_string(self):
+        write_export(self.ws, 'om3-1100', [('0x60021020', '0x60021030', 'one', ['0x60030000'])],
+                     [('0x60030000', 'message')])
+        path = self.ws.analysis_dir('om3-1100') / 'export/functions.jsonl'
+        path.write_text(json.dumps(dict(json.loads(path.read_text()), data_refs=['0x60040004', '0xStack[0x0]'])) + '\n')
+        index(self.ws, 'om3-1100')
+        table = query.data_users(self.ws, 'om3-1100', '0x60040000', span=8)
+        self.assertEqual([(u['address'], u['name']) for u in table['users']], [('0x60040004', 'one')])
+        text = query.data_users(self.ws, 'om3-1100', '0x60030000')
+        self.assertEqual((text['string'], text['count']), ('message', 1))
+        self.assertEqual(query.data_users(self.ws, 'om3-1100', '0x60040000')['count'], 0)
+
+    def test_an_index_from_an_older_workbench_is_loaded_again(self):
+        write_export(self.ws, 'om3-1100', StaleIndexTests.ONE)
+        index(self.ws, 'om3-1100')
+        db = store.private_db(self.ws)
+        db.execute('DELETE FROM layout')
+        db.commit()
+        db.close()
+        self.assertFalse(store.is_current(self.ws, 'om3-1100'))
+
+
+class HealthTests(WorkspaceCase):
+    def test_clean_lists_leftovers_and_deletes_only_when_told(self):
+        write_export(self.ws, 'om3-1100', StaleIndexTests.ONE)
+        old = self.ws.private / 'analysis/om3-1100.replaced-1'
+        old.mkdir()
+        (old / 'x').write_text('x')
+        self.assertEqual([r['path'] for r in health.clean(self.ws)['would_delete']],
+                         ['private/analysis/om3-1100.replaced-1'])
+        self.assertTrue(old.is_dir())
+        health.clean(self.ws, apply=True)
+        self.assertFalse(old.exists())
+        self.assertTrue((self.ws.analysis_dir('om3-1100') / 'export/meta.json').is_file())
+
+    def test_doctor_and_status_read_as_text(self):
+        self.assertIn('Python', health.checks_text(health.checks(self.ws)))
+        result = commands.cmd_status(self.ws, commands._Args(remote=False))
+        self.assertIn('not set up', health.status_text(result, self.ws, catalog.targets()))
+
+
+class ResearchIndexTests(WorkspaceCase):
+    def test_unchanged_repository_is_not_indexed_again(self):
+        entry = {'repo': 'a/b', 'url': 'x', 'projects': [], 'revisions': [], 'sources': []}
+        path = repos.local_path(self.ws, entry)
+        path.mkdir(parents=True)
+        git = ['git', '-C', str(path), '-c', 'user.name=t', '-c', 'user.email=t@invalid']
+        subprocess.run(git + ['init', '-q'], check=True)
+        for text in ('0x60000001', '0x60000002 0x60000003'):
+            (path / 'a.md').write_text(text)
+            subprocess.run(git + ['add', '.'], check=True)
+            subprocess.run(git + ['commit', '-q', '-m', 'x'], check=True)
+            self.assertEqual(repos.index(self.ws, entry), 1)
+            with mock.patch.object(repos, '_files', side_effect=AssertionError('read again')):
+                self.assertEqual(repos.index(self.ws, entry), 1)
+        self.assertEqual(len(commands._mention_set(self.ws, 'a/b')), 2)
+
+
 class ToolchainTests(unittest.TestCase):
     def test_java_home_resolves_macos_bundle_layout(self):
         with tempfile.TemporaryDirectory() as folder, mock.patch.dict(os.environ, {'JAVA_HOME': '/elsewhere'}):
@@ -421,6 +567,26 @@ class ToolchainTests(unittest.TestCase):
                 download.assert_not_called()
                 install.assert_called_once_with(ws, ghidra)
                 self.assertEqual(json.loads((ghidra / 'om-workbench-toolchain.json').read_text())['source'], 'manual')
+
+    def test_interrupted_unpack_is_not_trusted(self):
+        with tempfile.TemporaryDirectory() as folder:
+            ws, archive = Workspace(folder), Path(folder) / 'a.zip'
+            ws.runtime.mkdir()
+            archive.touch()
+            target = ws.runtime / 'tool'
+
+            def unpack(command, fail=False):
+                (Path(command[-1]) / 'tool').mkdir()
+                if fail:
+                    raise KeyboardInterrupt
+            with mock.patch.object(toolchain, 'run', side_effect=lambda c: unpack(c, fail=True)):
+                with self.assertRaises(KeyboardInterrupt):
+                    toolchain._unpack(['unzip'], archive, target, '-d', ws)
+            self.assertFalse(target.exists())
+            with mock.patch.object(toolchain, 'run', side_effect=unpack):
+                toolchain._unpack(['unzip'], archive, target, '-d', ws)
+            self.assertTrue(target.is_dir())
+            self.assertFalse(archive.exists())
 
     def test_mn103_install_refuses_locally_modified_module(self):
         with tempfile.TemporaryDirectory() as folder:

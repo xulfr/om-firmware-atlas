@@ -156,6 +156,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [USB webcam](em5n.webcam.md) | UVC webcam port attempt, with what passed and what failed on the camera. |
 | [Stock Wi-Fi debug shell](em5n.wifi-shell.md) | Card file that starts the debug network and user shell; camera test and trace use. |
 | [OM-Emu architecture](emu.architecture.md) | Harness-driven startup, model translation and verification, including structured comparison results, and the fidelity defect table; from 2026-12-02 and 2026-12-03 machine-owned time and, on E143, E146 and E147, a natively scheduled DISPLAY task are defaults, while native interrupt delivery remains open. |
+| [OM-Emu firmware file digests](emu.blobs.md) | SHA-256 of each vendor update file the lab uses. They match the seven digests other Atlas records hold and the four the workbench observed. |
 | [OM-Emu study of Caduceus OM-3](emu.caduceus-om3.md) | OM-Emu's checks of Caduceus OM-3's E147 claims against its own image and lab, and its run of releases v0.30.4-alpha to v0.40.2. |
 | [Acquisition and containers](emu.container.md) | Vendor API acquisition and address notation. |
 | [OM-1 processor roles](emu.cores.md) | Scoped static analysis of several cores and external processors. |

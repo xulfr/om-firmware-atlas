@@ -9,6 +9,6 @@ Firmware lab, model ports, traces and patch overlays.
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [om-emu.yaml](../../../records/projects/om-emu.yaml) | Project scope, related work and contribution destination | 3,623 | ~906 |
-| [emu.yaml](../../../records/sources/emu.yaml) | Find the relevant source/observation ID; use bounded reads | 2,842 | ~711 |
+| [emu.yaml](../../../records/sources/emu.yaml) | Find the relevant source/observation ID; use bounded reads | 3,235 | ~809 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

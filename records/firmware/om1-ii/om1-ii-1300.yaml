@@ -3,15 +3,16 @@ records:
 - type: firmware
   id: firmware.om1-ii-1300
   title: om1-ii firmware 1.3, build 1300
-  summary: Stock OM-1 Mark II 1.3 firmware referenced in cross-body comparisons and Discord platform analysis; container digest not yet recorded here.
+  summary: Stock OM-1 Mark II 1.3 firmware referenced in cross-body comparisons and Discord platform analysis.
   source_refs:
   - source.em5n.comparison
   - source.harness.compatibility
+  - source.emu.blobs
   topics:
   - platform
-  last_reviewed: '2026-12-06'
+  last_reviewed: '2026-12-23'
   camera_id: camera.om1-ii
   version: '1.3'
   internal_build: '1300'
-  container_sha256: null
-  identity_note: Advertised version 1.3 (E_146 1300) from upstream comparison notes; full container SHA-256 not yet recorded.
+  container_sha256: f60b5bbd305e67caf5d1b5e80eb426f6d911de244abb3aaa68f420ef61e05449
+  identity_note: Advertised version 1.3 (E_146 1300) from upstream comparison notes; SHA-256 of OLY_E_146_1300_0000_0000.BIN as published in om-emu's blob list. Not hashed by the Atlas.
