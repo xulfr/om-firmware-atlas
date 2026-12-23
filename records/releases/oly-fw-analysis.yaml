@@ -1,0 +1,30 @@
+schema_version: 1
+records:
+- type: release
+  id: release.oly-fw-analysis.alpha-20261017
+  project_id: project.oly-fw-analysis
+  tag: alpha-20261017
+  title: PEN-F HSL alpha — 17 October 2026
+  date: '2026-10-18'
+  prerelease: true
+  camera_ids:
+  - camera.pen-f
+  highlights:
+  - Hue, saturation and lightness now span −7 to +7.
+  - Includes the patched firmware, a stock restore, instructions and checksums.
+  warning: Experimental; recovery from every failure is not guaranteed. Bring saturation values within −5 to +5 before downgrading.
+  source_ref: source.fishcu.releases
+- type: release
+  id: release.oly-fw-analysis.alpha-20261013
+  project_id: project.oly-fw-analysis
+  tag: alpha-20261013
+  title: PEN-F HSL alpha-20261013
+  date: '2026-10-18'
+  prerelease: true
+  camera_ids:
+  - camera.pen-f
+  highlights:
+  - Adds hue and lightness to the 12-colour saturation editor, −5 to +5.
+  - New raw files carry the HSL look.
+  warning: An early alpha for voluntary testing, with owner-reported checks only.
+  source_ref: source.fishcu.releases

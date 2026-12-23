@@ -19,7 +19,7 @@ On the E-M10 Mark II the OK-held card update starts before the loader and is not
 
 - **Static analysis** ([fenykl](../projects/fenykl.md)): The SDK forbids a USB/PC update with FENYKL.BIN on the card because the payload would run while flash is written. Source: [fenykl plugin SDK](../sources/fenykl.sdk.md).
 
-**[Full detail upstream](https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/README.md#how-to-install-on-the-e-m10-mark-ii)**
+**[Full detail upstream](https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/README.md#how-to-install-on-the-e-m10-mark-ii)**
 
 ## Sources and record
 

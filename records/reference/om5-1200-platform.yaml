@@ -4,14 +4,10 @@ records:
   id: reference.om5-1200.image-processor
   title: Image processor generation, OM-5 1.2
   summary: 'Image processor generation for OM-5 1.2: TruePic IX.'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5
   firmware_ids:
   - firmware.om5-1200
   trait: trait.image-processor
@@ -23,19 +19,16 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-1200.main-cpu
   title: Main CPU, OM-5 1.2
   summary: 'Main CPU for OM-5 1.2: MN103/AM33-2, cores CPU0 to CPU2.'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5
   firmware_ids:
   - firmware.om5-1200
   trait: trait.main-cpu
@@ -47,19 +40,16 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-1200.arm-coprocessor
   title: ARM co-processor, OM-5 1.2
   summary: 'ARM co-processor for OM-5 1.2: Cortex-A9, Linux 4.4.'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5
   firmware_ids:
   - firmware.om5-1200
   trait: trait.arm-coprocessor
@@ -71,19 +61,16 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-1200.memory-class
   title: Image memory class, OM-5 1.2
   summary: 'Image memory class for OM-5 1.2: 1 GB (same buffer map span as the E-M5 III).'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5
   firmware_ids:
   - firmware.om5-1200
   trait: trait.memory-class
@@ -95,19 +82,16 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-1200.container-magic
   title: Update file magic, OM-5 1.2
   summary: 'Update file magic for OM-5 1.2: OE 14 40.'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5
   firmware_ids:
   - firmware.om5-1200
   trait: trait.container-magic
@@ -119,19 +103,16 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-1200.firmware-blocks
   title: Firmware blocks, OM-5 1.2
   summary: 'Firmware blocks for OM-5 1.2: 5.'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5
   firmware_ids:
   - firmware.om5-1200
   trait: trait.firmware-blocks
@@ -143,19 +124,16 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-1200.main-compression
   title: Main program compression, OM-5 1.2
   summary: 'Main program compression for OM-5 1.2: Two LZ4 sections.'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5
   firmware_ids:
   - firmware.om5-1200
   trait: trait.main-compression
@@ -167,19 +145,16 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-1200.wifi-chip
   title: Wi-Fi chip, OM-5 1.2
   summary: 'Wi-Fi chip for OM-5 1.2: CYW43455.'
-  source_refs:
-  - source.em5n.comparison
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.om5
   firmware_ids:
   - firmware.om5-1200
   trait: trait.wifi-chip
@@ -191,7 +166,8 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
+  detail:
+    source_ref: source.em5n.comparison
 - type: reference
   id: reference.om5-1200.native-nd
   title: Live ND in stock OM-5 1.2
@@ -203,8 +179,6 @@ records:
   - capture
   last_reviewed: '2026-11-18'
   category: native-feature
-  camera_ids:
-  - camera.om5
   firmware_ids:
   - firmware.om5-1200
   feature_id: feature.capture.nd
@@ -221,7 +195,9 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-nd.md#how-olympus-does-it-om-5-12-our-donor
+  detail:
+    source_ref: source.em5n.live-nd
+    section: how-olympus-does-it-om-5-12-our-donor
 - type: reference
   id: reference.om5-1200.native-live-gnd
   title: Live GND in stock OM-5 1.2
@@ -233,14 +209,12 @@ records:
   - capture
   last_reviewed: '2026-12-07'
   category: native-feature
-  camera_ids:
-  - camera.om5
   firmware_ids:
   - firmware.om5-1200
   feature_id: feature.capture.live-gnd
   presence: absent
-  note: Describes the stock firmware only, before any project changes it. Absent means searched for and not found
-    (strings, settings and code).
+  note: Describes the stock firmware only, before any project changes it. Absent means searched for and not found (strings,
+    settings and code).
   observations:
   - method: static-analysis
     source_ref: source.em5n.live-gnd
@@ -251,7 +225,9 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-gnd.md#live-gnd-by-body
+  detail:
+    source_ref: source.em5n.live-gnd
+    section: live-gnd-by-body
 - type: reference
   id: reference.om5-1200.native-hhhr
   title: Handheld High Res Shot in stock OM-5 1.2
@@ -263,8 +239,6 @@ records:
   - capture
   last_reviewed: '2026-11-18'
   category: native-feature
-  camera_ids:
-  - camera.om5
   firmware_ids:
   - firmware.om5-1200
   feature_id: feature.capture.hhhr
@@ -281,7 +255,9 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/hhhr.md#on-the-om-5
+  detail:
+    source_ref: source.em5n.hhhr
+    section: on-the-om-5
 - type: reference
   id: reference.om5-1200.native-starry-sky-af
   title: Starry Sky AF in stock OM-5 1.2
@@ -293,8 +269,6 @@ records:
   - capture
   last_reviewed: '2026-11-18'
   category: native-feature
-  camera_ids:
-  - camera.om5
   firmware_ids:
   - firmware.om5-1200
   feature_id: feature.capture.starry-sky-af
@@ -310,20 +284,17 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/starry-sky-af.md#feature-on-newer-bodies
+  detail:
+    source_ref: source.em5n.starry-af
+    section: feature-on-newer-bodies
 - type: reference
   id: reference.om5-1200.native-subject-detect
   title: AI subject detection AF in stock OM-5 1.2
   summary: AI subject detection AF is present as dormant code in stock OM-5 1.2. Code present, not reachable.
-  source_refs:
-  - source.em5n.af-detect
-  - source.em5n.comparison
   topics:
   - capture
   last_reviewed: '2026-11-18'
   category: native-feature
-  camera_ids:
-  - camera.om5
   firmware_ids:
   - firmware.om5-1200
   feature_id: feature.capture.subject-detect
@@ -340,7 +311,8 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/af-detect.md
+  detail:
+    source_ref: source.em5n.af-detect
 - type: reference
   id: reference.om5-1200.native-uvc-webcam
   title: USB webcam (UVC) in stock OM-5 1.2
@@ -352,8 +324,6 @@ records:
   - capture
   last_reviewed: '2026-11-18'
   category: native-feature
-  camera_ids:
-  - camera.om5
   firmware_ids:
   - firmware.om5-1200
   feature_id: feature.connectivity.uvc-webcam
@@ -369,4 +339,5 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/webcam.md
+  detail:
+    source_ref: source.em5n.webcam

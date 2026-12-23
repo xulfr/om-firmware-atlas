@@ -8,9 +8,10 @@ Ghidra disassembly and decompiler support for MN10300, AM33 and AM33-2.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [ghidra-mn103.yaml](../../../records/projects/ghidra-mn103.yaml) | Project scope, related work and contribution destination | 5,133 | ~1,284 |
-| [em5-iii-notes.yaml](../../../records/sources/em5-iii-notes.yaml) | Find the relevant source/observation ID; use bounded reads | 23,273 | ~5,819 |
-| [ep7.yaml](../../../records/sources/ep7.yaml) | Find the relevant source/observation ID; use bounded reads | 6,880 | ~1,720 |
-| [external-tools.yaml](../../../records/sources/external-tools.yaml) | Find the relevant source/observation ID; use bounded reads | 2,630 | ~658 |
+| [ghidra-mn103.yaml](../../../records/projects/ghidra-mn103.yaml) | Project scope, related work and contribution destination | 4,353 | ~1,089 |
+| [ghidra-mn103.yaml](../../../records/releases/ghidra-mn103.yaml) | Releases, newest first, with install details and warnings | 770 | ~193 |
+| [em5-iii-notes.yaml](../../../records/sources/em5-iii-notes.yaml) | Find the relevant source/observation ID; use bounded reads | 15,036 | ~3,759 |
+| [ep7.yaml](../../../records/sources/ep7.yaml) | Find the relevant source/observation ID; use bounded reads | 4,189 | ~1,048 |
+| [external-tools.yaml](../../../records/sources/external-tools.yaml) | Find the relevant source/observation ID; use bounded reads | 2,177 | ~545 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

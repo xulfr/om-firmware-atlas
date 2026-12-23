@@ -4,116 +4,70 @@ records:
   id: source.emu.readme
   title: OM-Emu scope
   summary: Model ports, patch overlays and named stand-ins.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/flatpanda/om-emu/blob/931d1a4992d5d2e97b6aece9bdb0b2c9c773f61f/README.md
   source_kind: github-file
-  upstream_repo: flatpanda/om-emu
-  revision: 931d1a4992d5d2e97b6aece9bdb0b2c9c773f61f
-  locator: README.md
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.flatpanda-om-emu
+  path: README.md
+  commit: 931d1a4992d5d2e97b6aece9bdb0b2c9c773f61f
+  last_reviewed: '2026-12-13'
 - type: source
   id: source.emu.container
   title: Acquisition and containers
   summary: Vendor API acquisition and address notation.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/docs/firmware-container.md
   source_kind: github-file
-  upstream_repo: flatpanda/om-emu
-  revision: cafd92d94126006b3099e360f188bc2bf5493c31
-  locator: docs/firmware-container.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.flatpanda-om-emu
+  path: docs/firmware-container.md
+  commit: cafd92d94126006b3099e360f188bc2bf5493c31
+  last_reviewed: '2026-11-25'
 - type: source
   id: source.emu.architecture
   title: OM-Emu architecture
   summary: Harness-driven startup, model translation and verification, including structured comparison results, and the
-    fidelity defect table; from 2026-12-02 and 2026-12-03 machine-owned time and, on E143, E146 and E147, a natively
-    scheduled DISPLAY task are defaults, while native interrupt delivery remains open.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-05'
-  url: https://github.com/flatpanda/om-emu/blob/ffb0edce1ebdd7a13db32245d03edd6ead2459e9/emu/ARCHITECTURE.md
+    fidelity defect table; from 2026-12-02 and 2026-12-03 machine-owned time and, on E143, E146 and E147, a natively scheduled
+    DISPLAY task are defaults, while native interrupt delivery remains open.
   source_kind: github-file
-  upstream_repo: flatpanda/om-emu
-  revision: ffb0edce1ebdd7a13db32245d03edd6ead2459e9
-  locator: emu/ARCHITECTURE.md
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.flatpanda-om-emu
+  path: emu/ARCHITECTURE.md
+  commit: ffb0edce1ebdd7a13db32245d03edd6ead2459e9
+  last_reviewed: '2026-12-05'
 - type: source
   id: source.emu.cores
   title: OM-1 processor roles
   summary: Scoped static analysis of several cores and external processors.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/flatpanda/om-emu/blob/24f286618c99757ac607a1d040eb980daf0a1634/docs/om1-cores-spec.md
   source_kind: github-file
-  upstream_repo: flatpanda/om-emu
-  revision: 24f286618c99757ac607a1d040eb980daf0a1634
-  locator: docs/om1-cores-spec.md
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.flatpanda-om-emu
+  path: docs/om1-cores-spec.md
+  commit: 24f286618c99757ac607a1d040eb980daf0a1634
+  last_reviewed: '2026-12-02'
 - type: source
   id: source.emu.readme-current
   title: OM-Emu overview (current)
-  summary: Current browser player, 18-port model-check coverage, native card file systems and per-model display
-    limits.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/flatpanda/om-emu/blob/931d1a4992d5d2e97b6aece9bdb0b2c9c773f61f/README.md
+  summary: Current browser player, 18-port model-check coverage, native card file systems and per-model display limits.
   source_kind: github-file
-  upstream_repo: flatpanda/om-emu
-  revision: 931d1a4992d5d2e97b6aece9bdb0b2c9c773f61f
+  repo_id: repo.flatpanda-om-emu
+  path: README.md
+  commit: 931d1a4992d5d2e97b6aece9bdb0b2c9c773f61f
   locator: 'README.md: introduction, What works today, body table'
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
   published_on: null
-  publication: public
+  last_reviewed: '2026-12-13'
   reuse_note: Attributed summary; no firmware or code imported.
 - type: source
   id: source.emu.caduceus-om3
   title: OM-Emu study of Caduceus OM-3
-  summary: OM-Emu's checks of Caduceus OM-3's E147 claims against its own image and lab, and its run of releases v0.30.4-alpha to v0.40.2.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/analysis/caduceus-om3/README.md
+  summary: OM-Emu's checks of Caduceus OM-3's E147 claims against its own image and lab, and its run of releases v0.30.4-alpha
+    to v0.40.2.
   source_kind: github-file
-  upstream_repo: flatpanda/om-emu
-  revision: cafd92d94126006b3099e360f188bc2bf5493c31
-  locator: analysis/caduceus-om3/README.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.flatpanda-om-emu
+  path: analysis/caduceus-om3/README.md
+  commit: cafd92d94126006b3099e360f188bc2bf5493c31
+  last_reviewed: '2026-11-25'
 - type: source
   id: source.emu.modelcheck-nov19
   title: OM-Emu model check on 19 November
   summary: Reported coverage for 18 ports, native card support and EVF display limits.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-20'
-  url: https://github.com/flatpanda/om-emu/blob/ccfe2e0b39b90c0880f85f1ff2b3781663154dbb/README.md
   source_kind: github-file
-  upstream_repo: flatpanda/om-emu
-  revision: ccfe2e0b39b90c0880f85f1ff2b3781663154dbb
-  locator: README.md
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-20'
+  repo_id: repo.flatpanda-om-emu
+  path: README.md
+  commit: ccfe2e0b39b90c0880f85f1ff2b3781663154dbb
   published_on: null
-  publication: public
+  last_reviewed: '2026-11-20'
   reuse_note: Attributed synthesis of upstream documentation.

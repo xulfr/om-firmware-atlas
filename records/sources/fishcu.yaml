@@ -4,196 +4,117 @@ records:
   id: source.fishcu.readme
   title: Olympus research overview
   summary: PEN-F depth, cross-model work and hardware-report policy.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-17'
-  url: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/README.md
   source_kind: github-file
-  upstream_repo: fishcu/oly_fw_analysis
-  revision: d565cb664d3bc37f883f844a3a0c9620efe018e4
-  locator: README.md
-  retrieved_on: '2026-11-17'
-  last_checked: '2026-11-17'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.fishcu-oly-fw-analysis
+  path: README.md
+  commit: d565cb664d3bc37f883f844a3a0c9620efe018e4
+  last_reviewed: '2026-11-17'
 - type: source
   id: source.fishcu.containers
   title: OE container reference
   summary: Component wrappers, transform and checksum scope.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-17'
-  url: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/format/CONTAINERS.md
   source_kind: github-file
-  upstream_repo: fishcu/oly_fw_analysis
-  revision: d565cb664d3bc37f883f844a3a0c9620efe018e4
-  locator: docs/format/CONTAINERS.md
-  retrieved_on: '2026-11-17'
-  last_checked: '2026-11-17'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.fishcu-oly-fw-analysis
+  path: docs/format/CONTAINERS.md
+  commit: d565cb664d3bc37f883f844a3a0c9620efe018e4
+  last_reviewed: '2026-11-17'
 - type: source
   id: source.fishcu.validation
   title: Validation reference
   summary: Scoped checks and alignment blind spots.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-17'
-  url: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/safety/VALIDATION.md
   source_kind: github-file
-  upstream_repo: fishcu/oly_fw_analysis
-  revision: d565cb664d3bc37f883f844a3a0c9620efe018e4
-  locator: docs/safety/VALIDATION.md
-  retrieved_on: '2026-11-17'
-  last_checked: '2026-11-17'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.fishcu-oly-fw-analysis
+  path: docs/safety/VALIDATION.md
+  commit: d565cb664d3bc37f883f844a3a0c9620efe018e4
+  last_reviewed: '2026-11-17'
 - type: source
   id: source.fishcu.reproduce
   title: Research reproduction
   summary: Exact PEN-F input identity and bounded native probes.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-17'
-  url: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/REPRODUCING.md
   source_kind: github-file
-  upstream_repo: fishcu/oly_fw_analysis
-  revision: d565cb664d3bc37f883f844a3a0c9620efe018e4
-  locator: REPRODUCING.md
-  retrieved_on: '2026-11-17'
-  last_checked: '2026-11-17'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.fishcu-oly-fw-analysis
+  path: REPRODUCING.md
+  commit: d565cb664d3bc37f883f844a3a0c9620efe018e4
+  last_reviewed: '2026-11-17'
 - type: source
   id: source.fishcu.ida
   title: IDA 4.9 profile
   summary: The specific optional tested IDA/MN103 combination.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-17'
-  url: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/tooling/ida/README.md
   source_kind: github-file
-  upstream_repo: fishcu/oly_fw_analysis
-  revision: d565cb664d3bc37f883f844a3a0c9620efe018e4
-  locator: docs/tooling/ida/README.md
-  retrieved_on: '2026-11-17'
-  last_checked: '2026-11-17'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.fishcu-oly-fw-analysis
+  path: docs/tooling/ida/README.md
+  commit: d565cb664d3bc37f883f844a3a0c9620efe018e4
+  last_reviewed: '2026-11-17'
 - type: source
   id: source.fishcu.releases
   title: PEN-F HSL releases
   summary: The two PEN-F HSL alpha releases and their stated limits.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-17'
-  url: https://github.com/fishcu/oly_fw_analysis/releases
   source_kind: github-release
-  upstream_repo: fishcu/oly_fw_analysis
-  revision: alpha-20261017
+  repo_id: repo.fishcu-oly-fw-analysis
+  newest_tag: alpha-20261017
   locator: Releases page; alpha-20261013 and alpha-20261017
-  retrieved_on: '2026-11-17'
-  last_checked: '2026-11-17'
   published_on: '2026-10-18'
-  publication: public
+  last_reviewed: '2026-11-17'
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
   id: source.fishcu.code-space
   title: Finding space for added code
   summary: How to qualify free code space; PEN-F section 3 and OM-3 1100 section tails.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-18'
-  url: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/safety/CODE_SPACE.md
   source_kind: github-file
-  upstream_repo: fishcu/oly_fw_analysis
-  revision: d565cb664d3bc37f883f844a3a0c9620efe018e4
-  locator: docs/safety/CODE_SPACE.md
-  retrieved_on: '2026-11-18'
-  last_checked: '2026-11-18'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.fishcu-oly-fw-analysis
+  path: docs/safety/CODE_SPACE.md
+  commit: d565cb664d3bc37f883f844a3a0c9620efe018e4
+  last_reviewed: '2026-11-18'
 - type: source
   id: source.fishcu.pen-f-spaces
   title: PEN-F address spaces and loaded sections
   summary: PEN-F 3101 bases, section 3 descriptor and load callback.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-18'
-  url: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/format/pen-f/ADDRESS_SPACES.md
   source_kind: github-file
-  upstream_repo: fishcu/oly_fw_analysis
-  revision: d565cb664d3bc37f883f844a3a0c9620efe018e4
-  locator: docs/format/pen-f/ADDRESS_SPACES.md
-  retrieved_on: '2026-11-18'
-  last_checked: '2026-11-18'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.fishcu-oly-fw-analysis
+  path: docs/format/pen-f/ADDRESS_SPACES.md
+  commit: d565cb664d3bc37f883f844a3a0c9620efe018e4
+  last_reviewed: '2026-11-18'
 - type: source
   id: source.fishcu.pen-f-functions
   title: PEN-F startup function and service map
   summary: PEN-F 3101 startup tasks, section loading and kernel services, with evidence per row.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-18'
-  url: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/boot/pen-f/FUNCTION_MAP.md
   source_kind: github-file
-  upstream_repo: fishcu/oly_fw_analysis
-  revision: d565cb664d3bc37f883f844a3a0c9620efe018e4
-  locator: docs/boot/pen-f/FUNCTION_MAP.md
-  retrieved_on: '2026-11-18'
-  last_checked: '2026-11-18'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.fishcu-oly-fw-analysis
+  path: docs/boot/pen-f/FUNCTION_MAP.md
+  commit: d565cb664d3bc37f883f844a3a0c9620efe018e4
+  last_reviewed: '2026-11-18'
 - type: source
   id: source.fishcu.pen-f-hsl-tables
   title: PEN-F HSL tables
   summary: PEN-F 3101 COLOR table layout, sector order and the HSL extension point.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-18'
-  url: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/color/pen-f/HSL_TABLES.md
   source_kind: github-file
-  upstream_repo: fishcu/oly_fw_analysis
-  revision: d565cb664d3bc37f883f844a3a0c9620efe018e4
-  locator: docs/color/pen-f/HSL_TABLES.md
-  retrieved_on: '2026-11-18'
-  last_checked: '2026-11-18'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.fishcu-oly-fw-analysis
+  path: docs/color/pen-f/HSL_TABLES.md
+  commit: d565cb664d3bc37f883f844a3a0c9620efe018e4
+  last_reviewed: '2026-11-18'
 - type: source
   id: source.fishcu.wifi-debug
   title: Stock SD parameters and Wi-Fi debug shell
-  summary: Enabling the stock Wi-Fi diagnostic shell via PARAMDT/CP000001.CSV (parameter 0xF971), reported physically on E-M5 III 1.7 and traced in PEN-F 3101.
-  source_refs: []
+  summary: Enabling the stock Wi-Fi diagnostic shell via PARAMDT/CP000001.CSV (parameter 0xF971), reported physically on
+    E-M5 III 1.7 and traced in PEN-F 3101.
   topics:
   - interfaces
   - tooling
-  last_reviewed: '2026-12-06'
-  url: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/protocols/pen-f/WIFI_DEBUG.md
   source_kind: github-file
-  upstream_repo: fishcu/oly_fw_analysis
-  revision: d565cb664d3bc37f883f844a3a0c9620efe018e4
-  locator: docs/protocols/pen-f/WIFI_DEBUG.md
-  retrieved_on: '2026-12-06'
-  last_checked: '2026-12-06'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.fishcu-oly-fw-analysis
+  path: docs/protocols/pen-f/WIFI_DEBUG.md
+  commit: d565cb664d3bc37f883f844a3a0c9620efe018e4
+  last_reviewed: '2026-12-06'
 - type: source
   id: source.fishcu.debug-files
   title: Other debug files and execution points
-  summary: PEN-F 3101 post-import parameter callback queue, diagnostic RAM capture parameter 0xF981, strobe cache refresh and stock sdk macro key-event replay.
-  source_refs: []
+  summary: PEN-F 3101 post-import parameter callback queue, diagnostic RAM capture parameter 0xF981, strobe cache refresh
+    and stock sdk macro key-event replay.
   topics:
   - interfaces
   - tooling
-  last_reviewed: '2026-12-06'
-  url: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/protocols/pen-f/DEBUG_FILES.md
   source_kind: github-file
-  upstream_repo: fishcu/oly_fw_analysis
-  revision: d565cb664d3bc37f883f844a3a0c9620efe018e4
-  locator: docs/protocols/pen-f/DEBUG_FILES.md
-  retrieved_on: '2026-12-06'
-  last_checked: '2026-12-06'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.fishcu-oly-fw-analysis
+  path: docs/protocols/pen-f/DEBUG_FILES.md
+  commit: d565cb664d3bc37f883f844a3a0c9620efe018e4
+  last_reviewed: '2026-12-06'
