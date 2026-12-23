@@ -122,12 +122,50 @@ def _files(path):
         yield relative, full
 
 
+MODEL_BLOCK = re.compile(r'^(\s*)[\'"]?(E\d{3})[\'"]?\s*:\s*[\[{]')
+MAPPED = re.compile(r'\s*:\s*(?:0x[0-9a-fA-F]+|null)\b')
+CONTEXT = 240
+
+
+def _context(line, match):
+    """The line, or the part of a long one around the address."""
+    text = line.strip()
+    if len(text) <= CONTEXT:
+        return text
+    at = match.start() - (len(line) - len(line.lstrip()))
+    start = max(0, min(at - CONTEXT // 2, len(text) - CONTEXT))
+    return text[start:start + CONTEXT]
+
+
+def mentions(text, relative, cameras, names):
+    """(line, address, context, cameras, scope) for each firmware address in one file.
+
+    An address means nothing without its body. In a project that covers several cameras, the file's path or
+    the per-model table around the line (`E147: { ...`) says which; otherwise every camera of the project
+    stays possible and the scope is 'project', not 'camera'."""
+    named = catalog.cameras_named(relative, names) if len(cameras) != 1 else None
+    default = (named, 'camera') if named is not None else (cameras, 'camera' if len(cameras) == 1 else 'project')
+    block = None  # (indent, cameras) of the per-model table being read
+    for number, line in enumerate(text.splitlines(), 1):
+        opened = MODEL_BLOCK.match(line) if len(cameras) != 1 else None
+        if opened:
+            block = (len(opened.group(1)), catalog.cameras_named(opened.group(2), names))
+        elif block and line.strip() and len(line) - len(line.lstrip()) <= block[0]:
+            block = None
+        where, scope = (block[1], 'camera') if block else default
+        for match in ADDRESS.finditer(line):
+            # in a table `reference address: this model's address`, the key belongs to the reference body
+            key = block is not None and MAPPED.match(line, match.end())
+            yield (number, int(match.group(1), 16), _context(line, match),
+                   '' if key else ','.join(sorted(where)), 'reference' if key else scope)
+
+
 def index(ws, entry):
     """Rebuild this repository's rows in the public index. Firmware-free by construction: only files from a
     public repository go in."""
     path = local_path(ws, entry)
     revision = head(path)
-    cameras = sorted({c for p in entry['projects'] for c in _project_cameras(p)})
+    cameras, names = cameras_of(entry), catalog._model_names()
     db = store.public_db(ws, create=True)
     count = 0
     with db:
@@ -144,11 +182,9 @@ def index(ws, entry):
             db.execute('INSERT INTO documents(repo, revision, path, kind, bytes) VALUES (?,?,?,?,?)',
                        (entry['repo'], revision, relative, full.suffix.lstrip('.') or 'text', len(data)))
             db.execute('INSERT INTO documents_fts VALUES (?,?,?)', (entry['repo'], relative, text))
-            for number, line in enumerate(text.splitlines(), 1):
-                for match in ADDRESS.finditer(line):
-                    db.execute('INSERT INTO mentions VALUES (?,?,?,?,?,?,?)', (
-                        entry['repo'], revision, relative, number, int(match.group(1), 16), line.strip()[:240],
-                        ','.join(cameras)))
+            db.executemany('INSERT INTO mentions(repo, revision, path, line, address, context, cameras, scope) '
+                           'VALUES (?,?,?,?,?,?,?,?)', ((entry['repo'], revision, relative) + row for row in
+                                                        mentions(text, relative, cameras, names)))
             count += 1
         db.execute('INSERT OR REPLACE INTO repositories VALUES (?,?,?,?,?)',
                    (entry['repo'], revision, now(), count, licence(path)))
@@ -156,11 +192,17 @@ def index(ws, entry):
     return count
 
 
-def _project_cameras(project_id):
-    for record in catalog._records('projects'):
-        if record['id'] == project_id:
-            return record.get('camera_ids') or []
-    return []
+def for_cameras(cameras):
+    """Repositories worth reading for these cameras: theirs, the general tools, and the Atlas."""
+    projects = catalog.project_cameras()
+    covered = [(entry['repo'], cameras_of(entry, projects)) for entry in catalog.research_repositories()]
+    return [repo for repo, theirs in covered if not theirs or set(theirs) & set(cameras)]
+
+
+def cameras_of(entry, projects=None):
+    """Cameras covered by the projects of one research repository."""
+    projects = catalog.project_cameras() if projects is None else projects
+    return sorted({c for p in entry['projects'] for c in projects.get(p, ())})
 
 
 def freshness(ws, names=(), remote=True):

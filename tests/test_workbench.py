@@ -14,8 +14,8 @@ from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'workbench'))
-from wb import cache, catalog, container, mcp, repos, store, toolchain  # noqa: E402
-from wb.common import Workspace, WorkbenchError  # noqa: E402
+from wb import acquire, analyse, cache, catalog, commands, container, mcp, query, repos, store, toolchain  # noqa: E402
+from wb.common import State, Workspace, WorkbenchError, write_json  # noqa: E402
 
 
 def oe_component(payload, kind=0x100, address=0x40780000):
@@ -203,12 +203,12 @@ class ResearchLinkTests(unittest.TestCase):
         db.close()
         public = store.public_db(self.ws, create=True)
         rows = [('androidfanman/caduceus-om3', 'releases/v%d/patch.json' % v, 216, 0x60518615, '"addr": "0x60518615"',
-                 'camera.om3') for v in range(5)]
+                 'camera.om3', 'camera') for v in range(5)]
         rows.append(('androidfanman/caduceus-om3', 'firmware/build.py', 34, 0x60518615, "HOOKS = {0x60518615}",
-                     'camera.om3'))
+                     'camera.om3', 'camera'))
         rows.append(('cakelesscoder/caduceus-ep7', 'notes.md', 1, 0x60518615, 'same number, other camera',
-                     'camera.ep7'))
-        public.executemany("INSERT INTO mentions VALUES (?,'r',?,?,?,?,?)", rows)
+                     'camera.ep7', 'camera'))
+        public.executemany("INSERT INTO mentions VALUES (?,'r',?,?,?,?,?,?)", rows)
         public.commit()
         public.close()
 
@@ -216,21 +216,164 @@ class ResearchLinkTests(unittest.TestCase):
         self.folder.cleanup()
 
     def test_mentions_are_camera_scoped_and_collapsed(self):
-        from wb import query
         result = query.research(self.ws, 'om3-1100', 0x60518573)
         self.assertEqual(result['raw_mentions'], 6)  # the E-P7 file is another coordinate system
         self.assertEqual(len(result['mentions']), 2)
         patch = next(m for m in result['mentions'] if m['path'].endswith('patch.json'))
         self.assertEqual(patch['copies'], 5)
 
+    def test_mentions_about_this_camera_come_before_possible_ones(self):
+        public = store.public_db(self.ws)
+        public.execute("INSERT INTO mentions VALUES ('a/many', 'r', 'x.md', 1, ?, 'maybe', 'camera.om3,camera.om5', 'project')",
+                       (0x60518615,))
+        public.commit()
+        public.close()
+        scopes = [m['scope'] for m in query.research(self.ws, 'om3-1100', 0x60518573)['mentions']]
+        self.assertEqual(scopes, ['camera', 'camera', 'project'])
+
     def test_update_maps_new_mentions_to_functions(self):
-        from wb import commands
         entry = {'repo': 'androidfanman/caduceus-om3', 'projects': ['project.caduceus-om3']}
         before = {m for m in commands._mention_set(self.ws, entry['repo']) if 'HOOKS' not in m[1]}
         with mock.patch.object(commands, '_complete', return_value=True):
             added = commands._new_mentions(self.ws, entry, before)
         self.assertEqual(added['count'], 1)
         self.assertEqual(added['items'][0]['functions'], {'om3-1100': '0x60518573'})
+
+
+def write_export(ws, slug, functions, strings=()):
+    """A finished analysis on disk without Ghidra. FUNCTIONS: (addr, end, name, string addrs[, body])."""
+    folder = ws.analysis_dir(slug)
+    (folder / 'export/decomp').mkdir(parents=True)
+    rows = [dict({'addr': f[0], 'end': f[1], 'name': f[2], 'name_source': 'DEFAULT', 'size': 16, 'fid_full': None,
+                  'fid_specific': None, 'fid_units': 0, 'indirect_calls': 0, 'callers': [], 'callees': [],
+                  'strings': list(f[3]), 'shard': 0}, **({'body': f[4]} if len(f) > 4 else {})) for f in functions]
+    texts = [{'addr': a, 'value': v, 'functions': [f[0] for f in functions if a in f[3]]} for a, v in strings]
+    for name, items in (('functions', rows), ('strings', texts), ('calls', [])):
+        (folder / 'export' / (name + '.jsonl')).write_text(''.join(json.dumps(i) + '\n' for i in items))
+    (folder / 'export/decomp/0000.c').write_text(''.join(
+        '/* @function %s %s */\nvoid %s(void) { }\n' % (f[0], f[2], f[2]) for f in functions))
+    write_json(folder / 'export/meta.json', {'program_sha256': slug, 'functions': len(rows), 'decompiled': len(rows)})
+    write_json(folder / 'inventory.json', {'camera': 'x', 'stock_sha256': 'x', 'main': {'runtime_base': '0x60021020'}})
+    state = State(ws, slug)
+    for step in ('inventory', 'analyse', 'export'):
+        state.record(step, 'done', 'key')
+
+
+def index(ws, *slugs):
+    return commands.cmd_index(ws, commands._Args(firmware=list(slugs), camera=None, repo=None, no_research=True,
+                                                 no_gortex=True, firmware_graph=False))['private']
+
+
+class WorkspaceCase(unittest.TestCase):
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.ws = Workspace(folder.name)
+
+
+class StaleIndexTests(WorkspaceCase):
+    ONE = [('0x60021020', '0x60021030', 'one', ())]
+
+    def test_restored_firmware_is_indexed_whatever_its_saved_state_says(self):
+        for slug in ('om3-1100', 'om5-1200'):
+            write_export(self.ws, slug, self.ONE)
+            State(self.ws, slug).record('index', 'done', slug + ':1')  # as saved by an older workbench
+        index(self.ws, 'om3-1100', 'om5-1200')
+        self.assertEqual(set(query.coverage(self.ws)), {'om3-1100', 'om5-1200'})
+        self.assertEqual(index(self.ws, 'om3-1100'), {'om3-1100': 'up to date'})
+
+    def test_new_atlas_records_reach_an_indexed_firmware(self):
+        write_export(self.ws, 'om3-1100', self.ONE)
+        with mock.patch.object(catalog, 'address_records', return_value=[]):
+            index(self.ws, 'om3-1100')
+        record = {'address': '0x60021024', 'record_id': 'reference.new', 'category': 'function', 'title': 'New', 'path': 'p'}
+        with mock.patch.object(catalog, 'address_records', return_value=[record]):
+            self.assertIn('1 Atlas links changed', index(self.ws, 'om3-1100')['om3-1100'])
+            self.assertEqual(index(self.ws, 'om3-1100')['om3-1100'], 'up to date')
+        self.assertEqual(query.function(self.ws, 'om3-1100', 'one')['atlas'][0]['record_id'], 'reference.new')
+
+
+class FailureTests(WorkspaceCase):
+    def test_one_unreachable_download_does_not_stop_the_others(self):
+        target = dict(catalog.targets()['om3-1100'])
+        with mock.patch.object(acquire, 'offered', side_effect=urllib.error.URLError('offline')), \
+                mock.patch.object(Path, 'home', return_value=self.ws.root):
+            step = analyse.run_target(self.ws, target)['steps']['acquire']
+        self.assertEqual(step['status'], 'failed')
+        self.assertIn('offline', step['error'])
+
+    def test_incomplete_setup_exits_with_an_error(self):
+        args = commands._Args(firmware=['om3-1100'], camera=None, force=False, no_cache=True, stock_dir=None,
+                              no_download=True, threads=None, jobs=1, save=False, no_research=True, no_gortex=True,
+                              firmware_graph=False)
+        with mock.patch.object(toolchain, 'ensure_ghidra'), mock.patch.object(Path, 'home', return_value=self.ws.root):
+            report, code = commands.cmd_setup(self.ws, args)
+        self.assertEqual(code, 1)
+        self.assertIn('acquire', report['firmware']['om3-1100']['incomplete'])
+
+    def test_saving_what_was_never_analysed_is_an_error(self):
+        args = commands._Args(action='save', firmware=['om3-1100'], camera=None)
+        with self.assertRaisesRegex(WorkbenchError, 'om3-1100'):
+            commands.cmd_cache(self.ws, args)
+
+
+class SearchTests(WorkspaceCase):
+    def test_best_match_comes_first(self):
+        db = store.public_db(self.ws, create=True)
+        db.execute("INSERT INTO documents_fts VALUES ('a/a', 'aside.md', ?)", ('filler words ' * 200 + 'boot loop',))
+        db.execute("INSERT INTO documents_fts VALUES ('b/b', 'about.md', 'boot loop: why the boot loop happens')")
+        db.commit()
+        db.close()
+        hits = query.search(self.ws, 'boot loop', 'research')['hits']
+        self.assertEqual([h['path'] for h in hits], ['about.md', 'aside.md'])
+
+    def test_a_string_with_many_users_here_is_no_anchor(self):
+        write_export(self.ws, 'om3-1100', [('0x60021020', '0x60021030', 'one', ['0x60030000']),
+                                           ('0x60021040', '0x60021050', 'two', ['0x60030000', '0x60030020'])],
+                     [('0x60030000', 'shared message'), ('0x60030020', 'own message')])
+        write_export(self.ws, 'om5-1200', [('0x60021060', '0x60021070', 'other', ['0x60030000', '0x60030020'])],
+                     [('0x60030000', 'shared message'), ('0x60030020', 'own message')])
+        index(self.ws, 'om3-1100', 'om5-1200')
+        self.assertEqual(query.equivalents(self.ws, 'om3-1100', 'one')['candidates'], [])
+        self.assertEqual(query.equivalents(self.ws, 'om3-1100', 'two')['candidates'][0]['evidence'],
+                         ['string-anchor: own message'])
+
+    def test_split_function_owns_only_its_parts(self):
+        write_export(self.ws, 'om3-1100', [
+            ('0x60021020', '0x60021210', 'split', (), [['0x60021020', '0x60021030'], ['0x60021200', '0x60021210']]),
+            ('0x60021100', '0x60021110', 'inner', ())])
+        index(self.ws, 'om3-1100')
+        db = store.private_db(self.ws)
+        self.addCleanup(db.close)
+        owners = [store.containing(db, 'om3-1100', a) for a in (0x60021024, 0x60021104, 0x60021204, 0x60021180)]
+        self.assertEqual(owners, [0x60021020, 0x60021100, 0x60021020, None])
+
+
+class MentionScopeTests(unittest.TestCase):
+    """An address belongs to the body its file or table is about, not to every camera of the project."""
+    CAMERAS = ['camera.om3', 'camera.om5', 'camera.om5-ii']
+
+    def scan(self, text, path='notes.md', cameras=None):
+        return [(hex(m[1]), m[3], m[4]) for m in
+                repos.mentions(text, path, self.CAMERAS if cameras is None else cameras, catalog._model_names())]
+
+    def test_per_model_table(self):
+        text = 'T = {\n  E147: {\n    0x60000001: 0x60000002, 0x60000003: null,\n  },\n  E148: { a: 0x60000004 },\n};\n0x60000005\n'
+        self.assertEqual(self.scan(text), [
+            ('0x60000001', '', 'reference'), ('0x60000002', 'camera.om3', 'camera'), ('0x60000003', '', 'reference'),
+            ('0x60000004', 'camera.om5-ii', 'camera'), ('0x60000005', ','.join(self.CAMERAS), 'project')])
+
+    def test_path_names_the_body(self):
+        for path, camera in (('fw/om5ii/layout.ld', 'camera.om5-ii'), ('fw/om5/layout.ld', 'camera.om5'),
+                             ('src/om5m2/fw.ld', 'camera.om5-ii'), ('maps/E143.json', '')):
+            self.assertEqual(self.scan('0x60000001', path), [('0x60000001', camera, 'camera')], path)
+        self.assertEqual(self.scan('0x60000001', 'E143.md', ['camera.om3']), [('0x60000001', 'camera.om3', 'camera')])
+
+    def test_long_lines_show_the_address(self):
+        line = 'x' * 5000 + ' 0x60000001 ' + 'y' * 5000
+        context = next(repos.mentions(line, 'a.json', ['camera.om3'], []))[2]
+        self.assertIn('0x60000001', context)
+        self.assertLessEqual(len(context), repos.CONTEXT)
 
 
 class ToolchainTests(unittest.TestCase):
@@ -304,6 +447,22 @@ class McpTests(unittest.TestCase):
             self.assertEqual([r['id'] for r in replies], [1, 2, 3])
             self.assertIn('wb_equivalents', {t['name'] for t in replies[1]['result']['tools']})
             self.assertTrue(replies[2]['result']['isError'])  # no index in an empty workspace: an error, not a crash
+
+    def test_every_failure_answers_its_own_request(self):
+        with tempfile.TemporaryDirectory() as folder:
+            ws = Workspace(folder)
+            store.public_db(ws, create=True).close()
+            call = {'jsonrpc': '2.0', 'id': 7, 'method': 'tools/call', 'params': {
+                'name': 'wb_search', 'arguments': {'text': 'boot AND', 'scope': 'research'}}}
+            stdout = io.StringIO()
+            with mock.patch.object(query, 'pseudocode', side_effect=RuntimeError('broken')), \
+                    mock.patch.object(sys, 'stderr', io.StringIO()):
+                mcp.serve(ws, io.StringIO('\n'.join((json.dumps(call), json.dumps(dict(call, id=8, params={
+                    'name': 'wb_code', 'arguments': {'fw': 'x', 'what': 'y'}})), '{not json')) + '\n'), stdout)
+            replies = [json.loads(line) for line in stdout.getvalue().splitlines()]
+            self.assertEqual([r['id'] for r in replies], [7, 8, None])
+            self.assertIn('search syntax', replies[0]['result']['content'][0]['text'])
+            self.assertEqual(replies[2]['error']['code'], -32700)
 
 
 if __name__ == '__main__':

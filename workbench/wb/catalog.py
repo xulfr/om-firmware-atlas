@@ -162,5 +162,31 @@ def research_repositories():
     return sorted(repos.values(), key=lambda r: r['repo'].lower())
 
 
+def project_cameras():
+    """{project id: [camera ids]} for every project record."""
+    return {r['id']: r.get('camera_ids') or [] for r in _records('projects')}
+
+
+def _model_names():
+    """[(camera id, pattern)]: how a path or a table key names a body (E148, om5-ii, om5ii, om5m2)."""
+    marks = {'ii': '(?:ii|m(?:k|ark)?-?2)', 'iii': '(?:iii|m(?:k|ark)?-?3)', 'iv': '(?:iv|m(?:k|ark)?-?4)'}
+    names = []
+    for camera in cameras().values():
+        parts = re.findall(r'[a-z]+|\d+', slug(camera['id']))
+        body = '[-_ ]?'.join(marks.get(p, p) if i else p for i, p in enumerate(parts))
+        later = '' if parts[-1] in marks else r'(?![-_ ]?(?:i+v?|m(?:k|ark)?-?\d)(?![a-z0-9]))'  # om5 is not om5-ii
+        codes = ''.join('|' + code.lower() for code in camera.get('model_codes') or [])
+        names.append((camera['id'], re.compile(r'(?<![a-z0-9])(?:%s%s%s)(?![a-z0-9])' % (body, later, codes))))
+    return names
+
+
+def cameras_named(text, names=None):
+    """Cameras TEXT (a path or table key) names, or None when it names no body. An E-code the Atlas has no
+    camera for gives an empty set: it is about a body, but none of these."""
+    text = text.lower()
+    found = {camera for camera, pattern in names or _model_names() if pattern.search(text)}
+    return found if found or re.search(r'(?<![a-z0-9])e\d{3}(?![a-z0-9])', text) else None
+
+
 def repo_path(entry):
     return Path(entry['repo'].replace('/', '__'))

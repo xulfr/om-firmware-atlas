@@ -12,10 +12,12 @@ Candidates and leads are not verified equivalence or evidence: confirm in Ghidra
 import collections
 import json
 import re
+import sqlite3
 
-from . import catalog, store
+from . import catalog, repos, store
 from .common import WorkbenchError
 
+ATLAS_REPO = 'xulfr/om-firmware-atlas'
 PATCH_PATH = re.compile(r'(patch|hook|edit|release|mods?[/_.]|asm|\.s$|\.S$|build)', re.I)
 
 
@@ -72,7 +74,7 @@ def function(ws, fw, what, limit=25):
             'SELECT printf("0x%08x", addr), record_id, category, title, path, relation FROM atlas_links '
             'WHERE fw=? AND function=?', (fw, entry))],
     }
-    result['research'] = research(ws, fw, entry, row[3], db=db)['mentions'][:limit]
+    result['research'] = research(ws, fw, entry, db=db)['mentions'][:limit]
     result['equivalents'] = equivalents(ws, fw, entry, db=db)['candidates'][:limit]
     if row[7]:
         result['note'] = 'has %d indirect calls: callees through pointers are missing from the call list' % row[7]
@@ -111,8 +113,9 @@ def equivalents(ws, fw, entry, db=None, others=None):
         'SELECT value FROM strings WHERE fw=? AND addr IN (%s)' % ','.join('?' * len(json.loads(row[3]))),
         [fw] + [int(s, 16) for s in json.loads(row[3])])] if json.loads(row[3]) else []
     for value in values:
-        if len(value) < 8:
-            continue
+        own_users = db.execute('SELECT functions FROM strings WHERE value=? AND fw=?', (value, fw)).fetchall()
+        if len(value) < 8 or {f for (fs,) in own_users for f in json.loads(fs)} != {_addr(entry)}:
+            continue  # an anchor needs one user on each side: a string shared here identifies nothing
         users = db.execute('SELECT fw, functions FROM strings WHERE value=? AND fw!=?', (value, fw)).fetchall()
         for other, functions in users:
             funcs = json.loads(functions)
@@ -165,40 +168,43 @@ def callpath(ws, fw, source, target, depth=6):
     return {'firmware': fw, 'provenance': 'ghidra', 'path': [{'addr': _addr(a), 'name': names.get(a)} for a in reversed(path)]}
 
 
-def _camera_matches(fw, cameras):
-    camera = catalog.targets()[fw]['camera_id']
-    return not cameras or camera in cameras.split(',')
+def _camera(fw):
+    target = catalog.targets().get(fw)
+    if not target:
+        raise WorkbenchError('unknown firmware %s; known: %s' % (fw, ', '.join(sorted(catalog.targets()))))
+    return target['camera_id']
 
 
-def research(ws, fw, entry, end=None, db=None, patches_only=False):
-    """Public research that mentions an address inside this function, for this firmware's camera."""
+def research(ws, fw, entry, db=None, patches_only=False):
+    """Public research that mentions an address inside this function, for this firmware's camera. Mentions
+    whose file or table is about this camera come first; `scope: project` ones may be about another."""
     own = db is None
     db = db or store.private_db(ws)
-    if end is None:
-        row = db.execute('SELECT end FROM functions WHERE fw=? AND addr=?', (fw, entry)).fetchone()
-        end = row[0] if row else entry
+    camera = _camera(fw)
     try:
         public = store.public_db(ws)
     except WorkbenchError:
         return {'mentions': [], 'note': 'public research index not built'}
-    camera = catalog.targets()[fw]['camera_id']
-    rows = public.execute('SELECT repo, revision, path, line, address, context, cameras FROM mentions '
-                          'WHERE address BETWEEN ? AND ? ORDER BY repo, path, line', (entry, end or entry)).fetchall()
+    rows = [row for start, end in store.body(db, fw, entry) or [(entry, entry)] for row in public.execute(
+        'SELECT repo, revision, path, line, address, context, cameras, scope FROM mentions '
+        'WHERE address BETWEEN ? AND ? ORDER BY repo, path, line', (start, end))]
+    rows.sort(key=lambda r: r[7] != 'camera')  # stable: repository order within each scope
     mentions = []
-    for repo, revision, path, line, address, context, cameras in rows:
-        scoped = camera in (cameras or '').split(',')
-        if not scoped and repo != 'xulfr/om-firmware-atlas':
+    for repo, revision, path, line, address, context, cameras, scope in rows:
+        if camera not in (cameras or '').split(',') and not (repo == ATLAS_REPO and scope != 'camera'):
             continue  # an address in another camera's project is a different coordinate system
+        if store.containing(db, fw, address) not in (entry, None):
+            continue  # another function between the parts of this one
         if patches_only and not PATCH_PATH.search(path):
             continue
         mentions.append({'repo': repo, 'revision': revision[:12] if revision else None, 'path': path, 'line': line,
                          'address': _addr(address), 'context': context,
-                         'relation': 'text-mention', 'camera_scoped': scoped})
+                         'relation': 'text-mention', 'scope': scope or 'project', 'camera_scoped': scope == 'camera'})
     public.close()
     if own:
         db.close()
-    # One row per distinct (repo, line text): the same patch line in every release's patch.json, or two
-    # addresses on one line, collapse into one mention that lists where else it appears.
+    # One row per distinct (repo, text): the same patch line in every release's patch.json, or two addresses
+    # on one short line, collapse into one mention that lists where else it appears.
     collapsed = collections.OrderedDict()
     for m in mentions:
         key = (m['repo'], m['context'])
@@ -224,17 +230,28 @@ def _fts(text):
 
 
 def search(ws, text, scope='decomp', fw=None, limit=20):
-    text = _fts(text)
+    """Best matches first. FW limits research to the repositories whose projects cover its camera."""
+    try:
+        return _search(ws, _fts(text), scope, fw, limit)
+    except sqlite3.OperationalError as exc:
+        raise WorkbenchError('search syntax: %s (quote phrases, e.g. \'"LOOKS.BIN"\')' % exc)
+
+
+def _search(ws, text, scope, fw, limit):
     if scope == 'research':
+        wanted = repos.for_cameras({_camera(fw)}) if fw else []
         db = store.public_db(ws)
         rows = db.execute('SELECT repo, path, snippet(documents_fts, 2, "[", "]", "...", 12) FROM documents_fts '
-                          'WHERE documents_fts MATCH ? LIMIT ?', (text, limit)).fetchall()
+                          'WHERE documents_fts MATCH ?' + (' AND repo IN (%s)' % ','.join('?' * len(wanted))
+                                                           if fw else '') + ' ORDER BY rank LIMIT ?',
+                          [text] + wanted + [limit]).fetchall()
         db.close()
         return {'scope': scope, 'hits': [{'repo': r, 'path': p, 'snippet': s} for r, p, s in rows]}
     db = store.private_db(ws)
     if scope == 'strings':
         rows = db.execute('SELECT fw, addr, value FROM strings_fts WHERE strings_fts MATCH ?' +
-                          (' AND fw=?' if fw else '') + ' LIMIT ?', (text, fw, limit) if fw else (text, limit)).fetchall()
+                          (' AND fw=?' if fw else '') + ' ORDER BY rank LIMIT ?',
+                          (text, fw, limit) if fw else (text, limit)).fetchall()
         hits = []
         for f, addr, value in rows:
             users = db.execute('SELECT functions FROM strings WHERE fw=? AND addr=?', (f, int(addr, 16))).fetchone()
@@ -242,7 +259,7 @@ def search(ws, text, scope='decomp', fw=None, limit=20):
         db.close()
         return {'scope': scope, 'hits': hits}
     rows = db.execute('SELECT fw, addr, name, snippet(decomp, 3, "[", "]", "...", 16) FROM decomp WHERE decomp MATCH ?'
-                      + (' AND fw=?' if fw else '') + ' LIMIT ?', (text, fw, limit) if fw else (text, limit)).fetchall()
+                      + (' AND fw=?' if fw else '') + ' ORDER BY rank LIMIT ?', (text, fw, limit) if fw else (text, limit)).fetchall()
     db.close()
     return {'scope': scope, 'provenance': 'ghidra-decompiler (inferred)',
             'hits': [{'firmware': f, 'addr': a, 'name': n, 'snippet': s} for f, a, n, s in rows]}

@@ -13,6 +13,7 @@ interrupted step is redone from its start.
 """
 import json
 import os
+from pathlib import Path
 import shutil
 import subprocess
 import time
@@ -72,7 +73,7 @@ def marker(text, name):
 
 
 def inventory(ws, target, stock):
-    data = open(stock['path'], 'rb').read()
+    data = Path(stock['path']).read_bytes()
     components, error = container.parse(data)
     mains = [c for c in components if c['kind'] == target['main_kind']]
     result = {'schema': 'om-workbench-inventory/1', 'firmware': target['id'], 'record': target['record_id'],
@@ -190,9 +191,10 @@ def run_target(ws, target, stock_dirs=(), download=True, export=True, threads=No
                 state.record('export', 'done', export_key, seconds=round(seconds), **{
                     k: meta[k] for k in ('functions', 'instructions', 'calls', 'strings', 'fid_hashed',
                                          'decompiled', 'decompile_failed', 'program_sha256')})
-    except WorkbenchError as exc:
+    except (WorkbenchError, OSError, ValueError, IndexError, subprocess.SubprocessError) as exc:
+        # one body's bad file or failed step is recorded here and never stops the others
         step = next((s for s, v in state.data['steps'].items() if v.get('status') == 'running'), 'acquire')
-        state.record(step, 'failed', None, error=str(exc))
+        state.record(step, 'failed', None, error=str(exc) or type(exc).__name__)
         log('%s: %s failed: %s' % (slug, step, exc))
     return state.data
 
