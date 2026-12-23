@@ -12,10 +12,29 @@ Model E126
 <span id="features"></span><span id="projects"></span>
 
 
-No community firmware release is catalogued for this camera.
+There is no finished firmware release to download for this camera yet. [See what is being worked on](#in-development).
+
+**[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
+{ .install-note }
 
 ## In development { #in-development }
 
 ### E-PL8 film simulations { #epl8-film-simulations }
+
+Film looks and film-style effects in place of the PEN E-PL8's Art Filters.
+
+- **Film looks.** 14 slots with looks such as Provia, Velvia, Classic Chrome, Acros and Kodak Gold.
+- **Film-style effects.** Instant-film frames, film edges, light leaks, expired film, halation and a date stamp, usable with every look.
+
+No release is published, so you build this yourself.
+
+[Install guide](https://github.com/myxro/Olympus-E-PL8-firmware-modifying/blob/main/README.md#install){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You must already have the official firmware file, then you run one command.
+- **Going back to stock.** Copy the official file to the card and update the same way. Keep a card with it ready before you start. [Steps for going back](https://github.com/myxro/Olympus-E-PL8-firmware-modifying/blob/main/README.md#recovery)
+
+</div>
 
 [Full project details](../projects/epl8-film-simulations.md#for-epl8)

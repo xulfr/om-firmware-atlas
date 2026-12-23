@@ -12,10 +12,12 @@ Model E146
 <span id="features"></span><span id="projects"></span>
 
 
-No community firmware release is catalogued for this camera.
+There is no finished firmware release to download for this camera yet. [See what is being worked on](#in-development).
 
 ## In development { #in-development }
 
 ### OM Startrack { #om-startrack }
+
+Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
 
 [Full project details](../projects/om-startrack.md#for-om1-ii)

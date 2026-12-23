@@ -13,6 +13,8 @@
     "text": {"type": "string", "minLength": 1},
     "date": {"type": "string", "format": "date"},
     "link": {"type": "object", "additionalProperties": false, "required": ["label", "url"], "properties": {"label": {"$ref": "#/$defs/text"}, "url": {"type": "string", "format": "uri"}}},
+    "repo_id": {"type": "string", "pattern": "^repo\\.[a-z0-9][a-z0-9.-]*$"},
+    "commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
     "hash": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
     "review_status": {"enum": ["draft", "verified"]},
     "base": {
@@ -74,6 +76,13 @@
             "required": ["camera_id", "note"], "properties": {
               "camera_id": {"type": "string"}, "note": {"$ref": "#/$defs/text"}
             }}},
+          "install_guides": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false,
+            "required": ["camera_id", "firmware_id", "url", "effort", "needs", "going_back", "checked_on"], "properties": {
+              "camera_id": {"type": "string"}, "firmware_id": {"type": "string"}, "url": {"type": "string", "format": "uri"},
+              "effort": {"enum": ["easy", "some-setup", "expert"]},
+              "needs": {"$ref": "#/$defs/text"}, "going_back": {"$ref": "#/$defs/text"},
+              "going_back_url": {"type": "string", "format": "uri"}, "checked_on": {"$ref": "#/$defs/date"}
+            }}},
           "description": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/text"}},
           "goals": {"type": "array", "items": {"$ref": "#/$defs/text"}},
           "maintainers": {"type": "array", "items": {"$ref": "#/$defs/link"}},
@@ -86,19 +95,6 @@
               "capability_id": {"type": ["string", "null"]},
               "spotlight_until": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
               "review_status": {"$ref": "#/$defs/review_status"}
-            }}},
-          "releases": {"type": "array", "items": {"type": "object", "additionalProperties": false,
-            "required": ["tag", "title", "date", "url", "prerelease", "camera_ids", "highlights", "source_ref"], "properties": {
-              "tag": {"$ref": "#/$defs/text"}, "title": {"$ref": "#/$defs/text"}, "date": {"$ref": "#/$defs/date"},
-              "url": {"type": "string", "format": "uri"}, "prerelease": {"type": "boolean"},
-              "camera_ids": {"$ref": "#/$defs/ids"}, "highlights": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/text"}},
-              "camera_limits": {"type": "object", "minProperties": 1, "additionalProperties": {"enum": ["reported-not-working", "features-unspecified"]}},
-              "installation": {"type": "object", "minProperties": 1, "additionalProperties": {
-                "type": "object", "required": ["firmware_id", "url"], "additionalProperties": false,
-                "properties": {"firmware_id": {"type": "string"}, "url": {"type": "string", "format": "uri"}}
-              }},
-              "warning": {"$ref": "#/$defs/text"}, "source_ref": {"type": "string"},
-              "removed_upstream": {"$ref": "#/$defs/date"}
             }}},
           "images": {"type": "array", "items": {"type": "object", "additionalProperties": false,
             "required": ["path", "alt", "caption", "credit"], "properties": {
@@ -152,24 +148,86 @@
     "source": {
       "allOf": [
         {"$ref": "#/$defs/base"},
-        {"required": ["url", "source_kind", "upstream_repo", "revision", "locator", "retrieved_on", "last_checked", "publication", "reuse_note"], "properties": {
+        {"required": ["source_kind"], "properties": {
           "type": {"const": "source"}, "id": {"pattern": "^source\\."},
-          "url": {"type": "string", "format": "uri"},
           "source_kind": {"enum": ["github-file", "github-release", "github-comment", "web-page", "discord"]},
-          "upstream_repo": {"type": ["string", "null"]}, "revision": {"type": ["string", "null"]},
+          "repo_id": {"$ref": "#/$defs/repo_id"},
+          "path": {"$ref": "#/$defs/text"}, "section": {"$ref": "#/$defs/text"},
+          "commit": {"$ref": "#/$defs/commit"},
+          "tracked_ref": {"type": "string", "pattern": "^[A-Za-z0-9._/-]+$"},
+          "tag": {"$ref": "#/$defs/text"}, "newest_tag": {"$ref": "#/$defs/text"},
+          "url": {"type": "string", "format": "uri"}, "revision": {"$ref": "#/$defs/text"},
           "locator": {"$ref": "#/$defs/text"}, "retrieved_on": {"$ref": "#/$defs/date"},
           "last_checked": {"$ref": "#/$defs/date"}, "published_on": {"type": ["string", "null"], "format": "date"},
+          "removed_upstream": {"$ref": "#/$defs/date"},
           "publication": {"enum": ["public", "authorised-summary"]}, "reuse_note": {"$ref": "#/$defs/text"},
           "content_sha256": {"$ref": "#/$defs/hash"},
-          "tracked_ref": {"type": "string", "pattern": "^[A-Za-z0-9._/-]+$"},
-          "removed_upstream": {"$ref": "#/$defs/date"},
           "server": {"$ref": "#/$defs/text"},
           "channel": {"$ref": "#/$defs/text"},
           "message_date": {"$ref": "#/$defs/date"},
           "author_handle": {"$ref": "#/$defs/text"},
           "message_url": {"type": "string", "format": "uri"}
-        }}
+        }},
+        {"if": {"properties": {"source_kind": {"const": "github-file"}}},
+         "then": {"required": ["repo_id", "path", "commit"], "properties": {"url": false, "revision": false, "tag": false, "newest_tag": false}}},
+        {"if": {"properties": {"source_kind": {"const": "github-release"}}},
+         "then": {"required": ["repo_id"], "oneOf": [{"required": ["tag"]}, {"required": ["newest_tag"]}],
+                  "properties": {"url": false, "revision": false, "path": false, "commit": false, "section": false}}},
+        {"if": {"properties": {"source_kind": {"enum": ["github-comment", "web-page", "discord"]}}},
+         "then": {"required": ["url"], "properties": {"path": false, "commit": false, "section": false, "tag": false, "newest_tag": false}}}
       ], "unevaluatedProperties": false
+    },
+    "repo": {
+      "type": "object", "additionalProperties": false,
+      "required": ["type", "id", "full_name", "listing", "project_ids", "licences", "screening"],
+      "properties": {
+        "type": {"const": "repo"}, "id": {"$ref": "#/$defs/repo_id"},
+        "full_name": {"type": "string", "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$"},
+        "former_names": {"$ref": "#/$defs/ids"},
+        "listing": {"enum": ["candidate", "listed", "declined", "gone"]},
+        "project_ids": {"$ref": "#/$defs/ids"},
+        "fork_of": {"type": "object", "additionalProperties": false, "required": ["full_name"], "properties": {
+          "full_name": {"$ref": "#/$defs/text"}, "branch": {"$ref": "#/$defs/text"}}},
+        "licences": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["covers", "spdx"], "properties": {
+          "covers": {"$ref": "#/$defs/text"}, "spdx": {"type": ["string", "null"]}, "note": {"$ref": "#/$defs/text"}}}},
+        "screening": {"type": "object", "additionalProperties": false, "required": ["files", "releases", "checked_on", "basis"], "properties": {
+          "files": {"type": ["boolean", "null"]}, "releases": {"type": ["boolean", "null"]},
+          "checked_on": {"type": ["string", "null"], "format": "date"}, "basis": {"$ref": "#/$defs/text"}}},
+        "watch": {"type": "object", "additionalProperties": false, "required": ["branches", "docs", "threads"], "properties": {
+          "branches": {"$ref": "#/$defs/ids"}, "docs": {"$ref": "#/$defs/ids"},
+          "threads": {"type": "array", "uniqueItems": true, "items": {"type": "integer"}}}},
+        "found": {"type": "object", "additionalProperties": false, "required": ["date", "via"], "properties": {
+          "date": {"$ref": "#/$defs/date"}, "via": {"$ref": "#/$defs/text"}}},
+        "about": {"$ref": "#/$defs/text"},
+        "audience": {"type": "array", "uniqueItems": true, "items": {"enum": ["owners", "developers"]}},
+        "likely_cameras": {"$ref": "#/$defs/ids"},
+        "last_commit": {"$ref": "#/$defs/date"},
+        "test_claim": {"type": "object", "additionalProperties": false, "required": ["level", "basis"], "properties": {
+          "level": {"enum": ["camera-tested", "emulator-only", "untested", "do-not-install", "not-stated", "not-applicable"]},
+          "basis": {"$ref": "#/$defs/text"}}},
+        "next_step": {"$ref": "#/$defs/text"}
+      },
+      "allOf": [
+        {"if": {"properties": {"listing": {"const": "candidate"}}}, "then": {"required": ["found", "about", "audience", "test_claim", "next_step"]}},
+        {"if": {"properties": {"listing": {"const": "listed"}}}, "then": {"properties": {"project_ids": {"minItems": 1}}}}
+      ]
+    },
+    "release": {
+      "type": "object", "additionalProperties": false,
+      "required": ["type", "id", "project_id", "tag", "title", "date", "prerelease", "camera_ids", "highlights", "source_ref"],
+      "properties": {
+        "type": {"const": "release"}, "id": {"type": "string", "pattern": "^release\\.[a-z0-9][a-z0-9.-]*$"},
+        "project_id": {"type": "string", "pattern": "^project\\."},
+        "tag": {"$ref": "#/$defs/text"}, "title": {"$ref": "#/$defs/text"}, "date": {"$ref": "#/$defs/date"},
+        "prerelease": {"type": "boolean"}, "removed_upstream": {"$ref": "#/$defs/date"},
+        "camera_ids": {"$ref": "#/$defs/ids"}, "highlights": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/text"}},
+        "camera_limits": {"type": "object", "minProperties": 1, "additionalProperties": {"enum": ["reported-not-working", "features-unspecified"]}},
+        "installation": {"type": "object", "minProperties": 1, "additionalProperties": {
+          "type": "object", "required": ["firmware_id", "url"], "additionalProperties": false,
+          "properties": {"firmware_id": {"type": "string"}, "url": {"type": "string", "format": "uri"}}
+        }},
+        "warning": {"$ref": "#/$defs/text"}, "source_ref": {"type": "string"}
+      }
     },
     "community": {
       "allOf": [
@@ -186,7 +244,7 @@
     "reference": {
       "allOf": [
         {"$ref": "#/$defs/base"},
-        {"required": ["category", "camera_ids", "firmware_ids", "note", "observations", "conflicts", "upstream_detail"], "properties": {
+        {"required": ["category", "firmware_ids", "note", "observations", "conflicts"], "properties": {
           "type": {"const": "reference"}, "id": {"pattern": "^reference\\."},
           "title": {"type": "string", "minLength": 1, "maxLength": 90},
           "summary": {"type": "string", "minLength": 1, "maxLength": 200},
@@ -221,7 +279,8 @@
               "author_handle": {"$ref": "#/$defs/text"},
               "message_url": {"type": "string", "format": "uri"}
             }}},
-          "upstream_detail": {"type": ["string", "null"], "format": "uri", "pattern": "^https://"},
+          "detail": {"type": "object", "additionalProperties": false, "required": ["source_ref"], "properties": {
+            "source_ref": {"type": "string", "pattern": "^source\\."}, "section": {"$ref": "#/$defs/text"}}},
           "review_status": {"$ref": "#/$defs/review_status"}
         }}
       ], "unevaluatedProperties": false
@@ -229,7 +288,7 @@
     "record": {"oneOf": [
       {"$ref": "#/$defs/camera"}, {"$ref": "#/$defs/firmware"}, {"$ref": "#/$defs/project"},
       {"$ref": "#/$defs/capability"}, {"$ref": "#/$defs/evidence"}, {"$ref": "#/$defs/source"}, {"$ref": "#/$defs/community"},
-      {"$ref": "#/$defs/reference"}
+      {"$ref": "#/$defs/reference"}, {"$ref": "#/$defs/repo"}, {"$ref": "#/$defs/release"}
     ]}
   }
 }

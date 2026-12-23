@@ -4,31 +4,17 @@ records:
   id: source.cem5ii.readme
   title: Caduceus for E-M5 Mark II overview and install
   summary: Features, install steps, stock file hashes, use, lens results and going back to stock.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-23'
-  url: https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/92db794e880e0315063d75520632d71485cefedd/README.md
   source_kind: github-file
-  upstream_repo: yogihybo/Olympus-EM5ii-Firmware
-  revision: 92db794e880e0315063d75520632d71485cefedd
-  locator: README.md
-  retrieved_on: '2026-12-23'
-  last_checked: '2026-12-23'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.yogihybo-olympus-em5ii-firmware
+  path: README.md
+  commit: 92db794e880e0315063d75520632d71485cefedd
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.cem5ii.changelog
   title: Caduceus for E-M5 Mark II changelog
   summary: Changes in each version, including 1.1.2 and the 1.2.0 test versions.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-23'
-  url: https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/92db794e880e0315063d75520632d71485cefedd/CHANGELOG.md
   source_kind: github-file
-  upstream_repo: yogihybo/Olympus-EM5ii-Firmware
-  revision: 92db794e880e0315063d75520632d71485cefedd
-  locator: CHANGELOG.md
-  retrieved_on: '2026-12-23'
-  last_checked: '2026-12-23'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.yogihybo-olympus-em5ii-firmware
+  path: CHANGELOG.md
+  commit: 92db794e880e0315063d75520632d71485cefedd
+  last_reviewed: '2026-12-23'

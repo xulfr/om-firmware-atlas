@@ -10,7 +10,7 @@ Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
 
 <div class="cta-row" markdown="1">
 
-[Read the PEN E-P1 install guide](https://github.com/Ilia/pen-ep-mods/blob/3add2f36403f260405cb98a8dfdec47cfe79816a/README.md#quick-start){ .btn .btn-primary }
+[Read the PEN E-P1 install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start){ .btn .btn-primary }
 [Project home](https://github.com/Ilia/pen-ep-mods){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/Ilia/pen-ep-mods/issues){ .btn .btn-ghost }
 
@@ -30,7 +30,7 @@ Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
 **For this camera:** 4 features, including Stabiliser off, Film looks and Focus peaking and zebra.
 { .card-for }
 
-**Get it:** [e-p1-v2.6](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6), 8 Dec 2026 · [Install guide](https://github.com/Ilia/pen-ep-mods/blob/3add2f36403f260405cb98a8dfdec47cfe79816a/README.md#quick-start)
+**Get it:** [e-p1-v2.6](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6), 8 Dec 2026 · [Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start)
 { .card-get }
 
 [Mods and installation](../cameras/ep1.md) · [Test results](../research/ep1.md#evidence)

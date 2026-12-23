@@ -8,9 +8,10 @@ Separate original OM-5 and Mark II work, strict builders and failures.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-om5.yaml](../../../records/projects/caduceus-om5.yaml) | Project scope, related work and contribution destination | 9,812 | ~2,453 |
-| [caduceus-discord.yaml](../../../records/sources/caduceus-discord.yaml) | Find the relevant source/observation ID; use bounded reads | 4,899 | ~1,225 |
-| [om5.yaml](../../../records/sources/om5.yaml) | Find the relevant source/observation ID; use bounded reads | 16,312 | ~4,078 |
+| [caduceus-om5.yaml](../../../records/projects/caduceus-om5.yaml) | Project scope, related work and contribution destination | 8,168 | ~2,042 |
+| [caduceus-om5.yaml](../../../records/releases/caduceus-om5.yaml) | Releases, newest first, with install details and warnings | 2,272 | ~568 |
+| [caduceus-discord.yaml](../../../records/sources/caduceus-discord.yaml) | Find the relevant source/observation ID; use bounded reads | 4,094 | ~1,024 |
+| [om5.yaml](../../../records/sources/om5.yaml) | Find the relevant source/observation ID; use bounded reads | 11,161 | ~2,791 |
 | [caduceus-om5.yaml](../../../records/evidence/caduceus-om5.yaml) | Find the relevant source/observation ID; use bounded reads | 8,615 | ~2,154 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

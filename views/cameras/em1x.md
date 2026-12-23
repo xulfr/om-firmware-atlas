@@ -21,12 +21,19 @@ Model E134
 
 Switchable looks, Six built-in looks, Longer video.
 
-**v2.3.0**
+**v2.3.0** · Stock firmware 2.4
 { .release-scope }
 
 No camera test recorded for this release.
 
-[Read release notes](https://github.com/bk2gf59w5d-ui/em1x-mod/releases/tag/v2.3.0)
+[Install guide](https://github.com/bk2gf59w5d-ui/em1x-mod/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/bk2gf59w5d-ui/em1x-mod/releases/tag/v2.3.0)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer, or any computer with Python installed, a charged battery and an SD card under 32 GB. The builder downloads the official firmware. The guide is in Chinese, and you start the update by fitting the battery while holding a button.
+- **Going back to stock.** Copy the official 2.4 file to the card and update the same way. [Steps for going back](https://github.com/bk2gf59w5d-ui/em1x-mod/blob/main/docs/INSTALL.md)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -46,7 +53,7 @@ No camera test recorded for this release.
 
 v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter and ISO-Auto up to 25600 for this body, checked by offline simulation only.
 
-**dbv0.5.0.a**
+**dbv0.5.0.a** · Stock firmware 2.4
 { .release-scope }
 
 No camera test recorded for this release.
@@ -54,7 +61,14 @@ No camera test recorded for this release.
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official firmware file, because the app no longer downloads it.
+- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

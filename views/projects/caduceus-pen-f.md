@@ -10,7 +10,7 @@
 
 <div class="cta-row" markdown="1">
 
-[Read the install guide](https://github.com/Jezzman12/caduceus-penf/blob/45f711aafdf13d996f4afaa34d7de3277caf4647/docs/INSTALL.md){ .btn .btn-primary }
+[Read the install guide](https://github.com/Jezzman12/caduceus-penf/blob/main/docs/INSTALL.md){ .btn .btn-primary }
 [Project home](https://github.com/Jezzman12/caduceus-penf){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/Jezzman12/caduceus-penf/issues){ .btn .btn-ghost }
 
@@ -30,7 +30,7 @@
 **For this camera:** 4 features, including 39 film looks, Focus distance and depth of field and Look names.
 { .card-for }
 
-**Get it:** [v0.6.1-dof](https://github.com/Jezzman12/caduceus-penf/releases/tag/v0.6.1-dof), 16 Dec 2026 · [Install guide](https://github.com/Jezzman12/caduceus-penf/blob/45f711aafdf13d996f4afaa34d7de3277caf4647/docs/INSTALL.md)
+**Get it:** [v0.6.1-dof](https://github.com/Jezzman12/caduceus-penf/releases/tag/v0.6.1-dof), 16 Dec 2026 · [Install guide](https://github.com/Jezzman12/caduceus-penf/blob/main/docs/INSTALL.md)
 { .card-get }
 
 [Mods and installation](../cameras/pen-f.md) · [Test results](../research/pen-f.md#evidence)

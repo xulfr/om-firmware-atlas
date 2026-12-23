@@ -17,39 +17,11 @@ Model E142
 
 <section class="model-panel" markdown="1">
 
-## om-usb { #om-usb }
-
-Buttons, dials and menus from the PC, Live view, screens and focus boxes on the PC, Photos, aperture, shutter speed and ISO.
-
-**v1.0** · Stock firmware 1.1
-{ .release-scope }
-
-[Camera test · reported working](../evidence/ep7-om-usb-u5f.md) (partial report)
-
-Build it yourself from the official 1.1 file. It changes the camera's firmware, which can permanently damage a camera, and it was tested on one E-P7 only. Pulling the cable while connected restarts the camera. The PC cannot change the shooting mode, open playback or start a video.
-{ .release-warning }
-
-[Install guide](https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/GUIDE.md){ .btn .btn-primary } · [Release notes & files](https://github.com/r-hg/om-usb/releases/tag/v1.0)
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Buttons, dials and menus from the PC.** The PC presses the camera's own buttons and walks its menus. Format, reset, erase, pairing and firmware update are refused.
-- **Live view, screens and focus boxes on the PC.** Live view runs on the rear screen and the PC together, with the camera's menus and the focus boxes it picks. Face and movie tracking boxes are not shown.
-- **Photos, aperture, shutter speed and ISO.** The PC takes photos, copies and checks them, and sets aperture, shutter speed and ISO for the session.
-
-</details>
-
-[Full project details](../projects/om-usb.md#for-ep7)
-
-</section>
-
-<section class="model-panel" markdown="1">
-
 ## Caduceus for E-P7 { #caduceus-ep7 }
 
 On-camera look editor (HSLFX), 29 film simulations, Colour mix and base curve.
 
-**v0.37**
+**v0.37** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release.
@@ -57,7 +29,14 @@ No camera test recorded for this release.
 Beta. Known issue #66: in XPan (65:24) or 21:9, moving the Profile lever from COLOR or MONO back to the centre can freeze the camera (battery pull needed); switch to 4:3 first. High Res needs a tripod and merged files do not show in camera playback. The author warns that flashing can brick the camera; never flash an E-P7 build on another body.
 { .release-warning }
 
-[Read release notes](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37)
+[Install guide](https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows, macOS or Linux computer with Python installed, a charged battery and an SD card. The guide shows how to install Python, then you double-click a launcher.
+- **Going back to stock.** The launcher also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/INSTALL.md#restore-stock-firmware)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -83,7 +62,7 @@ Eight Standard 1.2 looks, rendered by the Control Panel's preview. The preview a
 
 OM-5 Mark II interface port, Panasonic aperture rings, Quasi-LUT and DBLink.
 
-**dbv0.5.0.a**
+**dbv0.5.0.a** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release.
@@ -91,7 +70,14 @@ No camera test recorded for this release.
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official firmware file, because the app no longer downloads it.
+- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -102,6 +88,34 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 </details>
 
 [Full project details](../projects/db-firmware.md#for-ep7)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
+## om-usb { #om-usb }
+
+Buttons, dials and menus from the PC, Live view, screens and focus boxes on the PC, Photos, aperture, shutter speed and ISO.
+
+**v1.0** · Stock firmware 1.1
+{ .release-scope }
+
+[Camera test · reported working](../evidence/ep7-om-usb-u5f.md) (partial report)
+
+Build it yourself from the official 1.1 file. It changes the camera's firmware, which can permanently damage a camera, and it was tested on one E-P7 only. Pulling the cable while connected restarts the camera. The PC cannot change the shooting mode, open playback or start a video.
+{ .release-warning }
+
+[Install guide](https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/GUIDE.md){ .btn .btn-primary } · [Release notes & files](https://github.com/r-hg/om-usb/releases/tag/v1.0)
+
+<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+
+- **Buttons, dials and menus from the PC.** The PC presses the camera's own buttons and walks its menus. Format, reset, erase, pairing and firmware update are refused.
+- **Live view, screens and focus boxes on the PC.** Live view runs on the rear screen and the PC together, with the camera's menus and the focus boxes it picks. Face and movie tracking boxes are not shown.
+- **Photos, aperture, shutter speed and ISO.** The PC takes photos, copies and checks them, and sets aperture, shutter speed and ISO for the session.
+
+</details>
+
+[Full project details](../projects/om-usb.md#for-ep7)
 
 </section>
 

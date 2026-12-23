@@ -24,7 +24,14 @@ Model E109
 
 No camera test recorded for this release.
 
-[Install guide](https://github.com/elenhinan/em1-mft-dual-is/blob/67bc232339ab7cc6862b4b0cc8895b6007d921b4/docs/build-guide.md){ .btn .btn-primary } · [Release notes & files](https://github.com/elenhinan/em1-mft-dual-is/releases/tag/v1.3)
+[Install guide](https://github.com/elenhinan/em1-mft-dual-is/blob/main/docs/build-guide.md){ .btn .btn-primary } · [Release notes & files](https://github.com/elenhinan/em1-mft-dual-is/releases/tag/v1.3)
+
+<div class="install-facts" markdown="1">
+
+- **For experienced users: build it yourself in a terminal.** Linux, or Windows with WSL, a charged battery and an SD card. You set up developer tools, build the patch and supply the official firmware file yourself.
+- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
+
+</div>
 
 [Full project details](../projects/em1-dual-is.md#for-em1)
 
@@ -41,7 +48,14 @@ Focus stacking with any lens, Higher 1080p bitrate, Assignable arrow buttons.
 
 No camera test recorded for this release.
 
-[Install guide](https://github.com/HolmHaensel/em1-fwmod/blob/998075a36b50212eca3e36e9401dbc3b60d5b847/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.1.0)
+[Install guide](https://github.com/HolmHaensel/em1-fwmod/blob/main/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.1.0)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You get the official firmware file yourself, then run a command that names the changes you want.
+- **Going back to stock.** Copy the official file to the card and update the same way. The author tested this on one camera. [Steps for going back](https://github.com/HolmHaensel/em1-fwmod/blob/main/INSTALL.md#4-go-back-to-the-original-firmware)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

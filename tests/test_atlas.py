@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from atlas_core import Catalogue
+from atlas_core import Catalogue, FIRMWARE_FILE_LINK, read_yaml
 from atlas_generate import generated_diff, camera_updates, latest_release, release_limit, render, spotlight
 from atlas import freshness, inspect_remote, review_notice, update_queue
 from atlas_core import reference_status
@@ -289,8 +289,7 @@ class AtlasTests(unittest.TestCase):
         self.assertIn(latest_release(self.catalogue.records["project.db-firmware"], "camera.om5")["tag"], showcase)
         self.assertIn("No camera test recorded for this release.", showcase)
         self.assertIn("## In development", showcase)
-        self.assertIn("Read release notes", showcase)
-        self.assertNotIn("[Install guide]", showcase)
+        self.assertNotIn("[Install guide]", showcase.split("## In development")[1])
         self.assertNotIn("## Claims and test evidence", showcase)
 
     def test_owner_page_keeps_camera_report_scoped_to_its_release_label(self):
@@ -305,6 +304,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_installation_cannot_point_to_another_camera_or_transfer_to_a_new_release(self):
         project = self.catalogue.records["project.caduceus-om5"]
+        del project["install_guides"]
         current = latest_release(project)
         later = dict(current, tag="next")
         del later["installation"]
@@ -317,6 +317,52 @@ class AtlasTests(unittest.TestCase):
         current["installation"]["camera.om5-ii"]["firmware_id"] = "firmware.om5-1200"
         self.assertTrue(any("references stock firmware for a different camera" in error
                             for error in self.catalogue.validate()))
+
+    def test_project_install_guide_serves_new_releases_but_not_limited_or_mismatched_ones(self):
+        from atlas_generate import install_guide
+        project = copy.deepcopy(self.catalogue.records["project.caduceus-om5"])
+        camera = "camera.om5-ii"
+        current = project["install_guides"][0]
+        release = copy.deepcopy(latest_release(project, camera))
+        exact = release["installation"][camera]
+        self.assertIs(install_guide(project, camera, release), current)
+        exact["firmware_id"] = "firmware.om5-ii-9999"
+        self.assertIs(install_guide(project, camera, release), exact)
+        del release["installation"]
+        self.assertIs(install_guide(project, camera, release), current)
+        release["camera_limits"] = {camera: "reported-not-working"}
+        self.assertIsNone(install_guide(project, camera, release))
+        self.assertIsNone(install_guide(project, "camera.om5", None))
+
+    def test_install_guides_name_one_matching_camera_each(self):
+        project = self.catalogue.records["project.omkit"]
+        guide = project["install_guides"][0]
+        guide["firmware_id"] = "firmware.om5-1200"
+        project["install_guides"].append(dict(guide, camera_id="camera.om3"))
+        project["install_guides"].append(dict(guide))
+        errors = "\n".join(self.catalogue.validate())
+        self.assertIn("references stock firmware for a different camera", errors)
+        self.assertIn("names a camera outside the project", errors)
+        self.assertIn("keep one install guide per camera", errors)
+
+    def test_camera_tested_research_is_shown_apart_from_downloads(self):
+        pages = render(self.catalogue)
+        self.assertIn("There is no finished firmware release to download", pages["views/cameras/epl3.md"])
+        page = pages["views/cameras/em5-iii.md"].split("{ #research-highlights }")[1]
+        self.assertIn("**Focus stacking with any lens.**", page)
+        self.assertIn("They are research, not downloads.", page)
+        self.assertNotIn("[Install guide]", page)
+
+    def test_search_sections_name_their_page_and_forwarding_pages_are_left_out(self):
+        from atlas import label_search_sections
+        docs = [{"location": "a/", "title": "Page", "text": ""}, {"location": "a/#s", "title": "Sources", "text": ""},
+                {"location": "a/#page", "title": "Page", "text": ""}, {"location": "views/showcases/x/", "title": "X", "text": ""}]
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "search_index.json"
+            path.write_text(json.dumps({"config": {}, "docs": docs}), encoding="utf-8")
+            label_search_sections(path)
+            titles = [doc["title"] for doc in json.loads(path.read_text(encoding="utf-8"))["docs"]]
+        self.assertEqual(titles, ["Page", "Page: Sources", "Page"])
 
     def test_homepage_showcase_is_camera_scoped_and_honest_about_status(self):
         from atlas_generate import atlas_counts, showcase, showcase_items
@@ -368,10 +414,75 @@ class AtlasTests(unittest.TestCase):
         project["links"][-1]["url"] = project["releases"][0]["url"]
         self.assertEqual(self.catalogue.validate(), [])
 
-    def test_upstream_detail_must_open_a_cited_file(self):
-        row = next(r for r in self.catalogue.of_type("reference") if "/docs/reference/gotchas.md" in (r["upstream_detail"] or ""))
-        row["upstream_detail"] = row["upstream_detail"].replace("gotchas.md", "gotchas-technical.md")
-        self.assertTrue(any("no source record cites" in e for e in self.catalogue.validate()))
+    def test_links_are_built_from_repository_source_and_section(self):
+        records = self.catalogue.records
+        row = next(r for r in self.catalogue.of_type("reference") if (r.get("detail") or {}).get("section"))
+        source = records[row["detail"]["source_ref"]]
+        repo = records[source["repo_id"]]["full_name"]
+        self.assertEqual(row["upstream_detail"], f"https://github.com/{repo}/blob/{source['commit']}/{source['path']}#{row['detail']['section']}")
+        self.assertEqual(source["revision"], source["commit"])
+        release = records["project.omkit"]["releases"][0]
+        self.assertEqual(release["url"], f"https://github.com/necrostaz/omkit/releases/tag/{release['tag']}")
+        row["detail"]["source_ref"] = "source.missing"
+        self.assertTrue(any("detail references missing" in e for e in self.catalogue.validate()))
+
+    def test_every_project_home_has_one_repository_record(self):
+        repo = self.catalogue.records["repo.necrostaz-omkit"]
+        repo["project_ids"] = ["project.caduceus-om3"]
+        self.assertTrue(any("project.omkit: add a records/repos/ entry" in e for e in self.catalogue.validate()))
+        repo["full_name"] = "AndroidFanMan/caduceus-om3"
+        self.assertTrue(any("already recorded" in e for e in self.catalogue.validate()))
+
+    def test_repository_with_vendor_firmware_is_linked_with_a_note(self):
+        note = "doesn't endorse sharing firmware"
+        for row in self.catalogue.records.values():
+            if row["type"] == "repo":
+                row["screening"].update(files=False, releases=False)
+        pages = render(self.catalogue)
+        self.assertNotIn(note, pages["views/projects/omkit.md"] + pages["views/repos/index.md"])
+        self.catalogue.records["repo.necrostaz-omkit"]["screening"]["releases"] = True
+        pages = render(self.catalogue)
+        panel = pages["views/cameras/om5-ii.md"].split("{ #omkit }")[1].split("</section>")[0]
+        for text in (pages["views/projects/omkit.md"], pages["views/repos/index.md"], panel):
+            self.assertIn(note, text)
+        self.assertIn("https://github.com/necrostaz/omkit)", pages["views/repos/index.md"])
+
+    def test_record_cannot_link_straight_to_a_firmware_file(self):
+        self.assertTrue(FIRMWARE_FILE_LINK.search("https://github.com/a/b/raw/main/OLY_E_145_1600_0000_0000.BIN"))
+        self.assertFalse(FIRMWARE_FILE_LINK.search("https://github.com/a/b/blob/main/docs/binary-layout.md"))
+
+    def test_migration_converts_old_records_and_can_run_twice(self):
+        from migrate_records import dump, migrate
+        commit = "a" * 40
+        url = f"https://github.com/Some/Repo/blob/{commit}/docs/notes.md"
+        old = {
+            "repos/r.yaml": [dict(type="repo", id="repo.some-repo", full_name="Some/Repo")],
+            "firmware/f.yaml": [dict(type="firmware", id="firmware.x-1", camera_id="camera.x")],
+            "projects/p.yaml": [dict(type="project", id="project.p", title="P", releases=[dict(
+                tag="v1", title="One", date="2026-12-01", url="https://github.com/Some/Repo/releases/tag/v1", source_ref="source.p.v1")], images=[])],
+            "sources/s.yaml": [
+                dict(type="source", id="source.p.notes", title="N", summary="S", source_refs=[], topics=[], last_reviewed="2026-12-01", url=url,
+                     source_kind="github-file", upstream_repo="some/repo", revision=commit, locator="docs/notes.md", retrieved_on="2026-12-01",
+                     last_checked="2026-12-02", publication="public", reuse_note="Linked and synthesised; upstream material retains its own terms."),
+                dict(type="source", id="source.p.v1", title="V", summary="S", last_reviewed="2026-12-01", source_kind="github-release",
+                     url="https://github.com/Some/Repo/releases/tag/v1", upstream_repo="Some/Repo", revision="v1", locator="release notes")],
+            "reference/r.yaml": [dict(type="reference", id="reference.x", firmware_ids=["firmware.x-1"], camera_ids=["camera.x"],
+                                      source_refs=["source.p.notes"], observations=[dict(source_ref="source.p.notes")], conflicts=[],
+                                      upstream_detail=url + "#part")]}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name, rows in old.items():
+                (root / name).parent.mkdir()
+                (root / name).write_text(dump(rows), encoding="utf-8")
+            migrate(root)
+            notes, release = read_yaml(root / "sources/s.yaml")["records"]
+            self.assertEqual(notes, dict(type="source", id="source.p.notes", title="N", summary="S", source_kind="github-file", repo_id="repo.some-repo",
+                                         path="docs/notes.md", commit=commit, last_reviewed="2026-12-01", last_checked="2026-12-02"))
+            self.assertEqual((release["tag"], "url" in release), ("v1", False))
+            self.assertEqual(read_yaml(root / "reference/r.yaml")["records"][0]["detail"], {"source_ref": "source.p.notes", "section": "part"})
+            self.assertEqual(read_yaml(root / "projects/p.yaml")["records"], [dict(type="project", id="project.p", title="P", images=[])])
+            self.assertEqual(read_yaml(root / "releases/p.yaml")["records"][0]["id"], "release.p.v1")
+            self.assertEqual(migrate(root), {})
 
     def test_deleted_branch_is_reported_as_such(self):
         source = self.catalogue.records["source.tom5.port"]

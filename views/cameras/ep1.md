@@ -26,7 +26,14 @@ Stabiliser off, Film looks, Focus peaking and zebra.
 
 No camera test recorded for this release.
 
-[Install guide](https://github.com/Ilia/pen-ep-mods/blob/3add2f36403f260405cb98a8dfdec47cfe79816a/README.md#quick-start){ .btn .btn-primary } · [Release notes & files](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6)
+[Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start){ .btn .btn-primary } · [Release notes & files](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6)
+
+<div class="install-facts" markdown="1">
+
+- **For experienced users: build it yourself in a terminal.** A Mac or Linux computer with Python installed, a charged battery and an SD card. You type three commands, which also download the official firmware. Flash the unmodified official file first, as the guide asks.
+- **Going back to stock.** Copy the official file to the card and update the same way. The project has not yet tested this on a camera.
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

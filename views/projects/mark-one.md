@@ -10,7 +10,8 @@ Use the original OM-D E-M5 as a Mac webcam over USB.
 
 <div class="cta-row" markdown="1">
 
-[Project home](https://github.com/superhighfives/mark-one){ .btn .btn-primary }
+[Read the install guide](https://superhighfives.com/mark-one/help#getting-started){ .btn .btn-primary }
+[Project home](https://github.com/superhighfives/mark-one){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/superhighfives/mark-one/issues){ .btn .btn-ghost }
 
 </div>
@@ -29,7 +30,7 @@ Use the original OM-D E-M5 as a Mac webcam over USB.
 **For this camera:** Listed for this camera: USB webcam (released), Webcam choice on the camera (released), Updates over USB (released).
 { .card-for }
 
-**Get it:** [1.0.9](https://github.com/superhighfives/mark-one/releases/tag/1.0.9), 22 Nov 2026. See the release notes for this model.
+**Get it:** [1.0.9](https://github.com/superhighfives/mark-one/releases/tag/1.0.9), 22 Nov 2026 · [Install guide](https://superhighfives.com/mark-one/help#getting-started)
 { .card-get }
 
 [Mods and installation](../cameras/em5.md) · [Test results](../research/em5.md#evidence)

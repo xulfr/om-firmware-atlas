@@ -4,31 +4,17 @@ records:
   id: source.cpenf.readme
   title: Caduceus for PEN-F overview and install
   summary: Features with test status, install steps and use.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-23'
-  url: https://github.com/Jezzman12/caduceus-penf/blob/45f711aafdf13d996f4afaa34d7de3277caf4647/README.md
   source_kind: github-file
-  upstream_repo: Jezzman12/caduceus-penf
-  revision: 45f711aafdf13d996f4afaa34d7de3277caf4647
-  locator: README.md
-  retrieved_on: '2026-12-23'
-  last_checked: '2026-12-23'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.jezzman12-caduceus-penf
+  path: README.md
+  commit: 45f711aafdf13d996f4afaa34d7de3277caf4647
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.cpenf.install
   title: Caduceus for PEN-F install guide
   summary: Install steps, troubleshooting and restoring stock 3.1.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-23'
-  url: https://github.com/Jezzman12/caduceus-penf/blob/45f711aafdf13d996f4afaa34d7de3277caf4647/docs/INSTALL.md
   source_kind: github-file
-  upstream_repo: Jezzman12/caduceus-penf
-  revision: 45f711aafdf13d996f4afaa34d7de3277caf4647
-  locator: docs/INSTALL.md
-  retrieved_on: '2026-12-23'
-  last_checked: '2026-12-23'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.jezzman12-caduceus-penf
+  path: docs/INSTALL.md
+  commit: 45f711aafdf13d996f4afaa34d7de3277caf4647
+  last_reviewed: '2026-12-23'

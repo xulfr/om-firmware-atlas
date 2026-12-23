@@ -8,7 +8,8 @@ Six looks, longer video, focus stacking with more lenses and a wide XPan frame f
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1x-stage13.yaml](../../../records/projects/em1x-stage13.yaml) | Project scope, related work and contribution destination | 2,625 | ~657 |
-| [em1x-stage13.yaml](../../../records/sources/em1x-stage13.yaml) | Find the relevant source/observation ID; use bounded reads | 1,903 | ~476 |
+| [em1x-stage13.yaml](../../../records/projects/em1x-stage13.yaml) | Project scope, related work and contribution destination | 2,925 | ~732 |
+| [em1x-stage13.yaml](../../../records/releases/em1x-stage13.yaml) | Releases, newest first, with install details and warnings | 357 | ~90 |
+| [em1x-stage13.yaml](../../../records/sources/em1x-stage13.yaml) | Find the relevant source/observation ID; use bounded reads | 986 | ~247 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

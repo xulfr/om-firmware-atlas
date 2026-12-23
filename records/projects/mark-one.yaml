@@ -22,12 +22,23 @@ records:
   - project.om-emu
   status_summary: The README says Mark One works end to end at 1080p and 30 frames per second, with about 200 ms of delay.
     It needs a Mac. The newest tag seen is 1.0.9 (2026-11-22).
+  install_guides:
+  - camera_id: camera.em5
+    firmware_id: firmware.em5-2300
+    url: https://superhighfives.com/mark-one/help#getting-started
+    effort: easy
+    needs: A Mac with macOS 14 or later, the camera's USB cable, a charged battery and an SD card. The app downloads the
+      official firmware, changes it and puts it on the card for you.
+    going_back: In the app, open Settings, Camera, then Manage beside Firmware, and choose Restore Olympus's firmware. It
+      installs over USB.
+    going_back_url: https://superhighfives.com/mark-one/help#going-back
+    checked_on: '2026-12-23'
   tagline: Use the original OM-D E-M5 as a Mac webcam over USB.
   description:
   - Mark One appears as a camera in FaceTime, Zoom, OBS and other Mac video apps. It starts the picture when an app asks
     for it and stops soon after the last app closes.
-  - The app downloads the official 2.3 firmware from Olympus's server, patches it on your Mac and writes it to a card
-    for the first install. Later updates go over USB. Photos, movies and menus stay as they were.
+  - The app downloads the official 2.3 firmware from Olympus's server, patches it on your Mac and writes it to a card for
+    the first install. Later updates go over USB. Photos, movies and menus stay as they were.
   - A signed build is on the author's website, and the source is in the repository.
   maintainers:
   - label: superhighfives
@@ -50,15 +61,4 @@ records:
     camera_ids:
     - camera.em5
     status: released
-    source_ref: source.markone.readme
-  releases:
-  - tag: 1.0.9
-    title: 1.0.9
-    date: '2026-11-22'
-    url: https://github.com/superhighfives/mark-one/releases/tag/1.0.9
-    prerelease: false
-    camera_ids:
-    - camera.em5
-    highlights:
-    - Newest tagged version of the Mac app and firmware change
     source_ref: source.markone.readme

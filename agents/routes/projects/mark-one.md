@@ -8,7 +8,8 @@ A Mac app and firmware change that turn the original E-M5 into a webcam over one
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [mark-one.yaml](../../../records/projects/mark-one.yaml) | Project scope, related work and contribution destination | 2,335 | ~584 |
-| [mark-one.yaml](../../../records/sources/mark-one.yaml) | Find the relevant source/observation ID; use bounded reads | 1,931 | ~483 |
+| [mark-one.yaml](../../../records/projects/mark-one.yaml) | Project scope, related work and contribution destination | 2,625 | ~657 |
+| [mark-one.yaml](../../../records/releases/mark-one.yaml) | Releases, newest first, with install details and warnings | 312 | ~78 |
+| [mark-one.yaml](../../../records/sources/mark-one.yaml) | Find the relevant source/observation ID; use bounded reads | 1,019 | ~255 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

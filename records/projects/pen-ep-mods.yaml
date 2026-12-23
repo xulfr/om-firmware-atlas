@@ -30,22 +30,47 @@ records:
   status_summary: E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 1.4 and E-P3 1.8. E-P3
     1.9 and 1.10 are marked untested. The README says going back to stock is not yet tested on a camera for any of these
     bodies.
+  install_guides:
+  - camera_id: camera.ep1
+    firmware_id: firmware.ep1-1402
+    url: https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start
+    effort: expert
+    needs: A Mac or Linux computer with Python installed, a charged battery and an SD card. You type three commands, which
+      also download the official firmware. Flash the unmodified official file first, as the guide asks.
+    going_back: Copy the official file to the card and update the same way. The project has not yet tested this on a camera.
+    checked_on: '2026-12-23'
+  - camera_id: camera.ep2
+    firmware_id: firmware.ep2-1302
+    url: https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start
+    effort: expert
+    needs: A Mac or Linux computer with Python installed, a charged battery and an SD card. You type three commands, which
+      also download the official firmware. Flash the unmodified official file first, as the guide asks.
+    going_back: Copy the official file to the card and update the same way. The project has not yet tested this on a camera.
+    checked_on: '2026-12-23'
+  - camera_id: camera.ep3
+    firmware_id: firmware.ep3-1600
+    url: https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start
+    effort: expert
+    needs: A Mac or Linux computer with Python installed, a charged battery and an SD card. You type three commands, which
+      also download the official firmware. Flash the unmodified official file first, as the guide asks.
+    going_back: Copy the official file to the card and update the same way. The project has not yet tested this on a camera.
+    checked_on: '2026-12-23'
   tagline: Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
   description:
-  - 'The main use is a body whose stabiliser has failed: these builds do not start it, which removes the blinking icon
-    and gives sharp photos. The E-P2 and E-P3 builds switch stabilisation off for good, so they are only for a broken
-    one. On the E-P1, versions 2.5 and later follow the camera''s own stabiliser setting.'
+  - 'The main use is a body whose stabiliser has failed: these builds do not start it, which removes the blinking icon and
+    gives sharp photos. The E-P2 and E-P3 builds switch stabilisation off for good, so they are only for a broken one. On
+    the E-P1, versions 2.5 and later follow the camera''s own stabiliser setting.'
   - The E-P1 has the most work. Version 2.6 adds film looks from the SD card, focus peaking, zebra stripes and 5:4, 21:9
     and XPan formats.
-  - You build each file from the official firmware, which the tools download and check. The project asks you to flash
-    the unmodified stock file first, to test the card update on your body.
+  - You build each file from the official firmware, which the tools download and check. The project asks you to flash the
+    unmodified stock file first, to test the card update on your body.
   maintainers:
   - label: Ilia
     url: https://github.com/Ilia
   camera_notes:
   - camera_id: camera.ep2
-    note: One build, 1.4, which switches the stabiliser off for good. Use it only if yours is broken. Film looks and
-      focus aids are planned.
+    note: One build, 1.4, which switches the stabiliser off for good. Use it only if yours is broken. Film looks and focus
+      aids are planned.
   - camera_id: camera.ep3
     note: Build 1.8 switches the stabiliser off for good, so use it only if yours is broken, and adds a Portra 400 look.
       Later builds are marked untested.
@@ -82,20 +107,3 @@ records:
     - camera.ep3
     status: testing
     source_ref: source.penep.readme
-  releases:
-  - tag: e-p1-v2.6
-    title: E-P1 2.6
-    date: '2026-12-08'
-    url: https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6
-    prerelease: false
-    camera_ids:
-    - camera.ep1
-    highlights:
-    - Look name saved in the photo
-    - Peaking level and zebra
-    - 5:4, 21:9 and XPan formats
-    source_ref: source.penep.v26
-    installation:
-      camera.ep1:
-        firmware_id: firmware.ep1-1402
-        url: https://github.com/Ilia/pen-ep-mods/blob/3add2f36403f260405cb98a8dfdec47cfe79816a/README.md#quick-start

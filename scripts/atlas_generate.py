@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 from urllib.parse import urlencode
 
-from atlas_core import GENERATED, KINDS, TRAIT_CATEGORIES, cost, link, reference_status, slug
+from atlas_core import GENERATED, KINDS, PAGE_KINDS, TRAIT_CATEGORIES, cost, link, reference_status, slug
 
 
 def view_path(row):
@@ -123,6 +123,58 @@ def risk_note(origin):
             "\n{ .install-note }\n")
 
 
+SHARES_FIRMWARE = ("**Includes camera firmware files.** This project's repository or downloads contain Olympus or OM SYSTEM firmware. "
+                   "The Atlas links to it for the work it documents and doesn't endorse sharing firmware.")
+
+
+def shares_firmware(repo):
+    return bool(repo["screening"]["files"] or repo["screening"]["releases"])
+
+
+def firmware_note(records, project):
+    """Shown wherever a project is offered, when any of its repositories was found to hold vendor firmware."""
+    shared = any(row["type"] == "repo" and project["id"] in row["project_ids"] and shares_firmware(row) for row in records.values())
+    return SHARES_FIRMWARE + "\n{ .install-note }\n\n" if shared else ""
+
+
+TEST_CLAIMS = {"camera-tested": "Tested on a camera, says the author", "emulator-only": "Tested in an emulator only, says the author",
+               "untested": "Not tested, says the author", "do-not-install": "The author says not to install it",
+               "not-stated": "No test stated", "not-applicable": "Notes or tools, nothing to install"}
+
+
+def repository_list(catalogue):
+    """Every upstream repository the Atlas follows, then the ones found but not reviewed yet."""
+    records, path = catalogue.records, "views/repos/index.md"
+    rows = sorted(catalogue.of_type("repo"), key=lambda r: r["full_name"].lower())
+    text = GENERATED + ("# Repositories\n\nThe GitHub repositories behind the Atlas. A listing is not an endorsement or a review of the code. "
+                        "Licences are what each repository states.\n\n")
+
+    def home(row):
+        return f"[{cell(row['full_name'])}](https://github.com/{row['full_name']})"
+
+    def licence(row):
+        return "; ".join((item["spdx"] or "No standard licence") + (f" ({cell(item['covers'])})" if len(row["licences"]) > 1 else "")
+                         for item in row["licences"]) or "None stated"
+
+    listed = [row for row in rows if row["listing"] in ("listed", "gone")]
+    text += "## In the Atlas\n\n| Repository | Projects | Licence |\n|---|---|---|\n"
+    for row in listed:
+        projects = ", ".join(f"[{cell(records[p]['title'])}]({link(path, view_path(records[p]))})" for p in row["project_ids"])
+        gone = " (no longer on GitHub)" if row["listing"] == "gone" else ""
+        text += f"| {home(row) if not gone else cell(row['full_name'])}{gone} | {projects} | {licence(row)} |\n"
+    candidates = [row for row in rows if row["listing"] == "candidate"]
+    if candidates:
+        text += ("\n## Found, not reviewed yet\n\nThese were found by searching and only screened. Nobody has checked their claims for the Atlas, "
+                 "and the test column repeats what each author says.\n\n| Repository | What it is | Cameras | Tested |\n|---|---|---|---|\n")
+        for row in candidates:
+            cameras = ", ".join(cell(short_name(records[c]["title"])) if c in records else c.split(".", 1)[1].upper() for c in row.get("likely_cameras", []))
+            shared = " Includes camera firmware files." if shares_firmware(row) else ""
+            text += f"| {home(row)} | {cell(row['about'])}{shared} | {cameras or 'Not specific'} | {TEST_CLAIMS[row['test_claim']['level']]} |\n"
+    if any(shares_firmware(row) for row in rows if row["listing"] != "declined"):
+        text += "\nSome repositories include Olympus or OM SYSTEM firmware files. The Atlas links to them for the work they document and doesn't endorse sharing firmware.\n"
+    return text
+
+
 def project_group(row):
     return next(title for title, kinds in PROJECT_GROUPS if row["kind"] in kinds)
 
@@ -185,6 +237,34 @@ def project_target(origin, project, camera_id=None):
     return target + "#for-" + slug(camera_id) if camera_id else target
 
 
+EFFORT_LABELS = {
+    "easy": "Easiest: download a program and follow the steps",
+    "some-setup": "Some setup: install a tool or find a file first",
+    "expert": "For experienced users: build it yourself in a terminal",
+}
+
+
+def install_guide(project, camera_id, release=None):
+    """The guide an owner should follow: the project's current guide, else the one tied to this release."""
+    if release and release_limit(release, camera_id):
+        return None
+    exact = (release or {}).get("installation", {}).get(camera_id)
+    current = next((g for g in project.get("install_guides", []) if g["camera_id"] == camera_id), None)
+    if current and exact and current["firmware_id"] != exact["firmware_id"]:
+        return exact
+    return current or exact
+
+
+def install_details(guide):
+    """What installing involves and how to undo it, in plain words."""
+    if "effort" not in guide:
+        return ""
+    back = f" [Steps for going back]({guide['going_back_url']})" if guide.get("going_back_url") else ""
+    return (f'<div class="install-facts" markdown="1">\n\n'
+            f"- **{EFFORT_LABELS[guide['effort']]}.** {guide['needs']}\n"
+            f"- **Going back to stock.** {guide['going_back']}{back}\n\n</div>\n\n")
+
+
 def testing_requests(project):
     return [item for item in project.get("work_items", [])
             if item.get("tester_camera_id") and item["state"] in ("open", "needs-evidence")]
@@ -196,8 +276,8 @@ def project_actions(project, records):
     guides = {}
     for camera in project["camera_ids"]:
         release = latest_release(project, camera)
-        guide = (release or {}).get("installation", {}).get(camera)
-        if guide and not release_limit(release, camera):
+        guide = install_guide(project, camera, release)
+        if release and guide:
             guides[camera] = guide["url"]
     requests = testing_requests(project)
     if len(set(guides.values())) == 1:
@@ -263,7 +343,7 @@ def for_camera(row, camera):
         return details + f"**{release_name(release)} · {limit}** [Read release notes]({release['url']}).\n{{ .release-warning }}\n\n"
     if release:
         get = f"[{release_name(release)}]({release['url']}), {nice_date(release['date'])}"
-        if install := release.get("installation", {}).get(camera_id):
+        if install := install_guide(row, camera_id, release):
             if install["url"] != release["url"]:
                 get += f" · [Install guide]({install['url']})"
         else:
@@ -300,6 +380,45 @@ def project_card(catalogue, origin, row):
     return text + "</div>\n\n"
 
 
+def camera_picture(project, camera_id):
+    return next((image for image in project.get("images", []) if image.get("camera_id") == camera_id
+                 or ("camera_id" not in image and project["camera_ids"] == [camera_id])), None)
+
+
+def picture_markdown(origin, picture):
+    return (f"![{cell(picture['alt'])}]({asset_link(origin, picture['path'])})\n{{ .hero-image }}\n\n"
+            f"{picture['caption']} *{picture['credit']}.*\n{{ .image-caption }}\n\n")
+
+
+def research_highlights(origin, camera, mods, records):
+    """What research projects have run on this camera itself, for pages that otherwise look empty to an owner."""
+    camera_id = camera["id"]
+    shown = {project["id"] for project in mods}
+    text = ""
+    for project in (records[p] for p in camera["project_ids"]):
+        if project["id"] in shown:
+            continue
+        lines = ""
+        for feature in project.get("features", []):
+            if camera_id not in feature["camera_ids"] or not feature.get("capability_id"):
+                continue
+            capability = records[feature["capability_id"]]
+            tests = [records[e] for e in capability["evidence_refs"] if records[e]["method"] == "physical-camera"
+                     and records[e]["outcome"] in ("pass", "reported-pass")]
+            if capability["camera_id"] == camera_id and tests:
+                lines += (f"- **{cell(feature['name'])}.** {capability['summary']} "
+                          f"[{observation_heading(tests[0])}]({link(origin, view_path(tests[0]))})\n")
+        if lines:
+            text += f"### {cell(project['title'])} {{ #{slug(project['id'])} }}\n\n{project.get('tagline', project['summary'])}\n\n{lines}\n"
+            if picture := camera_picture(project, camera_id):
+                text += picture_markdown(origin, picture)
+            text += f"[See everything this project covers]({project_target(origin, project, camera_id)})\n\n"
+    if not text:
+        return ""
+    return ("\n## What researchers have running { #research-highlights }\n\n"
+            "These ran on a real camera in test builds. They are research, not downloads.\n\n" + text)
+
+
 def camera_showcase(origin, camera, mods, observations, records):
     camera_id = camera["id"]
     text = GENERATED + f"# {camera['title']}\n\n"
@@ -313,9 +432,15 @@ def camera_showcase(origin, camera, mods, observations, records):
     if any(not release_limit(release, camera_id) for _, release in released):
         text += risk_note(origin)
     if not released:
-        text += "\nNo community firmware release is catalogued for this camera.\n"
+        text += "\nThere is no finished firmware release to download for this camera yet."
+        highlights = research_highlights(origin, camera, mods, records)
+        nearest = "#in-development" if mods else "#research-highlights" if highlights else ""
+        text += f" [See what is being worked on]({nearest}).\n" if nearest else "\n"
+        if any(install_guide(project, camera_id) for project in mods):
+            text += risk_note(origin)
     for project, release in released:
         text += f'\n<section class="model-panel" markdown="1">\n\n## {cell(project["title"])} {{ #{slug(project["id"])} }}\n\n'
+        text += firmware_note(records, project)
         limit = release_limit(release, camera_id)
         features = [feature for feature in project.get("features", []) if camera_id in feature["camera_ids"]
                     and feature["status"] in ("released", "beta", "alpha")]
@@ -324,7 +449,7 @@ def camera_showcase(origin, camera, mods, observations, records):
             text += note + "\n\n"
         elif features:
             text += ", ".join(cell(feature["name"]) for feature in features[:3]) + ".\n\n"
-        install = release.get("installation", {}).get(camera_id)
+        install = install_guide(project, camera_id, release)
         scope = f" · Stock firmware {records[install['firmware_id']]['version']}" if install else ""
         text += f"**{release_name(release)}**{scope}\n{{ .release-scope }}\n\n"
         if limit:
@@ -354,9 +479,12 @@ def camera_showcase(origin, camera, mods, observations, records):
                 text += f" · [Release notes & files]({release['url']})"
         else:
             text += f"[Read release notes]({release['url']})"
+            if not limit:
+                text += " · No separate install guide is recorded. Look for instructions in the release notes."
         text += "\n\n"
-        picture = next((image for image in project.get("images", []) if image.get("camera_id") == camera_id
-                        or ("camera_id" not in image and project["camera_ids"] == [camera_id])), None)
+        if install:
+            text += install_details(install)
+        picture = camera_picture(project, camera_id)
         if not limit and (picture or features):
             text += '<details class="mod-details" markdown="1"><summary>Features and examples</summary>\n\n'
             for feature in features[:3]:
@@ -364,8 +492,7 @@ def camera_showcase(origin, camera, mods, observations, records):
             if features:
                 text += "\n"
             if picture:
-                text += f"![{cell(picture['alt'])}]({asset_link(origin, picture['path'])})\n{{ .hero-image }}\n\n"
-                text += f"{picture['caption']} *{picture['credit']}.*\n{{ .image-caption }}\n\n"
+                text += picture_markdown(origin, picture)
             text += "</details>\n\n"
         text += f"[Full project details]({project_target(origin, project, camera_id)})\n\n</section>\n"
 
@@ -375,13 +502,22 @@ def camera_showcase(origin, camera, mods, observations, records):
         for project in waiting:
             title = cell(project["title"])
             text += f'### {title} {{ #{slug(project["id"])} }}\n\n'
-            if note := camera_note(project, camera_id):
-                text += f"{note}\n\n"
+            text += (camera_note(project, camera_id) or project.get("tagline", project["summary"])) + "\n\n"
+            features = [f for f in project.get("features", []) if camera_id in f["camera_ids"]
+                        and f["status"] in ("released", "beta", "alpha", "testing")]
+            guide = install_guide(project, camera_id)
+            if guide:
+                text += "".join(f"- **{cell(f['name'])}.** {f['summary']}\n" for f in features[:4]) + "\n"
+                if picture := camera_picture(project, camera_id):
+                    text += picture_markdown(origin, picture)
+                text += "No release is published, so you build this yourself.\n\n"
+                text += f"[Install guide]({guide['url']}){{ .btn .btn-ghost }}\n\n" + install_details(guide)
             text += f"[Full project details]({project_target(origin, project, camera_id)})"
             for request in testing_requests(project):
                 if request["tester_camera_id"] == camera_id:
                     text += f" · [View the testing request]({request['url']})"
             text += "\n\n"
+    text += research_highlights(origin, camera, mods, records)
     if released:
         text += "\n" + report_link(camera) + "\n"
     return text.rstrip() + "\n"
@@ -623,6 +759,8 @@ def render(catalogue):
         return text
 
     for row in records.values():
+        if row["type"] not in PAGE_KINDS:
+            continue
         path = view_path(row)
         text = GENERATED + f"# {row['title']}\n\n{row['summary']}\n"
         kind = row["type"]
@@ -630,7 +768,7 @@ def render(catalogue):
             firmwares = [r for r in catalogue.of_type("firmware") if r["camera_id"] == row["id"]]
             projects = [records[p] for p in row["project_ids"]]
             mods = sorted((p for p in projects if installs(records, p, row["id"])),
-                          key=lambda p: (not bool((latest_release(p, row["id"]) or {}).get("installation", {}).get(row["id"])),
+                          key=lambda p: (not install_guide(p, row["id"], latest_release(p, row["id"])),
                                          p["title"]))
             observations = [ev for ev in catalogue.of_type("evidence") if ev["camera_id"] == row["id"]]
             observations.sort(key=lambda ev: (ev["reported_on"], ev["id"]), reverse=True)
@@ -717,6 +855,7 @@ def render(catalogue):
             text = GENERATED + f"# {row['title']}\n\n{row.get('tagline', row['summary'])}\n\n"
             if any(installs(records, row, camera_id) for camera_id in row["camera_ids"]):
                 text += risk_note(path) + "\n"
+            text += firmware_note(records, row)
             text += project_actions(row, records)
             facts = [f"**Type:** {label(row['kind'])}"]
             if row["camera_ids"]:
@@ -899,7 +1038,7 @@ def render(catalogue):
             text += "\nRelated projects: " + refs(path, row["project_ids"]) + ".\n\nA discussion venue is a place to find people and sources. It is not evidence that a firmware modification works, nor a promise of support.\n"
         outputs[path] = text + source_section(path, row)
 
-    for kind, directory in KINDS.items():
+    for kind, directory in PAGE_KINDS.items():
         path = f"views/{directory}/index.md"
         text = GENERATED + f"# {INDEX_TITLES[kind]}\n\n{INDEX_INTROS[kind]}\n\n"
         if kind == "camera":
@@ -987,18 +1126,19 @@ def render(catalogue):
             outputs[path] = text.rstrip() + "\n"
             continue
         if kind == "project":
-            questions = [(project, item) for project in catalogue.of_type("project")
-                         for item in project.get("work_items", []) if item["state"] in ("open", "needs-evidence")]
-            if questions:
-                text += "## Open research questions\n\n"
-                text += "".join(f"- {ref(path, p['id'])} · [{cell(item['summary'].rstrip('.'))}]({item['url']})\n"
-                                for p, item in questions) + "\n"
+            text += f"[All repositories]({link(path, 'views/repos/index.md')}), including ones found but not reviewed yet.\n\n"
             for title, kinds in PROJECT_GROUPS:
                 members = [r for r in catalogue.of_type("project") if r["kind"] in kinds]
                 members.sort(key=lambda r: (bool(r.get("images")), (latest_release(r) or {}).get("date", ""), r["title"]), reverse=True)
                 if members:
                     text += f"## {title}\n\n" + '<div class="project-grid" markdown="1">\n\n'
                     text += "".join(project_card(catalogue, path, r) for r in members) + "</div>\n\n"
+            questions = [(project, item) for project in catalogue.of_type("project")
+                         for item in project.get("work_items", []) if item["state"] in ("open", "needs-evidence")]
+            if questions:
+                text += "## Open research questions\n\n"
+                text += "".join(f"- {ref(path, p['id'])} · [{cell(item['summary'].rstrip('.'))}]({item['url']})\n"
+                                for p, item in questions) + "\n"
             outputs[path] = text
             continue
         text += "| Entry | What you will find | Visit |\n|---|---|---|\n" if kind == "community" else "| Entry | What you will find |\n|---|---|\n"
@@ -1008,6 +1148,8 @@ def render(catalogue):
         if kind == "community":
             text += "\n[How to turn a discussion into durable knowledge](../../docs/add.md#from-a-discussion-to-documentation).\n"
         outputs[path] = text
+
+    outputs["views/repos/index.md"] = repository_list(catalogue)
 
     path = "views/research/index.md"
     text = GENERATED + "# Research by camera\n\n" + camera_finder(catalogue, path, research=True)
@@ -1098,6 +1240,8 @@ def render(catalogue):
         path = f"agents/routes/projects/{slug(project['id'])}.md"
         text = GENERATED + f"# {project['title']}\n\n{project['summary']}\n\n[Contribution home]({project['contribution_home']}). {project['status_summary']}\n\n" + route_table()
         text += reading_row(path, catalogue.paths[project["id"]], "Project scope, related work and contribution destination")
+        for file in dict.fromkeys(catalogue.paths[r["id"]] for r in project["releases"] if r.get("id")):
+            text += reading_row(path, file, "Releases, newest first, with install details and warnings")
         files = sorted({catalogue.paths[s] for s in project["source_refs"]})
         files += sorted({catalogue.paths[e["id"]] for e in catalogue.of_type("evidence") if e["project_id"] == project["id"]})
         for file in dict.fromkeys(files):

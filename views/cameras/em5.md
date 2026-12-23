@@ -21,12 +21,19 @@ Model E097
 
 USB webcam, Webcam choice on the camera, Updates over USB.
 
-**1.0.9**
+**1.0.9** · Stock firmware 2.3
 { .release-scope }
 
 No camera test recorded for this release.
 
-[Read release notes](https://github.com/superhighfives/mark-one/releases/tag/1.0.9)
+[Install guide](https://superhighfives.com/mark-one/help#getting-started){ .btn .btn-primary } · [Release notes & files](https://github.com/superhighfives/mark-one/releases/tag/1.0.9)
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download a program and follow the steps.** A Mac with macOS 14 or later, the camera's USB cable, a charged battery and an SD card. The app downloads the official firmware, changes it and puts it on the card for you.
+- **Going back to stock.** In the app, open Settings, Camera, then Manage beside Firmware, and choose Restore Olympus's firmware. It installs over USB. [Steps for going back](https://superhighfives.com/mark-one/help#going-back)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

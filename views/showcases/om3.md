@@ -6,6 +6,6 @@
 
 - [Caduceus for OM-3](../cameras/om3.md#caduceus-om3){ #caduceus-om3 }
 
-- [OM-3 downstream experiments](../cameras/om3.md#camera-stuff){ #camera-stuff }
-
 - [db firmware / om-c-firmware](../cameras/om3.md#db-firmware){ #db-firmware }
+
+- [OM-3 downstream experiments](../cameras/om3.md#camera-stuff){ #camera-stuff }

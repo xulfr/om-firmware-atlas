@@ -12,10 +12,31 @@ Model E086
 <span id="features"></span><span id="projects"></span>
 
 
-No community firmware release is catalogued for this camera.
+There is no finished firmware release to download for this camera yet. [See what is being worked on](#in-development).
+
+**[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
+{ .install-note }
 
 ## In development { #in-development }
 
 ### fovea { #fovea }
+
+Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
+
+- **MySet.** fovea's settings follow the E-PL3's Mysets, and P, A, S and M can each recall a Myset after a half-second pause. The README calls it new with a first camera run done (2026-12-06).
+- **Card-loaded plugins.** A one-time loader patch runs FOVEA.BIN from the card root at every normal boot; without the file the camera runs as stock. Cameras flashed with the fenykl loader need the fovea loader once.
+- **Film looks.** Looks modelled on film stocks such as Portra 400, Gold 200, Ektar 100, Kodachrome, Velvia, CineStill, Tri-X, HP5 and Acros, with strength and warmth, applied through the camera's colour matrix and white-balance gains. The README counts 21; the look table at the pinned commit lists 24.
+- **Tone curves, grain and halation.** Replacement tone and RGB curves and a Color Chrome style effect on stills, with grain and halation added to the raw image before the camera develops it. The curve hooks were measured on the camera; the Color Chrome effect and toning are marked not yet run there.
+
+No release is published, so you build this yourself.
+
+[Install guide](https://github.com/leanderkuehnel0/fovea/blob/main/README.md#install-on-the-e-pl3){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **For experienced users: build it yourself in a terminal.** Linux or macOS, a terminal, your own copy of the official firmware and about 3.5 GB of build tools. The author says to use only a camera you can afford to lose.
+- **Going back to stock.** Remove FOVEA.BIN from the card for stock behaviour. The guide has no separate steps for removing the loader.
+
+</div>
 
 [Full project details](../projects/fovea.md#for-epl3)

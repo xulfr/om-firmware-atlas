@@ -4,47 +4,26 @@ records:
   id: source.em1xmod.readme
   title: E-M1X Stage13 overview and install
   summary: Features, limits, building, stock and result hashes, and flashing; in Chinese.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-23'
-  url: https://github.com/bk2gf59w5d-ui/em1x-mod/blob/e8a4dfa0d0b217bbe4f19c3b448e62b775ee0de4/README.md
   source_kind: github-file
-  upstream_repo: bk2gf59w5d-ui/em1x-mod
-  revision: e8a4dfa0d0b217bbe4f19c3b448e62b775ee0de4
-  locator: README.md
-  retrieved_on: '2026-12-23'
-  last_checked: '2026-12-23'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.bk2gf59w5d-ui-em1x-mod
+  path: README.md
+  commit: e8a4dfa0d0b217bbe4f19c3b448e62b775ee0de4
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.em1xmod.changelog
   title: E-M1X Stage13 changelog
   summary: Changes in each version.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-23'
-  url: https://github.com/bk2gf59w5d-ui/em1x-mod/blob/e8a4dfa0d0b217bbe4f19c3b448e62b775ee0de4/CHANGELOG.md
   source_kind: github-file
-  upstream_repo: bk2gf59w5d-ui/em1x-mod
-  revision: e8a4dfa0d0b217bbe4f19c3b448e62b775ee0de4
-  locator: CHANGELOG.md
-  retrieved_on: '2026-12-23'
-  last_checked: '2026-12-23'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.bk2gf59w5d-ui-em1x-mod
+  path: CHANGELOG.md
+  commit: e8a4dfa0d0b217bbe4f19c3b448e62b775ee0de4
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.em1xmod.checks
   title: E-M1X Stage13 checks
   summary: Hash, emulator and builder checks, and what was not verified; in Chinese.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-23'
-  url: https://github.com/bk2gf59w5d-ui/em1x-mod/blob/e8a4dfa0d0b217bbe4f19c3b448e62b775ee0de4/docs/VERIFICATION.md
   source_kind: github-file
-  upstream_repo: bk2gf59w5d-ui/em1x-mod
-  revision: e8a4dfa0d0b217bbe4f19c3b448e62b775ee0de4
-  locator: docs/VERIFICATION.md
-  retrieved_on: '2026-12-23'
-  last_checked: '2026-12-23'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.bk2gf59w5d-ui-em1x-mod
+  path: docs/VERIFICATION.md
+  commit: e8a4dfa0d0b217bbe4f19c3b448e62b775ee0de4
+  last_reviewed: '2026-12-23'

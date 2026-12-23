@@ -4,273 +4,185 @@ records:
   id: source.db.release041
   title: db firmware v0.4.1 release
   summary: Release-centred feature claims and named limitations, not an independent camera audit.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-17'
-  url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.1
-  removed_upstream: '2026-12-23'
   source_kind: github-release
-  upstream_repo: azqeurio/om-c-firmware
-  revision: dbv0.4.1
+  repo_id: repo.azqeurio-om-c-firmware
+  tag: dbv0.4.1
   locator: Main Features, Known Issues and Tested on Real Cameras; release 446625269
-  retrieved_on: '2026-11-17'
-  last_checked: '2026-11-17'
+  removed_upstream: '2026-12-23'
   published_on: '2026-11-16'
-  publication: public
-  reuse_note: Attributed synthesis of mutable release notes; no code or executables imported.
+  last_reviewed: '2026-11-17'
   content_sha256: 9ac1dce7bf99fd8176acff95fc93dc2aa075296227d09b947d1b2797f395cf27
+  reuse_note: Attributed synthesis of mutable release notes; no code or executables imported.
 - type: source
   id: source.db.releases
   title: db firmware releases
   summary: Beta release notes through v0.4.8a, in Korean and English.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/azqeurio/om-c-firmware/releases
   source_kind: github-release
-  upstream_repo: azqeurio/om-c-firmware
-  revision: dbv0.4.8a
-  locator: Release listing, first page, through dbv0.4.8a (read 2026-12-13); dbv0.4.6b, dbv0.4.8 and dbv0.4.8a pages read on 2026-12-13 except dbv0.4.6b
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
+  repo_id: repo.azqeurio-om-c-firmware
+  newest_tag: dbv0.4.8a
+  locator: Release listing, first page, through dbv0.4.8a (read 2026-12-13); dbv0.4.6b, dbv0.4.8 and dbv0.4.8a pages read
+    on 2026-12-13 except dbv0.4.6b
   published_on: '2026-12-07'
-  publication: public
+  last_reviewed: '2026-12-13'
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
   id: source.db.release042
   title: db firmware v0.4.2 beta
   summary: Hybrid Shutter and OM-5 port changes reported by the maintainer.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-20'
-  url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.2
-  removed_upstream: '2026-12-23'
   source_kind: github-release
-  upstream_repo: azqeurio/om-c-firmware
-  revision: dbv0.4.2
+  repo_id: repo.azqeurio-om-c-firmware
+  tag: dbv0.4.2
   locator: GitHub release 452333982
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-20'
+  removed_upstream: '2026-12-23'
   published_on: '2026-11-20'
-  publication: public
-  reuse_note: Attributed summary of the maintainer’s release notes.
+  last_reviewed: '2026-11-20'
   content_sha256: 0cb9357aa3b51c278caffb1a13ed11c0f14f08f167614846c1f2ea17ade17816
+  reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.db.release043
   title: db firmware v0.4.3 beta
-  summary: Hybrid Shutter in S/M as well as P/A across nine bodies, Quasi-LUT fixes, and a known issue that the OM-5 and OM-5 Mark II firmware does not work.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.3
-  removed_upstream: '2026-12-23'
+  summary: Hybrid Shutter in S/M as well as P/A across nine bodies, Quasi-LUT fixes, and a known issue that the OM-5 and
+    OM-5 Mark II firmware does not work.
   source_kind: github-release
-  upstream_repo: azqeurio/om-c-firmware
-  revision: dbv0.4.3
+  repo_id: repo.azqeurio-om-c-firmware
+  tag: dbv0.4.3
   locator: GitHub release dbv0.4.3, English section of the notes
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  removed_upstream: '2026-12-23'
   published_on: '2026-11-21'
-  publication: public
+  last_reviewed: '2026-11-21'
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.db.release043b
   title: db firmware v0.4.3b beta
-  summary: Adds infrared channel swap and power-cycle persistence for Hybrid Shutter and Quasi-LUT on their listed
-    targets.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-22'
-  url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.3b
-  removed_upstream: '2026-12-23'
+  summary: Adds infrared channel swap and power-cycle persistence for Hybrid Shutter and Quasi-LUT on their listed targets.
   source_kind: github-release
-  upstream_repo: azqeurio/om-c-firmware
-  revision: dbv0.4.3b
+  repo_id: repo.azqeurio-om-c-firmware
+  tag: dbv0.4.3b
   locator: GitHub release notes for dbv0.4.3b
-  retrieved_on: '2026-11-22'
-  last_checked: '2026-11-22'
+  removed_upstream: '2026-12-23'
   published_on: '2026-11-21'
-  publication: public
-  reuse_note: Attributed summary of the maintainer’s release notes.
+  last_reviewed: '2026-11-22'
   content_sha256: 11aea3209ab96f57b6a3e71a87dc4096124adc8c4c2500862746c90e8df5efca
+  reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.db.release044
   title: db firmware v0.4.4 beta
   summary: The maintainer reports a simulated and emulated fix for the OM-5 port’s black screen on boot.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-22'
-  url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.4
-  removed_upstream: '2026-12-23'
   source_kind: github-release
-  upstream_repo: azqeurio/om-c-firmware
-  revision: dbv0.4.4
+  repo_id: repo.azqeurio-om-c-firmware
+  tag: dbv0.4.4
   locator: GitHub release notes for dbv0.4.4
-  retrieved_on: '2026-11-22'
-  last_checked: '2026-11-22'
+  removed_upstream: '2026-12-23'
   published_on: '2026-11-21'
-  publication: public
-  reuse_note: Attributed summary of the maintainer’s release notes.
+  last_reviewed: '2026-11-22'
   content_sha256: 6c872764fe28bd3d3f39303c2fe9c3e8a1c2e22374baaf9aadbee4050628edf9
+  reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.db.release044b
   title: db firmware v0.4.4b beta
   summary: The maintainer reports Hybrid Shutter startup, OM-5 port, Quasi-LUT and E-P7 1.1 fixes.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-22'
-  url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.4b
-  removed_upstream: '2026-12-23'
   source_kind: github-release
-  upstream_repo: azqeurio/om-c-firmware
-  revision: dbv0.4.4b
+  repo_id: repo.azqeurio-om-c-firmware
+  tag: dbv0.4.4b
   locator: GitHub release notes for dbv0.4.4b
-  retrieved_on: '2026-11-22'
-  last_checked: '2026-11-22'
+  removed_upstream: '2026-12-23'
   published_on: '2026-11-22'
-  publication: public
-  reuse_note: Attributed summary of the maintainer’s release notes.
+  last_reviewed: '2026-11-22'
   content_sha256: 6e27cad37d7fad967f0cdb29f27bf4ddf038724472d3a19698d39ecbf8fa5517
+  reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.db.release046
   title: db firmware v0.4.6 beta
   summary: Quasi-LUT on six more bodies, most of the new UI on the E-M1 Mark III, and focus stacking with any lens.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.6
-  removed_upstream: '2026-12-23'
   source_kind: github-release
-  upstream_repo: azqeurio/om-c-firmware
-  revision: dbv0.4.6
+  repo_id: repo.azqeurio-om-c-firmware
+  tag: dbv0.4.6
   locator: GitHub release notes for dbv0.4.6, English and Korean sections
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  removed_upstream: '2026-12-23'
   published_on: '2026-11-25'
-  publication: public
+  last_reviewed: '2026-11-25'
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.db.release045
   title: db firmware v0.4.5 beta
   summary: The maintainer reports a fix for OI Share connections on the Mark II-based OM-5 port.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.5
-  removed_upstream: '2026-12-23'
   source_kind: github-release
-  upstream_repo: azqeurio/om-c-firmware
-  revision: dbv0.4.5
+  repo_id: repo.azqeurio-om-c-firmware
+  tag: dbv0.4.5
   locator: GitHub release notes for dbv0.4.5, English and Korean sections
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
+  removed_upstream: '2026-12-23'
   published_on: '2026-11-23'
-  publication: public
+  last_reviewed: '2026-11-24'
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.db.readme
   title: db firmware README for v0.4.5
-  summary: Feature list, supported bodies and base firmware, and the maintainer's statement of which bodies are tested on real hardware.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/azqeurio/om-c-firmware/blob/036763267140bb418286d88b6dccb6246d91d7f7/README.md
+  summary: Feature list, supported bodies and base firmware, and the maintainer's statement of which bodies are tested on
+    real hardware.
   source_kind: github-file
-  upstream_repo: azqeurio/om-c-firmware
-  revision: 036763267140bb418286d88b6dccb6246d91d7f7
+  repo_id: repo.azqeurio-om-c-firmware
+  path: README.md
+  commit: 036763267140bb418286d88b6dccb6246d91d7f7
   locator: README.md (Read before using, Features, Supported Cameras)
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  last_reviewed: '2026-11-24'
 - type: source
   id: source.db.catalog048
   title: db firmware support server, 0.4.8 notes
-  summary: The maintainer's notes for db firmware 0.4.8 (dated 2026-12-04, Korean and English), listed as the latest
-    release by the support server on 2026-12-05, when no GitHub tag or release for it existed.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-05'
-  url: https://db-firmware-support.vercel.app/api/catalog
+  summary: The maintainer's notes for db firmware 0.4.8 (dated 2026-12-04, Korean and English), listed as the latest release
+    by the support server on 2026-12-05, when no GitHub tag or release for it existed.
   source_kind: web-page
-  upstream_repo: azqeurio/om-c-firmware
-  revision: null
-  locator: JSON fields latest, releases and notes (release db firmware 0.4.8); the report page at
-    https://db-firmware-support.vercel.app/en
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
+  repo_id: repo.azqeurio-om-c-firmware
+  url: https://db-firmware-support.vercel.app/api/catalog
+  locator: JSON fields latest, releases and notes (release db firmware 0.4.8); the report page at https://db-firmware-support.vercel.app/en
   published_on: '2026-12-04'
-  publication: public
+  last_reviewed: '2026-12-05'
   reuse_note: Attributed summary of the maintainer's release notes; no code, firmware or executables imported.
 - type: source
   id: source.db.catalog047
   title: db firmware support server, v0.4.7 notes and feature catalogue
-  summary: The maintainer's v0.4.7 release notes (dated 2026-11-27, Korean and English) and the per-body feature list
-    used for user test reports, which the notes say is synced with the desktop tool. No user reports were shown for
-    the OM-5 Mark II features on 2026-12-02.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-02'
-  url: https://db-firmware-support.vercel.app/api/catalog
+  summary: The maintainer's v0.4.7 release notes (dated 2026-11-27, Korean and English) and the per-body feature list used
+    for user test reports, which the notes say is synced with the desktop tool. No user reports were shown for the OM-5
+    Mark II features on 2026-12-02.
   source_kind: web-page
-  upstream_repo: azqeurio/om-c-firmware
-  revision: null
-  locator: JSON fields notes (release db firmware 0.4.7) and catalog (entries om5ii-1.1, om5-om5iiport-1.2, om3-1.1,
-    em1iii-1.6, ep7-1.1); the report page at https://db-firmware-support.vercel.app/en
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  repo_id: repo.azqeurio-om-c-firmware
+  url: https://db-firmware-support.vercel.app/api/catalog
+  locator: JSON fields notes (release db firmware 0.4.7) and catalog (entries om5ii-1.1, om5-om5iiport-1.2, om3-1.1, em1iii-1.6,
+    ep7-1.1); the report page at https://db-firmware-support.vercel.app/en
   published_on: '2026-11-27'
-  publication: public
+  last_reviewed: '2026-12-02'
   reuse_note: Attributed summary of the maintainer's release notes and feature list; no code, firmware or executables imported.
 - type: source
   id: source.db.release048
   title: db firmware v0.4.8 beta
-  summary: Q-LUT button mode on the newer-interface bodies and Q-LUT on four older ones, custom WB down to 1000 K, battery percentage, a button-function unlock for the E-P7 and E-M10 IV, the E-M5 III new interface, an OM-1 Mark II port with 14-bit RAW and fixes; Korean and English notes.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8
-  removed_upstream: '2026-12-23'
+  summary: Q-LUT button mode on the newer-interface bodies and Q-LUT on four older ones, custom WB down to 1000 K, battery
+    percentage, a button-function unlock for the E-P7 and E-M10 IV, the E-M5 III new interface, an OM-1 Mark II port with
+    14-bit RAW and fixes; Korean and English notes.
   source_kind: github-release
-  upstream_repo: azqeurio/om-c-firmware
-  revision: dbv0.4.8
-  locator: release notes
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
+  repo_id: repo.azqeurio-om-c-firmware
+  tag: dbv0.4.8
+  removed_upstream: '2026-12-23'
   published_on: '2026-12-06'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  last_reviewed: '2026-12-13'
 - type: source
   id: source.db.release048a
   title: db firmware v0.4.8a
-  summary: "Korean-only notes: experimental tracking changes for the OM-1 Mark II and its port, a pilot linking Panasonic lens IS on OM-1, OM-1 Mark II, OM-5, OM-5 Mark II and OM-3 builds that the author could not test, and a film-camera mode for the OM-5 Mark II and its port."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a
-  removed_upstream: '2026-12-23'
+  summary: 'Korean-only notes: experimental tracking changes for the OM-1 Mark II and its port, a pilot linking Panasonic
+    lens IS on OM-1, OM-1 Mark II, OM-5, OM-5 Mark II and OM-3 builds that the author could not test, and a film-camera
+    mode for the OM-5 Mark II and its port.'
   source_kind: github-release
-  upstream_repo: azqeurio/om-c-firmware
-  revision: dbv0.4.8a
-  locator: release notes
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
+  repo_id: repo.azqeurio-om-c-firmware
+  tag: dbv0.4.8a
+  removed_upstream: '2026-12-23'
   published_on: '2026-12-07'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  last_reviewed: '2026-12-13'
 - type: source
   id: source.db.readme050
   title: db firmware README for v0.5.0
-  summary: "Feature list by body, base firmware versions, hardware test coverage and how to use the app, for v0.5.0 (24 bodies, 26 profiles). The app no longer downloads firmware."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-23'
-  url: https://github.com/azqeurio/om-c-firmware/blob/a1d7bb820fd40c474e184d02873b366c11738afa/README.md
+  summary: Feature list by body, base firmware versions, hardware test coverage and how to use the app, for v0.5.0 (24 bodies,
+    26 profiles). The app no longer downloads firmware.
   source_kind: github-file
-  upstream_repo: azqeurio/om-c-firmware
-  revision: a1d7bb820fd40c474e184d02873b366c11738afa
+  repo_id: repo.azqeurio-om-c-firmware
+  path: README.md
+  commit: a1d7bb820fd40c474e184d02873b366c11738afa
   locator: README.md (Read before use, Features, Supported bodies, How to use)
-  retrieved_on: '2026-12-23'
-  last_checked: '2026-12-23'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  last_reviewed: '2026-12-23'

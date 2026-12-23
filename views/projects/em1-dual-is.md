@@ -10,7 +10,7 @@ Body and lens stabilisation together with Panasonic lenses on the original OM-D 
 
 <div class="cta-row" markdown="1">
 
-[Read the install guide](https://github.com/elenhinan/em1-mft-dual-is/blob/67bc232339ab7cc6862b4b0cc8895b6007d921b4/docs/build-guide.md){ .btn .btn-primary }
+[Read the install guide](https://github.com/elenhinan/em1-mft-dual-is/blob/main/docs/build-guide.md){ .btn .btn-primary }
 [Project home](https://github.com/elenhinan/em1-mft-dual-is){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/elenhinan/em1-mft-dual-is/issues){ .btn .btn-ghost }
 
@@ -30,7 +30,7 @@ Body and lens stabilisation together with Panasonic lenses on the original OM-D 
 **For this camera:** Listed for this camera: Dual I.S. 1 (testing), Dual I.S. 2 (testing).
 { .card-for }
 
-**Get it:** [v1.3](https://github.com/elenhinan/em1-mft-dual-is/releases/tag/v1.3), 17 Dec 2026 · [Install guide](https://github.com/elenhinan/em1-mft-dual-is/blob/67bc232339ab7cc6862b4b0cc8895b6007d921b4/docs/build-guide.md)
+**Get it:** [v1.3](https://github.com/elenhinan/em1-mft-dual-is/releases/tag/v1.3), 17 Dec 2026 · [Install guide](https://github.com/elenhinan/em1-mft-dual-is/blob/main/docs/build-guide.md)
 { .card-get }
 
 [Mods and installation](../cameras/em1.md) · [Test results](../research/em1.md#evidence)

@@ -10,7 +10,8 @@ Six looks, longer video and wider focus stacking for the OM-D E-M1X.
 
 <div class="cta-row" markdown="1">
 
-[Project home](https://github.com/bk2gf59w5d-ui/em1x-mod){ .btn .btn-primary }
+[Read the install guide](https://github.com/bk2gf59w5d-ui/em1x-mod/blob/main/docs/INSTALL.md){ .btn .btn-primary }
+[Project home](https://github.com/bk2gf59w5d-ui/em1x-mod){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/bk2gf59w5d-ui/em1x-mod/issues){ .btn .btn-ghost }
 
 </div>
@@ -29,7 +30,7 @@ Six looks, longer video and wider focus stacking for the OM-D E-M1X.
 **For this camera:** 4 features, including Switchable looks, Six built-in looks and Longer video.
 { .card-for }
 
-**Get it:** [v2.3.0](https://github.com/bk2gf59w5d-ui/em1x-mod/releases/tag/v2.3.0), 13 Dec 2026. See the release notes for this model.
+**Get it:** [v2.3.0](https://github.com/bk2gf59w5d-ui/em1x-mod/releases/tag/v2.3.0), 13 Dec 2026 · [Install guide](https://github.com/bk2gf59w5d-ui/em1x-mod/blob/main/docs/INSTALL.md)
 { .card-get }
 
 [Mods and installation](../cameras/em1x.md) · [Test results](../research/em1x.md#evidence)

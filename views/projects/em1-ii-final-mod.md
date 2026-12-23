@@ -10,7 +10,7 @@ Ten everyday improvements for the OM-D E-M1 Mark II.
 
 <div class="cta-row" markdown="1">
 
-[Read the install guide](https://github.com/Rezurmas/em1ii-final-mod/blob/f1c5d98bcfb7c97fa1160f1a0b405adab531534a/README.md#how-to-install){ .btn .btn-primary }
+[Read the install guide](https://github.com/Rezurmas/em1ii-final-mod/blob/main/README.md#how-to-install){ .btn .btn-primary }
 [Project home](https://github.com/Rezurmas/em1ii-final-mod){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/Rezurmas/em1ii-final-mod/issues){ .btn .btn-ghost }
 
@@ -30,7 +30,7 @@ Ten everyday improvements for the OM-D E-M1 Mark II.
 **For this camera:** 5 features, including Wider ISO-Auto range, 9 hour movie limit and More button functions.
 { .card-for }
 
-**Get it:** [v2.0](https://github.com/Rezurmas/em1ii-final-mod/releases/tag/v2.0), 20 Dec 2026 · [Install guide](https://github.com/Rezurmas/em1ii-final-mod/blob/f1c5d98bcfb7c97fa1160f1a0b405adab531534a/README.md#how-to-install)
+**Get it:** [v2.0](https://github.com/Rezurmas/em1ii-final-mod/releases/tag/v2.0), 20 Dec 2026 · [Install guide](https://github.com/Rezurmas/em1ii-final-mod/blob/main/README.md#how-to-install)
 { .card-get }
 
 [Mods and installation](../cameras/em1-ii.md) · [Test results](../research/em1-ii.md#evidence)

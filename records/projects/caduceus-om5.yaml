@@ -55,6 +55,17 @@ records:
     owner: null
     source_ref: source.caduceus-discord.other-firmware
     review_status: draft
+  install_guides:
+  - camera_id: camera.om5-ii
+    firmware_id: firmware.om5-ii-1100
+    url: https://github.com/xulfr/caduceus-om5/blob/main/docs/INSTALL-OMKIT.md
+    effort: some-setup
+    needs: About 20 minutes, a computer with Python installed, a card reader, a charged battery and an SD card. Owners of
+      an older Caduceus build have extra steps first.
+    going_back: Remove the OMKIT folder from the card for stock behaviour. To remove the loader too, install the restore file
+      the program saved.
+    going_back_url: https://github.com/xulfr/caduceus-om5/blob/main/docs/RETURN-TO-STOCK.md
+    checked_on: '2026-12-23'
   tagline: Looks and a full colour editor for the OM-5 Mark II. Experimental.
   camera_notes:
   - camera_id: camera.om5
@@ -166,52 +177,6 @@ records:
     status: research
     since: v0.2.0-dev
     source_ref: source.om5.cp-grain
-  releases:
-  - tag: v0.3.0-alpha1
-    title: Caduceus OM-5 Mark II v0.3.0-alpha1
-    date: '2026-12-22'
-    url: https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1
-    prerelease: true
-    camera_ids: [camera.om5-ii]
-    installation:
-      camera.om5-ii:
-        firmware_id: firmware.om5-ii-1100
-        url: https://github.com/xulfr/caduceus-om5/blob/17c83efaa4d4516607490b77bbba0825d518098e/docs/INSTALL-OMKIT.md
-    highlights:
-    - Studio, a recipe editor on the camera, on OMKit's loader and run from the SD card.
-    - Grain, halation, glow and clarity in the photo.
-    warning: Experimental alpha, run on one camera. A frozen camera does not restart itself; take the battery out.
-      For E148 firmware 1.1 only.
-    source_ref: source.om5.v030-alpha1
-  - tag: v0.2.0-alpha1
-    title: Caduceus OM-5 Mark II v0.2.0-alpha1
-    date: '2026-11-20'
-    url: https://github.com/xulfr/caduceus-om5/releases/tag/v0.2.0-alpha1
-    prerelease: true
-    camera_ids: [camera.om5-ii]
-    installation:
-      camera.om5-ii:
-        firmware_id: firmware.om5-ii-1100
-        url: https://github.com/xulfr/caduceus-om5/blob/4c1e0e53ca9bc5ea5005f268d5ba7953dc4a42d1/docs/INSTALL.md
-    highlights:
-    - Black and White points, split-tone controls and live-view updates without a half-press.
-    - Picture Mode stays open 30 seconds; startup guard on the gamma hook after an intermittent boot loop on a
-      development build.
-    warning: Known to be partly broken (owner, 2026-12-13); the early report that it worked was withdrawn and what fails is not yet written up. For E148 firmware 1.1. Verify the file on the card against the checksum in the release notes.
-    source_ref: source.om5.releases
-  - tag: v0.1.0-alpha12
-    title: Caduceus OM-5 Mark II v0.1.0-alpha12
-    date: '2026-11-16'
-    url: https://github.com/xulfr/caduceus-om5/releases/tag/v0.1.0-alpha12
-    prerelease: true
-    camera_ids:
-    - camera.om5-ii
-    highlights:
-    - Restores the Monochrome Color Filter graphic.
-    - The owner reports that the alpha12 checks were completed, without a step-by-step record.
-    warning: Experimental. The installer keeps its experimental-build acknowledgement; installing can
-      leave a camera unable to start.
-    source_ref: source.om5.releases
   images:
   - path: assets/projects/caduceus-om5/picture-mode-look.png
     camera_id: camera.om5-ii

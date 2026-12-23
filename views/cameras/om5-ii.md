@@ -29,7 +29,14 @@ No camera test recorded for this release. See the camera report for [v0.2.0-alph
 Experimental alpha, run on one camera. A frozen camera does not restart itself; take the battery out. For E148 firmware 1.1 only.
 { .release-warning }
 
-[Install guide](https://github.com/xulfr/caduceus-om5/blob/17c83efaa4d4516607490b77bbba0825d518098e/docs/INSTALL-OMKIT.md){ .btn .btn-primary } · [Release notes & files](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1)
+[Install guide](https://github.com/xulfr/caduceus-om5/blob/main/docs/INSTALL-OMKIT.md){ .btn .btn-primary } · [Release notes & files](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** About 20 minutes, a computer with Python installed, a card reader, a charged battery and an SD card. Owners of an older Caduceus build have extra steps first.
+- **Going back to stock.** Remove the OMKIT folder from the card for stock behaviour. To remove the loader too, install the restore file the program saved. [Steps for going back](https://github.com/xulfr/caduceus-om5/blob/main/docs/RETURN-TO-STOCK.md)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -63,7 +70,14 @@ No camera test recorded for this release. See the camera report for [loader fw11
 Unofficial; only for the OM-5 Mark II on firmware 1.1. Update CORE.BIN, the MODULES files and OMKIT.INI together. Copying the new presets drops the camera's edits and favourites of the 31 refitted ones, so note them first.
 { .release-warning }
 
-[Install guide](https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary } · [Release notes & files](https://github.com/necrostaz/omkit/releases/tag/v0.4.0)
+[Install guide](https://github.com/necrostaz/omkit/blob/main/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary } · [Release notes & files](https://github.com/necrostaz/omkit/releases/tag/v0.4.0)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows, macOS or Linux computer with Python installed, a charged battery and an SD card. The guide is long but covers every step.
+- **Going back to stock.** Remove the OMKIT folder from the card for stock behaviour. To remove the loader too, install the original file the tool saved. [Steps for going back](https://github.com/necrostaz/omkit/blob/main/docs/platform/om5m2/fw1100/install.md#8-going-back-to-the-stock-firmware)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -83,7 +97,7 @@ Unofficial; only for the OM-5 Mark II on firmware 1.1. Update CORE.BIN, the MODU
 
 Korean menus, Hybrid Shutter and, since v0.4.6, Quasi LUT looks converted from .cube, .xmp or Lightroom files on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and AF/metering buttons. All beta; the 0.4.7 changes are emulator-tested only.
 
-**dbv0.5.0.a**
+**dbv0.5.0.a** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release.
@@ -91,7 +105,14 @@ No camera test recorded for this release.
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official firmware file, because the app no longer downloads it.
+- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -104,5 +125,18 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 [Full project details](../projects/db-firmware.md#for-om5-ii)
 
 </section>
+
+## What researchers have running { #research-highlights }
+
+These ran on a real camera in test builds. They are research, not downloads.
+
+### OM-5 Mark II JP English research { #om5-ii-jp-english }
+
+English menus on a Japanese-market OM-5 Mark II, by changing only its language resources.
+
+- **English menus in the Japanese slot.** Replacing only component 0101 points the Japanese slot at English text; one owner reports English menus on a Japanese-market body. [Camera test · reported working](../evidence/om5-ii-jp-english-r01.md)
+
+[See everything this project covers](../projects/om5-ii-jp-english.md#for-om5-ii)
+
 
 [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+)

@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: release
+  id: release.pen-ep-mods.e-p1-v2.6
+  project_id: project.pen-ep-mods
+  tag: e-p1-v2.6
+  title: E-P1 2.6
+  date: '2026-12-08'
+  prerelease: false
+  camera_ids:
+  - camera.ep1
+  highlights:
+  - Look name saved in the photo
+  - Peaking level and zebra
+  - 5:4, 21:9 and XPan formats
+  source_ref: source.penep.v26
+  installation:
+    camera.ep1:
+      firmware_id: firmware.ep1-1402
+      url: https://github.com/Ilia/pen-ep-mods/blob/3add2f36403f260405cb98a8dfdec47cfe79816a/README.md#quick-start

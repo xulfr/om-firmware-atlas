@@ -26,7 +26,14 @@ Film looks on Color Creator, Preset MF, Focus distance bar.
 
 No camera test recorded for this release.
 
-[Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/92db794e880e0315063d75520632d71485cefedd/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.1.2)
+[Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.1.2)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You download two official firmware files yourself, for the E-M5 Mark II and the PEN-F, then double-click a launcher.
+- **Going back to stock.** The launcher also saves the official firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#back-to-stock)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

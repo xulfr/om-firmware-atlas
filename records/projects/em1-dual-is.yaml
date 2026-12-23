@@ -20,6 +20,15 @@ records:
   - project.em1-fwmod
   status_summary: v1.3 is experimental. It was tried with the Panasonic 45-150mm (Dual I.S. 1) and 30mm macro (Dual I.S.
     2). Lenses with a stabiliser switch on the barrel and telephoto Dual I.S. 2 lenses are untested.
+  install_guides:
+  - camera_id: camera.em1
+    firmware_id: firmware.em1-4600
+    url: https://github.com/elenhinan/em1-mft-dual-is/blob/main/docs/build-guide.md
+    effort: expert
+    needs: Linux, or Windows with WSL, a charged battery and an SD card. You set up developer tools, build the patch and
+      supply the official firmware file yourself.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
   tagline: Body and lens stabilisation together with Panasonic lenses on the original OM-D E-M1.
   description:
   - 'Stock firmware makes you choose between the body stabiliser and the lens stabiliser. This patch runs both: the lens
@@ -42,18 +51,3 @@ records:
     - camera.em1
     status: testing
     source_ref: source.em1dualis.readme
-  releases:
-  - tag: v1.3
-    title: v1.3
-    date: '2026-12-17'
-    url: https://github.com/elenhinan/em1-mft-dual-is/releases/tag/v1.3
-    prerelease: false
-    camera_ids:
-    - camera.em1
-    highlights:
-    - Dual I.S. 2 sharing worked out from each lens's own data
-    source_ref: source.em1dualis.readme
-    installation:
-      camera.em1:
-        firmware_id: firmware.em1-4600
-        url: https://github.com/elenhinan/em1-mft-dual-is/blob/67bc232339ab7cc6862b4b0cc8895b6007d921b4/docs/build-guide.md

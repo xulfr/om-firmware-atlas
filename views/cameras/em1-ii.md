@@ -26,7 +26,14 @@ Wider ISO-Auto range, 9 hour movie limit, More button functions.
 
 No camera test recorded for this release.
 
-[Install guide](https://github.com/Rezurmas/em1ii-final-mod/blob/f1c5d98bcfb7c97fa1160f1a0b405adab531534a/README.md#how-to-install){ .btn .btn-primary } · [Release notes & files](https://github.com/Rezurmas/em1ii-final-mod/releases/tag/v2.0)
+[Install guide](https://github.com/Rezurmas/em1ii-final-mod/blob/main/README.md#how-to-install){ .btn .btn-primary } · [Release notes & files](https://github.com/Rezurmas/em1ii-final-mod/releases/tag/v2.0)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer, or any computer with Python installed, a charged battery and an SD card of 32 GB or less. You run two commands: one fetches the official firmware and one makes the update file.
+- **Going back to stock.** First set the changed menu items back to values the official firmware knows, as the guide lists. Then copy the official file to the card and update the same way.
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

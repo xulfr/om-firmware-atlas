@@ -29,7 +29,14 @@ No camera test recorded for this release.
 A test version: the notes keep v0.41.1 as the current version. Hue settings in looks you made yourself turn by a new amount. The launcher asks before replacing your own films; after flashing, delete DCOLYMP/E1479999.BIN.
 { .release-warning }
 
-[Install guide](https://github.com/androidfanman/caduceus-om3/blob/06335ddcf93953fd11f117d64c0cb84f8f334d4e/releases/v0.42-beta/NOTES.md){ .btn .btn-primary } · [Release notes & files](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42-beta)
+[Install guide](https://androidfanman.github.io/caduceus-om3/pages/install/){ .btn .btn-primary } · [Release notes & files](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42-beta)
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download a program and follow the steps.** About 15 minutes, a Windows, macOS or Linux computer, a charged battery and an SD card. A small program makes the update file for you.
+- **Going back to stock.** The program also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/androidfanman/caduceus-om3/blob/main/docs/INSTALL.md#going-back-to-the-cameras-own-firmware)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -55,7 +62,7 @@ FILM 1, Portra 400, on a sample photo from the project's tour. *Caduceus for OM-
 
 Panasonic aperture rings, Korean menus, Quasi-LUT and DBLink.
 
-**dbv0.5.0.a**
+**dbv0.5.0.a** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release.
@@ -63,7 +70,14 @@ No camera test recorded for this release.
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official firmware file, because the app no longer downloads it.
+- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

@@ -12,12 +12,29 @@ Model E085
 <span id="features"></span><span id="projects"></span>
 
 
-No community firmware release is catalogued for this camera.
+There is no finished firmware release to download for this camera yet. [See what is being worked on](#in-development).
+
+**[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
+{ .install-note }
 
 ## In development { #in-development }
 
 ### pen-ep-mods { #pen-ep-mods }
 
 Build 1.8 switches the stabiliser off for good, so use it only if yours is broken, and adds a Portra 400 look. Later builds are marked untested.
+
+- **Stabiliser off.** Stops a broken stabiliser from being started, for sharp photos and no blinking icon.
+- **Portra 400 look.** Replaces the Cross Process filter; the author was still judging the look.
+
+No release is published, so you build this yourself.
+
+[Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **For experienced users: build it yourself in a terminal.** A Mac or Linux computer with Python installed, a charged battery and an SD card. You type three commands, which also download the official firmware. Flash the unmodified official file first, as the guide asks.
+- **Going back to stock.** Copy the official file to the card and update the same way. The project has not yet tested this on a camera.
+
+</div>
 
 [Full project details](../projects/pen-ep-mods.md#for-ep3)

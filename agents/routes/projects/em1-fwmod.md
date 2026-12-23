@@ -8,7 +8,8 @@ Small patches for the original E-M1 on 4.6 that you choose one by one, with a te
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1-fwmod.yaml](../../../records/projects/em1-fwmod.yaml) | Project scope, related work and contribution destination | 2,983 | ~746 |
-| [em1-fwmod.yaml](../../../records/sources/em1-fwmod.yaml) | Find the relevant source/observation ID; use bounded reads | 2,469 | ~618 |
+| [em1-fwmod.yaml](../../../records/projects/em1-fwmod.yaml) | Project scope, related work and contribution destination | 3,118 | ~780 |
+| [em1-fwmod.yaml](../../../records/releases/em1-fwmod.yaml) | Releases, newest first, with install details and warnings | 478 | ~120 |
+| [em1-fwmod.yaml](../../../records/sources/em1-fwmod.yaml) | Find the relevant source/observation ID; use bounded reads | 1,256 | ~314 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

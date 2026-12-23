@@ -10,7 +10,7 @@ Pick-and-choose firmware patches for the original OM-D E-M1.
 
 <div class="cta-row" markdown="1">
 
-[Read the install guide](https://github.com/HolmHaensel/em1-fwmod/blob/998075a36b50212eca3e36e9401dbc3b60d5b847/INSTALL.md){ .btn .btn-primary }
+[Read the install guide](https://github.com/HolmHaensel/em1-fwmod/blob/main/INSTALL.md){ .btn .btn-primary }
 [Project home](https://github.com/HolmHaensel/em1-fwmod){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/HolmHaensel/em1-fwmod/issues){ .btn .btn-ghost }
 
@@ -30,7 +30,7 @@ Pick-and-choose firmware patches for the original OM-D E-M1.
 **For this camera:** 5 features, including Focus stacking with any lens, Higher 1080p bitrate and Assignable arrow buttons.
 { .card-for }
 
-**Get it:** [v0.1.0](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.1.0), 16 Dec 2026 · [Install guide](https://github.com/HolmHaensel/em1-fwmod/blob/998075a36b50212eca3e36e9401dbc3b60d5b847/INSTALL.md)
+**Get it:** [v0.1.0](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.1.0), 16 Dec 2026 · [Install guide](https://github.com/HolmHaensel/em1-fwmod/blob/main/INSTALL.md)
 { .card-get }
 
 [Mods and installation](../cameras/em1.md) · [Test results](../research/em1.md#evidence)

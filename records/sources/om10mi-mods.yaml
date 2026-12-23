@@ -2,273 +2,182 @@ schema_version: 1
 records:
 - type: source
   id: source.om10mi.readme
-  title: 'om10mi-mods overview'
-  summary: 'Features of version 94, the colour wheel, the optional look pack builder and its in-browser firmware build, test status per version, known changes and limitations, credits and licences.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/Meghnus/om10mi-mods/blob/c1f31d44bd5fc4b8e468ea0fa0d266d776ffd33d/README.md
+  title: om10mi-mods overview
+  summary: Features of version 94, the colour wheel, the optional look pack builder and its in-browser firmware build, test
+    status per version, known changes and limitations, credits and licences.
   source_kind: github-file
-  upstream_repo: Meghnus/om10mi-mods
-  revision: c1f31d44bd5fc4b8e468ea0fa0d266d776ffd33d
-  locator: README.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.meghnus-om10mi-mods
+  path: README.md
+  commit: c1f31d44bd5fc4b8e468ea0fa0d266d776ffd33d
+  last_reviewed: '2026-11-25'
 - type: source
   id: source.om10mi.install
   title: om10mi-mods install guide
   summary: Install and restore instructions for the original E-M10 on 1.4, plus the recommended User Hue reset.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/INSTALL.md
   source_kind: github-file
-  upstream_repo: Meghnus/om10mi-mods
-  revision: c8d72448b8a2981cc995b70230e1619f1a89d39f
-  locator: INSTALL.md
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.meghnus-om10mi-mods
+  path: INSTALL.md
+  commit: c8d72448b8a2981cc995b70230e1619f1a89d39f
+  last_reviewed: '2026-11-24'
 - type: source
   id: source.om10mi.guide
   title: Looks and colour editors guide and test list (since 56)
   summary: Look controls, the per-look colour page added in 88 and the test list, including the User Hue reset.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/docs/GUIDE-56.md
   source_kind: github-file
-  upstream_repo: Meghnus/om10mi-mods
-  revision: c8d72448b8a2981cc995b70230e1619f1a89d39f
-  locator: docs/GUIDE-56.md
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.meghnus-om10mi-mods
+  path: docs/GUIDE-56.md
+  commit: c8d72448b8a2981cc995b70230e1619f1a89d39f
+  last_reviewed: '2026-11-24'
 - type: source
   id: source.om10mi.changelog
   title: om10mi-mods changes
   summary: Version history through 94, the known limits of 94 and the User Hue reset on each look's own page.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/Meghnus/om10mi-mods/blob/c1f31d44bd5fc4b8e468ea0fa0d266d776ffd33d/CHANGELOG.md
   source_kind: github-file
-  upstream_repo: Meghnus/om10mi-mods
-  revision: c1f31d44bd5fc4b8e468ea0fa0d266d776ffd33d
-  locator: CHANGELOG.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.meghnus-om10mi-mods
+  path: CHANGELOG.md
+  commit: c1f31d44bd5fc4b8e468ea0fa0d266d776ffd33d
+  last_reviewed: '2026-11-25'
 - type: source
   id: source.om10mi.notice
-  title: 'om10mi-mods notice'
-  summary: 'What the repository does and does not contain, licences and the references the look data is fitted to.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/NOTICE
+  title: om10mi-mods notice
+  summary: What the repository does and does not contain, licences and the references the look data is fitted to.
   source_kind: github-file
-  upstream_repo: Meghnus/om10mi-mods
-  revision: c8d72448b8a2981cc995b70230e1619f1a89d39f
-  locator: NOTICE
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.meghnus-om10mi-mods
+  path: NOTICE
+  commit: c8d72448b8a2981cc995b70230e1619f1a89d39f
+  last_reviewed: '2026-11-24'
 - type: source
   id: source.om10mi.lookfile
-  title: 'om10mi look file, version 1 (draft)'
+  title: om10mi look file, version 1 (draft)
   summary: 'Draft JSON look format for external editors: 18 look slots, name limits and parameters; builder side not finished.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/docs/lookfile/LOOKFILE_SPEC.md
   source_kind: github-file
-  upstream_repo: Meghnus/om10mi-mods
-  revision: c8d72448b8a2981cc995b70230e1619f1a89d39f
-  locator: docs/lookfile/LOOKFILE_SPEC.md
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.meghnus-om10mi-mods
+  path: docs/lookfile/LOOKFILE_SPEC.md
+  commit: c8d72448b8a2981cc995b70230e1619f1a89d39f
+  last_reviewed: '2026-11-24'
 - type: source
   id: source.om10mi.releases
   title: om10mi-mods releases
-  summary: 'Four releases: v94 (2026-11-24), v88 (2026-11-23, pre-release, superseded), v87 (2026-11-21) and v56 (2026-11-10); each has a Windows exe and a Python zip with SHA-256s, and the stock and result SHA-1s.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/Meghnus/om10mi-mods/releases
+  summary: 'Four releases: v94 (2026-11-24), v88 (2026-11-23, pre-release, superseded), v87 (2026-11-21) and v56 (2026-11-10);
+    each has a Windows exe and a Python zip with SHA-256s, and the stock and result SHA-1s.'
   source_kind: github-release
-  upstream_repo: Meghnus/om10mi-mods
-  revision: v94
-  locator: Releases page; release v94 at commit 84d4f36365270a9393d0b46b8beeae44a8e3491d; release v88 at commit 04f5184fc8c8a745ad4ec686b3f839177ee2ff4f; release v87 at commit 46874155947715e0d54baabe2df5006376c8bbab; release v56 at commit 20ef8fe846ec432bbfa361b8be3f0edca91d51ee
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
+  repo_id: repo.meghnus-om10mi-mods
+  newest_tag: v94
+  locator: Releases page; release v94 at commit 84d4f36365270a9393d0b46b8beeae44a8e3491d; release v88 at commit 04f5184fc8c8a745ad4ec686b3f839177ee2ff4f;
+    release v87 at commit 46874155947715e0d54baabe2df5006376c8bbab; release v56 at commit 20ef8fe846ec432bbfa361b8be3f0edca91d51ee
   published_on: '2026-11-24'
-  publication: public
+  last_reviewed: '2026-11-24'
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
   id: source.om10mi.issue-1
-  title: 'Support for E-M10 Mark II? (issue 1)'
-  summary: 'Port request for the E-M10 II and original E-M1; the maintainer declined for now and warned against cross-flashing.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/Meghnus/om10mi-mods/issues/1
+  title: Support for E-M10 Mark II? (issue 1)
+  summary: Port request for the E-M10 II and original E-M1; the maintainer declined for now and warned against cross-flashing.
   source_kind: github-comment
-  upstream_repo: Meghnus/om10mi-mods
-  revision: null
+  repo_id: repo.meghnus-om10mi-mods
+  url: https://github.com/Meghnus/om10mi-mods/issues/1
   locator: Issue 1 by MrOptionist, opened 2026-11-11; maintainer reply by Meghnus and closure on 2026-11-15
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
   published_on: '2026-11-11'
-  publication: public
+  last_reviewed: '2026-11-21'
   reuse_note: Public issue paraphrased with attribution; issue text is mutable.
 - type: source
   id: source.om10mi.issue-2
-  title: 'Caduceus Control Panel export offer (issue 2)'
-  summary: 'cakelesscoder offers an E-M10 Mark I export from the Caduceus editor; the maintainer accepts in principle and points to the look-file draft.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/Meghnus/om10mi-mods/issues/2
+  title: Caduceus Control Panel export offer (issue 2)
+  summary: cakelesscoder offers an E-M10 Mark I export from the Caduceus editor; the maintainer accepts in principle and
+    points to the look-file draft.
   source_kind: github-comment
-  upstream_repo: Meghnus/om10mi-mods
-  revision: null
+  repo_id: repo.meghnus-om10mi-mods
+  url: https://github.com/Meghnus/om10mi-mods/issues/2
   locator: Issue 2 by cakelesscoder, opened 2026-11-15; maintainer reply by Meghnus on 2026-11-15
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
   published_on: '2026-11-15'
-  publication: public
+  last_reviewed: '2026-11-21'
   reuse_note: Public issue paraphrased with attribution; issue text is mutable.
 - type: source
   id: source.om10mi.issue-3
   title: RAW white balance in Lightroom Classic (issue 3)
   summary: The reporter described a roughly 300 K display offset in Lightroom Classic, then attributed it to Lightroom.
     No stock comparison result was reported.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-22'
-  url: https://github.com/Meghnus/om10mi-mods/issues/3
   source_kind: github-comment
-  upstream_repo: Meghnus/om10mi-mods
-  revision: null
+  repo_id: repo.meghnus-om10mi-mods
+  url: https://github.com/Meghnus/om10mi-mods/issues/3
   locator: Issue 3 and replies through 2026-11-22; closed
-  retrieved_on: '2026-11-22'
-  last_checked: '2026-11-22'
   published_on: '2026-11-20'
-  publication: public
+  last_reviewed: '2026-11-22'
   reuse_note: Public issue paraphrased with attribution; issue text is mutable.
 - type: source
   id: source.om10mi.issue-4
   title: Freezes and reboots with filters (issue 4)
-  summary: The reporter describes freezes and automatic restarts while taking single-shot JPEG + RAW with looks.
-    Exact look and build unspecified.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-22'
-  url: https://github.com/Meghnus/om10mi-mods/issues/4
+  summary: The reporter describes freezes and automatic restarts while taking single-shot JPEG + RAW with looks. Exact look
+    and build unspecified.
   source_kind: github-comment
-  upstream_repo: Meghnus/om10mi-mods
-  revision: null
+  repo_id: repo.meghnus-om10mi-mods
+  url: https://github.com/Meghnus/om10mi-mods/issues/4
   locator: Issue 4 and replies through 2026-11-22; open
-  retrieved_on: '2026-11-22'
-  last_checked: '2026-11-22'
   published_on: '2026-11-21'
-  publication: public
+  last_reviewed: '2026-11-22'
   reuse_note: Public issue paraphrased with attribution; issue text is mutable.
 - type: source
   id: source.om10mi.color-wheel
-  title: 'om10mi-mods colour wheel guide'
-  summary: 'Colour wheel in Color Creator at the ART dial (since 87): controls, value ranges, mode guide, the moved art filters, the version 94 viewfinder centring and known limits.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/docs/GUIDE-COLOR-WHEEL.md
+  title: om10mi-mods colour wheel guide
+  summary: 'Colour wheel in Color Creator at the ART dial (since 87): controls, value ranges, mode guide, the moved art
+    filters, the version 94 viewfinder centring and known limits.'
   source_kind: github-file
-  upstream_repo: Meghnus/om10mi-mods
-  revision: c8d72448b8a2981cc995b70230e1619f1a89d39f
-  locator: docs/GUIDE-COLOR-WHEEL.md
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.meghnus-om10mi-mods
+  path: docs/GUIDE-COLOR-WHEEL.md
+  commit: c8d72448b8a2981cc995b70230e1619f1a89d39f
+  last_reviewed: '2026-11-24'
 - type: source
   id: source.om10mi.development
-  title: 'om10mi-mods development and testing method'
-  summary: 'Licence boundaries, the build and test workflow, the verification ladder (byte oracle, census, emulation, mutants, dual audits) and a worked example.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/docs/DEVELOPMENT.md
+  title: om10mi-mods development and testing method
+  summary: Licence boundaries, the build and test workflow, the verification ladder (byte oracle, census, emulation, mutants,
+    dual audits) and a worked example.
   source_kind: github-file
-  upstream_repo: Meghnus/om10mi-mods
-  revision: c8d72448b8a2981cc995b70230e1619f1a89d39f
-  locator: docs/DEVELOPMENT.md
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.meghnus-om10mi-mods
+  path: docs/DEVELOPMENT.md
+  commit: c8d72448b8a2981cc995b70230e1619f1a89d39f
+  last_reviewed: '2026-11-24'
 - type: source
   id: source.harness.readme
   title: oly-truepic-harness overview
-  summary: MN10300/AM33 emulation harness, parallel test lane, negative-control mutation checks and per-body profile layout, published from om10mi-mods with zero firmware included.
-  source_refs: []
+  summary: MN10300/AM33 emulation harness, parallel test lane, negative-control mutation checks and per-body profile layout,
+    published from om10mi-mods with zero firmware included.
   topics:
   - emulation
   - tooling
   - patching
-  last_reviewed: '2026-12-06'
-  url: https://github.com/Meghnus/oly-truepic-harness/blob/6ab5004aa0f373f3b1019c0ccf20d0f3bf8af8ef/README.md
   source_kind: github-file
-  upstream_repo: Meghnus/oly-truepic-harness
-  revision: 6ab5004aa0f373f3b1019c0ccf20d0f3bf8af8ef
+  repo_id: repo.meghnus-oly-truepic-harness
+  path: README.md
+  commit: 6ab5004aa0f373f3b1019c0ccf20d0f3bf8af8ef
   tracked_ref: master
-  locator: README.md
-  retrieved_on: '2026-12-06'
-  last_checked: '2026-12-06'
-  publication: public
+  last_reviewed: '2026-12-06'
   reuse_note: Linked and synthesised; Apache-2.0 per the repository licence.
 - type: source
   id: source.harness.compatibility
   title: oly-truepic-harness camera compatibility survey
-  summary: Model codes (including E134 E-M1X and E146 OM-1 Mark II), TruePic generations and MN10300/AM33 ISA survey across Olympus and OM System bodies.
-  source_refs: []
+  summary: Model codes (including E134 E-M1X and E146 OM-1 Mark II), TruePic generations and MN10300/AM33 ISA survey across
+    Olympus and OM System bodies.
   topics:
   - platform
   - emulation
-  last_reviewed: '2026-12-06'
-  url: https://github.com/Meghnus/oly-truepic-harness/blob/6ab5004aa0f373f3b1019c0ccf20d0f3bf8af8ef/docs/COMPATIBILITY.md
   source_kind: github-file
-  upstream_repo: Meghnus/oly-truepic-harness
-  revision: 6ab5004aa0f373f3b1019c0ccf20d0f3bf8af8ef
+  repo_id: repo.meghnus-oly-truepic-harness
+  path: docs/COMPATIBILITY.md
+  commit: 6ab5004aa0f373f3b1019c0ccf20d0f3bf8af8ef
   tracked_ref: master
-  locator: docs/COMPATIBILITY.md
-  retrieved_on: '2026-12-06'
-  last_checked: '2026-12-06'
-  publication: public
+  last_reviewed: '2026-12-06'
   reuse_note: Linked and synthesised; Apache-2.0 per the repository licence.
 - type: source
   id: source.om10mi.v132
   title: om10mi-mods version 132 changes
-  summary: "Split-toned Eterna, a red filter on Acros, four peaking colours, film grain on JPEGs and four replaced looks; built and tested on the owner's camera, with look packs on the 132 base not camera-tested."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-23'
-  url: https://github.com/Meghnus/om10mi-mods/blob/a5f05c1d9defc26f6d9f676f4b0f3d8a43da380d/CHANGELOG.md
+  summary: Split-toned Eterna, a red filter on Acros, four peaking colours, film grain on JPEGs and four replaced looks;
+    built and tested on the owner's camera, with look packs on the 132 base not camera-tested.
   source_kind: github-file
-  upstream_repo: Meghnus/om10mi-mods
-  revision: a5f05c1d9defc26f6d9f676f4b0f3d8a43da380d
+  repo_id: repo.meghnus-om10mi-mods
+  path: CHANGELOG.md
+  commit: a5f05c1d9defc26f6d9f676f4b0f3d8a43da380d
   tracked_ref: v132
   locator: CHANGELOG.md (132, current release)
-  retrieved_on: '2026-12-23'
-  last_checked: '2026-12-23'
   published_on: '2026-12-20'
-  publication: public
-  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.
+  last_reviewed: '2026-12-23'
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
+    in this review.

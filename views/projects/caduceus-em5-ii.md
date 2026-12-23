@@ -10,7 +10,7 @@ Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark 
 
 <div class="cta-row" markdown="1">
 
-[Read the install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/92db794e880e0315063d75520632d71485cefedd/README.md#install){ .btn .btn-primary }
+[Read the install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install){ .btn .btn-primary }
 [Project home](https://github.com/yogihybo/Olympus-EM5ii-Firmware){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/yogihybo/Olympus-EM5ii-Firmware/issues){ .btn .btn-ghost }
 
@@ -30,7 +30,7 @@ Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark 
 **For this camera:** 5 features, including Film looks on Color Creator, Preset MF and Focus distance bar.
 { .card-for }
 
-**Get it:** [v1.1.2](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.1.2), 22 Dec 2026 · [Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/92db794e880e0315063d75520632d71485cefedd/README.md#install)
+**Get it:** [v1.1.2](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.1.2), 22 Dec 2026 · [Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install)
 { .card-get }
 
 [Mods and installation](../cameras/em5-ii.md) · [Test results](../research/em5-ii.md#evidence)

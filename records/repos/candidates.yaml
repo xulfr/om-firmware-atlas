@@ -1,0 +1,1651 @@
+schema_version: 1
+records:
+- type: repo
+  id: repo.aceeedev-om-viewer
+  full_name: aceeedev/om-viewer
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Website that shows which picture settings an OM camera used for a JPEG.
+  audience:
+  - owners
+  likely_cameras: []
+  next_step: Add to a companion apps list, if the Atlas gets one.
+  last_commit: '2026-12-04'
+  test_claim:
+    level: not-applicable
+    basis: Live
+- type: repo
+  id: repo.adrian3-olympus-e-m10-mark-iii-battery-icon-fix
+  full_name: adrian3/olympus-e-m10-mark-iii-battery-icon-fix
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: true
+    releases: null
+    checked_on: '2026-12-23'
+    basis: DCOLYMP/E1309999.BIN is tracked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Hides the full-battery icon for clean HDMI video on the E-M10 Mark III (1.2).
+  audience:
+  - owners
+  likely_cameras:
+  - camera.em10-iii
+  next_step: Add with a link to the repo and a note that the Atlas does not endorse sharing firmware.
+  last_commit: '2026-10-28'
+  test_claim:
+    level: camera-tested
+    basis: Tested on one camera
+- type: repo
+  id: repo.aglotero-nina-plugin-omcamera
+  full_name: aglotero/NINA.Plugin.OMCamera
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: OM and Olympus camera driver for the N.I.N.A. astronomy program.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.om1-ii
+  next_step: Add to a companion apps list, if the Atlas gets one.
+  last_commit: '2026-11-04'
+  test_claim:
+    level: not-applicable
+    basis: Released
+- type: repo
+  id: repo.avold1-om-tether
+  full_name: avold1/om-tether
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Browser-based control of the OM-5 Mark II over Wi-Fi.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.om5-ii
+  next_step: Add to a companion apps list, if the Atlas gets one.
+  last_commit: '2026-12-09'
+  test_claim:
+    level: not-applicable
+    basis: New
+- type: repo
+  id: repo.azqeurio-db-link
+  full_name: azqeurio/db_link
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Android companion app with USB tethering, from the db firmware author.
+  audience:
+  - owners
+  likely_cameras: []
+  next_step: Add to a companion apps list, if the Atlas gets one.
+  last_commit: '2026-07-16'
+  test_claim:
+    level: not-applicable
+    basis: Quiet since July
+- type: repo
+  id: repo.blueribbonbeer-om1-color-profiles
+  full_name: BlueRibbonBeer/om1-color-profiles
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says the repository holds no Olympus/OM firmware
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Five colour-wheel profiles and extra crop shapes for the OM-1 (1.9), including the OM-1 II port. In Chinese.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.om1
+  next_step: Add as a project marked partly tested, with a new OM-1 camera page.
+  last_commit: '2026-12-20'
+  test_claim:
+    level: camera-tested
+    basis: 'Partly tested: starts and frames correctly; photo output still to be confirmed'
+- type: repo
+  id: repo.bobczan-omcap
+  full_name: bobczan/omcap
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Adds E-M1 Mark II support, Windows notes and a phone layout to omcap.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.em1-ii
+  next_step: Cite on the E-M1 Mark II page.
+  fork_of:
+    full_name: HolmHaensel/omcap
+  last_commit: '2026-11-24'
+  test_claim:
+    level: not-applicable
+    basis: Includes E-M1 Mark II results; quiet since 24 November
+- type: repo
+  id: repo.buburun-caduceus-om3
+  full_name: buburun/caduceus-om3
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: OM-3 fork with film sets and a higher H.265 bitrate option.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.om3
+  next_step: Track with Caduceus for OM-3; check what has been merged.
+  fork_of:
+    full_name: androidfanman/caduceus-om3
+  last_commit: '2026-11-26'
+  test_claim:
+    level: camera-tested
+    basis: Notes report about 220 Mbps on the camera
+- type: repo
+  id: repo.cfu288-om-emu
+  full_name: cfu288/om-emu
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: om-emu work for the E-PM2 and a model of the data cache.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.epm2
+  next_step: Track with om-emu.
+  fork_of:
+    full_name: flatpanda/om-emu
+    branch: e101
+  last_commit: '2026-12-22'
+  test_claim:
+    level: not-applicable
+    basis: Active
+- type: repo
+  id: repo.citymacro-epl2-mod
+  full_name: citymacro/epl2-mod
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says you supply your own stock 1.4 file
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Focus peaking for the PEN E-PL2 on 1.4.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.epl2
+  next_step: Add as a project, pointing owners at edition B only.
+  last_commit: '2026-12-20'
+  test_claim:
+    level: camera-tested
+    basis: Beta 2 tried on one camera; edition A4 is marked do not flash
+- type: repo
+  id: repo.cmdada-em10-fw
+  full_name: cmdada/em10-fw
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: Setup script downloads the official file; no update image among tracked file names
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Deep notes, an emulator, a card-based plugin loader and a FreeRTOS port for the original E-M10 (1.4).
+  audience:
+  - developers
+  likely_cameras:
+  - camera.em10
+  next_step: Add as a research project; its notes are a strong source.
+  last_commit: '2026-10-20'
+  test_claim:
+    level: not-stated
+    basis: Loader and plugins documented; open kernel runs in the emulator only
+- type: repo
+  id: repo.coralhymn-em10-fw-zh
+  full_name: CoralHymn/em10-fw-zh
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Chinese version of cmdada's E-M10 loader and plugins, with an interactive Windows build.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.em10
+  next_step: List under cmdada/em10-fw.
+  fork_of:
+    full_name: cmdada/em10-fw
+  last_commit: '2026-12-20'
+  test_claim:
+    level: not-stated
+    basis: Released 1.0.0
+- type: repo
+  id: repo.coralhymn-em10-openfw
+  full_name: CoralHymn/EM10-OpenFW
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Emulator and minimal open firmware for the original E-M10. In Chinese.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.em10
+  next_step: Add as a research project, clearly marked not installable.
+  last_commit: '2026-12-23'
+  test_claim:
+    level: do-not-install
+    basis: Emulator only; README says not for cameras
+- type: repo
+  id: repo.cribug2022-open-em1m3
+  full_name: Cribug2022/open-em1m3
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: true
+    checked_on: '2026-12-23'
+    basis: README lists E1399999_EXP_FASTNAME.BIN, a camera firmware file, as part of release v1.6.1-lut; release not opened
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: E-M1 Mark III builder with look switching and a Windows LUT editor. In Chinese.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.em1-iii
+  next_step: Add with a link to the repo and a note that the Atlas does not endorse sharing firmware.
+  last_commit: '2026-12-13'
+  test_claim:
+    level: camera-tested
+    basis: README reports camera testing
+- type: repo
+  id: repo.crombach-caduceus-om3
+  full_name: crombach/caduceus-om3
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Very active OM-3 fork on photo speed, halation and menu work; most branches look aimed upstream.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.om3
+  next_step: Track with Caduceus for OM-3, not as its own entry.
+  fork_of:
+    full_name: androidfanman/caduceus-om3
+  last_commit: '2026-12-23'
+  test_claim:
+    level: camera-tested
+    basis: Mixed camera and emulator results
+- type: repo
+  id: repo.don-tat-om-cine
+  full_name: Don-Tat/om-cine
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: 'Video-focused OM-3 fork: colour profiles, HEVC and monitoring tools.'
+  audience:
+  - developers
+  likely_cameras:
+  - camera.om3
+  next_step: Watch. Started on 23 December.
+  fork_of:
+    full_name: androidfanman/caduceus-om3
+  last_commit: '2026-12-23'
+  test_claim:
+    level: emulator-only
+    basis: New work is emulator-tested
+- type: repo
+  id: repo.dpolarov-olympus-view-and-delete
+  full_name: dpolarov/olympus-view-and-delete
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Wi-Fi photo browser and manager for Android, Windows, macOS and the web.
+  audience:
+  - owners
+  likely_cameras: []
+  next_step: Add to a companion apps list, if the Atlas gets one.
+  last_commit: '2026-12-17'
+  test_claim:
+    level: not-applicable
+    basis: Active
+- type: repo
+  id: repo.emudojo-caduceus
+  full_name: emudojo/caduceus
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: Commit note says firmware images were never committed
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: E-M1 Mark II port of Caduceus with card-loaded looks and 65:24 and 21:9 shapes, on a side branch.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.em1-ii
+  next_step: Cite on the E-M1 Mark II page.
+  fork_of:
+    full_name: cakelesscoder/caduceus-ep7
+    branch: omdem12-implement-colors-more
+  last_commit: '2026-11-13'
+  test_claim:
+    level: camera-tested
+    basis: Camera-tested looks; quiet since 14 November
+- type: repo
+  id: repo.famousmaslina-exs-harness
+  full_name: FamousMaslina/EXS-Harness
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Emulator for very old SPARC and ST20 cameras such as the Olympus C-2 and C-720.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.c2
+  - camera.c720uz
+  next_step: Hold until the Atlas decides on older compacts.
+  last_commit: '2026-12-22'
+  test_claim:
+    level: not-applicable
+    basis: Partial emulation
+- type: repo
+  id: repo.famousmaslina-exspark
+  full_name: FamousMaslina/EXSpark
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: GPL-2.0
+  screening:
+    files: true
+    releases: null
+    checked_on: '2026-12-23'
+    basis: Tracks full firmware images, including one named stock-original
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: RAW, manual controls and scripting for the 2001-era C-2 compact.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.c2
+  next_step: Add with a link to the repo and a note that the Atlas does not endorse sharing firmware.
+  last_commit: '2026-12-23'
+  test_claim:
+    level: camera-tested
+    basis: Tested on a C-2
+- type: repo
+  id: repo.harshmandan-em5ii-fw
+  full_name: harshmandan/em5ii-fw
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says the repository holds no Olympus/OM firmware
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Early research on colour profiles for the E-M5 Mark II.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.em5-ii
+  next_step: Cite from the E-M5 Mark II page; overtaken by yogihybo's port.
+  last_commit: '2026-11-18'
+  test_claim:
+    level: emulator-only
+    basis: Emulator only
+- type: repo
+  id: repo.hexonmd-om5-usb-tether
+  full_name: hexonMD/om5-usb-tether
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: USB tethering for the original OM-5, whose menus hide that mode.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.om5
+  next_step: Add to a companion apps list, if the Atlas gets one.
+  last_commit: '2026-11-20'
+  test_claim:
+    level: camera-tested
+    basis: Windows shutter and transfer verified on a camera
+- type: repo
+  id: repo.jakob-zett-fenykl-film-recipes
+  full_name: Jakob-zett/fenykl-film-recipes
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Fuji-style film recipes on one button for the E-M10 Mark II, as a fenykl plugin. Research is in olympus-film-recipes-lab.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.em10-ii
+  next_step: Add as a project beside fenykl.
+  fork_of:
+    full_name: atx/fenykl
+    branch: film-recipes
+  last_commit: '2026-11-26'
+  test_claim:
+    level: camera-tested
+    basis: Running on one camera
+- type: repo
+  id: repo.jdui-oly-fw-analysis-ep7
+  full_name: JDui/oly_fw_analysis_ep7
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: true
+    checked_on: '2026-12-23'
+    basis: README says the release SD package holds DCOLYMP/E1429999.BIN, an installable firmware file; package not opened
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: E-P7 mod with a colour wheel, automatic dynamic range and handheld RAW stacking. In Chinese.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.ep7
+  next_step: Add with a link to the repo and a note that the Atlas does not endorse sharing firmware.
+  fork_of:
+    full_name: fishcu/oly_fw_analysis
+    branch: EP7
+  last_commit: '2026-12-12'
+  test_claim:
+    level: not-stated
+    basis: Experimental releases
+- type: repo
+  id: repo.jinl1874-em12-firmware
+  full_name: jinl1874/em12-firmware
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: true
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README offers firmware files in Releases, and the tree tracks extracted/E125_v3.7.0_body.bin
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: 'The most feature-rich E-M1 Mark II mod found: XPan, colour wheel, looks and shutter sounds. In Chinese.'
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.em1-ii
+  next_step: Add with a link to the repo and a note that the Atlas does not endorse sharing firmware.
+  last_commit: '2026-12-22'
+  test_claim:
+    level: camera-tested
+    basis: README reports camera testing
+- type: repo
+  id: repo.joergmlpts-olympus-wifi
+  full_name: joergmlpts/olympus-wifi
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Python tool for live view, remote control and downloads over Wi-Fi.
+  audience:
+  - owners
+  - developers
+  likely_cameras: []
+  next_step: Add to a companion apps list, if the Atlas gets one.
+  last_commit: '2026-11-10'
+  test_claim:
+    level: not-applicable
+    basis: Mature; since 2022
+- type: repo
+  id: repo.juicelee999-caduceus-epl9
+  full_name: JuiceLee999/caduceus-epl9
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: 'E-PL9 port of Caduceus: look patch, recovery research and E-PL9 support in the look editor.'
+  audience:
+  - developers
+  likely_cameras:
+  - camera.epl9
+  next_step: Cite on the E-PL9 page with epl9-lab.
+  fork_of:
+    full_name: cakelesscoder/caduceus-ep7
+    branch: main
+  last_commit: '2026-11-08'
+  test_claim:
+    level: untested
+    basis: The camera refused its test file, so nothing is installed yet
+- type: repo
+  id: repo.kingarthur10-olympus-e-500
+  full_name: KingArthur10/Olympus_E-500
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Long exposure-bracketing sequences for the 2005 E-500 DSLR.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.e500
+  next_step: Add once the Atlas decides how to cover older DSLRs.
+  last_commit: '2026-11-19'
+  test_claim:
+    level: camera-tested
+    basis: Flashed on the author's camera; no recovery route known
+- type: repo
+  id: repo.knix6593-om-firmware-index
+  full_name: Knix6593/om-firmware-index
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says no firmware files are hosted
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Searchable list of official firmware files for Olympus and OM cameras, with test results for the official links.
+  audience:
+  - owners
+  - developers
+  likely_cameras: []
+  next_step: Useful to both audiences. Ask about a licence before reusing its data.
+  last_commit: '2026-12-23'
+  test_claim:
+    level: not-applicable
+    basis: Prototype
+- type: repo
+  id: repo.kterui9019-oly-fw-analysis
+  full_name: kterui9019/oly_fw_analysis
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: PEN-F tone curves, shading and film grain for colour profiles.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.pen-f
+  next_step: Cite on the PEN-F page.
+  fork_of:
+    full_name: fishcu/oly_fw_analysis
+    branch: main
+  last_commit: '2026-11-03'
+  test_claim:
+    level: camera-tested
+    basis: Grain confirmed on camera; quiet since 3 November
+- type: repo
+  id: repo.kylemsguy-oly-fw-analysis
+  full_name: kylemsguy/oly_fw_analysis
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: E-M1 Mark II (3.7) patches for focus stacking, recording limit and Pro Capture lens limits.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.em1-ii
+  next_step: Cite on the E-M1 Mark II page.
+  fork_of:
+    full_name: fishcu/oly_fw_analysis
+    branch: feat/em1ii-pro-capture-l
+  last_commit: '2026-10-20'
+  test_claim:
+    level: untested
+    basis: Static checks only; quiet since 20 October
+- type: repo
+  id: repo.lomagnin-om-emu
+  full_name: lomagnin/om-emu
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: 76 lens models and TG-5 and TG-7 zoom for om-emu.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.tg5
+  - camera.tg7
+  next_step: Track with om-emu.
+  fork_of:
+    full_name: flatpanda/om-emu
+  last_commit: '2026-12-23'
+  test_claim:
+    level: not-applicable
+    basis: Active
+- type: repo
+  id: repo.matozoid-om-emu
+  full_name: matozoid/om-emu
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Adds the original E-M10 to om-emu.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.em10
+  next_step: Check against om-emu's current E-M10 support.
+  fork_of:
+    full_name: flatpanda/om-emu
+    branch: e113-port
+  last_commit: '2026-11-18'
+  test_claim:
+    level: not-applicable
+    basis: 41 commits of its own; quiet since 18 November
+- type: repo
+  id: repo.meukmachine-em10-mk1
+  full_name: meukmachine/em10_mk1
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Firmware and interface documentation for the original E-M10, with large symbol maps.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.em10
+  next_step: Add as a research source; no licence, so link only.
+  last_commit: '2026-11-18'
+  test_claim:
+    level: not-applicable
+    basis: Documentation
+- type: repo
+  id: repo.mrjoshmurray-ep1-film-mod
+  full_name: MrJoshMurray/ep1-film-mod
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Six film looks for the PEN E-P1. Its looks were later taken into pen-ep-mods.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.ep1
+  next_step: Mention under pen-ep-mods, not as a separate install choice.
+  last_commit: '2026-12-08'
+  test_claim:
+    level: not-stated
+    basis: Experimental
+- type: repo
+  id: repo.mrjoshmurray-ep1-no-ibis-mod
+  full_name: MrJoshMurray/ep1-no-ibis-mod
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says you need your own stock file; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Hides the blinking stabiliser warning on E-P1 bodies with a broken stabiliser.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.ep1
+  next_step: Mention under pen-ep-mods.
+  last_commit: '2026-12-04'
+  test_claim:
+    level: camera-tested
+    basis: Tested on one camera, at start-up only
+- type: repo
+  id: repo.muen-labs-em1-2-firmware-hack
+  full_name: muen-labs/em1-2-firmware-hack
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: true
+    releases: null
+    checked_on: '2026-12-23'
+    basis: Full E1259999.BIN files are tracked under builds/
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: English-label build of em12-firmware and a red recording frame for the E-M1 Mark II.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.em1-ii
+  next_step: Add with a link to the repo and a note that the Atlas does not endorse sharing firmware.
+  last_commit: '2026-12-22'
+  test_claim:
+    level: camera-tested
+    basis: One build confirmed on camera
+- type: repo
+  id: repo.n0p-om-tether
+  full_name: n0p/om-tether
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Linux tethering over USB and Wi-Fi, reimplementing the OM Capture protocol.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.om1-ii
+  next_step: Add to a companion apps list, if the Atlas gets one.
+  last_commit: '2026-11-09'
+  test_claim:
+    level: not-applicable
+    basis: Beta; quiet since 9 November
+- type: repo
+  id: repo.nico2525nn-omlight
+  full_name: nico2525nn/omlight
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Lightweight Android alternative to OI.Share. In Japanese.
+  audience:
+  - owners
+  likely_cameras: []
+  next_step: Add to a companion apps list, if the Atlas gets one.
+  last_commit: '2026-12-22'
+  test_claim:
+    level: not-applicable
+    basis: Active
+- type: repo
+  id: repo.nivag8899-olympus-em1m3-research
+  full_name: nivag8899/olympus-em1m3-research
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Early notes on the E-M1 Mark III firmware format and custom looks. In Chinese.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.em1-iii
+  next_step: Low priority; keep as a historical source.
+  last_commit: '2026-10-09'
+  test_claim:
+    level: not-applicable
+    basis: Quiet since 9 October
+- type: repo
+  id: repo.norcms-tg7-unlocked
+  full_name: norcms/tg7-unlocked
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: true
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README install steps use a tracked ZIP holding E1459999.BIN
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Manual exposure for the Tough TG-7. In Chinese.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.tg7
+  next_step: Add with a link to the repo and a note that the Atlas does not endorse sharing firmware.
+  last_commit: '2026-12-20'
+  test_claim:
+    level: camera-tested
+    basis: Experimental, with user reports
+- type: repo
+  id: repo.nsud-dev-preflash-mn103
+  full_name: nsud-dev/preflash-mn103
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says the repository holds no Olympus/OM firmware
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Checks a modified E-M5 Mark III (1.7) file for known start-up faults before it is flashed.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.em5-iii
+  next_step: Add as a tool; same author as the E-M5 III notes.
+  last_commit: '2026-12-14'
+  test_claim:
+    level: not-applicable
+    basis: Self-test covers 12 of 16 checks
+- type: repo
+  id: repo.ofo10-fovea-film
+  full_name: ofo10/Fovea-Film
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: 161 film looks, film effects and a browser patcher for the PEN E-PL3, built on fovea.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.epl3
+  next_step: Add under fovea once it has a licence.
+  last_commit: '2026-12-20'
+  test_claim:
+    level: not-stated
+    basis: Released; test details not stated clearly
+- type: repo
+  id: repo.piratenpanda-caduceus-ep7
+  full_name: piratenpanda/caduceus-ep7
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: About twenty separate E-P7 features, such as custom modes, a RAW histogram and focus bracketing.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.ep7
+  next_step: Track with Caduceus for E-P7; check what has been merged.
+  fork_of:
+    full_name: cakelesscoder/caduceus-ep7
+  last_commit: '2026-12-23'
+  test_claim:
+    level: not-stated
+    basis: Status varies by branch
+- type: repo
+  id: repo.pixel-meister-olympus-sp550uz-re
+  full_name: Pixel-Meister/olympus-sp550uz-re
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: software and tools
+    spdx: MIT
+  - covers: documentation, photos and data
+    spdx: CC-BY-SA-4.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says the repository holds no Olympus/OM firmware
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Hardware and firmware reference for the SP-550UZ, a much older ARM-based compact.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.sp550uz
+  next_step: Hold until the Atlas decides on older compacts.
+  last_commit: '2026-12-07'
+  test_claim:
+    level: not-applicable
+    basis: Single commit
+- type: repo
+  id: repo.pongallery-omd-add-on-firmware
+  full_name: pongallery/OMD-Add-on-Firmware
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Early tone experiments for the E-M10 Mark III (1.2), based on om10mi-mods.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.em10-iii
+  next_step: Watch. The only open E-M10 Mark III builder found.
+  last_commit: '2026-12-12'
+  test_claim:
+    level: camera-tested
+    basis: One body took photos after installing; no stable release
+- type: repo
+  id: repo.przestaw-om-5-firmware-patches
+  full_name: przestaw/OM-5-firmware-patches
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says Markdown commentary only
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Written notes on OM-5 (1.2) lens communication and stabilisation. Contains no patches despite its name.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.om5
+  next_step: Add as a research source.
+  last_commit: '2026-11-13'
+  test_claim:
+    level: not-applicable
+    basis: Documentation
+- type: repo
+  id: repo.radialmonster-orf-cleanroom
+  full_name: radialmonster/orf-cleanroom
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: CC0-1.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Documentation and decoder for compressed Olympus RAW files.
+  audience:
+  - developers
+  likely_cameras: []
+  next_step: Link from the RAW topic with that caution.
+  last_commit: '2026-12-23'
+  test_claim:
+    level: not-applicable
+    basis: Its own review calls the decoder's clean-room origin unverified
+- type: repo
+  id: repo.rafaelfrancisco-dev-fenykl
+  full_name: rafaelfrancisco-dev/fenykl
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: PEN E-PL8 port of the fenykl plugin loader, on branch epl8.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.epl8
+  next_step: Add to the fenykl entry and the new E-PL8 page.
+  fork_of:
+    full_name: atx/fenykl
+    branch: epl8
+  last_commit: '2026-11-29'
+  test_claim:
+    level: camera-tested
+    basis: Commit notes report running on the camera
+- type: repo
+  id: repo.remerall1-epl9-lab
+  full_name: RemeraLl1/epl9-lab
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Film look and updater research for the PEN E-PL9, with a local builder.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.epl9
+  next_step: Add as research, with a new E-PL9 page marked no safe install yet.
+  last_commit: '2026-11-12'
+  test_claim:
+    level: untested
+    basis: Not camera-tested; no install guide
+- type: repo
+  id: repo.rigacciorg-oly-remote
+  full_name: RigacciOrg/oly-remote
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Open-source Android remote control.
+  audience:
+  - owners
+  likely_cameras: []
+  next_step: Add to a companion apps list, if the Atlas gets one.
+  last_commit: '2026-12-20'
+  test_claim:
+    level: not-applicable
+    basis: Active
+- type: repo
+  id: repo.roxsoulee-om3-recipe-studio
+  full_name: roxsoulee/OM3-Recipe-Studio
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: LicenseRef-proprietary
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Windows recipe editor for the OM-3. Free, but source is not published.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.om3
+  next_step: Add to a companion apps list, if the Atlas gets one.
+  last_commit: '2026-12-02'
+  test_claim:
+    level: not-applicable
+    basis: Public beta
+- type: repo
+  id: repo.sengokucola-nostalgia-om
+  full_name: SengokuCola/Nostalgia-OM
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says the repository holds no Olympus/OM firmware
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Film rolls developed inside the OM-3 from RAW data, plus an early E-P1 version. In Chinese; began as a fork of
+    Caduceus for OM-3.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.om3
+  - camera.ep1
+  next_step: Add as a project, crediting Caduceus for OM-3.
+  fork_of:
+    full_name: androidfanman/caduceus-om3
+  last_commit: '2026-12-14'
+  test_claim:
+    level: camera-tested
+    basis: OM-3 beta; the E-P1 version awaits camera testing
+- type: repo
+  id: repo.sgirard84-omkit
+  full_name: sgirard84/omkit
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Live GND module for OMKit, on branch feature/live-gnd.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.om5-ii
+  next_step: Track with OMKit.
+  fork_of:
+    full_name: necrostaz/omkit
+    branch: feature/live-gnd
+  last_commit: '2026-12-15'
+  test_claim:
+    level: camera-tested
+    basis: Experimental; one mode tried on the camera
+- type: repo
+  id: repo.skykery-em5-shutter-fix
+  full_name: skykery/em5-shutter-fix
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked; script downloads the official file
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Two-byte patch that keeps an original E-M5 usable after its first shutter curtain fails.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.em5
+  next_step: Add as a repair note on the new E-M5 page.
+  last_commit: '2026-12-17'
+  test_claim:
+    level: camera-tested
+    basis: Worked on one camera
+- type: repo
+  id: repo.smilingchaoscloud-olyom-isp-bench
+  full_name: SmilingChaosCloud/olyom-isp-bench
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Browser bench that imitates PEN-F style sharpening, colour and tone.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.pen-f
+  next_step: Link from the colour topic.
+  last_commit: '2026-11-15'
+  test_claim:
+    level: not-applicable
+    basis: Author treats colour and tone as approximate
+- type: repo
+  id: repo.sympho-ru-olympus-e-pl3-research
+  full_name: sympho-ru/olympus-e-pl3-research
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README describes research without redistributing Olympus firmware
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Evidence-first map of PEN E-PL3 1.6 firmware with hashes and decoded ranges.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.epl3
+  next_step: Add as a research source beside fovea.
+  last_commit: '2026-09-21'
+  test_claim:
+    level: not-applicable
+    basis: Quiet since September
+- type: repo
+  id: repo.thrains0220-byte-ep5-fw-reverse
+  full_name: thrains0220-byte/ep5-fw-reverse
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: PEN E-P5 (1.8) reverse engineering and film look experiments. In Chinese.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.ep5
+  next_step: Add as research; mixed licensing needs a check because it uses GPL-derived files.
+  last_commit: '2026-12-13'
+  test_claim:
+    level: camera-tested
+    basis: One early build ran on a camera and was reverted; later work is offline
+- type: repo
+  id: repo.tsmkirby-oly-fw-analysis
+  full_name: tsmkirby/oly_fw_analysis
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: 'OM-3 autofocus research: different AF settings while AF-ON is held.'
+  audience:
+  - developers
+  likely_cameras:
+  - camera.om3
+  next_step: Add as an OM-3 autofocus research source.
+  fork_of:
+    full_name: fishcu/oly_fw_analysis
+    branch: research/om3-af-profiles
+  last_commit: '2026-12-06'
+  test_claim:
+    level: do-not-install
+    basis: Emulator only; its notes say not ready to install
+- type: repo
+  id: repo.waltnara-om3-minigame
+  full_name: WaltNara/om3-minigame
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says installers are generated locally; no explicit no-firmware statement, release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Games, a selectable shutter sound and a 2x playback enhancer for the OM-3, built on Caduceus.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.om3
+  next_step: Add as an OM-3 project.
+  last_commit: '2026-12-03'
+  test_claim:
+    level: camera-tested
+    basis: README reports a successful camera test
+- type: repo
+  id: repo.xx25-xz1-childlock
+  full_name: xx25/xz1-childlock
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-23'
+    basis: README says the repository holds no Olympus/OM firmware
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Child lock for the XZ-1 compact, and a way to update its firmware from Linux.
+  audience:
+  - owners
+  - developers
+  likely_cameras:
+  - camera.xz1
+  next_step: Add once the Atlas decides how to cover compacts.
+  last_commit: '2026-12-20'
+  test_claim:
+    level: camera-tested
+    basis: Installed on one camera
+- type: repo
+  id: repo.yogihybo-om-emu
+  full_name: yogihybo/om-emu
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  found:
+    date: '2026-12-23'
+    via: GitHub search
+  about: Lets an AI assistant drive om-emu, including its debugger.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.em5-ii
+  next_step: Track with om-emu; relevant to the workbench.
+  fork_of:
+    full_name: flatpanda/om-emu
+    branch: mcp-server
+  last_commit: '2026-12-23'
+  test_claim:
+    level: not-applicable
+    basis: Active

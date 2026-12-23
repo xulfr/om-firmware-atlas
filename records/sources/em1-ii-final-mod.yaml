@@ -4,15 +4,8 @@ records:
   id: source.em1iifinal.readme
   title: em1II-final-mod overview and install
   summary: The ten changes, install steps, stock and result hashes, limits and going back to stock.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-23'
-  url: https://github.com/Rezurmas/em1ii-final-mod/blob/f1c5d98bcfb7c97fa1160f1a0b405adab531534a/README.md
   source_kind: github-file
-  upstream_repo: Rezurmas/em1ii-final-mod
-  revision: f1c5d98bcfb7c97fa1160f1a0b405adab531534a
-  locator: README.md
-  retrieved_on: '2026-12-23'
-  last_checked: '2026-12-23'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.rezurmas-em1ii-final-mod
+  path: README.md
+  commit: f1c5d98bcfb7c97fa1160f1a0b405adab531534a
+  last_reviewed: '2026-12-23'

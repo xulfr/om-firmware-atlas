@@ -10,7 +10,7 @@ Looks and a full colour editor for the OM-5 Mark II. Experimental.
 
 <div class="cta-row" markdown="1">
 
-[Read the OM-5 Mark II install guide](https://github.com/xulfr/caduceus-om5/blob/17c83efaa4d4516607490b77bbba0825d518098e/docs/INSTALL-OMKIT.md){ .btn .btn-primary }
+[Read the OM-5 Mark II install guide](https://github.com/xulfr/caduceus-om5/blob/main/docs/INSTALL-OMKIT.md){ .btn .btn-primary }
 [Project home](https://github.com/xulfr/caduceus-om5){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/xulfr/caduceus-om5/issues){ .btn .btn-ghost }
 [Website](https://xulfr.github.io/caduceus-om5/){ .btn .btn-ghost }
@@ -47,7 +47,7 @@ Looks and a full colour editor for the OM-5 Mark II. Experimental.
 **For this camera:** 11 features, including Studio recipe editor, Effects in the photo and Color Profiles 1–3 and Monochrome Profiles 1–3.
 { .card-for }
 
-**Get it:** [v0.3.0-alpha1 (pre-release)](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1), 22 Dec 2026 · [Install guide](https://github.com/xulfr/caduceus-om5/blob/17c83efaa4d4516607490b77bbba0825d518098e/docs/INSTALL-OMKIT.md)
+**Get it:** [v0.3.0-alpha1 (pre-release)](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1), 22 Dec 2026 · [Install guide](https://github.com/xulfr/caduceus-om5/blob/main/docs/INSTALL-OMKIT.md)
 { .card-get }
 
 [Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)

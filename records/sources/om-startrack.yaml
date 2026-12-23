@@ -4,31 +4,17 @@ records:
   id: source.startrack.readme
   title: OM Startrack overview
   summary: Warnings, supported firmware, building the update and the app, and checks.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-23'
-  url: https://github.com/kingoflolz/om-startrack/blob/6d6293cb79e205a3bafd4f1a29a2dca923b620b2/README.md
   source_kind: github-file
-  upstream_repo: kingoflolz/om-startrack
-  revision: 6d6293cb79e205a3bafd4f1a29a2dca923b620b2
-  locator: README.md
-  retrieved_on: '2026-12-23'
-  last_checked: '2026-12-23'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.kingoflolz-om-startrack
+  path: README.md
+  commit: 6d6293cb79e205a3bafd4f1a29a2dca923b620b2
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.startrack.targets
   title: OM Startrack supported firmware
   summary: Size and SHA-256 of the supported OM-1 1.9 and OM-1 Mark II 1.3 files.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-23'
-  url: https://github.com/kingoflolz/om-startrack/blob/6d6293cb79e205a3bafd4f1a29a2dca923b620b2/firmware/targets.json
   source_kind: github-file
-  upstream_repo: kingoflolz/om-startrack
-  revision: 6d6293cb79e205a3bafd4f1a29a2dca923b620b2
-  locator: firmware/targets.json
-  retrieved_on: '2026-12-23'
-  last_checked: '2026-12-23'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.kingoflolz-om-startrack
+  path: firmware/targets.json
+  commit: 6d6293cb79e205a3bafd4f1a29a2dca923b620b2
+  last_reviewed: '2026-12-23'

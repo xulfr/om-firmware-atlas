@@ -111,23 +111,3 @@ records:
     - camera.ep7
     status: planned
     source_ref: source.om-usb.readme
-  releases:
-  - tag: v1.0
-    title: om-usb 1.0
-    date: '2026-12-19'
-    url: https://github.com/r-hg/om-usb/releases/tag/v1.0
-    prerelease: false
-    camera_ids:
-    - camera.ep7
-    installation:
-      camera.ep7:
-        firmware_id: firmware.ep7-1100
-        url: https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/GUIDE.md
-    highlights:
-    - First release, firmware build U5f, for the PEN E-P7 on firmware 1.1.
-    - Buttons, menus, live view, screen copies, settings and photos over USB, from an app, a script or an AI assistant.
-    - Includes a simulator, a merge tool for other E-P7 mods and a porting guide with maps for five other cameras.
-    warning: Build it yourself from the official 1.1 file. It changes the camera's firmware, which can permanently damage a
-      camera, and it was tested on one E-P7 only. Pulling the cable while connected restarts the camera. The PC cannot
-      change the shooting mode, open playback or start a video.
-    source_ref: source.om-usb.v10

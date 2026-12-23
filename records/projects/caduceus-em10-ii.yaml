@@ -26,10 +26,20 @@ records:
   - project.caduceus-em5-ii
   status_summary: Version 0.3.0 is experimental and runs on one real camera. Menus, one look in a photo, lens data, screenshots,
     lens correction and glow were seen there. The other looks, wide formats, infrared swap and aperture ring are unconfirmed.
+  install_guides:
+  - camera_id: camera.em10-ii
+    firmware_id: firmware.em10-ii-1400
+    url: https://github.com/jbierling/Caduceus-EM10II/blob/main/docs/INSTALL.md
+    effort: some-setup
+    needs: A computer with Python installed, a charged battery and an SD card, plus a spare card for the rescue file. You
+      type a few commands, which also download the official firmware.
+    going_back: Every build also makes a rescue file with the official firmware. Update from the rescue card the same way.
+    going_back_url: https://github.com/jbierling/Caduceus-EM10II/blob/main/README.md#going-back-to-normal
+    checked_on: '2026-12-23'
   tagline: 30 film looks and manual lens help for the OM-D E-M10 Mark II.
   description:
-  - Film-inspired looks take the place of the Art Filters. The first 14 have grain, halation and other settings on the
-    camera, and all 30 are on Color Creator as colour only.
+  - Film-inspired looks take the place of the Art Filters. The first 14 have grain, halation and other settings on the camera,
+    and all 30 are on Color Creator as colour only.
   - It can store details for ten manual lenses, save screenshots, switch lens correction off, swap red and blue for infrared
     cameras and shoot 65:24 and 21:9.
   - It is a port of Caduceus for the E-M10 Mark IV. Your computer downloads the official 1.4 file and adds the mod. The

@@ -6,6 +6,6 @@
 
 - [Caduceus for PEN-F](../cameras/pen-f.md#caduceus-pen-f){ #caduceus-pen-f }
 
-- [Olympus firmware research](../cameras/pen-f.md#oly-fw-analysis){ #oly-fw-analysis }
-
 - [db firmware / om-c-firmware](../cameras/pen-f.md#db-firmware){ #db-firmware }
+
+- [Olympus firmware research](../cameras/pen-f.md#oly-fw-analysis){ #oly-fw-analysis }

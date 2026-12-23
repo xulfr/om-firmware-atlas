@@ -11,6 +11,17 @@ Unofficial firmware changes the software inside your camera. Volunteers develop 
 3. Look for a real camera report for that build. A release means a file is available. A test in an emulator (a computer simulation of the camera) answers a different question. [How to read the evidence](evidence.md).
 4. Back up photos and settings you need. Find the project's recovery instructions and obtain the correct official firmware before starting. Follow the project's directions for the card, battery, controls and completion signal. If the model, file or instructions are unclear, stop before installing.
 
+## Go back to stock, or uninstall { #going-back }
+
+You remove a mod by **installing the official firmware again** from the memory card. It is the same kind of update you used to install the mod.
+
+1. Open [your camera's page](../views/cameras/index.md) and find the mod you installed. Where the project explains how to undo it, the page links to those steps under **Going back to stock**.
+2. Use the official file for your exact camera. Many installers save a copy in a folder called `restore` when they make the mod. Keep that copy on your computer.
+3. Fully charge the battery, then follow the project's steps. Do not switch off, or open the battery or card door, until the camera signals that it has finished.
+4. Delete the update file from the card afterwards.
+
+Some mods run from the memory card. Removing their folder from the card gives you stock behaviour, but a small loader stays in the camera until you reinstall the official firmware. Some settings can also stay changed, so check the project's notes.
+
 ## If the camera will not start
 
 Some cameras can still read an update from the memory card when their normal menus will not open. Recovery means **reinstalling the official camera software**. In general, you prepare a card with the official file for that exact model, using the folder and filename specified in its guide. You start the camera in its card-update mode and follow the guide through completion before removing power or restarting.
@@ -24,12 +35,10 @@ Recovery depends on the camera still being able to run the updater. A blank scre
 
 The type of change matters too. A fault during start-up can affect every attempt to switch on. A fault in a shooting feature may only appear when you use it. Even a change described as a menu or colour feature can involve start-up code. [How projects change the camera](cross-body.md#risk-by-type-of-change).
 
-## Flashing checks, LEDs and card care (draft Discord notes)
+## Common questions during an update
 
-Owners and developers on the [Caduceus Discord](../views/sources/caduceus-discord.md) reported several practical details during November 2026 (unverified against official service documentation; check your exact model's guide first):
+- **How long should it take?** Follow the finish signal in your guide, not a clock. Some updates take longer than the time shown on screen.
+- **What does the light mean?** It differs between cameras. Check your project's guide before you start.
+- **Can I check the file first?** Many projects publish a checksum, which is a fingerprint of the file. Compare it with the copy on your memory card, because a faulty card reader can damage a file as it copies.
 
-- **Check the file on the card itself (`[observed]`, OM-3).** Deterministic patchers such as Caduceus for OM-3 check your official file and compare the finished `E1479999.BIN` against the release `SHA256SUMS` before saving, but copying to the card is a separate step — verify the checksum of the file **on the SD card** when possible.
-- **Watch out for faulty card readers (`[observed]`, OM-5 Mark II).** One owner's faulty SD card reader corrupted a stock firmware file: the update failed and the red indicator stayed solid for roughly 10 minutes before recovery succeeded with a clean copy.
-- **Immediate blink vs writing flash (`[observed / inference]`, E-P7 / OM-3).** The camera checks the update file's built-in checksum before writing flash and skips the update on a mismatch; an immediate blink with no steady LED phase was described as a rejected file with flash untouched.
-- **Power switch vs battery during an update (`[observed]`, E-P7).** On tested bodies the power switch is ignored while an update is running; **removing the battery** is what interrupts a write and risks leaving the camera unable to start.
-- **Updates take longer than 2 minutes (`[observed]`, OM-3).** Card updates routinely take longer than the 2 minutes stated on screen, even with official OM firmware — wait for the completion prompt or indicator rather than timing 2 minutes.
+Owners have also shared [unconfirmed notes about lights, timing and card readers](update-notes.md).

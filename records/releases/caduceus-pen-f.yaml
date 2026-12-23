@@ -1,0 +1,19 @@
+schema_version: 1
+records:
+- type: release
+  id: release.caduceus-pen-f.v0.6.1-dof
+  project_id: project.caduceus-pen-f
+  tag: v0.6.1-dof
+  title: v0.6.1-dof
+  date: '2026-12-16'
+  prerelease: false
+  camera_ids:
+  - camera.pen-f
+  highlights:
+  - 39 looks on the Color Creator dial
+  - Focus distance and depth of field display
+  source_ref: source.cpenf.readme
+  installation:
+    camera.pen-f:
+      firmware_id: firmware.pen-f-3101
+      url: https://github.com/Jezzman12/caduceus-penf/blob/45f711aafdf13d996f4afaa34d7de3277caf4647/docs/INSTALL.md

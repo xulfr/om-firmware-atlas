@@ -20,7 +20,7 @@ Plugging the cable into a running E-M10 Mark II or E-PL3 switches it to USB in p
 - **Static analysis** ([fenykl](../projects/fenykl.md)): The PC's requests share the file server task with plugin file calls and no camera-side unmount was found; the gate itself has not yet run on the camera. Source: [fenykl plugin SDK](../sources/fenykl.sdk.md).
 - **Physical camera** ([fovea](../projects/fovea.md)): On an E-PL3 (2026-10-19) the gate closed for a USB session, reopened after the cable was pulled and the camera wrote back its old FAT state, leaving a file entry on a free cluster. Source: [fovea plugin SDK](../sources/fovea.sdk.md).
 
-**[Full detail upstream](https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/README.md#cable-at-run-time-the-card-gate)**
+**[Full detail upstream](https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/README.md#cable-at-run-time-the-card-gate)**
 
 ## Sources and record
 

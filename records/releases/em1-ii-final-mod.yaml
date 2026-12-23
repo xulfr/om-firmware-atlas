@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: release
+  id: release.em1-ii-final-mod.v2.0
+  project_id: project.em1-ii-final-mod
+  tag: v2.0
+  title: v2
+  date: '2026-12-20'
+  prerelease: false
+  camera_ids:
+  - camera.em1-ii
+  highlights:
+  - 9 hour movie limit
+  - More functions for the arrows and trash key
+  - Underscore in file names
+  source_ref: source.em1iifinal.readme
+  installation:
+    camera.em1-ii:
+      firmware_id: firmware.em1-ii-3700
+      url: https://github.com/Rezurmas/em1ii-final-mod/blob/f1c5d98bcfb7c97fa1160f1a0b405adab531534a/README.md#how-to-install

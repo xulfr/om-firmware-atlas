@@ -8,7 +8,8 @@ Builds for the E-P1, E-P2 and E-P3 that turn off a broken stabiliser, with film 
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [pen-ep-mods.yaml](../../../records/projects/pen-ep-mods.yaml) | Project scope, related work and contribution destination | 3,737 | ~935 |
-| [pen-ep-mods.yaml](../../../records/sources/pen-ep-mods.yaml) | Find the relevant source/observation ID; use bounded reads | 1,905 | ~477 |
+| [pen-ep-mods.yaml](../../../records/projects/pen-ep-mods.yaml) | Project scope, related work and contribution destination | 4,833 | ~1,209 |
+| [pen-ep-mods.yaml](../../../records/releases/pen-ep-mods.yaml) | Releases, newest first, with install details and warnings | 539 | ~135 |
+| [pen-ep-mods.yaml](../../../records/sources/pen-ep-mods.yaml) | Find the relevant source/observation ID; use bounded reads | 993 | ~249 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

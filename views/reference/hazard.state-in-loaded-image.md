@@ -22,7 +22,7 @@ Keep runtime state in heap or .bss, not in the loaded program image. On the E-P7
 - **Static analysis** ([Caduceus for OM-5](../projects/caduceus-om5.md)): An OM-5 Mark II build that froze and looped kept state in the image; stock E148 makes no such absolute store. Source: [Image-store fault investigation](../sources/om5.image-store.md).
 - **Emulator** ([Caduceus for OM-5](../projects/caduceus-om5.md)): After moving the state, emulator sessions showed no store into the image from patch code. Source: [Image-store fault investigation](../sources/om5.image-store.md).
 
-**[Full detail upstream](https://github.com/xulfr/caduceus-om5/blob/a72851a4ada5eab8eed02f7a06afd7f9297bbe81/research/OM5II-IMAGE-STORE-FAULT-2026-11-11.md)**
+**[Full detail upstream](https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-IMAGE-STORE-FAULT-2026-11-11.md)**
 
 ## Sources and record
 

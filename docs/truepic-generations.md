@@ -11,8 +11,8 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 
 - OM-3 ASTRO (2026)
 - [OM-3](../views/cameras/om3.md) (2025)
-- OM-1 Mark II (2024)
-- OM-1 (2022)
+- [OM-1 Mark II](../views/cameras/om1-ii.md) (2024)
+- [OM-1](../views/cameras/om1.md) (2022)
 
 ## TruePic IX
 
@@ -27,21 +27,21 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 - [E-M10 Mark IV](../views/cameras/em10-iv.md) (2020)
 - E-PL10 (2019)
 - [E-M5 Mark III](../views/cameras/em5-iii.md) (2019)
-- E-M1X (2019, two processors)
+- [E-M1X](../views/cameras/em1x.md) (2019, two processors)
 - E-PL9 (2018)
 - E-M10 Mark III (2017)
-- E-M1 Mark II (2016)
+- [E-M1 Mark II](../views/cameras/em1-ii.md) (2016)
 
 ## TruePic VII
 
-- E-PL8 (2016)
+- [E-PL8](../views/cameras/epl8.md) (2016)
 - [PEN-F](../views/cameras/pen-f.md) (2016)
 - [E-M10 Mark II](../views/cameras/em10-ii.md) (2015)
 - Air A01 (2015, lens-style)
-- E-M5 Mark II (2015)
+- [E-M5 Mark II](../views/cameras/em5-ii.md) (2015)
 - E-PL7 (2014)
 - [E-M10](../views/cameras/em10.md) (2014)
-- E-M1 (2013)
+- [E-M1](../views/cameras/em1.md) (2013)
 
 ## TruePic VI
 
@@ -49,18 +49,18 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 - E-P5 (2013)
 - [E-PM2](../views/cameras/epm2.md) (2012)
 - E-PL5 (2012)
-- E-M5 (2012)
+- [E-M5](../views/cameras/em5.md) (2012)
 - E-PM1 (2011)
-- E-PL3 (2011)
-- E-P3 (2011)
+- [E-PL3](../views/cameras/epl3.md) (2011)
+- [E-P3](../views/cameras/ep3.md) (2011)
 
 ## TruePic V
 
 - E-PL2 (2011)
 - E-PL1s (2010, Japan only)
 - E-PL1 (2010)
-- E-P2 (2009)
-- E-P1 (2009)
+- [E-P2](../views/cameras/ep2.md) (2009)
+- [E-P1](../views/cameras/ep1.md) (2009)
 
 ## Sources
 

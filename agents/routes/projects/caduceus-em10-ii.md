@@ -8,7 +8,7 @@ An experimental Caduceus port for the E-M10 Mark II on 1.4 with 30 film looks an
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-em10-ii.yaml](../../../records/projects/caduceus-em10-ii.yaml) | Project scope, related work and contribution destination | 2,776 | ~694 |
-| [caduceus-em10-ii.yaml](../../../records/sources/caduceus-em10-ii.yaml) | Find the relevant source/observation ID; use bounded reads | 1,960 | ~490 |
+| [caduceus-em10-ii.yaml](../../../records/projects/caduceus-em10-ii.yaml) | Project scope, related work and contribution destination | 3,416 | ~854 |
+| [caduceus-em10-ii.yaml](../../../records/sources/caduceus-em10-ii.yaml) | Find the relevant source/observation ID; use bounded reads | 1,030 | ~258 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

@@ -8,7 +8,7 @@ A small set of byte-level ergonomics patches for the PEN E-P7 1.1, built locally
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [phocean-ep7.yaml](../../../records/projects/phocean-ep7.yaml) | Project scope, related work and contribution destination | 4,566 | ~1,142 |
-| [phocean-ep7.yaml](../../../records/sources/phocean-ep7.yaml) | Find the relevant source/observation ID; use bounded reads | 4,144 | ~1,036 |
+| [phocean-ep7.yaml](../../../records/projects/phocean-ep7.yaml) | Project scope, related work and contribution destination | 5,101 | ~1,276 |
+| [phocean-ep7.yaml](../../../records/sources/phocean-ep7.yaml) | Find the relevant source/observation ID; use bounded reads | 2,304 | ~576 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

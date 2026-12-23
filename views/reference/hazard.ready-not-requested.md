@@ -24,7 +24,7 @@ Test the word the firmware's own wait uses: OM-5 Mark II 0xa26e2694, not 0xa26e2
 
 - OMKit describes 0xa26e2698 as set once each section is in place and gates its card loader on 0x3ff there; that loader reads files about 1.2 s into startup and has started on the developers' camera since 2026-10-30. Source: [OM-5 Mark II firmware, startup, updates and recovery](../sources/omkit.firmware.md).
 
-**[Full detail upstream](https://github.com/xulfr/caduceus-om5/blob/a72851a4ada5eab8eed02f7a06afd7f9297bbe81/research/OM5II-STARTUP-FIX-2026-11-06.md)**
+**[Full detail upstream](https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-STARTUP-FIX-2026-11-06.md)**
 
 ## Sources and record
 

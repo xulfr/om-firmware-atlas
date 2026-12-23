@@ -21,7 +21,7 @@ Model E120
 
 v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a minimum shutter speed for ISO-Auto. The maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given.
 
-**dbv0.5.0.a**
+**dbv0.5.0.a** · Stock firmware 1.4
 { .release-scope }
 
 No camera test recorded for this release.
@@ -29,7 +29,14 @@ No camera test recorded for this release.
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official firmware file, because the app no longer downloads it.
+- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -46,9 +53,51 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 ### Caduceus for E-M10 Mark II { #caduceus-em10-ii }
 
+30 film looks and manual lens help for the OM-D E-M10 Mark II.
+
+- **Film looks.** 14 full looks in the Art Filter places and 30 on Color Creator as colour only.
+- **Manual lens list.** Stores ten lenses and writes the marked one into new photos.
+- **Screenshot button.** Saves the camera's screen to the card.
+- **Lens correction button.** Turns distortion and colour fringe correction off and on.
+
+No release is published, so you build this yourself.
+
+[Install guide](https://github.com/jbierling/Caduceus-EM10II/blob/main/docs/INSTALL.md){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card, plus a spare card for the rescue file. You type a few commands, which also download the official firmware.
+- **Going back to stock.** Every build also makes a rescue file with the official firmware. Update from the rescue card the same way. [Steps for going back](https://github.com/jbierling/Caduceus-EM10II/blob/main/README.md#going-back-to-normal)
+
+</div>
+
 [Full project details](../projects/caduceus-em10-ii.md#for-em10-ii)
 
 ### fenykl { #fenykl }
+
+A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II.
+
+- **Custom looks.** Up to ten extra Picture Modes from a FENYKL.LKS file in the card root, made in the project's looks web editor (tone curve, colour, six-axis hue and saturation, sharpness and white-balance shift; .cube, .xmp and .costyle imports fitted to the look). Read only at power-on. Added on 2026-12-10; the README states no camera test.
+- **Card-loaded plugins.** A one-time loader patch runs FENYKL.BIN from the card on power-switch and battery-connect boots. Without a valid file the camera runs as stock; OK held at power-on runs no payload.
+- **Settings tab L in the Custom menu.** A native twelfth Custom menu tab, drawn and edited by the stock menu code; values are saved to the card two seconds after a change.
+- **Pre-capture.** A half press in silent sequential H starts the burst and keeps the latest 6 frames; the full press records them. Needs flash off, long-exposure NR off and S-AF or MF.
+
+![The E-M10 Mark II live-view INFO screen with labelled additions, battery 86 %, focus meter bar, PRE tag, focus distance 27.0 cm and depth of field 6 mm, on a photo with red and blue swapped](../../docs/assets/projects/fenykl/main-info-screen.jpg)
+{ .hero-image }
+
+The main plugin's additions on the live-view INFO screen. *fenykl README.*
+{ .image-caption }
+
+No release is published, so you build this yourself.
+
+[Install guide](https://github.com/atx/fenykl/blob/master/README.md#how-to-install-on-the-e-m10-mark-ii){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **For experienced users: build it yourself in a terminal.** Linux, a terminal, your own copy of the official firmware and about 3.5 GB of build tools. The author says it is not ready for care-free users.
+- **Going back to stock.** Install the official firmware from the card the same way. Without its file on the card, the camera behaves as stock. [Steps for going back](https://github.com/atx/fenykl/blob/master/README.md#how-to-install-on-the-e-m10-mark-ii)
+
+</div>
 
 [Full project details](../projects/fenykl.md#for-em10-ii)
 

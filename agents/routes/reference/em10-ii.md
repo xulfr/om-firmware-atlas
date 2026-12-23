@@ -42,17 +42,17 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Uncached DRAM alias rule | runtime-uncached | `0xa0000000..0xc0000000` | layout | single-source | [d3] |
 | Power-on factor word | runtime-uncached | `0xa1c17c14` | data | camera-confirmed | [d12] |
 
-[d1]: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/README.md#cable-at-run-time-the-card-gate
-[d2]: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md
-[d3]: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/README.md#payload-rules
-[d4]: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/README.md#hooks
-[d5]: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/README.md#how-to-install-on-the-e-m10-mark-ii
-[d6]: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/arch/em10ii/target.toml
-[d7]: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/py/fenykl/firmware.py
+[d1]: https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/README.md#cable-at-run-time-the-card-gate
+[d2]: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md
+[d3]: https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/README.md#payload-rules
+[d4]: https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/README.md#hooks
+[d5]: https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/README.md#how-to-install-on-the-e-m10-mark-ii
+[d6]: https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/arch/em10ii/target.toml
+[d7]: https://github.com/atx/fenykl/blob/3d676fc60dc9914f3d0954c33279dbf46ba518ac/py/fenykl/firmware.py
 [d8]: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/tests/test_firmware.py
-[d9]: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/arch/em10ii/firmware.toml
+[d9]: https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/arch/em10ii/firmware.toml
 [d10]: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/arch/em10ii/loader/patch.toml
 [d11]: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/arch/em10ii/loader/loader.S
-[d12]: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/README.md#e-m10-ii-loader-which-boots-which-file
+[d12]: https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/README.md#e-m10-ii-loader-which-boots-which-file
 
 Records: [em10-ii-1400-platform.yaml](../../../records/reference/em10-ii-1400-platform.yaml), [em10-ii-1400.yaml](../../../records/reference/em10-ii-1400.yaml), [hazards-em10-ii.yaml](../../../records/reference/hazards-em10-ii.yaml), [hazards-sections.yaml](../../../records/reference/hazards-sections.yaml), [hazards.yaml](../../../records/reference/hazards.yaml).

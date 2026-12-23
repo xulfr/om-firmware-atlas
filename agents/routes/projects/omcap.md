@@ -8,7 +8,8 @@ Controls the original E-M1 from a computer browser over Wi-Fi or USB, on stock f
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [omcap.yaml](../../../records/projects/omcap.yaml) | Project scope, related work and contribution destination | 2,757 | ~690 |
-| [omcap.yaml](../../../records/sources/omcap.yaml) | Find the relevant source/observation ID; use bounded reads | 1,807 | ~452 |
+| [omcap.yaml](../../../records/projects/omcap.yaml) | Project scope, related work and contribution destination | 2,465 | ~617 |
+| [omcap.yaml](../../../records/releases/omcap.yaml) | Releases, newest first, with install details and warnings | 292 | ~73 |
+| [omcap.yaml](../../../records/sources/omcap.yaml) | Find the relevant source/observation ID; use bounded reads | 913 | ~229 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

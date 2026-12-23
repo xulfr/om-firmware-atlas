@@ -28,7 +28,7 @@ Put code a hook calls in the hook's own section or one loaded earlier, or guard 
 - **Emulator** ([EPM2Mod](../projects/epm2mod.md)): E-PM2 1.6: five film simulations' jump tables also led into segment 2. With it not copied, cold-start-fix faulted in 50 of 210 harness cases and film-tables-fix in none. Source: [E-PM2 load order, space and open risks](../sources/epm2.load-order.md).
 - **Physical camera** ([om-usb](../projects/om-usb.md)): E-P7 1.1: one om-usb build restarted at every switch-on because a hook in an early section ran before the later section it called was loaded. The project now tests the loaded flag first. Source: [om-usb porting guide](../sources/om-usb.porting.md).
 
-**[Full detail upstream](https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md)**
+**[Full detail upstream](https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md)**
 
 ## Sources and record
 

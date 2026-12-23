@@ -1,0 +1,18 @@
+schema_version: 1
+records:
+- type: release
+  id: release.em1-dual-is.v1.3
+  project_id: project.em1-dual-is
+  tag: v1.3
+  title: v1.3
+  date: '2026-12-17'
+  prerelease: false
+  camera_ids:
+  - camera.em1
+  highlights:
+  - Dual I.S. 2 sharing worked out from each lens's own data
+  source_ref: source.em1dualis.readme
+  installation:
+    camera.em1:
+      firmware_id: firmware.em1-4600
+      url: https://github.com/elenhinan/em1-mft-dual-is/blob/67bc232339ab7cc6862b4b0cc8895b6007d921b4/docs/build-guide.md
