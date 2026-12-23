@@ -11,6 +11,29 @@
     });
   });
 
+  /* Daylight colours, picked in the footer. Dark mode always uses the Darkroom colours, so a pick switches to light. */
+  document.querySelectorAll('[data-scheme-picker]').forEach(function (picker) {
+    var buttons = Array.from(picker.querySelectorAll('[data-scheme]'));
+    function mark() {
+      buttons.forEach(function (button) {
+        button.setAttribute('aria-pressed', String(button.dataset.scheme === root.getAttribute('data-scheme')));
+      });
+    }
+    buttons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        root.setAttribute('data-scheme', button.dataset.scheme);
+        root.setAttribute('data-theme', 'light');
+        try {
+          localStorage.setItem('atlas-scheme', button.dataset.scheme);
+          localStorage.setItem('atlas-theme', 'light');
+        } catch (e) {}
+        mark();
+      });
+    });
+    mark();
+    picker.hidden = false;
+  });
+
   /* Mobile menu. */
   var menuButton = document.querySelector('[data-menu-toggle]');
   var nav = document.getElementById('primary-nav');
