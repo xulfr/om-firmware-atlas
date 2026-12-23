@@ -10,7 +10,8 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 
 <div class="cta-row" markdown="1">
 
-[Project home](https://github.com/azqeurio/om-c-firmware){ .btn .btn-primary }
+[Read the install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary }
+[Project home](https://github.com/azqeurio/om-c-firmware){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/azqeurio/om-c-firmware/issues){ .btn .btn-ghost }
 [Releases](https://github.com/azqeurio/om-c-firmware/releases){ .btn .btn-ghost }
 
@@ -30,7 +31,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** Beta patches include Panasonic aperture rings, Korean menus and Hybrid Shutter. The Mark II-based port’s boot fix has only simulator and emulator results in the release notes.
 { .card-for }
 
-**Get it:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/om5.md) · [Test results](../research/om5.md#evidence)
@@ -46,7 +47,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** Korean menus, Hybrid Shutter and, since v0.4.6, Quasi LUT looks converted from .cube, .xmp or Lightroom files on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and AF/metering buttons. All beta; the 0.4.7 changes are emulator-tested only.
 { .card-for }
 
-**Get it:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)
@@ -62,7 +63,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** 4 features, including Korean menus, Quasi-LUT and DBLink and Film grain in Quasi LUT.
 { .card-for }
 
-**Get it:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.4.8a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a), 7 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/om3.md) · [Test results](../research/om3.md#evidence)
@@ -78,7 +79,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** Listed for this camera: Quasi-LUT and DBLink (beta), Film grain in Quasi LUT (beta), Hybrid Shutter (beta).
 { .card-for }
 
-**Get it:** [dbv0.4.8](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8), 6 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.4.8](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8), 6 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/ep7.md) · [Test results](../research/ep7.md#evidence)
@@ -108,7 +109,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **For this camera:** v0.4.6 lists Quasi-LUT and most of a new user interface for this body, both beta. The notes give no test result.
 { .card-for }
 
-**Get it:** [dbv0.4.8](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8), 6 Dec 2026. See the release notes for this model.
+**Get it:** [dbv0.4.8](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8), 6 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
 { .card-get }
 
 [Mods and installation](../cameras/em1-iii.md) · [Test results](../research/em1-iii.md#evidence)

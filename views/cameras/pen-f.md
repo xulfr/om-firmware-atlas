@@ -29,7 +29,7 @@ No camera test recorded for this release.
 Experimental; recovery from every failure is not guaranteed. Bring saturation values within −5 to +5 before downgrading.
 { .release-warning }
 
-[Read release notes](https://github.com/fishcu/oly_fw_analysis/releases/tag/alpha-20261017)
+[Read release notes](https://github.com/fishcu/oly_fw_analysis/releases/tag/alpha-20261017) · No separate install guide is recorded. Look for instructions in the release notes.
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

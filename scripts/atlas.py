@@ -134,6 +134,23 @@ def stage_site(catalogue, revision=None, timestamp=None):
     return config_path
 
 
+def label_search_sections(path):
+    """Name the page in each section's search title, and leave out pages that only forward old links."""
+    data = json.loads(path.read_text(encoding="utf-8"))
+    pages = {doc["location"]: doc["title"] for doc in data["docs"] if "#" not in doc["location"]}
+    kept = []
+    for doc in data["docs"]:
+        page, _, anchor = doc["location"].partition("#")
+        if page.startswith("views/showcases/"):
+            continue
+        name = pages.get(page)
+        if anchor and name and doc["title"] != name:
+            doc["title"] = f"{name}: {doc['title']}"
+        kept.append(doc)
+    data["docs"] = kept
+    path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
 def get_remote(url, json_response=False):
     headers = {"User-Agent": "OM-Firmware-Atlas-source-check/1"}
     if url.startswith("https://api.github.com/"):
@@ -341,7 +358,10 @@ def main():
         print(f"Atlas validation passed: {len(catalogue.records)} records, {len(catalogue.articles)} guides.")
         if args.command == "build":
             config = stage_site(catalogue)
-            return subprocess.call([sys.executable, "-m", "mkdocs", "build", "--strict", "--config-file", str(config)], cwd=ROOT)
+            status = subprocess.call([sys.executable, "-m", "mkdocs", "build", "--strict", "--config-file", str(config)], cwd=ROOT)
+            if status == 0:
+                label_search_sections(ROOT / "site/search/search_index.json")
+            return status
     elif args.command == "route":
         try:
             plan = catalogue.reading_plan(args.job, args.camera, args.topic, args.project, args.source)

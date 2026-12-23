@@ -47,6 +47,16 @@ records:
   related_projects:
   - project.caduceus-ep7
   - project.oly-fw-analysis
+  install_guides:
+  - camera_id: camera.em10
+    firmware_id: firmware.em10-1400
+    url: https://github.com/Meghnus/om10mi-mods/blob/main/INSTALL.md
+    effort: easy
+    needs: A charged battery and an SD card. On Windows you download one program. On macOS or Linux you install Python first.
+    going_back: The program also saves the official firmware in a RESTORE folder. Copy it to the card and update the same
+      way.
+    going_back_url: https://github.com/Meghnus/om10mi-mods/blob/main/INSTALL.md#3-going-back-to-the-official-firmware
+    checked_on: '2026-12-23'
   tagline: Film looks, a colour wheel, colour editors and a longer video limit for the original OM-D E-M10.
   description:
   - om10mi-mods adds firmware features to the Olympus OM-D E-M10 Mark I (E113) on firmware 1.4. Version 94 has

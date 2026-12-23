@@ -12,11 +12,38 @@ Model E120
 <span id="features"></span><span id="projects"></span>
 
 
-No community firmware release is catalogued for this camera.
+There is no finished firmware release to download for this camera yet. [See what is being worked on](#in-development).
+
+**[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
+{ .install-note }
 
 ## In development { #in-development }
 
 ### fenykl { #fenykl }
+
+A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II.
+
+- **Custom looks.** Up to ten extra Picture Modes from a FENYKL.LKS file in the card root, made in the project's looks web editor (tone curve, colour, six-axis hue and saturation, sharpness and white-balance shift; .cube, .xmp and .costyle imports fitted to the look). Read only at power-on. Added on 2026-12-10; the README states no camera test.
+- **Card-loaded plugins.** A one-time loader patch runs FENYKL.BIN from the card on power-switch and battery-connect boots. Without a valid file the camera runs as stock; OK held at power-on runs no payload.
+- **Settings tab L in the Custom menu.** A native twelfth Custom menu tab, drawn and edited by the stock menu code; values are saved to the card two seconds after a change.
+- **Pre-capture.** A half press in silent sequential H starts the burst and keeps the latest 6 frames; the full press records them. Needs flash off, long-exposure NR off and S-AF or MF.
+
+![The E-M10 Mark II live-view INFO screen with labelled additions, battery 86 %, focus meter bar, PRE tag, focus distance 27.0 cm and depth of field 6 mm, on a photo with red and blue swapped](../../docs/assets/projects/fenykl/main-info-screen.jpg)
+{ .hero-image }
+
+The main plugin's additions on the live-view INFO screen. *fenykl README.*
+{ .image-caption }
+
+No release is published, so you build this yourself.
+
+[Install guide](https://github.com/atx/fenykl/blob/master/README.md#how-to-install-on-the-e-m10-mark-ii){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **For experienced users: build it yourself in a terminal.** Linux, a terminal, your own copy of the official firmware and about 3.5 GB of build tools. The author says it is not ready for care-free users.
+- **Going back to stock.** Install the official firmware from the card the same way. Without its file on the card, the camera behaves as stock. [Steps for going back](https://github.com/atx/fenykl/blob/master/README.md#how-to-install-on-the-e-m10-mark-ii)
+
+</div>
 
 [Full project details](../projects/fenykl.md#for-em10-ii)
 

@@ -21,7 +21,7 @@ Model E144
 
 Beta patches include Panasonic aperture rings, Korean menus and Hybrid Shutter. The Mark II-based port’s boot fix has only simulator and emulator results in the release notes.
 
-**dbv0.4.8a**
+**dbv0.4.8a** · Stock firmware 1.2
 { .release-scope }
 
 No camera test recorded for this release.
@@ -29,7 +29,14 @@ No camera test recorded for this release.
 Upstream marks these experimental; the notes make no camera-test claim and say the IS pilot may conflict with other features.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a)
+[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official firmware file, because the app no longer downloads it.
+- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

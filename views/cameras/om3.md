@@ -29,7 +29,14 @@ No camera test recorded for this release.
 When copying by hand, copy only DCOLYMP and OM3MOD/CODE.BIN. To go back, make v0.41.
 { .release-warning }
 
-[Install guide](https://github.com/androidfanman/caduceus-om3/blob/11485fc542d0f35c899f94baca44d772adc56bf6/releases/v0.41.1/NOTES.md){ .btn .btn-primary } · [Release notes & files](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41.1)
+[Install guide](https://androidfanman.github.io/caduceus-om3/pages/install/){ .btn .btn-primary } · [Release notes & files](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41.1)
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download a program and follow the steps.** About 15 minutes, a Windows, macOS or Linux computer, a charged battery and an SD card. A small program makes the update file for you.
+- **Going back to stock.** The program also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/androidfanman/caduceus-om3/blob/main/docs/INSTALL.md#going-back-to-the-cameras-own-firmware)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -55,7 +62,7 @@ FILM 1, Portra 400, on a sample photo from the project's tour. *Caduceus for OM-
 
 Korean menus, Quasi-LUT and DBLink, Film grain in Quasi LUT.
 
-**dbv0.4.8a**
+**dbv0.4.8a** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release.
@@ -63,7 +70,14 @@ No camera test recorded for this release.
 Upstream marks these experimental; the notes make no camera-test claim and say the IS pilot may conflict with other features.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a)
+[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official firmware file, because the app no longer downloads it.
+- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

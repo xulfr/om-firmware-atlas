@@ -11,7 +11,7 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 
 - OM-3 ASTRO (2026)
 - [OM-3](../views/cameras/om3.md) (2025)
-- OM-1 Mark II (2024)
+- [OM-1 Mark II](../views/cameras/om1-ii.md) (2024)
 - OM-1 (2022)
 
 ## TruePic IX
@@ -27,7 +27,7 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 - [E-M10 Mark IV](../views/cameras/em10-iv.md) (2020)
 - E-PL10 (2019)
 - [E-M5 Mark III](../views/cameras/em5-iii.md) (2019)
-- E-M1X (2019, two processors)
+- [E-M1X](../views/cameras/em1x.md) (2019, two processors)
 - E-PL9 (2018)
 - E-M10 Mark III (2017)
 - E-M1 Mark II (2016)
@@ -51,7 +51,7 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 - E-PL5 (2012)
 - E-M5 (2012)
 - E-PM1 (2011)
-- E-PL3 (2011)
+- [E-PL3](../views/cameras/epl3.md) (2011)
 - E-P3 (2011)
 
 ## TruePic V

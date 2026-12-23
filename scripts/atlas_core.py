@@ -277,6 +277,16 @@ class Catalogue:
                     for camera in release["camera_ids"]:
                         if camera not in row["camera_ids"]:
                             errors.append(f"{node_id}: release {release['tag']} names {camera}, which is not in the project's camera_ids.")
+                guide_cameras = [guide["camera_id"] for guide in row.get("install_guides", [])]
+                if len(guide_cameras) != len(set(guide_cameras)):
+                    errors.append(f"{node_id}: keep one install guide per camera.")
+                for guide in row.get("install_guides", []):
+                    what = f"install guide for {guide['camera_id']}"
+                    if guide["camera_id"] not in row["camera_ids"]:
+                        errors.append(f"{node_id}: {what} names a camera outside the project.")
+                    check_ref(node_id, what, guide["firmware_id"], "firmware")
+                    if guide["firmware_id"] in self.records and self.records[guide["firmware_id"]].get("camera_id") != guide["camera_id"]:
+                        errors.append(f"{node_id}: {what} references stock firmware for a different camera.")
                 for image in row.get("images", []):
                     if "camera_id" in image and image["camera_id"] not in row["camera_ids"]:
                         errors.append(f"{node_id}: image {image['path']} names a camera outside the project.")

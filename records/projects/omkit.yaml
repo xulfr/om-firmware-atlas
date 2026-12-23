@@ -40,6 +40,17 @@ records:
   related_projects:
   - project.caduceus-om5
   - project.caduceus-om3
+  install_guides:
+  - camera_id: camera.om5-ii
+    firmware_id: firmware.om5-ii-1100
+    url: https://github.com/necrostaz/omkit/blob/main/docs/platform/om5m2/fw1100/install.md
+    effort: some-setup
+    needs: A Windows, macOS or Linux computer with Python installed, a charged battery and an SD card. The guide is long but
+      covers every step.
+    going_back: Remove the OMKIT folder from the card for stock behaviour. To remove the loader too, install the original
+      file the tool saved.
+    going_back_url: https://github.com/necrostaz/omkit/blob/main/docs/platform/om5m2/fw1100/install.md#8-going-back-to-the-stock-firmware
+    checked_on: '2026-12-23'
   tagline: A loader flashed once, then core, modules and settings from the SD card. OM-5 Mark II.
   description:
   - OMKit is a modular custom firmware for the OM SYSTEM OM-5 Mark II on firmware 1.1. It takes a different route

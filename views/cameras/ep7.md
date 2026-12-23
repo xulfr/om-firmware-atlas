@@ -21,7 +21,7 @@ Model E142
 
 On-camera look editor (HSLFX), 29 film simulations, Colour mix and base curve.
 
-**v0.37**
+**v0.37** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release.
@@ -29,7 +29,14 @@ No camera test recorded for this release.
 Beta. Known issue #66: in XPan (65:24) or 21:9, moving the Profile lever from COLOR or MONO back to the centre can freeze the camera (battery pull needed); switch to 4:3 first. High Res needs a tripod and merged files do not show in camera playback. The author warns that flashing can brick the camera; never flash an E-P7 build on another body.
 { .release-warning }
 
-[Read release notes](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37)
+[Install guide](https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows, macOS or Linux computer with Python installed, a charged battery and an SD card. The guide shows how to install Python, then you double-click a launcher.
+- **Going back to stock.** The launcher also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/INSTALL.md#restore-stock-firmware)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -55,7 +62,7 @@ Eight Standard 1.2 looks, rendered by the Control Panel's preview. The preview a
 
 Quasi-LUT and DBLink, Film grain in Quasi LUT, Hybrid Shutter.
 
-**dbv0.4.8**
+**dbv0.4.8** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release.
@@ -63,7 +70,14 @@ No camera test recorded for this release.
 Upstream calls this a beta and the English notes make no camera-test claim. The electronic shutter sound is suspended on older bodies and kept only on the OM-1, OM-1 Mark II and OM-3.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8)
+[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official firmware file, because the app no longer downloads it.
+- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

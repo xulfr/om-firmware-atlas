@@ -12,4 +12,4 @@ Model E134
 <span id="features"></span><span id="projects"></span>
 
 
-No community firmware release is catalogued for this camera.
+There is no finished firmware release to download for this camera yet.

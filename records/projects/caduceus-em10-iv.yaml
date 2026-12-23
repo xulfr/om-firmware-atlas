@@ -34,6 +34,17 @@ records:
     Creator look with RAW hangs the capture (#117), and one freeze after Bloom-look bursts was not reproduced (#7). IR
     swap, 4K 150 Mbit/s and vertical-video rotation are off-by-default build options awaiting camera testing for
     v0.4.1."
+  install_guides:
+  - camera_id: camera.em10-iv
+    firmware_id: firmware.em10-iv-1100
+    url: https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md
+    effort: some-setup
+    needs: A computer with Python installed, a charged battery and an SD card. You first fetch the official firmware with
+      a command from the project README, then double-click a launcher.
+    going_back: The launcher also saves the camera's own firmware in the restore folder. Copy it to the card and update the
+      same way.
+    going_back_url: https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md#6-restore-to-stock--uninstall
+    checked_on: '2026-12-23'
   tagline: Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
   description:
   - hessius's port brings Caduceus for the PEN E-P7 by cakelesscoder to the OM-D E-M10 Mark IV (E140) on firmware

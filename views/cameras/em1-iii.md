@@ -21,7 +21,7 @@ Model E139
 
 2:1 aspect, Panorama 65:24, Focus stacking with any lens.
 
-**mod-builder-1.32**
+**mod-builder-1.32** · Stock firmware 1.6
 { .release-scope }
 
 No camera test recorded for this release.
@@ -29,7 +29,14 @@ No camera test recorded for this release.
 Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
 { .release-warning }
 
-[Read release notes](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.32)
+[Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.32)
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download a program and follow the steps.** A Windows or macOS computer, a charged battery and an SD card. You download an app and tick the changes you want. The app is unsigned, so your computer will warn you.
+- **Going back to stock.** Build again in the app with no changes ticked, then update the camera from the card the same way. [Steps for going back](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md#install-on-the-camera)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -49,7 +56,7 @@ Unofficial firmware builder; flashing modified firmware is at your own risk, and
 
 v0.4.6 lists Quasi-LUT and most of a new user interface for this body, both beta. The notes give no test result.
 
-**dbv0.4.8**
+**dbv0.4.8** · Stock firmware 1.6
 { .release-scope }
 
 No camera test recorded for this release.
@@ -57,7 +64,14 @@ No camera test recorded for this release.
 Upstream calls this a beta and the English notes make no camera-test claim. The electronic shutter sound is suspended on older bodies and kept only on the OM-1, OM-1 Mark II and OM-3.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8)
+[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official firmware file, because the app no longer downloads it.
+- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

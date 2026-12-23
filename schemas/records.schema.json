@@ -74,6 +74,13 @@
             "required": ["camera_id", "note"], "properties": {
               "camera_id": {"type": "string"}, "note": {"$ref": "#/$defs/text"}
             }}},
+          "install_guides": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false,
+            "required": ["camera_id", "firmware_id", "url", "effort", "needs", "going_back", "checked_on"], "properties": {
+              "camera_id": {"type": "string"}, "firmware_id": {"type": "string"}, "url": {"type": "string", "format": "uri"},
+              "effort": {"enum": ["easy", "some-setup", "expert"]},
+              "needs": {"$ref": "#/$defs/text"}, "going_back": {"$ref": "#/$defs/text"},
+              "going_back_url": {"type": "string", "format": "uri"}, "checked_on": {"$ref": "#/$defs/date"}
+            }}},
           "description": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/text"}},
           "goals": {"type": "array", "items": {"$ref": "#/$defs/text"}},
           "maintainers": {"type": "array", "items": {"$ref": "#/$defs/link"}},

@@ -8,7 +8,7 @@ OM-3 looks, colour editing, persistence and research.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-om3.yaml](../../../records/projects/caduceus-om3.yaml) | Project scope, related work and contribution destination | 41,419 | ~10,355 |
+| [caduceus-om3.yaml](../../../records/projects/caduceus-om3.yaml) | Project scope, related work and contribution destination | 42,035 | ~10,509 |
 | [caduceus-discord.yaml](../../../records/sources/caduceus-discord.yaml) | Find the relevant source/observation ID; use bounded reads | 4,899 | ~1,225 |
 | [om3.yaml](../../../records/sources/om3.yaml) | Find the relevant source/observation ID; use bounded reads | 30,158 | ~7,540 |
 | [caduceus-om3-emu.yaml](../../../records/evidence/caduceus-om3-emu.yaml) | Find the relevant source/observation ID; use bounded reads | 2,183 | ~546 |

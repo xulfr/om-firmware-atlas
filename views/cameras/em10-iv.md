@@ -29,7 +29,14 @@ No camera test recorded for this release. See the camera report for [mvp_film_si
 Build it yourself from the official 1.1 file; no binaries are attached. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Color Creator film sims stay disabled (#115); a look in Color Creator with RAW recording hangs the capture (#117); a freeze after Bloom-look bursts was seen once (#7).
 { .release-warning }
 
-[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.4.0)
+[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.4.0)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You first fetch the official firmware with a command from the project README, then double-click a launcher.
+- **Going back to stock.** The launcher also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md#6-restore-to-stock--uninstall)
+
+</div>
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

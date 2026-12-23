@@ -55,6 +55,17 @@ records:
     owner: null
     source_ref: source.caduceus-discord.other-firmware
     review_status: draft
+  install_guides:
+  - camera_id: camera.om5-ii
+    firmware_id: firmware.om5-ii-1100
+    url: https://github.com/xulfr/caduceus-om5/blob/main/docs/INSTALL-OMKIT.md
+    effort: some-setup
+    needs: About 20 minutes, a computer with Python installed, a card reader, a charged battery and an SD card. Owners of
+      an older Caduceus build have extra steps first.
+    going_back: Remove the OMKIT folder from the card for stock behaviour. To remove the loader too, install the restore file
+      the program saved.
+    going_back_url: https://github.com/xulfr/caduceus-om5/blob/main/docs/RETURN-TO-STOCK.md
+    checked_on: '2026-12-23'
   tagline: Looks and a full colour editor for the OM-5 Mark II. Experimental.
   camera_notes:
   - camera_id: camera.om5

@@ -10,7 +10,7 @@ The original Caduceus: HSLFX colour editing and 29 film looks for the PEN E-P7.
 
 <div class="cta-row" markdown="1">
 
-[View the testing request](https://github.com/cakelesscoder/caduceus-ep7/issues/21){ .btn .btn-primary }
+[Read the PEN E-P7 install guide](https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/INSTALL.md){ .btn .btn-primary }
 [Project home](https://github.com/cakelesscoder/caduceus-ep7){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/cakelesscoder/caduceus-ep7/issues){ .btn .btn-ghost }
 [Control Panel](https://cakelesscoder.github.io/caduceus-ep7/){ .btn .btn-ghost }
@@ -33,7 +33,7 @@ The original Caduceus: HSLFX colour editing and 29 film looks for the PEN E-P7.
 **For this camera:** 19 features, including On-camera look editor (HSLFX), 29 film simulations and Colour mix and base curve.
 { .card-for }
 
-**Get it:** [v0.37](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37), 11 Dec 2026. See the release notes for this model.
+**Get it:** [v0.37](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37), 11 Dec 2026 · [Install guide](https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/INSTALL.md)
 { .card-get }
 
 [Mods and installation](../cameras/ep7.md) · [Test results](../research/ep7.md#evidence)

@@ -12,4 +12,27 @@ Model E137
 <span id="features"></span><span id="projects"></span>
 
 
-No community firmware release is catalogued for this camera.
+There is no finished firmware release to download for this camera yet. [See what is being worked on](#research-highlights).
+
+## What researchers have running { #research-highlights }
+
+These ran on a real camera in test builds. They are research, not downloads.
+
+### Oly Firmware Notes and Mods (E-M5 Mark III) { #em5-iii-notes }
+
+How the E-M5 Mark III firmware works, and how much of its design newer bodies share.
+
+- **Focus stacking with any lens.** Replacing one two-byte branch in the lens check removes the per-lens focus-stacking flag check. [Camera test · reported working](../evidence/em5-iii-focus-stacking-camera.md)
+- **Live ND (port from the OM-5).** Test builds take a full Live ND shot from one press; not released. [Camera test · reported working](../evidence/em5-iii-live-nd-photo.md)
+- **Live ND live-view simulation (port from the OM-5).** Test builds show the Live ND blur in live view, averaged by image-engine job 12. [Camera test · reported working](../evidence/em5-iii-live-nd-preview.md)
+- **Color / Monochrome Profile editor.** Test builds make the hidden Color and Monochrome Profile modes selectable and editable on the camera; edits show in live view and photos. [Camera test · reported working](../evidence/em5-iii-profile-editor-camera.md)
+- **USB webcam (parked).** Test builds enumerate as a UVC webcam and stream a picture; live view over USB does not work. [Camera test · reported working](../evidence/em5-iii-uvc-enumerate-stream.md)
+- **Own subject detection on the image engine.** The authors' own network program and bird model run beside live view and drive C-AF to a detected bird in test firmware; tracking is not finished and nothing is released. [Camera test · reported working](../evidence/em5-iii-subject-detection-camera.md)
+
+![The Color Profile editor over a generated lake scene. A colour is picked on the wheel, its hue and lightness sliders move, then the side bar steps down to the tone curve and five points are moved into an S curve](../../docs/assets/projects/em5-iii-notes/profile-editor-animation.webp)
+{ .hero-image }
+
+Editing a colour profile, in the om-emu emulator with our c3d patches. The hue, saturation and lightness row and the free tone curve are our own additions. In the emulator the curve type and the raised points were set by writing the settings directly, because two dial steps don't work there. *olympus-firmware-notes; om-emu by its contributors (MIT); generated backdrop, no photo.*
+{ .image-caption }
+
+[See everything this project covers](../projects/em5-iii-notes.md#for-em5-iii)

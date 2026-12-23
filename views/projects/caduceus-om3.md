@@ -10,7 +10,7 @@ Film looks and a full colour editor, built into the OM SYSTEM OM-3.
 
 <div class="cta-row" markdown="1">
 
-[Read the install guide](https://github.com/androidfanman/caduceus-om3/blob/11485fc542d0f35c899f94baca44d772adc56bf6/releases/v0.41.1/NOTES.md){ .btn .btn-primary }
+[Read the install guide](https://androidfanman.github.io/caduceus-om3/pages/install/){ .btn .btn-primary }
 [Project home](https://github.com/androidfanman/caduceus-om3){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/androidfanman/caduceus-om3/issues){ .btn .btn-ghost }
 [Tour](https://androidfanman.github.io/caduceus-om3/){ .btn .btn-ghost }
@@ -34,7 +34,7 @@ Film looks and a full colour editor, built into the OM SYSTEM OM-3.
 **For this camera:** 24 features, including Peaking from the menu, Dials and the Fn lever and SD card build.
 { .card-for }
 
-**Get it:** [v0.41.1](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41.1), 12 Dec 2026 · [Install guide](https://github.com/androidfanman/caduceus-om3/blob/11485fc542d0f35c899f94baca44d772adc56bf6/releases/v0.41.1/NOTES.md)
+**Get it:** [v0.41.1](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41.1), 12 Dec 2026 · [Install guide](https://androidfanman.github.io/caduceus-om3/pages/install/)
 { .card-get }
 
 [Mods and installation](../cameras/om3.md) · [Test results](../research/om3.md#evidence)
