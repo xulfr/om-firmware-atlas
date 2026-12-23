@@ -2,13 +2,13 @@
 
 # E-M1 Mark III Mod Builder
 
-Mod builder for E-M1 III firmware 1.6; the latest is mod-builder-1.26 (2026-12-04), which adds a zero-saturation mod to the 1.24 set.
+Mac and Windows app that builds a modified firmware file for the E-M1 Mark III from 24 mods, on stock firmware 1.6.
 
-[Contribution home](https://github.com/dfeldt91-blip/E-M1-Miii). The latest packaged builder is mod-builder-1.32 (2026-12-10) for stock firmware 1.6, a new interface with no new mods. Since 1.26 the author added a camera-tested 2:1 aspect (1.27), a 1x/2x/3x Digital Teleconverter cycle (1.28) and menu highlight colour and overlay transparency, shown in an emulator (1.31). The README of 2026-12-11 says the author is done working on the project until the PEN firmware is released, then will port its features to the E-M1 Mark III. Historical, the author paused and resumed the project between 2026-11-20 and 2026-12-04.
+[Contribution home](https://github.com/dfeldt91-blip/E-M1-Miii). The latest packaged builder is mod-builder-1.38 (2026-12-20) for stock firmware 1.6. Since 1.32 it gained Highlight and Shadow per picture mode, which the author reports camera-tested, brought back Custom Modes C1 to C4 in video and dropped the 2:1 aspect. The README of 2026-12-21 still offers 2:1, and says an HSL colour profile is very buggy and not usable; the author plans to stop after it.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1-iii-mod-builder.yaml](../../../records/projects/em1-iii-mod-builder.yaml) | Project scope, related work and contribution destination | 20,725 | ~5,182 |
-| [em1-iii-mod-builder.yaml](../../../records/sources/em1-iii-mod-builder.yaml) | Find the relevant source/observation ID; use bounded reads | 12,691 | ~3,173 |
+| [em1-iii-mod-builder.yaml](../../../records/projects/em1-iii-mod-builder.yaml) | Project scope, related work and contribution destination | 22,462 | ~5,616 |
+| [em1-iii-mod-builder.yaml](../../../records/sources/em1-iii-mod-builder.yaml) | Find the relevant source/observation ID; use bounded reads | 15,074 | ~3,769 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

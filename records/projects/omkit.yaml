@@ -18,25 +18,24 @@ records:
   - source.omkit.isp-format
   - source.omkit.apps
   - source.omkit.releases
+  - source.omkit.v040
   topics:
   - patching
   - platform
   - colour
   - interfaces
   - tooling
-  last_reviewed: '2026-12-13'
+  last_reviewed: '2026-12-23'
   url: https://github.com/necrostaz/omkit
   kind: mod
   camera_ids:
   - camera.om5-ii
   contribution_home: https://github.com/necrostaz/omkit/issues
-  status_summary: "Release v0.3.0 (2026-12-10) for the OM-5 Mark II on firmware 1.1 makes Bloom and Halation from the
-    still's RAW on the camera's image engine and adds per-preset lenses; its notes cite an 84-case emulator suite and
-    make no camera-test claim. v0.2.0 (2026-11-27) and v0.1.0 (2026-11-20) came before. The developers report the
-    loader patch running on their camera since 2026-10-30, and say the power-lever issue (#2) no longer happens with
-    the 0.2.0 release build, though its mechanism is not proven. Wi-Fi and USB start paths are not verified, and the
-    project calls itself young software. Caduceus for OM-5 and Caduceus for OM-3's SD card build both build on its
-    loader approach."
+  status_summary: "Release 0.4.0 (2026-12-23) for the OM-5 Mark II on firmware 1.1 adds filters and favourites for film looks,
+    an experimental Live ND module and a safe mode. 0.3.0 (2026-12-10) made Bloom and Halation from the still's RAW and
+    added per-preset lenses. The developers report the loader patch running on their camera since 2026-10-30, and say the
+    power-lever issue (#2) no longer happens with the 0.2.0 release build, though its mechanism is not proven. The project
+    calls itself young software. Caduceus for OM-5 and Caduceus for OM-3's SD card build both build on its loader approach."
   related_projects:
   - project.caduceus-om5
   - project.caduceus-om3
@@ -61,7 +60,7 @@ records:
     That task waits for the firmware's sections, skips everything if OK is held, reads OMKIT\CORE.BIN, checks its
     header and checksum, and jumps into it. Core then checks the firmware's fingerprint and loads the modules listed
     in OMKIT.INI. With no card or no file, the camera runs as stock.
-  - The releases have two modules. CREATPRF shows the three Color and three Monochrome Profiles the firmware
+  - The main modules are CREATPRF and FILMLOOK; 0.4.0 adds LIVEND. CREATPRF shows the three Color and three Monochrome Profiles the firmware
     hides and applies them from memory. FILMLOOK replaces one picture mode with a film look whose presets are .ISP
     files on the card, with 32 bundled; from 0.2.0 each preset can add Bloom and Halation to its stills. A module SDK and three PC programs for making presets come with it. The
     documentation labels each finding as code, emulator, camera, inference or assumption.
@@ -74,7 +73,7 @@ records:
     url: https://github.com/necrostaz
   links:
   - label: Install guide
-    url: https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/platform/om5m2/fw1100/install.md
+    url: https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/platform/om5m2/fw1100/install.md
   - label: The loader patch
     url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/patch.md
   - label: Architecture
@@ -84,6 +83,20 @@ records:
   - label: OM-5 Mark II platform notes
     url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/README.md
   features:
+  - name: Live ND32 and ND64 (LIVEND)
+    summary: Two stronger Live ND steps from a separate module by sgirard84, marked experimental by the project.
+    camera_ids:
+    - camera.om5-ii
+    status: testing
+    since: v0.4.0
+    source_ref: source.omkit.v040
+  - name: Filters and favourites for film looks
+    summary: A Color filter and its Level for black and white looks, and favourite presets, set in the camera's own column.
+    camera_ids:
+    - camera.om5-ii
+    status: released
+    since: v0.4.0
+    source_ref: source.omkit.v040
   - name: Lenses on stills
     summary: A lens item per film-look preset with six types (two monocles, soft focus, pinhole, zone plate and a
       sieve stop) in four variants, made from the RAW like Bloom and Halation. Off by default; the release notes make
@@ -139,6 +152,25 @@ records:
     since: v0.1.0
     source_ref: source.omkit.apps
   releases:
+  - tag: v0.4.0
+    title: OMKit 0.4.0
+    date: '2026-12-23'
+    url: https://github.com/necrostaz/omkit/releases/tag/v0.4.0
+    prerelease: false
+    camera_ids:
+    - camera.om5-ii
+    installation:
+      camera.om5-ii:
+        firmware_id: firmware.om5-ii-1100
+        url: https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/platform/om5m2/fw1100/install.md
+    highlights:
+    - A Color filter and its Level for black and white film looks, and favourite presets.
+    - An experimental Live ND32 and ND64 module (LIVEND) by sgirard84.
+    - A safe mode, and 31 of the 32 bundled film looks refitted to match their sources more closely.
+    - The last picture profile is ready sooner after power-on.
+    warning: Unofficial; only for the OM-5 Mark II on firmware 1.1. Update CORE.BIN, the MODULES files and OMKIT.INI together.
+      Copying the new presets drops the camera's edits and favourites of the 31 refitted ones, so note them first.
+    source_ref: source.omkit.v040
   - tag: v0.3.0
     title: OMKit 0.3.0
     date: '2026-12-10'

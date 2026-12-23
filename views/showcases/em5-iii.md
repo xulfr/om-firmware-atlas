@@ -3,3 +3,5 @@
 # Olympus OM-D E-M5 Mark III showcase
 
 [Mods and installation](../cameras/em5-iii.md)
+
+- [db firmware / om-c-firmware](../cameras/em5-iii.md#db-firmware){ #db-firmware }

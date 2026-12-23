@@ -664,3 +664,21 @@ records:
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
   published_on: '2026-12-12'
+- type: source
+  id: source.om3.v042-beta
+  title: Caduceus for OM-3 v0.42-beta notes
+  summary: "Pre-release with Picture Mode pages in the camera's own look, Picture Mode on a button, five black and white films, even hue steps and the look in each photo's XMP; camera-tested 2026-12-16 as both builds per the notes."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/androidfanman/caduceus-om3/blob/06335ddcf93953fd11f117d64c0cb84f8f334d4e/releases/v0.42-beta/NOTES.md
+  source_kind: github-file
+  upstream_repo: androidfanman/caduceus-om3
+  revision: 06335ddcf93953fd11f117d64c0cb84f8f334d4e
+  tracked_ref: v0.42-beta
+  locator: releases/v0.42-beta/NOTES.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  published_on: '2026-12-16'
+  publication: public
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.

@@ -16,6 +16,7 @@ E137 · Stock firmware 1.7 · build 1700
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-em5-iii) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
 - [Olympus firmware research](../projects/oly-fw-analysis.md#for-em5-iii) · [Repository or project home](https://github.com/fishcu/oly_fw_analysis)
 - [OM-Emu](../projects/om-emu.md#for-em5-iii) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [db firmware / om-c-firmware](../projects/db-firmware.md#for-em5-iii) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
 
 ## Claims and test evidence { #evidence }
 

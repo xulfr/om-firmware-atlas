@@ -19,9 +19,9 @@ Model E139
 
 ## E-M1 Mark III Mod Builder { #em1-iii-mod-builder }
 
-2:1 aspect, Panorama 65:24, Focus stacking with any lens.
+Highlight and Shadow per picture mode, 2:1 aspect, Panorama 65:24.
 
-**mod-builder-1.32** · Stock firmware 1.6
+**mod-builder-1.38** · Stock firmware 1.6
 { .release-scope }
 
 No camera test recorded for this release.
@@ -29,7 +29,7 @@ No camera test recorded for this release.
 Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
 { .release-warning }
 
-[Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.32)
+[Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38)
 
 <div class="install-facts" markdown="1">
 
@@ -40,9 +40,9 @@ Unofficial firmware builder; flashing modified firmware is at your own risk, and
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
-- **2:1 aspect.** A 2:1 aspect (5184 x 2592) that can be built instead of XPAN 65:24, not with it. The release notes report it camera-tested.
+- **Highlight and Shadow per picture mode.** Each picture mode and art filter keeps its own shadow, midtone and highlight values, which survive a power cycle. The author reports it working on the camera on 2026-12-18. The Diorama filter is left out.
+- **2:1 aspect.** A 2:1 aspect (5184 x 2592) that could be built instead of XPAN 65:24. The release notes report it camera-tested. Removed from the builder in mod-builder-1.34; last offered in 1.33.
 - **Panorama 65:24.** Replaces the 7:6 aspect with 65:24 in the menu, live-view frame, AF areas and raw frame. Worked on the camera (1.5 build). From mod-builder-1.21 it includes the XPAN icons as one option.
-- **Focus stacking with any lens.** Removes the lens check for in-camera focus stacking. Worked on the camera (1.5 build).
 
 </details>
 
@@ -54,17 +54,17 @@ Unofficial firmware builder; flashing modified firmware is at your own risk, and
 
 ## db firmware / om-c-firmware { #db-firmware }
 
-v0.4.6 lists Quasi-LUT and most of a new user interface for this body, both beta. The notes give no test result.
+v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter, the aperture ring and a 5 GHz hotspot for this body, checked by offline simulation only.
 
-**dbv0.4.8** · Stock firmware 1.6
+**dbv0.5.0.a** · Stock firmware 1.6
 { .release-scope }
 
 No camera test recorded for this release.
 
-Upstream calls this a beta and the English notes make no camera-test claim. The electronic shutter sound is suspended on older bodies and kept only on the OM-1, OM-1 Mark II and OM-3.
+The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
-[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8)
+[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
 
 <div class="install-facts" markdown="1">
 
@@ -75,9 +75,9 @@ Upstream calls this a beta and the English notes make no camera-test claim. The 
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
+- **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
 - **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
-- **Film grain in Quasi LUT.** Quasi LUT gains film grain (G1 to G3) with a live-view indicator on the OM-3, OM-5 Mark II (and its port to the OM-5), OM-5, E-M1 Mark III, E-M1X and E-P7, in db firmware 0.4.8, which on 2026-12-05 was on the support server but not on the GitHub releases. The notes give no test result for it.
-- **New user interface on the E-M1 Mark III.** The Korean notes say most of a new user interface is ported to the E-M1 Mark III; the English notes call it a new UI port. No list of screens is given.
 
 </details>
 

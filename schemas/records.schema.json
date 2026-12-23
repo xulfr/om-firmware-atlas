@@ -104,7 +104,8 @@
                 "type": "object", "required": ["firmware_id", "url"], "additionalProperties": false,
                 "properties": {"firmware_id": {"type": "string"}, "url": {"type": "string", "format": "uri"}}
               }},
-              "warning": {"$ref": "#/$defs/text"}, "source_ref": {"type": "string"}
+              "warning": {"$ref": "#/$defs/text"}, "source_ref": {"type": "string"},
+              "removed_upstream": {"$ref": "#/$defs/date"}
             }}},
           "images": {"type": "array", "items": {"type": "object", "additionalProperties": false,
             "required": ["path", "alt", "caption", "credit"], "properties": {
@@ -168,6 +169,7 @@
           "publication": {"enum": ["public", "authorised-summary"]}, "reuse_note": {"$ref": "#/$defs/text"},
           "content_sha256": {"$ref": "#/$defs/hash"},
           "tracked_ref": {"type": "string", "pattern": "^[A-Za-z0-9._/-]+$"},
+          "removed_upstream": {"$ref": "#/$defs/date"},
           "server": {"$ref": "#/$defs/text"},
           "channel": {"$ref": "#/$defs/text"},
           "message_date": {"$ref": "#/$defs/date"},

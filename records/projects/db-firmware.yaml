@@ -5,6 +5,7 @@ records:
   title: db firmware / om-c-firmware
   summary: Release-centred controls, localisation and other modifications.
   source_refs:
+  - source.db.readme050
   - source.db.catalog048
   - source.db.catalog047
   - source.db.release041
@@ -23,7 +24,7 @@ records:
   - capture
   - colour
   - patching
-  last_reviewed: '2026-12-13'
+  last_reviewed: '2026-12-23'
   url: https://github.com/azqeurio/om-c-firmware
   kind: mod
   camera_ids:
@@ -33,14 +34,16 @@ records:
   - camera.ep7
   - camera.pen-f
   - camera.em1-iii
+  - camera.em1x
+  - camera.em5-iii
+  - camera.em10-iv
+  - camera.em10-ii
+  - camera.em10
   contribution_home: https://github.com/azqeurio/om-c-firmware/issues
-  status_summary: The latest GitHub release is v0.4.8a (2026-12-07), with Korean-only notes for an OM-1 Mark II
-    tracking experiment, an untested Panasonic lens IS pilot and a film-camera mode for the OM-5 Mark II. v0.4.8 beta
-    (2026-12-06), first listed by the support server on 2026-12-04, adds a Q-LUT button mode and film grain in Quasi
-    LUT across the newer bodies, Q-LUT on four older ones, an OM-1 Mark II port with 14-bit RAW and the new interface
-    on the E-M5 III; its notes make no camera-test claim. Quasi LUT reached the OM-5 Mark II in v0.4.6. The README
-    says the maintainer tests on real OM-1, OM-5 Mark II and E-M10 bodies only; other models are checked in offline
-    simulation.
+  status_summary: The current release is v0.5.0 (tag dbv0.5.0.a, 2026-12-15) for 24 bodies. The README says the maintainer
+    tests on real OM-1, OM-5 Mark II and E-M10 series bodies only; other models are checked in offline simulation, and the
+    Panasonic stabilisation link is unverified on a camera. The E-PL6 aperture-ring patch is on hold after boot-loop
+    reports. All releases before v0.5.0 were gone from GitHub on 2026-12-23.
   related_projects: []
   install_guides:
   - camera_id: camera.om5
@@ -91,6 +94,46 @@ records:
       firmware file, because the app no longer downloads it.
     going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
     checked_on: '2026-12-23'
+  - camera_id: camera.em1x
+    firmware_id: firmware.em1x-2400
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
+  - camera_id: camera.em5-iii
+    firmware_id: firmware.em5-iii-1700
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
+  - camera_id: camera.em10-iv
+    firmware_id: firmware.em10-iv-1100
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
+  - camera_id: camera.em10-ii
+    firmware_id: firmware.em10-ii-1400
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
+  - camera_id: camera.em10
+    firmware_id: firmware.em10-1400
+    url: https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use
+    effort: some-setup
+    needs: A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official
+      firmware file, because the app no longer downloads it.
+    going_back: 'Keep your original firmware file: you need it to go back. The guide does not give steps for going back.'
+    checked_on: '2026-12-23'
   tagline: Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to new burst
     rates.
   camera_notes:
@@ -101,14 +144,34 @@ records:
       files on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and
       AF/metering buttons. All beta; the 0.4.7 changes are emulator-tested only."
   - camera_id: camera.pen-f
-    note: "No PEN-F feature is catalogued."
+    note: "v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a lower infrared white-balance range
+      for this body, checked by offline simulation only."
   - camera_id: camera.em1-iii
-    note: "v0.4.6 lists Quasi-LUT and most of a new user interface for this body, both beta. The notes give no test result."
+    note: "v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter, the aperture ring and a 5 GHz hotspot
+      for this body, checked by offline simulation only."
+  - camera_id: camera.em1x
+    note: "v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter and ISO-Auto up to 25600 for this body,
+      checked by offline simulation only."
+  - camera_id: camera.em5-iii
+    note: "v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, the infrared red-blue swap and a battery percentage for
+      this body, checked by offline simulation only."
+  - camera_id: camera.em10-iv
+    note: "v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port and a battery percentage for this body. The maintainer says
+      the E-M10 series can be tested on a camera before release; no result per feature is given."
+  - camera_id: camera.em10-ii
+    note: "v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a minimum shutter speed for ISO-Auto. The
+      maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given."
+  - camera_id: camera.em10
+    note: "v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a minimum shutter speed for ISO-Auto. The
+      maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given."
   description:
+  - From v0.5.0 the app no longer downloads firmware. The owner supplies the official file, and the app checks its hash,
+    patches it on the PC and writes the card folder. By 2026-12-23 every release before v0.5.0 had been removed from
+    GitHub, so the older versions below are kept as history only.
   - db firmware (om-c-firmware) by azqeurio publishes beta firmware patches for a wide range of bodies,
     including the OM-1, OM-1 Mark II, OM-3, OM-5, OM-5 Mark II, E-M1 Mark III, E-M5 Mark III and PEN-F.
-    The repository's README is minimal; the release notes, partly in Korean, describe each version.
-  - Recent releases list aperture-ring support for Panasonic lenses, extra burst rates on the OM-1, a
+    The README describes the features and lists them by body, in English and Korean.
+  - The 0.4 releases listed aperture-ring support for Panasonic lenses, extra burst rates on the OM-1, a
     5 GHz hotspot, the electronic shutter sound through the speaker, Korean menus and, in v0.4.1, a Quasi-LUT
     feature with transfer to the camera through DBLink.
   - The author owns only some of the supported bodies and says the patch can't be guaranteed to work on
@@ -128,16 +191,72 @@ records:
   - label: azqeurio
     url: https://github.com/azqeurio
   links:
+  - label: How to use the app
+    url: https://github.com/azqeurio/om-c-firmware/blob/a1d7bb820fd40c474e184d02873b366c11738afa/README.md#how-to-use
+  - label: Status and full feature table
+    url: https://db-firmware-support.vercel.app/overview
   - label: Releases
     url: https://github.com/azqeurio/om-c-firmware/releases
   features:
-  - name: Panasonic aperture rings
-    summary: The aperture ring on Panasonic lenses that have one controls the aperture.
+  - name: Subject tracking change
+    summary: Replaces C-AF+TR tracking with a tracker the project calls STAPLE; with subject detection on, the stock
+      detector finds the subject. The project says holding on through a short detection drop is not yet checked on a camera.
     camera_ids:
+    - camera.om3
+    status: testing
+    since: dbv0.5.0.a
+    source_ref: source.db.readme050
+  - name: OM-5 Mark II interface port
+    summary: Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation
+      only, apart from the E-M10 series.
+    camera_ids:
+    - camera.em1x
+    - camera.em1-iii
+    - camera.em5-iii
+    - camera.em10-iv
+    - camera.ep7
+    status: beta
+    since: dbv0.5.0.a
+    source_ref: source.db.readme050
+  - name: Back to Film
+    summary: "A film-camera mode in the wrench menu: ISO, frame count, look and shooting mode are chosen first, and the rear
+      dial must be wound before each shot. The OM-5 needs the project's Mark II port, which it marks as a test."
+    camera_ids:
+    - camera.om5-ii
     - camera.om5
     status: beta
+    since: dbv0.4.8a
+    source_ref: source.db.readme050
+  - name: Infrared red-blue swap
+    summary: Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate
+      option lowers custom white balance to 1000 K on every supported body.
+    camera_ids:
+    - camera.em5-iii
+    - camera.em10-iv
+    - camera.em10-ii
+    - camera.em10
+    - camera.pen-f
+    status: beta
+    since: dbv0.5.0.a
+    source_ref: source.db.readme050
+  - name: Panasonic aperture rings
+    summary: The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for
+      24 profiles; the E-PL6 is on hold after boot-loop reports.
+    camera_ids:
+    - camera.om5
+    - camera.om5-ii
+    - camera.om3
+    - camera.ep7
+    - camera.pen-f
+    - camera.em1-iii
+    - camera.em1x
+    - camera.em5-iii
+    - camera.em10-iv
+    - camera.em10-ii
+    - camera.em10
+    status: beta
     since: null
-    source_ref: source.db.release041
+    source_ref: source.db.readme050
     capability_id: capability.om5-db-aperture
   - name: Korean menus
     summary: Korean language support on several bodies.
@@ -230,10 +349,37 @@ records:
     since: dbv0.4.2
     source_ref: source.db.release043b
   releases:
+  - tag: dbv0.5.0.a
+    title: db firmware v0.5.0
+    date: '2026-12-15'
+    url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a
+    prerelease: false
+    camera_ids:
+    - camera.om5
+    - camera.om5-ii
+    - camera.om3
+    - camera.ep7
+    - camera.pen-f
+    - camera.em1-iii
+    - camera.em1x
+    - camera.em5-iii
+    - camera.em10-iv
+    - camera.em10-ii
+    - camera.em10
+    highlights:
+    - A Windows and Apple silicon Mac app for 24 bodies. It opens the stock firmware file you supply, checks its hash and
+      writes the card folder; it no longer downloads firmware.
+    - Quasi LUT on 14 profiles, now including the E-M5 Mark III and E-M10 Mark IV, with looks swapped on the SD card.
+    - The OM-5 Mark II interface on eight older bodies, Hybrid Shutter on nine and the Panasonic aperture ring on 24.
+    - A changed subject tracker on the OM-1 series and OM-3, and an infrared red-blue swap on 16 older bodies.
+    warning: The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by
+      offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
+    source_ref: source.db.readme050
   - tag: dbv0.4.8a
     title: db firmware v0.4.8a
     date: '2026-12-07'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om5
@@ -253,6 +399,7 @@ records:
     title: db firmware v0.4.8 beta
     date: '2026-12-06'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om3
@@ -276,6 +423,7 @@ records:
     title: db firmware v0.4.7 beta
     date: '2026-11-28'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om5
@@ -296,6 +444,7 @@ records:
     title: db firmware v0.4.6 beta
     date: '2026-11-25'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.6
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om5
@@ -312,6 +461,7 @@ records:
     title: db firmware v0.4.5 beta
     date: '2026-11-23'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.5
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om5
@@ -324,6 +474,7 @@ records:
     title: db firmware v0.4.4b beta
     date: '2026-11-22'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.4b
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om3
@@ -342,6 +493,7 @@ records:
     title: db firmware v0.4.4 beta
     date: '2026-11-21'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.4
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om5
@@ -355,6 +507,7 @@ records:
     title: db firmware v0.4.3b beta
     date: '2026-11-21'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.3b
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om3
@@ -374,6 +527,7 @@ records:
     title: db firmware v0.4.3 beta
     date: '2026-11-21'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.3
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om3
@@ -394,6 +548,7 @@ records:
     title: db firmware v0.4.2 beta
     date: '2026-11-20'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.2
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om3
@@ -411,6 +566,7 @@ records:
     title: db firmware v0.4.1 beta
     date: '2026-11-16'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.1
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om3
@@ -428,6 +584,7 @@ records:
     title: db firmware v0.4.0 beta
     date: '2026-11-11'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.0
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om3
@@ -442,6 +599,7 @@ records:
     title: db firmware v0.3.2 beta
     date: '2026-10-31'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.3.2
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om3
@@ -458,6 +616,7 @@ records:
     title: db firmware v0.3.1.b beta
     date: '2026-10-30'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.3.1.b
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om3
@@ -471,6 +630,7 @@ records:
     title: db firmware v0.3.1 beta
     date: '2026-10-28'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.3.1beta
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om3
@@ -483,6 +643,7 @@ records:
     title: db firmware v0.3 beta
     date: '2026-10-26'
     url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.3.0
+    removed_upstream: '2026-12-23'
     prerelease: false
     camera_ids:
     - camera.om3

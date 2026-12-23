@@ -21,4 +21,5 @@ records:
   - project.caduceus-ep7
   - project.caduceus-em10-iv
   - project.om-emu
+  - project.db-firmware
   coverage: initial-review

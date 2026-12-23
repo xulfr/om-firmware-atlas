@@ -209,3 +209,21 @@ records:
   published_on: '2026-12-10'
   publication: public
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
+- type: source
+  id: source.omkit.v040
+  title: OMKit 0.4.0 changes
+  summary: "Color and Level filters for black and white looks, favourites, an experimental Live ND32/ND64 module, safe mode, platform extensions and refitted presets; the section is the text of the GitHub release."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/CHANGELOG.md
+  source_kind: github-file
+  upstream_repo: necrostaz/omkit
+  revision: 46af8e351810993ffecbe7e736ecc3cae64e859b
+  tracked_ref: v0.4.0
+  locator: CHANGELOG.md (0.4.0)
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  published_on: '2026-12-23'
+  publication: public
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.

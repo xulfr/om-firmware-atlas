@@ -43,7 +43,7 @@ Peaking from the menu · Dials and the Fn lever · SD card build
 For: OM-3
 { .card-cameras }
 
-Latest: v0.41.1, 12 Dec 2026
+Latest: v0.42-beta (pre-release), 16 Dec 2026
 { .card-meta }
 
 </div>
@@ -90,17 +90,85 @@ Mod
 
 <div class="project-card" markdown="1">
 
+[OMKit](omkit.md){ .card-title }
+
+A loader flashed once, then core, modules and settings from the SD card. OM-5 Mark II.
+
+Live ND32 and ND64 (LIVEND) · Filters and favourites for film looks · Lenses on stills
+{ .card-features }
+
+For: OM-5 Mark II
+{ .card-cameras }
+
+Latest: v0.4.0, 23 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [Caduceus for E-M10 Mark IV](caduceus-em10-iv.md){ .card-title }
 
 Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
 
-Film looks in the ART Filter menu · Film looks on the Color Creator wheel · Shared LOOKS.BIN, loaded at boot
+Film looks in video · XPan 65:24 and 21:9 · Nine-hour video limit
 { .card-features }
 
 For: OM-D E-M10 Mark IV
 { .card-cameras }
 
-Latest: v0.4.0, 13 Dec 2026
+Latest: v0.5.1, 21 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[om10mi-mods](om10mi-mods.md){ .card-title }
+
+Film looks, a colour wheel, colour editors and a longer video limit for the original OM-D E-M10.
+
+Film grain and peaking colours · Film looks · Per-sector colour editor
+{ .card-features }
+
+For: OM-D E-M10 (Mark I)
+{ .card-cameras }
+
+Latest: v132, 20 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md){ .card-title }
+
+Pick firmware mods for the E-M1 Mark III and build your own update file.
+
+Highlight and Shadow per picture mode · 2:1 aspect · Digital Teleconverter 1x, 2x and 3x
+{ .card-features }
+
+For: OM-D E-M1 Mark III
+{ .card-cameras }
+
+Latest: mod-builder-1.38, 20 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[db firmware / om-c-firmware](db-firmware.md){ .card-title }
+
+Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to new burst rates.
+
+Subject tracking change · OM-5 Mark II interface port · Back to Film
+{ .card-features }
+
+For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III, OM-D E-M1X, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, OM-D E-M10 Mark II, OM-D E-M10 (Mark I)
+{ .card-cameras }
+
+Latest: dbv0.5.0.a, 15 Dec 2026
 { .card-meta }
 
 </div>
@@ -118,74 +186,6 @@ For: PEN E-PM2
 { .card-cameras }
 
 Latest: v2026.12.11, 11 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[OMKit](omkit.md){ .card-title }
-
-A loader flashed once, then core, modules and settings from the SD card. OM-5 Mark II.
-
-Lenses on stills · Card-loaded core and modules · Creative profiles (CREATPRF)
-{ .card-features }
-
-For: OM-5 Mark II
-{ .card-cameras }
-
-Latest: v0.3.0, 10 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md){ .card-title }
-
-Pick firmware mods for the E-M1 Mark III and build your own update file.
-
-2:1 aspect · Digital Teleconverter 1x, 2x and 3x · Menu highlight colour and overlay transparency
-{ .card-features }
-
-For: OM-D E-M1 Mark III
-{ .card-cameras }
-
-Latest: mod-builder-1.32, 10 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[db firmware / om-c-firmware](db-firmware.md){ .card-title }
-
-Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to new burst rates.
-
-Panasonic aperture rings · Korean menus · Quasi-LUT and DBLink
-{ .card-features }
-
-For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III
-{ .card-cameras }
-
-Latest: dbv0.4.8a, 7 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[om10mi-mods](om10mi-mods.md){ .card-title }
-
-Film looks, a colour wheel, colour editors and a longer video limit for the original OM-D E-M10.
-
-Film looks · Per-sector colour editor · Per-look colour editor
-{ .card-features }
-
-For: OM-D E-M10 (Mark I)
-{ .card-cameras }
-
-Latest: v94, 24 Nov 2026
 { .card-meta }
 
 </div>

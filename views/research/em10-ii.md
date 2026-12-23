@@ -15,6 +15,7 @@ E120 · Stock firmware 1.4 · build 1400
 - [fenykl](../projects/fenykl.md#for-em10-ii) · [Repository or project home](https://github.com/atx/fenykl)
 - [fovea](../projects/fovea.md#for-em10-ii) · [Repository or project home](https://github.com/leanderkuehnel0/fovea)
 - [OM-Emu](../projects/om-emu.md#for-em10-ii) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [db firmware / om-c-firmware](../projects/db-firmware.md#for-em10-ii) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
 
 ## Claims and test evidence { #evidence }
 

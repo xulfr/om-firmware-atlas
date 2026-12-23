@@ -4,7 +4,7 @@
 
 Hybrid Shutter and OM-5 port changes reported by the maintainer.
 
-**[Open original source](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.2)**
+No longer available upstream (checked 23 Dec 2026). The original address was `https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.2`.
 
 **Kind:** github release. **Locator:** GitHub release 452333982.
 

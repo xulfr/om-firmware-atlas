@@ -171,7 +171,7 @@ GITHUB_RELEASE_TAG = re.compile(r"/releases/tag/([^/?#]+)$")
 GITHUB_THREAD = re.compile(r"/(?:issues|pull)/(\d+)/?(?:#issuecomment-(\d+))?$")
 # States that put a source on the weekly update queue. Matching or unchanged states do not.
 CHANGED_STATES = ("upstream-advanced", "file-changed", "file-missing", "new-release", "release-missing",
-                  "text-changed", "thread-updated")
+                  "text-changed", "thread-updated", "ref-missing")
 
 
 def inspect_remote(source, fetcher=get_remote, cache=None):
@@ -181,6 +181,8 @@ def inspect_remote(source, fetcher=get_remote, cache=None):
     branch unless tracked_ref names a branch, or a tag for pinned release notes), so commits elsewhere in the repository do not queue it. A release
     source for one tag compares that release's notes with the reviewed digest; a releases-listing source
     compares the newest release. An issue or pull-request thread reports activity after the last check."""
+    if source.get("removed_upstream"):
+        return dict(state="removed-upstream", note=f"Recorded as removed on {source['removed_upstream']}; kept as history and not queued.")
     cache = cache if cache is not None else {}
 
     def fetch(url, as_json=True):
@@ -203,7 +205,10 @@ def inspect_remote(source, fetcher=get_remote, cache=None):
         if kind == "github-file":
             ref = source.get("tracked_ref")
             branch = f"&sha={urllib.parse.quote(ref, safe='')}" if ref else ""
-            head = fetch(f"{api}/commits?per_page=1{branch}")[0]["sha"]
+            commits = fetch_optional(f"{api}/commits?per_page=1{branch}")
+            if commits is None and ref:
+                return dict(state="ref-missing", note=f"The tracked branch or tag {ref} no longer exists; check whether the file moved to the default branch.")
+            head = commits[0]["sha"]
             if head == source["revision"]:
                 return dict(state="revision-match", observed_revision=head, note="The pinned commit is the head of the tracked branch.")
             path = GITHUB_FILE_PATH.match(source["url"]).group(1)
@@ -291,7 +296,7 @@ def freshness(catalogue, fetch=False, today=None, fetcher=get_remote):
     for source in catalogue.of_type("source"):
         age = (today - dt.date.fromisoformat(source["last_checked"])).days
         row = dict(id=source["id"], url=source["url"], last_checked=source["last_checked"], age_days=age,
-                   review_due=age > 30, state="not-fetched")
+                   review_due=age > 30 and not source.get("removed_upstream"), state="not-fetched")
         if fetch:
             row.update(inspect_remote(source, fetcher, cache))
         rows.append(row)
