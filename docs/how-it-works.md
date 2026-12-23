@@ -138,25 +138,28 @@ Each project page is built from its project record. Besides the research fields,
 
 Every feature and release cites a source record. Features are described as the project describes them; the Atlas's own evidence stays separate. The checks reject a feature or release that names a camera the project doesn't cover, releases out of date order, and missing images. Camera pages gather the features of every modification that covers that camera, then list its projects in two groups, mods and ports, and research, tools and references. Each card says what the project has for that camera and where to get it: the newest release naming the camera, or the project's guide. Where that isn't clear from the features and releases, for example a project listed for one failed test build, an optional **camera note** in the project record says it in a sentence or two.
 
-## The weekly freshness check
+## The daily upstream check
 
-Every Monday at 06:17 UTC, GitHub runs the Atlas workflow on a schedule.
+Every day at 06:17 UTC, GitHub runs the Atlas workflow on a schedule.
 
 **What it does automatically:**
 
-- Runs `python scripts/atlas.py freshness --fetch`, which compares each source with its current upstream state without running any upstream code. It reports one of several states for each source, for example:
-    - `file-changed`: a pinned repository file differs at the head of its branch (the default branch, or the branch or tag the source names in `tracked_ref`); `file-unchanged` means the repository moved but that file did not, and `file-missing` that it moved or was removed
+- Runs `python scripts/atlas.py observe`. For every repository in `records/repos/` it reads the Git history without checking out or running any code, and notes the newest commit, tags, releases with the names of their attachments, and files that look like camera firmware. It keeps the day a tag was first seen or found gone.
+- Compares every cited file with the same path today, then checks whether the sections and addresses that reference entries rely on are still there. Entries that need a person to read them again are listed one by one.
+- Saves all that on the `upstream-data` branch, which holds observations only. Its history shows what upstream looked like on any day.
+- Runs `python scripts/atlas.py freshness --fetch` for what Git does not show: issue threads, release text and other web pages. Each source gets one state, for example:
+    - `file-changed`: the cited file differs at the head of its branch (the default branch, or the branch or tag the source names in `tracked_ref`); `file-unchanged` means the repository moved but that file did not, and `file-missing` that it moved or was removed
+    - `link-dead` or `commit-missing`: the cited path never existed at that commit, or the commit has gone from the repository
     - `new-release`: the releases page lists a newer release, including test versions
     - `text-changed`: the notes of the pinned release, or a comment, differ from the recorded fingerprint; `release-missing` means that release is no longer published, and `ref-missing` that a tracked branch or tag was deleted
     - `removed-upstream`: a release already recorded as removed; it is kept as history and not queued again
     - `thread-updated`: an issue or pull-request thread has had activity since the last check
     - `reachable`: a non-GitHub link answered
     - `check-failed`: the check could not complete
-- Compares each project's newest GitHub release with the releases on its showcase page, and flags any that aren't listed yet.
-- Writes an **update queue** (`python scripts/atlas.py queue`): new releases to add, changed sources to review and reviews that are due, with a ready-made prompt for an agent.
-- Opens a GitHub issue labelled `atlas-update-queue`, or refreshes the one already open, with that queue.
-- Saves the report and the queue as a `source-review` artifact, kept for 30 days.
-- Revalidates and republishes the current `main` site, so "Source review due" notices reflect the new publication date.
+- Writes an **update queue** (`python scripts/atlas.py queue`): new releases to add, recorded ones that are gone, changed sources, entries to read again and reviews that are due, with a ready-made prompt for an agent. It opens a GitHub issue labelled `atlas-update-queue`, or refreshes the one already open.
+- Republishes the current `main` site. Project and camera pages then say when a newer release is out that the Atlas has not reviewed yet.
+
+The site also publishes every record, with its links filled in, as one file: [data/atlas.json](https://xulfr.github.io/om-firmware-atlas/data/atlas.json). Use it to build on the Atlas without parsing the YAML.
 
 **What it never does:** change records, update review dates, open PRs, call an AI model or contact anyone. A new release puts a project in the queue; it does not appear on the site until someone has read its notes and a PR has been merged.
 
@@ -223,11 +226,11 @@ The built site is in `site/`. The [contribution steps](https://github.com/xulfr/
 
 ## Implemented now, and planned
 
-**Implemented now:** structured records with schemas and scope checks, a per-build technical reference (addresses, hazards, platform facts and built-in features), generated camera and project showcase pages and agent routes, drift detection, fixed routing tests, strict site builds, PR previews, the weekly source and release check with its update-queue issue, and publication from `main`.
+**Implemented now:** structured records with schemas and scope checks, a per-build technical reference (addresses, hazards, platform facts and built-in features), generated camera and project showcase pages and agent routes, drift detection, fixed routing tests, strict site builds, PR previews, the daily upstream check with its update-queue issue, and publication from `main`.
 
 **Planned or possible later** (from the [implementation plan](https://github.com/xulfr/om-firmware-atlas/blob/main/maintenance/plan.md); none of these exist yet):
 
 - Deeper feature-level evidence for the OM-3 and E-P7.
 - Exact input hashes for firmware entries that currently record only a version.
 - More camera bodies and community venues, added through ordinary source PRs.
-- Optionally starting an agent automatically from the weekly update-queue issue. Today a maintainer hands the issue's prompt to an agent, or works through it by hand.
+- Optionally starting an agent automatically from the update-queue issue. Today a maintainer hands the issue's prompt to an agent, or works through it by hand.
