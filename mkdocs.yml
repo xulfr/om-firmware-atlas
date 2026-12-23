@@ -60,6 +60,7 @@ extra:
       text: Where to ask a question or get help from other owners.
       words: [help, support, discord, reddit, forum, contact, question, questions]
 extra_css:
+  - assets/themes.css
   - assets/atlas.css
 validation:
   nav:

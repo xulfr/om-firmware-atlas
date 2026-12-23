@@ -88,6 +88,33 @@ def owner_journey(page, base, phone):
         expect(menu).to_have_attribute("aria-expanded", "false")
 
 
+def home_journey(page, base):
+    page.goto(base)
+    first = page.locator(".cam-caption:visible .cam-title")
+    name = first.inner_text()
+    page.get_by_role("button", name="OK, next screen").click()
+    expect(page.locator(".cam-caption:visible")).to_have_count(1)
+    expect(first).not_to_have_text(name)
+    page.get_by_role("button", name="Previous screen").click()
+    expect(first).to_have_text(name)
+
+    finder = page.get_by_label("Find your camera")
+    finder.fill("E-M1 Mark III")
+    expect(page.locator(".map-pin.is-match")).to_have_count(1)
+    finder.fill("")
+    page.get_by_role("button", name="Velvia").click()
+    expect(page.locator("[data-look-image]")).to_have_attribute("src", re.compile(r"forest6\.jpg$"))
+    page.locator(".map-pin", has_text="PEN-F").click()
+    expect(page).to_have_url(base + "views/cameras/pen-f/")
+
+    # A colour scheme picked in the footer stays on the next page.
+    page.get_by_role("button", name="Green").click()
+    page.goto(base)
+    expect(page.locator("html")).to_have_attribute("data-scheme", "green")
+    expect(page.locator("html")).to_have_attribute("data-theme", "light")
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "The home page scrolls sideways"
+
+
 def truepic_journey(page, base):
     page.goto(base + "views/cameras/")
     page.get_by_role("link", name="Browse cameras by TruePic generation").click()
@@ -162,7 +189,8 @@ if __name__ == "__main__":
                     owner_journey(page, f"http://127.0.0.1:{server.server_port}/", width == 390)
                     developer_journey(page, f"http://127.0.0.1:{server.server_port}/", width == 390)
                     truepic_journey(page, f"http://127.0.0.1:{server.server_port}/")
-                    print(f"Owner, developer and TruePic journeys passed at {width} x {height}")
+                    home_journey(page, f"http://127.0.0.1:{server.server_port}/")
+                    print(f"Home, owner, developer and TruePic journeys passed at {width} x {height}")
                 browser.close()
         finally:
             server.shutdown()

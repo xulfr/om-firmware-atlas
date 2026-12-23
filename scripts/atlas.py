@@ -18,7 +18,8 @@ from pathlib import Path
 import yaml
 
 from atlas_core import Catalogue, LINK_RE, REPO, cost, markdown_links, read_yaml, routing_checks
-from atlas_generate import atlas_counts, camera_finder, camera_research_path, generated_diff, people_markdown, recent_findings, render, showcase, spotlight, view_path, write_generated
+from atlas_generate import atlas_counts, camera_finder, camera_research_path, generated_diff, people_markdown, recent_findings, render, spotlight, view_path, write_generated
+from atlas_home import fill as fill_home
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -90,8 +91,7 @@ def stage_site(catalogue, revision=None, timestamp=None):
             text = text.replace("<!-- atlas:recent-findings -->", recent_findings(catalogue, origin))
         if "<!-- atlas:spotlight -->" in text:
             text = text.replace("<!-- atlas:spotlight -->", spotlight(catalogue, origin, publication_day))
-        if "<!-- atlas:showcase -->" in text:
-            text = text.replace("<!-- atlas:showcase -->", showcase(catalogue, origin))
+        text = fill_home(catalogue, origin, text)
         if "<!-- atlas:counts -->" in text:
             text = text.replace("<!-- atlas:counts -->", atlas_counts(catalogue))
         if "<!-- atlas:people -->" in text:

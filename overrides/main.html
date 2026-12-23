@@ -1,6 +1,10 @@
 {#- The Atlas page shell. It replaces the stock MkDocs/Bootstrap layout entirely; styles live in docs/assets/atlas.css,
     behaviour in docs/assets/atlas.js. Page content still comes from the staged Markdown.
     Generated pages outside the nav highlight the hub they belong to. -#}
+{#- The day colours that readers see first. Schemes are defined in docs/assets/themes.css. -#}
+{%- set DEFAULT_SCHEME = 'chart' -%}
+{%- set schemes = {'chart': ['Chart', '#bfe3ee', '#13242e', '#c40f72'], 'studio': ['Studio', '#eceff2', '#22262c', '#1b4fe0'],
+                   'tan': ['Tan', '#efe9e1', '#8c4a28', '#f2b27c'], 'green': ['Green', '#e3e9e2', '#1d5a43', '#ffd23f']} -%}
 {%- set homes = {
   'views/cameras/': ['For camera owners', 'views/cameras/'],
   'views/showcases/': ['For camera owners', 'views/cameras/'],
@@ -70,14 +74,20 @@
   <script>
     /* Apply the saved or system theme before first paint. */
     (function () {
-      try { var t = localStorage.getItem('atlas-theme'); } catch (e) {}
+      try { var t = localStorage.getItem('atlas-theme'), s = localStorage.getItem('atlas-scheme'); } catch (e) {}
       if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.setAttribute('data-scheme', s || {{ DEFAULT_SCHEME|tojson }});
     })();
   </script>
+  <link rel="preload" href="{{ 'assets/fonts/barlow-semi-condensed-latin-400-normal.woff2'|url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ 'assets/fonts/barlow-semi-condensed-latin-700-normal.woff2'|url }}" as="font" type="font/woff2" crossorigin>
   {%- for path in config.extra_css %}
   <link href="{{ path|url }}" rel="stylesheet">
   {%- endfor %}
+  {%- if is_home %}
+  <link href="{{ 'assets/home.css'|url }}" rel="stylesheet">
+  {%- endif %}
 </head>
 
 <body class="{% if is_home %}is-home{% else %}is-doc{% endif %}{% if is_owner_camera %} is-owner-camera{% endif %}">
@@ -130,7 +140,6 @@
 
   {%- if is_home %}
   <main id="main" class="home">
-    <div class="home-glow" aria-hidden="true"></div>
     <article class="prose home-prose">
       {{ page.content }}
     </article>
@@ -224,6 +233,12 @@
         <a href="{{ 'about/'|url }}">About</a>
         {%- if config.repo_url %}<a href="{{ config.repo_url }}">{{ config.repo_name }}</a>{% endif %}
       </nav>
+      <fieldset class="scheme-picker" data-scheme-picker hidden>
+        <legend>Daylight colours</legend>
+        {%- for id, scheme in schemes.items() %}
+        <button type="button" data-scheme="{{ id }}" aria-pressed="false"><span class="swatch" style="background:linear-gradient(90deg,{{ scheme[1] }} 40%,{{ scheme[2] }} 40% 78%,{{ scheme[3] }} 78%)"></span>{{ scheme[0] }}</button>
+        {%- endfor %}
+      </fieldset>
       {%- block footer %}{% include "footer.html" %}{% endblock %}
     </div>
   </footer>
@@ -263,6 +278,9 @@
 
   <script>var base_url = {{ base_url|tojson }};</script>
   <script src="{{ 'assets/atlas.js'|url }}" defer></script>
+  {%- if is_home %}
+  <script src="{{ 'assets/home.js'|url }}" defer></script>
+  {%- endif %}
   {%- for script in config.extra_javascript %}
   {{ script|script_tag }}
   {%- endfor %}
