@@ -156,9 +156,11 @@ def research_repositories():
         match = re.match(r'https://github\.com/([^/]+/[^/#?]+)', record.get('url') or '')
         if match:
             add(match.group(1), projects=record['id'])
+    names = {r['id']: r['full_name'] for r in _records('repos')}
     for record in _records('sources'):
-        if record.get('upstream_repo') and record.get('publication', 'public') == 'public':
-            add(record['upstream_repo'], revisions=record.get('revision'), sources=record['id'])
+        if record.get('repo_id') in names and record.get('publication', 'public') == 'public':
+            add(names[record['repo_id']], revisions=record.get('commit') or record.get('tag') or record.get('newest_tag'),
+                sources=record['id'])
     return sorted(repos.values(), key=lambda r: r['repo'].lower())
 
 

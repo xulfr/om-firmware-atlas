@@ -3,351 +3,245 @@ records:
 - type: source
   id: source.om5.readme
   title: Caduceus OM-5 overview
-  summary: Model status, features and project lineage. Since 2026-12-13 the OM-5 Mark II row calls v0.2.0-alpha1 partly broken, with the early report that it worked withdrawn; the README still names it the current experimental build.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/xulfr/caduceus-om5/blob/39d1c6fc17b34b350ff7a09599a99dfb95efe5e6/README.md
+  summary: Model status, features and project lineage. Since 2026-12-13 the OM-5 Mark II row calls v0.2.0-alpha1 partly
+    broken, with the early report that it worked withdrawn; the README still names it the current experimental build.
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: 39d1c6fc17b34b350ff7a09599a99dfb95efe5e6
-  locator: README.md
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.xulfr-caduceus-om5
+  path: README.md
+  commit: 39d1c6fc17b34b350ff7a09599a99dfb95efe5e6
+  last_reviewed: '2026-12-13'
 - type: source
   id: source.om5.formats
   title: OM-5 Mark II card format
-  summary: OM5F wrapper, names and supported record fields; the same LOOKS.BIN goes in OMKIT\CADCOLOR on the unreleased OMKit line.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/docs/FORMATS.md
+  summary: OM5F wrapper, names and supported record fields; the same LOOKS.BIN goes in OMKIT\CADCOLOR on the unreleased
+    OMKit line.
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
-  locator: docs/FORMATS.md
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.xulfr-caduceus-om5
+  path: docs/FORMATS.md
+  commit: c3b741522e78fdd0c3ab3821f033c5873dc71668
+  last_reviewed: '2026-12-13'
 - type: source
   id: source.om5.alpha12
   title: Mark II alpha12 report
   summary: Expected digest and an explicitly incomplete owner report.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-17'
-  url: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/releases/v0.1.0-alpha12/README.md
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: 1357ef68b73df6c3636795f5a21d353fb8774110
-  locator: releases/v0.1.0-alpha12/README.md
-  retrieved_on: '2026-11-20'
+  repo_id: repo.xulfr-caduceus-om5
+  path: releases/v0.1.0-alpha12/README.md
+  commit: 1357ef68b73df6c3636795f5a21d353fb8774110
+  last_reviewed: '2026-11-17'
   last_checked: '2026-11-21'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  retrieved_on: '2026-11-20'
 - type: source
   id: source.om5.image-store
   title: Image-store fault investigation
   summary: Offline observations, emulator revision and remaining physical uncertainty.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-17'
-  url: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-IMAGE-STORE-FAULT-2026-11-11.md
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: 1357ef68b73df6c3636795f5a21d353fb8774110
-  locator: research/OM5II-IMAGE-STORE-FAULT-2026-11-11.md
-  retrieved_on: '2026-11-20'
+  repo_id: repo.xulfr-caduceus-om5
+  path: research/OM5II-IMAGE-STORE-FAULT-2026-11-11.md
+  commit: 1357ef68b73df6c3636795f5a21d353fb8774110
+  last_reviewed: '2026-11-17'
   last_checked: '2026-11-21'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  retrieved_on: '2026-11-20'
 - type: source
   id: source.om5.builder
   title: OM-5 strict builder
   summary: Declarative patch scope, bounds and recorded hashes.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-05'
-  url: https://github.com/xulfr/caduceus-om5/blob/447ae5450dc15fa9311cee5a1742b8aae083290b/tools/oly_patch.py
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: 447ae5450dc15fa9311cee5a1742b8aae083290b
-  locator: tools/oly_patch.py
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.xulfr-caduceus-om5
+  path: tools/oly_patch.py
+  commit: 447ae5450dc15fa9311cee5a1742b8aae083290b
+  last_reviewed: '2026-12-05'
 - type: source
   id: source.om5.releases
   title: Caduceus OM-5 releases
   summary: Published pre-releases for the OM-5 Mark II; v0.2.0-alpha1 is the newest.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-20'
-  url: https://github.com/xulfr/caduceus-om5/releases
   source_kind: github-release
-  upstream_repo: xulfr/caduceus-om5
-  revision: v0.2.0-alpha1
+  repo_id: repo.xulfr-caduceus-om5
+  newest_tag: v0.2.0-alpha1
   locator: Releases page; release v0.2.0-alpha1
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-20'
   published_on: '2026-11-20'
-  publication: public
+  last_reviewed: '2026-11-20'
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
   id: source.om5.roadmap
   title: Caduceus OM-5 roadmap
-  summary: "The one roadmap from 2026-12-06 (owner): Caduceus Studio on OMKit, full screen from SCP → Picture Mode, as OMKit modules with Caduceus's patch queue. Work rows labelled host, emu, static or camera; owner camera results and restarts, the R4 design rounds, a boot-priority plan, and Live GND and subject detection as later items."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/ROADMAP.md
+  summary: 'The one roadmap from 2026-12-06 (owner): Caduceus Studio on OMKit, full screen from SCP → Picture Mode, as OMKit
+    modules with Caduceus''s patch queue. Work rows labelled host, emu, static or camera; owner camera results and restarts,
+    the R4 design rounds, a boot-priority plan, and Live GND and subject detection as later items.'
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
-  locator: "ROADMAP.md: Where it stands; Stabilise; Studio's design"
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
+  repo_id: repo.xulfr-caduceus-om5
+  path: ROADMAP.md
+  commit: c3b741522e78fdd0c3ab3821f033c5873dc71668
+  locator: 'ROADMAP.md: Where it stands; Stabilise; Studio''s design'
   published_on: null
-  publication: public
+  last_reviewed: '2026-12-13'
   reuse_note: Attributed summary; statuses are the owner's own.
 - type: source
   id: source.om5.startup-fix
   title: OM-5 Mark II startup readiness correction
   summary: E148 section-ready words, the section 5 loaded extent and an overlay defect.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-18'
-  url: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-STARTUP-FIX-2026-11-06.md
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: 1357ef68b73df6c3636795f5a21d353fb8774110
-  locator: research/OM5II-STARTUP-FIX-2026-11-06.md
-  retrieved_on: '2026-11-20'
+  repo_id: repo.xulfr-caduceus-om5
+  path: research/OM5II-STARTUP-FIX-2026-11-06.md
+  commit: 1357ef68b73df6c3636795f5a21d353fb8774110
+  last_reviewed: '2026-11-18'
   last_checked: '2026-11-21'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  retrieved_on: '2026-11-20'
 - type: source
   id: source.om5.brick-risk
   title: OM-5 Mark II brick-risk review
   summary: E148 1.1 recovery route, hook map and incident record for the HSL/WB build.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-18'
-  url: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-BRICK-RISK.md
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: 1357ef68b73df6c3636795f5a21d353fb8774110
-  locator: research/OM5II-BRICK-RISK.md
-  retrieved_on: '2026-11-20'
+  repo_id: repo.xulfr-caduceus-om5
+  path: research/OM5II-BRICK-RISK.md
+  commit: 1357ef68b73df6c3636795f5a21d353fb8774110
+  last_reviewed: '2026-11-18'
   last_checked: '2026-11-21'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  retrieved_on: '2026-11-20'
 - type: source
   id: source.om5.section7
   title: OM-5 Mark II stock section 7
   summary: E148 1.1 compressed sections 6 and 7 and where the card updater lives.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-18'
-  url: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-STOCK-SECTION7.md
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: 1357ef68b73df6c3636795f5a21d353fb8774110
-  locator: research/OM5II-STOCK-SECTION7.md
-  retrieved_on: '2026-11-20'
+  repo_id: repo.xulfr-caduceus-om5
+  path: research/OM5II-STOCK-SECTION7.md
+  commit: 1357ef68b73df6c3636795f5a21d353fb8774110
+  last_reviewed: '2026-11-18'
   last_checked: '2026-11-21'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  retrieved_on: '2026-11-20'
 - type: source
   id: source.om5.v020-dev
   title: OM-5 Mark II v0.2.0 development handover
-  summary: 'Archived development handover (alpha8 to v0.3.0-dev14): owner camera reports for the dev packages of 19 and 20 November (split tone, Black/White, an unchecked-copy boot loop, colour grain shelved), the v0.2.0-alpha1 result, and emulator-only branches of 27 to 29 November (background loading at start-up, a card block, OM-3 parity phase 2).'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-05'
-  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/docs/archive/HANDOVER-2026-12-03.md
+  summary: 'Archived development handover (alpha8 to v0.3.0-dev14): owner camera reports for the dev packages of 19 and
+    20 November (split tone, Black/White, an unchecked-copy boot loop, colour grain shelved), the v0.2.0-alpha1 result,
+    and emulator-only branches of 27 to 29 November (background loading at start-up, a card block, OM-3 parity phase 2).'
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
+  repo_id: repo.xulfr-caduceus-om5
+  path: docs/archive/HANDOVER-2026-12-03.md
+  commit: c3b741522e78fdd0c3ab3821f033c5873dc71668
   locator: docs/archive/HANDOVER-2026-12-03.md (HANDOVER.md until 2026-12-03)
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-13'
   published_on: null
-  publication: public
+  last_reviewed: '2026-12-05'
+  last_checked: '2026-12-13'
   reuse_note: Attributed synthesis of upstream documentation.
 - type: source
   id: source.om5.v020-alpha1
   title: Mark II v0.2.0-alpha1 release notes
-  summary: "Release notes: new tone and tint controls and the expected on-card checksum. Since 2026-12-13 they say the release is known to be partly broken; the owner withdrew the early 20 November report that it worked on the camera."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/xulfr/caduceus-om5/blob/39d1c6fc17b34b350ff7a09599a99dfb95efe5e6/releases/v0.2.0-alpha1/README.md
+  summary: 'Release notes: new tone and tint controls and the expected on-card checksum. Since 2026-12-13 they say the release
+    is known to be partly broken; the owner withdrew the early 20 November report that it worked on the camera.'
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: 39d1c6fc17b34b350ff7a09599a99dfb95efe5e6
-  locator: releases/v0.2.0-alpha1/README.md
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
+  repo_id: repo.xulfr-caduceus-om5
+  path: releases/v0.2.0-alpha1/README.md
+  commit: 39d1c6fc17b34b350ff7a09599a99dfb95efe5e6
   published_on: '2026-11-20'
-  publication: public
+  last_reviewed: '2026-12-13'
   reuse_note: Attributed synthesis of upstream documentation.
 - type: source
   id: source.om5.dev0565
   title: Mark II dev package 0565540a camera report
   summary: A failed unchecked flash, a working checked flash, a later intermittent boot loop and the startup comparison
     behind v0.2.0-alpha1.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-20'
-  url: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-DEV0565-CAMERA-2026-11-20.md
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: 1357ef68b73df6c3636795f5a21d353fb8774110
-  locator: research/OM5II-DEV0565-CAMERA-2026-11-20.md
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-21'
+  repo_id: repo.xulfr-caduceus-om5
+  path: research/OM5II-DEV0565-CAMERA-2026-11-20.md
+  commit: 1357ef68b73df6c3636795f5a21d353fb8774110
   published_on: null
-  publication: public
+  last_reviewed: '2026-11-20'
+  last_checked: '2026-11-21'
   reuse_note: Attributed synthesis of upstream documentation.
 - type: source
   id: source.om5.cp-grain
   title: Color Profile grain note
   summary: Why Film Grain for Color Profiles was removed after showing no grain on the camera.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-20'
-  url: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-CP-GRAIN-2026-11-18.md
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: 1357ef68b73df6c3636795f5a21d353fb8774110
-  locator: research/OM5II-CP-GRAIN-2026-11-18.md
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-21'
+  repo_id: repo.xulfr-caduceus-om5
+  path: research/OM5II-CP-GRAIN-2026-11-18.md
+  commit: 1357ef68b73df6c3636795f5a21d353fb8774110
   published_on: null
-  publication: public
+  last_reviewed: '2026-11-20'
+  last_checked: '2026-11-21'
   reuse_note: Attributed synthesis of upstream documentation.
 - type: source
   id: source.om5.v040-dev
   title: OM-5 Mark II development handover (Caduceus Studio on OMKit)
-  summary: "State at 2026-12-07 and 2026-12-08: round 11 (b50) on the owner's camera, nothing since round 9 camera-confirmed; open restarts (R4-12), the boot-priority plan (R4-13) and a host-only graduated ND (L-1); the owner pausing camera tests until the roadmap is done; the card-only v0.4.0 loader frozen. The camera baseline is unchanged: v0.2.0-alpha1, and v0.3.0-dev9 to dev11 on 2026-12-02."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/HANDOVER.md
+  summary: 'State at 2026-12-07 and 2026-12-08: round 11 (b50) on the owner''s camera, nothing since round 9 camera-confirmed;
+    open restarts (R4-12), the boot-priority plan (R4-13) and a host-only graduated ND (L-1); the owner pausing camera tests
+    until the roadmap is done; the card-only v0.4.0 loader frozen. The camera baseline is unchanged: v0.2.0-alpha1, and
+    v0.3.0-dev9 to dev11 on 2026-12-02.'
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
-  locator: "HANDOVER.md: current task; 2026-12-08 and 2026-12-07 notes; Camera baseline; Frozen card-only loader work"
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
+  repo_id: repo.xulfr-caduceus-om5
+  path: HANDOVER.md
+  commit: c3b741522e78fdd0c3ab3821f033c5873dc71668
+  locator: 'HANDOVER.md: current task; 2026-12-08 and 2026-12-07 notes; Camera baseline; Frozen card-only loader work'
   published_on: null
-  publication: public
+  last_reviewed: '2026-12-13'
   reuse_note: Attributed synthesis of upstream documentation.
 - type: source
   id: source.om5.omkit-spike
   title: OM-5 Mark II spike, Caduceus on OMKit (2026-12-05)
-  summary: 'Comparison of the OMKit and Caduceus card loaders on E148 1.1, a feature migration matrix, shared hook
-    sites, and Picture Mode 30 s as an OMKit module; OM-Emu and host tests only, nothing camera-tested.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-05'
-  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/research/OM5II-OMKIT-SPIKE-2026-12-05.md
+  summary: Comparison of the OMKit and Caduceus card loaders on E148 1.1, a feature migration matrix, shared hook sites,
+    and Picture Mode 30 s as an OMKit module; OM-Emu and host tests only, nothing camera-tested.
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
-  locator: research/OM5II-OMKIT-SPIKE-2026-12-05.md
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-13'
+  repo_id: repo.xulfr-caduceus-om5
+  path: research/OM5II-OMKIT-SPIKE-2026-12-05.md
+  commit: c3b741522e78fdd0c3ab3821f033c5873dc71668
   published_on: null
-  publication: public
+  last_reviewed: '2026-12-05'
+  last_checked: '2026-12-13'
   reuse_note: Attributed synthesis of upstream documentation.
 - type: source
   id: source.om5.pm-timeout
   title: OM-5 Mark II Picture Mode timeout edit (pm_timeout.py)
-  summary: 'The Picture Mode screen''s inactivity timer on E148 1.1: the timer start, event 500 at 8000 ms, and the
-    nine places in the screen''s handlers that arm it, from static reading and OM-Emu traces.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-05'
-  url: https://github.com/xulfr/caduceus-om5/blob/447ae5450dc15fa9311cee5a1742b8aae083290b/firmware/om5ii/pm_timeout.py
+  summary: 'The Picture Mode screen''s inactivity timer on E148 1.1: the timer start, event 500 at 8000 ms, and the nine
+    places in the screen''s handlers that arm it, from static reading and OM-Emu traces.'
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: 447ae5450dc15fa9311cee5a1742b8aae083290b
+  repo_id: repo.xulfr-caduceus-om5
+  path: firmware/om5ii/pm_timeout.py
+  commit: 447ae5450dc15fa9311cee5a1742b8aae083290b
   locator: firmware/om5ii/pm_timeout.py (module docstring)
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
   published_on: null
-  publication: public
+  last_reviewed: '2026-12-05'
   reuse_note: Attributed synthesis of upstream documentation.
 - type: source
   id: source.om5.loader-lock
   title: OM-5 Mark II card-only loader camera diagnosis (2026-12-03)
-  summary: 'Camera evidence that holding the firmware lock about 14 ms about 2 s after power-on restarts or freezes the
-    camera on some starts, with or without a store; f_lock levels read statically; the fix design.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-05'
-  url: https://github.com/xulfr/caduceus-om5/blob/447ae5450dc15fa9311cee5a1742b8aae083290b/research/OM5II-LOADER-LOCK-DIAGNOSIS-2026-12-03.md
+  summary: Camera evidence that holding the firmware lock about 14 ms about 2 s after power-on restarts or freezes the camera
+    on some starts, with or without a store; f_lock levels read statically; the fix design.
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: 447ae5450dc15fa9311cee5a1742b8aae083290b
+  repo_id: repo.xulfr-caduceus-om5
+  path: research/OM5II-LOADER-LOCK-DIAGNOSIS-2026-12-03.md
+  commit: 447ae5450dc15fa9311cee5a1742b8aae083290b
   locator: research/OM5II-LOADER-LOCK-DIAGNOSIS-2026-12-03.md (Finding; Evidence; The fix)
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
   published_on: null
-  publication: public
+  last_reviewed: '2026-12-05'
   reuse_note: Attributed synthesis of upstream documentation.
 - type: source
   id: source.om5.install-omkit
   title: Install Caduceus on OMKit (OM-5 Mark II)
-  summary: "Experimental, unreleased install guide: OMKit's loader flashed once with OMKit's own tool, then an OMKIT card folder; legacy flashed Caduceus builds must be replaced first."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/docs/INSTALL-OMKIT.md
+  summary: 'Experimental, unreleased install guide: OMKit''s loader flashed once with OMKit''s own tool, then an OMKIT card
+    folder; legacy flashed Caduceus builds must be replaced first.'
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
-  locator: docs/INSTALL-OMKIT.md
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.xulfr-caduceus-om5
+  path: docs/INSTALL-OMKIT.md
+  commit: c3b741522e78fdd0c3ab3821f033c5873dc71668
+  last_reviewed: '2026-12-13'
 - type: source
   id: source.om5.release-notes-draft
   title: Draft notes for the first OMKit-based alpha (OM-5 Mark II)
-  summary: "Unpublished draft: what the OMKit line is, its features with host, emu, static or camera labels, and the conditions for a release (owner approval, a camera report for the exact package, open stability items closed)."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/docs/RELEASE-NOTES-DRAFT.md
+  summary: 'Unpublished draft: what the OMKit line is, its features with host, emu, static or camera labels, and the conditions
+    for a release (owner approval, a camera report for the exact package, open stability items closed).'
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: c3b741522e78fdd0c3ab3821f033c5873dc71668
-  locator: docs/RELEASE-NOTES-DRAFT.md
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.xulfr-caduceus-om5
+  path: docs/RELEASE-NOTES-DRAFT.md
+  commit: c3b741522e78fdd0c3ab3821f033c5873dc71668
+  last_reviewed: '2026-12-13'
 - type: source
   id: source.om5.v030-alpha1
   title: Caduceus OM-5 Mark II v0.3.0-alpha1 release notes
-  summary: "Release notes for the first OMKit-based alpha: Studio on OMKit, install route, known issues."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-22'
-  url: https://github.com/xulfr/caduceus-om5/blob/17c83efaa4d4516607490b77bbba0825d518098e/releases/v0.3.0-alpha1/README.md
+  summary: 'Release notes for the first OMKit-based alpha: Studio on OMKit, install route, known issues.'
   source_kind: github-file
-  upstream_repo: xulfr/caduceus-om5
-  revision: 17c83efaa4d4516607490b77bbba0825d518098e
+  repo_id: repo.xulfr-caduceus-om5
+  path: releases/v0.3.0-alpha1/README.md
+  commit: 17c83efaa4d4516607490b77bbba0825d518098e
   tracked_ref: v0.3.0-alpha1
-  locator: releases/v0.3.0-alpha1/README.md
-  retrieved_on: '2026-12-22'
-  last_checked: '2026-12-22'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  last_reviewed: '2026-12-22'

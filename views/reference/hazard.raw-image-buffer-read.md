@@ -19,7 +19,7 @@ Large buffers can cross a window boundary, so map each piece and restore the pre
 
 - **Physical camera** ([Caduceus for E-P7](../projects/caduceus-ep7.md)): Reading a buffer directly through its descriptor address crashed the camera about a second after the shot. Source: [E-P7 firmware guide](../sources/ep7.guide.md).
 
-**[Full detail upstream](https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md)**
+**[Full detail upstream](https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md)**
 
 ## Sources and record
 

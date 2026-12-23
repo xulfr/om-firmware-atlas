@@ -4,14 +4,10 @@ records:
   id: reference.ep7-1100.malloc
   title: malloc
   summary: Fixed-block pools of up to 128, 2048 and 16384 bytes; logs an error above 16 KB.
-  source_refs:
-  - source.ep7.guide
   topics:
   - patching
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids:
-  - camera.ep7
   firmware_ids:
   - firmware.ep7-1100
   address:
@@ -24,19 +20,17 @@ records:
     project_id: project.caduceus-ep7
     summary: Read from code; [] ,4 frame.
   conflicts: []
-  upstream_detail: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md#2-the-main-program
+  detail:
+    source_ref: source.ep7.guide
+    section: 2-the-main-program
 - type: reference
   id: reference.ep7-1100.free
   title: free
   summary: Frees a block from malloc 0x60022782.
-  source_refs:
-  - source.ep7.guide
   topics:
   - patching
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids:
-  - camera.ep7
   firmware_ids:
   - firmware.ep7-1100
   address:
@@ -49,19 +43,17 @@ records:
     project_id: project.caduceus-ep7
     summary: Read from code.
   conflicts: []
-  upstream_detail: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md#2-the-main-program
+  detail:
+    source_ref: source.ep7.guide
+    section: 2-the-main-program
 - type: reference
   id: reference.ep7-1100.property-getter
   title: Property getter
   summary: Reads a setting by property key (d0) and index (d1) from a RAM registry.
-  source_refs:
-  - source.ep7.guide
   topics:
   - interfaces
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids:
-  - camera.ep7
   firmware_ids:
   - firmware.ep7-1100
   address:
@@ -74,19 +66,17 @@ records:
     project_id: project.caduceus-ep7
     summary: Read from code.
   conflicts: []
-  upstream_detail: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md#3-the-settings-system
+  detail:
+    source_ref: source.ep7.guide
+    section: 3-the-settings-system
 - type: reference
   id: reference.ep7-1100.sid-table
   title: Settings id table
   summary: Maps settings ids 0..1768 to a property key and index.
-  source_refs:
-  - source.ep7.guide
   topics:
   - interfaces
   last_reviewed: '2026-11-18'
   category: table
-  camera_ids:
-  - camera.ep7
   firmware_ids:
   - firmware.ep7-1100
   address:
@@ -99,19 +89,17 @@ records:
     project_id: project.caduceus-ep7
     summary: Read from code.
   conflicts: []
-  upstream_detail: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md#3-the-settings-system
+  detail:
+    source_ref: source.ep7.guide
+    section: 3-the-settings-system
 - type: reference
   id: reference.ep7-1100.settings-facade
   title: Settings facade vtable
   summary: Vtable of the GUI settings facade the editor uses for every read and write.
-  source_refs:
-  - source.ep7.guide
   topics:
   - interfaces
   last_reviewed: '2026-11-18'
   category: table
-  camera_ids:
-  - camera.ep7
   firmware_ids:
   - firmware.ep7-1100
   address:
@@ -124,19 +112,17 @@ records:
     project_id: project.caduceus-ep7
     summary: Read from code.
   conflicts: []
-  upstream_detail: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md#3-the-settings-system
+  detail:
+    source_ref: source.ep7.guide
+    section: 3-the-settings-system
 - type: reference
   id: reference.ep7-1100.firmware-blocks
   title: Firmware blocks, E-P7 1.1
   summary: 'Firmware blocks for E-P7 1.1: 5.'
-  source_refs:
-  - source.ep7.guide
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.ep7
   firmware_ids:
   - firmware.ep7-1100
   trait: trait.firmware-blocks
@@ -153,19 +139,17 @@ records:
     project_id: project.caduceus-ep7
     summary: Main-only and OSD-only packages worked on the camera.
   conflicts: []
-  upstream_detail: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md#1-the-firmware-package
+  detail:
+    source_ref: source.ep7.guide
+    section: 1-the-firmware-package
 - type: reference
   id: reference.ep7-1100.container-magic
   title: Update file magic, E-P7 1.1
   summary: 'Update file magic for E-P7 1.1: OE 14 20.'
-  source_refs:
-  - source.ep7.guide
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.ep7
   firmware_ids:
   - firmware.ep7-1100
   trait: trait.container-magic
@@ -177,19 +161,17 @@ records:
     project_id: project.caduceus-ep7
     summary: Header layout read and round-tripped.
   conflicts: []
-  upstream_detail: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md#1-the-firmware-package
+  detail:
+    source_ref: source.ep7.guide
+    section: 1-the-firmware-package
 - type: reference
   id: reference.ep7-1100.main-cpu
   title: Main CPU, E-P7 1.1
   summary: 'Main CPU for E-P7 1.1: MN103/AM33-2, several cores.'
-  source_refs:
-  - source.ep7.guide
   topics:
   - platform
   last_reviewed: '2026-11-18'
   category: platform
-  camera_ids:
-  - camera.ep7
   firmware_ids:
   - firmware.ep7-1100
   trait: trait.main-cpu
@@ -201,4 +183,6 @@ records:
     project_id: project.caduceus-ep7
     summary: Disassembled as am33-2.
   conflicts: []
-  upstream_detail: https://github.com/cakelesscoder/caduceus-ep7/blob/0cb1dbcc50595cd87f56648810762ffbbb8e17f3/docs/FIRMWARE_GUIDE.md#2-the-main-program
+  detail:
+    source_ref: source.ep7.guide
+    section: 2-the-main-program

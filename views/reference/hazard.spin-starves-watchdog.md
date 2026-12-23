@@ -19,7 +19,7 @@ On the E-M10 Mark II the kicker PER_WDT runs at priority 55, the level fenykl's 
 
 - **Static analysis** ([fenykl](../projects/fenykl.md)): The payload rules name PER_WDT and its priority and forbid busy loops in tasks that outrank it. Source: [fenykl plugin SDK](../sources/fenykl.sdk.md).
 
-**[Full detail upstream](https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/README.md#payload-rules)**
+**[Full detail upstream](https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/README.md#payload-rules)**
 
 ## Sources and record
 

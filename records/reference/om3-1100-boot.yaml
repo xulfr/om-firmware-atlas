@@ -4,23 +4,18 @@ records:
   id: reference.om3-1100.section-table
   title: Section descriptor table
   summary: 'Ten 12-byte rows: run-time start, flash source and a flag for sections 1 to 10.'
-  source_refs:
-  - source.fishcu.code-space
-  - source.emu.caduceus-om3
   topics:
   - patching
   - platform
   last_reviewed: '2026-11-18'
   category: table
-  camera_ids:
-  - camera.om3
   firmware_ids:
   - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x60029b28'
-  note: 'The end of each section is not in the row: it is the operand of one mov in the end selector at 0x60045e6c.
-    The flag is 1 for sections 6 and 7.'
+  note: 'The end of each section is not in the row: it is the operand of one mov in the end selector at 0x60045e6c. The
+    flag is 1 for sections 6 and 7.'
   observations:
   - method: static-analysis
     source_ref: source.fishcu.code-space
@@ -31,28 +26,25 @@ records:
     project_id: project.om-emu
     summary: Rows read from the block and tabulated with each loader end and the gap after it.
   conflicts: []
-  upstream_detail: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#21-the-section-table-and-the-loaders-end-words
+  detail:
+    source_ref: source.emu.caduceus-om3
+    section: 21-the-section-table-and-the-loaders-end-words
 - type: reference
   id: reference.om3-1100.section-loader
   title: Section loader
   summary: Copies section n from flash to its run-time range and then sets its bit in the copied mask.
-  source_refs:
-  - source.fishcu.code-space
-  - source.emu.caduceus-om3
   topics:
   - patching
   - platform
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids:
-  - camera.om3
   firmware_ids:
   - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x60045ed5'
-  note: Reads the end through 0x60045e6c, copies end minus start bytes through the flash driver to an uncached alias,
-    and sets bit n-1 at 0xa32de590 whatever the copy returned.
+  note: Reads the end through 0x60045e6c, copies end minus start bytes through the flash driver to an uncached alias, and
+    sets bit n-1 at 0xa32de590 whatever the copy returned.
   observations:
   - method: static-analysis
     source_ref: source.fishcu.code-space
@@ -63,27 +55,24 @@ records:
     project_id: project.om-emu
     summary: Disassembled; it logs a non-zero copy result but sets the bit regardless.
   conflicts: []
-  upstream_detail: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#22-the-copied-mask-and-its-single-writer
+  detail:
+    source_ref: source.emu.caduceus-om3
+    section: 22-the-copied-mask-and-its-single-writer
 - type: reference
   id: reference.om3-1100.copied-mask
   title: Section copied mask
   summary: One bit per section, set when its copy returns; not proof its constructors have run.
-  source_refs:
-  - source.fishcu.code-space
-  - source.emu.caduceus-om3
   topics:
   - patching
   last_reviewed: '2026-11-18'
   category: data
-  camera_ids:
-  - camera.om3
   firmware_ids:
   - firmware.om3-1100
   address:
     space: runtime-uncached
     value: '0xa32de590'
-  note: 'The loader is its only writer and stock code never reads it. Constructors finish later: their bits are
-    in the phase mask at 0xa32de58c, set after each section''s static constructors.'
+  note: 'The loader is its only writer and stock code never reads it. Constructors finish later: their bits are in the phase
+    mask at 0xa32de58c, set after each section''s static constructors.'
   observations:
   - method: static-analysis
     source_ref: source.fishcu.code-space
@@ -94,27 +83,25 @@ records:
     project_id: project.om-emu
     summary: A scan finds only the loader's two references; with the loader modelled it reads 0x3ff at open.
   conflicts: []
-  upstream_detail: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#22-the-copied-mask-and-its-single-writer
+  detail:
+    source_ref: source.emu.caduceus-om3
+    section: 22-the-copied-mask-and-its-single-writer
 - type: reference
   id: reference.om3-1100.section-4-tail
   title: Section 4 free tail
   summary: Unused 0xFF bytes inside the end of section 4's load.
-  source_refs:
-  - source.fishcu.code-space
   topics:
   - patching
   last_reviewed: '2026-11-18'
   category: free-space
-  camera_ids:
-  - camera.om3
   firmware_ids:
   - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x60a8f088'
     end: '0x60a8f800'
-  note: A zero-byte initialisation count points at this suffix; a non-zero count faults. The V22 tethering patch
-    places code from 0x60a8f100. Check other projects' use before claiming bytes.
+  note: A zero-byte initialisation count points at this suffix; a non-zero count faults. The V22 tethering patch places
+    code from 0x60a8f100. Check other projects' use before claiming bytes.
   observations:
   - method: static-analysis
     source_ref: source.fishcu.code-space
@@ -125,27 +112,25 @@ records:
     project_id: project.oly-fw-analysis
     summary: Native load and reload tests keep added bytes here under modelled storage.
   conflicts: []
-  upstream_detail: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/safety/CODE_SPACE.md#om-3-v22-precedent
+  detail:
+    source_ref: source.fishcu.code-space
+    section: om-3-v22-precedent
 - type: reference
   id: reference.om3-1100.section-9-tail
   title: Section 9 free tail
   summary: Unused 0xFF bytes inside the end of section 9's load; 404 bytes.
-  source_refs:
-  - source.fishcu.code-space
   topics:
   - patching
   last_reviewed: '2026-11-18'
   category: free-space
-  camera_ids:
-  - camera.om3
   firmware_ids:
   - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x619a966c'
     end: '0x619a9800'
-  note: A zero-byte initialisation count points at this suffix. The V22 tethering patch places code from 0x619a9680.
-    Section 9 loads late, so code here is not callable early in boot.
+  note: A zero-byte initialisation count points at this suffix. The V22 tethering patch places code from 0x619a9680. Section
+    9 loads late, so code here is not callable early in boot.
   observations:
   - method: static-analysis
     source_ref: source.fishcu.code-space
@@ -156,28 +141,25 @@ records:
     project_id: project.oly-fw-analysis
     summary: Native load and reload tests keep added bytes here under modelled storage.
   conflicts: []
-  upstream_detail: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/safety/CODE_SPACE.md#om-3-v22-precedent
+  detail:
+    source_ref: source.fishcu.code-space
+    section: om-3-v22-precedent
 - type: reference
   id: reference.om3-1100.interrupt-lock
   title: Lock (masks interrupts)
   summary: Firmware lock; with d0 = 0 it sets the PSW interrupt mask to 0 until the unlock.
-  source_refs:
-  - source.om3.notes
-  - source.emu.caduceus-om3
   topics:
   - patching
   - platform
   last_reviewed: '2026-11-18'
   category: function
-  camera_ids:
-  - camera.om3
   firmware_ids:
   - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x60075f73'
-  note: The unlock is at 0x60075fbc. Work done between lock and unlock runs with interrupts masked; see the hazard
-    on keeping that window short.
+  note: The unlock is at 0x60075fbc. Work done between lock and unlock runs with interrupts masked; see the hazard on keeping
+    that window short.
   observations:
   - method: static-analysis
     source_ref: source.om3.notes
@@ -188,83 +170,87 @@ records:
     project_id: project.om-emu
     summary: Runs as stock in the lab; only its interrupt-mask half takes effect there.
   conflicts: []
-  upstream_detail: https://github.com/androidfanman/caduceus-om3/blob/e32363a01aef5f0119e750f35bc96644e6d9b4eb/research/NOTES.md#per-film-r--g--b-tone-curves-build-2026-11-15-featurergb-curves-emulator-only
+  detail:
+    source_ref: source.om3.notes
+    section: per-film-r--g--b-tone-curves-build-2026-11-15-featurergb-curves-emulator-only
 - type: reference
   id: reference.om3-1100.section-6-gap
   title: Section 6 post-end gap and remaining code space
   summary: Unloaded 0xFF gap after stock section 6 (~1 MB total), extended by Caduceus with disputed remaining headroom.
-  source_refs:
-  - source.emu.caduceus-om3
-  - source.caduceus-discord.general
-  - source.caduceus-discord.om3-updates
   topics:
   - patching
   - platform
   last_reviewed: '2026-12-06'
   review_status: draft
   category: free-space
-  camera_ids:
-  - camera.om3
   firmware_ids:
   - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x60f49800'
     end: '0x6103f000'
-  note: '[observed + conflict] Runtime-cached (decoded main + 0x60021020; om-emu 0x50f287e0..0x5101dfef). Stock section 6 ends at 0x60f49800 (operand at 0x60045e9a); v0.29 raised the end to 0x60fa3000. Discord reports disagree on remaining safe space (~1 MB vs 37 B vs <1 KB), likely measuring total gap vs current slice.'
+  note: '[observed + conflict] Runtime-cached (decoded main + 0x60021020; om-emu 0x50f287e0..0x5101dfef). Stock section
+    6 ends at 0x60f49800 (operand at 0x60045e9a); v0.29 raised the end to 0x60fa3000. Discord reports disagree on remaining
+    safe space (~1 MB vs 37 B vs <1 KB), likely measuring total gap vs current slice.'
   observations:
   - method: static-analysis
     source_ref: source.emu.caduceus-om3
     project_id: project.om-emu
-    summary: Gap after section 6 spans 0x60f49800..0x6103f000 (1,005,568 bytes); Caduceus v0.29 raised the loader end at 0x60045e9a to 0x60fa3000.
+    summary: Gap after section 6 spans 0x60f49800..0x6103f000 (1,005,568 bytes); Caduceus v0.29 raised the loader end at
+      0x60045e9a to 0x60fa3000.
   - method: physical-camera
     source_ref: source.caduceus-discord.general
     project_id: project.caduceus-om3
     author_handle: androidfanman
     message_date: '2026-11-17'
-    summary: '[observed] Extending section 6 loader end gave about 1 MB of code space, tested step by step on a camera with a pattern.'
+    summary: '[observed] Extending section 6 loader end gave about 1 MB of code space, tested step by step on a camera with
+      a pattern.'
   conflicts:
   - source_ref: source.caduceus-discord.general
     author_handle: androidfanman
     message_date: '2026-11-24'
-    summary: '[conflict] Reported "37 bytes left" of remaining code space on OM-3 (likely within an active tail or bounded loader slice).'
+    summary: '[conflict] Reported "37 bytes left" of remaining code space on OM-3 (likely within an active tail or bounded
+      loader slice).'
   - source_ref: source.caduceus-discord.om3-updates
     author_handle: androidfanman
     message_date: '2026-11-25'
     summary: '[conflict] Reported "under 1 KB of proven-safe space left" on OM-3.'
-  upstream_detail: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#21-the-section-table-and-the-loaders-end-words
+  detail:
+    source_ref: source.emu.caduceus-om3
+    section: 21-the-section-table-and-the-loaders-end-words
 - type: reference
   id: reference.om3-1100.settings-store-m-tail
   title: Settings store M unused tail
   summary: Unused ~24–27 KB tail at the end of the 256 KiB settings store M RAM image, flushed to flash by stock firmware.
-  source_refs:
-  - source.emu.caduceus-om3
-  - source.caduceus-discord.general
   topics:
   - patching
   - platform
   last_reviewed: '2026-12-06'
   review_status: draft
   category: free-space
-  camera_ids:
-  - camera.om3
   firmware_ids:
   - firmware.om3-1100
   address:
     space: runtime-cached
     value: '0x6295a700'
     end: '0x62960700'
-  note: '[observed] Store M sits at 0x62920700 (0x40000 = 256 KiB). Stock settings leave the last ~24–27 KB (from offset 0x3A000 = 0x6295a700) unused; since v0.29 Caduceus keeps ~20 KB of film/mode settings there, saved to flash by stock routine 0x60063d73 without custom flash writes.'
+  note: '[observed] Store M sits at 0x62920700 (0x40000 = 256 KiB). Stock settings leave the last ~24–27 KB (from offset
+    0x3A000 = 0x6295a700) unused; since v0.29 Caduceus keeps ~20 KB of film/mode settings there, saved to flash by stock
+    routine 0x60063d73 without custom flash writes.'
   observations:
   - method: emulator
     source_ref: source.emu.caduceus-om3
     project_id: project.om-emu
-    summary: Store M RAM image at 0x62920700 (262,144 bytes) carries bytes at offset 0x3A000 (0x6295a700) across native power-off via 0x60063d73.
+    summary: Store M RAM image at 0x62920700 (262,144 bytes) carries bytes at offset 0x3A000 (0x6295a700) across native
+      power-off via 0x60063d73.
   - method: physical-camera
     source_ref: source.caduceus-discord.general
     project_id: project.caduceus-om3
     author_handle: androidfanman
     message_date: '2026-11-17'
-    summary: '[observed] Settings memory is 256 KB with ~27 KB free at the end; Caduceus stores ~20 KB there and relies on stock settings flush.'
+    summary: '[observed] Settings memory is 256 KB with ~27 KB free at the end; Caduceus stores ~20 KB there and relies
+      on stock settings flush.'
   conflicts: []
-  upstream_detail: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#25-store-ms-tail
+  detail:
+    source_ref: source.emu.caduceus-om3
+    section: 25-store-ms-tail

@@ -3,682 +3,465 @@ records:
 - type: source
   id: source.om3.readme
   title: Caduceus OM-3 overview
-  summary: Latest v0.41.1 (2026-12-12) in two builds, firmware and SD card, with the same films and features; feature list, install steps and going back.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/androidfanman/caduceus-om3/blob/1cd88a1e075923f17bc54a4a40a19871300c6263/README.md
+  summary: Latest v0.41.1 (2026-12-12) in two builds, firmware and SD card, with the same films and features; feature list,
+    install steps and going back.
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: 1cd88a1e075923f17bc54a4a40a19871300c6263
-  locator: README.md
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.androidfanman-caduceus-om3
+  path: README.md
+  commit: 1cd88a1e075923f17bc54a4a40a19871300c6263
+  last_reviewed: '2026-12-13'
 - type: source
   id: source.om3.formats
   title: OM-3 card formats
-  summary: OM3P layout and release-specific semantics, including the v0.40 border and film grain fields and the
-    CURVES.BIN v2 grain byte read from v0.41-beta6.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-05'
-  url: https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/docs/FORMATS.md
+  summary: OM3P layout and release-specific semantics, including the v0.40 border and film grain fields and the CURVES.BIN
+    v2 grain byte read from v0.41-beta6.
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: e08b9f6c4d7ddd8eab2d53c70287648dcd20db62
-  locator: docs/FORMATS.md
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.androidfanman-caduceus-om3
+  path: docs/FORMATS.md
+  commit: e08b9f6c4d7ddd8eab2d53c70287648dcd20db62
+  last_reviewed: '2026-12-05'
 - type: source
   id: source.om3.looklab
   title: OM-3 LookLab
   summary: OM-3-only editor, sharing schema and export targets, including CURVES.BIN export.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-05'
-  url: https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/webapp/README.md
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: e08b9f6c4d7ddd8eab2d53c70287648dcd20db62
-  locator: webapp/README.md
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.androidfanman-caduceus-om3
+  path: webapp/README.md
+  commit: e08b9f6c4d7ddd8eab2d53c70287648dcd20db62
+  last_reviewed: '2026-12-05'
 - type: source
   id: source.om3.research
   title: OM-3 research index
   summary: Research entry points, release tests and the shooting-screen investigation.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/androidfanman/caduceus-om3/blob/d14f4e3dcc77a22385b3c7d36d65189c000dd175/research/README.md
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: d14f4e3dcc77a22385b3c7d36d65189c000dd175
-  locator: research/README.md
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.androidfanman-caduceus-om3
+  path: research/README.md
+  commit: d14f4e3dcc77a22385b3c7d36d65189c000dd175
+  last_reviewed: '2026-11-24'
 - type: source
   id: source.om3.roadmap
   title: Caduceus OM-3 roadmap
-  summary: Planned, done and not-planned work as the owner describes it, including the 2026-11-25 decision that the OM-3 port stays photo-only.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/androidfanman/caduceus-om3/blob/5f5d972cc326873ebee7c3011651140319a5e474/ROADMAP.md
+  summary: Planned, done and not-planned work as the owner describes it, including the 2026-11-25 decision that the OM-3
+    port stays photo-only.
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: 5f5d972cc326873ebee7c3011651140319a5e474
+  repo_id: repo.androidfanman-caduceus-om3
+  path: ROADMAP.md
+  commit: 5f5d972cc326873ebee7c3011651140319a5e474
   locator: 'ROADMAP.md: colour profiles, lenses, buttons and "Video: not planned"'
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
   published_on: null
-  publication: public
+  last_reviewed: '2026-12-02'
   reuse_note: Attributed summary; statuses are the owner's own.
 - type: source
   id: source.om3.releases
   title: Caduceus OM-3 releases
-  summary: Release notes through v0.41.1 and its SD card edition v0.41.1-sd (2026-12-12). v0.41 (2026-12-11) replaced v0.40.3 as the current release.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/androidfanman/caduceus-om3/releases
+  summary: Release notes through v0.41.1 and its SD card edition v0.41.1-sd (2026-12-12). v0.41 (2026-12-11) replaced v0.40.3
+    as the current release.
   source_kind: github-release
-  upstream_repo: androidfanman/caduceus-om3
-  revision: v0.41.1-sd
-  locator: "Release listing through v0.41.1-sd (read 2026-12-13); v0.41-beta8 to v0.41.1-sd also reviewed from releases/<tag>/NOTES.md at each tag commit"
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
+  repo_id: repo.androidfanman-caduceus-om3
+  newest_tag: v0.41.1-sd
+  locator: Release listing through v0.41.1-sd (read 2026-12-13); v0.41-beta8 to v0.41.1-sd also reviewed from releases/<tag>/NOTES.md
+    at each tag commit
   published_on: '2026-12-12'
-  publication: public
+  last_reviewed: '2026-12-13'
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
   id: source.om3.devnotes
   title: Caduceus OM-3 developer notes
   summary: Addresses, hooks and test history for the OM-3 1.1 port, with camera-proven sites marked.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/androidfanman/caduceus-om3/blob/5f5d972cc326873ebee7c3011651140319a5e474/docs/DEVELOPER_NOTES.md
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: 5f5d972cc326873ebee7c3011651140319a5e474
+  repo_id: repo.androidfanman-caduceus-om3
+  path: docs/DEVELOPER_NOTES.md
+  commit: 5f5d972cc326873ebee7c3011651140319a5e474
   locator: 'docs/DEVELOPER_NOTES.md: Proven on the camera'
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
   published_on: null
-  publication: public
+  last_reviewed: '2026-12-02'
   reuse_note: Named addresses and short attributed notes only; derivations and code stay upstream.
 - type: source
   id: source.om3.notes
   title: OM-3 research notebook
   summary: 'Caduceus OM-3 lab notebook: camera, emulator and static findings per issue.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-05'
-  url: https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/research/NOTES.md
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: e08b9f6c4d7ddd8eab2d53c70287648dcd20db62
-  locator: research/NOTES.md
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.androidfanman-caduceus-om3
+  path: research/NOTES.md
+  commit: e08b9f6c4d7ddd8eab2d53c70287648dcd20db62
+  last_reviewed: '2026-12-05'
 - type: source
   id: source.om3.v040
   title: OM-3 v0.40-alpha release notes
   summary: Release notes for the v0.40-alpha test version, read at its tag.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-18'
-  url: https://github.com/androidfanman/caduceus-om3/blob/a2551d07eb540e2defdaa2e8387e3826a36229e8/releases/v0.40-alpha/NOTES.md
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: a2551d07eb540e2defdaa2e8387e3826a36229e8
-  locator: releases/v0.40-alpha/NOTES.md
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.40-alpha/NOTES.md
+  commit: a2551d07eb540e2defdaa2e8387e3826a36229e8
   tracked_ref: v0.40-alpha
-  retrieved_on: '2026-11-18'
-  last_checked: '2026-11-18'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  last_reviewed: '2026-11-18'
 - type: source
   id: source.om3.v0402
   title: Caduceus for OM-3 v0.40.2
   summary: Produces colour grain on every row to remove faint banding and reduces red–green speckling.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-20'
-  url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40.2
   source_kind: github-release
-  upstream_repo: androidfanman/caduceus-om3
-  revision: v0.40.2
+  repo_id: repo.androidfanman-caduceus-om3
+  tag: v0.40.2
   locator: GitHub release 452173741
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-20'
   published_on: '2026-11-20'
-  publication: public
-  reuse_note: Attributed summary of the maintainer’s release notes.
+  last_reviewed: '2026-11-20'
   content_sha256: 618c8dd63f2e917b99883c264e8123e4a407bde7604385cc0fb9311ca7ed6f7e
+  reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.om3.v0401
   title: Caduceus for OM-3 v0.40.1
   summary: Medium and Coarse grain use rounder clumps with fewer repeated patterns.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-20'
-  url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40.1
   source_kind: github-release
-  upstream_repo: androidfanman/caduceus-om3
-  revision: v0.40.1
+  repo_id: repo.androidfanman-caduceus-om3
+  tag: v0.40.1
   locator: GitHub release 452071874
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-20'
   published_on: '2026-11-19'
-  publication: public
-  reuse_note: Attributed summary of the maintainer’s release notes.
+  last_reviewed: '2026-11-20'
   content_sha256: 391b99ca70267ff9f323f70b1c9810fb81ef467af0d0e78316c749c6b95a62f2
+  reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.om3.v040-release
   title: Caduceus for OM-3 v0.40
   summary: Releases XPan, 21:9 and 5:4 crops, black and white JPEG borders, and adjustable film grain.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-20'
-  url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40
   source_kind: github-release
-  upstream_repo: androidfanman/caduceus-om3
-  revision: v0.40
+  repo_id: repo.androidfanman-caduceus-om3
+  tag: v0.40
   locator: GitHub release 451697042
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-20'
   published_on: '2026-11-19'
-  publication: public
-  reuse_note: Attributed summary of the maintainer’s release notes.
+  last_reviewed: '2026-11-20'
   content_sha256: 2e45d25f6716b8efbe548b88852f50750043465ada057838ee540c2048a4b608
+  reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.om3.v040-beta3
   title: Caduceus for OM-3 v0.40-beta3 (test version)
-  summary: Fixes missed quick single shots with debug logging, speeds up Halation and fixes new film sets
-    in custom modes.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-20'
-  url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40-beta3
+  summary: Fixes missed quick single shots with debug logging, speeds up Halation and fixes new film sets in custom modes.
   source_kind: github-release
-  upstream_repo: androidfanman/caduceus-om3
-  revision: v0.40-beta3
+  repo_id: repo.androidfanman-caduceus-om3
+  tag: v0.40-beta3
   locator: GitHub release 451525944
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-20'
   published_on: '2026-11-19'
-  publication: public
-  reuse_note: Attributed summary of the maintainer’s release notes.
+  last_reviewed: '2026-11-20'
   content_sha256: 0eb5eab21d5a1ae8a4100b99a3a62c6d8881b443a453f954a786221e38847b96
+  reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.om3.v040-beta2
   title: Caduceus for OM-3 v0.40-beta2 (test version)
-  summary: Adds separate rear-screen toggles for subject detection, the exposure level meter and image
-    aspect.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-20'
-  url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40-beta2
+  summary: Adds separate rear-screen toggles for subject detection, the exposure level meter and image aspect.
   source_kind: github-release
-  upstream_repo: androidfanman/caduceus-om3
-  revision: v0.40-beta2
+  repo_id: repo.androidfanman-caduceus-om3
+  tag: v0.40-beta2
   locator: GitHub release 450903040
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-20'
   published_on: '2026-11-19'
-  publication: public
-  reuse_note: Attributed summary of the maintainer’s release notes.
+  last_reviewed: '2026-11-20'
   content_sha256: dd5049edeea5ca196fa0064208f87857b4349c727b68442107e794957606f041
+  reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.om3.v040-beta
   title: Caduceus for OM-3 v0.40-beta (test version)
   summary: Restores crop at startup, draws crop-edge framelines and adds black JPEG borders.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-20'
-  url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40-beta
   source_kind: github-release
-  upstream_repo: androidfanman/caduceus-om3
-  revision: v0.40-beta
+  repo_id: repo.androidfanman-caduceus-om3
+  tag: v0.40-beta
   locator: GitHub release 450743221
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-20'
   published_on: '2026-11-19'
-  publication: public
-  reuse_note: Attributed summary of the maintainer’s release notes.
+  last_reviewed: '2026-11-20'
   content_sha256: 96907b5c837914693fdc7afbdacb81e37d051d83ba87604dcc7804a0bb06af10
+  reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.om3.atlas-grain-report
   title: OM-3 v0.40 grain crash report
   summary: A user reports a crash at shutter release with Film Grain enabled and loss of the last photo.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-20'
-  url: https://github.com/xulfr/om-firmware-atlas/issues/10
   source_kind: web-page
-  upstream_repo: null
-  revision: null
+  url: https://github.com/xulfr/om-firmware-atlas/issues/10
   locator: Atlas issue 10, original report
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-20'
   published_on: '2026-11-19'
-  publication: public
+  last_reviewed: '2026-11-20'
   reuse_note: Attributed user report. The issue gives a version label and no package hash.
 - type: source
   id: source.om3.v0403-beta2
-  title: 'Caduceus for OM-3 v0.40.3-beta2 notes'
-  summary: 'Test version on top of v0.40.3-beta fixing #91, #97 and #99; camera-tested on an OM-3 on 2026-11-20 as build fixes2; v0.40.2 stays current.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/androidfanman/caduceus-om3/blob/42ec22c6ca5fa9e5b1b5ec7460e4a4ae6309c1f5/releases/v0.40.3-beta2/NOTES.md
+  title: Caduceus for OM-3 v0.40.3-beta2 notes
+  summary: 'Test version on top of v0.40.3-beta fixing #91, #97 and #99; camera-tested on an OM-3 on 2026-11-20 as build
+    fixes2; v0.40.2 stays current.'
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: 42ec22c6ca5fa9e5b1b5ec7460e4a4ae6309c1f5
-  locator: releases/v0.40.3-beta2/NOTES.md (tag v0.40.3-beta2)
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.40.3-beta2/NOTES.md
+  commit: 42ec22c6ca5fa9e5b1b5ec7460e4a4ae6309c1f5
   tracked_ref: v0.40.3-beta2
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  locator: releases/v0.40.3-beta2/NOTES.md (tag v0.40.3-beta2)
+  last_reviewed: '2026-11-21'
 - type: source
   id: source.om3.v0403-beta
-  title: 'Caduceus for OM-3 v0.40.3-beta notes'
-  summary: 'Test version adding Halation Radius, faster Halation, a burst pause cap and the playback film-name fix (#93); camera-tested as build r5; #91 listed as a known issue.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/androidfanman/caduceus-om3/blob/ceb6d17ea83a465c49704eb82a1ae83cbbe91b46/releases/v0.40.3-beta/NOTES.md
+  title: Caduceus for OM-3 v0.40.3-beta notes
+  summary: 'Test version adding Halation Radius, faster Halation, a burst pause cap and the playback film-name fix (#93);
+    camera-tested as build r5; #91 listed as a known issue.'
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: ceb6d17ea83a465c49704eb82a1ae83cbbe91b46
-  locator: releases/v0.40.3-beta/NOTES.md (tag v0.40.3-beta)
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.40.3-beta/NOTES.md
+  commit: ceb6d17ea83a465c49704eb82a1ae83cbbe91b46
   tracked_ref: v0.40.3-beta
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  locator: releases/v0.40.3-beta/NOTES.md (tag v0.40.3-beta)
+  last_reviewed: '2026-11-21'
 - type: source
   id: source.om3.v0403-beta3
-  title: 'Caduceus for OM-3 v0.40.3-beta3 notes'
-  summary: 'Test version on top of v0.40.3-beta fixing #91, #97, #99 and #101 (Delete); replaces the withdrawn beta2 (boot loop on some start-ups); camera-tested on an OM-3 on 2026-11-21 as test build f9; v0.40.2 stays current.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/androidfanman/caduceus-om3/blob/5a74a6074a96488dbf2ce03e13a370586a93ff6d/releases/v0.40.3-beta3/NOTES.md
+  title: Caduceus for OM-3 v0.40.3-beta3 notes
+  summary: 'Test version on top of v0.40.3-beta fixing #91, #97, #99 and #101 (Delete); replaces the withdrawn beta2 (boot
+    loop on some start-ups); camera-tested on an OM-3 on 2026-11-21 as test build f9; v0.40.2 stays current.'
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: 5a74a6074a96488dbf2ce03e13a370586a93ff6d
-  locator: releases/v0.40.3-beta3/NOTES.md (tag v0.40.3-beta3)
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.40.3-beta3/NOTES.md
+  commit: 5a74a6074a96488dbf2ce03e13a370586a93ff6d
   tracked_ref: v0.40.3-beta3
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  locator: releases/v0.40.3-beta3/NOTES.md (tag v0.40.3-beta3)
+  last_reviewed: '2026-11-21'
 - type: source
   id: source.om3.v0403-beta4
   title: Caduceus for OM-3 v0.40.3-beta4 (test version)
-  summary: The maintainer reports that test build w1 keeps film and stock white-balance compensation separate on
-    the OM-3.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-22'
-  url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40.3-beta4
+  summary: The maintainer reports that test build w1 keeps film and stock white-balance compensation separate on the OM-3.
   source_kind: github-release
-  upstream_repo: androidfanman/caduceus-om3
-  revision: v0.40.3-beta4
+  repo_id: repo.androidfanman-caduceus-om3
+  tag: v0.40.3-beta4
   locator: GitHub release notes for v0.40.3-beta4
-  retrieved_on: '2026-11-22'
-  last_checked: '2026-11-22'
   published_on: '2026-11-21'
-  publication: public
-  reuse_note: Attributed summary of the maintainer’s release notes.
+  last_reviewed: '2026-11-22'
   content_sha256: 533324a51f5c6adbdc28b339803b804fd09675b358adfa3c33b479fe6eb6c268
+  reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.om3.looklab-current
   title: LookLab import and preview updates
-  summary: Upstream changelog for LookLab's multi-photo previews, card curves and recipe JSON, saved film sims, kept photos, photo code om3.2 and the Film Rolls export of 2026-11-26.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-26'
-  url: https://github.com/androidfanman/caduceus-om3/blob/b189b954e70ed0f8c26be6db03c8841f247b7f51/CHANGELOG.md
+  summary: Upstream changelog for LookLab's multi-photo previews, card curves and recipe JSON, saved film sims, kept photos,
+    photo code om3.2 and the Film Rolls export of 2026-11-26.
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: b189b954e70ed0f8c26be6db03c8841f247b7f51
-  locator: CHANGELOG.md
-  retrieved_on: '2026-11-26'
-  last_checked: '2026-11-26'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.androidfanman-caduceus-om3
+  path: CHANGELOG.md
+  commit: b189b954e70ed0f8c26be6db03c8841f247b7f51
+  last_reviewed: '2026-11-26'
 - type: source
   id: source.om3.v0403
   title: Caduceus for OM-3 v0.40.3
-  summary: 'Stable release of the v0.40.3 test versions, camera-tested as v0.40.3-beta4: Halation Radius, faster Halation, separate film and stock WB shifts, and the #91, #93, #97 and #101 fixes.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40.3
+  summary: 'Stable release of the v0.40.3 test versions, camera-tested as v0.40.3-beta4: Halation Radius, faster Halation,
+    separate film and stock WB shifts, and the #91, #93, #97 and #101 fixes.'
   source_kind: github-release
-  upstream_repo: androidfanman/caduceus-om3
-  revision: v0.40.3
+  repo_id: repo.androidfanman-caduceus-om3
+  tag: v0.40.3
   locator: GitHub release notes for v0.40.3 (tag commit ffe1de9b1d83d5abfb59387eb2e9a8f0926c1090)
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
   published_on: '2026-11-23'
-  publication: public
+  last_reviewed: '2026-11-24'
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.om3.v041-alpha
   title: Caduceus for OM-3 v0.41-alpha (test version)
   summary: Early test version with new Picture Mode pages; the maintainer reports camera testing on an OM-3 as build p4.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-alpha
   source_kind: github-release
-  upstream_repo: androidfanman/caduceus-om3
-  revision: v0.41-alpha
+  repo_id: repo.androidfanman-caduceus-om3
+  tag: v0.41-alpha
   locator: GitHub release notes for v0.41-alpha (tag commit 8876a94774602de44fb2c93bc65001593574d3e7)
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
   published_on: '2026-11-23'
-  publication: public
+  last_reviewed: '2026-11-24'
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.om3.v041-beta
   title: Caduceus for OM-3 v0.41-beta (test version)
-  summary: Test version that tidies the v0.41-alpha pages and adds photo code om3.2; the maintainer reports camera testing on an OM-3 as builds a2 to a6 and pc3.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta
+  summary: Test version that tidies the v0.41-alpha pages and adds photo code om3.2; the maintainer reports camera testing
+    on an OM-3 as builds a2 to a6 and pc3.
   source_kind: github-release
-  upstream_repo: androidfanman/caduceus-om3
-  revision: v0.41-beta
+  repo_id: repo.androidfanman-caduceus-om3
+  tag: v0.41-beta
   locator: GitHub release notes for v0.41-beta (tag commit 27f155364d6b445ee72f647793e91e0cfad1b23f)
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
   published_on: '2026-11-24'
-  publication: public
+  last_reviewed: '2026-11-24'
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.om3.v041-beta2
   title: Caduceus for OM-3 v0.41-beta2 (test version)
-  summary: Test version that adds Film Rolls from the SD card, keeps XPan at start-up (#105) and splits Remaining Movie Time into its own screen-info row; the maintainer reports camera testing as builds fr9 and test 39.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-26'
-  url: https://github.com/androidfanman/caduceus-om3/blob/c82deeaa0cd510d1a13efa0b988495dfc6451cbe/releases/v0.41-beta2/NOTES.md
+  summary: Test version that adds Film Rolls from the SD card, keeps XPan at start-up (#105) and splits Remaining Movie
+    Time into its own screen-info row; the maintainer reports camera testing as builds fr9 and test 39.
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: c82deeaa0cd510d1a13efa0b988495dfc6451cbe
-  locator: releases/v0.41-beta2/NOTES.md
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.41-beta2/NOTES.md
+  commit: c82deeaa0cd510d1a13efa0b988495dfc6451cbe
   tracked_ref: v0.41-beta2
-  retrieved_on: '2026-11-26'
-  last_checked: '2026-11-26'
   published_on: '2026-11-26'
-  publication: public
-  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.
+  last_reviewed: '2026-11-26'
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
+    in this review.
 - type: source
   id: source.om3.v041-beta3
   title: Caduceus for OM-3 v0.41-beta3 (test version)
-  summary: Test version that fixes custom mode C5 keeping its own films, Hold, curves and Film Rolls (#116, #117); the maintainer reports a camera test as build fix116-1.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-26'
-  url: https://github.com/androidfanman/caduceus-om3/blob/c038fa6491d13f21908d3f06fe097b35fac553dc/releases/v0.41-beta3/NOTES.md
+  summary: Test version that fixes custom mode C5 keeping its own films, Hold, curves and Film Rolls (#116,
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: c038fa6491d13f21908d3f06fe097b35fac553dc
-  locator: releases/v0.41-beta3/NOTES.md
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.41-beta3/NOTES.md
+  commit: c038fa6491d13f21908d3f06fe097b35fac553dc
   tracked_ref: v0.41-beta3
-  retrieved_on: '2026-11-26'
-  last_checked: '2026-11-26'
   published_on: '2026-11-26'
-  publication: public
-  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.
+  last_reviewed: '2026-11-26'
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
+    in this review.
 - type: source
   id: source.om3.film-rolls-using
   title: Caduceus OM-3 user guide, Film Rolls
   summary: How Film Rolls is turned on, loaded, shot, ended and wound back, and what the roll log records, as of v0.41-beta3.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-26'
-  url: https://github.com/androidfanman/caduceus-om3/blob/c038fa6491d13f21908d3f06fe097b35fac553dc/docs/USING.md#film-rolls
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: c038fa6491d13f21908d3f06fe097b35fac553dc
-  locator: 'docs/USING.md: Film Rolls'
+  repo_id: repo.androidfanman-caduceus-om3
+  path: docs/USING.md
+  section: film-rolls
+  commit: c038fa6491d13f21908d3f06fe097b35fac553dc
   tracked_ref: v0.41-beta3
-  retrieved_on: '2026-11-26'
-  last_checked: '2026-11-26'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  locator: 'docs/USING.md: Film Rolls'
+  last_reviewed: '2026-11-26'
 - type: source
   id: source.om3.film-rolls-roadmap
   title: Caduceus OM-3 Film Rolls on the SD card, roadmap and lab status
-  summary: The flash-once design (thin flashed sockets, code and hooks in a card file), the maintainer's camera-test log up to fr9 and test 39, open items and the space left in the flashed firmware.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-26'
-  url: https://github.com/androidfanman/caduceus-om3/blob/c038fa6491d13f21908d3f06fe097b35fac553dc/FILM-ROLLS-ROADMAP.md
+  summary: The flash-once design (thin flashed sockets, code and hooks in a card file), the maintainer's camera-test log
+    up to fr9 and test 39, open items and the space left in the flashed firmware.
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: c038fa6491d13f21908d3f06fe097b35fac553dc
-  locator: FILM-ROLLS-ROADMAP.md
+  repo_id: repo.androidfanman-caduceus-om3
+  path: FILM-ROLLS-ROADMAP.md
+  commit: c038fa6491d13f21908d3f06fe097b35fac553dc
   tracked_ref: v0.41-beta3
-  retrieved_on: '2026-11-26'
-  last_checked: '2026-11-26'
-  publication: public
-  reuse_note: Linked and synthesised; a working document that mixes camera-tested, emulator-only and planned items, kept apart here.
+  last_reviewed: '2026-11-26'
+  reuse_note: Linked and synthesised; a working document that mixes camera-tested, emulator-only and planned items, kept
+    apart here.
 - type: source
   id: source.om3.v041-beta4
   title: Caduceus for OM-3 v0.41-beta4 (test version)
-  summary: "Test version adding Cross and Ticks grid lines (#104) and fixing restarts with Film Grain and ART BKT (#114); the maintainer reports a camera test on 2026-11-27 as build framing-lines-3."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/androidfanman/caduceus-om3/blob/66c41670b1abff2885d440d910d103dbfa8eadbe/releases/v0.41-beta4/NOTES.md
+  summary: Test version adding Cross and Ticks grid lines (#104) and fixing restarts with Film Grain and ART BKT (#114);
+    the maintainer reports a camera test on 2026-11-27 as build framing-lines-3.
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: 66c41670b1abff2885d440d910d103dbfa8eadbe
-  locator: releases/v0.41-beta4/NOTES.md
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.41-beta4/NOTES.md
+  commit: 66c41670b1abff2885d440d910d103dbfa8eadbe
   tracked_ref: v0.41-beta4
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
   published_on: '2026-11-27'
-  publication: public
-  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.
+  last_reviewed: '2026-12-02'
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
+    in this review.
 - type: source
   id: source.om3.v041-beta5
   title: Caduceus for OM-3 v0.41-beta5 (test version)
-  summary: "Test version fixing a restart loop when switched on at the viewfinder (#124) and curves being wiped by another card (#125); Film Rolls is left out while it is reworked. The maintainer reports a camera test on 2026-11-30."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/androidfanman/caduceus-om3/blob/79c677c911b2fded30bbf6f832b34c87ac6e90e6/releases/v0.41-beta5/NOTES.md
+  summary: Test version fixing a restart loop when switched on at the viewfinder (#124) and curves being wiped by another
+    card (#125); Film Rolls is left out while it is reworked. The maintainer reports a camera test on 2026-11-30.
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: 79c677c911b2fded30bbf6f832b34c87ac6e90e6
-  locator: releases/v0.41-beta5/NOTES.md
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.41-beta5/NOTES.md
+  commit: 79c677c911b2fded30bbf6f832b34c87ac6e90e6
   tracked_ref: v0.41-beta5
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
   published_on: '2026-11-30'
-  publication: public
-  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.
+  last_reviewed: '2026-12-02'
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
+    in this review.
 - type: source
   id: source.om3.v041-beta6
   title: Caduceus for OM-3 v0.41-beta6 (test version)
-  summary: "Test version in which CURVES.BIN v2 carries each film's Film Grain, Grain Size and Halation Radius from LookLab; the maintainer reports a camera test on 2026-12-01."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/androidfanman/caduceus-om3/blob/ee43ff1459705dc7306ec3249ddb54f180a8c4f3/releases/v0.41-beta6/NOTES.md
+  summary: Test version in which CURVES.BIN v2 carries each film's Film Grain, Grain Size and Halation Radius from LookLab;
+    the maintainer reports a camera test on 2026-12-01.
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: ee43ff1459705dc7306ec3249ddb54f180a8c4f3
-  locator: releases/v0.41-beta6/NOTES.md
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.41-beta6/NOTES.md
+  commit: ee43ff1459705dc7306ec3249ddb54f180a8c4f3
   tracked_ref: v0.41-beta6
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
   published_on: '2026-12-01'
-  publication: public
-  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.
+  last_reviewed: '2026-12-02'
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
+    in this review.
 - type: source
   id: source.om3.v041-beta7
   title: Caduceus for OM-3 v0.41-beta7 (test version)
-  summary: "Test version in which the camera takes a card's films whenever they differ from its own, so swapping cards swaps films; the maintainer reports a camera test on 2026-12-01."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/androidfanman/caduceus-om3/blob/aa3b17b44e07877ef5a191da9bb77b64a7df4347/releases/v0.41-beta7/NOTES.md
+  summary: Test version in which the camera takes a card's films whenever they differ from its own, so swapping cards swaps
+    films; the maintainer reports a camera test on 2026-12-01.
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: aa3b17b44e07877ef5a191da9bb77b64a7df4347
-  locator: releases/v0.41-beta7/NOTES.md
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.41-beta7/NOTES.md
+  commit: aa3b17b44e07877ef5a191da9bb77b64a7df4347
   tracked_ref: v0.41-beta7
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
   published_on: '2026-12-01'
-  publication: public
-  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.
+  last_reviewed: '2026-12-02'
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
+    in this review.
 - type: source
   id: source.om3.film-iso
   title: Caduceus OM-3 Film ISO notes
-  summary: 'Film ISO, merged on 2026-12-04 into the test branch try/v0.41-beta7 and not released: a film sim can carry its own
-    ISO, which the camera holds while that film is on in the photo modes. The notebook records owner camera tests on
+  summary: 'Film ISO, merged on 2026-12-04 into the test branch try/v0.41-beta7 and not released: a film sim can carry its
+    own ISO, which the camera holds while that film is on in the photo modes. The notebook records owner camera tests on
     2026-12-01 and 2026-12-04 in test builds, 16 emulator tests, and the steps not yet tried.'
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-05'
-  url: https://github.com/androidfanman/caduceus-om3/blob/dec057f56f751aa69a2a6e752c4f5b3e4e97ed01/research/NOTES.md
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: dec057f56f751aa69a2a6e752c4f5b3e4e97ed01
-  locator: 'research/NOTES.md: Film ISO: a film sim can carry its own ISO (2026-12-04); ROADMAP.md Film ISO row'
+  repo_id: repo.androidfanman-caduceus-om3
+  path: research/NOTES.md
+  commit: dec057f56f751aa69a2a6e752c4f5b3e4e97ed01
   tracked_ref: try/v0.41-beta7
-  retrieved_on: '2026-12-05'
-  last_checked: '2026-12-05'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  locator: 'research/NOTES.md: Film ISO: a film sim can carry its own ISO (2026-12-04); ROADMAP.md Film ISO row'
+  last_reviewed: '2026-12-05'
 - type: source
   id: source.om3.v041-beta8
   title: Caduceus for OM-3 v0.41-beta8 notes
-  summary: "Test version adding peaking rows on the MF Assist page, Drive and Subject Detection kept per Fn lever position (#31), and the camera side of Film ISO; the maintainer reports a camera test on 2026-12-06."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/androidfanman/caduceus-om3/blob/cb5cb3c5e252253805dec9600965cd0acb63ab87/releases/v0.41-beta8/NOTES.md
+  summary: Test version adding peaking rows on the MF Assist page, Drive and Subject Detection kept per Fn lever position
+    (#31), and the camera side of Film ISO; the maintainer reports a camera test on 2026-12-06.
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: cb5cb3c5e252253805dec9600965cd0acb63ab87
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.41-beta8/NOTES.md
+  commit: cb5cb3c5e252253805dec9600965cd0acb63ab87
   tracked_ref: v0.41-beta8
-  locator: releases/v0.41-beta8/NOTES.md
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
   published_on: '2026-12-06'
+  last_reviewed: '2026-12-13'
 - type: source
   id: source.om3.v041-beta9
   title: Caduceus for OM-3 v0.41-beta9 notes
-  summary: Test version adding Dial Swap and ISO-A Lowest S/S on a dial, updated as beta9.1 with ISO-A Upper Limit on a dial; camera-tested on an OM-3 on 2026-12-07 per the notes.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/androidfanman/caduceus-om3/blob/92c33cfdfd4db6f55873ca0f2127c49720caafab/releases/v0.41-beta9/NOTES.md
+  summary: Test version adding Dial Swap and ISO-A Lowest S/S on a dial, updated as beta9.1 with ISO-A Upper Limit on a
+    dial; camera-tested on an OM-3 on 2026-12-07 per the notes.
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: 92c33cfdfd4db6f55873ca0f2127c49720caafab
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.41-beta9/NOTES.md
+  commit: 92c33cfdfd4db6f55873ca0f2127c49720caafab
   tracked_ref: v0.41-beta9.1
-  locator: releases/v0.41-beta9/NOTES.md
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
   published_on: '2026-12-07'
+  last_reviewed: '2026-12-13'
 - type: source
   id: source.om3.v041
   title: Caduceus for OM-3 v0.41 notes
-  summary: "Release of the camera-tested v0.41-rc1 build: new Picture Mode pages, Film ISO, peaking from the menu, Fn lever Drive and Subject Detection, Dial Swap, ISO-A dial limits, Channel Swap and one films file (FILMS.BIN), with fixes and known issues."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/androidfanman/caduceus-om3/blob/9c1aef52ed7ab76e0aa7189bf0056cd9df47e8d0/releases/v0.41/NOTES.md
+  summary: 'Release of the camera-tested v0.41-rc1 build: new Picture Mode pages, Film ISO, peaking from the menu, Fn lever
+    Drive and Subject Detection, Dial Swap, ISO-A dial limits, Channel Swap and one films file (FILMS.BIN), with fixes and
+    known issues.'
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: 9c1aef52ed7ab76e0aa7189bf0056cd9df47e8d0
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.41/NOTES.md
+  commit: 9c1aef52ed7ab76e0aa7189bf0056cd9df47e8d0
   tracked_ref: v0.41
-  locator: releases/v0.41/NOTES.md
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
   published_on: '2026-12-11'
+  last_reviewed: '2026-12-13'
 - type: source
   id: source.om3.v0411
   title: Caduceus for OM-3 v0.41.1 notes
-  summary: "Fn lever Drive and Subject Detection kept per custom mode (#144); camera-tested 2026-12-12 per the notes."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/androidfanman/caduceus-om3/blob/11485fc542d0f35c899f94baca44d772adc56bf6/releases/v0.41.1/NOTES.md
+  summary: Fn lever Drive and Subject Detection kept per custom mode (#144); camera-tested 2026-12-12 per the notes.
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: 11485fc542d0f35c899f94baca44d772adc56bf6
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.41.1/NOTES.md
+  commit: 11485fc542d0f35c899f94baca44d772adc56bf6
   tracked_ref: v0.41.1
-  locator: releases/v0.41.1/NOTES.md
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
   published_on: '2026-12-12'
+  last_reviewed: '2026-12-13'
 - type: source
   id: source.om3.v0411-sd
   title: Caduceus for OM-3 v0.41.1-sd notes
-  summary: "SD card edition of v0.41.1: a 764-byte loader hook flashed once, Caduceus read from OM3MOD at each switch-on (method credited to OMKit); re-issued on 2026-12-12 to fix repeated restarts with a half-press at switch-on."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/androidfanman/caduceus-om3/blob/ceb743e0eb46751db24f12fec8abf27799058bc9/releases/v0.41.1-sd/NOTES.md
+  summary: 'SD card edition of v0.41.1: a 764-byte loader hook flashed once, Caduceus read from OM3MOD at each switch-on
+    (method credited to OMKit); re-issued on 2026-12-12 to fix repeated restarts with a half-press at switch-on.'
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: ceb743e0eb46751db24f12fec8abf27799058bc9
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.41.1-sd/NOTES.md
+  commit: ceb743e0eb46751db24f12fec8abf27799058bc9
   tracked_ref: v0.41.1-sd
-  locator: releases/v0.41.1-sd/NOTES.md
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
   published_on: '2026-12-12'
+  last_reviewed: '2026-12-13'
 - type: source
   id: source.om3.v042-beta
   title: Caduceus for OM-3 v0.42-beta notes
-  summary: "Pre-release with Picture Mode pages in the camera's own look, Picture Mode on a button, five black and white films, even hue steps and the look in each photo's XMP; camera-tested 2026-12-16 as both builds per the notes."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-23'
-  url: https://github.com/androidfanman/caduceus-om3/blob/06335ddcf93953fd11f117d64c0cb84f8f334d4e/releases/v0.42-beta/NOTES.md
+  summary: Pre-release with Picture Mode pages in the camera's own look, Picture Mode on a button, five black and white
+    films, even hue steps and the look in each photo's XMP; camera-tested 2026-12-16 as both builds per the notes.
   source_kind: github-file
-  upstream_repo: androidfanman/caduceus-om3
-  revision: 06335ddcf93953fd11f117d64c0cb84f8f334d4e
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.42-beta/NOTES.md
+  commit: 06335ddcf93953fd11f117d64c0cb84f8f334d4e
   tracked_ref: v0.42-beta
-  locator: releases/v0.42-beta/NOTES.md
-  retrieved_on: '2026-12-23'
-  last_checked: '2026-12-23'
   published_on: '2026-12-16'
-  publication: public
-  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.
+  last_reviewed: '2026-12-23'
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
+    in this review.

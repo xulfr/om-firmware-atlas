@@ -3,162 +3,103 @@ records:
 - type: source
   id: source.ep7.readme
   title: Caduceus E-P7 overview
-  summary: Advertised modifications and feature-specific limitations; latest release v0.37 with the settings update by piratenpanda, which the README calls camera-tested on an E-P7, High Res and ND experimental and RAW only.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/cakelesscoder/caduceus-ep7/blob/6ca5b4a8ea33475082374ccedc86dfb7e334f06e/README.md
+  summary: Advertised modifications and feature-specific limitations; latest release v0.37 with the settings update by piratenpanda,
+    which the README calls camera-tested on an E-P7, High Res and ND experimental and RAW only.
   source_kind: github-file
-  upstream_repo: cakelesscoder/caduceus-ep7
-  revision: 6ca5b4a8ea33475082374ccedc86dfb7e334f06e
-  locator: README.md
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.cakelesscoder-caduceus-ep7
+  path: README.md
+  commit: 6ca5b4a8ea33475082374ccedc86dfb7e334f06e
+  last_reviewed: '2026-12-13'
 - type: source
   id: source.ep7.guide
   title: E-P7 firmware guide
   summary: Containers, mapping, loaders and patching lessons.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md
   source_kind: github-file
-  upstream_repo: cakelesscoder/caduceus-ep7
-  revision: 6b421a4a06c47f635bf84d4940e2cdb660dabb06
-  locator: docs/FIRMWARE_GUIDE.md
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.cakelesscoder-caduceus-ep7
+  path: docs/FIRMWARE_GUIDE.md
+  commit: 6b421a4a06c47f635bf84d4940e2cdb660dabb06
+  last_reviewed: '2026-11-24'
 - type: source
   id: source.ep7.bodies
   title: Caduceus body survey
   summary: Related projects and method-specific signature comparisons.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/cakelesscoder/caduceus-ep7/blob/6ca5b4a8ea33475082374ccedc86dfb7e334f06e/docs/BODIES.md
   source_kind: github-file
-  upstream_repo: cakelesscoder/caduceus-ep7
-  revision: 6ca5b4a8ea33475082374ccedc86dfb7e334f06e
-  locator: docs/BODIES.md
-  retrieved_on: '2026-12-02'
+  repo_id: repo.cakelesscoder-caduceus-ep7
+  path: docs/BODIES.md
+  commit: 6ca5b4a8ea33475082374ccedc86dfb7e334f06e
+  last_reviewed: '2026-12-02'
   last_checked: '2026-12-13'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
   id: source.ep7.rea
   title: E-P7 Ghidra/REA profile
   summary: A specific locally patched setup and decompiler limitations.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/REA_SETUP.md
   source_kind: github-file
-  upstream_repo: cakelesscoder/caduceus-ep7
-  revision: 6b421a4a06c47f635bf84d4940e2cdb660dabb06
-  locator: docs/REA_SETUP.md
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.cakelesscoder-caduceus-ep7
+  path: docs/REA_SETUP.md
+  commit: 6b421a4a06c47f635bf84d4940e2cdb660dabb06
+  last_reviewed: '2026-11-24'
 - type: source
   id: source.ep7.internal-storage
   title: E-P7 looks kept in the camera's own memory
-  summary: Research on keeping mod data in the unused tail of the user-settings image, saved by the camera's own settings save.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/INTERNAL_STORAGE.md
+  summary: Research on keeping mod data in the unused tail of the user-settings image, saved by the camera's own settings
+    save.
   source_kind: github-file
-  upstream_repo: cakelesscoder/caduceus-ep7
-  revision: 6b421a4a06c47f635bf84d4940e2cdb660dabb06
-  locator: docs/INTERNAL_STORAGE.md
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.cakelesscoder-caduceus-ep7
+  path: docs/INTERNAL_STORAGE.md
+  commit: 6b421a4a06c47f635bf84d4940e2cdb660dabb06
+  last_reviewed: '2026-11-24'
 - type: source
   id: source.ep7.panel
   title: Shared Control Panel direction
   summary: Maintainer proposal for common settings and camera exporters.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/cakelesscoder/caduceus-ep7/blob/6ca5b4a8ea33475082374ccedc86dfb7e334f06e/docs/CONTROL_PANEL.md
   source_kind: github-file
-  upstream_repo: cakelesscoder/caduceus-ep7
-  revision: 6ca5b4a8ea33475082374ccedc86dfb7e334f06e
-  locator: docs/CONTROL_PANEL.md
-  retrieved_on: '2026-11-24'
+  repo_id: repo.cakelesscoder-caduceus-ep7
+  path: docs/CONTROL_PANEL.md
+  commit: 6ca5b4a8ea33475082374ccedc86dfb7e334f06e
+  last_reviewed: '2026-11-24'
   last_checked: '2026-12-13'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
   id: source.ep7.look-v4
   title: E-P7 look-format additions
   summary: Curve/matrix fields and older-consumer behaviour.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/LOOK_FORMAT_V4.md
   source_kind: github-file
-  upstream_repo: cakelesscoder/caduceus-ep7
-  revision: 6b421a4a06c47f635bf84d4940e2cdb660dabb06
-  locator: docs/LOOK_FORMAT_V4.md
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
-  publication: public
-  reuse_note: Linked and synthesised; upstream material retains its own terms.
+  repo_id: repo.cakelesscoder-caduceus-ep7
+  path: docs/LOOK_FORMAT_V4.md
+  commit: 6b421a4a06c47f635bf84d4940e2cdb660dabb06
+  last_reviewed: '2026-11-24'
 - type: source
   id: source.ep7.releases
   title: Caduceus E-P7 releases
   summary: Beta release notes from v0.31b to v0.37.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/cakelesscoder/caduceus-ep7/releases
   source_kind: github-release
-  upstream_repo: cakelesscoder/caduceus-ep7
-  revision: v0.37
-  locator: Releases page, newest entries through v0.37 (read 2026-12-13); v0.35.1 to v0.36.1 reviewed from CHANGELOG.md (source.ep7.changelog)
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
+  repo_id: repo.cakelesscoder-caduceus-ep7
+  newest_tag: v0.37
+  locator: Releases page, newest entries through v0.37 (read 2026-12-13); v0.35.1 to v0.36.1 reviewed from CHANGELOG.md
+    (source.ep7.changelog)
   published_on: '2026-12-11'
-  publication: public
+  last_reviewed: '2026-12-13'
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
   id: source.ep7.v035
   title: Caduceus v0.35 (beta)
-  summary: More dial functions, an M-mode dial for manual lenses, and fixes for the Shortcut-button wheel and Movie Extras rows.
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.35
+  summary: More dial functions, an M-mode dial for manual lenses, and fixes for the Shortcut-button wheel and Movie Extras
+    rows.
   source_kind: github-release
-  upstream_repo: cakelesscoder/caduceus-ep7
-  revision: v0.35
+  repo_id: repo.cakelesscoder-caduceus-ep7
+  tag: v0.35
   locator: GitHub release notes for v0.35 (tag commit 7ae6366e1c48a5557f586728c2148f71ee61016f)
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
   published_on: '2026-11-23'
-  publication: public
+  last_reviewed: '2026-11-24'
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.ep7.changelog
   title: Caduceus E-P7 changelog at v0.36.1
-  summary: "Changelog from v0.35 to v0.37, including the v0.37 re-release of 2026-12-12 for Focus BKT with Olympus lenses (#84) and the open XPan and Profile lever freeze (#66)."
-  source_refs: []
-  topics: []
-  last_reviewed: '2026-12-13'
-  url: https://github.com/cakelesscoder/caduceus-ep7/blob/6ca5b4a8ea33475082374ccedc86dfb7e334f06e/CHANGELOG.md
+  summary: Changelog from v0.35 to v0.37, including the v0.37 re-release of 2026-12-12 for Focus BKT with Olympus lenses
+    (#84) and the open XPan and Profile lever freeze (#66).
   source_kind: github-file
-  upstream_repo: cakelesscoder/caduceus-ep7
-  revision: 6ca5b4a8ea33475082374ccedc86dfb7e334f06e
+  repo_id: repo.cakelesscoder-caduceus-ep7
+  path: CHANGELOG.md
+  commit: 6ca5b4a8ea33475082374ccedc86dfb7e334f06e
   locator: CHANGELOG.md, entries v0.37, v0.36.1, v0.36 and v0.35 installer fix
-  retrieved_on: '2026-12-13'
-  last_checked: '2026-12-13'
-  publication: public
+  last_reviewed: '2026-12-13'
   reuse_note: Attributed summary of the maintainer's release notes.
