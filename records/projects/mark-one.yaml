@@ -1,0 +1,64 @@
+schema_version: 1
+records:
+- type: project
+  id: project.mark-one
+  title: Mark One
+  summary: A Mac app and firmware change that turn the original E-M5 into a webcam over one USB cable.
+  source_refs:
+  - source.markone.readme
+  - source.markone.notes
+  - source.markone.build
+  topics:
+  - interfaces
+  - capture
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/superhighfives/mark-one
+  kind: mod
+  camera_ids:
+  - camera.em5
+  contribution_home: https://github.com/superhighfives/mark-one/issues
+  related_projects:
+  - project.om-emu
+  status_summary: The README says Mark One works end to end at 1080p and 30 frames per second, with about 200 ms of delay.
+    It needs a Mac. The newest tag seen is 1.0.9 (2026-11-22).
+  install_guides:
+  - camera_id: camera.em5
+    firmware_id: firmware.em5-2300
+    url: https://superhighfives.com/mark-one/help#getting-started
+    effort: easy
+    needs: A Mac with macOS 14 or later, the camera's USB cable, a charged battery and an SD card. The app downloads the
+      official firmware, changes it and puts it on the card for you.
+    going_back: In the app, open Settings, Camera, then Manage beside Firmware, and choose Restore Olympus's firmware. It
+      installs over USB.
+    going_back_url: https://superhighfives.com/mark-one/help#going-back
+    checked_on: '2026-12-23'
+  tagline: Use the original OM-D E-M5 as a Mac webcam over USB.
+  description:
+  - Mark One appears as a camera in FaceTime, Zoom, OBS and other Mac video apps. It starts the picture when an app asks
+    for it and stops soon after the last app closes.
+  - The app downloads the official 2.3 firmware from Olympus's server, patches it on your Mac and writes it to a card for
+    the first install. Later updates go over USB. Photos, movies and menus stay as they were.
+  - A signed build is on the author's website, and the source is in the repository.
+  maintainers:
+  - label: superhighfives
+    url: https://github.com/superhighfives
+  features:
+  - name: USB webcam
+    summary: 1080p video at 30 frames per second in any Mac video app, with no card needed.
+    camera_ids:
+    - camera.em5
+    status: released
+    source_ref: source.markone.readme
+  - name: Webcam choice on the camera
+    summary: A Webcam entry when the USB cable is plugged in, beside the stock ones.
+    camera_ids:
+    - camera.em5
+    status: released
+    source_ref: source.markone.readme
+  - name: Updates over USB
+    summary: After the first card install, the app can update the camera firmware by cable.
+    camera_ids:
+    - camera.em5
+    status: released
+    source_ref: source.markone.readme

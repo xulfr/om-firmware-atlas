@@ -17,6 +17,38 @@ Model E122
 
 <section class="model-panel" markdown="1">
 
+## Caduceus for PEN-F { #caduceus-pen-f }
+
+39 film looks, Focus distance and depth of field, Look names.
+
+**v0.6.1-dof** · Stock firmware 3.1
+{ .release-scope }
+
+No camera test recorded for this release.
+
+[Install guide](https://github.com/Jezzman12/caduceus-penf/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/Jezzman12/caduceus-penf/releases/tag/v0.6.1-dof)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You double-click a launcher, which downloads the official firmware for you.
+- **Going back to stock.** The launcher also saves the official firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/Jezzman12/caduceus-penf/blob/main/docs/INSTALL.md#7-restore-official-stock-31-firmware)
+
+</div>
+
+<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+
+- **39 film looks.** 29 colour and 10 black and white looks on the front dial, with grain, glow, halation and split toning.
+- **Focus distance and depth of field.** A live distance bar with the depth of field range.
+- **Look names.** The look's name on the screen and in the photo's playback information.
+
+</details>
+
+[Full project details](../projects/caduceus-pen-f.md#for-pen-f)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
 ## db firmware / om-c-firmware { #db-firmware }
 
 v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a lower infrared white-balance range for this body, checked by offline simulation only.

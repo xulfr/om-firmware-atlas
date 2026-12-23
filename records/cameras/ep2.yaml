@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.ep2
+  title: Olympus PEN E-P2
+  summary: 'E070: one build for firmware 1.3 that turns off a broken stabiliser, tested on a camera by its author.'
+  source_refs:
+  - source.penep.readme
+  topics: []
+  last_reviewed: '2026-12-23'
+  aliases:
+  - E-P2
+  - EP2
+  - PEN E-P2
+  - E070
+  model_codes:
+  - E070
+  project_ids:
+  - project.pen-ep-mods
+  coverage: initial-review

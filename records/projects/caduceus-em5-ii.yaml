@@ -1,0 +1,82 @@
+schema_version: 1
+records:
+- type: project
+  id: project.caduceus-em5-ii
+  title: Caduceus for E-M5 Mark II
+  summary: A Caduceus port for the E-M5 Mark II on 4.1 with film looks, a focus distance bar, preset manual focus and a
+    screenshot button.
+  source_refs:
+  - source.cem5ii.readme
+  - source.cem5ii.changelog
+  topics:
+  - colour
+  - capture
+  - display
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/yogihybo/Olympus-EM5ii-Firmware
+  kind: mod
+  camera_ids:
+  - camera.em5-ii
+  contribution_home: https://github.com/yogihybo/Olympus-EM5ii-Firmware/issues
+  related_projects:
+  - project.caduceus-ep7
+  - project.caduceus-em10-ii
+  status_summary: Version 1.1.2 (2026-12-22) is the current release. The README says every build was flashed and tested
+    on a real E-M5 Mark II. One Preset MF correction for the Panasonic 12-32mm was still marked as untried on that lens,
+    and 1.2.0-alpha.3 is a test version.
+  install_guides:
+  - camera_id: camera.em5-ii
+    firmware_id: firmware.em5-ii-4100
+    url: https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install
+    effort: some-setup
+    needs: A computer with Python installed, a charged battery and an SD card. You download two official firmware files
+      yourself, for the E-M5 Mark II and the PEN-F, then double-click a launcher.
+    going_back: The launcher also saves the official firmware in the restore folder. Copy it to the card and update the
+      same way.
+    going_back_url: https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#back-to-stock
+    checked_on: '2026-12-23'
+  tagline: Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark II.
+  description:
+  - This is a port of cakelesscoder's Caduceus for the PEN E-P7. Looks sit on the Color Creator dial and come from a LOOKS.BIN
+    file on the SD card, so changing them needs no new flash.
+  - 'You build the update on your own computer from two official files: E-M5 Mark II firmware 4.1 and PEN-F firmware 3.1,
+    which supplies a small piece of colour code. The builder stops unless the result matches the build the author tested.'
+  - Taking LOOKS.BIN off the card turns the looks off. Flashing the stock file, which the builder also prepares, removes
+    the mod.
+  maintainers:
+  - label: yogihybo
+    url: https://github.com/yogihybo
+  features:
+  - name: Film looks on Color Creator
+    summary: 29 colour looks and 10 black and white film stocks from LOOKS.BIN, with grain, bloom, halation and split toning
+      in the JPEG.
+    camera_ids:
+    - camera.em5-ii
+    status: released
+    source_ref: source.cem5ii.readme
+  - name: Preset MF
+    summary: An extra AF mode that keeps the lens at a distance you saved, for shooting without waiting for autofocus.
+    camera_ids:
+    - camera.em5-ii
+    status: released
+    source_ref: source.cem5ii.readme
+  - name: Focus distance bar
+    summary: A distance scale in live view with the depth of field marked.
+    camera_ids:
+    - camera.em5-ii
+    status: released
+    source_ref: source.cem5ii.readme
+  - name: Screenshot button
+    summary: A button function that saves the camera's screen to the card.
+    camera_ids:
+    - camera.em5-ii
+    status: released
+    source_ref: source.cem5ii.readme
+  - name: Custom Features menu
+    summary: A menu tab with a switch for the distance bar, focus stacking with more lenses and movies past 29 minutes,
+      in the 1.2.0 test versions.
+    camera_ids:
+    - camera.em5-ii
+    status: testing
+    source_ref: source.cem5ii.readme

@@ -323,7 +323,10 @@ Hardware and layout facts per stock firmware build.
 | [Dead EVF gamma tables](ep7-1100.evf-gamma-tables.md) | `0x601de13c` | free space | Camera-confirmed |
 | [Section 1 free tail](ep7-1100.section-1-tail.md) | `0x602108ec` | free space | Camera-confirmed |
 | [Settings id table](ep7-1100.sid-table.md) | `0x604d6c14` | table | Single source |
+| [Developer command names (api, starttimer, stoptimer)](ep7-1100.sdk-command-names.md) | `0x60a9a918` | table | Camera-confirmed |
 | [Settings facade vtable](ep7-1100.settings-facade.md) | `0x60acb0dc` | table | Single source |
+| [USB (PTP) command registration](ep7-1100.ptp-register.md) | `0x60c409d0` | hook site | Camera-confirmed |
+| [USB (PTP) command switch](ep7-1100.ptp-dispatch.md) | `0x60c45d43` | hook site | Camera-confirmed |
 | [Card updater task](ep7-1100.firmup-cli.md) | `0x60c95bab` | function | Camera-confirmed |
 | [Update file validator](ep7-1100.update-validator.md) | `0x60c964c1` | function | Single source |
 | [Section loaded mask](ep7-1100.loaded-mask.md) | `0xa272e420` | data | Single source |

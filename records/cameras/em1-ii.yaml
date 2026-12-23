@@ -1,0 +1,21 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.em1-ii
+  title: Olympus OM-D E-M1 Mark II
+  summary: 'E125: ten everyday menu and button changes for firmware 3.7, tested on a camera by their author.'
+  source_refs:
+  - source.em1iifinal.readme
+  topics: []
+  last_reviewed: '2026-12-23'
+  aliases:
+  - E-M1 II
+  - E-M1 Mark II
+  - E-M1II
+  - EM1II
+  - E125
+  model_codes:
+  - E125
+  project_ids:
+  - project.em1-ii-final-mod
+  coverage: initial-review

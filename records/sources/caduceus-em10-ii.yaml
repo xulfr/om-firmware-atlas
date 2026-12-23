@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.cem10ii.readme
+  title: Caduceus for E-M10 Mark II overview and install
+  summary: Looks, features, install, use and what was checked on a camera.
+  source_kind: github-file
+  repo_id: repo.jbierling-caduceus-em10ii
+  path: README.md
+  commit: f7089896cb1034bf0151d6e23a44f07a073dab6e
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.cem10ii.install
+  title: Caduceus for E-M10 Mark II install guide
+  summary: Checks, install steps and what to do if something goes wrong.
+  source_kind: github-file
+  repo_id: repo.jbierling-caduceus-em10ii
+  path: docs/INSTALL.md
+  commit: f7089896cb1034bf0151d6e23a44f07a073dab6e
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.cem10ii.notes
+  title: Caduceus for E-M10 Mark II release notes
+  summary: Changes and checks in each version.
+  source_kind: github-file
+  repo_id: repo.jbierling-caduceus-em10ii
+  path: docs/RELEASE_NOTES.md
+  commit: f7089896cb1034bf0151d6e23a44f07a073dab6e
+  last_reviewed: '2026-12-23'

@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.penep.readme
+  title: pen-ep-mods overview and builds
+  summary: Builds and test status for each camera, roadmap, flashing steps and safety notes.
+  source_kind: github-file
+  repo_id: repo.ilia-pen-ep-mods
+  path: README.md
+  commit: 3add2f36403f260405cb98a8dfdec47cfe79816a
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.penep.hashes
+  title: pen-ep-mods stock file hashes
+  summary: SHA-256 of the stock files the builds start from.
+  source_kind: github-file
+  repo_id: repo.ilia-pen-ep-mods
+  path: firmware/SHA256SUMS
+  commit: 3add2f36403f260405cb98a8dfdec47cfe79816a
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.penep.v26
+  title: pen-ep-mods E-P1 2.6 release notes
+  summary: Changes, limits and test plan of the E-P1 2.6 build.
+  source_kind: github-file
+  repo_id: repo.ilia-pen-ep-mods
+  path: docs/releases/e-p1-v2.6.md
+  commit: 3add2f36403f260405cb98a8dfdec47cfe79816a
+  last_reviewed: '2026-12-23'

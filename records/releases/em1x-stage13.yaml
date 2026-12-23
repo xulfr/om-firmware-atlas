@@ -1,0 +1,15 @@
+schema_version: 1
+records:
+- type: release
+  id: release.em1x-stage13.v2.3.0
+  project_id: project.em1x-stage13
+  tag: v2.3.0
+  title: v2.3.0
+  date: '2026-12-13'
+  prerelease: false
+  camera_ids:
+  - camera.em1x
+  highlights:
+  - Eight switchable look slots on a custom button
+  - 65:24 frame from the 3:2 menu entry
+  source_ref: source.em1xmod.changelog

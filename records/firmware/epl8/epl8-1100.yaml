@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: firmware
+  id: firmware.epl8-1100
+  title: E-PL8 firmware 1.1, build 1100
+  summary: Stock update file OLY_E_126_1100_0000_0000.BIN.
+  source_refs:
+  - source.epl8film.readme
+  topics:
+  - platform
+  last_reviewed: '2026-12-23'
+  camera_id: camera.epl8
+  version: '1.1'
+  internal_build: '1100'
+  container_sha256: 923aab3d8e761c3b4a3108bcc6059b10ff6a9055a0630e0aea8a4707c59daeeb
+  identity_note: SHA-256 of the stock file as published by the project, which does not include the file. Not hashed by
+    the Atlas.

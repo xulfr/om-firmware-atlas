@@ -3,3 +3,5 @@
 # OM SYSTEM OM-1 Mark II showcase
 
 [Mods and installation](../cameras/om1-ii.md)
+
+- [OM Startrack](../cameras/om1-ii.md#om-startrack){ #om-startrack }

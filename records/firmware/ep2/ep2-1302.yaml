@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: firmware
+  id: firmware.ep2-1302
+  title: E-P2 firmware 1.3, build 1302
+  summary: Stock update file OLY_E_070_1302_0000_0000.BIN.
+  source_refs:
+  - source.penep.hashes
+  topics:
+  - platform
+  last_reviewed: '2026-12-23'
+  camera_id: camera.ep2
+  version: '1.3'
+  internal_build: '1302'
+  container_sha256: c2b0adb18a84a8e45d1c8b646d1b59b0a59479bd6202477a89ab7effc6c51df7
+  identity_note: SHA-256 of the stock file as published by the project, which does not include the file. Not hashed by
+    the Atlas.

@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em1iifinal.readme
+  title: em1II-final-mod overview and install
+  summary: The ten changes, install steps, stock and result hashes, limits and going back to stock.
+  source_kind: github-file
+  repo_id: repo.rezurmas-em1ii-final-mod
+  path: README.md
+  commit: f1c5d98bcfb7c97fa1160f1a0b405adab531534a
+  last_reviewed: '2026-12-23'
