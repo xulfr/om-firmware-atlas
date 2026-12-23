@@ -8,12 +8,13 @@ Exact ID: `camera.epl3`. Codes: E086. [Human status view](../../../views/cameras
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [epl3.yaml](../../../records/cameras/epl3.yaml) | Identity and aliases | 498 | ~125 |
+| [epl3.yaml](../../../records/cameras/epl3.yaml) | Identity and aliases | 524 | ~131 |
 | [epl3-1600.yaml](../../../records/firmware/epl3/epl3-1600.yaml) | E-PL3 firmware 1.6, build 1600 | 714 | ~179 |
 
 ## Existing project homes
 
 - [fovea](../projects/fovea.md): A fork of fenykl that keeps the E-PL3 1.6 line, with film looks, grain and shooting aids; partial E-M10 Mark II 1.4 build.
+- [E-PL3 firmware research](../projects/epl3-research.md): A checked map of PEN E-PL3 1.6 firmware, where each decoded instruction is tied to a hash of the official file.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 

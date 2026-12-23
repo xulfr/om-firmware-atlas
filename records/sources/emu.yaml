@@ -71,3 +71,21 @@ records:
   published_on: null
   last_reviewed: '2026-11-20'
   reuse_note: Attributed synthesis of upstream documentation.
+- type: source
+  id: source.emu.models
+  title: OM-Emu camera table
+  summary: Update file name, version and runtime base of the main program for each supported camera.
+  source_kind: github-file
+  repo_id: repo.flatpanda-om-emu
+  path: emu/src/fw/models.mjs
+  commit: 75333b9eb9158986d0d8054c1b997501914cb361
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.emu.blobs
+  title: OM-Emu stock file hashes
+  summary: SHA-256 of the official update files the emulator reads.
+  source_kind: github-file
+  repo_id: repo.flatpanda-om-emu
+  path: BLOBS.sha256
+  commit: 75333b9eb9158986d0d8054c1b997501914cb361
+  last_reviewed: '2026-12-23'

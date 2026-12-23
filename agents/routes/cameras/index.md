@@ -11,6 +11,7 @@ Open only the matching route.
 | [Olympus OM-D E-M1 Mark III](em1-iii.md) | E139: one mod builder for firmware 1.6; owner camera reports per mod, no Atlas evidence imported. |
 | [Olympus OM-D E-M10 (Mark I)](em10.md) | E113 (2014): one mod built for firmware 1.4 and field-tested on one owner body; distinct from the E-M10 Mark II and Mark IV. |
 | [Olympus OM-D E-M10 Mark II](em10-ii.md) | E120: a card-loaded plugin project for firmware 1.4, tested by its maintainer on one body, and a partial build in its fork fovea; distinct from the E-M10 Mark I and Mark IV. |
+| [Olympus OM-D E-M10 Mark III](em10-iii.md) | E130: one small display change for firmware 1.2 that cleans up HDMI video, tested on a camera by its author. |
 | [Olympus OM-D E-M10 Mark IV](em10-iv.md) | E140: a Caduceus port with a camera-tested release for firmware 1.1, plus emulator coverage and port research. |
 | [Olympus OM-D E-M1X](em1x.md) | E134: dual-TruePic VIII architecture and subject-detection reference comparisons, and a patch builder for 2.4 with looks and longer video. |
 | [Olympus OM-D E-M5](em5.md) | E097: the original 2012 E-M5, with a Mac app and firmware change for 2.3 that turn it into a USB webcam. |
@@ -20,14 +21,16 @@ Open only the matching route.
 | [Olympus PEN E-P2](ep2.md) | E070: one build for firmware 1.3 that turns off a broken stabiliser, tested on a camera by its author. |
 | [Olympus PEN E-P3](ep3.md) | E085: builds for firmware 1.6 that turn off a broken stabiliser and add a Portra 400 look, tested on a camera by their author. |
 | [Olympus PEN E-P7](ep7.md) | E142: original Caduceus project and a documented Ghidra/REA setup. |
+| [Olympus PEN E-PL2](epl2.md) | E081: focus peaking for firmware 1.4, tried on one camera by its author. |
 | [Olympus PEN E-PL3](epl3.md) | E086: one card-loaded plugin project for firmware 1.6, with camera results reported by its developers; addresses do not carry over to other bodies. |
 | [Olympus PEN E-PL8](epl8.md) | E126: film looks and film-style effects in the Art Filter slots for firmware 1.1. |
 | [Olympus PEN E-PM2](epm2.md) | E101, TruePic VI (2012): one camera-tested mod; its addresses and edits do not carry over to newer bodies. |
-| [OM SYSTEM OM-1](om1.md) | The original OM-1, with an experimental star tracker for firmware 1.9 that its author ran on their own camera. |
+| [OM SYSTEM OM-1](om1.md) | E143: the original OM-1, with a colour wheel and wide photo shapes that are partly tested, and an experimental star tracker, all for firmware 1.9. |
 | [OM SYSTEM OM-1 Mark II](om1-ii.md) | E146: TruePic X platform comparisons, emulator coverage and Discord firmware research leads, and an experimental star tracker for 1.3. |
 | [OM SYSTEM OM-3](om3.md) | E147: advanced Caduceus work, other modifications and an established research notebook. |
 | [OM SYSTEM OM-5](om5.md) | Original E144: several projects have distinct experiments. Mark II results do not apply. |
 | [OM SYSTEM OM-5 Mark II](om5-ii.md) | E148: Caduceus Studio runs from the SD card on OMKit as a test version; original OM-5 work is separate. |
 | [Olympus PEN-F](pen-f.md) | E122: foundational HSL research; exact internal build identity matters. |
+| [OM SYSTEM Tough TG-7](tg7.md) | E145: a compact camera, with an experimental manual exposure mode for firmware 1.1. |
 
 If the model/generation is ambiguous, ask before applying target-specific information. An absent listing means a catalogue gap.

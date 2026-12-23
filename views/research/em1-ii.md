@@ -13,6 +13,8 @@ E125 · Stock firmware 3.7 · build 3700
 ## Projects and repositories
 
 - [em1II-final-mod](../projects/em1-ii-final-mod.md#for-em1-ii) · [Repository or project home](https://github.com/Rezurmas/em1ii-final-mod)
+- [EM12 Firmware](../projects/em12-firmware.md#for-em1-ii) · [Repository or project home](https://github.com/jinl1874/em12-firmware)
+- [E-M1 Mark II firmware hack](../projects/em1-ii-firmware-hack.md#for-em1-ii) · [Repository or project home](https://github.com/muen-labs/em1-2-firmware-hack)
 
 ## Claims and test evidence { #evidence }
 

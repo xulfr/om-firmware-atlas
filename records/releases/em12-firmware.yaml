@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: release
+  id: release.em12-firmware.v1.5.2
+  project_id: project.em12-firmware
+  tag: v1.5.2
+  title: v1.5.2
+  date: '2026-12-18'
+  prerelease: false
+  camera_ids:
+  - camera.em1-ii
+  highlights:
+  - Digital crop from 1.2x to 2x on a button
+  - AF-ON button function
+  - Nine shutter sounds joined with the colour wheel version
+  warning: Unofficial, and only for the E-M1 Mark II. The newer 1.6.0 alpha is marked unstable and untested on a camera.
+  source_ref: source.em12-firmware.v152

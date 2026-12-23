@@ -18,6 +18,8 @@ E147 · Stock firmware 1.1 · build 1100
 - [OM-Emu](../projects/om-emu.md#for-om3) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [OM-3 downstream experiments](../projects/camera-stuff.md#for-om3) · [Repository or project home](https://github.com/fernandezk26/camera-stuff)
 - [Historical manual update research](../projects/manual-update.md#for-om3) · [Repository or project home](https://github.com/iKenndac/om-1-manual-firmware-install)
+- [Nostalgia-OM](../projects/nostalgia-om.md#for-om3) · [Repository or project home](https://github.com/SengokuCola/Nostalgia-OM)
+- [OM-3 Minigames](../projects/om3-minigame.md#for-om3) · [Repository or project home](https://github.com/WaltNara/om3-minigame)
 
 ## Claims and test evidence { #evidence }
 

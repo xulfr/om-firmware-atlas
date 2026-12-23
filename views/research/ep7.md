@@ -18,6 +18,7 @@ E142 · Stock firmware 1.1 · build 1100
 - [OM-Emu](../projects/om-emu.md#for-ep7) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-ep7) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
 - [om-usb](../projects/om-usb.md#for-ep7) · [Repository or project home](https://github.com/r-hg/om-usb)
+- [EP7HSL](../projects/ep7hsl.md#for-ep7) · [Repository or project home](https://github.com/JDui/oly_fw_analysis_ep7)
 
 ## Claims and test evidence { #evidence }
 

@@ -18,4 +18,5 @@ records:
   - E086
   project_ids:
   - project.fovea
+  - project.epl3-research
   coverage: initial-review

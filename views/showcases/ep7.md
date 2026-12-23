@@ -6,6 +6,8 @@
 
 - [Caduceus for E-P7](../cameras/ep7.md#caduceus-ep7){ #caduceus-ep7 }
 
+- [EP7HSL](../cameras/ep7.md#ep7hsl){ #ep7hsl }
+
 - [db firmware / om-c-firmware](../cameras/ep7.md#db-firmware){ #db-firmware }
 
 - [om-usb](../cameras/ep7.md#om-usb){ #om-usb }

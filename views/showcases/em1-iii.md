@@ -7,3 +7,5 @@
 - [E-M1 Mark III Mod Builder](../cameras/em1-iii.md#em1-iii-mod-builder){ #em1-iii-mod-builder }
 
 - [db firmware / om-c-firmware](../cameras/em1-iii.md#db-firmware){ #db-firmware }
+
+- [open-em1m3](../cameras/em1-iii.md#open-em1m3){ #open-em1m3 }

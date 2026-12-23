@@ -12,7 +12,7 @@ Model E146
 <span id="features"></span><span id="projects"></span>
 
 
-There is no finished firmware release to download for this camera yet. [See what is being worked on](#in-development).
+No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
 ## In development { #in-development }
 

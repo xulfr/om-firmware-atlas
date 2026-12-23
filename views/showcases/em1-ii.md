@@ -4,4 +4,8 @@
 
 [Mods and installation](../cameras/em1-ii.md)
 
+- [E-M1 Mark II firmware hack](../cameras/em1-ii.md#em1-ii-firmware-hack){ #em1-ii-firmware-hack }
+
+- [EM12 Firmware](../cameras/em1-ii.md#em12-firmware){ #em12-firmware }
+
 - [em1II-final-mod](../cameras/em1-ii.md#em1-ii-final-mod){ #em1-ii-final-mod }

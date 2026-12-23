@@ -18,4 +18,5 @@ records:
   - E068
   project_ids:
   - project.pen-ep-mods
+  - project.nostalgia-om
   coverage: initial-review

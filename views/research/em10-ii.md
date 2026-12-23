@@ -17,6 +17,7 @@ E120 · Stock firmware 1.4 · build 1400
 - [OM-Emu](../projects/om-emu.md#for-em10-ii) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [db firmware / om-c-firmware](../projects/db-firmware.md#for-em10-ii) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
 - [Caduceus for E-M10 Mark II](../projects/caduceus-em10-ii.md#for-em10-ii) · [Repository or project home](https://github.com/jbierling/Caduceus-EM10II)
+- [fenykl film recipes](../projects/fenykl-film-recipes.md#for-em10-ii) · [Repository or project home](https://github.com/Jakob-zett/fenykl-film-recipes)
 
 ## Claims and test evidence { #evidence }
 

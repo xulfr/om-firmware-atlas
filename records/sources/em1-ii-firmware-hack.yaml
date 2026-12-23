@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em1-ii-firmware-hack.readme
+  title: E-M1 Mark II firmware hack overview
+  summary: Three builds with their test state, install steps and what was not carried over.
+  source_kind: github-file
+  repo_id: repo.muen-labs-em1-2-firmware-hack
+  path: README.md
+  commit: 5b75803ecaacb563c5bac3a38a52c134f1d27099
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em1-ii-firmware-hack.notes
+  title: E-M1 Mark II port notes
+  summary: What was tried when moving EM12 Firmware features to another base.
+  source_kind: github-file
+  repo_id: repo.muen-labs-em1-2-firmware-hack
+  path: docs/port-notes.md
+  commit: 5b75803ecaacb563c5bac3a38a52c134f1d27099
+  last_reviewed: '2026-12-23'

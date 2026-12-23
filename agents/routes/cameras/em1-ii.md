@@ -8,11 +8,13 @@ Exact ID: `camera.em1-ii`. Codes: E125. [Human status view](../../../views/camer
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1-ii.yaml](../../../records/cameras/em1-ii.yaml) | Identity and aliases | 459 | ~115 |
+| [em1-ii.yaml](../../../records/cameras/em1-ii.yaml) | Identity and aliases | 518 | ~130 |
 | [em1-ii-3700.yaml](../../../records/firmware/em1-ii/em1-ii-3700.yaml) | E-M1 II firmware 3.7, build 3700 | 557 | ~140 |
 
 ## Existing project homes
 
 - [em1II-final-mod](../projects/em1-ii-final-mod.md): Ten menu, button and movie changes for the E-M1 Mark II on 3.7, applied to your own copy of the official file.
+- [EM12 Firmware](../projects/em12-firmware.md): Colour wheel, XPan format, eight switchable looks, shutter sounds and digital crop for the E-M1 Mark II on 3.7. In Chinese.
+- [E-M1 Mark II firmware hack](../projects/em1-ii-firmware-hack.md): em1II-final-mod with a red frame while recording, for the E-M1 Mark II on 3.7, plus two experiments based on EM12 Firmware.
 
 Then choose the [task topic](../topics/index.md). Read exact upstream sections only as needed. Do not transfer test results between models or packages.

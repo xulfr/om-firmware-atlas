@@ -18,4 +18,6 @@ records:
   - E125
   project_ids:
   - project.em1-ii-final-mod
+  - project.em12-firmware
+  - project.em1-ii-firmware-hack
   coverage: initial-review

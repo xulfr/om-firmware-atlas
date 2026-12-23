@@ -211,6 +211,40 @@ Latest: v1.0, 19 Dec 2026
 
 <div class="project-card" markdown="1">
 
+[EPL2 Mod](epl2-mod.md){ .card-title }
+
+Focus peaking for the PEN E-PL2.
+
+Focus peaking
+{ .card-features }
+
+For: PEN E-PL2
+{ .card-cameras }
+
+Latest: v0.1.0-beta.3 (pre-release), 19 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[EM12 Firmware](em12-firmware.md){ .card-title }
+
+The widest set of extras for the OM-D E-M1 Mark II.
+
+XPan 65:24 · 12-colour wheel · Looks on a button
+{ .card-features }
+
+For: OM-D E-M1 Mark II
+{ .card-cameras }
+
+Latest: v1.5.2, 18 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [E-M1 Panasonic Dual I.S.](em1-dual-is.md){ .card-title }
 
 Body and lens stabilisation together with Panasonic lenses on the original OM-D E-M1.
@@ -279,6 +313,40 @@ Latest: dbv0.5.0.a, 15 Dec 2026
 
 <div class="project-card" markdown="1">
 
+[Nostalgia-OM](nostalgia-om.md){ .card-title }
+
+A film darkroom inside the OM-3, with a film box and a browser workbench.
+
+Physical films · Film box · Sensor-shift composites
+{ .card-features }
+
+For: OM-3, PEN E-P1
+{ .card-cameras }
+
+Latest: v0.8.0 (pre-release), 14 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[open-em1m3](open-em1m3.md){ .card-title }
+
+Eight film looks on a dial for the OM-D E-M1 Mark III.
+
+Eight film looks · Look converter for Windows · Look preview for Windows
+{ .card-features }
+
+For: OM-D E-M1 Mark III
+{ .card-cameras }
+
+Latest: v1.6.1-lut, 13 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [E-M1X Stage13](em1x-stage13.md){ .card-title }
 
 Six looks, longer video and wider focus stacking for the OM-D E-M1X.
@@ -290,6 +358,23 @@ For: OM-D E-M1X
 { .card-cameras }
 
 Latest: v2.3.0, 13 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[EP7HSL](ep7hsl.md){ .card-title }
+
+Colour, dynamic range and handheld stacking for the PEN E-P7.
+
+Hue, strength and lightness wheel · Flash link · Automatic dynamic range
+{ .card-features }
+
+For: PEN E-P7
+{ .card-cameras }
+
+Latest: ep7hsl-052 (pre-release), 12 Dec 2026
 { .card-meta }
 
 </div>
@@ -381,6 +466,40 @@ Mod
 
 <div class="project-card" markdown="1">
 
+[fenykl film recipes](fenykl-film-recipes.md){ .card-title }
+
+Film recipes on one button for the OM-D E-M10 Mark II.
+
+Twelve recipes · One-button switching · Recipe name in the photo
+{ .card-features }
+
+For: OM-D E-M10 Mark II
+{ .card-cameras }
+
+Mod
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[TG-7 Unlocked](tg7-unlocked.md){ .card-title }
+
+Full manual exposure for the Tough TG-7.
+
+Manual exposure · Lasting focus peaking
+{ .card-features }
+
+For: Tough TG-7
+{ .card-cameras }
+
+Mod
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [OM-3 downstream experiments](camera-stuff.md){ .card-title }
 
 A downstream OM-3 fork for trying fixes before sending them upstream.
@@ -389,6 +508,40 @@ For: OM-3
 { .card-cameras }
 
 Experimental fork
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[OM-3 Minigames](om3-minigame.md){ .card-title }
+
+Games, shutter sounds and in-camera photo enlargement for the OM-3.
+
+Five games · Shutter sounds · Enhance 2x
+{ .card-features }
+
+For: OM-3
+{ .card-cameras }
+
+Mod
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[OM-1 colour profiles](om1-color-profiles.md){ .card-title }
+
+A colour wheel and wide photo shapes for the original OM-1.
+
+Colour wheel · 5:4, XPan and 21:9 shapes
+{ .card-features }
+
+For: OM-1
+{ .card-cameras }
+
+Mod
 { .card-meta }
 
 </div>
@@ -420,6 +573,40 @@ Film looks · Film-style effects
 { .card-features }
 
 For: PEN E-PL8
+{ .card-cameras }
+
+Mod
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[E-M10 Mark III battery icon fix](em10-iii-battery-icon.md){ .card-title }
+
+Clean HDMI video from the OM-D E-M10 Mark III.
+
+No full-battery icon
+{ .card-features }
+
+For: OM-D E-M10 Mark III
+{ .card-cameras }
+
+Mod
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[E-M1 Mark II firmware hack](em1-ii-firmware-hack.md){ .card-title }
+
+A red frame around the screen while the E-M1 Mark II records.
+
+Red recording frame · English labels for EM12 Firmware
+{ .card-features }
+
+For: OM-D E-M1 Mark II
 { .card-cameras }
 
 Mod
@@ -489,6 +676,23 @@ Research
 
 <div class="project-card" markdown="1">
 
+[EM10-OpenFW](em10-openfw.md){ .card-title }
+
+An open firmware experiment for the original OM-D E-M10, on a computer only.
+
+Minimal open firmware · Camera demo
+{ .card-features }
+
+For: OM-D E-M10 (Mark I)
+{ .card-cameras }
+
+Latest: v0.0.1-dev (pre-release), 20 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [E-M1 Capture (omcap)](omcap.md){ .card-title }
 
 Control the original E-M1 from your computer, with no firmware change.
@@ -540,6 +744,23 @@ Latest: alpha-20261017 (pre-release), 18 Oct 2026
 
 <div class="project-card" markdown="1">
 
+[preflash-mn103](preflash-mn103.md){ .card-title }
+
+Find firmware mistakes on your computer before they reach the camera.
+
+Checks before flashing · Self-test
+{ .card-features }
+
+For: OM-D E-M5 Mark III
+{ .card-cameras }
+
+Tool
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [om-emu additions (patch set)](om-emu-additions.md){ .card-title }
 
 Extra screen layers and crash checks for om-emu, as patch files.
@@ -551,6 +772,23 @@ For: OM-D E-M5 Mark III
 { .card-cameras }
 
 Tool
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[em10-fw](em10-fw.md){ .card-title }
+
+A deep look inside the original OM-D E-M10, with plugins that load from the SD card.
+
+SD card plugins · Capture plugins · System emulator
+{ .card-features }
+
+For: OM-D E-M10 (Mark I)
+{ .card-cameras }
+
+Research
 { .card-meta }
 
 </div>
@@ -602,6 +840,40 @@ For: OM-5, OM-3
 { .card-cameras }
 
 Reference
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[E-PL3 firmware research](epl3-research.md){ .card-title }
+
+A reference map of the PEN E-PL3 firmware that anyone can check.
+
+Firmware map · Checker
+{ .card-features }
+
+For: PEN E-PL3
+{ .card-cameras }
+
+Research
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[E-M10 Mark I documentation](em10-mk1-docs.md){ .card-title }
+
+Reference documents for the inside of the original OM-D E-M10.
+
+Firmware reference · USB and Wi-Fi reference
+{ .card-features }
+
+For: OM-D E-M10 (Mark I)
+{ .card-cameras }
+
+Research
 { .card-meta }
 
 </div>

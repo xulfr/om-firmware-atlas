@@ -33,7 +33,7 @@ Unofficial firmware builder; flashing modified firmware is at your own risk, and
 
 <div class="install-facts" markdown="1">
 
-- **Easiest: download a program and follow the steps.** A Windows or macOS computer, a charged battery and an SD card. You download an app and tick the changes you want. The app is unsigned, so your computer will warn you.
+- **Easiest: download it and follow the steps.** A Windows or macOS computer, a charged battery and an SD card. You download an app and tick the changes you want. The app is unsigned, so your computer will warn you.
 - **Going back to stock.** Build again in the app with no changes ticked, then update the camera from the card the same way. [Steps for going back](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md#install-on-the-camera)
 
 </div>
@@ -82,6 +82,44 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 </details>
 
 [Full project details](../projects/db-firmware.md#for-em1-iii)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
+## open-em1m3 { #open-em1m3 }
+
+**Includes camera firmware files.** This project's repository or downloads contain Olympus or OM SYSTEM firmware. The Atlas links to it for the work it documents and doesn't endorse sharing firmware.
+{ .install-note }
+
+Eight film looks, Look converter for Windows, Look preview for Windows.
+
+**v1.6.1-lut** · Stock firmware 1.6
+{ .release-scope }
+
+No camera test recorded for this release.
+
+Unofficial, and only for the E-M1 Mark III on 1.6. The changelog describes menu crashes that this version is meant to fix.
+{ .release-warning }
+
+[Install guide](https://github.com/Cribug2022/open-em1m3/blob/main/README.md#5-flashing){ .btn .btn-primary } · [Release notes & files](https://github.com/Cribug2022/open-em1m3/releases/tag/v1.6.1-lut)
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download it and follow the steps.** A charged battery and an SD card. The project offers a finished file, so nothing has to be built. Read its safety rules first.
+- **Going back to stock.** Rename the official 1.6 file as the guide says, copy it to the card and update the same way. [Steps for going back](https://github.com/Cribug2022/open-em1m3/blob/main/README.md#5-flashing)
+
+</div>
+
+<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+
+- **Eight film looks.** Looks from the SD card, switched while shooting, with a short name on the screen.
+- **Look converter for Windows.** Turns .cube files and Lightroom presets into files for the card.
+- **Look preview for Windows.** Shows looks on your own photo, side by side or as a grid.
+
+</details>
+
+[Full project details](../projects/open-em1m3.md#for-em1-iii)
 
 </section>
 

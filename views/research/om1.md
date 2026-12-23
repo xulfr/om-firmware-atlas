@@ -2,6 +2,9 @@
 
 # OM SYSTEM OM-1 research
 
+E143 · Stock firmware 1.9 · build 1900
+{ .facts }
+
 [Mods & installation for this camera](../cameras/om1.md)
 
 [Firmware & platform](#platform) · [Findings & tests](#evidence) · [Projects & tools](#projects-and-repositories)
@@ -10,6 +13,7 @@
 ## Projects and repositories
 
 - [OM Startrack](../projects/om-startrack.md#for-om1) · [Repository or project home](https://github.com/kingoflolz/om-startrack)
+- [OM-1 colour profiles](../projects/om1-color-profiles.md#for-om1) · [Repository or project home](https://github.com/BlueRibbonBeer/om1-color-profiles)
 
 ## Claims and test evidence { #evidence }
 
@@ -17,12 +21,15 @@ No feature-level assertion is catalogued yet. This is a coverage gap, not a find
 
 ## Firmware and technical reference { #platform }
 
-No stock firmware build is catalogued for this camera.
+### OM-1 firmware 1.9, build 1900
+
+[File identity, platform and stock features](../firmware/om1-1900.md)
 
 [Community and discussion](../../docs/community.md){ #talk }
 
 ## Sources and record
 
 - [OM Startrack overview](../sources/startrack.readme.md)
+- [OM-1 colour profiles overview and build](../sources/om1-color-profiles.readme.md)
 
 [Canonical record](../../records/cameras/om1.yaml) · Substantively reviewed: 2026-12-23.

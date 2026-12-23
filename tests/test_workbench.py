@@ -59,7 +59,7 @@ class CatalogueTests(unittest.TestCase):
             self.assertEqual([t['id'] for t in catalog.select(cameras_wanted=[wanted])], ['om5-ii-1100'])
         self.assertEqual([t['id'] for t in catalog.select(cameras_wanted=['E140'])], ['em10-iv-1100'])
         with self.assertRaises(WorkbenchError):
-            catalog.select(cameras_wanted=['OM-1'])  # no firmware record: reported, not guessed
+            catalog.select(cameras_wanted=['E-PL7'])  # no firmware record: reported, not guessed
 
     def test_seeds_only_make_functions_of_documented_entries(self):
         for seed in catalog.seeds('em5-iii-1700'):
@@ -367,9 +367,9 @@ class MentionScopeTests(unittest.TestCase):
 
     def test_path_names_the_body(self):
         for path, camera in (('fw/om5ii/layout.ld', 'camera.om5-ii'), ('fw/om5/layout.ld', 'camera.om5'),
-                             ('src/om5m2/fw.ld', 'camera.om5-ii'), ('maps/E143.json', '')):
+                             ('src/om5m2/fw.ld', 'camera.om5-ii'), ('maps/E133.json', '')):
             self.assertEqual(self.scan('0x60000001', path), [('0x60000001', camera, 'camera')], path)
-        self.assertEqual(self.scan('0x60000001', 'E143.md', ['camera.om3']), [('0x60000001', 'camera.om3', 'camera')])
+        self.assertEqual(self.scan('0x60000001', 'E133.md', ['camera.om3']), [('0x60000001', 'camera.om3', 'camera')])
 
     def test_long_lines_show_the_address(self):
         line = 'x' * 5000 + ' 0x60000001 ' + 'y' * 5000

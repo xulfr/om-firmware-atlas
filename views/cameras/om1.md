@@ -2,6 +2,9 @@
 
 # OM SYSTEM OM-1
 
+Model E143
+{ .camera-id }
+
 <span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
 
 [Developer research for this camera](../research/om1.md)
@@ -9,9 +12,32 @@
 <span id="features"></span><span id="projects"></span>
 
 
-There is no finished firmware release to download for this camera yet. [See what is being worked on](#in-development).
+No firmware release is published for this camera yet. [See what is being worked on](#in-development).
+
+**[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
+{ .install-note }
 
 ## In development { #in-development }
+
+### OM-1 colour profiles { #om1-color-profiles }
+
+A colour wheel and wide photo shapes for the original OM-1.
+
+- **Colour wheel.** Five profiles, each with its own strength for 12 colours.
+- **5:4, XPan and 21:9 shapes.** Extra choices in Image Aspect with frame lines on both screens. Saved photos are not yet confirmed.
+
+No release is published, so you build this yourself.
+
+[Install guide](https://github.com/BlueRibbonBeer/om1-color-profiles/blob/main/README.md){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You need the official 1.9 file already, then you run one command. The guide is in Chinese.
+- **Going back to stock.** Keep the official 1.9 file. The guide does not describe going back.
+
+</div>
+
+[Full project details](../projects/om1-color-profiles.md#for-om1)
 
 ### OM Startrack { #om-startrack }
 

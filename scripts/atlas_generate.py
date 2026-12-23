@@ -238,7 +238,7 @@ def project_target(origin, project, camera_id=None):
 
 
 EFFORT_LABELS = {
-    "easy": "Easiest: download a program and follow the steps",
+    "easy": "Easiest: download it and follow the steps",
     "some-setup": "Some setup: install a tool or find a file first",
     "expert": "For experienced users: build it yourself in a terminal",
 }
@@ -432,7 +432,7 @@ def camera_showcase(origin, camera, mods, observations, records):
     if any(not release_limit(release, camera_id) for _, release in released):
         text += risk_note(origin)
     if not released:
-        text += "\nThere is no finished firmware release to download for this camera yet."
+        text += "\nNo firmware release is published for this camera yet."
         highlights = research_highlights(origin, camera, mods, records)
         nearest = "#in-development" if mods else "#research-highlights" if highlights else ""
         text += f" [See what is being worked on]({nearest}).\n" if nearest else "\n"
@@ -510,7 +510,9 @@ def camera_showcase(origin, camera, mods, observations, records):
                 text += "".join(f"- **{cell(f['name'])}.** {f['summary']}\n" for f in features[:4]) + "\n"
                 if picture := camera_picture(project, camera_id):
                     text += picture_markdown(origin, picture)
-                text += "No release is published, so you build this yourself.\n\n"
+                text += firmware_note(records, project)
+                text += ("No release page is published. The install guide says where to get the file.\n\n" if guide["effort"] == "easy"
+                         else "No release is published, so you build this yourself.\n\n")
                 text += f"[Install guide]({guide['url']}){{ .btn .btn-ghost }}\n\n" + install_details(guide)
             text += f"[Full project details]({project_target(origin, project, camera_id)})"
             for request in testing_requests(project):

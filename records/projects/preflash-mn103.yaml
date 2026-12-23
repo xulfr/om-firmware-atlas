@@ -1,0 +1,47 @@
+schema_version: 1
+records:
+- type: project
+  id: project.preflash-mn103
+  title: preflash-mn103
+  summary: Checks a modified E-M5 Mark III 1.7 update for known start-up faults before it goes on a camera.
+  source_refs:
+  - source.preflash-mn103.readme
+  - source.preflash-mn103.checks
+  - source.preflash-mn103.hooks
+  topics:
+  - patching
+  - platform
+  last_reviewed: '2026-12-23'
+  url: https://github.com/nsud-dev/preflash-mn103
+  kind: tool
+  camera_ids:
+  - camera.em5-iii
+  contribution_home: https://github.com/nsud-dev/preflash-mn103/issues
+  related_projects:
+  - project.em5-iii-notes
+  - project.om-emu-additions
+  - project.ghidra-mn103
+  status_summary: A self-test covers 12 of the 16 checks. It supports the E-M5 Mark III on 1.7 only. The newest commit is
+    from 2026-12-14.
+  tagline: Find firmware mistakes on your computer before they reach the camera.
+  description:
+  - It compares your build with your own stock 1.7 file and looks for 16 kinds of mistake that have stopped cameras from
+    starting or made them hang.
+  - The report says what passed, what to look at and what must be fixed. A pass does not prove that a build is safe.
+  - It is for people who write firmware changes, and comes from the author of the E-M5 Mark III notes.
+  maintainers:
+  - label: nsud-dev
+    url: https://github.com/nsud-dev
+  features:
+  - name: Checks before flashing
+    summary: Sixteen checks on checksums, start-up code, memory use and unsafe instructions.
+    camera_ids:
+    - camera.em5-iii
+    status: released
+    source_ref: source.preflash-mn103.readme
+  - name: Self-test
+    summary: Breaks a stock file in memory in known ways to show that the checks notice.
+    camera_ids:
+    - camera.em5-iii
+    status: released
+    source_ref: source.preflash-mn103.readme

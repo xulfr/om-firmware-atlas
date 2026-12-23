@@ -58,6 +58,44 @@ Eight Standard 1.2 looks, rendered by the Control Panel's preview. The preview a
 
 <section class="model-panel" markdown="1">
 
+## EP7HSL { #ep7hsl }
+
+**Includes camera firmware files.** This project's repository or downloads contain Olympus or OM SYSTEM firmware. The Atlas links to it for the work it documents and doesn't endorse sharing firmware.
+{ .install-note }
+
+Hue, strength and lightness wheel, Flash link, Automatic dynamic range.
+
+**ep7hsl-052 (pre-release)** · Stock firmware 1.1
+{ .release-scope }
+
+No camera test recorded for this release.
+
+Trial version. An abnormal update can leave a camera that does not start, and going back depends on the card update still working.
+{ .release-warning }
+
+[Install guide](https://github.com/JDui/oly_fw_analysis_ep7/blob/EP7/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/JDui/oly_fw_analysis_ep7/releases/tag/ep7hsl-052)
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download it and follow the steps.** A charged battery and an SD card. The project offers a finished package, so nothing has to be built. The steps are in Chinese.
+- **Going back to stock.** The package also holds an official 1.1 update. Copy it to the card and update the same way.
+
+</div>
+
+<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+
+- **Hue, strength and lightness wheel.** Three settings for each colour, stored with COLOR 1 to 4.
+- **Flash link.** Raising the flash switches from the silent shutter to one that can use flash.
+- **Automatic dynamic range.** Lifts shadows and softens highlights in the JPEG. RAW files are not changed.
+
+</details>
+
+[Full project details](../projects/ep7hsl.md#for-ep7)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
 ## db firmware / om-c-firmware { #db-firmware }
 
 OM-5 Mark II interface port, Panasonic aperture rings, Quasi-LUT and DBLink.

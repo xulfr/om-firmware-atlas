@@ -101,6 +101,27 @@ No release is published, so you build this yourself.
 
 [Full project details](../projects/fenykl.md#for-em10-ii)
 
+### fenykl film recipes { #fenykl-film-recipes }
+
+Film recipes on one button for the OM-D E-M10 Mark II.
+
+- **Twelve recipes.** Kodachrome 64, Portra 400, Tri-X 400 and others, each with its own grain and toning.
+- **One-button switching.** A button function steps through the recipes and shows the name in the viewfinder.
+- **Recipe name in the photo.** An option writes the recipe's name in the photo's Artist field.
+
+No release is published, so you build this yourself.
+
+[Install guide](https://github.com/Jakob-zett/fenykl-film-recipes/blob/film-recipes/docs/film-recipes.md#setup){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **For experienced users: build it yourself in a terminal.** Linux, developer tools, a charged battery and an SD card. You install the fenykl loader first, then build the plugin from your own firmware files.
+- **Going back to stock.** Take the plugin file off the card to turn the recipes off. To remove the loader, copy the official 1.4 file to the card and update the same way.
+
+</div>
+
+[Full project details](../projects/fenykl-film-recipes.md#for-em10-ii)
+
 ### fovea { #fovea }
 
 Partial and without an install guide. The main plugin builds for the E-M10 Mark II 1.4 with the settings page, battery percentage, focus meter and pre-capture; the film looks are E-PL3 only. For this body the upstream fenykl is the maintained project.

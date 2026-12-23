@@ -8,7 +8,7 @@ Exact ID: `camera.em10-ii`. Codes: E120. [Human status view](../../../views/came
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em10-ii.yaml](../../../records/cameras/em10-ii.yaml) | Identity and aliases | 645 | ~162 |
+| [em10-ii.yaml](../../../records/cameras/em10-ii.yaml) | Identity and aliases | 677 | ~170 |
 | [em10-ii-1400.yaml](../../../records/firmware/em10-ii/em10-ii-1400.yaml) | E-M10 Mark II firmware 1.4, build 1400 | 716 | ~179 |
 
 ## Existing project homes
@@ -18,6 +18,7 @@ Exact ID: `camera.em10-ii`. Codes: E120. [Human status view](../../../views/came
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
 - [db firmware / om-c-firmware](../projects/db-firmware.md): Release-centred controls, localisation and other modifications.
 - [Caduceus for E-M10 Mark II](../projects/caduceus-em10-ii.md): An experimental Caduceus port for the E-M10 Mark II on 1.4 with 30 film looks and help for manual lenses.
+- [fenykl film recipes](../projects/fenykl-film-recipes.md): Twelve film recipes on one button for the E-M10 Mark II on 1.4, as an add-on for fenykl.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 

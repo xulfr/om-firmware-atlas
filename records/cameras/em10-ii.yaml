@@ -23,4 +23,5 @@ records:
   - project.om-emu
   - project.db-firmware
   - project.caduceus-em10-ii
+  - project.fenykl-film-recipes
   coverage: initial-review

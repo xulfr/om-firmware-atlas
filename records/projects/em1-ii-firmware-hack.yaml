@@ -1,0 +1,56 @@
+schema_version: 1
+records:
+- type: project
+  id: project.em1-ii-firmware-hack
+  title: E-M1 Mark II firmware hack
+  summary: em1II-final-mod with a red frame while recording, for the E-M1 Mark II on 3.7, plus two experiments based on
+    EM12 Firmware.
+  source_refs:
+  - source.em1-ii-firmware-hack.readme
+  - source.em1-ii-firmware-hack.notes
+  topics:
+  - display
+  - capture
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/muen-labs/em1-2-firmware-hack
+  kind: mod
+  camera_ids:
+  - camera.em1-ii
+  contribution_home: https://github.com/muen-labs/em1-2-firmware-hack/issues
+  related_projects:
+  - project.em1-ii-final-mod
+  - project.em12-firmware
+  status_summary: The red frame build was confirmed on the owner's camera on 2026-12-22. The English-label build had an
+    autofocus problem on a camera, and the shutter sound build was run in an emulator only.
+  install_guides:
+  - camera_id: camera.em1-ii
+    firmware_id: firmware.em1-ii-3700
+    url: https://github.com/muen-labs/em1-2-firmware-hack/blob/main/README.md
+    effort: easy
+    needs: A charged battery and an SD card. The project offers a finished file, so nothing has to be built. Use only the
+      build marked camera-confirmed.
+    going_back: Keep an official 3.7 file on a card before you start. The guide does not give steps for going back.
+    checked_on: '2026-12-23'
+  tagline: A red frame around the screen while the E-M1 Mark II records.
+  description:
+  - The recommended build takes version 2 of em1II-final-mod and adds a thin red border that appears on its own while a
+    movie is being recorded.
+  - 'Two other builds are experiments: EM12 Firmware 1.6.0 with English labels, and shutter sounds on the version 2 base.
+    The owner saw continuous autofocus problems with the first and went back.'
+  maintainers:
+  - label: muen-labs
+    url: https://github.com/muen-labs
+  features:
+  - name: Red recording frame
+    summary: A thin red border on the screen while a movie is being recorded.
+    camera_ids:
+    - camera.em1-ii
+    status: released
+    source_ref: source.em1-ii-firmware-hack.readme
+  - name: English labels for EM12 Firmware
+    summary: Version 1.6.0 with English menu text. Continuous autofocus did not work properly on the owner's camera.
+    camera_ids:
+    - camera.em1-ii
+    status: research
+    source_ref: source.em1-ii-firmware-hack.readme

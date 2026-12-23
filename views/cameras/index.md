@@ -26,6 +26,8 @@ Choose your exact model to see its firmware projects and release status.
 
 [OM-D E-M10 Mark II · E120](em10-ii.md){ data-names="Olympus OM-D E-M10 Mark II|E-M10 II|E-M10 Mark II|E-M10II|EM10II|E120|E120" }
 
+[OM-D E-M10 Mark III · E130](em10-iii.md){ data-names="Olympus OM-D E-M10 Mark III|E-M10 III|E-M10 Mark III|E-M10III|EM10III|E130|E130" }
+
 [OM-D E-M10 Mark IV · E140](em10-iv.md){ data-names="Olympus OM-D E-M10 Mark IV|E-M10 IV|E-M10 Mark IV|EM10IV|E140|E140" }
 
 [OM-D E-M1X · E134](em1x.md){ data-names="Olympus OM-D E-M1X|E-M1X|EM1X|E134|E134" }
@@ -44,13 +46,15 @@ Choose your exact model to see its firmware projects and release status.
 
 [PEN E-P7 · E142](ep7.md){ data-names="Olympus PEN E-P7|E-P7|EP7|PEN E-P7|E142|E142" }
 
+[PEN E-PL2 · E081](epl2.md){ data-names="Olympus PEN E-PL2|E-PL2|EPL2|PEN Lite E-PL2|E081|E081" }
+
 [PEN E-PL3 · E086](epl3.md){ data-names="Olympus PEN E-PL3|E-PL3|PEN Lite E-PL3|EPL3|E086|E086" }
 
 [PEN E-PL8 · E126](epl8.md){ data-names="Olympus PEN E-PL8|E-PL8|EPL8|PEN Lite E-PL8|E126|E126" }
 
 [PEN E-PM2 · E101](epm2.md){ data-names="Olympus PEN E-PM2|E-PM2|PEN mini E-PM2|EPM2|E101|E101" }
 
-[OM-1](om1.md){ data-names="OM SYSTEM OM-1|OM-1|OM1|OM-1 Mark I" }
+[OM-1 · E143](om1.md){ data-names="OM SYSTEM OM-1|OM-1|OM1|OM-1 Mark I|E143|E143" }
 
 [OM-1 Mark II · E146](om1-ii.md){ data-names="OM SYSTEM OM-1 Mark II|OM-1 II|OM-1 Mark II|OM1II|E146|E146" }
 
@@ -61,6 +65,8 @@ Choose your exact model to see its firmware projects and release status.
 [OM-5 Mark II · E148](om5-ii.md){ data-names="OM SYSTEM OM-5 Mark II|OM-5 II|OM5|OM5II|E148|E148" }
 
 [PEN-F · E122](pen-f.md){ data-names="Olympus PEN-F|PEN-F|PENF|E122|E122" }
+
+[Tough TG-7 · E145](tg7.md){ data-names="OM SYSTEM Tough TG-7|TG-7|TG7|Tough TG-7|E145|E145" }
 
 </div>
 
@@ -74,12 +80,12 @@ Choose your exact model to see its firmware projects and release status.
 
 [OM-1](om1.md){ .card-title }
 
-
+E143
 { .model-code }
 
-The original OM-1, with an experimental star tracker for firmware 1.9 that its author ran on their own camera.
+E143: the original OM-1, with a colour wheel and wide photo shapes that are partly tested, and an experimental star tracker, all for firmware 1.9.
 
-1 mod or port, none released yet
+2 mods or ports, none released yet
 { .card-meta }
 
 </div>
@@ -107,7 +113,7 @@ E147
 
 E147: advanced Caduceus work, other modifications and an established research notebook.
 
-3 mods or ports, 2 with a release
+5 mods or ports, 3 with a release
 { .card-meta }
 
 </div>
@@ -136,6 +142,20 @@ E148
 E148: Caduceus Studio runs from the SD card on OMKit as a test version; original OM-5 work is separate.
 
 3 mods or ports, 3 with a release
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[Tough TG-7](tg7.md){ .card-title }
+
+E145
+{ .model-code }
+
+E145: a compact camera, with an experimental manual exposure mode for firmware 1.1.
+
+1 mod or port, none released yet
 { .card-meta }
 
 </div>
@@ -169,7 +189,7 @@ E125
 
 E125: ten everyday menu and button changes for firmware 3.7, tested on a camera by their author.
 
-1 mod or port, 1 with a release
+3 mods or ports, 2 with a release
 { .card-meta }
 
 </div>
@@ -183,7 +203,7 @@ E139
 
 E139: one mod builder for firmware 1.6; owner camera reports per mod, no Atlas evidence imported.
 
-2 mods or ports, 2 with a release · discovery only
+3 mods or ports, 3 with a release · discovery only
 { .card-meta }
 
 </div>
@@ -211,7 +231,21 @@ E120
 
 E120: a card-loaded plugin project for firmware 1.4, tested by its maintainer on one body, and a partial build in its fork fovea; distinct from the E-M10 Mark I and Mark IV.
 
-4 mods or ports, 1 with a release
+5 mods or ports, 1 with a release
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[OM-D E-M10 Mark III](em10-iii.md){ .card-title }
+
+E130
+{ .model-code }
+
+E130: one small display change for firmware 1.2 that cleans up HDMI video, tested on a camera by its author.
+
+1 mod or port, none released yet
 { .card-meta }
 
 </div>
@@ -301,7 +335,7 @@ E068
 
 E068: builds for firmware 1.4 that turn off a broken stabiliser and add film looks and focus peaking, tested on a camera by their author.
 
-1 mod or port, 1 with a release
+2 mods or ports, 2 with a release
 { .card-meta }
 
 </div>
@@ -343,7 +377,21 @@ E142
 
 E142: original Caduceus project and a documented Ghidra/REA setup.
 
-3 mods or ports, 3 with a release
+4 mods or ports, 4 with a release
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[PEN E-PL2](epl2.md){ .card-title }
+
+E081
+{ .model-code }
+
+E081: focus peaking for firmware 1.4, tried on one camera by its author.
+
+1 mod or port, 1 with a release
 { .card-meta }
 
 </div>

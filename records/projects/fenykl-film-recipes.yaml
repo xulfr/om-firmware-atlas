@@ -1,0 +1,63 @@
+schema_version: 1
+records:
+- type: project
+  id: project.fenykl-film-recipes
+  title: fenykl film recipes
+  summary: Twelve film recipes on one button for the E-M10 Mark II on 1.4, as an add-on for fenykl.
+  source_refs:
+  - source.fenykl-film-recipes.readme
+  - source.fenykl-film-recipes.recipes
+  topics:
+  - colour
+  - capture
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/Jakob-zett/fenykl-film-recipes
+  kind: mod
+  camera_ids:
+  - camera.em10-ii
+  contribution_home: https://github.com/Jakob-zett/fenykl-film-recipes/issues
+  related_projects:
+  - project.fenykl
+  - project.oly-fw-analysis
+  status_summary: Experimental. The author reports several test sessions on one E-M10 Mark II. The newest commit is from
+    2026-11-26.
+  install_guides:
+  - camera_id: camera.em10-ii
+    firmware_id: firmware.em10-ii-1400
+    url: https://github.com/Jakob-zett/fenykl-film-recipes/blob/film-recipes/docs/film-recipes.md#setup
+    effort: expert
+    needs: Linux, developer tools, a charged battery and an SD card. You install the fenykl loader first, then build the
+      plugin from your own firmware files.
+    going_back: Take the plugin file off the card to turn the recipes off. To remove the loader, copy the official 1.4 file
+      to the card and update the same way.
+    checked_on: '2026-12-23'
+  tagline: Film recipes on one button for the OM-D E-M10 Mark II.
+  description:
+  - Each press of a button moves to the next recipe, with colour, tone curve, grain and split toning set together. The recipe
+    name shows in the viewfinder and can be saved in the photo.
+  - It runs as a plugin of fenykl from the SD card. Take the plugin file off the card and the camera behaves as stock again.
+  - 'Building it takes work: two parts are made from your own firmware files and from Fujifilm files you download yourself,
+    so no finished plugin is offered.'
+  maintainers:
+  - label: Jakob-zett
+    url: https://github.com/Jakob-zett
+  features:
+  - name: Twelve recipes
+    summary: Kodachrome 64, Portra 400, Tri-X 400 and others, each with its own grain and toning.
+    camera_ids:
+    - camera.em10-ii
+    status: testing
+    source_ref: source.fenykl-film-recipes.recipes
+  - name: One-button switching
+    summary: A button function steps through the recipes and shows the name in the viewfinder.
+    camera_ids:
+    - camera.em10-ii
+    status: testing
+    source_ref: source.fenykl-film-recipes.recipes
+  - name: Recipe name in the photo
+    summary: An option writes the recipe's name in the photo's Artist field.
+    camera_ids:
+    - camera.em10-ii
+    status: testing
+    source_ref: source.fenykl-film-recipes.recipes

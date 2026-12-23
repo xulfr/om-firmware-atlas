@@ -15,6 +15,7 @@ E139 · Stock firmware 1.6 · build 1600
 - [E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md#for-em1-iii) · [Repository or project home](https://github.com/dfeldt91-blip/E-M1-Miii)
 - [db firmware / om-c-firmware](../projects/db-firmware.md#for-em1-iii) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
 - [OM-Emu](../projects/om-emu.md#for-em1-iii) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [open-em1m3](../projects/open-em1m3.md#for-em1-iii) · [Repository or project home](https://github.com/Cribug2022/open-em1m3)
 
 ## Claims and test evidence { #evidence }
 

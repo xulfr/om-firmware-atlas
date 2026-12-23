@@ -17,6 +17,44 @@ Model E125
 
 <section class="model-panel" markdown="1">
 
+## EM12 Firmware { #em12-firmware }
+
+**Includes camera firmware files.** This project's repository or downloads contain Olympus or OM SYSTEM firmware. The Atlas links to it for the work it documents and doesn't endorse sharing firmware.
+{ .install-note }
+
+XPan 65:24, 12-colour wheel, Looks on a button.
+
+**v1.5.2** · Stock firmware 3.7
+{ .release-scope }
+
+No camera test recorded for this release.
+
+Unofficial, and only for the E-M1 Mark II. The newer 1.6.0 alpha is marked unstable and untested on a camera.
+{ .release-warning }
+
+[Install guide](https://github.com/jinl1874/em12-firmware/blob/main/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/jinl1874/em12-firmware/releases/tag/v1.5.2)
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download it and follow the steps.** A charged battery and an SD card of 32 GB or less. The project offers a finished file, so nothing has to be built. The guide is in Chinese.
+- **Going back to stock.** The README says the official 3.7 file is offered beside version 1.0.15. Copy it to the card and update the same way.
+
+</div>
+
+<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+
+- **XPan 65:24.** A wide 5184 x 1920 photo with matching frame lines and playback. It takes the place of 3:4.
+- **12-colour wheel.** Sets the strength of 12 colours from the Super Control Panel.
+- **Looks on a button.** Eight looks from the SD card, switched with one button and named on the screen.
+
+</details>
+
+[Full project details](../projects/em12-firmware.md#for-em1-ii)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
 ## em1II-final-mod { #em1-ii-final-mod }
 
 Wider ISO-Auto range, 9 hour movie limit, More button functions.
@@ -46,5 +84,30 @@ No camera test recorded for this release.
 [Full project details](../projects/em1-ii-final-mod.md#for-em1-ii)
 
 </section>
+
+## In development { #in-development }
+
+### E-M1 Mark II firmware hack { #em1-ii-firmware-hack }
+
+A red frame around the screen while the E-M1 Mark II records.
+
+- **Red recording frame.** A thin red border on the screen while a movie is being recorded.
+
+**Includes camera firmware files.** This project's repository or downloads contain Olympus or OM SYSTEM firmware. The Atlas links to it for the work it documents and doesn't endorse sharing firmware.
+{ .install-note }
+
+No release page is published. The install guide says where to get the file.
+
+[Install guide](https://github.com/muen-labs/em1-2-firmware-hack/blob/main/README.md){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download it and follow the steps.** A charged battery and an SD card. The project offers a finished file, so nothing has to be built. Use only the build marked camera-confirmed.
+- **Going back to stock.** Keep an official 3.7 file on a card before you start. The guide does not give steps for going back.
+
+</div>
+
+[Full project details](../projects/em1-ii-firmware-hack.md#for-em1-ii)
+
 
 [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+)

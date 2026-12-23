@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em10-openfw.readme
+  title: EM10-OpenFW overview
+  summary: State, parts, how to build and run it in the emulator, and the warning not to flash it.
+  source_kind: github-file
+  repo_id: repo.coralhymn-em10-openfw
+  path: README.md
+  commit: 9c70ac5bdd0cdabfef3d2359d3c98897ee938e54
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em10-openfw.architecture
+  title: EM10-OpenFW architecture
+  summary: How the repository, emulator and firmware are divided.
+  source_kind: github-file
+  repo_id: repo.coralhymn-em10-openfw
+  path: docs/architecture.md
+  commit: 9c70ac5bdd0cdabfef3d2359d3c98897ee938e54
+  last_reviewed: '2026-12-23'

@@ -13,6 +13,7 @@ E086 · Stock firmware 1.6 · build 1600
 ## Projects and repositories
 
 - [fovea](../projects/fovea.md#for-epl3) · [Repository or project home](https://github.com/leanderkuehnel0/fovea)
+- [E-PL3 firmware research](../projects/epl3-research.md#for-epl3) · [Repository or project home](https://github.com/sympho-ru/olympus-e-pl3-research)
 
 ## Claims and test evidence { #evidence }
 

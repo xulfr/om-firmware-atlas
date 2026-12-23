@@ -1,0 +1,57 @@
+schema_version: 1
+records:
+- type: project
+  id: project.tg7-unlocked
+  title: TG-7 Unlocked
+  summary: Manual exposure on the mode dial of the Tough TG-7, from 4 seconds to 1/2000, with lasting focus peaking. In
+    Chinese.
+  source_refs:
+  - source.tg7-unlocked.readme
+  - source.tg7-unlocked.mmode
+  topics:
+  - capture
+  - display
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/norcms/tg7-unlocked
+  kind: mod
+  camera_ids:
+  - camera.tg7
+  contribution_home: https://github.com/norcms/tg7-unlocked/issues
+  related_projects:
+  - project.om-emu
+  status_summary: The current version is 1.0.11, which removed a trap focus experiment. Files are labelled experimental.
+    The README cites user reports of installing it on a TG-7; the developer notes say flash behaviour and exposure times
+    are not fully confirmed.
+  install_guides:
+  - camera_id: camera.tg7
+    firmware_id: firmware.tg7-1103
+    url: https://github.com/norcms/tg7-unlocked/blob/main/README.md
+    effort: easy
+    needs: A charged battery and an SD card. The project offers a finished file, so nothing has to be built. The guide is
+      in Chinese, with pictures.
+    going_back: The guide does not give steps for going back to the official firmware.
+    checked_on: '2026-12-23'
+  tagline: Full manual exposure for the Tough TG-7.
+  description:
+  - The A position on the dial becomes M, so you can set the aperture, shutter speed and ISO yourself. Aperture priority
+    is no longer there.
+  - Focus peaking can stay on in manual focus and super macro manual focus.
+  - Two versions do the same and differ only in the picture shown at power-off. The guide is in Chinese, with pictures of
+    each step.
+  maintainers:
+  - label: norcms
+    url: https://github.com/norcms
+  features:
+  - name: Manual exposure
+    summary: Aperture, shutter speed from 4 seconds to 1/2000 and ISO, on the A position of the dial.
+    camera_ids:
+    - camera.tg7
+    status: testing
+    source_ref: source.tg7-unlocked.readme
+  - name: Lasting focus peaking
+    summary: Outlines stay on the screen in manual focus and super macro manual focus.
+    camera_ids:
+    - camera.tg7
+    status: testing
+    source_ref: source.tg7-unlocked.readme

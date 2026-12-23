@@ -10,4 +10,6 @@
 
 - [fenykl](../cameras/em10-ii.md#fenykl){ #fenykl }
 
+- [fenykl film recipes](../cameras/em10-ii.md#fenykl-film-recipes){ #fenykl-film-recipes }
+
 - [fovea](../cameras/em10-ii.md#fovea){ #fovea }

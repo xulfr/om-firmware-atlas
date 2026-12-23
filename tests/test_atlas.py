@@ -347,7 +347,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_camera_tested_research_is_shown_apart_from_downloads(self):
         pages = render(self.catalogue)
-        self.assertIn("There is no finished firmware release to download", pages["views/cameras/epl3.md"])
+        self.assertIn("No firmware release is published for this camera yet", pages["views/cameras/epl3.md"])
         page = pages["views/cameras/em5-iii.md"].split("{ #research-highlights }")[1]
         self.assertIn("**Focus stacking with any lens.**", page)
         self.assertIn("They are research, not downloads.", page)
@@ -517,6 +517,12 @@ class AtlasTests(unittest.TestCase):
         for text in (pages["views/projects/omkit.md"], pages["views/repos/index.md"], panel):
             self.assertIn(note, text)
         self.assertIn("https://github.com/necrostaz/omkit)", pages["views/repos/index.md"])
+
+    def test_unreleased_mod_with_vendor_firmware_carries_the_note(self):
+        page = render(self.catalogue)["views/cameras/tg7.md"]
+        panel = page.split("{ #tg7-unlocked }")[1]
+        self.assertIn("doesn't endorse sharing firmware", panel)
+        self.assertNotIn("you build this yourself", panel)
 
     def test_record_cannot_link_straight_to_a_firmware_file(self):
         self.assertTrue(FIRMWARE_FILE_LINK.search("https://github.com/a/b/raw/main/OLY_E_145_1600_0000_0000.BIN"))

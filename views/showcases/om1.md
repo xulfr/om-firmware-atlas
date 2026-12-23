@@ -4,4 +4,6 @@
 
 [Mods and installation](../cameras/om1.md)
 
+- [OM-1 colour profiles](../cameras/om1.md#om1-color-profiles){ #om1-color-profiles }
+
 - [OM Startrack](../cameras/om1.md#om-startrack){ #om-startrack }

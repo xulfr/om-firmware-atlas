@@ -33,7 +33,7 @@ A test version: the notes keep v0.41.1 as the current version. Hue settings in l
 
 <div class="install-facts" markdown="1">
 
-- **Easiest: download a program and follow the steps.** About 15 minutes, a Windows, macOS or Linux computer, a charged battery and an SD card. A small program makes the update file for you.
+- **Easiest: download it and follow the steps.** About 15 minutes, a Windows, macOS or Linux computer, a charged battery and an SD card. A small program makes the update file for you.
 - **Going back to stock.** The program also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/androidfanman/caduceus-om3/blob/main/docs/INSTALL.md#going-back-to-the-cameras-own-firmware)
 
 </div>
@@ -53,6 +53,41 @@ FILM 1, Portra 400, on a sample photo from the project's tour. *Caduceus for OM-
 </details>
 
 [Full project details](../projects/caduceus-om3.md#for-om3)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
+## Nostalgia-OM { #nostalgia-om }
+
+Physical films, Film box, Sensor-shift composites.
+
+**v0.8.0 (pre-release)** · Stock firmware 1.1
+{ .release-scope }
+
+No camera test recorded for this release.
+
+Pre-release. The OM-3 and E-P1 files are not interchangeable: use only the one made for your camera.
+{ .release-warning }
+
+[Install guide](https://github.com/SengokuCola/Nostalgia-OM/blob/main/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows or Mac computer, a charged battery and an SD card. On Windows the LookLab program makes the files; the other route needs Python. The guide is in Chinese.
+- **Going back to stock.** The builder saves the official firmware in the restore folder. Copy it to the card and update the same way.
+
+</div>
+
+<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+
+- **Physical films.** Film rolls developed from the RAW data in the camera, with halation and grain, saved as a 20 megapixel JPEG.
+- **Film box.** Choose a roll beside a live preview; holding OK turns the film on or off.
+- **Sensor-shift composites.** A 28.3 megapixel four-corner image or an XPan-shaped panorama, made in the camera from shifted frames.
+
+</details>
+
+[Full project details](../projects/nostalgia-om.md#for-om3)
 
 </section>
 
@@ -92,6 +127,12 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 </section>
 
 ## In development { #in-development }
+
+### OM-3 Minigames { #om3-minigame }
+
+Games, shutter sounds and in-camera photo enlargement for the OM-3.
+
+[Full project details](../projects/om3-minigame.md#for-om3)
 
 ### OM-3 downstream experiments { #camera-stuff }
 

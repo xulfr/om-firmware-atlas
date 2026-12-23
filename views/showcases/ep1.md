@@ -5,3 +5,5 @@
 [Mods and installation](../cameras/ep1.md)
 
 - [pen-ep-mods](../cameras/ep1.md#pen-ep-mods){ #pen-ep-mods }
+
+- [Nostalgia-OM](../cameras/ep1.md#nostalgia-om){ #nostalgia-om }

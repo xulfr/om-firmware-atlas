@@ -47,4 +47,31 @@ No camera test recorded for this release.
 
 </section>
 
+<section class="model-panel" markdown="1">
+
+## Nostalgia-OM { #nostalgia-om }
+
+An alpha for stock 1.4 or pen-ep-mods 2.6. Reading the card and taking photos are not yet confirmed on a camera, so no install guide is linked here.
+
+**v0.8.0 (pre-release)**
+{ .release-scope }
+
+No camera test recorded for this release.
+
+Pre-release. The OM-3 and E-P1 files are not interchangeable: use only the one made for your camera.
+{ .release-warning }
+
+[Read release notes](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0) · No separate install guide is recorded. Look for instructions in the release notes.
+
+<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+
+- **Film box.** Choose a roll beside a live preview; holding OK turns the film on or off.
+- **LookLab.** A browser page and Windows program for making films, previewing RAW files and building the update.
+
+</details>
+
+[Full project details](../projects/nostalgia-om.md#for-ep1)
+
+</section>
+
 [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P1+%C2%B7+stock+firmware%3A+)

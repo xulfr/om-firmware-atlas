@@ -2,16 +2,18 @@
 
 # OM SYSTEM OM-1
 
-The original OM-1, with an experimental star tracker for firmware 1.9 that its author ran on their own camera.
+E143: the original OM-1, with a colour wheel and wide photo shapes that are partly tested, and an experimental star tracker, all for firmware 1.9.
 
-Exact ID: `camera.om1`. Codes: . [Human status view](../../../views/cameras/om1.md).
+Exact ID: `camera.om1`. Codes: E143. [Human status view](../../../views/cameras/om1.md).
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om1.yaml](../../../records/cameras/om1.yaml) | Identity and aliases | 420 | ~105 |
+| [om1.yaml](../../../records/cameras/om1.yaml) | Identity and aliases | 545 | ~137 |
+| [om1-1900.yaml](../../../records/firmware/om1/om1-1900.yaml) | OM-1 firmware 1.9, build 1900 | 538 | ~135 |
 
 ## Existing project homes
 
 - [OM Startrack](../projects/om-startrack.md): Follows the stars with the sensor stabiliser on the OM-1 (1.9) and OM-1 Mark II (1.3), guided by an Android app.
+- [OM-1 colour profiles](../projects/om1-color-profiles.md): Five colour-wheel profiles and 5:4, XPan and 21:9 shapes for the original OM-1 on 1.9. In Chinese.
 
 Then choose the [task topic](../topics/index.md). Read exact upstream sections only as needed. Do not transfer test results between models or packages.

@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em12-firmware.readme
+  title: EM12 Firmware overview and install
+  summary: Versions, features, camera test results and install steps.
+  source_kind: github-file
+  repo_id: repo.jinl1874-em12-firmware
+  path: README.md
+  commit: 7dd9f8c79ce75b2fe1d4142200687861df1ec5e0
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em12-firmware.v152
+  title: EM12 Firmware 1.5.2 notes
+  summary: How to use each new feature, limits and file hash.
+  source_kind: github-file
+  repo_id: repo.jinl1874-em12-firmware
+  path: docs/E125_v1.5.2_ColorWheel_README.md
+  commit: 7dd9f8c79ce75b2fe1d4142200687861df1ec5e0
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em12-firmware.v160
+  title: EM12 Firmware 1.6.0 alpha notes
+  summary: New functions and the warning that it was not tested on a camera.
+  source_kind: github-file
+  repo_id: repo.jinl1874-em12-firmware
+  path: docs/E125_v1.6.0-alpha_D09_README.md
+  commit: 7dd9f8c79ce75b2fe1d4142200687861df1ec5e0
+  last_reviewed: '2026-12-23'

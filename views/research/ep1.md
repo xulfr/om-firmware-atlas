@@ -13,6 +13,7 @@ E068 · Stock firmware 1.4 · build 1402
 ## Projects and repositories
 
 - [pen-ep-mods](../projects/pen-ep-mods.md#for-ep1) · [Repository or project home](https://github.com/Ilia/pen-ep-mods)
+- [Nostalgia-OM](../projects/nostalgia-om.md#for-ep1) · [Repository or project home](https://github.com/SengokuCola/Nostalgia-OM)
 
 ## Claims and test evidence { #evidence }
 
