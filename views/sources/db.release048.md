@@ -4,7 +4,7 @@
 
 Q-LUT button mode on the newer-interface bodies and Q-LUT on four older ones, custom WB down to 1000 K, battery percentage, a button-function unlock for the E-P7 and E-M10 IV, the E-M5 III new interface, an OM-1 Mark II port with 14-bit RAW and fixes; Korean and English notes.
 
-**[Open original source](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8)**
+No longer available upstream (checked 23 Dec 2026). The original address was `https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8`.
 
 **Kind:** github release. **Locator:** release notes.
 

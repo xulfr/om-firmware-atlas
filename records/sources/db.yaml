@@ -8,6 +8,7 @@ records:
   topics: []
   last_reviewed: '2026-11-17'
   url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.1
+  removed_upstream: '2026-12-23'
   source_kind: github-release
   upstream_repo: azqeurio/om-c-firmware
   revision: dbv0.4.1
@@ -43,6 +44,7 @@ records:
   topics: []
   last_reviewed: '2026-11-20'
   url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.2
+  removed_upstream: '2026-12-23'
   source_kind: github-release
   upstream_repo: azqeurio/om-c-firmware
   revision: dbv0.4.2
@@ -61,6 +63,7 @@ records:
   topics: []
   last_reviewed: '2026-11-21'
   url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.3
+  removed_upstream: '2026-12-23'
   source_kind: github-release
   upstream_repo: azqeurio/om-c-firmware
   revision: dbv0.4.3
@@ -79,6 +82,7 @@ records:
   topics: []
   last_reviewed: '2026-11-22'
   url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.3b
+  removed_upstream: '2026-12-23'
   source_kind: github-release
   upstream_repo: azqeurio/om-c-firmware
   revision: dbv0.4.3b
@@ -97,6 +101,7 @@ records:
   topics: []
   last_reviewed: '2026-11-22'
   url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.4
+  removed_upstream: '2026-12-23'
   source_kind: github-release
   upstream_repo: azqeurio/om-c-firmware
   revision: dbv0.4.4
@@ -115,6 +120,7 @@ records:
   topics: []
   last_reviewed: '2026-11-22'
   url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.4b
+  removed_upstream: '2026-12-23'
   source_kind: github-release
   upstream_repo: azqeurio/om-c-firmware
   revision: dbv0.4.4b
@@ -133,6 +139,7 @@ records:
   topics: []
   last_reviewed: '2026-11-25'
   url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.6
+  removed_upstream: '2026-12-23'
   source_kind: github-release
   upstream_repo: azqeurio/om-c-firmware
   revision: dbv0.4.6
@@ -150,6 +157,7 @@ records:
   topics: []
   last_reviewed: '2026-11-24'
   url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.5
+  removed_upstream: '2026-12-23'
   source_kind: github-release
   upstream_repo: azqeurio/om-c-firmware
   revision: dbv0.4.5
@@ -222,6 +230,7 @@ records:
   topics: []
   last_reviewed: '2026-12-13'
   url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8
+  removed_upstream: '2026-12-23'
   source_kind: github-release
   upstream_repo: azqeurio/om-c-firmware
   revision: dbv0.4.8
@@ -239,6 +248,7 @@ records:
   topics: []
   last_reviewed: '2026-12-13'
   url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.8a
+  removed_upstream: '2026-12-23'
   source_kind: github-release
   upstream_repo: azqeurio/om-c-firmware
   revision: dbv0.4.8a
@@ -246,5 +256,21 @@ records:
   retrieved_on: '2026-12-13'
   last_checked: '2026-12-13'
   published_on: '2026-12-07'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.db.readme050
+  title: db firmware README for v0.5.0
+  summary: "Feature list by body, base firmware versions, hardware test coverage and how to use the app, for v0.5.0 (24 bodies, 26 profiles). The app no longer downloads firmware."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/azqeurio/om-c-firmware/blob/a1d7bb820fd40c474e184d02873b366c11738afa/README.md
+  source_kind: github-file
+  upstream_repo: azqeurio/om-c-firmware
+  revision: a1d7bb820fd40c474e184d02873b366c11738afa
+  locator: README.md (Read before use, Features, Supported bodies, How to use)
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.

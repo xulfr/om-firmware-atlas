@@ -7,3 +7,5 @@
 - [Caduceus for E-M10 Mark IV](../cameras/em10-iv.md#caduceus-em10-iv){ #caduceus-em10-iv }
 
 - [Caduceus for E-P7](../cameras/em10-iv.md#caduceus-ep7){ #caduceus-ep7 }
+
+- [db firmware / om-c-firmware](../cameras/em10-iv.md#db-firmware){ #db-firmware }

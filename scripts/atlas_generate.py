@@ -138,9 +138,10 @@ def pill(status):
 
 
 def latest_release(project, camera_id=None):
-    """Release records are validated newest first, including same-day editorial order."""
+    """The newest release still published upstream. Records are validated newest first, including same-day editorial order."""
     return next((release for release in project.get("releases", [])
-                 if camera_id is None or camera_id in release["camera_ids"]), None)
+                 if not release.get("removed_upstream")
+                 and (camera_id is None or camera_id in release["camera_ids"])), None)
 
 
 RELEASE_LIMITS = {
@@ -158,7 +159,8 @@ def release_notices(release, records):
              for c in release.get("camera_limits", {})]
     if not lines:
         return ""
-    return "\n\n" + " ".join(lines) + f" [Read release notes]({release['url']}).\n{{ .release-warning }}\n\n"
+    notes = "" if release.get("removed_upstream") else f" [Read release notes]({release['url']})."
+    return "\n\n" + " ".join(lines) + notes + "\n{ .release-warning }\n\n"
 
 
 def release_name(release):
@@ -787,10 +789,14 @@ def render(catalogue):
                 text += "\n## Releases\n\n"
                 for release in row["releases"]:
                     text += '<div class="release-item" markdown="1">\n\n'
-                    text += f"**[{cell(release['title'])}]({release['url']})**" + (' <span class="pill pill-alpha">Pre-release</span>' if release["prerelease"] else "") + f" · {nice_date(release['date'])}\n{{ .release-head }}\n\n"
+                    removed = release.get("removed_upstream")
+                    title = cell(release["title"]) if removed else f"[{cell(release['title'])}]({release['url']})"
+                    text += f"**{title}**" + (' <span class="pill pill-alpha">Pre-release</span>' if release["prerelease"] else "") + f" · {nice_date(release['date'])}\n{{ .release-head }}\n\n"
                     text += "\n".join(f"- {h}" for h in release["highlights"]) + "\n\n"
                     text += release_notices(release, records)
-                    for camera_id in release["camera_ids"]:
+                    if removed:
+                        text += f"No longer on GitHub (checked {nice_date(removed)}). Kept here as history.\n{{ .release-scope }}\n\n"
+                    for camera_id in [] if removed else release["camera_ids"]:
                         camera = records[camera_id]
                         text += f"{cell(short_name(camera['title']))} · {report_link(camera, row, release['tag'])}\n\n"
                     if release.get("warning"):
@@ -836,7 +842,9 @@ def render(catalogue):
                 text += "\nStand-ins: " + ", ".join(emulator["stand_ins"]) + ".\n"
             text += "\n## Limits and assumptions\n\n" + ("\n".join(f"- {x}" for x in row["limitations"] + row["assumptions"]) or "None additionally recorded.") + "\n"
         elif kind == "source":
-            text += f"\n**[Open original source]({row['url']})**\n\n**Kind:** {label(row['source_kind'])}. **Locator:** {row['locator']}.\n"
+            original = (f"No longer available upstream (checked {nice_date(row['removed_upstream'])}). The original address was `{row['url']}`."
+                        if row.get("removed_upstream") else f"**[Open original source]({row['url']})**")
+            text += f"\n{original}\n\n**Kind:** {label(row['source_kind'])}. **Locator:** {row['locator']}.\n"
             if row["source_kind"] == "discord":
                 parts = [f"**Server:** {row['server']}"]
                 if row.get("channel"):

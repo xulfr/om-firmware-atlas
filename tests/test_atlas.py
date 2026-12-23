@@ -124,8 +124,9 @@ class AtlasTests(unittest.TestCase):
 
         report = freshness(self.catalogue, fetch=True, today=dt.date(2026, 11, 18), fetcher=unavailable)
         self.assertTrue(all(
-            row["state"] == ("unsupported" if self.catalogue.records[row["id"]]["source_kind"] == "discord" else "check-failed")
-            for row in report["sources"]
+            row["state"] == ("removed-upstream" if source.get("removed_upstream")
+                             else "unsupported" if source["source_kind"] == "discord" else "check-failed")
+            for row in report["sources"] for source in [self.catalogue.records[row["id"]]]
         ))
         self.assertEqual(before, self.catalogue.records)
 
@@ -175,6 +176,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_pinned_release_is_checked_against_its_own_notes(self):
         source = copy.deepcopy(self.catalogue.records["source.db.release041"])
+        self.assertEqual(inspect_remote(source, self.fake_github({}))["state"], "removed-upstream")
+        del source["removed_upstream"]
         body = "Reviewed notes"
         source["content_sha256"] = hashlib.sha256(body.encode()).hexdigest()
         newer = {"/releases?per_page=1": [{"tag_name": "dbv9.9", "body": "later"}]}
@@ -340,8 +343,43 @@ class AtlasTests(unittest.TestCase):
         self.assertNotIn("project.caduceus-om5", [p["id"] for p, *_ in showcase_items(self.catalogue)])
         self.assertIn(f"{len(self.original.of_type('project'))} projects", atlas_counts(self.original))
 
+    @staticmethod
+    def published_again(project):
+        for release in project["releases"]:
+            release.pop("removed_upstream", None)
+
+    def test_removed_release_is_history_not_an_offer(self):
+        project = self.catalogue.records["project.db-firmware"]
+        gone = next(r for r in project["releases"] if r.get("removed_upstream"))
+        project["releases"] = [r for r in project["releases"] if r.get("removed_upstream")]
+        self.assertIsNone(latest_release(project))
+        pages = render(self.catalogue)
+        self.assertNotIn(f"]({gone['url']})", pages["views/projects/db-firmware.md"])
+        self.assertIn("No longer on GitHub", pages["views/projects/db-firmware.md"])
+        self.assertNotIn(gone["url"], pages["views/cameras/om5-ii.md"])
+        self.assertNotIn(f"]({gone['url']})", pages["views/sources/" + gone["source_ref"].removeprefix("source.") + ".md"])
+        gone["removed_upstream"] = "2026-12-01"
+        self.assertTrue(any("disagree on removed_upstream" in e for e in self.catalogue.validate()))
+
+    def test_latest_link_must_open_the_newest_release(self):
+        project = self.catalogue.records["project.em1-iii-mod-builder"]
+        project["links"].append({"label": "Latest release", "url": project["releases"][1]["url"]})
+        self.assertTrue(any("not the newest recorded release" in e for e in self.catalogue.validate()))
+        project["links"][-1]["url"] = project["releases"][0]["url"]
+        self.assertEqual(self.catalogue.validate(), [])
+
+    def test_upstream_detail_must_open_a_cited_file(self):
+        row = next(r for r in self.catalogue.of_type("reference") if "/docs/reference/gotchas.md" in (r["upstream_detail"] or ""))
+        row["upstream_detail"] = row["upstream_detail"].replace("gotchas.md", "gotchas-technical.md")
+        self.assertTrue(any("no source record cites" in e for e in self.catalogue.validate()))
+
+    def test_deleted_branch_is_reported_as_such(self):
+        source = self.catalogue.records["source.tom5.port"]
+        self.assertEqual(inspect_remote(source, self.fake_github({}))["state"], "ref-missing")
+
     def test_latest_release_is_chronological_and_camera_specific(self):
         project = copy.deepcopy(self.catalogue.records["project.db-firmware"])
+        self.published_again(project)
         # Start from dbv0.4.6 so later releases do not change the scenario: OM-3 skips it for an older shared release.
         project["releases"] = project["releases"][next(i for i, r in enumerate(project["releases"]) if r["tag"] == "dbv0.4.6"):]
         release = latest_release(project)
@@ -368,6 +406,7 @@ class AtlasTests(unittest.TestCase):
     def test_failed_build_warning_reaches_install_decisions(self):
         project = self.catalogue.records["project.db-firmware"]
         # Recreate the catalogue before the follow-up releases.
+        self.published_again(project)
         failed_index = next(i for i, r in enumerate(project["releases"]) if r["tag"] == "dbv0.4.3")
         project["releases"] = project["releases"][failed_index:]
         failed_date = project["releases"][0]["date"]

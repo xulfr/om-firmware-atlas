@@ -4,7 +4,7 @@
 
 The maintainer reports a simulated and emulated fix for the OM-5 port’s black screen on boot.
 
-**[Open original source](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.4)**
+No longer available upstream (checked 23 Dec 2026). The original address was `https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.4`.
 
 **Kind:** github release. **Locator:** GitHub release notes for dbv0.4.4.
 

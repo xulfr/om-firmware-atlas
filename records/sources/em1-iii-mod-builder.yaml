@@ -277,3 +277,55 @@ records:
   published_on: '2026-12-06'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.em1m3.mods135
+  title: E-M1 III mod list at 1.35
+  summary: "23 mods. The 2:1 aspect mod is gone, and Custom Modes in video covers C1 to C4."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/9c3461c361c2990b44d234386024d29240b60f0e/builder/mods.json
+  source_kind: github-file
+  upstream_repo: dfeldt91-blip/E-M1-Miii
+  revision: 9c3461c361c2990b44d234386024d29240b60f0e
+  tracked_ref: mod-builder-1.35
+  locator: builder/mods.json, with the commits since mod-builder-1.32
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  published_on: '2026-12-15'
+  publication: public
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.
+- type: source
+  id: source.em1m3.mods138
+  title: E-M1 III mod list at 1.38
+  summary: "24 mods, adding Highlight and Shadow per picture mode, which the author reports working on the camera on 2026-12-18."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/c9ba022f7243cabfc0e0f942f7312ed4d44fc962/builder/mods.json
+  source_kind: github-file
+  upstream_repo: dfeldt91-blip/E-M1-Miii
+  revision: c9ba022f7243cabfc0e0f942f7312ed4d44fc962
+  tracked_ref: mod-builder-1.38
+  locator: builder/mods.json (hs_per_mode, cmode_video), with the commits since mod-builder-1.35
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  published_on: '2026-12-20'
+  publication: public
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.
+- type: source
+  id: source.em1m3.readme-1221
+  title: E-M1 III README, 2026-12-21
+  summary: "What the app includes and the unfinished HSL profile. It still offers a 2:1 aspect, which the 1.38 mod list does not have."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/93f39dcd74cc836d614153a524b71cf9905d1fab/README.md
+  source_kind: github-file
+  upstream_repo: dfeldt91-blip/E-M1-Miii
+  revision: 93f39dcd74cc836d614153a524b71cf9905d1fab
+  locator: README.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.

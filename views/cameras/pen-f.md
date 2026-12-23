@@ -45,15 +45,24 @@ Experimental; recovery from every failure is not guaranteed. Bring saturation va
 
 ## db firmware / om-c-firmware { #db-firmware }
 
-No PEN-F feature is catalogued.
+v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a lower infrared white-balance range for this body, checked by offline simulation only.
 
-**dbv0.3.2**
+**dbv0.5.0.a**
 { .release-scope }
 
-**The release names this camera without saying which features it adds.**
+No camera test recorded for this release.
+
+The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.3.2)
+[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+
+- **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+
+</details>
 
 [Full project details](../projects/db-firmware.md#for-pen-f)
 

@@ -13,6 +13,7 @@ E134 · Stock firmware 2.4 · build 2400
 ## Projects and repositories
 
 - [OM-Emu](../projects/om-emu.md#for-em1x) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [db firmware / om-c-firmware](../projects/db-firmware.md#for-em1x) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
 
 ## Claims and test evidence { #evidence }
 

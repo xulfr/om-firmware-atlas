@@ -132,3 +132,57 @@ records:
   published_on: '2026-12-13'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.cem10iv.v041
+  title: Caduceus for E-M10 Mark IV v0.4.1 release notes
+  summary: "Color Creator looks return after the freeze fixes (#115, #117), upright vertical video, a rewritten installer, opt-in 4K 150 Mbit/s and IR swap; camera-tested 2026-12-14 per the notes."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/hessius/Caduceus-EM10IV/blob/7e5487479c64201ffdbf3cfcdb312488398b509c/docs/RELEASE_NOTES.md
+  source_kind: github-file
+  upstream_repo: hessius/Caduceus-EM10IV
+  revision: 7e5487479c64201ffdbf3cfcdb312488398b509c
+  tracked_ref: v0.4.1
+  locator: docs/RELEASE_NOTES.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  published_on: '2026-12-14'
+  publication: public
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.
+- type: source
+  id: source.cem10iv.v050
+  title: Caduceus for E-M10 Mark IV v0.5.0 release notes
+  summary: "Photo borders, looks in full-frame-rate video, XPan 65:24 and 21:9, log video through Muted, look names in EXIF and a crash logger; camera-tested 2026-12-17 per the notes."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/hessius/Caduceus-EM10IV/blob/8fd298120980f62e26d241ea5ea9f8c95e9a66f1/docs/RELEASE_NOTES.md
+  source_kind: github-file
+  upstream_repo: hessius/Caduceus-EM10IV
+  revision: 8fd298120980f62e26d241ea5ea9f8c95e9a66f1
+  tracked_ref: v0.5.0
+  locator: docs/RELEASE_NOTES.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  published_on: '2026-12-17'
+  publication: public
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.
+- type: source
+  id: source.cem10iv.v051
+  title: Caduceus for E-M10 Mark IV v0.5.1 release notes
+  summary: "Nine-hour video limit, underscore in file names, Noise Filter per look and hidden settings; a short camera test passed on 2026-12-21, with several items checked in an emulator only."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-23'
+  url: https://github.com/hessius/Caduceus-EM10IV/blob/4ace620a7808d4f1477a1aab36685cdac4dd07de/docs/RELEASE_NOTES.md
+  source_kind: github-file
+  upstream_repo: hessius/Caduceus-EM10IV
+  revision: 4ace620a7808d4f1477a1aab36685cdac4dd07de
+  tracked_ref: v0.5.1
+  locator: docs/RELEASE_NOTES.md
+  retrieved_on: '2026-12-23'
+  last_checked: '2026-12-23'
+  published_on: '2026-12-21'
+  publication: public
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.

@@ -4,7 +4,7 @@
 
 The maintainer reports Hybrid Shutter startup, OM-5 port, Quasi-LUT and E-P7 1.1 fixes.
 
-**[Open original source](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.4b)**
+No longer available upstream (checked 23 Dec 2026). The original address was `https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.4b`.
 
 **Kind:** github release. **Locator:** GitHub release notes for dbv0.4.4b.
 
