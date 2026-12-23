@@ -14,4 +14,4 @@ Checks before the flash and the owner's camera result for the cold-start-fix bui
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 25 Nov 2026.

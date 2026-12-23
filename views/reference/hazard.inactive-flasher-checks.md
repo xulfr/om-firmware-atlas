@@ -7,7 +7,7 @@ Some safety checks in the stock flasher are effectively inactive, though recover
 **Category:** hazard · <span class="pill pill-draft">Draft, unverified (Discord)</span>
 { .facts }
 
-**Build:** [pen-f firmware 3.1, build 3101](../firmware/pen-f-3101.md) · **Cameras:** [Olympus PEN-F](../cameras/pen-f.md)
+**Build:** [PEN-F firmware 3.1](../cameras/pen-f.md#firmware-pen-f-3101) · **Cameras:** [Olympus PEN-F](../cameras/pen-f.md)
 
 [observed] Validate section bounds, checksums and hook targets on the host before flashing; on newer bodies the power + OK recovery handler appears to sit outside main firmware, which helps recovery, but flasher checks alone are not a safety net.
 
@@ -25,4 +25,4 @@ Some safety checks in the stock flasher are effectively inactive, though recover
 
 - [Caduceus Discord — #central-repo](../sources/caduceus-discord.central-repo.md)
 
-[Canonical record](../../records/reference/hazards-sections.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/reference/hazards-sections.yaml) · Last reviewed 6 Dec 2026.

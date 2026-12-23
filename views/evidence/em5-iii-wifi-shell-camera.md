@@ -8,7 +8,7 @@ The E-M5 III firmware notes report the method working on a stock E-M5 III, with 
 
 **Camera:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md) · **Project:** [Olympus firmware research](../projects/oly-fw-analysis.md)
 
-**Firmware:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Mod build:** stock 1.7 with a card settings file
+**Firmware:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Mod build:** stock 1.7 with a card settings file
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=Olympus+firmware+research+%C2%B7+stock+1.7+with+a+card+settings+file)
 
@@ -34,4 +34,4 @@ Card file PARAMDT/CP000001.CSV with one line setting 0xF971 to 1; laptop joined 
 
 - [Stock Wi-Fi debug shell](../sources/em5n.wifi-shell.md)
 
-[Canonical record](../../records/evidence/em5-iii-notes.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/evidence/em5-iii-notes.yaml) · Last reviewed 18 Nov 2026.

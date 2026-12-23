@@ -8,7 +8,7 @@ The tester reports stock 1.2 restoration after the failed experiment.
 
 **Camera:** [OM SYSTEM OM-5](../cameras/om5.md) · **Project:** [Caduceus for OM-5](../projects/caduceus-om5.md)
 
-**Firmware:** [om5 firmware 1.2, build 1200](../firmware/om5-1200.md) · **Mod build:** original-om5-prealpha1
+**Firmware:** [OM-5 firmware 1.2](../cameras/om5.md#firmware-om5-1200) · **Mod build:** original-om5-prealpha1
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-5+%C2%B7+original-om5-prealpha1)
 
@@ -31,4 +31,4 @@ After the failed mod, the tester reports SD restoration of official 1.2 and norm
 
 - [Original OM-5 tester comment](../sources/om5.prealpha1.md)
 
-[Canonical record](../../records/evidence/caduceus-om5.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/evidence/caduceus-om5.yaml) · Last reviewed 17 Nov 2026.

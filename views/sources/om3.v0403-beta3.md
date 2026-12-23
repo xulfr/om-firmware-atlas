@@ -14,4 +14,4 @@ Test version on top of v0.40.3-beta fixing #91, #97, #99 and #101 (Delete); repl
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 21 Nov 2026.

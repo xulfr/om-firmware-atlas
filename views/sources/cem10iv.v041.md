@@ -14,4 +14,4 @@ Color Creator looks return after the freeze fixes (#115, #117), upright vertical
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Last reviewed 23 Dec 2026.

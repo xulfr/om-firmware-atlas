@@ -16,4 +16,4 @@ Public firmware-development channels on the Caduceus Discord server; per-channel
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-discord.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/caduceus-discord.yaml) · Last reviewed 6 Dec 2026.

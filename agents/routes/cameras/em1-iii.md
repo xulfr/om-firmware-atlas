@@ -9,7 +9,7 @@ Exact ID: `camera.em1-iii`. Codes: E139. [Human status view](../../../views/came
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [em1-iii.yaml](../../../records/cameras/em1-iii.yaml) | Identity and aliases | 496 | ~124 |
-| [em1-iii-1600.yaml](../../../records/firmware/em1-iii/em1-iii-1600.yaml) | E-M1 Mark III firmware 1.6, build 1600 | 640 | ~160 |
+| [em1-iii-1600.yaml](../../../records/firmware/em1-iii/em1-iii-1600.yaml) | OM-D E-M1 Mark III firmware 1.6 | 633 | ~159 |
 
 ## Existing project homes
 

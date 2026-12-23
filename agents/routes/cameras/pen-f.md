@@ -9,7 +9,7 @@ Exact ID: `camera.pen-f`. Codes: E122. [Human status view](../../../views/camera
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [pen-f.yaml](../../../records/cameras/pen-f.yaml) | Identity and aliases | 453 | ~114 |
-| [pen-f-3101.yaml](../../../records/firmware/pen-f/pen-f-3101.yaml) | pen-f firmware 3.1, build 3101 | 531 | ~133 |
+| [pen-f-3101.yaml](../../../records/firmware/pen-f/pen-f-3101.yaml) | PEN-F firmware 3.1 | 519 | ~130 |
 
 ## Existing project homes
 

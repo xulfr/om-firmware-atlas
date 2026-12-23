@@ -14,4 +14,4 @@ The one hook, two code caves and flag word the patch changes, what the loader ta
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omkit.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/omkit.yaml) · Last reviewed 21 Nov 2026.

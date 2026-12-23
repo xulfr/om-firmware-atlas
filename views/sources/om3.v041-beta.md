@@ -14,4 +14,4 @@ Test version that tidies the v0.41-alpha pages and adds photo code om3.2; the ma
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 24 Nov 2026.

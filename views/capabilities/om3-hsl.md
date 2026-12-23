@@ -6,7 +6,7 @@ The README describes a full on-camera colour editor and reports camera-tested fe
 
 **Camera:** [OM SYSTEM OM-3](../cameras/om3.md) · **Project:** [Caduceus for OM-3](../projects/caduceus-om3.md)
 
-**Firmware:** [om3 firmware 1.1, build 1100](../firmware/om3-1100.md) · **Mod build:** v0.30.3
+**Firmware:** [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100) · **Mod build:** v0.30.3
 
 The README describes a full on-camera colour editor and reports camera-tested feature history.
 
@@ -24,4 +24,4 @@ No separate test observation is catalogued. The assertion is attributed to its s
 
 - [Caduceus OM-3 overview](../sources/om3.readme.md)
 
-[Canonical record](../../records/capabilities/om3/om3-hsl.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/capabilities/om3/om3-hsl.yaml) · Last reviewed 17 Nov 2026.

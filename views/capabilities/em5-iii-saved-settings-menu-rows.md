@@ -6,7 +6,7 @@ Added rows and a page behave like stock menus; their values live in the settings
 
 **Camera:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md) · **Project:** [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)
 
-**Firmware:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Mod build:** unpublished test build (2026-11-19)
+**Firmware:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Mod build:** unpublished test build (2026-11-19)
 
 A Live ND Shooting row after High Res Shot in Shooting Menu 2 opens a native page (on/off, ND2-ND16, LV Simulation); setting ids 16000-16002 read and write bytes at RAM 0x6240af00 (store-50 image +0x39f00), which the camera's own power-off save keeps.
 
@@ -28,4 +28,4 @@ A Live ND Shooting row after High Res Shot in Shooting Menu 2 opens a native pag
 - [Saved mod settings and native menu rows on the E-M5 III](../sources/em5n.saved-settings.md)
 - [E-P7 looks kept in the camera's own memory](../sources/ep7.internal-storage.md)
 
-[Canonical record](../../records/capabilities/em5-iii/em5-iii-saved-settings.yaml) · Substantively reviewed: 2026-11-19.
+[Canonical record](../../records/capabilities/em5-iii/em5-iii-saved-settings.yaml) · Last reviewed 19 Nov 2026.

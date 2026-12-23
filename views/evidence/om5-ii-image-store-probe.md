@@ -8,7 +8,7 @@ Upstream GUI tracing reports no patch writes into the watched image after correc
 
 **Camera:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md) · **Project:** [Caduceus for OM-5](../projects/caduceus-om5.md)
 
-**Firmware:** [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md) · **Mod build:** image-store-fix-2026-11-11
+**Firmware:** [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) · **Mod build:** image-store-fix-2026-11-11
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-5+%C2%B7+image-store-fix-2026-11-11)
 
@@ -36,4 +36,4 @@ Stand-ins: Loader completion flags supplied by the harness.
 
 - [Image-store fault investigation](../sources/om5.image-store.md)
 
-[Canonical record](../../records/evidence/caduceus-om5.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/evidence/caduceus-om5.yaml) · Last reviewed 17 Nov 2026.

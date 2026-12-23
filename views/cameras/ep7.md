@@ -5,44 +5,40 @@
 Model E142
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/ep7.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
+On this page: [Caduceus for E-P7](#caduceus-ep7) · [db firmware / om-c-firmware](#db-firmware)
+{ .page-jumps }
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
+- **Check the model.** These mods are for the PEN E-P7 only.
+- **Check the firmware.** The mods below start from official firmware 1.1. Your camera's settings show its version.
+
+
 <section class="model-panel" markdown="1">
 
 ## Caduceus for E-P7 { #caduceus-ep7 }
 
-On-camera look editor (HSLFX), 29 film simulations, Colour mix and base curve.
-
-**v0.37** · Stock firmware 1.1
+**v0.37**, 11 Dec 2026 · For official firmware 1.1
 { .release-scope }
-
-No camera test recorded for this release.
 
 Beta. Known issue #66: in XPan (65:24) or 21:9, moving the Profile lever from COLOR or MONO back to the centre can freeze the camera (battery pull needed); switch to 4:3 first. High Res needs a tripod and merged files do not show in camera playback. The author warns that flashing can brick the camera; never flash an E-P7 build on another body.
 { .release-warning }
 
 [Install guide](https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37)
 
-<div class="install-facts" markdown="1">
-
-- **Some setup: install a tool or find a file first.** A Windows, macOS or Linux computer with Python installed, a charged battery and an SD card. The guide shows how to install Python, then you double-click a launcher.
-- **Going back to stock.** The launcher also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/INSTALL.md#restore-stock-firmware)
-
-</div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+**What you get**
 
 - **On-camera look editor (HSLFX).** Film, Saturation, Hue, Light and Effects pages on the camera's own colour wheel; changed looks are marked with *.
 - **29 film simulations.** Velvia, Classic Chrome, Kodachrome, Portra, Ektar, CineStill, Vision3, Polaroid, Cross Process and more, one per Colour Profile slot.
 - **Colour mix and base curve.** A per-look 3×3 colour matrix applied by the camera's image hardware, plus a choice of the camera's base tone curves.
+- [15 more features](../projects/caduceus-ep7.md#features)
 
 ![Eight film looks shown on four sample scenes](../../docs/assets/projects/caduceus-ep7/film-looks.jpg)
 { .hero-image }
@@ -50,7 +46,14 @@ Beta. Known issue #66: in XPan (65:24) or 21:9, moving the Profile lever from CO
 Eight Standard 1.2 looks, rendered by the Control Panel's preview. The preview approximates the camera; grain and halation are not drawn. *Caduceus for E-P7; CC0 sample photos.*
 { .image-caption }
 
-</details>
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows, macOS or Linux computer with Python installed, a charged battery and an SD card. The guide shows how to install Python, then you double-click a launcher.
+- **Going back to stock.** The launcher also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/INSTALL.md#restore-stock-firmware)
+
+</div>
 
 [Full project details](../projects/caduceus-ep7.md#for-ep7)
 
@@ -60,17 +63,22 @@ Eight Standard 1.2 looks, rendered by the Control Panel's preview. The preview a
 
 ## db firmware / om-c-firmware { #db-firmware }
 
-OM-5 Mark II interface port, Panasonic aperture rings, Quasi-LUT and DBLink.
-
-**dbv0.5.0.a** · Stock firmware 1.1
+**dbv0.5.0.a**, 15 Dec 2026 · For official firmware 1.1
 { .release-scope }
-
-No camera test recorded for this release.
 
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
 [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+**What you get**
+
+- **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+- **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
+- [2 more features](../projects/db-firmware.md#features)
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -79,16 +87,106 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 </div>
 
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
-- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
-- **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
-
-</details>
-
 [Full project details](../projects/db-firmware.md#for-ep7)
 
 </section>
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+Each result belongs to the project and build in its row. An emulator run does not show how a real camera behaves.
+
+<div class="stack-table" markdown="1">
+
+| Finding | Tested | Project and build | Available as |
+|---|---|---|---|
+| [E-P7 HSLFX](../capabilities/ep7-hsl.md) | No test recorded | [Caduceus for E-P7](../projects/caduceus-ep7.md#for-ep7), v0.34a | Published release |
+
+</div>
+
+## Firmware and platform { #platform }
+
+### PEN E-P7 firmware 1.1 { #firmware-ep7-1100 }
+
+The guide separates container and runtime mappings; full digest is not imported.
+
+- **Internal build:** 1100
+- **Container SHA-256:** not recorded
+- **Identity:** The guide separates container and runtime mappings; full digest is not imported.
+
+#### Platform
+
+| | Value | Status |
+|---|---|---|
+| [Main CPU](../reference/ep7-1100.main-cpu.md) | MN103/AM33-2, several cores | Single source |
+| [Update file magic](../reference/ep7-1100.container-magic.md) | OE 14 20 | Single source |
+| [Firmware blocks](../reference/ep7-1100.firmware-blocks.md) | 5 | Camera-confirmed |
+
+
+## Known trouble spots { #trouble-spots }
+
+- [Never write to the logical flash range](../reference/hazard.logical-flash-writes.md) (corroborated)
+- [Never CPU-read an image buffer through its raw descriptor address](../reference/hazard.raw-image-buffer-read.md) (camera-confirmed)
+- [Only call code in a section that has already loaded](../reference/hazard.section-load-order.md) (camera-confirmed)
+- [Keep patch state out of the loaded firmware image](../reference/hazard.state-in-loaded-image.md) (camera-confirmed)
+
+## Projects and repositories
+
+- [Caduceus for E-P7](../projects/caduceus-ep7.md#for-ep7) · [Repository or project home](https://github.com/cakelesscoder/caduceus-ep7)
+- [db firmware / om-c-firmware](../projects/db-firmware.md#for-ep7) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
+- [Olympus firmware research](../projects/oly-fw-analysis.md#for-ep7) · [Repository or project home](https://github.com/fishcu/oly_fw_analysis)
+- [OM-Emu](../projects/om-emu.md#for-ep7) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-ep7) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
+
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div class="filter-bar" data-filter="addresses" hidden>
+<label>Search<input type="search" data-filter-text placeholder="Name or address" autocomplete="off"></label>
+<label>Kind<select data-filter-by="kind"><option value="">All</option><option value="Data">Data</option><option value="Free space">Free space</option><option value="Function">Function</option><option value="Layout">Layout</option><option value="Table">Table</option></select></label>
+<p role="status" data-filter-status></p>
+</div>
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### PEN E-P7 firmware 1.1: 14 addresses
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [Main container address](../reference/ep7-1100.main-container.md) | `0x406a0020` | Layout | Single source |
+| [Main program CPU base](../reference/ep7-1100.main-cpu-base.md) | `0x60020020` | Layout | Single source |
+| [malloc](../reference/ep7-1100.malloc.md) | `0x60022782` | Function | Single source |
+| [free](../reference/ep7-1100.free.md) | `0x600227b4` | Function | Single source |
+| [Section descriptor table](../reference/ep7-1100.section-table.md) | `0x60027068` | Table | Single source |
+| [Section loader](../reference/ep7-1100.section-loader.md) | `0x600457e7` | Function | Single source |
+| [Property getter](../reference/ep7-1100.property-getter.md) | `0x6005e971` | Function | Single source |
+| [Dead EVF gamma tables](../reference/ep7-1100.evf-gamma-tables.md) | `0x601de13c` | Free space | Camera-confirmed |
+| [Section 1 free tail](../reference/ep7-1100.section-1-tail.md) | `0x602108ec` | Free space | Camera-confirmed |
+| [Settings id table](../reference/ep7-1100.sid-table.md) | `0x604d6c14` | Table | Single source |
+| [Settings facade vtable](../reference/ep7-1100.settings-facade.md) | `0x60acb0dc` | Table | Single source |
+| [Card updater task](../reference/ep7-1100.firmup-cli.md) | `0x60c95bab` | Function | Camera-confirmed |
+| [Update file validator](../reference/ep7-1100.update-validator.md) | `0x60c964c1` | Function | Single source |
+| [Section loaded mask](../reference/ep7-1100.loaded-mask.md) | `0xa272e420` | Data | Single source |
+
+</div>
+
+## Sources and record
+
+- [Caduceus E-P7 overview](../sources/ep7.readme.md)
+
+[Canonical record](../../records/cameras/ep7.yaml) · Last reviewed 17 Nov 2026.
+
+</section>

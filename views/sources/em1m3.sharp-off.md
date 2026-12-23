@@ -14,4 +14,4 @@ The patch tool's notes on the linear Sharpness hook, including the HDR early-out
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Last reviewed 25 Nov 2026.

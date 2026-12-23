@@ -6,7 +6,7 @@ After one flash, the loader runs OMKIT\CORE.BIN from the card on every full powe
 
 **Camera:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md) · **Project:** [OMKit](../projects/omkit.md)
 
-**Firmware:** [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md) · **Mod build:** loader fw1100 (OMKit 0.1.0)
+**Firmware:** [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) · **Mod build:** loader fw1100 (OMKit 0.1.0)
 
 With the OMKit loader patch on firmware 1.1, the camera reads, checks and starts OMKIT\CORE.BIN from the card at each full power-on, and runs as stock with no card, no file, a bad file or OK held.
 
@@ -27,4 +27,4 @@ With the OMKit loader patch on firmware 1.1, the camera reads, checks and starts
 - [OMKit loader patch for OM-5 Mark II 1.1](../sources/omkit.patch.md)
 - [Installing OMKit on the OM-5 Mark II 1.1](../sources/omkit.install.md)
 
-[Canonical record](../../records/capabilities/om5-ii/om5-ii-omkit-loader.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/capabilities/om5-ii/om5-ii-omkit-loader.yaml) · Last reviewed 21 Nov 2026.

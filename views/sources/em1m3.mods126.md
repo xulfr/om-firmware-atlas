@@ -14,4 +14,4 @@ The 20 mods at mod-builder-1.26 (2026-12-04), the 1.24 set plus sat_zero with th
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Last reviewed 5 Dec 2026.

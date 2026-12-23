@@ -14,4 +14,4 @@ Changelog from v0.35 to v0.37, including the v0.37 re-release of 2026-12-12 for 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/ep7.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/ep7.yaml) · Last reviewed 13 Dec 2026.

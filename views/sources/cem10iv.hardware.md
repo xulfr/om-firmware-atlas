@@ -14,4 +14,4 @@ Phase 4 camera log: steps 1 to 6 and the v0.1.0 gates, then the user-reported ca
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Last reviewed 13 Dec 2026.

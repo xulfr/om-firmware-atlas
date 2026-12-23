@@ -14,4 +14,4 @@ Camera evidence that holding the firmware lock about 14 ms about 2 s after power
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 5 Dec 2026.

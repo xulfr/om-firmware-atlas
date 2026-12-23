@@ -5,15 +5,18 @@
 Model E134
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/em1x.md)
-
-<span id="features"></span><span id="projects"></span>
+<section class="camera-view" id="install" data-view markdown="1">
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
+
+- **Check the model.** These mods are for the OM-D E-M1X only.
+- **Check the firmware.** The mods below start from official firmware 2.4. Your camera's settings show its version.
+
 
 <section class="model-panel" markdown="1">
 
@@ -21,15 +24,20 @@ Model E134
 
 v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter and ISO-Auto up to 25600 for this body, checked by offline simulation only.
 
-**dbv0.5.0.a** · Stock firmware 2.4
+**dbv0.5.0.a**, 15 Dec 2026 · For official firmware 2.4
 { .release-scope }
-
-No camera test recorded for this release.
 
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
 [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+**What you get**
+
+- **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -38,15 +46,55 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 </div>
 
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
-- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
-
-</details>
-
 [Full project details](../projects/db-firmware.md#for-em1x)
 
 </section>
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1X+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1X+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothing is possible.
+
+## Firmware and platform { #platform }
+
+### OM-D E-M1X firmware 2.4 { #firmware-em1x-2400 }
+
+Stock E-M1X 2.4 firmware referenced in subject-detection benchmarks and dual-SoC platform notes; container digest not yet recorded here.
+
+- **Internal build:** 2400
+- **Container SHA-256:** not recorded
+- **Identity:** Advertised version 2.4 (E_134 2400) from upstream subject-detection notes; full container SHA-256 not yet recorded.
+
+#### Platform
+
+| | Value | Status |
+|---|---|---|
+| [Main CPU](../reference/em1x-2400.main-cpu.md) | Dual TruePic VIII SoCs (second chip adds 3 MN103 cores) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Subject-detection / AI block](../reference/em1x-2400.subject-accelerator.md) | Second TruePic VIII DSP detection job (results over serial) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+
+
+## Projects and repositories
+
+- [OM-Emu](../projects/om-emu.md#for-em1x) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [db firmware / om-c-firmware](../projects/db-firmware.md#for-em1x) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
+
+## Sources and record
+
+- [Subject detection research](../sources/em5n.subject-detection.md)
+- [oly-truepic-harness camera compatibility survey](../sources/harness.compatibility.md)
+
+[Canonical record](../../records/cameras/em1x.yaml) · Last reviewed 6 Dec 2026.
+
+</section>

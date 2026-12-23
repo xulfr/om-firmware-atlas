@@ -2,9 +2,7 @@
 
 # Cameras
 
-Choose your exact model to see its firmware projects and release status.
-
-[Browse cameras by TruePic generation](../../docs/truepic-generations.md).
+Choose your exact model to see what you can install, and what is known about its firmware.
 
 <div class="camera-finder" markdown="1" hidden>
 
@@ -48,6 +46,8 @@ Choose your exact model to see its firmware projects and release status.
 
 </div>
 
+[Browse cameras by TruePic generation](../../docs/truepic-generations.md).
+
 ## OM SYSTEM
 
 <div class="camera-grid" markdown="1">
@@ -61,7 +61,7 @@ E146
 
 E146: TruePic X platform comparisons, emulator coverage and Discord firmware research leads; no open-source mod release catalogued here.
 
-No mods catalogued · discovery only
+No mods yet, research only
 { .card-meta }
 
 </div>
@@ -123,7 +123,7 @@ E139
 
 E139: one mod builder for firmware 1.6; owner camera reports per mod, no Atlas evidence imported.
 
-2 mods or ports, 2 with a release · discovery only
+2 mods or ports, 2 with a release
 { .card-meta }
 
 </div>
@@ -179,7 +179,7 @@ E134
 
 E134: dual-TruePic VIII architecture and subject-detection reference comparisons; no open-source mod release catalogued here.
 
-1 mod or port, 1 with a release · discovery only
+1 mod or port, 1 with a release
 { .card-meta }
 
 </div>
@@ -275,6 +275,8 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 </div>
 
 ## Recent releases
+
+[Everything new, with test results](../whats-new.md)
 
 <div class="release-list" markdown="1">
 

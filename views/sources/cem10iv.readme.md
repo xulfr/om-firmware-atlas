@@ -14,4 +14,4 @@ Release status through v0.4.0, what ships, camera-tested and emulator-only label
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Last reviewed 13 Dec 2026.

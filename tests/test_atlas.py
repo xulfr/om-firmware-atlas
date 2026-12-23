@@ -12,8 +12,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from atlas_core import Catalogue, FIRMWARE_FILE_LINK, read_yaml
-from atlas_generate import generated_diff, camera_updates, latest_release, release_limit, render, spotlight
-from atlas import freshness, inspect_remote, review_notice, update_queue
+from atlas_forward import forwards
+from atlas_generate import generated_diff, render
+from atlas_markup import latest_release, release_limit
+from atlas_pages import camera_updates, spotlight
+from atlas_research import news, open_questions, venues
+from atlas import freshness, inspect_remote, review_notice, update_queue, upstream_notice
 from atlas_core import reference_status
 
 
@@ -208,25 +212,58 @@ class AtlasTests(unittest.TestCase):
         row = self.catalogue.records["camera.om5-ii"]
         checked = self.catalogue.records["source.om5.readme"]["last_checked"]
         notice = review_notice(self.catalogue, row, dt.date(2027, 1, 1))
-        self.assertIn("Source review due", notice)
+        self.assertIn("Sources last checked", notice)
+        self.assertIn("may have changed since", notice)
+        self.assertNotIn("may have changed", review_notice(self.catalogue, row, dt.date.fromisoformat(checked)))
         self.assertEqual(self.catalogue.records["source.om5.readme"]["last_checked"], checked)
 
     def test_community_directory_has_direct_venue_links(self):
-        output = render(self.catalogue)["views/community/index.md"]
+        output = venues(self.catalogue, "docs/community.md")
         self.assertIn("https://discord.gg/fKpcKGsNPY", output)
         self.assertIn("https://www.reddit.com/r/M43/", output)
 
-    def test_each_camera_has_an_owner_page_research_page_and_legacy_showcase(self):
+    def test_each_camera_has_one_page_with_both_views_and_old_addresses_forward(self):
         pages = render(self.catalogue)
+        moved = forwards(self.catalogue)
         for row in self.catalogue.of_type("camera"):
             name = row["id"].split(".", 1)[1]
             with self.subTest(camera=name):
-                overview = pages[f"views/cameras/{name}.md"]
+                page = pages[f"views/cameras/{name}.md"]
                 self.assertIn(f"]({name}.md)", pages["views/cameras/index.md"])
-                self.assertIn(f"](../research/{name}.md)", overview)
-                self.assertIn(f"]({name}.md)", pages["views/research/index.md"])
-                self.assertIn(f"](../cameras/{name}.md)", pages[f"views/showcases/{name}.md"])
-                self.assertIn(f"](../cameras/{name}.md)", pages[f"views/research/{name}.md"])
+                self.assertLess(page.index('id="install" data-view'), page.index('id="research" data-view'))
+                self.assertNotIn(f"views/research/{name}.md", pages)
+                self.assertEqual(moved[f"views/research/{name}/"][:2], (f"views/cameras/{name}/", "research"))
+                self.assertEqual(moved[f"views/showcases/{name}/"][0], f"views/cameras/{name}/")
+
+    def test_forward_page_keeps_known_sections_and_maps_moved_ones(self):
+        from atlas_forward import forward_page, write_forwards
+        page = forward_page("views/projects/", "views/mods/", "", {"open-research-questions": "views/research/questions/"}, "https://example.test/")
+        self.assertIn('"../../views/research/questions/"', page)
+        self.assertIn('to="../../views/mods/"', page)
+        with tempfile.TemporaryDirectory() as folder:
+            with self.assertRaisesRegex(ValueError, "not in the built site"):
+                write_forwards(self.catalogue, Path(folder), "https://example.test/")
+
+    def test_feature_page_groups_the_same_feature_across_projects(self):
+        page = render(self.catalogue)["views/mods/features.md"]
+        section = page.split("{ #focus-stacking }")[1].split("\n## ")[0]
+        for title in ("Caduceus for OM-3", "db firmware", "E-M1 Mark III Mod Builder"):
+            self.assertIn(title, section)
+        self.catalogue.records["project.omkit"]["features"][0]["themes"] = ["no-such-theme"]
+        self.assertTrue(any("unknown theme" in e for e in self.catalogue.validate()))
+
+    def test_news_leaves_out_removed_releases_and_dates_every_entry(self):
+        entries = news(self.catalogue)
+        gone = {r["id"] for r in self.catalogue.of_type("release") if r.get("removed_upstream")}
+        self.assertTrue(gone)
+        self.assertFalse(gone & {e["id"] for e in entries})
+        self.assertEqual([e["date"] for e in entries], sorted((e["date"] for e in entries), reverse=True))
+
+    def test_open_questions_are_short_and_keep_their_draft_label(self):
+        page = open_questions(self.catalogue)
+        self.assertIn("**[Battery drain reports](", page)
+        self.assertIn("Draft, unverified (Discord)", page)
+        self.assertNotIn("#dev-general", page)
 
     def test_mark_ii_showcase_keeps_project_features_and_installs_together(self):
         pages = render(self.catalogue)
@@ -240,7 +277,7 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("/fw1100/install.md", omkit)
         self.assertNotIn("Card-loaded core and modules", caduceus)
         self.assertNotIn("picture-mode-look.png", pages["views/cameras/om5.md"])
-        self.assertIn("partial report", pages["views/research/om5-ii.md"])
+        self.assertIn("partial report", showcase.split('id="research"')[1])
 
     def test_spotlight_shows_a_feature_only_until_its_date(self):
         project = self.catalogue.records["project.caduceus-om3"]
@@ -278,8 +315,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_original_om5_showcase_keeps_research_and_release_scope_clear(self):
         pages = render(self.catalogue)
-        showcase = pages["views/cameras/om5.md"]
-        research = pages["views/research/om5.md"]
+        showcase, research = pages["views/cameras/om5.md"].split('id="research"')
         note = next(n["note"] for n in self.catalogue.records["project.caduceus-om5"]["camera_notes"]
                     if n["camera_id"] == "camera.om5")
         self.assertIn(note, showcase)
@@ -290,7 +326,8 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("No camera test recorded for this release.", showcase)
         self.assertIn("## In development", showcase)
         self.assertNotIn("[Install guide]", showcase.split("## In development")[1])
-        self.assertNotIn("## Claims and test evidence", showcase)
+        self.assertNotIn("## Findings and tests", showcase)
+        self.assertIn("## Findings and tests", research)
 
     def test_owner_page_keeps_camera_report_scoped_to_its_release_label(self):
         showcase = render(self.catalogue)["views/cameras/om5-ii.md"]
@@ -319,7 +356,7 @@ class AtlasTests(unittest.TestCase):
                             for error in self.catalogue.validate()))
 
     def test_project_install_guide_serves_new_releases_but_not_limited_or_mismatched_ones(self):
-        from atlas_generate import install_guide
+        from atlas_markup import install_guide
         project = copy.deepcopy(self.catalogue.records["project.caduceus-om5"])
         camera = "camera.om5-ii"
         current = project["install_guides"][0]
@@ -348,15 +385,15 @@ class AtlasTests(unittest.TestCase):
     def test_camera_tested_research_is_shown_apart_from_downloads(self):
         pages = render(self.catalogue)
         self.assertIn("There is no finished firmware release to download", pages["views/cameras/epl3.md"])
-        page = pages["views/cameras/em5-iii.md"].split("{ #research-highlights }")[1]
+        page = pages["views/cameras/em5-iii.md"].split("{ #research-highlights }")[1].split('id="research"')[0]
         self.assertIn("**Focus stacking with any lens.**", page)
         self.assertIn("They are research, not downloads.", page)
         self.assertNotIn("[Install guide]", page)
 
-    def test_search_sections_name_their_page_and_forwarding_pages_are_left_out(self):
+    def test_search_sections_name_their_page(self):
         from atlas import label_search_sections
         docs = [{"location": "a/", "title": "Page", "text": ""}, {"location": "a/#s", "title": "Sources", "text": ""},
-                {"location": "a/#page", "title": "Page", "text": ""}, {"location": "views/showcases/x/", "title": "X", "text": ""}]
+                {"location": "a/#page", "title": "Page", "text": ""}]
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "search_index.json"
             path.write_text(json.dumps({"config": {}, "docs": docs}), encoding="utf-8")
@@ -365,7 +402,7 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(titles, ["Page", "Page: Sources", "Page"])
 
     def test_homepage_showcase_is_camera_scoped_and_honest_about_status(self):
-        from atlas_generate import atlas_counts, showcase, showcase_items
+        from atlas_pages import atlas_counts, showcase_items, showcase_scope
         items = showcase_items(self.catalogue)
         self.assertTrue(items)
         for project, picture, camera_id, release in items:
@@ -376,12 +413,7 @@ class AtlasTests(unittest.TestCase):
                 self.assertIn(camera_id, release["camera_ids"])
         dates = [(release or {}).get("date", "") for _, _, _, release in items if release]
         self.assertEqual(dates, sorted(dates, reverse=True))
-        page = showcase(self.catalogue, "docs/index.md")
-        self.assertIn("(../views/projects/caduceus-om5.md#for-om5-ii)", page)
-        self.assertIn("v0.3.0-alpha1 · test version", page)
-        self.assertIn("(assets/projects/", page)
-        for _, picture, _, _ in items:
-            self.assertIn(picture["caption"], page)
+        self.assertIn("v0.3.0-alpha1 · test version", [showcase_scope(project, release) for project, _, _, release in items])
         project = copy.deepcopy(self.catalogue.records["project.caduceus-om5"])
         for picture in project["images"]:
             picture.pop("camera_id")
@@ -413,6 +445,77 @@ class AtlasTests(unittest.TestCase):
         self.assertTrue(any("not the newest recorded release" in e for e in self.catalogue.validate()))
         project["links"][-1]["url"] = project["releases"][0]["url"]
         self.assertEqual(self.catalogue.validate(), [])
+
+    def upstream_repo(self, root, files):
+        """A small local Git repository; returns its folder and the commit made from `files`."""
+        import subprocess
+        def git(*args):
+            return subprocess.run(["git", "-C", str(root), "-c", "user.name=t", "-c", "user.email=t@example.invalid", *args],
+                                  check=True, capture_output=True, text=True).stdout.strip()
+        if not (root / ".git").exists():
+            git("init", "--quiet", "--initial-branch=main")
+        for name, text in files.items():
+            if text is None:
+                (root / name).unlink()
+            else:
+                (root / name).write_text(text, encoding="utf-8")
+        git("add", "--all")
+        git("commit", "--quiet", "--message", "x")
+        return git
+
+    def test_observation_sorts_changed_files_from_doubtful_facts(self):
+        from atlas_observe import fact_state, git_reader, source_state
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            git = self.upstream_repo(root, {"map.md": "# Map\n\n## Hooks\n\nAt 0x60012345.\n", "old.md": "x\n"})
+            commit = git("rev-parse", "HEAD")
+            read = git_reader(root)
+            source = dict(id="source.x", path="map.md", commit=commit)
+            row = dict(detail=dict(source_ref="source.x", section="hooks"), address=dict(value="0x60012345"))
+            self.assertEqual(source_state(source, read)["state"], "file-unchanged")
+            self.assertEqual(source_state(dict(source, path="never.md"), read)["state"], "link-dead")
+            self.assertEqual(source_state(dict(source, tracked_ref="gone"), read)["state"], "ref-missing")
+            self.upstream_repo(root, {"map.md": "# Map\n\nNew words.\n\n## Hooks\n\nAt 0x60012345.\n", "old.md": None})
+            state = source_state(source, read)
+            self.assertEqual(state["state"], "file-changed")
+            self.assertIsNone(fact_state(row, source, state, read, {}))
+            self.assertIn("no longer on the page", fact_state(dict(row, address=dict(value="0x60099999")), source, state, read, {}))
+            self.assertIn("section gone-now has gone", fact_state(dict(row, detail=dict(section="gone-now")), source, state, read, {}))
+            self.assertEqual(source_state(dict(source, path="old.md"), read)["state"], "file-missing")
+
+    def test_observation_reports_new_and_vanished_releases(self):
+        from atlas_observe import new_and_gone, tags
+        project = copy.deepcopy(self.catalogue.records["project.omkit"])
+        repo = self.catalogue.records["repo.necrostaz-omkit"]
+        recorded = [dict(tag=r["tag"], date=r["date"], prerelease=False) for r in project["releases"]]
+        now = dict(tags=[], releases_read=True, releases=[dict(tag="v9.9", date="2099-01-01", prerelease=True), *recorded[1:]])
+        fresh, gone = new_and_gone(project, repo, now)
+        self.assertEqual([r["tag"] for r in fresh], ["v9.9"])
+        self.assertEqual(gone, [recorded[0]["tag"]])
+        project["releases"][0]["removed_upstream"] = "2099-01-01"
+        self.assertEqual(new_and_gone(project, repo, now)[1], [])
+        with tempfile.TemporaryDirectory() as directory:
+            from atlas_observe import git_reader
+            self.upstream_repo(Path(directory), {"a": "1"})("tag", "v2")
+            seen = tags(git_reader(directory), [dict(name="v1", date="2026-01-01", commit="a" * 40, first_seen="2026-01-02")], "2026-12-23")
+        self.assertEqual({t["name"]: t.get("gone_since") for t in seen}, {"v1": "2026-12-23", "v2": None})
+
+    def test_newer_upstream_release_is_announced_but_not_recorded(self):
+        before = copy.deepcopy(self.catalogue.records)
+        fresh = dict(tag="v9.9", date="2099-01-01", prerelease=False, confirmed=True, url="https://github.com/necrostaz/omkit/releases/tag/v9.9")
+        observed = dict(projects={"project.omkit": dict(new_releases=[fresh], gone_releases=["v0.1.0"])}, facts={"reference.x": "the page has moved or gone"},
+                        repos={"repo.necrostaz-omkit": dict(reachable=False, firmware_files=0, firmware_downloads=0)},
+                        sources={"source.omkit.readme": dict(state="link-dead", note="n")})
+        for node_id in ("project.omkit", "camera.om5-ii"):
+            self.assertIn("The Atlas has not reviewed it yet", upstream_notice(self.catalogue, before[node_id], observed))
+        self.assertEqual(upstream_notice(self.catalogue, before["camera.pen-f"], observed), "")
+        report = freshness(self.catalogue, today=dt.date(2026, 12, 23), observed=observed)
+        queue = update_queue(report)
+        for text in ("`source.omkit.readme` (link-dead)", "v0.1.0 is no longer on GitHub", "`reference.x`", "did not answer"):
+            self.assertIn(text, queue)
+        fresh["confirmed"] = False
+        self.assertEqual(upstream_notice(self.catalogue, before["project.omkit"], observed), "")
+        self.assertEqual(before, self.catalogue.records)
 
     def test_links_are_built_from_repository_source_and_section(self):
         records = self.catalogue.records
@@ -675,8 +778,8 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("## Built-in features by build", index)
         self.assertIn("## Platform by build", index)
         self.assertIn("Native: ND2 to ND16", index)
-        self.assertIn("## Firmware and technical reference", outputs["views/research/em5-iii.md"])
-        self.assertIn("## Built-in features", outputs["views/firmware/om5-1200.md"])
+        self.assertIn("## Firmware and platform", outputs["views/cameras/em5-iii.md"])
+        self.assertIn("#### Built-in features", outputs["views/cameras/om5.md"].split("{ #firmware-om5-1200 }")[1])
         self.assertIn("platform and built-in features", outputs["agents/routes/reference/om5.md"])
 
     def _add_discord_channel_source(self, source_id="source.caduceus-discord.dev-general", channel="dev-general"):

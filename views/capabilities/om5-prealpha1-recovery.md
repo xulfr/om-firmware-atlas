@@ -6,7 +6,7 @@ A tester reports stock restoration after this named failed experiment.
 
 **Camera:** [OM SYSTEM OM-5](../cameras/om5.md) · **Project:** [Caduceus for OM-5](../projects/caduceus-om5.md)
 
-**Firmware:** [om5 firmware 1.2, build 1200](../firmware/om5-1200.md) · **Mod build:** original-om5-prealpha1
+**Firmware:** [OM-5 firmware 1.2](../cameras/om5.md#firmware-om5-1200) · **Mod build:** original-om5-prealpha1
 
 A tester reports stock restoration after this named failed experiment.
 
@@ -24,4 +24,4 @@ A tester reports stock restoration after this named failed experiment.
 
 - [Original OM-5 tester comment](../sources/om5.prealpha1.md)
 
-[Canonical record](../../records/capabilities/om5/om5-prealpha1-recovery.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/capabilities/om5/om5-prealpha1-recovery.yaml) · Last reviewed 17 Nov 2026.

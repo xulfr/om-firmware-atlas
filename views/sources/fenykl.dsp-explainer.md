@@ -14,4 +14,4 @@ Architectural walkthrough of the TruePic VII horizontal-microcode VLIW DSP (320-
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fenykl.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/fenykl.yaml) · Last reviewed 6 Dec 2026.

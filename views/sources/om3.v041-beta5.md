@@ -14,4 +14,4 @@ Test version fixing a restart loop when switched on at the viewfinder (#124) and
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 2 Dec 2026.

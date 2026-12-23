@@ -7,7 +7,7 @@ In USB storage mode the PC's sector writes go through the camera's file task whi
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [E-M10 Mark II firmware 1.4, build 1400](../firmware/em10-ii-1400.md), [E-PL3 firmware 1.6, build 1600](../firmware/epl3-1600.md) · **Cameras:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md), [Olympus PEN E-PL3](../cameras/epl3.md)
+**Build:** [OM-D E-M10 Mark II firmware 1.4](../cameras/em10-ii.md#firmware-em10-ii-1400), [PEN E-PL3 firmware 1.6](../cameras/epl3.md#firmware-epl3-1600) · **Cameras:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md), [Olympus PEN E-PL3](../cameras/epl3.md)
 
 Plugging the cable into a running E-M10 Mark II or E-PL3 switches it to USB in place, without a reboot, so a payload keeps running. Check for the cable before each write batch, keep no file open, and stay off the card until power-off even after the cable is pulled, because the camera keeps its FAT state from before the session.
 
@@ -27,4 +27,4 @@ Plugging the cable into a running E-M10 Mark II or E-PL3 switches it to USB in p
 - [fenykl plugin SDK](../sources/fenykl.sdk.md)
 - [fovea plugin SDK](../sources/fovea.sdk.md)
 
-[Canonical record](../../records/reference/hazards-em10-ii.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/reference/hazards-em10-ii.yaml) · Last reviewed 6 Dec 2026.

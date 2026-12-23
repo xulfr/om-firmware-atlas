@@ -14,4 +14,4 @@ Planned, done and not-planned work as the owner describes it, including the 2026
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 2 Dec 2026.

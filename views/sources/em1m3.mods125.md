@@ -14,4 +14,4 @@ The 21 mods at mod-builder-1.25 (2026-12-04), built from the work after 1.24, wi
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Last reviewed 5 Dec 2026.

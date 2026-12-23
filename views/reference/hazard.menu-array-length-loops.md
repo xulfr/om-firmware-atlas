@@ -7,7 +7,7 @@ Stock menus iterate with hard-coded array-length bounds scattered across many in
 **Category:** hazard · <span class="pill pill-draft">Draft, unverified (Discord)</span>
 { .facts }
 
-**Build:** [E-M10 Mark II firmware 1.4, build 1400](../firmware/em10-ii-1400.md) · **Cameras:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md)
+**Build:** [OM-D E-M10 Mark II firmware 1.4](../cameras/em10-ii.md#firmware-em10-ii-1400) · **Cameras:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md)
 
 [observed] Growing a menu table requires finding and patching every hard-coded loop bound and index check; repurposing an unused stock slot (such as the Eye-Fi row on E-M10 Mark II) avoids out-of-bounds reads.
 
@@ -25,4 +25,4 @@ Stock menus iterate with hard-coded array-length bounds scattered across many in
 
 - [Caduceus Discord — #other-firmware](../sources/caduceus-discord.other-firmware.md)
 
-[Canonical record](../../records/reference/hazards-em10-ii.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/reference/hazards-em10-ii.yaml) · Last reviewed 6 Dec 2026.

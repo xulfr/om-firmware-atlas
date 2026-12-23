@@ -14,4 +14,4 @@ Look controls, the per-look colour page added in 88 and the test list, including
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Last reviewed 24 Nov 2026.

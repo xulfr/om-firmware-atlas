@@ -14,4 +14,4 @@ Pre-release with Picture Mode pages in the camera's own look, Picture Mode on a 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 23 Dec 2026.

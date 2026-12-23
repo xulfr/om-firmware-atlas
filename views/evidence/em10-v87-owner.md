@@ -8,7 +8,7 @@ The owner reports version 87 field-tested on their E-M10 Mark I after PC emulati
 
 **Camera:** [Olympus OM-D E-M10 (Mark I)](../cameras/em10.md) · **Project:** [om10mi-mods](../projects/om10mi-mods.md)
 
-**Firmware:** [E-M10 firmware 1.4, build 1400](../firmware/em10-1400.md) · **Mod build:** 87
+**Firmware:** [OM-D E-M10 (Mark I) firmware 1.4](../cameras/em10.md#firmware-em10-1400) · **Mod build:** 87
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+%28Mark+I%29+%C2%B7+stock+firmware%3A+&package=om10mi-mods+%C2%B7+87)
 
@@ -43,4 +43,4 @@ No step-by-step procedure was supplied.
 - [om10mi-mods changes](../sources/om10mi.changelog.md)
 - [om10mi-mods releases](../sources/om10mi.releases.md)
 
-[Canonical record](../../records/evidence/om10mi-mods.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/evidence/om10mi-mods.yaml) · Last reviewed 21 Nov 2026.

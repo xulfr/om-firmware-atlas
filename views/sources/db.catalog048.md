@@ -14,4 +14,4 @@ The maintainer's notes for db firmware 0.4.8 (dated 2026-12-04, Korean and Engli
 
 ## Sources and record
 
-[Canonical record](../../records/sources/db.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/db.yaml) · Last reviewed 5 Dec 2026.

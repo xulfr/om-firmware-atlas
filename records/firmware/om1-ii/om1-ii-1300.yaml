@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.om1-ii-1300
-  title: om1-ii firmware 1.3, build 1300
+  title: OM-1 Mark II firmware 1.3
   summary: Stock OM-1 Mark II 1.3 firmware referenced in cross-body comparisons and Discord platform analysis; container digest not yet recorded here.
   source_refs:
   - source.em5n.comparison

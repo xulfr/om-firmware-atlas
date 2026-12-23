@@ -14,4 +14,4 @@ Pins the unpacked blocks of the stock E-M10 Mark II 1.4 file: names, sizes and d
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fenykl.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/fenykl.yaml) · Last reviewed 21 Nov 2026.

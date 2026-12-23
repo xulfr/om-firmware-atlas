@@ -14,4 +14,4 @@ Related projects and method-specific signature comparisons.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/ep7.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/ep7.yaml) · Last reviewed 2 Dec 2026.

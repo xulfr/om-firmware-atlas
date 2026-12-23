@@ -6,7 +6,7 @@ After one flash, the loader runs FENYKL.BIN, or a FENYKL.TST once, from the card
 
 **Camera:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md) · **Project:** [fenykl](../projects/fenykl.md)
 
-**Firmware:** [E-M10 Mark II firmware 1.4, build 1400](../firmware/em10-ii-1400.md) · **Mod build:** fenykl-loader with FENYKL.TST and battery-connect boots
+**Firmware:** [OM-D E-M10 Mark II firmware 1.4](../cameras/em10-ii.md#firmware-em10-ii-1400) · **Mod build:** fenykl-loader with FENYKL.TST and battery-connect boots
 
 With the fenykl loader on firmware 1.4, a power-switch boot, or a battery connected with the switch On, reads C:\FENYKL.TST once (deleting it first) or C:\FENYKL.BIN, checks its header, checksum and model and runs it as a CPU0 task; after fault resets the camera boots without the payload.
 
@@ -30,4 +30,4 @@ With the fenykl loader on firmware 1.4, a power-switch boot, or a battery connec
 - [fenykl plugin SDK](../sources/fenykl.sdk.md)
 - [fenykl loader source for E-M10 Mark II 1.4](../sources/fenykl.loader-source.md)
 
-[Canonical record](../../records/capabilities/em10-ii/em10-ii-fenykl.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/capabilities/em10-ii/em10-ii-fenykl.yaml) · Last reviewed 21 Nov 2026.

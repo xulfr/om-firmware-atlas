@@ -14,4 +14,4 @@ Current browser player, 18-port model-check coverage, native card file systems a
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/emu.yaml) · Last reviewed 13 Dec 2026.

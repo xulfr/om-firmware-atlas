@@ -9,7 +9,7 @@ Exact ID: `camera.om1-ii`. Codes: E146. [Human status view](../../../views/camer
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [om1-ii.yaml](../../../records/cameras/om1-ii.yaml) | Identity and aliases | 542 | ~136 |
-| [om1-ii-1300.yaml](../../../records/firmware/om1-ii/om1-ii-1300.yaml) | om1-ii firmware 1.3, build 1300 | 611 | ~153 |
+| [om1-ii-1300.yaml](../../../records/firmware/om1-ii/om1-ii-1300.yaml) | OM-1 Mark II firmware 1.3 | 605 | ~152 |
 
 ## Existing project homes
 

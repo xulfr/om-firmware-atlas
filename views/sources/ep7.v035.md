@@ -14,4 +14,4 @@ More dial functions, an M-mode dial for manual lenses, and fixes for the Shortcu
 
 ## Sources and record
 
-[Canonical record](../../records/sources/ep7.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/ep7.yaml) · Last reviewed 24 Nov 2026.

@@ -7,7 +7,7 @@ Addresses from 0x40000000 up are the logical flash range.
 **Category:** hazard · <span class="pill pill-beta">Corroborated</span>
 { .facts }
 
-**Build:** [ep7 firmware 1.1, build 1100](../firmware/ep7-1100.md), [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Cameras:** [Olympus PEN E-P7](../cameras/ep7.md), [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
+**Build:** [PEN E-P7 firmware 1.1](../cameras/ep7.md#firmware-ep7-1100), [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Cameras:** [Olympus PEN E-P7](../cameras/ep7.md), [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
 
 Patch code should never write into the logical flash range. This is an inference from the memory map, not an observed failure.
 
@@ -27,4 +27,4 @@ Patch code should never write into the logical flash range. This is an inference
 - [E-P7 firmware guide](../sources/ep7.guide.md)
 - [E-M5 III recovery](../sources/em5n.recovery.md)
 
-[Canonical record](../../records/reference/hazards.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/reference/hazards.yaml) · Last reviewed 18 Nov 2026.

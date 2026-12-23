@@ -6,7 +6,7 @@ The v0.1.0 ART build applies LOOKS.BIN looks in 31 ART slots with their names; t
 
 **Camera:** [Olympus OM-D E-M10 Mark IV](../cameras/em10-iv.md) · **Project:** [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md)
 
-**Firmware:** [E-M10 Mark IV firmware 1.1, build 1100](../firmware/em10-iv-1100.md) · **Mod build:** v0.1.0
+**Firmware:** [OM-D E-M10 Mark IV firmware 1.1](../cameras/em10-iv.md#firmware-em10-iv-1100) · **Mod build:** v0.1.0
 
 In the v0.1.0 ART build, looks loaded from EM10MOD/LOOKS.BIN at boot appear in the ART Filter slots with their names and are applied to JPEGs; without the file the camera behaves as stock.
 
@@ -28,4 +28,4 @@ In the v0.1.0 ART build, looks loaded from EM10MOD/LOOKS.BIN at boot appear in t
 - [Caduceus for E-M10 Mark IV hardware test log](../sources/cem10iv.hardware.md)
 - [Caduceus for E-M10 Mark IV v0.1.0 release notes](../sources/cem10iv.v010.md)
 
-[Canonical record](../../records/capabilities/em10-iv/em10-iv-caduceus.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/capabilities/em10-iv/em10-iv-caduceus.yaml) · Last reviewed 6 Dec 2026.

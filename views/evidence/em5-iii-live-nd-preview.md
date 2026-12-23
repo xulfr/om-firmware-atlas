@@ -8,7 +8,7 @@ Live-view averaging with job 12 checked step by step on the camera.
 
 **Camera:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md) · **Project:** [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)
 
-**Firmware:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Mod build:** unpublished test builds (to 2026-11-17)
+**Firmware:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Mod build:** unpublished test builds (to 2026-11-17)
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=Oly+Firmware+Notes+and+Mods+%28E-M5+Mark+III%29+%C2%B7+unpublished+test+builds+%28to+2026-11-17%29)
 
@@ -34,4 +34,4 @@ Test builds flashed from the SD card, each adding one step of the OM-5 live-view
 
 - [Live ND on the E-M5 III](../sources/em5n.live-nd.md)
 
-[Canonical record](../../records/evidence/em5-iii-notes.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/evidence/em5-iii-notes.yaml) · Last reviewed 18 Nov 2026.

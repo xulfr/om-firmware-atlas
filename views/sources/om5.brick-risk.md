@@ -14,4 +14,4 @@ E148 1.1 recovery route, hook map and incident record for the HSL/WB build.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 18 Nov 2026.

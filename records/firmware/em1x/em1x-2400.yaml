@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.em1x-2400
-  title: em1x firmware 2.4, build 2400
+  title: OM-D E-M1X firmware 2.4
   summary: Stock E-M1X 2.4 firmware referenced in subject-detection benchmarks and dual-SoC platform notes; container digest not yet recorded here.
   source_refs:
   - source.em5n.subject-detection

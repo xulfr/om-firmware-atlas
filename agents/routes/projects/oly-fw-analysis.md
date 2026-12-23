@@ -8,7 +8,7 @@ Foundational firmware work with deep PEN-F coverage.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [oly-fw-analysis.yaml](../../../records/projects/oly-fw-analysis.yaml) | Project scope, related work and contribution destination | 3,404 | ~851 |
+| [oly-fw-analysis.yaml](../../../records/projects/oly-fw-analysis.yaml) | Project scope, related work and contribution destination | 3,433 | ~859 |
 | [oly-fw-analysis.yaml](../../../records/releases/oly-fw-analysis.yaml) | Releases, newest first, with install details and warnings | 1,056 | ~264 |
 | [fishcu.yaml](../../../records/sources/fishcu.yaml) | Find the relevant source/observation ID; use bounded reads | 4,464 | ~1,116 |
 | [em5-iii-notes.yaml](../../../records/evidence/em5-iii-notes.yaml) | Find the relevant source/observation ID; use bounded reads | 9,625 | ~2,407 |

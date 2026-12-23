@@ -14,4 +14,4 @@ Ships films-twelve-off and adds a film-file-only choice to the installer.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-22.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 22 Nov 2026.

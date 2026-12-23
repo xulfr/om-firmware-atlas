@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.em10-1400
-  title: E-M10 firmware 1.4, build 1400
+  title: OM-D E-M10 (Mark I) firmware 1.4
   summary: Stock update file OLY_E_113_1400_0000_0000.BIN, 70,254,592 bytes; the only input om10mi-mods patches.
   source_refs:
   - source.om10mi.install

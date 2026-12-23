@@ -14,4 +14,4 @@ Published pre-releases for the OM-5 Mark II; v0.2.0-alpha1 is the newest.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 20 Nov 2026.

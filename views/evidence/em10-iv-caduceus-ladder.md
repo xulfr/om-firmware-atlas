@@ -8,7 +8,7 @@ The log reports the stock update and 0x100 restore, text, data and hook steps an
 
 **Camera:** [Olympus OM-D E-M10 Mark IV](../cameras/em10-iv.md) · **Project:** [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md)
 
-**Firmware:** [E-M10 Mark IV firmware 1.1, build 1100](../firmware/em10-iv-1100.md) · **Mod build:** mvp_film_sims (Phase 4 step 6)
+**Firmware:** [OM-D E-M10 Mark IV firmware 1.1](../cameras/em10-iv.md#firmware-em10-iv-1100) · **Mod build:** mvp_film_sims (Phase 4 step 6)
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+mvp_film_sims+%28Phase+4+step+6%29)
 
@@ -35,4 +35,4 @@ Flashed in order through OK + Power - the official 1.1 file over 1.0, a single-c
 
 - [Caduceus for E-M10 Mark IV hardware test log](../sources/cem10iv.hardware.md)
 
-[Canonical record](../../records/evidence/caduceus-em10-iv.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/evidence/caduceus-em10-iv.yaml) · Last reviewed 6 Dec 2026.

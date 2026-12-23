@@ -7,7 +7,7 @@ An unhandled event prints a history dump in the sequencer task and stalls it.
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Cameras:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
+**Build:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Cameras:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
 
 Route events an added state does not need to a stock no-op handler.
 
@@ -25,4 +25,4 @@ Route events an added state does not need to a stock no-op handler.
 
 - [Live ND port layers](../sources/em5n.port-layers.md)
 
-[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Last reviewed 18 Nov 2026.

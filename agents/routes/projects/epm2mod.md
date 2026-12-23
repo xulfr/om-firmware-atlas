@@ -8,7 +8,7 @@ Firmware mod for the 2012 PEN E-PM2 with film simulations, interval shooting, le
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [epm2mod.yaml](../../../records/projects/epm2mod.yaml) | Project scope, related work and contribution destination | 9,444 | ~2,361 |
+| [epm2mod.yaml](../../../records/projects/epm2mod.yaml) | Project scope, related work and contribution destination | 9,688 | ~2,422 |
 | [epm2mod.yaml](../../../records/releases/epm2mod.yaml) | Releases, newest first, with install details and warnings | 8,050 | ~2,013 |
 | [epm2mod.yaml](../../../records/sources/epm2mod.yaml) | Find the relevant source/observation ID; use bounded reads | 13,758 | ~3,440 |
 | [epm2mod.yaml](../../../records/evidence/epm2mod.yaml) | Find the relevant source/observation ID; use bounded reads | 8,660 | ~2,165 |

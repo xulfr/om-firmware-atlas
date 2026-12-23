@@ -17,8 +17,16 @@ The research base: PEN-F HSL, firmware formats and tools for many bodies.
 
 </div>
 
-**Type:** research · **Camera details:** [PEN-F](#for-pen-f), [OM-5](#for-om5), [PEN E-P7](#for-ep7), [OM-3](#for-om3) · **Latest release:** [alpha-20261017 (pre-release)](https://github.com/fishcu/oly_fw_analysis/releases/tag/alpha-20261017), 18 Oct 2026 · **Maintained by** [fishcu](https://github.com/fishcu)
+**Type:** research · **Cameras:** [PEN-F](#for-pen-f), [OM-5](#for-om5), [PEN E-P7](#for-ep7), [OM-3](#for-om3) · **Latest release:** [alpha-20261017 (pre-release)](https://github.com/fishcu/oly_fw_analysis/releases/tag/alpha-20261017), 18 Oct 2026 · **Maintained by** [fishcu](https://github.com/fishcu)
 { .facts }
+
+## About
+
+fishcu's Olympus firmware research is a shared notebook and toolkit for studying and modifying Olympus and OM SYSTEM firmware: update files, start-up, settings, image processing and camera interfaces. The PEN-F has the deepest coverage, with comparisons across E-M1, E-M5, E-M10, E-P7, OM-3 and OM-5 models.
+
+It publishes a PEN-F HSL patch as alpha releases: hue and lightness added to the camera's 12-colour saturation editor in COLOR1–3.
+
+The project asks for a firsthand hardware report before any flashable patch is merged or published; emulator and static checks alone are not enough.
 
 ## Cameras
 
@@ -34,7 +42,7 @@ The research base: PEN-F HSL, firmware formats and tools for many bodies.
 **Get it:** [alpha-20261017 (pre-release)](https://github.com/fishcu/oly_fw_analysis/releases/tag/alpha-20261017), 18 Oct 2026. See the release notes for this model.
 { .card-get }
 
-[Mods and installation](../cameras/pen-f.md) · [Test results](../research/pen-f.md#evidence)
+[Install a mod on this camera](../cameras/pen-f.md) · [Research and tests](../cameras/pen-f.md#research)
 
 </div>
 
@@ -48,7 +56,7 @@ The research base: PEN-F HSL, firmware formats and tools for many bodies.
 **Get it:** [Project home](https://github.com/fishcu/oly_fw_analysis)
 { .card-get }
 
-[Mods and installation](../cameras/om5.md) · [Test results](../research/om5.md#evidence)
+[Install a mod on this camera](../cameras/om5.md) · [Research and tests](../cameras/om5.md#research)
 
 </div>
 
@@ -62,7 +70,7 @@ The research base: PEN-F HSL, firmware formats and tools for many bodies.
 **Get it:** [Project home](https://github.com/fishcu/oly_fw_analysis)
 { .card-get }
 
-[Mods and installation](../cameras/ep7.md) · [Test results](../research/ep7.md#evidence)
+[Install a mod on this camera](../cameras/ep7.md) · [Research and tests](../cameras/ep7.md#research)
 
 </div>
 
@@ -76,7 +84,7 @@ The research base: PEN-F HSL, firmware formats and tools for many bodies.
 **Get it:** [Project home](https://github.com/fishcu/oly_fw_analysis)
 { .card-get }
 
-[Mods and installation](../cameras/om3.md) · [Test results](../research/om3.md#evidence)
+[Install a mod on this camera](../cameras/om3.md) · [Research and tests](../cameras/om3.md#research)
 
 </div>
 
@@ -88,22 +96,14 @@ The camera page links this project as a research reference.
 
 Recorded findings: [Card-file debug Wi-Fi shell on stock E-M5 III 1.7](../capabilities/em5-iii-wifi-debug-shell.md).
 
-[Mods and installation](../cameras/em5-iii.md) · [Test results](../research/em5-iii.md#evidence)
+[Install a mod on this camera](../cameras/em5-iii.md) · [Research and tests](../cameras/em5-iii.md#research)
 
 </div>
 
 
-## About
-
-fishcu's Olympus firmware research is a shared notebook and toolkit for studying and modifying Olympus and OM SYSTEM firmware: update files, start-up, settings, image processing and camera interfaces. The PEN-F has the deepest coverage, with comparisons across E-M1, E-M5, E-M10, E-P7, OM-3 and OM-5 models.
-
-It publishes a PEN-F HSL patch as alpha releases: hue and lightness added to the camera's 12-colour saturation editor in COLOR1–3.
-
-The project asks for a firsthand hardware report before any flashable patch is merged or published; emulator and static checks alone are not enough.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -139,7 +139,7 @@ Notes on update files, start-up, settings and image processing, each tied to a m
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -149,38 +149,28 @@ Notes on update files, start-up, settings and image processing, each tied to a m
 - Hue, saturation and lightness now span −7 to +7.
 - Includes the patched firmware, a stock restore, instructions and checksums.
 
-PEN-F · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=Olympus+firmware+research+%C2%B7+alpha-20261017)
-
 Experimental; recovery from every failure is not guaranteed. Bring saturation values within −5 to +5 before downgrading.
 { .release-warning }
 
-</div>
-
-<div class="release-item" markdown="1">
-
-**[PEN-F HSL alpha-20261013](https://github.com/fishcu/oly_fw_analysis/releases/tag/alpha-20261013)** <span class="pill pill-alpha">Pre-release</span> · 18 Oct 2026
-{ .release-head }
-
-- Adds hue and lightness to the 12-colour saturation editor, −5 to +5.
-- New raw files carry the HSL look.
-
-PEN-F · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=Olympus+firmware+research+%C2%B7+alpha-20261013)
-
-An early alpha for voluntary testing, with owner-reported checks only.
-{ .release-warning }
+PEN-F: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=Olympus+firmware+research+%C2%B7+alpha-20261017)
+{ .release-scope }
 
 </div>
 
+[All 2 releases](../releases/oly-fw-analysis.md)
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+Existing topic-based references and PEN-F HSL releases are useful upstream homes; coverage varies by model.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[OM-Emu](om-emu.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-Existing topic-based references and PEN-F HSL releases are useful upstream homes; coverage varies by model.
+[OM-Emu](om-emu.md)
 
 ## Sources and record
 
@@ -191,4 +181,4 @@ Existing topic-based references and PEN-F HSL releases are useful upstream homes
 - [Stock SD parameters and Wi-Fi debug shell](../sources/fishcu.wifi-debug.md)
 - [Other debug files and execution points](../sources/fishcu.debug-files.md)
 
-[Canonical record](../../records/projects/oly-fw-analysis.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/projects/oly-fw-analysis.yaml) · Last reviewed 17 Nov 2026.

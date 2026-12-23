@@ -8,7 +8,7 @@ The rows appear in place, the page opens, and set values are still there after a
 
 **Camera:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md) · **Project:** [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)
 
-**Firmware:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Mod build:** unpublished test build (2026-11-19)
+**Firmware:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Mod build:** unpublished test build (2026-11-19)
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=Oly+Firmware+Notes+and+Mods+%28E-M5+Mark+III%29+%C2%B7+unpublished+test+build+%282026-11-19%29)
 
@@ -33,4 +33,4 @@ Test build flashed from the SD card; checked boot, RC Mode at the end of Shootin
 
 - [Saved mod settings and native menu rows on the E-M5 III](../sources/em5n.saved-settings.md)
 
-[Canonical record](../../records/evidence/em5-iii-saved-settings.yaml) · Substantively reviewed: 2026-11-19.
+[Canonical record](../../records/evidence/em5-iii-saved-settings.yaml) · Last reviewed 19 Nov 2026.

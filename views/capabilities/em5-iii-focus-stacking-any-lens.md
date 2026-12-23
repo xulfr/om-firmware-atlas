@@ -6,7 +6,7 @@ Replacing one two-byte branch in the lens check removes the per-lens focus-stack
 
 **Camera:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md) · **Project:** [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)
 
-**Firmware:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Mod build:** focus-stacking lens check patch
+**Firmware:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Mod build:** focus-stacking lens check patch
 
 Replacing the branch after the per-lens flag check with two no-ops lets any lens that passes the lens-type check use in-camera focus stacking. The notes describe how to find the function by its debug string.
 
@@ -25,4 +25,4 @@ Replacing the branch after the per-lens flag check with two no-ops lets any lens
 
 - [Focus stacking lens check patch](../sources/em5n.focus-patch.md)
 
-[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Last reviewed 24 Nov 2026.

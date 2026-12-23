@@ -8,7 +8,7 @@ The owner reports the cold-start fix working after long power-offs; their bodies
 
 **Camera:** [Olympus PEN E-PM2](../cameras/epm2.md) · **Project:** [EPM2Mod](../projects/epm2mod.md)
 
-**Firmware:** [E-PM2 firmware 1.6, build 1600](../firmware/epm2-1600.md) · **Mod build:** cold-start-fix
+**Firmware:** [PEN E-PM2 firmware 1.6](../cameras/epm2.md#firmware-epm2-1600) · **Mod build:** cold-start-fix
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+cold-start-fix)
 
@@ -37,4 +37,4 @@ Before the flash, free-space, op, hook, boot and update-path checks passed, and 
 - [EPM2Mod slow cold start investigation](../sources/epm2.slow-boot.md)
 - [EPM2Mod pinned build](../sources/epm2.install.md)
 
-[Canonical record](../../records/evidence/epm2mod.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/evidence/epm2mod.yaml) · Last reviewed 25 Nov 2026.

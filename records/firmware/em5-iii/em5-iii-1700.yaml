@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.em5-iii-1700
-  title: E-M5 Mark III firmware 1.7, build 1700
+  title: OM-D E-M5 Mark III firmware 1.7
   summary: Stock update file OLY_E_137_1700_0000_0000.BIN; the notes' addresses refer to its MN103 main program.
   source_refs:
   - source.em5n.container

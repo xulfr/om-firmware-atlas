@@ -14,4 +14,4 @@ Supported camera, the two bundled modules, the film look's lens types (0.3.0), i
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omkit.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/omkit.yaml) · Last reviewed 13 Dec 2026.

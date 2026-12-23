@@ -9,7 +9,7 @@ Exact ID: `camera.em1x`. Codes: E134. [Human status view](../../../views/cameras
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [em1x.yaml](../../../records/cameras/em1x.yaml) | Identity and aliases | 510 | ~128 |
-| [em1x-2400.yaml](../../../records/firmware/em1x/em1x-2400.yaml) | em1x firmware 2.4, build 2400 | 616 | ~154 |
+| [em1x-2400.yaml](../../../records/firmware/em1x/em1x-2400.yaml) | OM-D E-M1X firmware 2.4 | 610 | ~153 |
 
 ## Existing project homes
 

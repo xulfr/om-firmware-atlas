@@ -14,4 +14,4 @@ MN10300/AM33 emulation harness, parallel test lane, negative-control mutation ch
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Last reviewed 6 Dec 2026.

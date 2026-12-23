@@ -8,7 +8,7 @@ The owner reports peaking in normal MF live view and a clean post-shot preview o
 
 **Camera:** [Olympus PEN E-PM2](../cameras/epm2.md) · **Project:** [EPM2Mod](../projects/epm2mod.md)
 
-**Firmware:** [E-PM2 firmware 1.6, build 1600](../firmware/epm2-1600.md) · **Mod build:** peaking-mf
+**Firmware:** [PEN E-PM2 firmware 1.6](../cameras/epm2.md#firmware-epm2-1600) · **Mod build:** peaking-mf
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+peaking-mf)
 
@@ -36,4 +36,4 @@ The owner flashed the rebuilt firmware and checked MF peaking during live view, 
 - [EPM2Mod install and restore for peaking-mf](../sources/epm2.install-peaking-mf.md)
 - [EPM2Mod 2026.11.20-rc.3](../sources/epm2.rc3.md)
 
-[Canonical record](../../records/evidence/epm2mod.yaml) · Substantively reviewed: 2026-11-22.
+[Canonical record](../../records/evidence/epm2mod.yaml) · Last reviewed 22 Nov 2026.

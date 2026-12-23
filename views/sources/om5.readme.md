@@ -14,4 +14,4 @@ Model status, features and project lineage. Since 2026-12-13 the OM-5 Mark II ro
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 13 Dec 2026.

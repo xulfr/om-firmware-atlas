@@ -7,7 +7,7 @@ Misaligned word access restarted a PEN-F that the emulator had accepted.
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [pen-f firmware 3.1, build 3101](../firmware/pen-f-3101.md) · **Cameras:** [Olympus PEN-F](../cameras/pen-f.md)
+**Build:** [PEN-F firmware 3.1](../cameras/pen-f.md#firmware-pen-f-3101) · **Cameras:** [Olympus PEN-F](../cameras/pen-f.md)
 
 MN103 needs natural alignment for word and halfword access. Strings may need two-byte alignment; structures with u32 fields need four. Check linked addresses explicitly: emulators may not.
 
@@ -25,4 +25,4 @@ MN103 needs natural alignment for word and halfword access. Strings may need two
 
 - [Validation reference](../sources/fishcu.validation.md)
 
-[Canonical record](../../records/reference/hazards.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/reference/hazards.yaml) · Last reviewed 18 Nov 2026.

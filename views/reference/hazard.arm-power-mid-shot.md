@@ -7,7 +7,7 @@ Powering the ARM side on or off during a shot reset the camera.
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Cameras:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
+**Build:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Cameras:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
 
 Change ARM power only at an Idle or Standby state change. Keep image buffers out of ARM Linux RAM, which is reloaded at every start.
 
@@ -25,4 +25,4 @@ Change ARM power only at an Idle or Standby state change. Keep image buffers out
 
 - [Gotchas](../sources/em5n.gotchas.md)
 
-[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Last reviewed 18 Nov 2026.

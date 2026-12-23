@@ -14,4 +14,4 @@ Dated owner results for C1–C5 on an original OM-5 and the COLOR back-end batch
 
 ## Sources and record
 
-[Canonical record](../../records/sources/tadejs-om5.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/sources/tadejs-om5.yaml) · Last reviewed 20 Nov 2026.

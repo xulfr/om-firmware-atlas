@@ -18,27 +18,8 @@ Pick firmware mods for the E-M1 Mark III and build your own update file.
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [mod-builder-1.38](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38), 20 Dec 2026 · **Maintained by** [dfeldt91-blip](https://github.com/dfeldt91-blip)
+**Type:** mod · **Cameras:** [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [mod-builder-1.38](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38), 20 Dec 2026 · **Maintained by** [dfeldt91-blip](https://github.com/dfeldt91-blip)
 { .facts }
-
-## Cameras
-
-<div class="model-panel" markdown="1">
-
-### OM-D E-M1 Mark III { #for-em1-iii }
-
-[Before you install: risks and recovery](../../docs/before-you-install.md)
-
-**For this camera:** 29 features, including Highlight and Shadow per picture mode, 2:1 aspect and Digital Teleconverter 1x, 2x and 3x.
-{ .card-for }
-
-**Get it:** [mod-builder-1.38](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38), 20 Dec 2026 · [Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md)
-{ .card-get }
-
-[Mods and installation](../cameras/em1-iii.md) · [Test results](../research/em1-iii.md#evidence)
-
-</div>
-
 
 ## About
 
@@ -54,9 +35,28 @@ The mods cover a 65:24 XPAN aspect, focus stacking with any lens, High Res with 
 - A colour (HSL) profile, which the README of 2026-12-21 calls very buggy and not usable yet. The author plans to finish the project after it.
 - The README of 2026-12-04 listed six Custom Picture Profiles replacing the stock ones, per-profile shadow, midtone and highlight settings, proper names and icons for the new tone curves, and full-sensor highlight and shadow metering as work in progress.
 
+## Cameras
+
+<div class="model-panel" markdown="1">
+
+### OM-D E-M1 Mark III { #for-em1-iii }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** 29 features, including Highlight and Shadow per picture mode, 2:1 aspect and Digital Teleconverter 1x, 2x and 3x.
+{ .card-for }
+
+**Get it:** [mod-builder-1.38](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38), 20 Dec 2026 · [Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md)
+{ .card-get }
+
+[Install a mod on this camera](../cameras/em1-iii.md) · [Research and tests](../cameras/em1-iii.md#research)
+
+</div>
+
+
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -410,7 +410,7 @@ Replaces i-Finish with a separate monochrome profile. The author reports the pro
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -420,190 +420,30 @@ Replaces i-Finish with a separate monochrome profile. The author reports the pro
 - Highlight and Shadow Control keeps separate values for every picture mode. It came in 1.36, was moved in 1.37 and leaves out the Diorama filter from 1.38. The author reports a camera test on 2026-12-18.
 - 24 mods in total, applied to the official firmware 1.6 that the app downloads.
 
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.38)
-
 Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
 { .release-warning }
 
-</div>
-
-<div class="release-item" markdown="1">
-
-**[E-M1 III Mod Builder 1.35](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.35)** · 15 Dec 2026
-{ .release-head }
-
-- Custom Modes in video work for C1 to C4 again, not only C4 (1.33). 1.35 fixes the builder rejecting that mod.
-- The 2:1 aspect mod is removed (1.34).
-
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.35)
-
-Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
-{ .release-warning }
+OM-D E-M1 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.38)
+{ .release-scope }
 
 </div>
 
-<div class="release-item" markdown="1">
+[All 12 releases](../releases/em1-iii-mod-builder.md)
 
-**[E-M1 III Mod Builder 1.32 - New UI](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.32)** · 10 Dec 2026
-{ .release-head }
-
-- A new builder interface; the notes say there are no new mods. The README adds that a photo can be uploaded to shape the two custom tone curves.
-- The app downloads the official E-M1 Mark III firmware 1.6 and writes E1399999.BIN.
-
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.32)
-
-Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[E-M1 III Mod Builder mod-builder-1.31](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.31)** · 8 Dec 2026
-{ .release-head }
-
-- Menu and Super Control Panel highlight colour set from an RGB picker.
-- Live-view overlay transparency: Stock, 25, 50 or 75 %.
-- The notes' picture is of the firmware in an emulator; no camera test is stated. Tags 1.29 and 1.30 led up to it without published releases.
-
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.31)
-
-Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[E-M1 III Mod Builder mod-builder-1.28](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.28)** · 7 Dec 2026
-{ .release-head }
-
-- The Digital Teleconverter button cycles Off, 2x and 3x, with 3x enabled. No test claim in the notes.
-
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.28)
-
-Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[E-M1 III Mod Builder mod-builder-1.27](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.27)** · 6 Dec 2026
-{ .release-head }
-
-- A 2:1 aspect (5184 x 2592), exclusive with XPAN 65:24.
-- The notes report it camera-tested: selectable, with correct capture geometry, live-view framing and AF point.
-
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.27)
-
-Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[E-M1 III Mod Builder mod-builder-1.26](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.26)** · 4 Dec 2026
-{ .release-head }
-
-- The mod-builder-1.24 set plus Saturation −2 as zero saturation, which the owner reports camera-tested.
-- Built after the main branch was returned to 1.24, so it leaves out 1.25's Art Filter stage editor, second long-press and the Custom Modes in video fix for C1–C3.
-
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.26)
-
-Unofficial firmware builder; the apps are unsigned.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[E-M1 III Mod Builder mod-builder-1.25](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.25)** · 4 Dec 2026
-{ .release-head }
-
-- Custom Modes in video works for C1, C2 and C3 as well as C4; the owner reports assign and recall verified on the camera.
-- Built from the work after 1.24, so it also offers an Art Filter stage editor and a second long-press function on 12 buttons, both marked not camera-tested. Its line was moved to a side branch the same day.
-
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.25)
-
-Unofficial firmware builder; the apps are unsigned.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[E-M1 III Mod Builder mod-builder-1.24](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24)** · 28 Nov 2026
-{ .release-head }
-
-- Adds a mechanical Single checkbox test mod (v2), which greyed Single out on the camera but still showed its row.
-- Since 1.19 (tags 1.20 to 1.23, 2026-11-27 and 28) the builder added Digital Teleconverter in High Res and ISO-Auto up to 25600, merged the XPAN icons into Panorama and White frame in Panorama into White Frame, and dropped Multiple Exposure, Caduceus film looks and Monochrome II.
-
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.24)
-
-Unofficial firmware builder; the apps are unsigned.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[E-M1 III Mod Builder mod-builder-1.19](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.19)** · 22 Nov 2026
-{ .release-head }
-
-- Packages the builder for Windows and macOS, including a universal Mac build.
-- Includes the Monochrome II option. The tagged mod pack says the profile and labels worked in a camera test and the Shade effect change still needs a retest.
-
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.19)
-
-Unofficial firmware builder. The apps are unsigned.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[E-M1 III Mod Builder mod-builder-1.18](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.18)** · 21 Nov 2026
-{ .release-head }
-
-- Adds Fill Flash to handheld High Res, so Fill In and Manual flash are both offered (test 1.745).
-- The notes say a fully manual flash does not work in handheld High Res with this.
-
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.18)
-
-Unofficial; flashing modified firmware is at your own risk. The apps are unsigned.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[E-M1 III Mod Builder mod-builder-1.17](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.17)** · 18 Nov 2026
-{ .release-head }
-
-- Mac (universal, Apple silicon, Intel) and Windows builds of the builder for firmware 1.6.
-- The release notes are the same for 1.12 to 1.17 and list no per-version changes.
-
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.17)
-
-Unofficial; flashing modified firmware is at your own risk. The apps are unsigned.
-{ .release-warning }
-
-</div>
-
-
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
-
-## Related work
-
-[Caduceus for E-P7](caduceus-ep7.md), [Olympus firmware research](oly-fw-analysis.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 The latest packaged builder is mod-builder-1.38 (2026-12-20) for stock firmware 1.6. Since 1.32 it gained Highlight and Shadow per picture mode, which the author reports camera-tested, brought back Custom Modes C1 to C4 in video and dropped the 2:1 aspect. The README of 2026-12-21 still offers 2:1, and says an HSL colour profile is very buggy and not usable; the author plans to stop after it.
 
-- [Multiple Exposure showed no preview between frames 2–3 and 3–4, with a fix in test 1.746. The author removed the mod from the main branch on 2026-11-24 without recording a camera result for that test.](https://github.com/dfeldt91-blip/E-M1-Miii/blob/ae16f3d2836e7273164c7cd3497237117c8b9ff9/docs/FINDINGS.md) — paused; owner: not assigned here.
+- [Multiple Exposure showed no preview between frames 2–3 and 3–4, with a fix in test 1.746. The author removed the mod from the main branch on 2026-11-24 without recording a camera result for that test.](https://github.com/dfeldt91-blip/E-M1-Miii/blob/ae16f3d2836e7273164c7cd3497237117c8b9ff9/docs/FINDINGS.md) (paused)
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
+
+## Related work
+
+[Caduceus for E-P7](caduceus-ep7.md), [Olympus firmware research](oly-fw-analysis.md)
 
 ## Sources and record
 
@@ -627,4 +467,4 @@ The latest packaged builder is mod-builder-1.38 (2026-12-20) for stock firmware 
 - [E-M1 III mod list at 1.38](../sources/em1m3.mods138.md)
 - [E-M1 III README, 2026-12-21](../sources/em1m3.readme-1221.md)
 
-[Canonical record](../../records/projects/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/em1-iii-mod-builder.yaml) · Last reviewed 23 Dec 2026.

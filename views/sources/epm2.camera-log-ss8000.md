@@ -14,4 +14,4 @@ The owner's camera runs of 2026-12-04 of a test build with the shutter limit rai
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 5 Dec 2026.

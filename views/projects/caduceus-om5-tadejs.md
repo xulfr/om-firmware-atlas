@@ -17,25 +17,8 @@ Groundwork for bringing Caduceus to the original OM-5. Not released.
 
 </div>
 
-**Type:** experimental fork · **Camera details:** [OM-5](#for-om5) · **Maintained by** [tadejs](https://github.com/tadejs)
+**Type:** experimental fork · **Cameras:** [OM-5](#for-om5) · **Maintained by** [tadejs](https://github.com/tadejs)
 { .facts }
-
-## Cameras
-
-<div class="model-panel" markdown="1">
-
-### Original OM-5 { #for-om5 }
-
-**For this camera:** Not released: an experimental branch offered to Caduceus for OM-5 as a pull request. Its test steps C1 to C5 passed on the owner's OM-5; the COLOR 1–3 back end runs in an emulator only, with no Picture Mode entry yet.
-{ .card-for }
-
-**Get it:** No release for this camera yet.
-{ .card-get }
-
-[Mods and installation](../cameras/om5.md) · [Test results](../research/om5.md#evidence)
-
-</div>
-
 
 ## About
 
@@ -51,9 +34,26 @@ On the owner's camera, the official 1.2 file through the SD updater, the port's 
 - Per-profile contrast, sharpness and the other profile values, beyond saturation.
 - One shared look format and Control Panel with the other Caduceus ports.
 
+## Cameras
+
+<div class="model-panel" markdown="1">
+
+### Original OM-5 { #for-om5 }
+
+**For this camera:** Not released: an experimental branch offered to Caduceus for OM-5 as a pull request. Its test steps C1 to C5 passed on the owner's OM-5; the COLOR 1–3 back end runs in an emulator only, with no Picture Mode entry yet.
+{ .card-for }
+
+**Get it:** No release for this camera yet.
+{ .card-get }
+
+[Install a mod on this camera](../cameras/om5.md) · [Research and tests](../cameras/om5.md#research)
+
+</div>
+
+
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -95,15 +95,18 @@ Panel table analysed; paused because the owner sees no pink cast on the OM-5 scr
 
 </div>
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+The owner reports five camera test steps (C1–C5) passed on an original OM-5 on 1.2. The COLOR 1–3 back end has run only in the emulator, and nothing has been released. The work is on branch om5-port; main is an unchanged copy of Caduceus for E-P7.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[Caduceus for E-P7](caduceus-ep7.md), [Caduceus for OM-5](caduceus-om5.md), [Caduceus for OM-3](caduceus-om3.md), [OM-Emu](om-emu.md), [Olympus firmware research](oly-fw-analysis.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-The owner reports five camera test steps (C1–C5) passed on an original OM-5 on 1.2. The COLOR 1–3 back end has run only in the emulator, and nothing has been released. The work is on branch om5-port; main is an unchanged copy of Caduceus for E-P7.
+[Caduceus for E-P7](caduceus-ep7.md), [Caduceus for OM-5](caduceus-om5.md), [Caduceus for OM-3](caduceus-om3.md), [OM-Emu](om-emu.md), [Olympus firmware research](oly-fw-analysis.md)
 
 ## Sources and record
 
@@ -111,4 +114,4 @@ The owner reports five camera test steps (C1–C5) passed on an original OM-5 on
 - [OM-5 camera ladder log (tadejs)](../sources/tom5.worklog.md)
 - [OM-5 port pull request (tadejs)](../sources/tom5.pr1.md)
 
-[Canonical record](../../records/projects/caduceus-om5-tadejs.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/projects/caduceus-om5-tadejs.yaml) · Last reviewed 20 Nov 2026.

@@ -13,13 +13,19 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+from html import escape
 from pathlib import Path
 
 import yaml
 
 from atlas_core import Catalogue, LINK_RE, REPO, cost, markdown_links, read_yaml, routing_checks
-from atlas_generate import atlas_counts, camera_finder, camera_research_path, generated_diff, people_markdown, recent_findings, render, spotlight, view_path, write_generated
+from atlas_forward import write_forwards
+from atlas_generate import generated_diff, render, write_generated
 from atlas_home import fill as fill_home
+from atlas_markup import camera_finder, nice_date, view_path
+from atlas_observe import observe, read_summary
+from atlas_pages import atlas_counts, spotlight
+from atlas_research import news, people_markdown, recent_news, venues
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -42,14 +48,21 @@ def checked(catalogue, generated=True, links=True):
 
 
 def review_notice(catalogue, row, day):
+    """When the page's sources were last read. Older than a month is worth saying in words."""
     sources = [row] if row.get("type") == "source" else [catalogue.records[s] for s in row.get("source_refs", [])]
     if not sources:
         return ""
     oldest = min(source["last_checked"] for source in sources)
-    age = (day - dt.date.fromisoformat(oldest)).days
-    if age <= 30:
-        return ""
-    return f"\n\n> **Source review due:** the oldest linked source check was {oldest} ({age} days before this publication). Historical observations are retained; review current upstream state before relying on a current-status claim.\n"
+    late = " It may have changed since." if (day - dt.date.fromisoformat(oldest)).days > 30 else ""
+    return f"\n\nSources last checked {nice_date(oldest)}.{late}\n{{ .checked-date }}\n"
+
+
+def with_upstream_notice(text, notice):
+    """Put a newer-release notice where the reader decides: under a camera's view switch, or a project's facts."""
+    for marker in ("{ .view-switch }\n", "{ .facts }\n"):
+        if marker in text:
+            return text.replace(marker, marker + notice + "\n", 1)
+    return text + notice
 
 
 def stage_site(catalogue, revision=None, timestamp=None):
@@ -62,7 +75,16 @@ def stage_site(catalogue, revision=None, timestamp=None):
     stage.mkdir(parents=True)
     publication_day = dt.datetime.fromisoformat(timestamp).date() if timestamp else dt.datetime.now(dt.timezone.utc).date()
     record_pages = {view_path(row): row for row in catalogue.records.values()}
-    record_pages.update({camera_research_path(row): row for row in catalogue.of_type("camera")})
+    observed = read_summary(root)
+    blocks = {
+        "camera-finder": lambda origin: camera_finder(catalogue, origin),
+        "research-finder": lambda origin: camera_finder(catalogue, origin, research=True),
+        "recent-news": lambda origin: recent_news(catalogue, origin),
+        "spotlight": lambda origin: spotlight(catalogue, origin, publication_day),
+        "counts": lambda origin: atlas_counts(catalogue),
+        "people": lambda origin: people_markdown(catalogue, origin),
+        "venues": lambda origin: venues(catalogue, origin),
+    }
     mapping = {}
     for directory in ("docs", "knowledge", "views"):
         for source in (root / directory).rglob("*"):
@@ -70,7 +92,11 @@ def stage_site(catalogue, revision=None, timestamp=None):
                 relative = source.relative_to(root)
                 target_relative = source.relative_to(root / "docs") if directory == "docs" else relative
                 mapping[source.resolve()] = stage / target_relative
+    # The topic list is part of the Research page on the site; in the repository it is the index of knowledge/.
+    mapping[(root / "knowledge/README.md").resolve()] = stage / "research.md"
     for source, destination in mapping.items():
+        if source == (root / "knowledge/README.md").resolve():
+            continue
         destination.parent.mkdir(parents=True, exist_ok=True)
         if source.suffix != ".md":
             shutil.copyfile(source, destination)
@@ -80,22 +106,15 @@ def stage_site(catalogue, revision=None, timestamp=None):
         record = record_pages.get(origin)
         if record:
             text += review_notice(catalogue, record, publication_day)
-            if origin == view_path(record):
-                metadata = yaml.safe_dump({"title": record["title"]}, allow_unicode=True)
-                text = f"---\n{metadata}---\n\n{text}"
-        if "<!-- atlas:camera-finder -->" in text:
-            text = text.replace("<!-- atlas:camera-finder -->", camera_finder(catalogue, origin))
-        if "<!-- atlas:research-finder -->" in text:
-            text = text.replace("<!-- atlas:research-finder -->", camera_finder(catalogue, origin, research=True))
-        if "<!-- atlas:recent-findings -->" in text:
-            text = text.replace("<!-- atlas:recent-findings -->", recent_findings(catalogue, origin))
-        if "<!-- atlas:spotlight -->" in text:
-            text = text.replace("<!-- atlas:spotlight -->", spotlight(catalogue, origin, publication_day))
+            if observed:
+                text = with_upstream_notice(text, upstream_notice(catalogue, record, observed))
+            metadata = yaml.safe_dump({"title": record["title"]}, allow_unicode=True)
+            text = f"---\n{metadata}---\n\n{text}"
+        for name, fill in blocks.items():
+            marker = f"<!-- atlas:{name} -->"
+            if marker in text:
+                text = text.replace(marker, fill(origin))
         text = fill_home(catalogue, origin, text)
-        if "<!-- atlas:counts -->" in text:
-            text = text.replace("<!-- atlas:counts -->", atlas_counts(catalogue))
-        if "<!-- atlas:people -->" in text:
-            text = text.replace("<!-- atlas:people -->", people_markdown(catalogue, source.relative_to(root).as_posix()))
 
         def rewrite(match):
             target = match.group(1)
@@ -117,6 +136,11 @@ def stage_site(catalogue, revision=None, timestamp=None):
         if source.relative_to(root).as_posix() not in {"docs/404.md", "docs/index.md"}:
             text += f"\n\n---\n[View this page's source]({REPO}/blob/main/{source.relative_to(root).as_posix()})\n"
         destination.write_text(text, encoding="utf-8", newline="\n")
+    (stage / "data").mkdir(exist_ok=True)
+    (stage / "data/atlas.json").write_text(json.dumps(dict(
+        schema_version=1, licence="Apache-2.0", observed_on=(observed or {}).get("observed_on"),
+        records=[{k: v for k, v in row.items() if k != "releases"} for row in sorted(catalogue.records.values(), key=lambda r: r["id"])]),
+        ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     if revision is None:
         revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
     timestamp = timestamp or dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
@@ -126,7 +150,7 @@ def stage_site(catalogue, revision=None, timestamp=None):
     config["extra"] = dict(config.get("extra", {}), atlas_revision=revision, atlas_built_at=timestamp)
     config["extra"]["atlas_cameras"] = [
         {"title": row["title"], "codes": row["model_codes"], "aliases": row["aliases"],
-         "owner": view_path(row).removesuffix(".md") + "/", "research": camera_research_path(row).removesuffix(".md") + "/"}
+         "owner": view_path(row).removesuffix(".md") + "/", "research": view_path(row).removesuffix(".md") + "/#research"}
         for row in catalogue.of_type("camera")
     ]
     config_path = root / ".build/mkdocs.yml"
@@ -135,20 +159,28 @@ def stage_site(catalogue, revision=None, timestamp=None):
 
 
 def label_search_sections(path):
-    """Name the page in each section's search title, and leave out pages that only forward old links."""
+    """Name the page in each section's search title."""
     data = json.loads(path.read_text(encoding="utf-8"))
     pages = {doc["location"]: doc["title"] for doc in data["docs"] if "#" not in doc["location"]}
-    kept = []
     for doc in data["docs"]:
         page, _, anchor = doc["location"].partition("#")
-        if page.startswith("views/showcases/"):
-            continue
         name = pages.get(page)
         if anchor and name and doc["title"] != name:
             doc["title"] = f"{name}: {doc['title']}"
-        kept.append(doc)
-    data["docs"] = kept
     path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def write_feed(catalogue, site, site_url, limit=40):
+    """An Atom feed of the releases and test results on What's new."""
+    entries = [e for e in news(catalogue) if e["kind"] != "Research notes"][:limit]
+    text = ('<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n<title>OM Firmware Atlas</title>\n'
+            f'<id>{site_url}feed.xml</id>\n<link rel="self" href="{site_url}feed.xml"/>\n<link href="{site_url}views/whats-new/"/>\n'
+            f'<updated>{entries[0]["date"]}T00:00:00Z</updated>\n<author><name>OM Firmware Atlas</name></author>\n')
+    for entry in entries:
+        url = entry.get("url") or site_url + view_path(entry["record"]).removesuffix(".md") + "/"
+        text += (f'<entry><title>{escape(entry["title"])}</title><id>{site_url}#{escape(entry["id"])}</id><link href="{escape(url)}"/>'
+                 f'<updated>{entry["date"]}T00:00:00Z</updated><category term="{entry["kind"]}"/><summary>{escape(entry["detail"])}</summary></entry>\n')
+    (site / "feed.xml").write_text(text + "</feed>\n", encoding="utf-8")
 
 
 def get_remote(url, json_response=False):
@@ -170,7 +202,7 @@ GITHUB_FILE_PATH = re.compile(r"^https://github\.com/[^/]+/[^/]+/blob/[0-9a-f]{4
 GITHUB_RELEASE_TAG = re.compile(r"/releases/tag/([^/?#]+)$")
 GITHUB_THREAD = re.compile(r"/(?:issues|pull)/(\d+)/?(?:#issuecomment-(\d+))?$")
 # States that put a source on the weekly update queue. Matching or unchanged states do not.
-CHANGED_STATES = ("upstream-advanced", "file-changed", "file-missing", "new-release", "release-missing",
+CHANGED_STATES = ("commit-missing", "link-dead", "upstream-advanced", "file-changed", "file-missing", "new-release", "release-missing",
                   "text-changed", "thread-updated", "ref-missing")
 
 
@@ -289,7 +321,9 @@ def project_releases(project, fetcher, cache):
     return row
 
 
-def freshness(catalogue, fetch=False, today=None, fetcher=get_remote):
+def freshness(catalogue, fetch=False, today=None, fetcher=get_remote, observed=None):
+    """Sources and projects against upstream. Files already compared by `observe` keep that answer and cost no request."""
+    compared = (observed or {}).get("sources", {})
     today = today or dt.datetime.now(dt.timezone.utc).date()
     cache = {}
     rows = []
@@ -297,12 +331,28 @@ def freshness(catalogue, fetch=False, today=None, fetcher=get_remote):
         age = (today - dt.date.fromisoformat(source["last_checked"])).days
         row = dict(id=source["id"], url=source["url"], last_checked=source["last_checked"], age_days=age,
                    review_due=age > 30 and not source.get("removed_upstream"), state="not-fetched")
-        if fetch:
+        if source["id"] in compared:
+            row.update(compared[source["id"]])
+        elif fetch:
             row.update(inspect_remote(source, fetcher, cache))
         rows.append(row)
     projects = [project_releases(p, fetcher, cache) if fetch else dict(id=p["id"], title=p["title"], state="not-fetched")
                 for p in catalogue.of_type("project")]
-    return dict(checked_on=today.isoformat(), network_used=fetch, sources=rows, projects=projects)
+    return dict(checked_on=today.isoformat(), network_used=fetch, sources=rows, projects=projects, upstream=observed)
+
+
+def upstream_notice(catalogue, row, observed):
+    """Tell a reader when the last daily check saw a release that nobody has reviewed for the Atlas yet."""
+    projects = [row["id"]] if row["type"] == "project" else row["project_ids"] if row["type"] == "camera" else []
+    lines = []
+    for project_id in projects:
+        fresh = [r for r in observed["projects"].get(project_id, {}).get("new_releases", []) if r["confirmed"]]
+        if fresh:
+            newest = max(fresh, key=lambda r: r["date"])
+            kind = "test version" if newest["prerelease"] else "release"
+            lines.append(f"> **{catalogue.records[project_id]['title']}** has a newer {kind}, [{newest['tag']}]({newest['url']}) "
+                         f"({newest['date']}). The Atlas has not reviewed it yet.")
+    return "\n\n" + "\n>\n".join(lines) + "\n" if lines else ""
 
 
 QUEUE_PROMPT = """Read AGENTS.md and follow agents/start.md in xulfr/om-firmware-atlas, using the freshness job.
@@ -313,8 +363,8 @@ Do not approve or merge it."""
 
 
 def update_queue(report):
-    """Markdown for the weekly update-queue issue. It lists work; it changes nothing."""
-    lines = [f"Weekly source and release check, {report['checked_on']}. Generated by `python scripts/atlas.py queue`; "
+    """Markdown for the update-queue issue. It lists work; it changes nothing."""
+    lines = [f"Daily source and release check, {report['checked_on']}. Generated by `python scripts/atlas.py queue`; "
              "nothing in the Atlas has been changed.", ""]
     releases = [p for p in report.get("projects", []) if p["state"] == "release-not-catalogued"]
     changed = [s for s in report["sources"] if s["state"] in CHANGED_STATES]
@@ -327,6 +377,7 @@ def update_queue(report):
               f"Newest recorded: {p['recorded_latest'] or 'none'}." for p in releases] or ["None."]
     lines += ["", "## Changed sources to review", ""]
     lines += [f"- [ ] `{s['id']}` ({s['state']}): {s['url']}" for s in changed] or ["None."]
+    lines += upstream_queue(report.get("upstream"))
     lines += ["", "## Reviews due (last checked more than 30 days ago)", ""]
     lines += [f"- [ ] `{s['id']}`, last checked {s['last_checked']}" for s in due] or ["None."]
     if failed:
@@ -336,15 +387,34 @@ def update_queue(report):
     return "\n".join(lines)
 
 
+def upstream_queue(observed):
+    """What the daily check saw that a person should settle: vanished releases, doubtful facts, unreachable repositories."""
+    if not observed:
+        return []
+    gone = [f"- [ ] `{p}`: {tag} is no longer on GitHub; set `removed_upstream`." for p, row in sorted(observed["projects"].items()) for tag in row["gone_releases"]]
+    facts = [f"- [ ] `{node_id}`: {why}" for node_id, why in sorted(observed["facts"].items())]
+    away = [f"- [ ] `{r}` did not answer; it may be renamed, private or deleted." for r, row in sorted(observed["repos"].items()) if not row["reachable"]]
+    shared = [f"- [ ] `{r}`: files with firmware names in {'the repository' if row['firmware_files'] else 'its downloads'}; check its `screening`."
+              for r, row in sorted(observed["repos"].items()) if row["firmware_files"] or row["firmware_downloads"]]
+    lines = []
+    for title, items in (("Recorded releases that are gone", gone), ("Reference entries to read again", facts),
+                         ("Repositories that did not answer", away), ("Repositories holding firmware files", shared)):
+        if items:
+            lines += ["", f"## {title}", "", *items]
+    return lines
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=["validate", "generate", "check", "build", "route", "freshness", "queue"])
+    parser.add_argument("command", choices=["validate", "generate", "check", "build", "route", "observe", "freshness", "queue"])
     parser.add_argument("--job", default="research")
     parser.add_argument("--camera")
     parser.add_argument("--topic")
     parser.add_argument("--project")
     parser.add_argument("--source")
     parser.add_argument("--fetch", action="store_true")
+    parser.add_argument("--out", default=str(ROOT / ".build/upstream"), help="observe: where to write, and read the earlier view")
+    parser.add_argument("--clones", default=str(ROOT / ".build/clones"), help="observe: where to keep the bare clones")
     args = parser.parse_args()
     catalogue = Catalogue(ROOT)
     errors = catalogue.validate()
@@ -365,7 +435,10 @@ def main():
             config = stage_site(catalogue)
             status = subprocess.call([sys.executable, "-m", "mkdocs", "build", "--strict", "--config-file", str(config)], cwd=ROOT)
             if status == 0:
+                site_url = read_yaml(ROOT / "mkdocs.yml")["site_url"]
                 label_search_sections(ROOT / "site/search/search_index.json")
+                write_forwards(catalogue, ROOT / "site", site_url)
+                write_feed(catalogue, ROOT / "site", site_url)
             return status
     elif args.command == "route":
         try:
@@ -377,6 +450,11 @@ def main():
             size, tokens = cost(ROOT / path)
             print(f"{path} | {size} bytes | ~{tokens} tokens")
         print("Approximate cost uses ceil(UTF-8 bytes / 4); read only what the route requires.")
+    elif args.command == "observe":
+        summary = observe(catalogue, args.out, args.clones, get_remote)
+        away = [repo for repo, row in summary["repos"].items() if not row["reachable"]]
+        print(f"Looked at {len(summary['repos'])} repositories; {len(summary['facts'])} reference entries need reading again. "
+              f"No answer from: {', '.join(away) or 'none'}. No canonical records changed.")
     elif args.command == "queue":
         report_path = ROOT / ".build/freshness.json"
         if not report_path.exists():
@@ -386,7 +464,7 @@ def main():
         queue_path.write_text(update_queue(json.loads(report_path.read_text(encoding="utf-8"))), encoding="utf-8")
         print(f"Wrote {queue_path.relative_to(ROOT)}.")
     else:
-        report = freshness(catalogue, fetch=args.fetch)
+        report = freshness(catalogue, fetch=args.fetch, observed=read_summary(ROOT))
         path = ROOT / ".build/freshness.json"
         path.parent.mkdir(exist_ok=True)
         path.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")

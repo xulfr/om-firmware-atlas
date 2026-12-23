@@ -14,4 +14,4 @@ Test version in which CURVES.BIN v2 carries each film's Film Grain, Grain Size a
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 2 Dec 2026.

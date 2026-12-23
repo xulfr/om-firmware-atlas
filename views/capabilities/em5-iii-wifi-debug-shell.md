@@ -6,7 +6,7 @@ The card-file debug shell documented by Olympus firmware research also works on 
 
 **Camera:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md) · **Project:** [Olympus firmware research](../projects/oly-fw-analysis.md)
 
-**Firmware:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Mod build:** stock 1.7 with a card settings file
+**Firmware:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Mod build:** stock 1.7 with a card settings file
 
 The card-file method from Olympus firmware research (documented for the PEN-F) starts the stock debug network and user shell on stock E-M5 III 1.7; nothing is flashed.
 
@@ -26,4 +26,4 @@ The card-file method from Olympus firmware research (documented for the PEN-F) s
 
 - [Stock Wi-Fi debug shell](../sources/em5n.wifi-shell.md)
 
-[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Last reviewed 18 Nov 2026.

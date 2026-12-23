@@ -14,4 +14,4 @@ How to qualify free code space; PEN-F section 3 and OM-3 1100 section tails.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fishcu.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/sources/fishcu.yaml) · Last reviewed 18 Nov 2026.

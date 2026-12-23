@@ -5,15 +5,21 @@
 Model E122
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/pen-f.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
+On this page: [db firmware / om-c-firmware](#db-firmware) · [Olympus firmware research](#oly-fw-analysis)
+{ .page-jumps }
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
+
+- **Check the model.** These mods are for the PEN-F only.
+- **Check the firmware.** The mods below start from official firmware 3.1. Your camera's settings show its version.
+
 
 <section class="model-panel" markdown="1">
 
@@ -21,15 +27,20 @@ Model E122
 
 v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a lower infrared white-balance range for this body, checked by offline simulation only.
 
-**dbv0.5.0.a** · Stock firmware 3.1
+**dbv0.5.0.a**, 15 Dec 2026 · For official firmware 3.1
 { .release-scope }
-
-No camera test recorded for this release.
 
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
 [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+**What you get**
+
+- **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -37,13 +48,6 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 - **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
 
 </div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
-- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
-
-</details>
 
 [Full project details](../projects/db-firmware.md#for-pen-f)
 
@@ -55,24 +59,106 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 Publishes the PEN-F HSL patch as alpha releases: hue and lightness added to the 12-colour saturation editor in COLOR1–3. The project asks for a firsthand hardware report before publishing a flashable patch.
 
-**alpha-20261017 (pre-release)**
+**alpha-20261017 (pre-release)**, 18 Oct 2026
 { .release-scope }
-
-No camera test recorded for this release.
 
 Experimental; recovery from every failure is not guaranteed. Bring saturation values within −5 to +5 before downgrading.
 { .release-warning }
 
 [Read release notes](https://github.com/fishcu/oly_fw_analysis/releases/tag/alpha-20261017) · No separate install guide is recorded. Look for instructions in the release notes.
 
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+**What you get**
 
 - **PEN-F HSL.** Hue and lightness added to the 12-colour saturation editor in COLOR1–3, from −7 to +7 since the 17 October alpha.
 
-</details>
+**How it was tested.** No camera test recorded for this release.
 
 [Full project details](../projects/oly-fw-analysis.md#for-pen-f)
 
 </section>
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+Each result belongs to the project and build in its row. An emulator run does not show how a real camera behaves.
+
+<div class="stack-table" markdown="1">
+
+| Finding | Tested | Project and build | Available as |
+|---|---|---|---|
+| [PEN-F HSL release](../capabilities/pen-f-hsl.md) | No test recorded | [Olympus firmware research](../projects/oly-fw-analysis.md#for-pen-f), alpha-20261017 | Published release |
+
+</div>
+
+## Firmware and platform { #platform }
+
+### PEN-F firmware 3.1 { #firmware-pen-f-3101 }
+
+The guide specifically targets build 3101, not every file labelled 3.1.
+
+- **Internal build:** 3101
+- **Container SHA-256:** `77398610b379f80238117f31a6d5bbf65d608b49ec563666c64d84367e969f2c`
+- **Identity:** The guide specifically targets build 3101, not every file labelled 3.1.
+
+#### Platform
+
+| | Value | Status |
+|---|---|---|
+| [Main CPU](../reference/pen-f-3101.main-cpu.md) | MN103, cores CPU0 to CPU2 | Single source |
+| [Firmware blocks](../reference/pen-f-3101.firmware-blocks.md) | 4 | Camera-confirmed |
+
+
+## Known trouble spots { #trouble-spots }
+
+- [Take section bounds from the loader, not from 0xFF runs](../reference/hazard.ff-is-not-free.md) (camera-confirmed)
+- [Do not rely on the in-camera updater to reject every malformed image](../reference/hazard.inactive-flasher-checks.md) (draft, unverified (discord))
+- [Align structures with 32-bit fields to four bytes](../reference/hazard.word-alignment.md) (camera-confirmed)
+
+## Projects and repositories
+
+- [Olympus firmware research](../projects/oly-fw-analysis.md#for-pen-f) · [Repository or project home](https://github.com/fishcu/oly_fw_analysis)
+- [db firmware / om-c-firmware](../projects/db-firmware.md#for-pen-f) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
+- [OM-Emu](../projects/om-emu.md#for-pen-f) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-pen-f) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
+
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### PEN-F firmware 3.1: 9 addresses
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [Main container address](../reference/pen-f-3101.main-container.md) | `0x403a0020` | Layout | Single source |
+| [Main CPU base](../reference/pen-f-3101.main-base.md) | `0x60021020` | Layout | Single source |
+| [Section 3 descriptor](../reference/pen-f-3101.section-3-descriptor.md) | `0x60026d94` | Table | Single source |
+| [Section load request](../reference/pen-f-3101.section-load-request.md) | `0x60042063` | Function | Single source |
+| [Queued section loader](../reference/pen-f-3101.queued-loader.md) | `0x600421e1` | Function | Single source |
+| [Start a task](../reference/pen-f-3101.task-start.md) | `0x600697ff` | Function | Single source |
+| [COLOR builder call site](../reference/pen-f-3101.color-builder-call.md) | `0x604f7506` | Hook site | Single source |
+| [COLOR table](../reference/pen-f-3101.color-table.md) | `0x60622d74` | Table | Camera-confirmed |
+| [Section 3 free tail](../reference/pen-f-3101.section-3-tail.md) | `0x6069b26c` | Free space | Single source |
+
+</div>
+
+## Sources and record
+
+- [Olympus research overview](../sources/fishcu.readme.md)
+
+[Canonical record](../../records/cameras/pen-f.yaml) · Last reviewed 17 Nov 2026.
+
+</section>

@@ -14,4 +14,4 @@ Harness-driven startup, model translation and verification, including structured
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/emu.yaml) · Last reviewed 5 Dec 2026.

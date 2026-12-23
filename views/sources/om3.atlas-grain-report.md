@@ -14,4 +14,4 @@ A user reports a crash at shutter release with Film Grain enabled and loss of th
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 20 Nov 2026.

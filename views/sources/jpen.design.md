@@ -14,4 +14,4 @@ Component 0101's resource records on E148 1.1, the English-based table and the e
 
 ## Sources and record
 
-[Canonical record](../../records/sources/jp-english.yaml) · Substantively reviewed: 2026-11-26.
+[Canonical record](../../records/sources/jp-english.yaml) · Last reviewed 26 Nov 2026.
