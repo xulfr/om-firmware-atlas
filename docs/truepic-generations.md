@@ -1,9 +1,9 @@
 # Cameras by TruePic generation
 
-Find where your camera sits among 37 Olympus and OM SYSTEM Micro Four Thirds bodies. The list runs from the newest TruePic generation to the oldest, with newer bodies first within each group. Years refer to announcements.
+Find where your camera sits among 37 Olympus and OM SYSTEM Micro Four Thirds bodies, plus one compact, the TG-7. The list runs from the newest TruePic generation to the oldest, with newer bodies first within each group. Years refer to announcements.
 
 ![TruePic generations at a glance. X and IX have four bodies each, VIII, VII and VI have eight each, and V has five.](assets/truepic-generations.jpg)
-{ .hero-image }
+{ .hero-image .is-plain }
 
 Linked models have Atlas camera pages. Before sharing firmware, tools or research across models, check the exact camera and firmware version. A shared TruePic generation alone does not establish compatibility.
 
@@ -23,13 +23,14 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 
 ## TruePic VIII
 
+- [TG-7](../views/cameras/tg7.md) (2023, compact with a built-in lens)
 - [E-P7](../views/cameras/ep7.md) (2021)
 - [E-M10 Mark IV](../views/cameras/em10-iv.md) (2020)
 - E-PL10 (2019)
 - [E-M5 Mark III](../views/cameras/em5-iii.md) (2019)
 - [E-M1X](../views/cameras/em1x.md) (2019, two processors)
 - E-PL9 (2018)
-- E-M10 Mark III (2017)
+- [E-M10 Mark III](../views/cameras/em10-iii.md) (2017)
 - [E-M1 Mark II](../views/cameras/em1-ii.md) (2016)
 
 ## TruePic VII
@@ -56,7 +57,7 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 
 ## TruePic V
 
-- E-PL2 (2011)
+- [E-PL2](../views/cameras/epl2.md) (2011)
 - E-PL1s (2010, Japan only)
 - E-PL1 (2010)
 - [E-P2](../views/cameras/ep2.md) (2009)

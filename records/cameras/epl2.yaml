@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.epl2
+  title: Olympus PEN E-PL2
+  summary: 'E081: focus peaking for firmware 1.4, tried on one camera by its author.'
+  source_refs:
+  - source.epl2-mod.readme
+  topics: []
+  last_reviewed: '2026-12-23'
+  aliases:
+  - E-PL2
+  - EPL2
+  - PEN Lite E-PL2
+  - E081
+  model_codes:
+  - E081
+  project_ids:
+  - project.epl2-mod
+  coverage: initial-review

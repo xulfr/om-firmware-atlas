@@ -8,6 +8,9 @@ The research base: PEN-F HSL, firmware formats and tools for many bodies.
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
+**Includes camera firmware files.** This project's repository or downloads contain Olympus or OM SYSTEM firmware. The Atlas links to it for the work it documents and doesn't endorse sharing firmware.
+{ .install-note }
+
 <div class="cta-row" markdown="1">
 
 [Project home](https://github.com/fishcu/oly_fw_analysis){ .btn .btn-primary }
@@ -19,6 +22,11 @@ The research base: PEN-F HSL, firmware formats and tools for many bodies.
 
 **Type:** research · **Cameras:** [PEN-F](#for-pen-f), [OM-5](#for-om5), [PEN E-P7](#for-ep7), [OM-3](#for-om3) · **Latest release:** [alpha-20261017 (pre-release)](https://github.com/fishcu/oly_fw_analysis/releases/tag/alpha-20261017), 18 Oct 2026 · **Maintained by** [fishcu](https://github.com/fishcu)
 { .facts }
+
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>PEN-F HSL</li><li>Firmware toolkit</li><li>Findings by topic</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
 
 ## About
 

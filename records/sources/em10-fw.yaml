@@ -1,0 +1,47 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em10-fw.readme
+  title: em10-fw overview
+  summary: Contents, build steps, what ran on the camera and how one failed update was recovered.
+  source_kind: github-file
+  repo_id: repo.cmdada-em10-fw
+  path: README.md
+  commit: 6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em10-fw.notes
+  title: em10-fw notes index
+  summary: Index of the firmware notes, with the tools that go with them.
+  source_kind: github-file
+  repo_id: repo.cmdada-em10-fw
+  path: notes/README.md
+  commit: 6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em10-fw.system
+  title: em10-fw system notes
+  summary: Memory map, start-up, tasks, debug shells and stored settings.
+  source_kind: github-file
+  repo_id: repo.cmdada-em10-fw
+  path: notes/system.md
+  commit: 6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em10-fw.focus
+  title: em10-fw focus notes
+  summary: Why in-camera focus stacking cannot simply be copied from newer bodies.
+  source_kind: github-file
+  repo_id: repo.cmdada-em10-fw
+  path: notes/focus.md
+  commit: 6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em10-fw.plugins
+  title: em10-fw plugin loader notes
+  summary: Card layout, loader, SDK and the firmware facts plugins rely on.
+  source_kind: github-file
+  repo_id: repo.cmdada-em10-fw
+  path: notes/plugins.md
+  commit: 6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1
+  last_reviewed: '2026-12-23'

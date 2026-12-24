@@ -86,6 +86,9 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 ## Olympus firmware research { #oly-fw-analysis }
 
+**Includes camera firmware files.** This project's repository or downloads contain Olympus or OM SYSTEM firmware. The Atlas links to it for the work it documents and doesn't endorse sharing firmware.
+{ .install-note }
+
 Publishes the PEN-F HSL patch as alpha releases: hue and lightness added to the 12-colour saturation editor in COLOR1–3. The project asks for a firsthand hardware report before publishing a flashable patch.
 
 **alpha-20261017 (pre-release)**, 18 Oct 2026

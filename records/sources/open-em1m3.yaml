@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.open-em1m3.readme
+  title: open-em1m3 overview and build
+  summary: Features, tools, build and emulator steps, and flashing.
+  source_kind: github-file
+  repo_id: repo.cribug2022-open-em1m3
+  path: README.md
+  commit: d83ffa917f75cd175befe830167e37aab96bf747
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.open-em1m3.changelog
+  title: open-em1m3 changelog
+  summary: Faults reported on a camera and how each was fixed.
+  source_kind: github-file
+  repo_id: repo.cribug2022-open-em1m3
+  path: CHANGELOG.md
+  commit: d83ffa917f75cd175befe830167e37aab96bf747
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.open-em1m3.safety
+  title: open-em1m3 safety rules
+  summary: Rules for changing E-M1 Mark III firmware, written after a camera stopped working.
+  source_kind: github-file
+  repo_id: repo.cribug2022-open-em1m3
+  path: SAFETY_RULES.md
+  commit: d83ffa917f75cd175befe830167e37aab96bf747
+  last_reviewed: '2026-12-23'

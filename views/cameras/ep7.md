@@ -10,7 +10,7 @@ Model E142
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [Caduceus for E-P7](#caduceus-ep7) · [db firmware / om-c-firmware](#db-firmware) · [om-usb](#om-usb)
+On this page: [Caduceus for E-P7](#caduceus-ep7) · [db firmware / om-c-firmware](#db-firmware) · [om-usb](#om-usb) · [EP7HSL](#ep7hsl)
 { .page-jumps }
 
 
@@ -110,9 +110,44 @@ Build it yourself from the official 1.1 file. It changes the camera's firmware, 
 - **Photos, aperture, shutter speed and ISO.** The PC takes photos, copies and checks them, and sets aperture, shutter speed and ISO for the session.
 - [3 more features](../projects/om-usb.md#features)
 
-**How it was tested.** [Camera test · reported working](../evidence/ep7-om-usb-u5f.md) (partial report)
+**How it was tested.** <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/ep7-om-usb-u5f.md) (partial report)
 
 [Full project details](../projects/om-usb.md#for-ep7)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
+## EP7HSL { #ep7hsl }
+
+**Includes camera firmware files.** This project's repository or downloads contain Olympus or OM SYSTEM firmware. The Atlas links to it for the work it documents and doesn't endorse sharing firmware.
+{ .install-note }
+
+**ep7hsl-052 (pre-release)**, 12 Dec 2026 · For official firmware 1.1
+{ .release-scope }
+
+Trial version. An abnormal update can leave a camera that does not start, and going back depends on the card update still working.
+{ .release-warning }
+
+[Install guide](https://github.com/JDui/oly_fw_analysis_ep7/blob/EP7/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/JDui/oly_fw_analysis_ep7/releases/tag/ep7hsl-052)
+
+**What you get**
+
+- **Hue, strength and lightness wheel.** Three settings for each colour, stored with COLOR 1 to 4.
+- **Flash link.** Raising the flash switches from the silent shutter to one that can use flash.
+- **Automatic dynamic range.** Lifts shadows and softens highlights in the JPEG. RAW files are not changed.
+- [1 more feature](../projects/ep7hsl.md#features)
+
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download it and follow the steps.** A charged battery and an SD card. The project offers a finished package, so nothing has to be built. The steps are in Chinese.
+- **Going back to stock.** The package also holds an official 1.1 update. Copy it to the card and update the same way.
+
+</div>
+
+[Full project details](../projects/ep7hsl.md#for-ep7)
 
 </section>
 
@@ -138,13 +173,13 @@ Each result belongs to the project and build in its row. An emulator run does no
 | Finding | Tested | Project and build | Available as |
 |---|---|---|---|
 | [E-P7 HSLFX](../capabilities/ep7-hsl.md) | No test recorded | [Caduceus for E-P7](../projects/caduceus-ep7.md#for-ep7), v0.34a | Published release |
-| [E-P7 control from a PC over USB, om-usb 1.0](../capabilities/ep7-om-usb-v10.md) | [Camera test · reported working](../evidence/ep7-om-usb-u5f.md), partial report | [om-usb](../projects/om-usb.md#for-ep7), v1.0 | Published release |
+| [E-P7 control from a PC over USB, om-usb 1.0](../capabilities/ep7-om-usb-v10.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/ep7-om-usb-u5f.md), partial report | [om-usb](../projects/om-usb.md#for-ep7), v1.0 | Published release |
 
 </div>
 
 ### Other observations
 
-- **Camera test · reported working** · [E-P7 om-usb test builds U5a to U5e: session, live view and recovery](../evidence/ep7-om-usb-u5-test-builds.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [E-P7 om-usb test builds U5a to U5e: session, live view and recovery](../evidence/ep7-om-usb-u5-test-builds.md)
 
 ## Firmware and platform { #platform }
 
@@ -180,6 +215,7 @@ The guide separates container and runtime mappings; full digest is not imported.
 - [OM-Emu](../projects/om-emu.md#for-ep7) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-ep7) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
 - [om-usb](../projects/om-usb.md#for-ep7) · [Repository or project home](https://github.com/r-hg/om-usb)
+- [EP7HSL](../projects/ep7hsl.md#for-ep7) · [Repository or project home](https://github.com/JDui/oly_fw_analysis_ep7)
 
 ## Named addresses { #address-list }
 

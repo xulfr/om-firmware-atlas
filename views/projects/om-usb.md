@@ -23,6 +23,11 @@ PC control of a PEN E-P7 over USB, by hand, by script or with an AI assistant.
 **Type:** mod · **Cameras:** [PEN E-P7](#for-ep7) · **Latest release:** [v1.0](https://github.com/r-hg/om-usb/releases/tag/v1.0), 19 Dec 2026 · **Maintained by** [r-hg](https://github.com/r-hg)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Buttons, dials and menus from the PC</li><li>Live view, screens and focus boxes on the PC</li><li>Photos, aperture, shutter speed and ISO</li><li>Scripts, command line and local web interface</li><li>Simulator</li><li>Merging with other E-P7 mods</li></ul><p>and 2 more</p></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 om-usb adds two USB commands to the stock E-P7 1.1 firmware and pairs them with a Windows program. The camera leaves its USB screen and runs the normal shooting app while the link stays open, so the camera's own buttons and the PC work at the same time.

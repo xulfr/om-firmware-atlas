@@ -21,52 +21,52 @@ What one person saw on one build, on a camera, in an emulator or in the code.
 
 | Observation | Result | Camera | Date |
 |---|---|---|---|
-| [E-P7 om-usb 1.0 (U5f): camera and automation tests](../evidence/ep7-om-usb-u5f.md) | Camera test · reported working | PEN E-P7 | 19 Dec 2026 |
-| [E-P7 om-usb test builds U5a to U5e: session, live view and recovery](../evidence/ep7-om-usb-u5-test-builds.md) | Camera test · reported working | PEN E-P7 | 19 Dec 2026 |
-| [Mark II v0.2.0-alpha1: owner withdraws the overall report](../evidence/om5-ii-v020-alpha1-withdrawn.md) | Camera test · reported failure | OM-5 Mark II | 13 Dec 2026 |
-| [E-PL3 fovea loader: developers' camera](../evidence/epl3-fovea-loader.md) | Camera test · reported working | PEN E-PL3 | 6 Dec 2026 |
-| [E-M5 III on OM-5 II-based test firmware: own subject detection network on the image engine](../evidence/em5-iii-subject-detection-camera.md) | Camera test · reported working | OM-D E-M5 Mark III | 6 Dec 2026 |
-| [E-M10 Mark IV Caduceus safety ladder, steps 1 to 6](../evidence/em10-iv-caduceus-ladder.md) | Camera test · reported working | OM-D E-M10 Mark IV | 5 Dec 2026 |
-| [E-M10 Mark IV Caduceus combined build with base curve and LCD tint](../evidence/em10-iv-caduceus-both-base-curve.md) | Camera test · reported working | OM-D E-M10 Mark IV | 5 Dec 2026 |
-| [E-M10 Mark IV Caduceus v0.1.0 ART build: release Gate A](../evidence/em10-iv-caduceus-v010-art.md) | Camera test · reported working | OM-D E-M10 Mark IV | 4 Dec 2026 |
-| [E-M10 Mark IV Caduceus Color Creator build: release Gates B and C](../evidence/em10-iv-caduceus-color-creator-gates.md) | Camera test · reported working | OM-D E-M10 Mark IV | 4 Dec 2026 |
-| [OM-5 Mark II JP English r01: one owner's camera](../evidence/om5-ii-jp-english-r01.md) | Camera test · reported working | OM-5 Mark II | 26 Nov 2026 |
-| [E-PM2 film-tables-fix owner camera test](../evidence/epm2-film-tables-fix.md) | Camera test · reported working | PEN E-PM2 | 25 Nov 2026 |
-| [E-PM2 cold-start-fix owner camera test](../evidence/epm2-cold-start-fix.md) | Camera test · reported working | PEN E-PM2 | 25 Nov 2026 |
-| [OM-3 1.1 in om-emu: Caduceus v0.30.4-alpha to v0.40.2 pass the v0.30.3 flow](../evidence/om3-emu-v0304-to-v0402-flow.md) | Emulator test · reported working | OM-3 | 22 Nov 2026 |
-| [E-PM2 peaking-mf owner camera test](../evidence/epm2-peaking-mf.md) | Camera test · reported working | PEN E-PM2 | 21 Nov 2026 |
-| [E-PM2 films-twelve-off: owner camera test](../evidence/epm2-films-twelve-off.md) | Camera test · reported working | PEN E-PM2 | 21 Nov 2026 |
-| [E-M5 III 1.7: Color / Monochrome Profile editor on the camera](../evidence/em5-iii-profile-editor-camera.md) | Camera test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
-| [E-M5 III 1.7 in om-emu: own vector-GPU renderer](../evidence/em5-iii-emu-own-renderer.md) | Emulator test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
-| [E-M5 III 1.7 in om-emu: own 2D overlay](../evidence/em5-iii-emu-own-overlay.md) | Emulator test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
-| [E-M5 III 1.7 in om-emu: stock c3d screens drawn](../evidence/em5-iii-emu-c3d-stock.md) | Emulator test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
-| [E-M10 version 87: owner field test](../evidence/em10-v87-owner.md) | Camera test · reported working | OM-D E-M10 (Mark I) | 21 Nov 2026 |
-| [E-M10 om10mi-mods: freeze and reboot with filters (user report)](../evidence/em10-filters-reboot.md) | Camera test · reported failure | OM-D E-M10 (Mark I) | 21 Nov 2026 |
-| [Mark II v0.2.0-alpha1: overall owner report](../evidence/om5-ii-v020-alpha1-owner.md) | Camera test · reported working | OM-5 Mark II | 20 Nov 2026 |
-| [OM-5 Mark II OMKit loader patch: developers' camera](../evidence/om5-ii-omkit-loader.md) | Camera test · reported working | OM-5 Mark II | 20 Nov 2026 |
-| [Mark II dev package 0565540a: flash failure, then intermittent boot loop](../evidence/om5-ii-dev0565-boot.md) | Camera test · reported failure | OM-5 Mark II | 20 Nov 2026 |
-| [E-PM2 films-look-exif: owner camera test](../evidence/epm2-films-look-exif.md) | Camera test · reported working | PEN E-PM2 | 20 Nov 2026 |
-| [E-M10 om10mi-mods: RAW white balance in Lightroom Classic (user report)](../evidence/em10-raw-wb-lightroom.md) | Camera test · inconclusive | OM-D E-M10 (Mark I) | 20 Nov 2026 |
-| [E-M10 Mark II fenykl settings tab: maintainer's camera](../evidence/em10-ii-fenykl-settings-tab.md) | Camera test · reported working | OM-D E-M10 Mark II | 20 Nov 2026 |
-| [E-M10 Mark II fenykl loader: maintainer's camera](../evidence/em10-ii-fenykl-loader-current.md) | Camera test · reported working | OM-D E-M10 Mark II | 20 Nov 2026 |
-| [E-M5 III 1.7: native Live ND menu rows, values after power-off](../evidence/em5-iii-saved-settings-camera.md) | Camera test · reported working | OM-D E-M5 Mark III | 19 Nov 2026 |
-| [E-M5 III 1.7: Live ND photos from test builds](../evidence/em5-iii-live-nd-photo.md) | Camera test · reported working | OM-D E-M5 Mark III | 19 Nov 2026 |
-| [E-M10 version 56: owner field test](../evidence/em10-v56-owner.md) | Camera test · reported working | OM-D E-M10 (Mark I) | 18 Nov 2026 |
-| [Original OM-5: restoration after that failure](../evidence/om5-prealpha1-restore.md) | Camera test · reported working | OM-5 | 17 Nov 2026 |
-| [Original OM-5 pre-alpha 1: startup failure](../evidence/om5-prealpha1-boot.md) | Camera test · reported failure | OM-5 | 17 Nov 2026 |
-| [E-M5 III 1.7: Live ND live-view preview from test builds](../evidence/em5-iii-live-nd-preview.md) | Camera test · reported working | OM-D E-M5 Mark III | 17 Nov 2026 |
-| [Mark II alpha12: overall owner report](../evidence/om5-ii-alpha12-owner.md) | Camera test · reported working | OM-5 Mark II | 16 Nov 2026 |
-| [E-M5 III 1.7: card-file debug shell tested](../evidence/em5-iii-wifi-shell-camera.md) | Camera test · passed | OM-D E-M5 Mark III | 12 Nov 2026 |
-| [Mark II image-store probe](../evidence/om5-ii-image-store-probe.md) | Emulator test · reported working | OM-5 Mark II | 11 Nov 2026 |
-| [Original OM-5 COLOR 1–3 back end: emulator runs](../evidence/om5-tadejs-color-core-emu.md) | Emulator test · reported working | OM-5 | 8 Nov 2026 |
-| [Original OM-5 C5: card read from the half-press hook](../evidence/om5-tadejs-c5.md) | Camera test · reported working | OM-5 | 8 Nov 2026 |
-| [Original OM-5 C4: half-press no-op hook](../evidence/om5-tadejs-c4.md) | Camera test · reported working | OM-5 | 8 Nov 2026 |
-| [Original OM-5 C3: firmware-screen label](../evidence/om5-tadejs-c3.md) | Camera test · reported working | OM-5 | 8 Nov 2026 |
-| [Original OM-5 C2: re-encoded LZ4 parts](../evidence/om5-tadejs-c2.md) | Camera test · reported working | OM-5 | 8 Nov 2026 |
-| [Original OM-5 C1: official 1.2 file through the SD updater](../evidence/om5-tadejs-c1.md) | Camera test · reported working | OM-5 | 8 Nov 2026 |
-| [E-M5 III 1.7: live view over UVC failed](../evidence/em5-iii-uvc-live-view-fail.md) | Camera test · reported failure | OM-D E-M5 Mark III | 20 Oct 2026 |
-| [E-M5 III 1.7: UVC webcam enumerates and streams](../evidence/em5-iii-uvc-enumerate-stream.md) | Camera test · reported working | OM-D E-M5 Mark III | 20 Oct 2026 |
-| [E-M5 III 1.7: focus stacking with a non-listed lens](../evidence/em5-iii-focus-stacking-camera.md) | Camera test · reported working | OM-D E-M5 Mark III | 19 Oct 2026 |
+| [E-P7 om-usb 1.0 (U5f): camera and automation tests](../evidence/ep7-om-usb-u5f.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-P7 | 19 Dec 2026 |
+| [E-P7 om-usb test builds U5a to U5e: session, live view and recovery](../evidence/ep7-om-usb-u5-test-builds.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-P7 | 19 Dec 2026 |
+| [Mark II v0.2.0-alpha1: owner withdraws the overall report](../evidence/om5-ii-v020-alpha1-withdrawn.md) | <span class="mark mark-fail"></span> Camera test · reported failure | OM-5 Mark II | 13 Dec 2026 |
+| [E-PL3 fovea loader: developers' camera](../evidence/epl3-fovea-loader.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PL3 | 6 Dec 2026 |
+| [E-M5 III on OM-5 II-based test firmware: own subject detection network on the image engine](../evidence/em5-iii-subject-detection-camera.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M5 Mark III | 6 Dec 2026 |
+| [E-M10 Mark IV Caduceus safety ladder, steps 1 to 6](../evidence/em10-iv-caduceus-ladder.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 Mark IV | 5 Dec 2026 |
+| [E-M10 Mark IV Caduceus combined build with base curve and LCD tint](../evidence/em10-iv-caduceus-both-base-curve.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 Mark IV | 5 Dec 2026 |
+| [E-M10 Mark IV Caduceus v0.1.0 ART build: release Gate A](../evidence/em10-iv-caduceus-v010-art.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 Mark IV | 4 Dec 2026 |
+| [E-M10 Mark IV Caduceus Color Creator build: release Gates B and C](../evidence/em10-iv-caduceus-color-creator-gates.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 Mark IV | 4 Dec 2026 |
+| [OM-5 Mark II JP English r01: one owner's camera](../evidence/om5-ii-jp-english-r01.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 Mark II | 26 Nov 2026 |
+| [E-PM2 film-tables-fix owner camera test](../evidence/epm2-film-tables-fix.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PM2 | 25 Nov 2026 |
+| [E-PM2 cold-start-fix owner camera test](../evidence/epm2-cold-start-fix.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PM2 | 25 Nov 2026 |
+| [OM-3 1.1 in om-emu: Caduceus v0.30.4-alpha to v0.40.2 pass the v0.30.3 flow](../evidence/om3-emu-v0304-to-v0402-flow.md) | <span class="mark mark-emulator"></span> Emulator test · reported working | OM-3 | 22 Nov 2026 |
+| [E-PM2 peaking-mf owner camera test](../evidence/epm2-peaking-mf.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PM2 | 21 Nov 2026 |
+| [E-PM2 films-twelve-off: owner camera test](../evidence/epm2-films-twelve-off.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PM2 | 21 Nov 2026 |
+| [E-M5 III 1.7: Color / Monochrome Profile editor on the camera](../evidence/em5-iii-profile-editor-camera.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
+| [E-M5 III 1.7 in om-emu: own vector-GPU renderer](../evidence/em5-iii-emu-own-renderer.md) | <span class="mark mark-emulator"></span> Emulator test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
+| [E-M5 III 1.7 in om-emu: own 2D overlay](../evidence/em5-iii-emu-own-overlay.md) | <span class="mark mark-emulator"></span> Emulator test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
+| [E-M5 III 1.7 in om-emu: stock c3d screens drawn](../evidence/em5-iii-emu-c3d-stock.md) | <span class="mark mark-emulator"></span> Emulator test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
+| [E-M10 version 87: owner field test](../evidence/em10-v87-owner.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 (Mark I) | 21 Nov 2026 |
+| [E-M10 om10mi-mods: freeze and reboot with filters (user report)](../evidence/em10-filters-reboot.md) | <span class="mark mark-fail"></span> Camera test · reported failure | OM-D E-M10 (Mark I) | 21 Nov 2026 |
+| [Mark II v0.2.0-alpha1: overall owner report](../evidence/om5-ii-v020-alpha1-owner.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 Mark II | 20 Nov 2026 |
+| [OM-5 Mark II OMKit loader patch: developers' camera](../evidence/om5-ii-omkit-loader.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 Mark II | 20 Nov 2026 |
+| [Mark II dev package 0565540a: flash failure, then intermittent boot loop](../evidence/om5-ii-dev0565-boot.md) | <span class="mark mark-fail"></span> Camera test · reported failure | OM-5 Mark II | 20 Nov 2026 |
+| [E-PM2 films-look-exif: owner camera test](../evidence/epm2-films-look-exif.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PM2 | 20 Nov 2026 |
+| [E-M10 om10mi-mods: RAW white balance in Lightroom Classic (user report)](../evidence/em10-raw-wb-lightroom.md) | <span class="mark mark-other"></span> Camera test · inconclusive | OM-D E-M10 (Mark I) | 20 Nov 2026 |
+| [E-M10 Mark II fenykl settings tab: maintainer's camera](../evidence/em10-ii-fenykl-settings-tab.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 Mark II | 20 Nov 2026 |
+| [E-M10 Mark II fenykl loader: maintainer's camera](../evidence/em10-ii-fenykl-loader-current.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 Mark II | 20 Nov 2026 |
+| [E-M5 III 1.7: native Live ND menu rows, values after power-off](../evidence/em5-iii-saved-settings-camera.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M5 Mark III | 19 Nov 2026 |
+| [E-M5 III 1.7: Live ND photos from test builds](../evidence/em5-iii-live-nd-photo.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M5 Mark III | 19 Nov 2026 |
+| [E-M10 version 56: owner field test](../evidence/em10-v56-owner.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 (Mark I) | 18 Nov 2026 |
+| [Original OM-5: restoration after that failure](../evidence/om5-prealpha1-restore.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 | 17 Nov 2026 |
+| [Original OM-5 pre-alpha 1: startup failure](../evidence/om5-prealpha1-boot.md) | <span class="mark mark-fail"></span> Camera test · reported failure | OM-5 | 17 Nov 2026 |
+| [E-M5 III 1.7: Live ND live-view preview from test builds](../evidence/em5-iii-live-nd-preview.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M5 Mark III | 17 Nov 2026 |
+| [Mark II alpha12: overall owner report](../evidence/om5-ii-alpha12-owner.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 Mark II | 16 Nov 2026 |
+| [E-M5 III 1.7: card-file debug shell tested](../evidence/em5-iii-wifi-shell-camera.md) | <span class="mark mark-pass"></span> Camera test · passed | OM-D E-M5 Mark III | 12 Nov 2026 |
+| [Mark II image-store probe](../evidence/om5-ii-image-store-probe.md) | <span class="mark mark-emulator"></span> Emulator test · reported working | OM-5 Mark II | 11 Nov 2026 |
+| [Original OM-5 COLOR 1–3 back end: emulator runs](../evidence/om5-tadejs-color-core-emu.md) | <span class="mark mark-emulator"></span> Emulator test · reported working | OM-5 | 8 Nov 2026 |
+| [Original OM-5 C5: card read from the half-press hook](../evidence/om5-tadejs-c5.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 | 8 Nov 2026 |
+| [Original OM-5 C4: half-press no-op hook](../evidence/om5-tadejs-c4.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 | 8 Nov 2026 |
+| [Original OM-5 C3: firmware-screen label](../evidence/om5-tadejs-c3.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 | 8 Nov 2026 |
+| [Original OM-5 C2: re-encoded LZ4 parts](../evidence/om5-tadejs-c2.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 | 8 Nov 2026 |
+| [Original OM-5 C1: official 1.2 file through the SD updater](../evidence/om5-tadejs-c1.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 | 8 Nov 2026 |
+| [E-M5 III 1.7: live view over UVC failed](../evidence/em5-iii-uvc-live-view-fail.md) | <span class="mark mark-fail"></span> Camera test · reported failure | OM-D E-M5 Mark III | 20 Oct 2026 |
+| [E-M5 III 1.7: UVC webcam enumerates and streams](../evidence/em5-iii-uvc-enumerate-stream.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M5 Mark III | 20 Oct 2026 |
+| [E-M5 III 1.7: focus stacking with a non-listed lens](../evidence/em5-iii-focus-stacking-camera.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M5 Mark III | 19 Oct 2026 |
 
 </div>
 
@@ -126,6 +126,7 @@ Everything the Atlas cites, at the version it read.
 | [OM-5 Mark II JP English r01 design](../sources/jpen.design.md) | aabramovsky/om5-ii-jp-english-research | 26 Nov 2026 |
 | [OM-5 Mark II JP English research overview](../sources/jpen.readme.md) | aabramovsky/om5-ii-jp-english-research | 26 Nov 2026 |
 | [OM-5 Mark II JP English validation and limits](../sources/jpen.validation.md) | aabramovsky/om5-ii-jp-english-research | 26 Nov 2026 |
+| [Battery icon fix overview and install](../sources/em10-iii-battery-icon.readme.md) | adrian3/olympus-e-m10-mark-iii-battery-icon-fix | 23 Dec 2026 |
 | [Ghidra-Rare MN10300 processor module (aleph-void fork)](../sources/tooling.ghidra-rare.md) | aleph-void/ghidra-mn103-extension | 6 Dec 2026 |
 | [Caduceus for OM-3 v0.40](../sources/om3.v040-release.md) | androidfanman/caduceus-om3 | 20 Nov 2026 |
 | [Caduceus for OM-3 v0.40-beta (test version)](../sources/om3.v040-beta.md) | androidfanman/caduceus-om3 | 20 Nov 2026 |
@@ -206,6 +207,9 @@ Everything the Atlas cites, at the version it read.
 | [E-M1X Stage13 changelog](../sources/em1xmod.changelog.md) | bk2gf59w5d-ui/em1x-mod | 23 Dec 2026 |
 | [E-M1X Stage13 checks](../sources/em1xmod.checks.md) | bk2gf59w5d-ui/em1x-mod | 23 Dec 2026 |
 | [E-M1X Stage13 overview and install](../sources/em1xmod.readme.md) | bk2gf59w5d-ui/em1x-mod | 23 Dec 2026 |
+| [OM-1 colour profiles overview and build](../sources/om1-color-profiles.readme.md) | BlueRibbonBeer/om1-color-profiles | 23 Dec 2026 |
+| [OM-1 colour wheel notes](../sources/om1-color-profiles.ccwheel.md) | BlueRibbonBeer/om1-color-profiles | 23 Dec 2026 |
+| [OM-1 photo shapes notes](../sources/om1-color-profiles.crop.md) | BlueRibbonBeer/om1-color-profiles | 23 Dec 2026 |
 | [Caduceus body survey](../sources/ep7.bodies.md) | cakelesscoder/caduceus-ep7 | 13 Dec 2026 |
 | [Caduceus E-P7 changelog at v0.36.1](../sources/ep7.changelog.md) | cakelesscoder/caduceus-ep7 | 13 Dec 2026 |
 | [Caduceus E-P7 overview](../sources/ep7.readme.md) | cakelesscoder/caduceus-ep7 | 13 Dec 2026 |
@@ -246,6 +250,19 @@ Everything the Atlas cites, at the version it read.
 | [films-twelve-off camera log](../sources/epm2.camera-log-twelve-off.md) | cfu288/EPM2Mod | 21 Nov 2026 |
 | [Olympus custom firmware landscape](../sources/epm2.landscape.md) | cfu288/EPM2Mod | 23 Dec 2026 |
 | [Olympus generations for modding](../sources/epm2.model-matrix.md) | cfu288/EPM2Mod | 23 Dec 2026 |
+| [EPL2 Mod changelog](../sources/epl2-mod.changelog.md) | citymacro/epl2-mod | 23 Dec 2026 |
+| [EPL2 Mod menu builder](../sources/epl2-mod.menu.md) | citymacro/epl2-mod | 23 Dec 2026 |
+| [EPL2 Mod overview and install](../sources/epl2-mod.readme.md) | citymacro/epl2-mod | 23 Dec 2026 |
+| [em10-fw focus notes](../sources/em10-fw.focus.md) | cmdada/em10-fw | 23 Dec 2026 |
+| [em10-fw notes index](../sources/em10-fw.notes.md) | cmdada/em10-fw | 23 Dec 2026 |
+| [em10-fw overview](../sources/em10-fw.readme.md) | cmdada/em10-fw | 23 Dec 2026 |
+| [em10-fw plugin loader notes](../sources/em10-fw.plugins.md) | cmdada/em10-fw | 23 Dec 2026 |
+| [em10-fw system notes](../sources/em10-fw.system.md) | cmdada/em10-fw | 23 Dec 2026 |
+| [EM10-OpenFW architecture](../sources/em10-openfw.architecture.md) | CoralHymn/EM10-OpenFW | 23 Dec 2026 |
+| [EM10-OpenFW overview](../sources/em10-openfw.readme.md) | CoralHymn/EM10-OpenFW | 23 Dec 2026 |
+| [open-em1m3 changelog](../sources/open-em1m3.changelog.md) | Cribug2022/open-em1m3 | 23 Dec 2026 |
+| [open-em1m3 overview and build](../sources/open-em1m3.readme.md) | Cribug2022/open-em1m3 | 23 Dec 2026 |
+| [open-em1m3 safety rules](../sources/open-em1m3.safety.md) | Cribug2022/open-em1m3 | 23 Dec 2026 |
 | [Author's note on project status](../sources/em1m3.author-note.md) | dfeldt91-blip/E-M1-Miii | 20 Nov 2026 |
 | [E-M1 III firmware findings](../sources/em1m3.findings.md) | dfeldt91-blip/E-M1-Miii | 23 Dec 2026 |
 | [E-M1 III linear Sharpness patch tool](../sources/em1m3.sharp-off.md) | dfeldt91-blip/E-M1-Miii | 25 Nov 2026 |
@@ -283,6 +300,8 @@ Everything the Atlas cites, at the version it read.
 | [Acquisition and containers](../sources/emu.container.md) | flatpanda/om-emu | 25 Nov 2026 |
 | [OM-1 processor roles](../sources/emu.cores.md) | flatpanda/om-emu | 2 Dec 2026 |
 | [OM-Emu architecture](../sources/emu.architecture.md) | flatpanda/om-emu | 23 Dec 2026 |
+| [OM-Emu camera table](../sources/emu.models.md) | flatpanda/om-emu | 23 Dec 2026 |
+| [OM-Emu firmware file digests](../sources/emu.blobs.md) | flatpanda/om-emu | 23 Dec 2026 |
 | [OM-Emu MCP server](../sources/emu.mcp.md) | flatpanda/om-emu | 23 Dec 2026 |
 | [OM-Emu model check on 19 November](../sources/emu.modelcheck-nov19.md) | flatpanda/om-emu | 20 Nov 2026 |
 | [OM-Emu overview (current)](../sources/emu.readme-current.md) | flatpanda/om-emu | 23 Dec 2026 |
@@ -311,11 +330,18 @@ Everything the Atlas cites, at the version it read.
 | [pen-ep-mods E-P1 2.6 release notes](../sources/penep.v26.md) | Ilia/pen-ep-mods | 23 Dec 2026 |
 | [pen-ep-mods overview and builds](../sources/penep.readme.md) | Ilia/pen-ep-mods | 23 Dec 2026 |
 | [pen-ep-mods stock file hashes](../sources/penep.hashes.md) | Ilia/pen-ep-mods | 23 Dec 2026 |
+| [fenykl film recipes overview](../sources/fenykl-film-recipes.readme.md) | Jakob-zett/fenykl-film-recipes | 23 Dec 2026 |
+| [Film recipes guide](../sources/fenykl-film-recipes.recipes.md) | Jakob-zett/fenykl-film-recipes | 23 Dec 2026 |
 | [Caduceus for E-M10 Mark II install guide](../sources/cem10ii.install.md) | jbierling/Caduceus-EM10II | 23 Dec 2026 |
 | [Caduceus for E-M10 Mark II overview and install](../sources/cem10ii.readme.md) | jbierling/Caduceus-EM10II | 23 Dec 2026 |
 | [Caduceus for E-M10 Mark II release notes](../sources/cem10ii.notes.md) | jbierling/Caduceus-EM10II | 23 Dec 2026 |
+| [EP7HSL 052 trial notes](../sources/ep7hsl.v052.md) | JDui/oly_fw_analysis_ep7 | 23 Dec 2026 |
+| [EP7HSL overview and install](../sources/ep7hsl.readme.md) | JDui/oly_fw_analysis_ep7 | 23 Dec 2026 |
 | [Caduceus for PEN-F install guide](../sources/cpenf.install.md) | Jezzman12/caduceus-penf | 23 Dec 2026 |
 | [Caduceus for PEN-F overview and install](../sources/cpenf.readme.md) | Jezzman12/caduceus-penf | 23 Dec 2026 |
+| [EM12 Firmware 1.5.2 notes](../sources/em12-firmware.v152.md) | jinl1874/em12-firmware | 23 Dec 2026 |
+| [EM12 Firmware 1.6.0 alpha notes](../sources/em12-firmware.v160.md) | jinl1874/em12-firmware | 23 Dec 2026 |
+| [EM12 Firmware overview and install](../sources/em12-firmware.readme.md) | jinl1874/em12-firmware | 23 Dec 2026 |
 | [OM Startrack overview](../sources/startrack.readme.md) | kingoflolz/om-startrack | 23 Dec 2026 |
 | [OM Startrack supported firmware](../sources/startrack.targets.md) | kingoflolz/om-startrack | 23 Dec 2026 |
 | [fovea E-PL3 target description](../sources/fovea.target.md) | leanderkuehnel0/fovea | 13 Dec 2026 |
@@ -345,6 +371,12 @@ Everything the Atlas cites, at the version it read.
 | [om10mi-mods version 132 changes](../sources/om10mi.v132.md) | Meghnus/om10mi-mods | 23 Dec 2026 |
 | [RAW white balance in Lightroom Classic (issue 3)](../sources/om10mi.issue-3.md) | Meghnus/om10mi-mods | 22 Nov 2026 |
 | [Support for E-M10 Mark II? (issue 1)](../sources/om10mi.issue-1.md) | Meghnus/om10mi-mods | 21 Nov 2026 |
+| [E-M10 Mark I documentation overview](../sources/em10-mk1-docs.readme.md) | meukmachine/em10_mk1 | 23 Dec 2026 |
+| [E-M10 Mark I documentation status](../sources/em10-mk1-docs.status.md) | meukmachine/em10_mk1 | 23 Dec 2026 |
+| [E-M10 Mark I memory map](../sources/em10-mk1-docs.memory.md) | meukmachine/em10_mk1 | 23 Dec 2026 |
+| [E-M10 Mark I update file format](../sources/em10-mk1-docs.container.md) | meukmachine/em10_mk1 | 23 Dec 2026 |
+| [E-M1 Mark II firmware hack overview](../sources/em1-ii-firmware-hack.readme.md) | muen-labs/em1-2-firmware-hack | 23 Dec 2026 |
+| [E-M1 Mark II port notes](../sources/em1-ii-firmware-hack.notes.md) | muen-labs/em1-2-firmware-hack | 23 Dec 2026 |
 | [E-PL8 film simulations gallery](../sources/epl8film.gallery.md) | myxro/Olympus-E-PL8-firmware-modifying | 23 Dec 2026 |
 | [E-PL8 film simulations overview and install](../sources/epl8film.readme.md) | myxro/Olympus-E-PL8-firmware-modifying | 23 Dec 2026 |
 | [CREATPRF module](../sources/omkit.creatprf.md) | necrostaz/omkit | 23 Dec 2026 |
@@ -361,6 +393,8 @@ Everything the Atlas cites, at the version it read.
 | [OMKit preset programs](../sources/omkit.apps.md) | necrostaz/omkit | 21 Nov 2026 |
 | [OMKit releases](../sources/omkit.releases.md) | necrostaz/omkit | 13 Dec 2026 |
 | [The .isp picture profile file](../sources/omkit.isp-format.md) | necrostaz/omkit | 23 Dec 2026 |
+| [TG-7 manual mode notes](../sources/tg7-unlocked.mmode.md) | norcms/tg7-unlocked | 23 Dec 2026 |
+| [TG-7 Unlocked overview and install](../sources/tg7-unlocked.readme.md) | norcms/tg7-unlocked | 23 Dec 2026 |
 | [Ghidra MN103 module README](../sources/gmn103.readme.md) | nsud-dev/ghidra-mn103 | 13 Dec 2026 |
 | [Ghidra MN103 pointer-register compiler spec](../sources/gmn103.ptrregs.md) | nsud-dev/ghidra-mn103 | 13 Dec 2026 |
 | [Ghidra MN103 processor module v1.0.0](../sources/gmn103.v100.md) | nsud-dev/ghidra-mn103 | 13 Dec 2026 |
@@ -458,6 +492,9 @@ Everything the Atlas cites, at the version it read.
 | [USB webcam](../sources/em5n.webcam.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [User shell commands](../sources/em5n.shell-commands.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [What the E-M5 III project has looked into](../sources/em5n.overview.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
+| [Choosing a hook site](../sources/preflash-mn103.hooks.md) | nsud-dev/preflash-mn103 | 23 Dec 2026 |
+| [preflash-mn103 checks](../sources/preflash-mn103.checks.md) | nsud-dev/preflash-mn103 | 23 Dec 2026 |
+| [preflash-mn103 overview](../sources/preflash-mn103.readme.md) | nsud-dev/preflash-mn103 | 23 Dec 2026 |
 | [firmware-ep7 dial_iso module](../sources/phocean-ep7.dial-iso.md) | phocean/omsystem-ep7 | 13 Dec 2026 |
 | [firmware-ep7 final build](../sources/phocean-ep7.final-build.md) | phocean/omsystem-ep7 | 13 Dec 2026 |
 | [firmware-ep7 install and restore](../sources/phocean-ep7.install.md) | phocean/omsystem-ep7 | 13 Dec 2026 |
@@ -473,12 +510,20 @@ Everything the Atlas cites, at the version it read.
 | [om-usb user guide](../sources/om-usb.guide.md) | r-hg/om-usb | 19 Dec 2026 |
 | [om-usb with other E-P7 mods](../sources/om-usb.integration.md) | r-hg/om-usb | 24 Dec 2026 |
 | [em1II-final-mod overview and install](../sources/em1iifinal.readme.md) | Rezurmas/em1ii-final-mod | 23 Dec 2026 |
+| [Nostalgia-OM on the PEN E-P1](../sources/nostalgia-om.ep1.md) | SengokuCola/Nostalgia-OM | 23 Dec 2026 |
+| [Nostalgia-OM overview and install](../sources/nostalgia-om.readme.md) | SengokuCola/Nostalgia-OM | 23 Dec 2026 |
 | [Mark One firmware builder](../sources/markone.build.md) | superhighfives/mark-one | 23 Dec 2026 |
 | [Mark One overview](../sources/markone.readme.md) | superhighfives/mark-one | 23 Dec 2026 |
 | [Mark One technical notes](../sources/markone.notes.md) | superhighfives/mark-one | 23 Dec 2026 |
+| [E-PL3 firmware map](../sources/epl3-research.map.md) | sympho-ru/olympus-e-pl3-research | 23 Dec 2026 |
+| [E-PL3 firmware research overview](../sources/epl3-research.readme.md) | sympho-ru/olympus-e-pl3-research | 23 Dec 2026 |
+| [E-PL3 open research questions](../sources/epl3-research.open.md) | sympho-ru/olympus-e-pl3-research | 23 Dec 2026 |
 | [OM-5 camera ladder log (tadejs)](../sources/tom5.worklog.md) | tadejs/caduceus-om5 | 20 Nov 2026 |
 | [OM-5 port pull request (tadejs)](../sources/tom5.pr1.md) | tadejs/caduceus-om5 | 20 Nov 2026 |
 | [Original OM-5 port notes (tadejs)](../sources/tom5.port.md) | tadejs/caduceus-om5 | 20 Nov 2026 |
+| [OM-3 Enhance 2x install and use](../sources/om3-minigame.enhance.md) | WaltNara/om3-minigame | 23 Dec 2026 |
+| [OM-3 Minigames overview](../sources/om3-minigame.readme.md) | WaltNara/om3-minigame | 23 Dec 2026 |
+| [OM-3 Minigames test record](../sources/om3-minigame.status.md) | WaltNara/om3-minigame | 23 Dec 2026 |
 | [Caduceus OM-5 Mark II v0.3.0-alpha1 release notes](../sources/om5.v030-alpha1.md) | xulfr/caduceus-om5 | 22 Dec 2026 |
 | [Caduceus OM-5 overview](../sources/om5.readme.md) | xulfr/caduceus-om5 | 13 Dec 2026 |
 | [Caduceus OM-5 releases](../sources/om5.releases.md) | xulfr/caduceus-om5 | 20 Nov 2026 |

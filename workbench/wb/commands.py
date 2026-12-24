@@ -3,7 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 import os
 import time
 
-from . import acquire, analyse, cache, catalog, gortex, query, repos, store, toolchain
+from . import acquire, analyse, cache, catalog, gortex, health, query, repos, store, toolchain
 from .common import State, WorkbenchError, log, now, read_json, write_json
 
 
@@ -32,6 +32,13 @@ def cmd_setup(ws, args):
     """Restore or generate everything for the selection, then build the indexes."""
     started = time.time()
     targets = _selection(args)
+    if args.research_only:
+        report = {'started_at': now(), 'research_only': True, 'index': cmd_index(ws, _Args(
+            firmware=[t['id'] for t in targets], camera=None, repo=None, no_research=False, no_gortex=True,
+            firmware_graph=False))}
+        report['seconds'] = round(time.time() - started)
+        write_json(ws.root / 'last-setup.json', report)
+        return report, int(any(row['status'] == 'unavailable' for row in report['index']['public'].values()))
     toolchain.ensure_ghidra(ws)
     report = {'started_at': now(), 'firmware': {}, 'private_cache': cache.remote(ws) is not None}
     pending = []
@@ -133,8 +140,10 @@ def cmd_index(ws, args):
         result['private'][slug] = {'functions': meta['functions'], 'seconds': round(time.time() - started)}
     if not args.no_research:
         names = args.repo or _related_repos(targets)
-        for entry in repos.entries(names):
-            row = repos.sync(ws, entry)
+        chosen = repos.entries(names)
+        with ThreadPoolExecutor(max_workers=6) as pool:  # network waits only; indexing stays one at a time
+            synced = list(pool.map(lambda e: repos.sync(ws, e), chosen))
+        for entry, row in zip(chosen, synced):
             if row['status'] != 'unavailable':
                 row['files'] = repos.index(ws, entry)
             result['public'][entry['repo']] = {k: row.get(k) for k in ('status', 'revision', 'files', 'error')}
@@ -174,6 +183,26 @@ def cmd_status(ws, args):
     return result
 
 
+def cmd_status_text(ws, args):
+    result = cmd_status(ws, args)
+    if args.json:
+        return result
+    print(health.status_text(result, ws, catalog.targets()))
+    return 0
+
+
+def cmd_doctor(ws, args):
+    rows = health.checks(ws)
+    if args.json:
+        return {'checks': rows}, int(any(r['result'] == 'missing' for r in rows))
+    print(health.checks_text(rows))
+    return int(any(r['result'] == 'missing' for r in rows))
+
+
+def cmd_clean(ws, args):
+    return health.clean(ws, args.apply)
+
+
 def cmd_update(ws, args):
     """Detect new firmware, new OM releases and changed research; with --apply, process only what changed."""
     targets = list(catalog.targets().values())
@@ -207,7 +236,7 @@ def cmd_update(ws, args):
             report['applied_firmware'], code = cmd_setup(ws, _Args(
                 firmware=report['firmware_not_set_up'], camera=None, force=False, no_cache=False,
                 stock_dir=args.stock_dir, no_download=False, threads=None, jobs=1, save=args.save,
-                no_research=True, no_gortex=True, firmware_graph=False))
+                no_research=True, no_gortex=True, firmware_graph=False, research_only=False))
     return report, code
 
 
@@ -252,6 +281,10 @@ def cmd_query(ws, args):
         return query.equivalents(ws, args.fw, args.what)
     if kind == 'path':
         return query.callpath(ws, args.fw, args.what, args.to, args.depth)
+    if kind == 'map':
+        return query.address_map(ws, args.fw, args.what)
+    if kind == 'refs':
+        return query.data_users(ws, args.fw, args.what, args.span)
     if kind == 'research':
         db = store.private_db(ws)
         entry = query.resolve(db, args.fw, args.what)
@@ -330,6 +363,8 @@ def register(sub):
 
     p = sub.add_parser('setup', help='restore from the private cache, else generate; then index (resumable)')
     _add_selection(p)
+    p.add_argument('--research-only', action='store_true',
+                   help='only clone and index the research repositories: no firmware, Ghidra or Gortex')
     p.add_argument('--stock-dir', action='append', help='folder holding official update files')
     p.add_argument('--no-download', action='store_true', help="never contact OM's update server")
     p.add_argument('--no-cache', action='store_true', help='ignore a configured private cache')
@@ -363,7 +398,16 @@ def register(sub):
 
     p = sub.add_parser('status', help='coverage, freshness and failures')
     p.add_argument('--remote', action='store_true', help='also check the private cache and upstream repositories')
-    p.set_defaults(func=cmd_status)
+    p.add_argument('--json', action='store_true', help='everything, for programs')
+    p.set_defaults(func=cmd_status_text)
+
+    p = sub.add_parser('doctor', help='check that this computer has what the workbench needs')
+    p.add_argument('--json', action='store_true')
+    p.set_defaults(func=cmd_doctor)
+
+    p = sub.add_parser('clean', help='list leftovers of restores and installs, and what they take up')
+    p.add_argument('--apply', action='store_true', help='delete what the list shows')
+    p.set_defaults(func=cmd_clean)
 
     p = sub.add_parser('update', help='detect new or changed firmware and research')
     p.add_argument('--offline', action='store_true', help='local checks only')
@@ -373,12 +417,13 @@ def register(sub):
     p.add_argument('--stock-dir', action='append')
     p.set_defaults(func=cmd_update)
 
-    p = sub.add_parser('query', help='function | code | equivalents | path | research | patches | search')
-    p.add_argument('kind', choices=('function', 'code', 'equivalents', 'path', 'research', 'patches', 'search'))
+    p = sub.add_parser('query', help='function | code | equivalents | map | refs | path | research | patches | search')
+    p.add_argument('kind', choices=('function', 'code', 'equivalents', 'map', 'refs', 'path', 'research', 'patches', 'search'))
     p.add_argument('what', help='address, function name, or search text')
     p.add_argument('--fw', help='firmware id, e.g. om5-ii-1100')
     p.add_argument('--to', help='path: target function')
     p.add_argument('--depth', type=int, default=6)
+    p.add_argument('--span', type=int, default=1, help='refs: bytes from the address on, for a whole table')
     p.add_argument('--scope', choices=('decomp', 'strings', 'research'), default='decomp')
     p.set_defaults(func=cmd_query)
 

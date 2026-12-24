@@ -2,16 +2,23 @@
 
 # OM SYSTEM OM-1
 
+Model E143
+{ .camera-id }
+
 [Install a mod](#install) [Research](#research)
 { .view-switch }
 
 <section class="camera-view" id="install" data-view markdown="1">
+
+On this page: [OM Startrack](#om-startrack) · [In development](#in-development)
+{ .page-jumps }
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
 - **Check the model.** These mods are for the OM-1 only. The [OM-1 Mark II](om1-ii.md) is a different camera.
+- **Check the firmware.** The mods below start from official firmware 1.9. Your camera's settings show its version.
 
 
 <section class="model-panel" markdown="1">
@@ -32,6 +39,29 @@ The project calls this a snapshot of a side project with no support, and warns t
 
 </section>
 
+## In development { #in-development }
+
+### OM-1 colour profiles { #om1-color-profiles }
+
+A colour wheel and wide photo shapes for the original OM-1.
+
+- **Colour wheel.** Five profiles, each with its own strength for 12 colours.
+- **5:4, XPan and 21:9 shapes.** Extra choices in Image Aspect with frame lines on both screens. Saved photos are not yet confirmed.
+
+No release is published, so you build this yourself.
+
+[Install guide](https://github.com/BlueRibbonBeer/om1-color-profiles/blob/main/README.md){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You need the official 1.9 file already, then you run one command. The guide is in Chinese.
+- **Going back to stock.** Keep the official 1.9 file. The guide does not describe going back.
+
+</div>
+
+[Full project details](../projects/om1-color-profiles.md#for-om1)
+
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
@@ -51,15 +81,24 @@ No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothin
 
 ## Firmware and platform { #platform }
 
-No stock firmware build is catalogued for this camera.
+### OM-1 firmware 1.9, build 1900 { #firmware-om1-1900 }
+
+Stock update file OLY_E_143_1900_0000_0000.BIN.
+
+- **Internal build:** 1900
+- **Container SHA-256:** `342954a48b60bb900614791d6c44d2ba88a67e7a0e03a065069160daa5fbd75a`
+- **Identity:** SHA-256 of the stock file as published by the cited project. Not hashed by the Atlas.
+
 
 ## Projects and repositories
 
 - [OM Startrack](../projects/om-startrack.md#for-om1) · [Repository or project home](https://github.com/kingoflolz/om-startrack)
+- [OM-1 colour profiles](../projects/om1-color-profiles.md#for-om1) · [Repository or project home](https://github.com/BlueRibbonBeer/om1-color-profiles)
 
 ## Sources and record
 
 - [OM Startrack overview](../sources/startrack.readme.md)
+- [OM-1 colour profiles overview and build](../sources/om1-color-profiles.readme.md)
 
 [Canonical record](../../records/cameras/om1.yaml) · Last reviewed 23 Dec 2026.
 

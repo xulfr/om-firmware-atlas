@@ -8,7 +8,7 @@ from html import escape
 import atlas_map
 from atlas_core import KINDS, slug
 from atlas_markup import (MOD_KINDS, camera_finder, installs, latest_release, menu_screen, nice_date,
-                          observation_heading, plural, release_limit, short_name)
+                          observation_heading, plural, release_limit, result_mark, short_name)
 from atlas_pages import showcase_items, showcase_scope
 
 SCREEN_LIMIT = 8
@@ -156,7 +156,7 @@ def port_routes(catalogue, places):
                       and p["title"].startswith("Caduceus") and camera_id in p["camera_ids"]]
             if not released and any(latest_release(p, camera_id) for p in others):
                 continue
-            bend = {"om3": .35, "em10-iv": .45, "om5": -.18, "om5-ii": -.3}.get(name, .25)
+            bend = .22 if len(lines) % 2 else -.22
             lines.append(atlas_map.route(places, "ep7", name, bend, planned=not released))
             (ready if released else waiting).append((name, short_name(catalogue.records[camera_id]["title"])))
     note = "The lines follow Caduceus from the PEN E-P7, where it began, to the cameras it has been ported to."
@@ -171,7 +171,10 @@ def camera_map(catalogue):
     generation = {name: value for name, value in atlas_map.generations(guide).items() if name in cameras}
     if missing := sorted(set(cameras) - set(generation)):
         raise ValueError("docs/truepic-generations.md: link the camera pages for " + ", ".join(missing))
-    places = atlas_map.layout(generation)
+    places, island_names, height = atlas_map.layout(generation)
+    def at(point):
+        return f"left:{point[0] / atlas_map.WIDTH:.1%};top:{point[1] / height:.1%}"
+
     lines, route_note = port_routes(catalogue, places)
     pins = ""
     for name in sorted(cameras, key=lambda n: (places[n][1], places[n][0])):
@@ -179,16 +182,14 @@ def camera_map(catalogue):
         ready, summary = camera_status(catalogue, camera)
         title = short_name(camera["title"])
         names = "|".join([camera["title"], *camera["aliases"], *camera["model_codes"]])
-        x, y = places[name]
-        pins += (f'<li style="left:{x}%;top:{y}%"><a class="map-pin{" has-release" if ready else ""}" href="{page_url(camera)}" '
+        pins += (f'<li style="{at(places[name])}"><a class="map-pin{" has-release" if ready else ""}" href="{page_url(camera)}" '
                  f'data-names="{text(names)}" data-name="{text(title)}" data-summary="{text(summary)}" '
-                 f'data-detail="{text(" · ".join(["Model " + ", ".join(camera["model_codes"]), generation[name]]))}">'
+                 f'data-detail="{text(" · ".join(["Model " + ", ".join(camera["model_codes"])] * bool(camera["model_codes"]) + [generation[name]]))}">'
                  f'<svg viewBox="0 0 28 28" aria-hidden="true"><circle class="pin-ring" cx="14" cy="14" r="13"/><path d="M14 4 24 22H4Z"/></svg>'
                  f'<span>{text(title.removeprefix("OM-D ").replace("PEN E-", "E-"))}</span></a></li>\n')
-    islands = "".join(f'<li style="left:{x}%;top:{y}%">{name}</li>'
-                      for name, (x, y) in atlas_map.island_names(generation, places).items())
+    islands = "".join(f'<li style="{at(point)}">{name}</li>' for name, point in island_names.items())
     drawing = in_page(f"""<div class="map">
-<svg viewBox="0 0 {atlas_map.WIDTH} {atlas_map.HEIGHT}" aria-hidden="true">{atlas_map.drawing(places)}{lines}</svg>
+<svg viewBox="0 0 {atlas_map.WIDTH} {height}" aria-hidden="true">{atlas_map.drawing(places, height)}{lines}</svg>
 <ul class="map-islands" aria-hidden="true">{islands}</ul>
 <ul class="map-pins" aria-label="Cameras in the Atlas">
 {pins}</ul>
@@ -241,25 +242,9 @@ def film_looks(catalogue):
 
 # ---------- research ----------
 
-SYMBOLS = {
-    "pass": '<svg class="sym" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 4 25 23H3Z" fill="currentColor"/></svg>',
-    "fail": '<svg class="sym sym-fail" viewBox="0 0 28 28" aria-hidden="true"><path d="M5 5 23 23M23 5 5 23" stroke="currentColor" stroke-width="5"/></svg>',
-    "emulator": '<svg class="sym" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="5 3"/></svg>',
-    "other": '<svg class="sym" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="5" fill="currentColor"/></svg>',
-}
-
-
-def finding_symbol(row):
-    if row["method"] == "emulator":
-        return "emulator" if row["outcome"] in ("pass", "reported-pass") else "other"
-    if row["method"] != "physical-camera":
-        return "other"
-    return {"pass": "pass", "reported-pass": "pass", "fail": "fail", "reported-fail": "fail"}.get(row["outcome"], "other")
-
-
 def findings(catalogue):
     """The newest observation for each of the last few cameras tested, with the map's symbols."""
-    rows = [row for row in catalogue.of_type("evidence") if row["method"] != "upstream-description"]
+    rows = [row for row in catalogue.of_type("evidence") if row["method"] != "upstream-description" and row["camera_id"]]
     rows.sort(key=lambda row: (row["reported_on"], row["id"]), reverse=True)
     newest = {}
     for row in rows:
@@ -275,9 +260,9 @@ def findings(catalogue):
         firmware = catalogue.records.get(row["firmware_id"])
         camera = short_name(catalogue.records[row["camera_id"]]["title"])
         scope = f"{camera} {firmware['version']}" if firmware else camera
-        items += (f'<li>{SYMBOLS[finding_symbol(row)]}<a href="{page_url(row)}">{text(row["title"])}</a>'
+        items += (f'<li>{result_mark(row)}<a href="{page_url(row)}">{text(row["title"])}</a>'
                   f'<span>{text(scope)} · {observation_heading(row)} · {nice_date(row["reported_on"])}</span></li>\n')
-    return in_page(f"""<ul class="symbol-key"><li>{SYMBOLS["pass"]}Reported working on a camera</li><li>{SYMBOLS["fail"]}Reported failing on a camera</li><li>{SYMBOLS["emulator"]}Worked in the emulator</li></ul>
+    return in_page(f"""<ul class="symbol-key"><li><span class="mark mark-pass"></span>Reported working on a camera</li><li><span class="mark mark-fail"></span>Reported failing on a camera</li><li><span class="mark mark-emulator"></span>Worked in the emulator</li></ul>
 <ul class="finding-list">
 {items}</ul>
 """)

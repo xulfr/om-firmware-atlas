@@ -1,0 +1,38 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em10-mk1-docs.readme
+  title: E-M10 Mark I documentation overview
+  summary: What is documented and which tools come with it.
+  source_kind: github-file
+  repo_id: repo.meukmachine-em10-mk1
+  path: README.md
+  commit: 4978baa4b74e765a0f2a3ede4f99a095e75b554b
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em10-mk1-docs.status
+  title: E-M10 Mark I documentation status
+  summary: Ground rules, camera facts, finished work and open questions.
+  source_kind: github-file
+  repo_id: repo.meukmachine-em10-mk1
+  path: docs/STATUS.md
+  commit: 4978baa4b74e765a0f2a3ede4f99a095e75b554b
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em10-mk1-docs.memory
+  title: E-M10 Mark I memory map
+  summary: Where the parts of the firmware sit in memory.
+  source_kind: github-file
+  repo_id: repo.meukmachine-em10-mk1
+  path: docs/firmware/memory-map.md
+  commit: 4978baa4b74e765a0f2a3ede4f99a095e75b554b
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.em10-mk1-docs.container
+  title: E-M10 Mark I update file format
+  summary: Blocks, checksums and scrambling of the update file.
+  source_kind: github-file
+  repo_id: repo.meukmachine-em10-mk1
+  path: docs/firmware/container-format.md
+  commit: 4978baa4b74e765a0f2a3ede4f99a095e75b554b
+  last_reviewed: '2026-12-23'

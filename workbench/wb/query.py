@@ -5,6 +5,7 @@ Every answer labels where each relation comes from:
   atlas         a reviewed Atlas record that names this address for this firmware
   fid-exact     equal Ghidra Function ID full + specific hashes in another firmware (strong candidate)
   fid-full      equal full hash only: same instruction shape, different constants (candidate)
+  address-map   a public cross-model address table pairs addresses in the two functions (candidate)
   string-anchor the other function references the same rare strings (candidate)
   text-mention  an address string in a public research file whose project covers this camera (a lead only)
 Candidates and leads are not verified equivalence or evidence: confirm in Ghidra before relying on them.
@@ -14,9 +15,11 @@ import json
 import re
 import sqlite3
 
-from . import catalog, repos, store
-from .common import WorkbenchError
+from . import addressmap, catalog, repos, store
+from .common import CONFIG, WorkbenchError, read_json
 
+ADDRESS = re.compile(r'(0x)?[0-9a-fA-F]{6,8}')
+WRITTEN_DIFFERENTLY = [m['repo'] for m in read_json(CONFIG / 'address-maps.json')['maps']]
 PATCH_PATH = re.compile(r'(patch|hook|edit|release|mods?[/_.]|asm|\.s$|\.S$|build)', re.I)
 
 
@@ -26,7 +29,7 @@ def _addr(value):
 
 def resolve(db, fw, what):
     """A function entry from an address (containing function) or a name."""
-    if re.fullmatch(r'(0x)?[0-9a-fA-F]{6,8}', what):
+    if ADDRESS.fullmatch(what):
         address = int(what, 16)
         entry = store.containing(db, fw, address)
         if entry is None:
@@ -108,6 +111,10 @@ def equivalents(ws, fw, entry, db=None, others=None):
             kind = 'fid-exact' if specific == row[1] else 'fid-full'
             found.setdefault((other, addr), {'firmware': other, 'addr': _addr(addr), 'name': name, 'evidence': []})[
                 'evidence'].append(kind)
+    for other, addr, pair in _mapped_functions(ws, db, fw, entry):
+        if not others or other in others:
+            found.setdefault((other, addr), {'firmware': other, 'addr': _addr(addr), 'name': None, 'evidence': []})[
+                'evidence'].append('address-map: ' + pair)
     values = [r[0] for r in db.execute(
         'SELECT value FROM strings WHERE fw=? AND addr IN (%s)' % ','.join('?' * len(json.loads(row[3]))),
         [fw] + [int(s, 16) for s in json.loads(row[3])])] if json.loads(row[3]) else []
@@ -134,6 +141,81 @@ def equivalents(ws, fw, entry, db=None, others=None):
     return {'firmware': fw, 'function': _addr(entry), 'candidates': candidates,
             'ambiguous_in': sorted(f for f, n in per_fw.items() if n > 1),
             'note': 'candidates, not verified equivalence; FID needs >= 8 code units'}
+
+
+def _public(ws):
+    """The public index, or None when research was never indexed."""
+    try:
+        return store.public_db(ws)
+    except WorkbenchError:
+        return None
+
+
+def _mapped_functions(ws, db, fw, entry):
+    """(other firmware, function there, 'address here = address there') from the public address tables."""
+    target, public = catalog.targets().get(fw), _public(ws)
+    if not target or not public:
+        return
+    known = addressmap.firmware_by_file()
+    seen = set()
+    for repo, address, ref, others in addressmap.counterparts(public, target, store.body(db, fw, entry)):
+        for file, (model, name, there) in others.items():
+            function = store.containing(db, known[file], there) if file in known else None
+            # one pair per function: a second one inside the same two functions adds nothing
+            if function is not None and (file, function) not in seen:
+                seen.add((file, function))
+                yield known[file], function, '%s = %s (%s)' % (_addr(address), _addr(there), repo)
+    public.close()
+
+
+def address_map(ws, fw, what):
+    """The same thing in every other body, from public address tables. An address needs no analysis; with one,
+    a name works too and every mapped address of the function is listed."""
+    camera = _camera(fw)
+    target, public = catalog.targets()[fw], store.public_db(ws)
+    ranges, entry = None, None
+    try:
+        db = store.private_db(ws)
+        entry = resolve(db, fw, what)
+        ranges = store.body(db, fw, entry)
+        db.close()
+    except WorkbenchError:
+        if not ADDRESS.fullmatch(what):
+            raise
+    if ADDRESS.fullmatch(what) and (ranges is None or addressmap.counterparts(public, target, [(int(what, 16),) * 2])):
+        ranges = [(int(what, 16),) * 2]  # the exact address is mapped, or there is no function to widen to
+    known = addressmap.firmware_by_file()
+    items = [{'address': _addr(address), 'source': repo, 'reference_address': _addr(ref),
+              'counterparts': [{'firmware': known.get(file), 'model': model, 'camera': name, 'file': file,
+                                'address': _addr(there)} for file, (model, name, there) in sorted(others.items())]}
+             for repo, address, ref, others in addressmap.counterparts(public, target, ranges)]
+    result = {'firmware': fw, 'camera': camera, 'function': _addr(entry), 'items': items, 'relation': 'address-map',
+              'note': 'candidates from a community table: confirm in Ghidra. Each address holds for the named file only'}
+    if not items and ADDRESS.fullmatch(what):
+        result['nearest_mapped'] = [_addr(a) for a in addressmap.nearest(public, target, int(what, 16))]
+    public.close()
+    return result
+
+
+def data_users(ws, fw, what, span=1, limit=50):
+    """Functions that use the data at an address: a variable, table or string. SPAN widens it to a table."""
+    if not ADDRESS.fullmatch(what):
+        raise WorkbenchError('refs takes a data address, e.g. 0x62ce5864')
+    _camera(fw)
+    db = store.private_db(ws)
+    start = int(what, 16)
+    rows = db.execute('SELECT address, function FROM data_refs WHERE fw=? AND address BETWEEN ? AND ? ORDER BY address, '
+                      'function', (fw, start, start + max(span, 1) - 1)).fetchall()
+    names = _names(db, fw, {f for _, f in rows[:limit]})
+    text = db.execute('SELECT value FROM strings WHERE fw=? AND addr=?', (fw, start)).fetchone()
+    atlas = [dict(zip(('address', 'record_id', 'title', 'path'), r)) for r in db.execute(
+        'SELECT printf("0x%08x", addr), record_id, title, path FROM atlas_links WHERE fw=? AND addr BETWEEN ? AND ?',
+        (fw, start, start + max(span, 1) - 1))]
+    db.close()
+    return {'firmware': fw, 'address': _addr(start), 'span': span, 'provenance': 'ghidra', 'count': len(rows),
+            'string': text[0] if text else None, 'atlas': atlas,
+            'users': [{'address': _addr(a), 'function': _addr(f), 'name': names.get(f)} for a, f in rows[:limit]],
+            'note': 'direct references only: access through a computed pointer is not seen'}
 
 
 def callpath(ws, fw, source, target, depth=6):
@@ -187,6 +269,12 @@ def research(ws, fw, entry, db=None, patches_only=False):
     rows = [row for start, end in store.body(db, fw, entry) or [(entry, entry)] for row in public.execute(
         'SELECT repo, revision, path, line, address, context, cameras, scope FROM mentions '
         'WHERE address BETWEEN ? AND ? ORDER BY repo, path, line', (start, end))]
+    for repo in WRITTEN_DIFFERENTLY:  # the same bytes under the address the update container loads them at
+        for offset in addressmap.written_forms(catalog.targets()[fw], repo):
+            for start, end in store.body(db, fw, entry):
+                rows += [r[:4] + (r[4] - offset,) + r[5:] for r in public.execute(
+                    'SELECT repo, revision, path, line, address, context, cameras, scope FROM mentions '
+                    'WHERE repo=? AND address BETWEEN ? AND ? ORDER BY path, line', (repo, start + offset, end + offset))]
     rows.sort(key=lambda r: r[7] != 'camera')  # stable: repository order within each scope
     mentions = []
     for repo, revision, path, line, address, context, cameras, scope in rows:

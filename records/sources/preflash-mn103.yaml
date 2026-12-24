@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.preflash-mn103.readme
+  title: preflash-mn103 overview
+  summary: Requirements, quick start, the list of checks and their limits.
+  source_kind: github-file
+  repo_id: repo.nsud-dev-preflash-mn103
+  path: README.md
+  commit: a28fd98a293eee122d0eccc7557adc330bdb5828
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.preflash-mn103.checks
+  title: preflash-mn103 checks
+  summary: Why each check exists and how to fix what it finds.
+  source_kind: github-file
+  repo_id: repo.nsud-dev-preflash-mn103
+  path: docs/checks.md
+  commit: a28fd98a293eee122d0eccc7557adc330bdb5828
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.preflash-mn103.hooks
+  title: Choosing a hook site
+  summary: How to pick a safe place in the firmware for a hook.
+  source_kind: github-file
+  repo_id: repo.nsud-dev-preflash-mn103
+  path: docs/hook-sites.md
+  commit: a28fd98a293eee122d0eccc7557adc330bdb5828
+  last_reviewed: '2026-12-23'

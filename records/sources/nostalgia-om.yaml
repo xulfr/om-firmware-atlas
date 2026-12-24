@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.nostalgia-om.readme
+  title: Nostalgia-OM overview and install
+  summary: Supported cameras, physical films, shift modes, LookLab and install steps.
+  source_kind: github-file
+  repo_id: repo.sengokucola-nostalgia-om
+  path: README.md
+  commit: 8ca4f8fd5d1c4d9b8bf6ff8217676509b5bc8083
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.nostalgia-om.ep1
+  title: Nostalgia-OM on the PEN E-P1
+  summary: State, install steps and build notes of the E-P1 alpha.
+  source_kind: github-file
+  repo_id: repo.sengokucola-nostalgia-om
+  path: docs/EP1.md
+  commit: 8ca4f8fd5d1c4d9b8bf6ff8217676509b5bc8083
+  last_reviewed: '2026-12-23'

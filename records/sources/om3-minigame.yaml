@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.om3-minigame.readme
+  title: OM-3 Minigames overview
+  summary: Features, controls, install steps for a finished package and how to build one.
+  source_kind: github-file
+  repo_id: repo.waltnara-om3-minigame
+  path: README.md
+  commit: 0b035bb1ddeba1fbaad7fc50a53d295e2ce05ad1
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.om3-minigame.status
+  title: OM-3 Minigames test record
+  summary: What the owner confirmed on a camera and what was checked in an emulator.
+  source_kind: github-file
+  repo_id: repo.waltnara-om3-minigame
+  path: docs/STATUS.md
+  commit: 0b035bb1ddeba1fbaad7fc50a53d295e2ce05ad1
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.om3-minigame.enhance
+  title: OM-3 Enhance 2x install and use
+  summary: Install, use, timing and going back to stock.
+  source_kind: github-file
+  repo_id: repo.waltnara-om3-minigame
+  path: sr_crop/INSTALL_ENHANCE.md
+  commit: 0b035bb1ddeba1fbaad7fc50a53d295e2ce05ad1
+  last_reviewed: '2026-12-23'

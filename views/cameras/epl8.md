@@ -17,7 +17,7 @@ Model E126
 - **Check the model.** These mods are for the PEN E-PL8 only.
 - **Check the firmware.** The mods below start from official firmware 1.1. Your camera's settings show its version.
 
-There is no finished firmware release to download for this camera yet. [See what is being worked on](#in-development).
+No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
 ## In development { #in-development }
 

@@ -1,0 +1,55 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om3-minigame
+  title: OM-3 Minigames
+  summary: Five games, a choice of shutter sounds and a 2x photo enhancer for the OM-3 on 1.1, built on Caduceus for OM-3.
+  source_refs:
+  - source.om3-minigame.readme
+  - source.om3-minigame.status
+  - source.om3-minigame.enhance
+  topics:
+  - interfaces
+  - capture
+  - display
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/WaltNara/om3-minigame
+  kind: mod
+  camera_ids:
+  - camera.om3
+  contribution_home: https://github.com/WaltNara/om3-minigame/issues
+  related_projects:
+  - project.caduceus-om3
+  status_summary: 'The README says the combined build passed a camera test on the owner''s OM-3. It is mainly for people
+    who can build it: the enhancer also needs data captured from a camera.'
+  tagline: Games, shutter sounds and in-camera photo enlargement for the OM-3.
+  description:
+  - 'Five small games open from the Picture Mode list: 2048, Minesweeper, a side-scroller, Breakout and Flappy. Live view
+    pauses while you play, and a half-press goes back to shooting.'
+  - The silent shutter can play a sound, either built in or from the SD card. Enhance 2x enlarges part of a photo in playback
+    with a small neural network and saves a new JPEG.
+  - It is based on Caduceus for OM-3 0.26.2. The installer packages are made on a developer's computer and are not offered
+    as a download in the repository.
+  maintainers:
+  - label: WaltNara
+    url: https://github.com/WaltNara
+  features:
+  - name: Five games
+    summary: 2048, Minesweeper, a side-scroller, Breakout and Flappy, played with the buttons, dials or touch.
+    camera_ids:
+    - camera.om3
+    status: testing
+    source_ref: source.om3-minigame.readme
+  - name: Shutter sounds
+    summary: Two built-in sounds or your own WAV file for the silent shutter.
+    camera_ids:
+    - camera.om3
+    status: testing
+    source_ref: source.om3-minigame.status
+  - name: Enhance 2x
+    summary: Doubles the width and height of a crop in playback. The largest took about 2 min 45 s in the author's test.
+    camera_ids:
+    - camera.om3
+    status: testing
+    source_ref: source.om3-minigame.enhance

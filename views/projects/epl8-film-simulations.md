@@ -19,6 +19,11 @@ Film looks and film-style effects in place of the PEN E-PL8's Art Filters.
 **Type:** mod · **Cameras:** [PEN E-PL8](#for-epl8) · **Maintained by** [myxro](https://github.com/myxro)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks</li><li>Film-style effects</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 Each Art Filter slot becomes a plain film look with its own name and icon, based on Fujifilm film simulations and Kodak Gold. Many have ISO 200, 400 or 800 versions, and the faster ones add grain.

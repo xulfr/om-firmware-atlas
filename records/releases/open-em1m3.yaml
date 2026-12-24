@@ -1,0 +1,18 @@
+schema_version: 1
+records:
+- type: release
+  id: release.open-em1m3.v1.6.1-lut
+  project_id: project.open-em1m3
+  tag: v1.6.1-lut
+  title: v1.6.1-lut
+  date: '2026-12-13'
+  prerelease: false
+  camera_ids:
+  - camera.em1-iii
+  highlights:
+  - The look name now changes at once
+  - Set of eight film looks for the card
+  - Look converter and preview programs for Windows
+  warning: Unofficial, and only for the E-M1 Mark III on 1.6. The changelog describes menu crashes that this version is
+    meant to fix.
+  source_ref: source.open-em1m3.readme

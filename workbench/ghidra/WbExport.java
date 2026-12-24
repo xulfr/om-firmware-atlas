@@ -128,7 +128,7 @@ public class WbExport extends GhidraScript {
                             if (strings.containsKey(to)) {
                                 strs.add(hex(to));
                                 stringUsers.computeIfAbsent(to, k -> new TreeSet<>()).add(hex(entry));
-                            } else if (data.size() < 64) data.add(hex(to));
+                            } else if (to.isMemoryAddress() && data.size() < 4096) data.add(hex(to));
                         }
                     }
                     Instruction ins = listing.getInstructionAt(src);

@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: firmware
+  id: firmware.em10-iii-1200
+  title: E-M10 III firmware 1.2, build 1200
+  summary: Stock update file OLY_E_130_1200_0000_0000.BIN.
+  source_refs:
+  - source.emu.blobs
+  - source.emu.models
+  topics:
+  - platform
+  last_reviewed: '2026-12-23'
+  camera_id: camera.em10-iii
+  version: '1.2'
+  internal_build: '1200'
+  container_sha256: a2283338a79f8d0fa212d9a6d2677b9b686f6a9cd4bd664fd9b0709af63f94e1
+  identity_note: SHA-256 of the stock file as published by the cited project. Not hashed by the Atlas.

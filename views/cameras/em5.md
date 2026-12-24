@@ -37,7 +37,7 @@ Model E097
 
 <div class="install-facts" markdown="1">
 
-- **Easiest: download a program and follow the steps.** A Mac with macOS 14 or later, the camera's USB cable, a charged battery and an SD card. The app downloads the official firmware, changes it and puts it on the card for you.
+- **Easiest: download it and follow the steps.** A Mac with macOS 14 or later, the camera's USB cable, a charged battery and an SD card. The app downloads the official firmware, changes it and puts it on the card for you.
 - **Going back to stock.** In the app, open Settings, Camera, then Manage beside Firmware, and choose Restore Olympus's firmware. It installs over USB. [Steps for going back](https://superhighfives.com/mark-one/help#going-back)
 
 </div>

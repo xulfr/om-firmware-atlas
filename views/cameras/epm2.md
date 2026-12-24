@@ -41,7 +41,7 @@ Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk. If the IS 
 
 <div class="install-facts" markdown="1">
 
-- **Easiest: download a program and follow the steps.** A Windows, macOS or Linux computer, a charged battery and an SD card. An installer opens in your browser and guides you.
+- **Easiest: download it and follow the steps.** A Windows, macOS or Linux computer, a charged battery and an SD card. An installer opens in your browser and guides you.
 - **Going back to stock.** Choose "Olympus original" in the installer, then update the camera from the card the same way. The guide includes a settings reset. [Steps for going back](https://github.com/cfu288/EPM2Mod/blob/main/docs/user/install.md#restore-original-firmware)
 
 </div>
@@ -71,16 +71,16 @@ Each result belongs to the project and build in its row. An emulator run does no
 
 | Finding | Tested | Project and build | Available as |
 |---|---|---|---|
-| [E-PM2 card-loaded film simulations, films-look-exif](../capabilities/epm2-films-look-exif.md) | [Camera test · reported working](../evidence/epm2-films-look-exif.md), complete report | [EPM2Mod](../projects/epm2mod.md#for-epm2), films-look-exif | Candidate |
+| [E-PM2 card-loaded film simulations, films-look-exif](../capabilities/epm2-films-look-exif.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/epm2-films-look-exif.md), complete report | [EPM2Mod](../projects/epm2mod.md#for-epm2), films-look-exif | Candidate |
 
 </div>
 
 ### Other observations
 
-- **Camera test · reported working** · [E-PM2 film-tables-fix owner camera test](../evidence/epm2-film-tables-fix.md)
-- **Camera test · reported working** · [E-PM2 cold-start-fix owner camera test](../evidence/epm2-cold-start-fix.md)
-- **Camera test · reported working** · [E-PM2 peaking-mf owner camera test](../evidence/epm2-peaking-mf.md)
-- **Camera test · reported working** · [E-PM2 films-twelve-off: owner camera test](../evidence/epm2-films-twelve-off.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [E-PM2 film-tables-fix owner camera test](../evidence/epm2-film-tables-fix.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [E-PM2 cold-start-fix owner camera test](../evidence/epm2-cold-start-fix.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [E-PM2 peaking-mf owner camera test](../evidence/epm2-peaking-mf.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [E-PM2 films-twelve-off: owner camera test](../evidence/epm2-films-twelve-off.md)
 
 ## Firmware and platform { #platform }
 

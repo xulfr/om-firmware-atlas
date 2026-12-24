@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: firmware
+  id: firmware.om1-1900
+  title: OM-1 firmware 1.9, build 1900
+  summary: Stock update file OLY_E_143_1900_0000_0000.BIN.
+  source_refs:
+  - source.startrack.targets
+  - source.emu.blobs
+  topics:
+  - platform
+  last_reviewed: '2026-12-23'
+  camera_id: camera.om1
+  version: '1.9'
+  internal_build: '1900'
+  container_sha256: 342954a48b60bb900614791d6c44d2ba88a67e7a0e03a065069160daa5fbd75a
+  identity_note: SHA-256 of the stock file as published by the cited project. Not hashed by the Atlas.

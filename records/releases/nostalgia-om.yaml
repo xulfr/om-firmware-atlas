@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: release
+  id: release.nostalgia-om.v0.8.0
+  project_id: project.nostalgia-om
+  tag: v0.8.0
+  title: v0.8.0
+  date: '2026-12-14'
+  prerelease: true
+  camera_ids:
+  - camera.om3
+  - camera.ep1
+  highlights:
+  - Date stamp for physical films on the OM-3
+  - OM-3 and E-P1 built from one project
+  warning: 'Pre-release. The OM-3 and E-P1 files are not interchangeable: use only the one made for your camera.'
+  source_ref: source.nostalgia-om.readme

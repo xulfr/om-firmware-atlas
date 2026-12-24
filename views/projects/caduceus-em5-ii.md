@@ -19,6 +19,11 @@ Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark 
 **Type:** mod · **Cameras:** [OM-D E-M5 Mark II](#for-em5-ii) · **Latest release:** [v1.2.0-alpha.3 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0-alpha.3), 23 Dec 2026 · **Maintained by** [yogihybo](https://github.com/yogihybo)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks on Color Creator</li><li>Preset MF</li><li>Focus distance bar</li><li>Screenshot button</li><li>Custom Features menu</li><li>Edit a look on the camera</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 This is a port of cakelesscoder's Caduceus for the PEN E-P7. Looks sit on the Color Creator dial and come from a LOOKS.BIN file on the SD card, so changing them needs no new flash.

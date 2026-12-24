@@ -8,7 +8,7 @@ Exact ID: `camera.em5-iii`. Codes: E137. [Human status view](../../../views/came
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em5-iii.yaml](../../../records/cameras/em5-iii.yaml) | Identity and aliases | 626 | ~157 |
+| [em5-iii.yaml](../../../records/cameras/em5-iii.yaml) | Identity and aliases | 653 | ~164 |
 | [em5-iii-1700.yaml](../../../records/firmware/em5-iii/em5-iii-1700.yaml) | OM-D E-M5 Mark III firmware 1.7 | 675 | ~169 |
 
 ## Existing project homes
@@ -18,6 +18,7 @@ Exact ID: `camera.em5-iii`. Codes: E137. [Human status view](../../../views/came
 - [Olympus firmware research](../projects/oly-fw-analysis.md): Foundational firmware work with deep PEN-F coverage.
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
 - [db firmware / om-c-firmware](../projects/db-firmware.md): Release-centred controls, localisation and other modifications.
+- [preflash-mn103](../projects/preflash-mn103.md): Checks a modified E-M5 Mark III 1.7 update for known start-up faults before it goes on a camera.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 

@@ -15,6 +15,11 @@ Read MN103 camera firmware in Ghidra, with the decompiler.
 **Type:** tool · **Cameras:** [OM-D E-M5 Mark III](#for-em5-iii), [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [PEN-F](#for-pen-f), [PEN E-P7](#for-ep7) · **Latest release:** [v1.0.0](https://github.com/nsud-dev/ghidra-mn103/releases/tag/v1.0.0), 11 Dec 2026 · **Maintained by** [nsud-dev](https://github.com/nsud-dev)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>MN103 disassembly and decompiler</li><li>Pointer-register calling convention</li><li>Firmware sections and register names</li><li>Lens record structure</li><li>Import for other bodies</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 A Ghidra processor module for the Panasonic MN103 family (MN10300, AM33, AM33-2), language ID MN103:LE:32:AM33-2. Disassembly matches GNU objdump instruction for instruction; the SLEIGH spec is generated from the binutils opcode table.

@@ -17,7 +17,7 @@ On this page: [db firmware / om-c-firmware](#db-firmware) · [Caduceus for E-M10
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
-- **Check the model.** These mods are for the OM-D E-M10 Mark IV only. The [OM-D E-M10 (Mark I)](em10.md) and [OM-D E-M10 Mark II](em10-ii.md) are different cameras.
+- **Check the model.** These mods are for the OM-D E-M10 Mark IV only. The [OM-D E-M10 (Mark I)](em10.md) and [OM-D E-M10 Mark II](em10-ii.md) and [OM-D E-M10 Mark III](em10-iii.md) are different cameras.
 - **Check the firmware.** The mods below start from official firmware 1.1. Your camera's settings show its version.
 
 
@@ -117,15 +117,15 @@ Each result belongs to the project and build in its row. An emulator run does no
 
 | Finding | Tested | Project and build | Available as |
 |---|---|---|---|
-| [E-M10 Mark IV film looks in ART Filter, Caduceus v0.1.0](../capabilities/em10-iv-caduceus-art-v010.md) | [Camera test · reported working](../evidence/em10-iv-caduceus-v010-art.md), partial report | [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv), v0.1.0 | Published release |
-| [E-M10 Mark IV film looks on the Color Creator wheel, Caduceus v0.1.0 source build](../capabilities/em10-iv-caduceus-color-creator.md) | [Camera test · reported working](../evidence/em10-iv-caduceus-color-creator-gates.md), partial report | [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv), v0.1.0 Color Creator (--ux color_creator) | Experimental branch |
+| [E-M10 Mark IV film looks in ART Filter, Caduceus v0.1.0](../capabilities/em10-iv-caduceus-art-v010.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/em10-iv-caduceus-v010-art.md), partial report | [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv), v0.1.0 | Published release |
+| [E-M10 Mark IV film looks on the Color Creator wheel, Caduceus v0.1.0 source build](../capabilities/em10-iv-caduceus-color-creator.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/em10-iv-caduceus-color-creator-gates.md), partial report | [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv), v0.1.0 Color Creator (--ux color_creator) | Experimental branch |
 
 </div>
 
 ### Other observations
 
-- **Camera test · reported working** · [E-M10 Mark IV Caduceus safety ladder, steps 1 to 6](../evidence/em10-iv-caduceus-ladder.md)
-- **Camera test · reported working** · [E-M10 Mark IV Caduceus combined build with base curve and LCD tint](../evidence/em10-iv-caduceus-both-base-curve.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [E-M10 Mark IV Caduceus safety ladder, steps 1 to 6](../evidence/em10-iv-caduceus-ladder.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [E-M10 Mark IV Caduceus combined build with base curve and LCD tint](../evidence/em10-iv-caduceus-both-base-curve.md)
 
 ## Firmware and platform { #platform }
 

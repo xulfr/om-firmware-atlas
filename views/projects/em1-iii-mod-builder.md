@@ -21,6 +21,11 @@ Pick firmware mods for the E-M1 Mark III and build your own update file.
 **Type:** mod · **Cameras:** [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [mod-builder-1.38](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38), 20 Dec 2026 · **Maintained by** [dfeldt91-blip](https://github.com/dfeldt91-blip)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Highlight and Shadow per picture mode</li><li>2:1 aspect</li><li>Digital Teleconverter 1x, 2x and 3x</li><li>Menu highlight colour and overlay transparency</li><li>Panorama 65:24</li><li>Focus stacking with any lens</li></ul><p>and 24 more</p></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 The author paused the project on 2026-11-20 and resumed it the next day. From 2026-11-30 the README said they would rather not continue and would work on it sporadically, when inspired, describing the firmware as fully functional, and that Microsoft flags the app as a virus, which the author called a false positive. That notice was gone from the README by 2026-12-04, which again lists what the author is working on. On 2026-12-23 the README put the project on hold again.

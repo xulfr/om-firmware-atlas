@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.ep7hsl.readme
+  title: EP7HSL overview and install
+  summary: Features, use, install and going back, with a short English section.
+  source_kind: github-file
+  repo_id: repo.jdui-oly-fw-analysis-ep7
+  path: README.md
+  commit: 3cac38c576f45b35c4f907548c4618d45d8d63a7
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.ep7hsl.v052
+  title: EP7HSL 052 trial notes
+  summary: Changes in 052, image sizes, timing log and what is unconfirmed.
+  source_kind: github-file
+  repo_id: repo.jdui-oly-fw-analysis-ep7
+  path: docs/ep7/EXPERIMENTAL_SD_052.md
+  commit: 3cac38c576f45b35c4f907548c4618d45d8d63a7
+  last_reviewed: '2026-12-23'

@@ -108,7 +108,7 @@ Stock E-M1X 2.4 firmware referenced in subject-detection benchmarks and dual-SoC
 
 - **Internal build:** 2400
 - **Container SHA-256:** `275995ec4cbe58fc40d0a54f670fd4308e2261584fa4c0b1089206a4250cb712`
-- **Identity:** SHA-256 of the stock file as published by the cited project. Not hashed by the Atlas.
+- **Identity:** Advertised version 2.4 (E_134 2400) from upstream subject-detection notes; SHA-256 of OLY_E_134_2400_0000_0000.BIN as published independently by two of the cited projects. Not hashed by the Atlas.
 
 #### Platform
 

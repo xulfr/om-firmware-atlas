@@ -10,7 +10,7 @@ Model E147
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [db firmware / om-c-firmware](#db-firmware) · [Caduceus for OM-3](#caduceus-om3) · [In development](#in-development)
+On this page: [db firmware / om-c-firmware](#db-firmware) · [Caduceus for OM-3](#caduceus-om3) · [Nostalgia-OM](#nostalgia-om) · [In development](#in-development)
 { .page-jumps }
 
 
@@ -82,7 +82,7 @@ FILM 1, Portra 400, on a sample photo from the project's tour. *Caduceus for OM-
 
 <div class="install-facts" markdown="1">
 
-- **Easiest: download a program and follow the steps.** About 15 minutes, a Windows, macOS or Linux computer, a charged battery and an SD card. A small program makes the update file for you.
+- **Easiest: download it and follow the steps.** About 15 minutes, a Windows, macOS or Linux computer, a charged battery and an SD card. A small program makes the update file for you.
 - **Going back to stock.** The program also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/androidfanman/caduceus-om3/blob/main/docs/INSTALL.md#going-back-to-the-cameras-own-firmware)
 
 </div>
@@ -91,7 +91,45 @@ FILM 1, Portra 400, on a sample photo from the project's tour. *Caduceus for OM-
 
 </section>
 
+<section class="model-panel" markdown="1">
+
+## Nostalgia-OM { #nostalgia-om }
+
+**v0.8.0 (pre-release)**, 14 Dec 2026 · For official firmware 1.1
+{ .release-scope }
+
+Pre-release. The OM-3 and E-P1 files are not interchangeable: use only the one made for your camera.
+{ .release-warning }
+
+[Install guide](https://github.com/SengokuCola/Nostalgia-OM/blob/main/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0)
+
+**What you get**
+
+- **Physical films.** Film rolls developed from the RAW data in the camera, with halation and grain, saved as a 20 megapixel JPEG.
+- **Film box.** Choose a roll beside a live preview; holding OK turns the film on or off.
+- **Sensor-shift composites.** A 28.3 megapixel four-corner image or an XPan-shaped panorama, made in the camera from shifted frames.
+- [1 more feature](../projects/nostalgia-om.md#features)
+
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows or Mac computer, a charged battery and an SD card. On Windows the LookLab program makes the files; the other route needs Python. The guide is in Chinese.
+- **Going back to stock.** The builder saves the official firmware in the restore folder. Copy it to the card and update the same way.
+
+</div>
+
+[Full project details](../projects/nostalgia-om.md#for-om3)
+
+</section>
+
 ## In development { #in-development }
+
+### OM-3 Minigames { #om3-minigame }
+
+Games, shutter sounds and in-camera photo enlargement for the OM-3.
+
+[Full project details](../projects/om3-minigame.md#for-om3)
 
 ### OM-3 downstream experiments { #camera-stuff }
 
@@ -128,7 +166,7 @@ Each result belongs to the project and build in its row. An emulator run does no
 
 ### Other observations
 
-- **Emulator test · reported working** · [OM-3 1.1 in om-emu: Caduceus v0.30.4-alpha to v0.40.2 pass the v0.30.3 flow](../evidence/om3-emu-v0304-to-v0402-flow.md)
+- <span class="mark mark-emulator"></span> **Emulator test · reported working** · [OM-3 1.1 in om-emu: Caduceus v0.30.4-alpha to v0.40.2 pass the v0.30.3 flow](../evidence/om3-emu-v0304-to-v0402-flow.md)
 
 ## Firmware and platform { #platform }
 
@@ -177,6 +215,8 @@ Several official filenames appear upstream; advertised version alone is not byte
 - [OM-Emu](../projects/om-emu.md#for-om3) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [OM-3 downstream experiments](../projects/camera-stuff.md#for-om3) · [Repository or project home](https://github.com/fernandezk26/camera-stuff)
 - [Historical manual update research](../projects/manual-update.md#for-om3) · [Repository or project home](https://github.com/iKenndac/om-1-manual-firmware-install)
+- [Nostalgia-OM](../projects/nostalgia-om.md#for-om3) · [Repository or project home](https://github.com/SengokuCola/Nostalgia-OM)
+- [OM-3 Minigames](../projects/om3-minigame.md#for-om3) · [Repository or project home](https://github.com/WaltNara/om3-minigame)
 
 ## Named addresses { #address-list }
 

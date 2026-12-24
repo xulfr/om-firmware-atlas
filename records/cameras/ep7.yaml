@@ -23,4 +23,5 @@ records:
   - project.om-emu
   - project.ghidra-mn103
   - project.om-usb
+  - project.ep7hsl
   coverage: initial-review

@@ -1,0 +1,21 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.em10-iii
+  title: Olympus OM-D E-M10 Mark III
+  summary: 'E130: one small display change for firmware 1.2 that cleans up HDMI video, tested on a camera by its author.'
+  source_refs:
+  - source.em10-iii-battery-icon.readme
+  topics: []
+  last_reviewed: '2026-12-23'
+  aliases:
+  - E-M10 III
+  - E-M10 Mark III
+  - E-M10III
+  - EM10III
+  - E130
+  model_codes:
+  - E130
+  project_ids:
+  - project.em10-iii-battery-icon
+  coverage: initial-review

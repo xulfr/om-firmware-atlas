@@ -10,6 +10,9 @@ Model E125
 
 <section class="camera-view" id="install" data-view markdown="1">
 
+On this page: [EM12 Firmware](#em12-firmware) · [em1II-final-mod](#em1-ii-final-mod) · [In development](#in-development)
+{ .page-jumps }
+
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
@@ -17,6 +20,41 @@ Model E125
 - **Check the model.** These mods are for the OM-D E-M1 Mark II only. The [OM-D E-M1](em1.md) and [OM-D E-M1 Mark III](em1-iii.md) are different cameras.
 - **Check the firmware.** The mods below start from official firmware 3.7. Your camera's settings show its version.
 
+
+<section class="model-panel" markdown="1">
+
+## EM12 Firmware { #em12-firmware }
+
+**Includes camera firmware files.** This project's repository or downloads contain Olympus or OM SYSTEM firmware. The Atlas links to it for the work it documents and doesn't endorse sharing firmware.
+{ .install-note }
+
+**v1.5.2**, 18 Dec 2026 · For official firmware 3.7
+{ .release-scope }
+
+Unofficial, and only for the E-M1 Mark II. The newer 1.6.0 alpha is marked unstable and untested on a camera.
+{ .release-warning }
+
+[Install guide](https://github.com/jinl1874/em12-firmware/blob/main/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/jinl1874/em12-firmware/releases/tag/v1.5.2)
+
+**What you get**
+
+- **XPan 65:24.** A wide 5184 x 1920 photo with matching frame lines and playback. It takes the place of 3:4.
+- **12-colour wheel.** Sets the strength of 12 colours from the Super Control Panel.
+- **Looks on a button.** Eight looks from the SD card, switched with one button and named on the screen.
+- [2 more features](../projects/em12-firmware.md#features)
+
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download it and follow the steps.** A charged battery and an SD card of 32 GB or less. The project offers a finished file, so nothing has to be built. The guide is in Chinese.
+- **Going back to stock.** The README says the official 3.7 file is offered beside version 1.0.15. Copy it to the card and update the same way.
+
+</div>
+
+[Full project details](../projects/em12-firmware.md#for-em1-ii)
+
+</section>
 
 <section class="model-panel" markdown="1">
 
@@ -46,6 +84,31 @@ Model E125
 [Full project details](../projects/em1-ii-final-mod.md#for-em1-ii)
 
 </section>
+
+## In development { #in-development }
+
+### E-M1 Mark II firmware hack { #em1-ii-firmware-hack }
+
+A red frame around the screen while the E-M1 Mark II records.
+
+- **Red recording frame.** A thin red border on the screen while a movie is being recorded.
+
+**Includes camera firmware files.** This project's repository or downloads contain Olympus or OM SYSTEM firmware. The Atlas links to it for the work it documents and doesn't endorse sharing firmware.
+{ .install-note }
+
+No release page is published. The install guide says where to get the file.
+
+[Install guide](https://github.com/muen-labs/em1-2-firmware-hack/blob/main/README.md){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download it and follow the steps.** A charged battery and an SD card. The project offers a finished file, so nothing has to be built. Use only the build marked camera-confirmed.
+- **Going back to stock.** Keep an official 3.7 file on a card before you start. The guide does not give steps for going back.
+
+</div>
+
+[Full project details](../projects/em1-ii-firmware-hack.md#for-em1-ii)
+
 
 ## Going back, and getting help { #help }
 
@@ -78,6 +141,8 @@ Stock update file OLY_E_125_3700_0000_0000.BIN.
 ## Projects and repositories
 
 - [em1II-final-mod](../projects/em1-ii-final-mod.md#for-em1-ii) · [Repository or project home](https://github.com/Rezurmas/em1ii-final-mod)
+- [EM12 Firmware](../projects/em12-firmware.md#for-em1-ii) · [Repository or project home](https://github.com/jinl1874/em12-firmware)
+- [E-M1 Mark II firmware hack](../projects/em1-ii-firmware-hack.md#for-em1-ii) · [Repository or project home](https://github.com/muen-labs/em1-2-firmware-hack)
 
 ## Named addresses { #address-list }
 

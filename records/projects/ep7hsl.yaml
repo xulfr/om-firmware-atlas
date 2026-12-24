@@ -1,0 +1,70 @@
+schema_version: 1
+records:
+- type: project
+  id: project.ep7hsl
+  title: EP7HSL
+  summary: Colour wheel with hue and lightness, automatic dynamic range, flash link and handheld RAW stacking for the PEN
+    E-P7 on 1.1. Mostly in Chinese.
+  source_refs:
+  - source.ep7hsl.readme
+  - source.ep7hsl.v052
+  topics:
+  - colour
+  - capture
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/JDui/oly_fw_analysis_ep7
+  kind: mod
+  camera_ids:
+  - camera.ep7
+  contribution_home: https://github.com/JDui/oly_fw_analysis_ep7/issues
+  related_projects:
+  - project.caduceus-ep7
+  - project.oly-fw-analysis
+  - project.phocean-ep7
+  status_summary: Version 052 (2026-12-12) is a trial version. The flash link has a camera test for version 033. For 052
+    the README says results, timing and the shorter wait are still to be confirmed on a camera.
+  install_guides:
+  - camera_id: camera.ep7
+    firmware_id: firmware.ep7-1100
+    url: https://github.com/JDui/oly_fw_analysis_ep7/blob/EP7/README.md
+    effort: easy
+    needs: A charged battery and an SD card. The project offers a finished package, so nothing has to be built. The steps
+      are in Chinese.
+    going_back: The package also holds an official 1.1 update. Copy it to the card and update the same way.
+    checked_on: '2026-12-23'
+  tagline: Colour, dynamic range and handheld stacking for the PEN E-P7.
+  description:
+  - The stock colour wheel changes only strength. This one also changes the hue and lightness of each colour, saved with
+    COLOR 1 to 4.
+  - Raising the built-in flash moves the camera from the silent shutter to one that works with flash, and lowering it moves
+    back. A button can take four handheld frames and merge three of them into one RAW file.
+  - It builds on fishcu's research and on high-resolution work from the Caduceus community.
+  maintainers:
+  - label: JDui
+    url: https://github.com/JDui
+  features:
+  - name: Hue, strength and lightness wheel
+    summary: Three settings for each colour, stored with COLOR 1 to 4.
+    camera_ids:
+    - camera.ep7
+    status: beta
+    source_ref: source.ep7hsl.readme
+  - name: Flash link
+    summary: Raising the flash switches from the silent shutter to one that can use flash.
+    camera_ids:
+    - camera.ep7
+    status: released
+    source_ref: source.ep7hsl.readme
+  - name: Automatic dynamic range
+    summary: Lifts shadows and softens highlights in the JPEG. RAW files are not changed.
+    camera_ids:
+    - camera.ep7
+    status: beta
+    source_ref: source.ep7hsl.readme
+  - name: Handheld stacking
+    summary: 'Four quick frames, of which three become one RAW file: 20 megapixels, or 5 at 2x.'
+    camera_ids:
+    - camera.ep7
+    status: beta
+    source_ref: source.ep7hsl.v052

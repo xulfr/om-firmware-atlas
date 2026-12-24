@@ -17,7 +17,7 @@ Model E086
 - **Check the model.** These mods are for the PEN E-PL3 only.
 - **Check the firmware.** The mods below start from official firmware 1.6. Your camera's settings show its version.
 
-There is no finished firmware release to download for this camera yet. [See what is being worked on](#in-development).
+No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
 ## In development { #in-development }
 
@@ -64,7 +64,7 @@ Each result belongs to the project and build in its row. An emulator run does no
 
 | Finding | Tested | Project and build | Available as |
 |---|---|---|---|
-| [E-PL3 code loaded from the card, fovea loader](../capabilities/epl3-fovea-loader.md) | [Camera test · reported working](../evidence/epl3-fovea-loader.md), partial report | [fovea](../projects/fovea.md#for-epl3), fovea-loader (epl3/fovea-loader v3, FNL2 header) | Experimental branch |
+| [E-PL3 code loaded from the card, fovea loader](../capabilities/epl3-fovea-loader.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/epl3-fovea-loader.md), partial report | [fovea](../projects/fovea.md#for-epl3), fovea-loader (epl3/fovea-loader v3, FNL2 header) | Experimental branch |
 
 </div>
 
@@ -93,6 +93,7 @@ Stock update file OLY_E_086_1600_0000_0000.BIN, 46,596,160 bytes; the input the 
 ## Projects and repositories
 
 - [fovea](../projects/fovea.md#for-epl3) · [Repository or project home](https://github.com/leanderkuehnel0/fovea)
+- [E-PL3 firmware research](../projects/epl3-research.md#for-epl3) · [Repository or project home](https://github.com/sympho-ru/olympus-e-pl3-research)
 
 ## Named addresses { #address-list }
 
