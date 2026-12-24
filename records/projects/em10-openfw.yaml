@@ -1,0 +1,45 @@
+schema_version: 1
+records:
+- type: project
+  id: project.em10-openfw
+  title: EM10-OpenFW
+  summary: A small open firmware and emulator for the original E-M10. For computers only, not for cameras. In Chinese.
+  source_refs:
+  - source.em10-openfw.readme
+  - source.em10-openfw.architecture
+  topics:
+  - emulation
+  - platform
+  last_reviewed: '2026-12-23'
+  url: https://github.com/CoralHymn/EM10-OpenFW
+  kind: research
+  camera_ids:
+  - camera.em10
+  contribution_home: https://github.com/CoralHymn/EM10-OpenFW/issues
+  related_projects:
+  - project.em10-fw
+  - project.om-emu
+  status_summary: Version 0.0.1-dev (2026-12-20) starts, passes its self-test and handles a timer in the emulator. The camera
+    demo is in development for 0.0.2.
+  tagline: An open firmware experiment for the original OM-D E-M10, on a computer only.
+  description:
+  - The project writes its own minimal firmware and its own emulator for the camera's processor. A demo runs preview, focus,
+    capture and playback with a made-up sensor.
+  - It is not for cameras. The README says not to flash it, and that flashing stays out of scope until recovery and storage
+    have been worked out.
+  maintainers:
+  - label: CoralHymn
+    url: https://github.com/CoralHymn
+  features:
+  - name: Minimal open firmware
+    summary: Own start-up code and self-test, for the emulator only.
+    camera_ids:
+    - camera.em10
+    status: research
+    source_ref: source.em10-openfw.readme
+  - name: Camera demo
+    summary: Preview, focus, capture and playback with a simulated sensor.
+    camera_ids:
+    - camera.em10
+    status: in-development
+    source_ref: source.em10-openfw.readme

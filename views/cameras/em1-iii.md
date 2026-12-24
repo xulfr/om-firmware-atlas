@@ -10,7 +10,7 @@ Model E139
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [E-M1 Mark III Mod Builder](#em1-iii-mod-builder) · [db firmware / om-c-firmware](#db-firmware)
+On this page: [E-M1 Mark III Mod Builder](#em1-iii-mod-builder) · [db firmware / om-c-firmware](#db-firmware) · [open-em1m3](#open-em1m3)
 { .page-jumps }
 
 
@@ -44,7 +44,7 @@ Unofficial firmware builder; flashing modified firmware is at your own risk, and
 
 <div class="install-facts" markdown="1">
 
-- **Easiest: download a program and follow the steps.** A Windows or macOS computer, a charged battery and an SD card. You download an app and tick the changes you want. The app is unsigned, so your computer will warn you.
+- **Easiest: download it and follow the steps.** A Windows or macOS computer, a charged battery and an SD card. You download an app and tick the changes you want. The app is unsigned, so your computer will warn you.
 - **Going back to stock.** Build again in the app with no changes ticked, then update the camera from the card the same way. [Steps for going back](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md#install-on-the-camera)
 
 </div>
@@ -87,6 +87,40 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 </section>
 
+<section class="model-panel" markdown="1">
+
+## open-em1m3 { #open-em1m3 }
+
+**Includes camera firmware files.** This project's repository or downloads contain Olympus or OM SYSTEM firmware. The Atlas links to it for the work it documents and doesn't endorse sharing firmware.
+{ .install-note }
+
+**v1.6.1-lut**, 13 Dec 2026 · For official firmware 1.6
+{ .release-scope }
+
+Unofficial, and only for the E-M1 Mark III on 1.6. The changelog describes menu crashes that this version is meant to fix.
+{ .release-warning }
+
+[Install guide](https://github.com/Cribug2022/open-em1m3/blob/main/README.md#5-flashing){ .btn .btn-primary } · [Release notes & files](https://github.com/Cribug2022/open-em1m3/releases/tag/v1.6.1-lut)
+
+**What you get**
+
+- **Eight film looks.** Looks from the SD card, switched while shooting, with a short name on the screen.
+- **Look converter for Windows.** Turns .cube files and Lightroom presets into files for the card.
+- **Look preview for Windows.** Shows looks on your own photo, side by side or as a grid.
+
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download it and follow the steps.** A charged battery and an SD card. The project offers a finished file, so nothing has to be built. Read its safety rules first.
+- **Going back to stock.** Rename the official 1.6 file as the guide says, copy it to the card and update the same way. [Steps for going back](https://github.com/Cribug2022/open-em1m3/blob/main/README.md#5-flashing)
+
+</div>
+
+[Full project details](../projects/open-em1m3.md#for-em1-iii)
+
+</section>
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
@@ -125,6 +159,7 @@ Stock update file OLY_E_139_1600_0000_0000.BIN, the input the E-M1 III mod build
 - [E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md#for-em1-iii) · [Repository or project home](https://github.com/dfeldt91-blip/E-M1-Miii)
 - [db firmware / om-c-firmware](../projects/db-firmware.md#for-em1-iii) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
 - [OM-Emu](../projects/om-emu.md#for-em1-iii) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [open-em1m3](../projects/open-em1m3.md#for-em1-iii) · [Repository or project home](https://github.com/Cribug2022/open-em1m3)
 
 ## Named addresses { #address-list }
 

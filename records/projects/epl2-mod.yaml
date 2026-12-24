@@ -1,0 +1,52 @@
+schema_version: 1
+records:
+- type: project
+  id: project.epl2-mod
+  title: EPL2 Mod
+  summary: Focus peaking for the PEN E-PL2 on 1.4, in four strengths and four colours.
+  source_refs:
+  - source.epl2-mod.readme
+  - source.epl2-mod.changelog
+  - source.epl2-mod.menu
+  topics:
+  - display
+  - capture
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/citymacro/epl2-mod
+  kind: mod
+  camera_ids:
+  - camera.epl2
+  contribution_home: https://github.com/citymacro/epl2-mod/issues
+  related_projects:
+  - project.pen-ep-mods
+  - project.fovea
+  status_summary: Edition B of beta 3 (2026-12-19) is identical to beta 2, which was tried on one E-PL2. Edition A4 is for
+    offline study only.
+  install_guides:
+  - camera_id: camera.epl2
+    firmware_id: firmware.epl2-1402
+    url: https://github.com/citymacro/epl2-mod/blob/main/README.md#install-from-an-sd-card
+    effort: some-setup
+    needs: A computer with Python installed, a charged battery and an SD card. Download the edition B patch only, add your
+      own official 1.4 file and run one command.
+    going_back: The project has no tested way to recover or go back. Keep the official 1.4 file.
+    checked_on: '2026-12-23'
+  tagline: Focus peaking for the PEN E-PL2.
+  description:
+  - Coloured lines mark sharp edges while you turn the focus ring, in normal and magnified view. Two new rows in Custom
+    Menu A set the strength and colour.
+  - 'Only edition B is for cameras. Edition A4 turns the stabiliser off and is for research on a computer: the project says
+    not to flash it.'
+  - You make the update from your own copy of the official 1.4 file. The project says it has no tested way to recover a
+    camera that stops working.
+  maintainers:
+  - label: citymacro
+    url: https://github.com/citymacro
+  features:
+  - name: Focus peaking
+    summary: Coloured outlines on sharp edges, in four strengths and in red, yellow, white or blue.
+    camera_ids:
+    - camera.epl2
+    status: beta
+    source_ref: source.epl2-mod.readme

@@ -8,7 +8,7 @@ Exact ID: `camera.om3`. Codes: E147. [Human status view](../../../views/cameras/
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om3.yaml](../../../records/cameras/om3.yaml) | Identity and aliases | 514 | ~129 |
+| [om3.yaml](../../../records/cameras/om3.yaml) | Identity and aliases | 564 | ~141 |
 | [om3-1100.yaml](../../../records/firmware/om3/om3-1100.yaml) | OM-3 firmware 1.1 | 509 | ~128 |
 
 ## Existing project homes
@@ -19,6 +19,8 @@ Exact ID: `camera.om3`. Codes: E147. [Human status view](../../../views/cameras/
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
 - [OM-3 downstream experiments](../projects/camera-stuff.md): Downstream experiments intended to send fixes upstream.
 - [Historical manual update research](../projects/manual-update.md): Historical SD update procedure and model naming.
+- [Nostalgia-OM](../projects/nostalgia-om.md): Film rolls developed inside the OM-3 from RAW data, a film box to pick them, and an early version for the PEN E-P1. In Chinese.
+- [OM-3 Minigames](../projects/om3-minigame.md): Five games, a choice of shutter sounds and a 2x photo enhancer for the OM-3 on 1.1, built on Caduceus for OM-3.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 

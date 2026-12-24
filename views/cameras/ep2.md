@@ -17,7 +17,7 @@ Model E070
 - **Check the model.** These mods are for the PEN E-P2 only.
 - **Check the firmware.** The mods below start from official firmware 1.3. Your camera's settings show its version.
 
-There is no finished firmware release to download for this camera yet. [See what is being worked on](#in-development).
+No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
 ## In development { #in-development }
 

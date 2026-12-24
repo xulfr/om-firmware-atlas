@@ -1,0 +1,47 @@
+schema_version: 1
+records:
+- type: project
+  id: project.em10-mk1-docs
+  title: E-M10 Mark I documentation
+  summary: Firmware and interface documentation for the original E-M10 on 1.4, with large symbol maps.
+  source_refs:
+  - source.em10-mk1-docs.readme
+  - source.em10-mk1-docs.status
+  - source.em10-mk1-docs.memory
+  - source.em10-mk1-docs.container
+  topics:
+  - platform
+  - interfaces
+  last_reviewed: '2026-12-23'
+  url: https://github.com/meukmachine/em10_mk1
+  kind: research
+  camera_ids:
+  - camera.em10
+  contribution_home: https://github.com/meukmachine/em10_mk1/issues
+  related_projects:
+  - project.em10-fw
+  - project.om10mi-mods
+  - project.omcap
+  status_summary: Documentation, last changed on 2026-11-18. The repository states no licence.
+  tagline: Reference documents for the inside of the original OM-D E-M10.
+  description:
+  - The documents describe the update file, memory, tasks, classes, debug shell, USB commands, Wi-Fi interface, live view
+    stream and settings files.
+  - The aim is an app that replaces OM Workspace for this camera. The owner has never flashed changed firmware and works
+    from the files, USB and Wi-Fi only.
+  maintainers:
+  - label: meukmachine
+    url: https://github.com/meukmachine
+  features:
+  - name: Firmware reference
+    summary: Memory map, tasks, classes, resources and a large list of named functions.
+    camera_ids:
+    - camera.em10
+    status: released
+    source_ref: source.em10-mk1-docs.readme
+  - name: USB and Wi-Fi reference
+    summary: Command tables, the Wi-Fi interface and the live view stream.
+    camera_ids:
+    - camera.em10
+    status: released
+    source_ref: source.em10-mk1-docs.readme

@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: firmware
+  id: firmware.tg7-1103
+  title: TG-7 firmware 1.1, build 1103
+  summary: Stock update file OLY_E_145_1103_0000_0000.BIN.
+  source_refs:
+  - source.tg7-unlocked.mmode
+  - source.emu.models
+  topics:
+  - platform
+  last_reviewed: '2026-12-23'
+  camera_id: camera.tg7
+  version: '1.1'
+  internal_build: '1103'
+  container_sha256: 61cb79cd7f5106484a5eee41c36fb6934ebfe2f3a25d3400aa5e7f37ea212994
+  identity_note: SHA-256 of the stock file as published by the cited project. Not hashed by the Atlas.

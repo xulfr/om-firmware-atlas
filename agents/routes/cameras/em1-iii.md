@@ -8,7 +8,7 @@ Exact ID: `camera.em1-iii`. Codes: E139. [Human status view](../../../views/came
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1-iii.yaml](../../../records/cameras/em1-iii.yaml) | Identity and aliases | 496 | ~124 |
+| [em1-iii.yaml](../../../records/cameras/em1-iii.yaml) | Identity and aliases | 519 | ~130 |
 | [em1-iii-1600.yaml](../../../records/firmware/em1-iii/em1-iii-1600.yaml) | OM-D E-M1 Mark III firmware 1.6 | 633 | ~159 |
 
 ## Existing project homes
@@ -16,6 +16,7 @@ Exact ID: `camera.em1-iii`. Codes: E139. [Human status view](../../../views/came
 - [E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md): Mac and Windows app that builds a modified firmware file for the E-M1 Mark III from 24 mods, on stock firmware 1.6.
 - [db firmware / om-c-firmware](../projects/db-firmware.md): Release-centred controls, localisation and other modifications.
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
+- [open-em1m3](../projects/open-em1m3.md): Eight film looks switched on the camera and a Windows look converter for the E-M1 Mark III on 1.6. In Chinese and English.
 
 Compact technical reference for this camera: [reference shard](../reference/em1-iii.md).
 

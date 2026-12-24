@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.tg7-unlocked.readme
+  title: TG-7 Unlocked overview and install
+  summary: What changes, install steps with pictures and the version history.
+  source_kind: github-file
+  repo_id: repo.norcms-tg7-unlocked
+  path: README.md
+  commit: f9ffc3bda7156d027dfa3f9aa7230604040df9f9
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.tg7-unlocked.mmode
+  title: TG-7 manual mode notes
+  summary: Developer notes on the manual mode, flash settings, tests, limits and file hashes.
+  source_kind: github-file
+  repo_id: repo.norcms-tg7-unlocked
+  path: TG7-M-mode.md
+  commit: f9ffc3bda7156d027dfa3f9aa7230604040df9f9
+  last_reviewed: '2026-12-23'

@@ -41,7 +41,7 @@ Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk. If the IS 
 
 <div class="install-facts" markdown="1">
 
-- **Easiest: download a program and follow the steps.** A Windows, macOS or Linux computer, a charged battery and an SD card. An installer opens in your browser and guides you.
+- **Easiest: download it and follow the steps.** A Windows, macOS or Linux computer, a charged battery and an SD card. An installer opens in your browser and guides you.
 - **Going back to stock.** Choose "Olympus original" in the installer, then update the camera from the card the same way. The guide includes a settings reset. [Steps for going back](https://github.com/cfu288/EPM2Mod/blob/main/docs/user/install.md#restore-original-firmware)
 
 </div>

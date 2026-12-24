@@ -25,4 +25,5 @@ records:
   - project.oly-fw-analysis
   - project.om-emu
   - project.db-firmware
+  - project.preflash-mn103
   coverage: initial-review

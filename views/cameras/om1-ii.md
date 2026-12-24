@@ -10,7 +10,7 @@ Model E146
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-There is no finished firmware release to download for this camera yet. [See what is being worked on](#in-development).
+No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
 ## In development { #in-development }
 

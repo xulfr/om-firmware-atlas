@@ -10,6 +10,9 @@ Model E068
 
 <section class="camera-view" id="install" data-view markdown="1">
 
+On this page: [pen-ep-mods](#pen-ep-mods) · [Nostalgia-OM](#nostalgia-om)
+{ .page-jumps }
+
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
@@ -47,6 +50,31 @@ Model E068
 
 </section>
 
+<section class="model-panel" markdown="1">
+
+## Nostalgia-OM { #nostalgia-om }
+
+An alpha for stock 1.4 or pen-ep-mods 2.6. Reading the card and taking photos are not yet confirmed on a camera, so no install guide is linked here.
+
+**v0.8.0 (pre-release)**, 14 Dec 2026
+{ .release-scope }
+
+Pre-release. The OM-3 and E-P1 files are not interchangeable: use only the one made for your camera.
+{ .release-warning }
+
+[Read release notes](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0) · No separate install guide is recorded. Look for instructions in the release notes.
+
+**What you get**
+
+- **Film box.** Choose a roll beside a live preview; holding OK turns the film on or off.
+- **LookLab.** A browser page and Windows program for making films, previewing RAW files and building the update.
+
+**How it was tested.** No camera test recorded for this release.
+
+[Full project details](../projects/nostalgia-om.md#for-ep1)
+
+</section>
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
@@ -78,6 +106,7 @@ Stock update file OLY_E_068_1402_0000_0000.BIN.
 ## Projects and repositories
 
 - [pen-ep-mods](../projects/pen-ep-mods.md#for-ep1) · [Repository or project home](https://github.com/Ilia/pen-ep-mods)
+- [Nostalgia-OM](../projects/nostalgia-om.md#for-ep1) · [Repository or project home](https://github.com/SengokuCola/Nostalgia-OM)
 
 ## Sources and record
 

@@ -20,4 +20,7 @@ records:
   project_ids:
   - project.om10mi-mods
   - project.db-firmware
+  - project.em10-fw
+  - project.em10-openfw
+  - project.em10-mk1-docs
   coverage: initial-review

@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.tg7
+  title: OM SYSTEM Tough TG-7
+  summary: 'E145: a compact camera, with an experimental manual exposure mode for firmware 1.1.'
+  source_refs:
+  - source.tg7-unlocked.readme
+  topics: []
+  last_reviewed: '2026-12-23'
+  aliases:
+  - TG-7
+  - TG7
+  - Tough TG-7
+  - E145
+  model_codes:
+  - E145
+  project_ids:
+  - project.tg7-unlocked
+  coverage: initial-review

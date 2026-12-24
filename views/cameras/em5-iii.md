@@ -170,6 +170,7 @@ Stock update file OLY_E_137_1700_0000_0000.BIN; the notes' addresses refer to it
 - [Olympus firmware research](../projects/oly-fw-analysis.md#for-em5-iii) · [Repository or project home](https://github.com/fishcu/oly_fw_analysis)
 - [OM-Emu](../projects/om-emu.md#for-em5-iii) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [db firmware / om-c-firmware](../projects/db-firmware.md#for-em5-iii) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
+- [preflash-mn103](../projects/preflash-mn103.md#for-em5-iii) · [Repository or project home](https://github.com/nsud-dev/preflash-mn103)
 
 ## Named addresses { #address-list }
 

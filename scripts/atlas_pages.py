@@ -133,7 +133,7 @@ def released_panel(origin, camera, project, release, observations, records):
     return text + f"[Full project details]({project_target(origin, project, camera_id)})\n\n</section>\n"
 
 
-def waiting_entry(origin, camera, project):
+def waiting_entry(origin, records, camera, project):
     """A project without a release for this camera yet."""
     camera_id = camera["id"]
     text = f'### {cell(project["title"])} {{ #{slug(project["id"])} }}\n\n'
@@ -144,7 +144,9 @@ def waiting_entry(origin, camera, project):
         text += "".join(f"- **{cell(f['name'])}.** {f['summary']}\n" for f in features[:4]) + "\n"
         if picture := camera_picture(project, camera_id):
             text += picture_markdown(origin, picture)
-        text += "No release is published, so you build this yourself.\n\n"
+        text += firmware_note(records, project)
+        text += ("No release page is published. The install guide says where to get the file.\n\n" if guide["effort"] == "easy"
+                 else "No release is published, so you build this yourself.\n\n")
         text += f"[Install guide]({guide['url']}){{ .btn .btn-ghost }}\n\n" + install_details(guide)
     text += f"[Full project details]({project_target(origin, project, camera_id)})"
     for request in testing_requests(project):
@@ -170,14 +172,14 @@ def install_view(catalogue, origin, camera, observations):
         builds = {g["firmware_id"] for p in mods if (g := install_guide(p, camera_id, latest_release(p, camera_id)))}
         text += risk_note(origin) + "\n" + camera_check(catalogue, origin, camera, builds)
     if not released:
-        text += "There is no finished firmware release to download for this camera yet."
+        text += "No firmware release is published for this camera yet."
         nearest = "#in-development" if mods else "#research-highlights" if highlights else ""
         text += f" [See what is being worked on]({nearest}).\n" if nearest else (
             " [See what is known about its firmware](#research).\n")
     for project, release in released:
         text += released_panel(origin, camera, project, release, observations, records)
     if waiting:
-        text += "\n## In development { #in-development }\n\n" + "".join(waiting_entry(origin, camera, p) for p in waiting)
+        text += "\n## In development { #in-development }\n\n" + "".join(waiting_entry(origin, records, camera, p) for p in waiting)
     text += highlights
     text += "\n## Going back, and getting help { #help }\n\n"
     text += (f"- [Go back to stock]({link(origin, 'docs/going-back.md')}), or read what to do "

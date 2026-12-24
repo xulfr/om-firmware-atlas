@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: release
+  id: release.epl2-mod.v0.1.0-beta.3
+  project_id: project.epl2-mod
+  tag: v0.1.0-beta.3
+  title: v0.1.0-beta.3
+  date: '2026-12-19'
+  prerelease: true
+  camera_ids:
+  - camera.epl2
+  highlights:
+  - Edition B is the same file as beta 2
+  - Edition A is for offline research only
+  warning: 'Beta. Install edition B only: edition A4 is for study on a computer and must not go on a camera. Don''t use
+    either on a camera with an unexplained fault.'
+  source_ref: source.epl2-mod.changelog

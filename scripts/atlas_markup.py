@@ -205,7 +205,7 @@ def project_target(origin, project, camera_id=None):
 
 
 EFFORT_LABELS = {
-    "easy": "Easiest: download a program and follow the steps",
+    "easy": "Easiest: download it and follow the steps",
     "some-setup": "Some setup: install a tool or find a file first",
     "expert": "For experienced users: build it yourself in a terminal",
 }

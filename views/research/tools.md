@@ -28,6 +28,20 @@ Research
 
 <div class="project-card" data-filter-item data-camera="OM-D E-M5 Mark III" markdown="1">
 
+[preflash-mn103](../projects/preflash-mn103.md){ .card-title }
+
+Find firmware mistakes on your computer before they reach the camera.
+
+For: OM-D E-M5 Mark III
+{ .card-cameras }
+
+Tool
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-D E-M5 Mark III" markdown="1">
+
 [om-emu additions (patch set)](../projects/om-emu-additions.md){ .card-title }
 
 Extra screen layers and crash checks for om-emu, as patch files.
@@ -36,6 +50,20 @@ For: OM-D E-M5 Mark III
 { .card-cameras }
 
 Tool
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-D E-M10 (Mark I)" markdown="1">
+
+[em10-fw](../projects/em10-fw.md){ .card-title }
+
+A deep look inside the original OM-D E-M10, with plugins that load from the SD card.
+
+For: OM-D E-M10 (Mark I)
+{ .card-cameras }
+
+Research
 { .card-meta }
 
 </div>
@@ -106,6 +134,48 @@ For: OM-D E-M5 Mark III, OM-5, OM-5 Mark II, PEN-F, PEN E-P7
 { .card-cameras }
 
 Latest: v1.0.0, 11 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-D E-M10 (Mark I)" markdown="1">
+
+[EM10-OpenFW](../projects/em10-openfw.md){ .card-title }
+
+An open firmware experiment for the original OM-D E-M10, on a computer only.
+
+For: OM-D E-M10 (Mark I)
+{ .card-cameras }
+
+Latest: v0.0.1-dev (pre-release), 20 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="PEN E-PL3" markdown="1">
+
+[E-PL3 firmware research](../projects/epl3-research.md){ .card-title }
+
+A reference map of the PEN E-PL3 firmware that anyone can check.
+
+For: PEN E-PL3
+{ .card-cameras }
+
+Research
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-D E-M10 (Mark I)" markdown="1">
+
+[E-M10 Mark I documentation](../projects/em10-mk1-docs.md){ .card-title }
+
+Reference documents for the inside of the original OM-D E-M10.
+
+For: OM-D E-M10 (Mark I)
+{ .card-cameras }
+
+Research
 { .card-meta }
 
 </div>

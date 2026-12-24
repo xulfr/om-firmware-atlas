@@ -1,0 +1,85 @@
+schema_version: 1
+records:
+- type: project
+  id: project.nostalgia-om
+  title: Nostalgia-OM
+  summary: Film rolls developed inside the OM-3 from RAW data, a film box to pick them, and an early version for the PEN
+    E-P1. In Chinese.
+  source_refs:
+  - source.nostalgia-om.readme
+  - source.nostalgia-om.ep1
+  topics:
+  - colour
+  - capture
+  - display
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/SengokuCola/Nostalgia-OM
+  kind: mod
+  camera_ids:
+  - camera.om3
+  - camera.ep1
+  contribution_home: https://github.com/SengokuCola/Nostalgia-OM/issues
+  related_projects:
+  - project.caduceus-om3
+  - project.caduceus-ep7
+  - project.pen-ep-mods
+  status_summary: 'Version 0.8.0 (2026-12-14) is a pre-release. The OM-3 side is called a beta, and its date stamp was tested
+    only in an emulator. The E-P1 side is an alpha: reading the card and taking photos are still to be confirmed on a camera.'
+  install_guides:
+  - camera_id: camera.om3
+    firmware_id: firmware.om3-1100
+    url: https://github.com/SengokuCola/Nostalgia-OM/blob/main/README.md
+    effort: some-setup
+    needs: A Windows or Mac computer, a charged battery and an SD card. On Windows the LookLab program makes the files;
+      the other route needs Python. The guide is in Chinese.
+    going_back: The builder saves the official firmware in the restore folder. Copy it to the card and update the same way.
+    checked_on: '2026-12-23'
+  tagline: A film darkroom inside the OM-3, with a film box and a browser workbench.
+  description:
+  - Most film looks change the finished JPEG. The physical films here start from the 12-bit RAW data and model film layers,
+    grain and halation, then save a 20 megapixel JPEG in the camera. Looks from the Caduceus film list still work beside
+    them.
+  - You pick a roll in the film box, with live preview. LookLab, a browser page that is also a Windows program, makes film
+    cards and can build the update file.
+  - It began as a fork of Caduceus for OM-3 and builds on its version 0.40.2. The documents are mostly in Chinese.
+  maintainers:
+  - label: SengokuCola
+    url: https://github.com/SengokuCola
+  camera_notes:
+  - camera_id: camera.ep1
+    note: An alpha for stock 1.4 or pen-ep-mods 2.6. Reading the card and taking photos are not yet confirmed on a camera,
+      so no install guide is linked here.
+  features:
+  - name: Physical films
+    summary: Film rolls developed from the RAW data in the camera, with halation and grain, saved as a 20 megapixel JPEG.
+    camera_ids:
+    - camera.om3
+    status: beta
+    source_ref: source.nostalgia-om.readme
+  - name: Film box
+    summary: Choose a roll beside a live preview; holding OK turns the film on or off.
+    camera_ids:
+    - camera.om3
+    - camera.ep1
+    status: beta
+    source_ref: source.nostalgia-om.readme
+  - name: Sensor-shift composites
+    summary: A 28.3 megapixel four-corner image or an XPan-shaped panorama, made in the camera from shifted frames.
+    camera_ids:
+    - camera.om3
+    status: beta
+    source_ref: source.nostalgia-om.readme
+  - name: Date stamp
+    summary: An orange date in the corner of physical film photos. Tested in an emulator only.
+    camera_ids:
+    - camera.om3
+    status: in-development
+    source_ref: source.nostalgia-om.readme
+  - name: LookLab
+    summary: A browser page and Windows program for making films, previewing RAW files and building the update.
+    camera_ids:
+    - camera.om3
+    - camera.ep1
+    status: released
+    source_ref: source.nostalgia-om.readme

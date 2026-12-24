@@ -21,4 +21,6 @@ records:
   - project.om-emu
   - project.camera-stuff
   - project.manual-update
+  - project.nostalgia-om
+  - project.om3-minigame
   coverage: initial-review

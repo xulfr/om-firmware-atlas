@@ -19,4 +19,5 @@ records:
   - project.em1-iii-mod-builder
   - project.db-firmware
   - project.om-emu
+  - project.open-em1m3
   coverage: discovery-only

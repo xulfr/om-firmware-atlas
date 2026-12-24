@@ -1,0 +1,68 @@
+schema_version: 1
+records:
+- type: project
+  id: project.em10-fw
+  title: em10-fw
+  summary: Notes, an emulator, an SD card plugin loader and an experimental open kernel for the original E-M10 on 1.4.
+  source_refs:
+  - source.em10-fw.readme
+  - source.em10-fw.notes
+  - source.em10-fw.system
+  - source.em10-fw.focus
+  - source.em10-fw.plugins
+  topics:
+  - platform
+  - capture
+  - emulation
+  - interfaces
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/cmdada/em10-fw
+  kind: research
+  camera_ids:
+  - camera.em10
+  contribution_home: https://github.com/cmdada/em10-fw/issues
+  related_projects:
+  - project.om10mi-mods
+  - project.om-emu
+  - project.ghidra-mn103
+  - project.fenykl
+  status_summary: 'The README lists what ran on the author''s camera: the loader, the capture plugins, the theme and the
+    web pages work; focus bracketing does not move the lens, and photo upload never got a network address. The newest commit
+    is from 2026-10-20.'
+  tagline: A deep look inside the original OM-D E-M10, with plugins that load from the SD card.
+  description:
+  - The notes cover memory, start-up, the operating system, USB, Wi-Fi, movies, focus, menus and what a firmware update
+    really writes.
+  - A small loader is added to the firmware once. After that, plugins go on the SD card and get their own page in the Setup
+    menu. Nine come with it, for things like single-colour photos, raw monochrome and film looks.
+  - The emulator starts the real firmware as far as the menus, and an open kernel runs in that emulator only. The author
+    bought the camera to take apart, and asks you not to use this on a camera you need.
+  maintainers:
+  - label: cmdada
+    url: https://github.com/cmdada
+  features:
+  - name: SD card plugins
+    summary: A loader and an SDK for small programs that run from the card, with a page in the Setup menu.
+    camera_ids:
+    - camera.em10
+    status: testing
+    source_ref: source.em10-fw.readme
+  - name: Capture plugins
+    summary: Single colour, raw monochrome and film looks. They take between 3 and 16 seconds a photo.
+    camera_ids:
+    - camera.em10
+    status: testing
+    source_ref: source.em10-fw.readme
+  - name: System emulator
+    summary: Starts the stock firmware on a computer up to its menus, without image processing.
+    camera_ids:
+    - camera.em10
+    status: released
+    source_ref: source.em10-fw.readme
+  - name: Open kernel
+    summary: FreeRTOS running on the camera's processor type, in the emulator only.
+    camera_ids:
+    - camera.em10
+    status: research
+    source_ref: source.em10-fw.readme

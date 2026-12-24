@@ -1,0 +1,85 @@
+schema_version: 1
+records:
+- type: project
+  id: project.em12-firmware
+  title: EM12 Firmware
+  summary: Colour wheel, XPan format, eight switchable looks, shutter sounds and digital crop for the E-M1 Mark II on 3.7.
+    In Chinese.
+  source_refs:
+  - source.em12-firmware.readme
+  - source.em12-firmware.v152
+  - source.em12-firmware.v160
+  topics:
+  - colour
+  - capture
+  - display
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/jinl1874/em12-firmware
+  kind: mod
+  camera_ids:
+  - camera.em1-ii
+  contribution_home: https://github.com/jinl1874/em12-firmware/issues
+  related_projects:
+  - project.em1-ii-final-mod
+  - project.em1-iii-mod-builder
+  - project.db-firmware
+  - project.em1-ii-firmware-hack
+  status_summary: Version 1.5.2 (2026-12-18) is the newest that the README reports as tested on a camera. Version 1.6.0
+    alpha (2026-12-21) was checked on a computer only, and its own notes call it unstable.
+  install_guides:
+  - camera_id: camera.em1-ii
+    firmware_id: firmware.em1-ii-3700
+    url: https://github.com/jinl1874/em12-firmware/blob/main/README.md
+    effort: easy
+    needs: A charged battery and an SD card of 32 GB or less. The project offers a finished file, so nothing has to be built.
+      The guide is in Chinese.
+    going_back: The README says the official 3.7 file is offered beside version 1.0.15. Copy it to the card and update the
+      same way.
+    checked_on: '2026-12-23'
+  tagline: The widest set of extras for the OM-D E-M1 Mark II.
+  description:
+  - 'Version 1.5.2 brings the project''s earlier work together: a 12-colour wheel, a 65:24 XPan format, eight looks from
+    the SD card switched with one button, nine shutter sounds for the electronic shutter and digital crop from 1.2x to 2x.'
+  - It also raises the ISO limit to 25600, removes the movie time limit and adds an AF-ON button function.
+  - The menus and documents are in Chinese. The camera keeps showing 3.7.0 as its version.
+  maintainers:
+  - label: jinl1874
+    url: https://github.com/jinl1874
+  features:
+  - name: XPan 65:24
+    summary: A wide 5184 x 1920 photo with matching frame lines and playback. It takes the place of 3:4.
+    camera_ids:
+    - camera.em1-ii
+    status: released
+    source_ref: source.em12-firmware.readme
+  - name: 12-colour wheel
+    summary: Sets the strength of 12 colours from the Super Control Panel.
+    camera_ids:
+    - camera.em1-ii
+    status: released
+    source_ref: source.em12-firmware.readme
+  - name: Looks on a button
+    summary: Eight looks from the SD card, switched with one button and named on the screen.
+    camera_ids:
+    - camera.em1-ii
+    status: released
+    source_ref: source.em12-firmware.readme
+  - name: Shutter sounds
+    summary: Nine sounds for the electronic shutter, in single and burst shooting.
+    camera_ids:
+    - camera.em1-ii
+    status: released
+    source_ref: source.em12-firmware.v152
+  - name: Digital crop and AF-ON
+    summary: Crop from 1.2x to 2x on a button, and a separate button for focusing.
+    camera_ids:
+    - camera.em1-ii
+    status: released
+    source_ref: source.em12-firmware.v152
+  - name: Movie tools
+    summary: Shutter angle, OM-Cinema profiles and de-squeezed view for anamorphic lenses, in the untested 1.6.0 alpha.
+    camera_ids:
+    - camera.em1-ii
+    status: in-development
+    source_ref: source.em12-firmware.v160

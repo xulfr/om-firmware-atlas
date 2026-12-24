@@ -1,0 +1,15 @@
+schema_version: 1
+records:
+- type: release
+  id: release.em10-openfw.v0.0.1-dev
+  project_id: project.em10-openfw
+  tag: v0.0.1-dev
+  title: 0.0.1-dev
+  date: '2026-12-20'
+  prerelease: true
+  camera_ids:
+  - camera.em10
+  highlights:
+  - Emulator, image format and minimal firmware
+  - Not for use on a camera
+  source_ref: source.em10-openfw.readme

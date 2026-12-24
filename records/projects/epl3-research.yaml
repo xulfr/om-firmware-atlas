@@ -1,0 +1,47 @@
+schema_version: 1
+records:
+- type: project
+  id: project.epl3-research
+  title: E-PL3 firmware research
+  summary: A checked map of PEN E-PL3 1.6 firmware, where each decoded instruction is tied to a hash of the official file.
+  source_refs:
+  - source.epl3-research.readme
+  - source.epl3-research.map
+  - source.epl3-research.open
+  topics:
+  - platform
+  - interfaces
+  - capture
+  last_reviewed: '2026-12-23'
+  url: https://github.com/sympho-ru/olympus-e-pl3-research
+  kind: research
+  camera_ids:
+  - camera.epl3
+  contribution_home: https://github.com/sympho-ru/olympus-e-pl3-research/issues
+  related_projects:
+  - project.fovea
+  - project.fenykl
+  status_summary: The newest commit is from 2026-09-21. The path from a USB command to a new photo is still unsolved.
+  tagline: A reference map of the PEN E-PL3 firmware that anyone can check.
+  description:
+  - Every published range has a position and a hash, so you can confirm it against your own copy of the official file. No
+    firmware is included.
+  - It covers start-up, live view, the shutter release path and USB. Separate notes record what was seen on a camera, including
+    one failed start and its recovery.
+  - A list of open questions and a contribution guide show where help is wanted.
+  maintainers:
+  - label: sympho-ru
+    url: https://github.com/sympho-ru
+  features:
+  - name: Firmware map
+    summary: Positions, hashes and decoded instructions for reviewed parts of 1.6.
+    camera_ids:
+    - camera.epl3
+    status: released
+    source_ref: source.epl3-research.readme
+  - name: Checker
+    summary: Confirms every published range against your own official file.
+    camera_ids:
+    - camera.epl3
+    status: released
+    source_ref: source.epl3-research.readme

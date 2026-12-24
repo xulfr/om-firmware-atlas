@@ -134,6 +134,7 @@ The stock versions that work starts from. Named addresses are listed on each cam
 | [OM-D E-M1 Mark III firmware 1.6](../cameras/em1-iii.md#firmware-em1-iii-1600) | OM-D E-M1 Mark III | 1600 | [10](../cameras/em1-iii.md#address-list) |
 | [OM-D E-M10 (Mark I) firmware 1.4](../cameras/em10.md#firmware-em10-1400) | OM-D E-M10 (Mark I) | 1400 | None yet |
 | [OM-D E-M10 Mark II firmware 1.4](../cameras/em10-ii.md#firmware-em10-ii-1400) | OM-D E-M10 Mark II | 1400 | [8](../cameras/em10-ii.md#address-list) |
+| [E-M10 III firmware 1.2, build 1200](../cameras/em10-iii.md#firmware-em10-iii-1200) | OM-D E-M10 Mark III | 1200 | None yet |
 | [OM-D E-M10 Mark IV firmware 1.1](../cameras/em10-iv.md#firmware-em10-iv-1100) | OM-D E-M10 Mark IV | 1100 | [2](../cameras/em10-iv.md#address-list) |
 | [OM-D E-M1X firmware 2.4](../cameras/em1x.md#firmware-em1x-2400) | OM-D E-M1X | 2400 | None yet |
 | [OM-D E-M5 firmware 2.3](../cameras/em5.md#firmware-em5-2300) | OM-D E-M5 | 2300 | None yet |
@@ -143,14 +144,17 @@ The stock versions that work starts from. Named addresses are listed on each cam
 | [PEN E-P2 firmware 1.3](../cameras/ep2.md#firmware-ep2-1302) | PEN E-P2 | 1302 | None yet |
 | [PEN E-P3 firmware 1.6](../cameras/ep3.md#firmware-ep3-1600) | PEN E-P3 | 1600 | None yet |
 | [PEN E-P7 firmware 1.1](../cameras/ep7.md#firmware-ep7-1100) | PEN E-P7 | 1100 | [17](../cameras/ep7.md#address-list) |
+| [E-PL2 firmware 1.4, build 1402](../cameras/epl2.md#firmware-epl2-1402) | PEN E-PL2 | 1402 | None yet |
 | [PEN E-PL3 firmware 1.6](../cameras/epl3.md#firmware-epl3-1600) | PEN E-PL3 | 1600 | [3](../cameras/epl3.md#address-list) |
 | [PEN E-PL8 firmware 1.1](../cameras/epl8.md#firmware-epl8-1100) | PEN E-PL8 | 1100 | None yet |
 | [PEN E-PM2 firmware 1.6](../cameras/epm2.md#firmware-epm2-1600) | PEN E-PM2 | 1600 | [1](../cameras/epm2.md#address-list) |
+| [OM-1 firmware 1.9, build 1900](../cameras/om1.md#firmware-om1-1900) | OM-1 | 1900 | None yet |
 | [OM-1 Mark II firmware 1.3](../cameras/om1-ii.md#firmware-om1-ii-1300) | OM-1 Mark II | 1300 | [4](../cameras/om1-ii.md#address-list) |
 | [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100) | OM-3 | 1100 | [40](../cameras/om3.md#address-list) |
 | [OM-5 firmware 1.2](../cameras/om5.md#firmware-om5-1200) | OM-5 | 1200 | [4](../cameras/om5.md#address-list) |
 | [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) | OM-5 Mark II | 1100 | [14](../cameras/om5-ii.md#address-list) |
 | [PEN-F firmware 3.1](../cameras/pen-f.md#firmware-pen-f-3101) | PEN-F | 3101 | [9](../cameras/pen-f.md#address-list) |
+| [TG-7 firmware 1.1, build 1103](../cameras/tg7.md#firmware-tg7-1103) | Tough TG-7 | 1103 | None yet |
 
 ## Built-in features by build
 

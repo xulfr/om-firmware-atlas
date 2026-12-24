@@ -1,0 +1,18 @@
+schema_version: 1
+records:
+- type: release
+  id: release.ep7hsl.ep7hsl-052
+  project_id: project.ep7hsl
+  tag: ep7hsl-052
+  title: EP7HSL 052
+  date: '2026-12-12'
+  prerelease: true
+  camera_ids:
+  - camera.ep7
+  highlights:
+  - Digital 2x is off at every start
+  - Handheld 2x merges the central 5 megapixels
+  - Shorter wait after a stacked photo, still to be confirmed
+  warning: Trial version. An abnormal update can leave a camera that does not start, and going back depends on the card
+    update still working.
+  source_ref: source.ep7hsl.v052

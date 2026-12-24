@@ -1,0 +1,58 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om1-color-profiles
+  title: OM-1 colour profiles
+  summary: Five colour-wheel profiles and 5:4, XPan and 21:9 shapes for the original OM-1 on 1.9. In Chinese.
+  source_refs:
+  - source.om1-color-profiles.readme
+  - source.om1-color-profiles.ccwheel
+  - source.om1-color-profiles.crop
+  topics:
+  - colour
+  - capture
+  - display
+  - patching
+  last_reviewed: '2026-12-23'
+  url: https://github.com/BlueRibbonBeer/om1-color-profiles
+  kind: mod
+  camera_ids:
+  - camera.om1
+  contribution_home: https://github.com/BlueRibbonBeer/om1-color-profiles/issues
+  related_projects:
+  - project.caduceus-om3
+  - project.om-emu
+  - project.om-startrack
+  status_summary: Partly tested. The README says the camera starts, shows the frame lines and moves the focus point normally.
+    Saved photos, the histogram, playback and magnified focus are still to be checked on a camera.
+  install_guides:
+  - camera_id: camera.om1
+    firmware_id: firmware.om1-1900
+    url: https://github.com/BlueRibbonBeer/om1-color-profiles/blob/main/README.md
+    effort: some-setup
+    needs: A computer with Python installed, a charged battery and an SD card. You need the official 1.9 file already, then
+      you run one command. The guide is in Chinese.
+    going_back: Keep the official 1.9 file. The guide does not describe going back.
+    checked_on: '2026-12-23'
+  tagline: A colour wheel and wide photo shapes for the original OM-1.
+  description:
+  - 'The colour wheel gives the OM-1 something the OM-3 has: five profiles where each of 12 colours gets its own strength.'
+  - Three extra photo shapes appear in the Image Aspect menu, with frame lines on the rear screen and in the viewfinder.
+  - One Python program adds both to your own copy of the firmware. It works on stock 1.9 and on a community version of OM-1
+    Mark II firmware for the OM-1, and stops if the file is anything else.
+  maintainers:
+  - label: BlueRibbonBeer
+    url: https://github.com/BlueRibbonBeer
+  features:
+  - name: Colour wheel
+    summary: Five profiles, each with its own strength for 12 colours.
+    camera_ids:
+    - camera.om1
+    status: testing
+    source_ref: source.om1-color-profiles.readme
+  - name: 5:4, XPan and 21:9 shapes
+    summary: Extra choices in Image Aspect with frame lines on both screens. Saved photos are not yet confirmed.
+    camera_ids:
+    - camera.om1
+    status: testing
+    source_ref: source.om1-color-profiles.readme
