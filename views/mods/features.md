@@ -46,6 +46,7 @@ Ready-made looks inspired by film stocks, chosen on the camera.
 | [Quasi-LUT and DBLink](../projects/db-firmware.md#feature-quasi-lut-and-dblink) | db firmware / om-c-firmware | OM-3, OM-5, OM-5 Mark II, OM-D E-M1 Mark III, OM-D E-M1X, OM-D E-M1 Mark II, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, PEN E-P7, OM-1, OM-1 Mark II | <span class="pill pill-beta">Beta</span> |
 | [Custom looks](../projects/caduceus-om5.md#feature-custom-looks) | Caduceus for OM-5 | OM-5 Mark II | <span class="pill pill-alpha">Alpha</span> |
 | [Film looks](../projects/caduceus-em10-ii.md#feature-film-looks) | Caduceus for E-M10 Mark II | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
+| [Edit a look on the camera](../projects/caduceus-em5-ii.md#feature-edit-a-look-on-the-camera) | Caduceus for E-M5 Mark II | OM-D E-M5 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Custom looks](../projects/fenykl.md#feature-custom-looks) | fenykl | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Pixel-art Picture Modes](../projects/fenykl.md#feature-pixel-art-picture-modes) | fenykl | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Film looks](../projects/fovea.md#feature-film-looks) | fovea | PEN E-PL3 | <span class="pill pill-testing">Testing</span> |
@@ -102,6 +103,7 @@ Hue, saturation and lightness per colour, colour wheels, tone curves and split t
 | [Split toning on the colour wheel](../projects/caduceus-om5.md#feature-split-toning-on-the-colour-wheel) | Caduceus for OM-5 | OM-5 Mark II | <span class="pill pill-alpha">Alpha</span> |
 | [Studio recipe editor](../projects/caduceus-om5.md#feature-studio-recipe-editor) | Caduceus for OM-5 | OM-5 Mark II | <span class="pill pill-alpha">Alpha</span> |
 | [PEN-F HSL](../projects/oly-fw-analysis.md#feature-pen-f-hsl) | Olympus firmware research | PEN-F | <span class="pill pill-alpha">Alpha</span> |
+| [Edit a look on the camera](../projects/caduceus-em5-ii.md#feature-edit-a-look-on-the-camera) | Caduceus for E-M5 Mark II | OM-D E-M5 Mark II | <span class="pill pill-testing">Testing</span> |
 | [More Gradation tone curves](../projects/em1-iii-mod-builder.md#feature-more-gradation-tone-curves) | E-M1 Mark III Mod Builder | OM-D E-M1 Mark III | <span class="pill pill-testing">Testing</span> |
 | [COLOR 1–3 back end](../projects/caduceus-om5-tadejs.md#feature-color-1-3-back-end) | Caduceus port for the original OM-5 (tadejs) | OM-5 | <span class="pill pill-in-development">In development</span> |
 | [PEN-F colour profiles](../projects/em1-iii-mod-builder.md#feature-pen-f-colour-profiles) | E-M1 Mark III Mod Builder | OM-D E-M1 Mark III | <span class="pill pill-in-development">In development</span> |

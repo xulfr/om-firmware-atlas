@@ -1,0 +1,18 @@
+schema_version: 1
+records:
+- type: release
+  id: release.om-startrack.v0.1.0
+  project_id: project.om-startrack
+  tag: v0.1.0
+  title: OM Startrack v0.1.0
+  date: '2026-11-19'
+  prerelease: false
+  camera_ids:
+  - camera.om1
+  - camera.om1-ii
+  highlights:
+  - The Android app that works out the star positions. The camera firmware is built separately, from the official file,
+    with a script in the repository.
+  warning: The project calls this a snapshot of a side project with no support, and warns that the firmware could permanently
+    damage the camera.
+  source_ref: source.startrack.readme

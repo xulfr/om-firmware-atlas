@@ -16,7 +16,7 @@ Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark 
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-D E-M5 Mark II](#for-em5-ii) · **Latest release:** [v1.1.2](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.1.2), 22 Dec 2026 · **Maintained by** [yogihybo](https://github.com/yogihybo)
+**Type:** mod · **Cameras:** [OM-D E-M5 Mark II](#for-em5-ii) · **Latest release:** [v1.2.0-alpha.3 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0-alpha.3), 23 Dec 2026 · **Maintained by** [yogihybo](https://github.com/yogihybo)
 { .facts }
 
 ## About
@@ -35,10 +35,10 @@ Taking LOOKS.BIN off the card turns the looks off. Flashing the stock file, whic
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 5 features, including Film looks on Color Creator, Preset MF and Focus distance bar.
+**For this camera:** 6 features, including Film looks on Color Creator, Preset MF and Focus distance bar.
 { .card-for }
 
-**Get it:** [v1.1.2](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.1.2), 22 Dec 2026 · [Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install)
+**Get it:** [v1.2.0-alpha.3 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0-alpha.3), 23 Dec 2026 · [Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install)
 { .card-get }
 
 [Install a mod on this camera](../cameras/em5-ii.md) · [Research and tests](../cameras/em5-ii.md#research)
@@ -112,23 +112,39 @@ A menu tab with a switch for the distance bar, focus stacking with more lenses a
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Edit a look on the camera** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-edit-a-look-on-the-camera }
+
+Change saturation, grain, glow, white balance shift, tones and tints of a look from its info panel. Changes last until the camera is switched off.
+
+[OM-D E-M5 Mark II](../cameras/em5-ii.md) · since v1.2.0-alpha.3
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
-**[1.1.2](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.1.2)** · 22 Dec 2026
+**[1.2.0-alpha.3 (test version)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0-alpha.3)** <span class="pill pill-alpha">Pre-release</span> · 23 Dec 2026
 { .release-head }
 
-- Preset MF works with the Panasonic 12-32mm
-- Safer handling of lenses that do not answer a focus command
+- Change a look on the camera: saturation, grain, glow, white balance shift, tones and tints. Changes last until the camera is switched off.
+- An info panel for the selected look on the Color Creator wheel, and a new Custom Features tab in the menu.
 
-OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M5+Mark+II+%C2%B7+v1.1.2)
+A test version. The changelog says every version was flashed and tested on a real E-M5 Mark II, but changing a look while recording a movie was not checked.
+{ .release-warning }
+
+OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M5+Mark+II+%C2%B7+v1.2.0-alpha.3)
 { .release-scope }
 
 </div>
 
+[All 2 releases](../releases/caduceus-em5-ii.md)
 
 ## Status and open questions { #research-notes }
 
@@ -148,4 +164,4 @@ Version 1.1.2 (2026-12-22) is the current release. The README says every build w
 - [Caduceus for E-M5 Mark II overview and install](../sources/cem5ii.readme.md)
 - [Caduceus for E-M5 Mark II changelog](../sources/cem5ii.changelog.md)
 
-[Canonical record](../../records/projects/caduceus-em5-ii.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/caduceus-em5-ii.yaml) · Last reviewed 24 Dec 2026.

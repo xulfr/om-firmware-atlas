@@ -491,8 +491,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/caduceus-em5-ii.yaml": {
-      "approx_tokens": 928,
-      "bytes": 3711,
+      "approx_tokens": 1022,
+      "bytes": 4085,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/caduceus-ep7.yaml": {
@@ -656,8 +656,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/releases/caduceus-em5-ii.yaml": {
-      "approx_tokens": 146,
-      "bytes": 584,
+      "approx_tokens": 325,
+      "bytes": 1299,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/releases/caduceus-ep7.yaml": {
@@ -728,6 +728,11 @@
     "records/releases/oly-fw-analysis.yaml": {
       "approx_tokens": 264,
       "bytes": 1056,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/releases/om-startrack.yaml": {
+      "approx_tokens": 151,
+      "bytes": 601,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/releases/om-usb.yaml": {

@@ -9,6 +9,7 @@ Follows the stars with the sensor stabiliser on the OM-1 (1.9) and OM-1 Mark II 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [om-startrack.yaml](../../../records/projects/om-startrack.yaml) | Project scope, related work and contribution destination | 1,700 | ~425 |
+| [om-startrack.yaml](../../../records/releases/om-startrack.yaml) | Releases, newest first, with install details and warnings | 601 | ~151 |
 | [om-startrack.yaml](../../../records/sources/om-startrack.yaml) | Find the relevant source/observation ID; use bounded reads | 702 | ~176 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

@@ -12,7 +12,7 @@ records:
   - capture
   - interfaces
   - patching
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-24'
   url: https://github.com/kingoflolz/om-startrack
   kind: mod
   camera_ids:
