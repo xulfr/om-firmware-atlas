@@ -14,4 +14,4 @@ Enabling the stock Wi-Fi diagnostic shell via PARAMDT/CP000001.CSV (parameter 0x
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fishcu.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/fishcu.yaml) · Last reviewed 6 Dec 2026.

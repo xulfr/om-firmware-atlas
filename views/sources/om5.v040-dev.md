@@ -14,4 +14,4 @@ State at 2026-12-07 and 2026-12-08: round 11 (b50) on the owner's camera, nothin
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 13 Dec 2026.

@@ -1,17 +1,6 @@
-# Cross-body research
+# Risks and pitfalls when changing firmware
 
-Compare firmware across models, find shared tools and read research methods.
-
-<div class="explore-grid research-start" markdown="1">
-
-[**Guides** <span>Platform, patching, emulation and firmware analysis.</span>](../knowledge/README.md)
-[**Projects and tools** <span>Repositories, emulators and active investigations.</span>](../views/projects/index.md)
-[**Technical reference** <span>Platform comparisons and shared pitfalls.</span>](../views/reference/index.md)
-[**Diagnose by symptom** <span>Known causes of a restart, slow start or freeze, on any body.</span>](../views/reference/index.md#diagnose-by-symptom)
-
-</div>
-
-[Research by camera](../views/research/index.md) · [How the Atlas works](how-it-works.md)
+What can go wrong when firmware is changed, by the part that changes, with the cases on record. For step-by-step help, start from [Research](research.md).
 
 ## From update file to working camera
 
@@ -41,43 +30,8 @@ A feature name alone cannot establish that a release touches only later code, or
 
 The [platform comparison by firmware build](../views/reference/index.md#platform-by-build) lines up the image processor, main CPU, co-processor, memory and update-file layout. Each populated cell links to its source. A blank means the Atlas lacks that fact.
 
-- **TruePic VI.** The E-PM2 1.6 record describes two MN103 cores and no ARM co-processor. [E-PM2 platform](../views/research/epm2.md#platform).
-- **TruePic VIII.** E-M5 Mark III 1.7 combines MN103 cores with a Cortex-A9 co-processor. [E-M5 Mark III platform](../views/research/em5-iii.md#platform).
-- **TruePic IX.** OM-5 1.2 and OM-5 Mark II 1.1 share an image processor generation, main CPU family and image memory layout. Their co-processors run different Linux versions and their update files have different identifiers. [OM-5 platform](../views/research/om5.md#platform) · [Mark II platform](../views/research/om5-ii.md#platform).
+- **TruePic VI.** The E-PM2 1.6 record describes two MN103 cores and no ARM co-processor. [E-PM2 platform](../views/cameras/epm2.md#platform).
+- **TruePic VIII.** E-M5 Mark III 1.7 combines MN103 cores with a Cortex-A9 co-processor. [E-M5 Mark III platform](../views/cameras/em5-iii.md#platform).
+- **TruePic IX.** OM-5 1.2 and OM-5 Mark II 1.1 share an image processor generation, main CPU family and image memory layout. Their co-processors run different Linux versions and their update files have different identifiers. [OM-5 platform](../views/cameras/om5.md#platform) · [Mark II platform](../views/cameras/om5-ii.md#platform).
 
 An overlap suggests a comparison to try. **Addresses and results never transfer automatically** between bodies or builds. [Cross-model reasoning](../knowledge/comparisons/models.md).
-
-## Choose a task
-
-| You want to… | Start here |
-|---|---|
-| Identify or unpack firmware | [Firmware identity and address spaces](../knowledge/platform/identity.md) |
-| Understand patch construction | [Patching and scoped validation](../knowledge/methods/patching.md) |
-| Learn how one camera's firmware works, step by step | [E-M5 III firmware guides](../views/sources/em5n.guides.md) |
-| Draw your own screens or graphics | [Display and drawing](../knowledge/subsystems/display.md) · [Drawing your own graphics](../views/sources/em5n.guide-own-graphics.md) · [Drawing with the vector GPU](../views/sources/em5n.guide-vector-gpu.md) |
-| Trace or decompile code | [Analysis tool profiles](../knowledge/tooling/analysis.md) |
-| Exercise firmware outside a camera | [Emulation coverage](../knowledge/emulation/coverage.md) |
-| Work on colour, profiles or settings | [Colour and settings research](../knowledge/subsystems/colour.md) |
-| Move or add film looks | [Looks and interfaces](../knowledge/interfaces/looks.md) |
-| Compare related bodies | [Cross-model reasoning](../knowledge/comparisons/models.md) |
-
-## Browse the catalogue
-
-<div class="explore-grid" markdown="1">
-
-[**Firmware** <span>Stock versions that work starts from</span>](../views/firmware/index.md)
-[**Feature claims** <span>Scoped claims per camera, project and build, with their evidence</span>](../views/capabilities/index.md)
-[**Observations** <span>Camera, emulator and code findings, with their gaps</span>](../views/evidence/index.md)
-[**Sources** <span>Everything cited, with revisions and check dates</span>](../views/sources/index.md)
-
-</div>
-
-Before relying on a status, read [Reading the evidence](evidence.md).
-
-## Choose a contribution home
-
-For an existing mod, use its repository and contribution process. For an emulator/tool defect, use its implementation owner and identify the exact fork/revision. For a shared-interface change, check current consumers and maintainer policy; a consolidation proposal is not automatically an agreement.
-
-Use the Atlas for cross-project explanations, source records and scoped evidence. Before recommending a new repository, inspect existing branches, issues and related attempts and explain why those homes do not fit. The [project directory](../views/projects/index.md) gives starting destinations, not an ownership ruling.
-
-Working with an AI agent? Use the [research and contribution prompts](research-with-ai.md). These routes can be read without installing a firmware toolchain.

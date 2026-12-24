@@ -14,4 +14,4 @@ Changes in each version.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1x-stage13.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em1x-stage13.yaml) · Last reviewed 23 Dec 2026.

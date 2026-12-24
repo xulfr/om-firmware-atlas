@@ -14,4 +14,4 @@ Features with test status, install steps and use.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-pen-f.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/caduceus-pen-f.yaml) · Last reviewed 23 Dec 2026.

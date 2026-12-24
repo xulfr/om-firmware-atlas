@@ -14,4 +14,4 @@ A Wi-Fi access point and protocol for memory reads and writes, test programs, ca
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fenykl.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/fenykl.yaml) · Last reviewed 2 Dec 2026.

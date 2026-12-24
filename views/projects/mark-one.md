@@ -16,8 +16,16 @@ Use the original OM-D E-M5 as a Mac webcam over USB.
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M5](#for-em5) · **Latest release:** [1.0.9](https://github.com/superhighfives/mark-one/releases/tag/1.0.9), 22 Nov 2026 · **Maintained by** [superhighfives](https://github.com/superhighfives)
+**Type:** mod · **Cameras:** [OM-D E-M5](#for-em5) · **Latest release:** [1.0.9](https://github.com/superhighfives/mark-one/releases/tag/1.0.9), 22 Nov 2026 · **Maintained by** [superhighfives](https://github.com/superhighfives)
 { .facts }
+
+## About
+
+Mark One appears as a camera in FaceTime, Zoom, OBS and other Mac video apps. It starts the picture when an app asks for it and stops soon after the last app closes.
+
+The app downloads the official 2.3 firmware from Olympus's server, patches it on your Mac and writes it to a card for the first install. Later updates go over USB. Photos, movies and menus stay as they were.
+
+A signed build is on the author's website, and the source is in the repository.
 
 ## Cameras
 
@@ -33,22 +41,14 @@ Use the original OM-D E-M5 as a Mac webcam over USB.
 **Get it:** [1.0.9](https://github.com/superhighfives/mark-one/releases/tag/1.0.9), 22 Nov 2026 · [Install guide](https://superhighfives.com/mark-one/help#getting-started)
 { .card-get }
 
-[Mods and installation](../cameras/em5.md) · [Test results](../research/em5.md#evidence)
+[Install a mod on this camera](../cameras/em5.md) · [Research and tests](../cameras/em5.md#research)
 
 </div>
 
 
-## About
-
-Mark One appears as a camera in FaceTime, Zoom, OBS and other Mac video apps. It starts the picture when an app asks for it and stops soon after the last app closes.
-
-The app downloads the official 2.3 firmware from Olympus's server, patches it on your Mac and writes it to a card for the first install. Later updates go over USB. Photos, movies and menus stay as they were.
-
-A signed build is on the author's website, and the source is in the repository.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -90,7 +90,7 @@ After the first card install, the app can update the camera firmware by cable.
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -99,20 +99,24 @@ After the first card install, the app can update the camera firmware by cable.
 
 - Newest tagged version of the Mac app and firmware change
 
-OM-D E-M5 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+%C2%B7+stock+firmware%3A+&package=Mark+One+%C2%B7+1.0.9)
+OM-D E-M5: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+%C2%B7+stock+firmware%3A+&package=Mark+One+%C2%B7+1.0.9)
+{ .release-scope }
 
 </div>
 
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+The README says Mark One works end to end at 1080p and 30 frames per second, with about 200 ms of delay. It needs a Mac. The newest tag seen is 1.0.9 (2026-11-22).
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[OM-Emu](om-emu.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-The README says Mark One works end to end at 1080p and 30 frames per second, with about 200 ms of delay. It needs a Mac. The newest tag seen is 1.0.9 (2026-11-22).
+[OM-Emu](om-emu.md)
 
 ## Sources and record
 
@@ -120,4 +124,4 @@ The README says Mark One works end to end at 1080p and 30 frames per second, wit
 - [Mark One technical notes](../sources/markone.notes.md)
 - [Mark One firmware builder](../sources/markone.build.md)
 
-[Canonical record](../../records/projects/mark-one.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/mark-one.yaml) · Last reviewed 23 Dec 2026.

@@ -14,4 +14,4 @@ Build, flash from DCOLYMP, post-flash checks and the Dial function M/B step befo
 
 ## Sources and record
 
-[Canonical record](../../records/sources/phocean-ep7.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/phocean-ep7.yaml) · Last reviewed 13 Dec 2026.

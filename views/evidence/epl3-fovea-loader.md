@@ -8,7 +8,7 @@ The SDK reports the loader keeping stock behaviour without FOVEA.BIN and running
 
 **Camera:** [Olympus PEN E-PL3](../cameras/epl3.md) · **Project:** [fovea](../projects/fovea.md)
 
-**Firmware:** [E-PL3 firmware 1.6, build 1600](../firmware/epl3-1600.md) · **Mod build:** fovea-loader (epl3/fovea-loader v3, FNL2 header)
+**Firmware:** [PEN E-PL3 firmware 1.6](../cameras/epl3.md#firmware-epl3-1600) · **Mod build:** fovea-loader (epl3/fovea-loader v3, FNL2 header)
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PL3+%C2%B7+stock+firmware%3A+&package=fovea+%C2%B7+fovea-loader+%28epl3%2Ffovea-loader+v3%2C+FNL2+header%29)
 
@@ -39,4 +39,4 @@ No step-by-step procedure was supplied.
 - [fovea plugin SDK](../sources/fovea.sdk.md)
 - [fovea overview and install](../sources/fovea.readme.md)
 
-[Canonical record](../../records/evidence/fovea.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/evidence/fovea.yaml) · Last reviewed 6 Dec 2026.

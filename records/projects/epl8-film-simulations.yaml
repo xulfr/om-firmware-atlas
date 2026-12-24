@@ -51,10 +51,12 @@ records:
     camera_ids:
     - camera.epl8
     status: released
+    themes: [film-looks]
     source_ref: source.epl8film.readme
   - name: Film-style effects
     summary: Instant-film frames, film edges, light leaks, expired film, halation and a date stamp, usable with every look.
     camera_ids:
     - camera.epl8
     status: released
+    themes: [grain-and-glow]
     source_ref: source.epl8film.readme

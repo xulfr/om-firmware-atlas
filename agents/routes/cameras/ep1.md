@@ -9,7 +9,7 @@ Exact ID: `camera.ep1`. Codes: E068. [Human status view](../../../views/cameras/
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [ep1.yaml](../../../records/cameras/ep1.yaml) | Identity and aliases | 462 | ~116 |
-| [ep1-1402.yaml](../../../records/firmware/ep1/ep1-1402.yaml) | E-P1 firmware 1.4, build 1402 | 543 | ~136 |
+| [ep1-1402.yaml](../../../records/firmware/ep1/ep1-1402.yaml) | PEN E-P1 firmware 1.4 | 535 | ~134 |
 
 ## Existing project homes
 

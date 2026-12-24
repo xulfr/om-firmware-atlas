@@ -14,4 +14,4 @@ Scoped static analysis of several cores and external processors.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/emu.yaml) · Last reviewed 2 Dec 2026.

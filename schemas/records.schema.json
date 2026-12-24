@@ -94,6 +94,7 @@
               "since": {"type": ["string", "null"]}, "source_ref": {"type": "string"},
               "capability_id": {"type": ["string", "null"]},
               "spotlight_until": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+              "themes": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true},
               "review_status": {"$ref": "#/$defs/review_status"}
             }}},
           "images": {"type": "array", "items": {"type": "object", "additionalProperties": false,

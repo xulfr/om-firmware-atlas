@@ -14,4 +14,4 @@ Stable release of the v0.40.3 test versions, camera-tested as v0.40.3-beta4: Hal
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 24 Nov 2026.

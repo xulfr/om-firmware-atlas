@@ -7,7 +7,7 @@ The firmware has no cross-core way to publish code changes; other cores can keep
 **Category:** hazard · <span class="pill pill-planned">Single source</span>
 { .facts }
 
-**Build:** [E-M10 Mark II firmware 1.4, build 1400](../firmware/em10-ii-1400.md), [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Cameras:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md), [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
+**Build:** [OM-D E-M10 Mark II firmware 1.4](../cameras/em10-ii.md#firmware-em10-ii-1400), [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Cameras:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md), [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
 
 After a write through the uncached alias, write the D-cache back and invalidate the I-cache of the core that patched. For an entry another core may run, keep the patched bytes in one aligned 8-byte line, patch while no other core can be inside it, and pass that core's calls through; a base-image stub could also flush other cores.
 
@@ -28,4 +28,4 @@ After a write through the uncached alias, write the D-cache back and invalidate 
 - [fenykl firmware symbol table for E-M10 Mark II 1.4](../sources/fenykl.fwapi.md)
 - [Caduceus Discord — #dev-general](../sources/caduceus-discord.dev-general.md)
 
-[Canonical record](../../records/reference/hazards-em10-ii.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/reference/hazards-em10-ii.yaml) · Last reviewed 6 Dec 2026.

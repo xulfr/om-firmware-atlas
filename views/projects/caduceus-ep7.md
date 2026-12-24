@@ -19,49 +19,15 @@ The original Caduceus: HSLFX colour editing and 29 film looks for the PEN E-P7.
 
 </div>
 
-**Type:** mod · **Camera details:** [PEN E-P7](#for-ep7), [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.37](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37), 11 Dec 2026 · **Maintained by** [cakelesscoder](https://github.com/cakelesscoder)
+**Type:** mod · **Cameras:** [PEN E-P7](#for-ep7), [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.37](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37), 11 Dec 2026 · **Maintained by** [cakelesscoder](https://github.com/cakelesscoder)
 { .facts }
-
-## Cameras
-
-<div class="model-panel" markdown="1">
-
-### PEN E-P7 { #for-ep7 }
-
-[Before you install: risks and recovery](../../docs/before-you-install.md)
-
-**For this camera:** 19 features, including On-camera look editor (HSLFX), 29 film simulations and Colour mix and base curve.
-{ .card-for }
-
-**Get it:** [v0.37](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37), 11 Dec 2026 · [Install guide](https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/INSTALL.md)
-{ .card-get }
-
-[Mods and installation](../cameras/ep7.md) · [Test results](../research/ep7.md#evidence)
-
-</div>
-
-<div class="model-panel" markdown="1">
-
-### OM-D E-M10 Mark IV { #for-em10-iv }
-
-**For this camera:** No build for this camera in this repository. Caduceus's body survey includes the E-M10 IV in its firmware-signature comparisons for possible ports. hessius's separate port, Caduceus for E-M10 Mark IV, has a release for firmware 1.1.
-{ .card-for }
-
-**Get it:** No release for this camera yet.
-{ .card-get }
-
-[View the testing request](https://github.com/cakelesscoder/caduceus-ep7/issues/21){ .btn .btn-primary }
-
-[Mods and installation](../cameras/em10-iv.md) · [Test results](../research/em10-iv.md#evidence)
-
-</div>
-
 
 ![Eight film looks shown on four sample scenes](../../docs/assets/projects/caduceus-ep7/film-looks.jpg)
 { .hero-image }
 
 Eight Standard 1.2 looks, rendered by the Control Panel's preview. The preview approximates the camera; grain and halation are not drawn. *Caduceus for E-P7; CC0 sample photos.*
 { .image-caption }
+
 
 ## About
 
@@ -77,9 +43,44 @@ The author calls it beta and experimental: flashing modified firmware can crash 
 - One-press Live ND, faster grain saves, clean HDMI output and ISO Auto in movie M.
 - Ports to other bodies: an E-M10 Mark IV port needs a volunteer tester, and an E-M5 Mark III port needs a camera owner.
 
+## Cameras
+
+<div class="model-panel" markdown="1">
+
+### PEN E-P7 { #for-ep7 }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** 19 features, including On-camera look editor (HSLFX), 29 film simulations and Colour mix and base curve.
+{ .card-for }
+
+**Get it:** [v0.37](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37), 11 Dec 2026 · [Install guide](https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/INSTALL.md)
+{ .card-get }
+
+[Install a mod on this camera](../cameras/ep7.md) · [Research and tests](../cameras/ep7.md#research)
+
+</div>
+
+<div class="model-panel" markdown="1">
+
+### OM-D E-M10 Mark IV { #for-em10-iv }
+
+**For this camera:** No build for this camera in this repository. Caduceus's body survey includes the E-M10 IV in its firmware-signature comparisons for possible ports. hessius's separate port, Caduceus for E-M10 Mark IV, has a release for firmware 1.1.
+{ .card-for }
+
+**Get it:** No release for this camera yet.
+{ .card-get }
+
+[View the testing request](https://github.com/cakelesscoder/caduceus-ep7/issues/21){ .btn .btn-primary }
+
+[Install a mod on this camera](../cameras/em10-iv.md) · [Research and tests](../cameras/em10-iv.md#research)
+
+</div>
+
+
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -313,7 +314,7 @@ Make, preview and share looks in your browser, and export them for the camera or
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -325,233 +326,31 @@ Make, preview and share looks in your browser, and export them for the camera or
 - The notes say the update was camera-tested on an E-P7.
 - Re-released on 2026-12-12 so that Focus BKT moves the focus with Olympus lenses too (#84); the firmware screen still reads 0.37, so builds made before that date should be rebuilt and flashed again.
 
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.37)
-
 Beta. Known issue #66: in XPan (65:24) or 21:9, moving the Profile lever from COLOR or MONO back to the centre can freeze the camera (battery pull needed); switch to 4:3 first. High Res needs a tripod and merged files do not show in camera playback. The author warns that flashing can brick the camera; never flash an E-P7 build on another body.
 { .release-warning }
 
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus v0.36.1 (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.36.1)** · 29 Nov 2026
-{ .release-head }
-
-- The Halo dial's yellow side now works on looks with a plain Glow- bloom; every other halo renders as in v0.36.
-- A card saved with a yellow halo on such a look needs v0.36.1 or later; the Control Panel can still write for v0.34 to v0.36.
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.36.1)
-
-Beta. The maintainer's notes report emulator checks for this release, not a camera test. Known issue from v0.36, in XPan (65:24) moving the Profile lever from COLOR or MONO back to the centre can freeze the camera (battery pull needed); switch to 4:3 first. The author warns that flashing modified firmware can crash or brick the camera; never flash an E-P7 build on another body.
-{ .release-warning }
+PEN E-P7: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.37)
+{ .release-scope }
 
 </div>
 
-<div class="release-item" markdown="1">
+[All 15 releases](../releases/caduceus-ep7.md)
 
-**[Caduceus v0.36 (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.36)** · 29 Nov 2026
-{ .release-head }
-
-- Per-colour Hue on the camera now turns the same way as the Control Panel and the looks; Hue values set by hand before v0.36 must have their sign flipped.
-- Red-orange CineStill halation that also catches dim lights and reflections, with no slower worst case than v0.35.
-- Halo is one dial (yellow, off, red) and Standard 1.3 is the default look pack; the Control Panel warns when a look's saturation spans -5 and +5, which blanks its name on the Film page.
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.36)
-
-Beta. Known issue (#66), in XPan (65:24) moving the Profile lever from COLOR or MONO back to the centre can freeze the camera (battery pull needed); switch to 4:3 first. The release was briefly held while a flashing report was checked; the maintainer restored it, reporting that the build flashed once re-copied to the card. The author warns that flashing modified firmware can crash or brick the camera.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus v0.35 installer fix](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.35.1)** · 29 Nov 2026
-{ .release-head }
-
-- Builder only; firmware and card files are byte-identical to v0.35.
-- Downloads work on macOS Python without root certificates, with certificate checks kept on.
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.35.1)
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus v0.35 (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.35)** · 23 Nov 2026
-{ .release-head }
-
-- ISO or flash compensation on the front dial, and an ISO or exposure-compensation dial in M with a manual lens.
-- The colour wheel opened from the Shortcut button no longer flashes; Movie Extras rows show the right names.
-- Card files are unchanged from v0.34a.
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.35)
-
-Beta. Known issue, the full Colour Profile page does not show film names properly; pick films from the colour wheel in the Super Control Panel. The author warns that flashing modified firmware can crash or brick the camera; never flash an E-P7 build on another body.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus v0.34a (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.34a)** · 15 Nov 2026
-{ .release-head }
-
-- Halation now applies in brighter scenes.
-- Japanese labels when the camera is set to Japanese.
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.34a)
-
-Beta. The author warns that flashing modified firmware can crash or brick the camera; never flash an E-P7 build on another body.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus v0.34 (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.34)** · 15 Nov 2026
-{ .release-head }
-
-- A per-look colour matrix and base tone curve.
-- A Colour & Light editor on the camera and the Standard 1.2 looks.
-- Selectable 4K bitrate.
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.34)
-
-Beta. The author warns that flashing modified firmware can crash or brick the camera; never flash an E-P7 build on another body.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus v0.33a (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.33a)** · 15 Nov 2026
-{ .release-head }
-
-- Fixes a crash on the Colour Profile page; adds a crash report file.
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.33a)
-
-Beta. The author warns that flashing modified firmware can crash or brick the camera; never flash an E-P7 build on another body.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus v0.33 (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.33)** · 14 Nov 2026
-{ .release-head }
-
-- Grain about 1.85 times faster; halation needs half the work.
-- Clean start after a crash.
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.33)
-
-Beta. The author warns that flashing modified firmware can crash or brick the camera; never flash an E-P7 build on another body.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus v0.32b (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.32b)** · 14 Nov 2026
-{ .release-head }
-
-- Grain rewritten to be faster; Chinese labels reviewed.
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.32b)
-
-Beta. v0.33 reports a faint repeating grain pattern in this version; update if you installed it.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus v0.32 (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.32)** · 13 Nov 2026
-{ .release-head }
-
-- Split toning on any COLOR profile and two Extras pages.
-- The Standard 1.1 look pack, framing lines and Chinese labels.
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.32)
-
-Beta. The author warns that flashing modified firmware can crash or brick the camera; never flash an E-P7 build on another body.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus v0.32a (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.32a)** · 13 Nov 2026
-{ .release-head }
-
-- Fewer freezes with grain.
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.32a)
-
-Beta. Heavy effect stacks can still very occasionally stall the camera.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus v0.31d (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.31d)** · 11 Nov 2026
-{ .release-head }
-
-- The look's name is written into the JPEG's EXIF.
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.31d)
-
-Beta. The author warns that flashing modified firmware can crash or brick the camera; never flash an E-P7 build on another body.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus v0.31c (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.31c)** · 10 Nov 2026
-{ .release-head }
-
-- Effects locked to stills on the Movie and AP colour wheels; Muted reads 8-BIT LOG.
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.31c)
-
-Beta. The author warns that flashing modified firmware can crash or brick the camera; never flash an E-P7 build on another body.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus v0.31b (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.31b)** · 10 Nov 2026
-{ .release-head }
-
-- Fixes a crash on bright scenes with grain and halation.
-
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.31b)
-
-Beta. The author warns that flashing modified firmware can crash or brick the camera; never flash an E-P7 build on another body.
-{ .release-warning }
-
-</div>
-
-
-## Where to talk
-
-[Caduceus Discord](../community/caduceus-discord.md), [r/M43](../community/m43.md). For a reproducible bug, use the project's issue tracker.
-
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
-
-## Related work
-
-[Caduceus for E-M10 Mark IV](caduceus-em10-iv.md), [Caduceus for OM-3](caduceus-om3.md), [Olympus firmware research](oly-fw-analysis.md), [firmware-ep7 (phocean)](phocean-ep7.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 The latest release is v0.37 beta (2026-12-11, re-released 2026-12-12) for E-P7 firmware 1.1, a settings update mostly by piratenpanda with bracketing, High Res Shot and ND, spot metering at the AF target and manual-lens settings; its notes say it was camera-tested on an E-P7, with High Res and ND experimental. The changelog still lists the XPan freeze (#66) from v0.36, and v0.36 reversed the direction of hand-set Hue values. E-M10 IV is a research target here; hessius's separate port is released.
 
-- [E-M10 IV target needs physical-camera evidence](https://github.com/cakelesscoder/caduceus-ep7/issues/21) — needs evidence; owner: not assigned here.
+- [E-M10 IV target needs physical-camera evidence](https://github.com/cakelesscoder/caduceus-ep7/issues/21) (needs evidence)
+
+## Talk and report { #where-to-talk }
+
+Talk about it at [Caduceus Discord](../../docs/community.md#caduceus-discord), [r/M43](../../docs/community.md#m43). For a bug you can repeat, use the project's issue tracker.
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
+
+## Related work
+
+[Caduceus for E-M10 Mark IV](caduceus-em10-iv.md), [Caduceus for OM-3](caduceus-om3.md), [Olympus firmware research](oly-fw-analysis.md), [firmware-ep7 (phocean)](phocean-ep7.md)
 
 ## Sources and record
 
@@ -562,4 +361,4 @@ The latest release is v0.37 beta (2026-12-11, re-released 2026-12-12) for E-P7 f
 - [Caduceus v0.35 (beta)](../sources/ep7.v035.md)
 - [Caduceus E-P7 changelog at v0.36.1](../sources/ep7.changelog.md)
 
-[Canonical record](../../records/projects/caduceus-ep7.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/projects/caduceus-ep7.yaml) · Last reviewed 13 Dec 2026.

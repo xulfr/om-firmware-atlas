@@ -51,22 +51,26 @@ records:
     camera_ids:
     - camera.em1x
     status: released
+    themes: [film-looks]
     source_ref: source.em1xmod.readme
   - name: Six built-in looks
     summary: Astia, Portra 400, Classic Neg, Eterna, Polaroid and Cross Process.
     camera_ids:
     - camera.em1x
     status: released
+    themes: [film-looks]
     source_ref: source.em1xmod.readme
   - name: Longer video
     summary: Lifts the 29:59 limit. Recording still ends after five files of about 2 GB.
     camera_ids:
     - camera.em1x
     status: released
+    themes: [video]
     source_ref: source.em1xmod.readme
   - name: Focus stacking with more lenses
     summary: Removes the lens check; experimental.
     camera_ids:
     - camera.em1x
     status: testing
+    themes: [focus-stacking]
     source_ref: source.em1xmod.readme

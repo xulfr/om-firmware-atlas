@@ -8,7 +8,7 @@ Firmware mod for the original OM-D E-M10 with 18 film looks, a colour wheel, per
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om10mi-mods.yaml](../../../records/projects/om10mi-mods.yaml) | Project scope, related work and contribution destination | 8,516 | ~2,129 |
+| [om10mi-mods.yaml](../../../records/projects/om10mi-mods.yaml) | Project scope, related work and contribution destination | 8,713 | ~2,179 |
 | [om10mi-mods.yaml](../../../records/releases/om10mi-mods.yaml) | Releases, newest first, with install details and warnings | 4,156 | ~1,039 |
 | [om10mi-mods.yaml](../../../records/sources/om10mi-mods.yaml) | Find the relevant source/observation ID; use bounded reads | 8,216 | ~2,054 |
 | [om10mi-mods.yaml](../../../records/evidence/om10mi-mods.yaml) | Find the relevant source/observation ID; use bounded reads | 7,605 | ~1,902 |

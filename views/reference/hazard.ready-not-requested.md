@@ -7,7 +7,7 @@ A section's copy or load-request bit can be set before its constructors run.
 **Category:** hazard · <span class="pill pill-alpha">Disputed</span>
 { .facts }
 
-**Build:** [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md), [om3 firmware 1.1, build 1100](../firmware/om3-1100.md) · **Cameras:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md), [OM SYSTEM OM-3](../cameras/om3.md)
+**Build:** [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100), [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100) · **Cameras:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md), [OM SYSTEM OM-3](../cameras/om3.md)
 
 Test the word the firmware's own wait uses: OM-5 Mark II 0xa26e2694, not 0xa26e2698; OM-3 0xa32de58c, not 0xa32de590, which the loader sets whatever the copy returned.
 
@@ -32,4 +32,4 @@ Test the word the firmware's own wait uses: OM-5 Mark II 0xa26e2694, not 0xa26e2
 - [OM-Emu study of Caduceus OM-3](../sources/emu.caduceus-om3.md)
 - [OM-5 Mark II firmware, startup, updates and recovery](../sources/omkit.firmware.md)
 
-[Canonical record](../../records/reference/hazards-sections.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/reference/hazards-sections.yaml) · Last reviewed 18 Nov 2026.

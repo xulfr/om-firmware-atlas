@@ -8,7 +8,7 @@ A pre-release development package first failed to flash, then worked, then boot-
 
 **Camera:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md) · **Project:** [Caduceus for OM-5](../projects/caduceus-om5.md)
 
-**Firmware:** [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md) · **Mod build:** dev-0565540a
+**Firmware:** [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) · **Mod build:** dev-0565540a
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-5+%C2%B7+dev-0565540a)
 
@@ -33,4 +33,4 @@ First flash with an unchecked card copy failed. The owner checked the card file'
 
 - [Mark II dev package 0565540a camera report](../sources/om5.dev0565.md)
 
-[Canonical record](../../records/evidence/caduceus-om5.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/evidence/caduceus-om5.yaml) · Last reviewed 20 Nov 2026.

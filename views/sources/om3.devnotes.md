@@ -14,4 +14,4 @@ Addresses, hooks and test history for the OM-3 1.1 port, with camera-proven site
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 2 Dec 2026.

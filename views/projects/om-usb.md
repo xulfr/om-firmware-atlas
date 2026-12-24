@@ -20,8 +20,18 @@ PC control of a PEN E-P7 over USB, by hand, by script or with an AI assistant.
 
 </div>
 
-**Type:** mod · **Camera details:** [PEN E-P7](#for-ep7) · **Latest release:** [v1.0](https://github.com/r-hg/om-usb/releases/tag/v1.0), 19 Dec 2026 · **Maintained by** [r-hg](https://github.com/r-hg)
+**Type:** mod · **Cameras:** [PEN E-P7](#for-ep7) · **Latest release:** [v1.0](https://github.com/r-hg/om-usb/releases/tag/v1.0), 19 Dec 2026 · **Maintained by** [r-hg](https://github.com/r-hg)
 { .facts }
+
+## About
+
+om-usb adds two USB commands to the stock E-P7 1.1 firmware and pairs them with a Windows program. The camera leaves its USB screen and runs the normal shooting app while the link stays open, so the camera's own buttons and the PC work at the same time.
+
+No firmware is distributed. A builder applies an edit list to the maker's own download and checks the result. A separate tool merges om-usb into another E-P7 mod; the project says no merged build has run on a camera yet.
+
+The porting guide sets out the work in stages with a test for each, and maps where the hooks appear to be in the OM-5 1.2, E-M5 Mark III 1.7, E-M1 Mark II 3.7, E-M1 Mark III 1.6 and E-M1X 2.4. Those maps are static matches; nobody has built a port.
+
+The README credits Caduceus for the E-P7 for four edits (15 bytes) and routine names, and OMKit for the USB test loop design.
 
 ## Cameras
 
@@ -37,24 +47,14 @@ PC control of a PEN E-P7 over USB, by hand, by script or with an AI assistant.
 **Get it:** [v1.0](https://github.com/r-hg/om-usb/releases/tag/v1.0), 19 Dec 2026 · [Install guide](https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/GUIDE.md)
 { .card-get }
 
-[Mods and installation](../cameras/ep7.md) · [Test results](../research/ep7.md#evidence)
+[Install a mod on this camera](../cameras/ep7.md) · [Research and tests](../cameras/ep7.md#research)
 
 </div>
 
 
-## About
-
-om-usb adds two USB commands to the stock E-P7 1.1 firmware and pairs them with a Windows program. The camera leaves its USB screen and runs the normal shooting app while the link stays open, so the camera's own buttons and the PC work at the same time.
-
-No firmware is distributed. A builder applies an edit list to the maker's own download and checks the result. A separate tool merges om-usb into another E-P7 mod; the project says no merged build has run on a camera yet.
-
-The porting guide sets out the work in stages with a test for each, and maps where the hooks appear to be in the OM-5 1.2, E-M5 Mark III 1.7, E-M1 Mark II 3.7, E-M1 Mark III 1.6 and E-M1X 2.4. Those maps are static matches; nobody has built a port.
-
-The README credits Caduceus for the E-P7 for four edits (15 bytes) and routine names, and OMKit for the USB test loop design.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -144,7 +144,7 @@ Planned for 1.1. In 1.0 a person turns the mode dial, and every update needs a f
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -155,23 +155,27 @@ Planned for 1.1. In 1.0 a person turns the mode dial, and every update needs a f
 - Buttons, menus, live view, screen copies, settings and photos over USB, from an app, a script or an AI assistant.
 - Includes a simulator, a merge tool for other E-P7 mods and a porting guide with maps for five other cameras.
 
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=om-usb+%C2%B7+v1.0)
-
 Build it yourself from the official 1.1 file. It changes the camera's firmware, which can permanently damage a camera, and it was tested on one E-P7 only. Pulling the cable while connected restarts the camera. The PC cannot change the shooting mode, open playback or start a video.
 { .release-warning }
+
+PEN E-P7: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=om-usb+%C2%B7+v1.0)
+{ .release-scope }
 
 </div>
 
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+First release, 1.0 (firmware build U5f), on 2026-12-19 for the E-P7 on firmware 1.1. The project reports camera tests on one E-P7 and one Windows 11 PC and calls itself lightly tested. No other camera has a build.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[Caduceus for E-P7](caduceus-ep7.md), [OMKit](omkit.md), [OM-Emu](om-emu.md), [Oly Firmware Notes and Mods (E-M5 Mark III)](em5-iii-notes.md), [Caduceus for OM-5](caduceus-om5.md), [Caduceus for OM-3](caduceus-om3.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-First release, 1.0 (firmware build U5f), on 2026-12-19 for the E-P7 on firmware 1.1. The project reports camera tests on one E-P7 and one Windows 11 PC and calls itself lightly tested. No other camera has a build.
+[Caduceus for E-P7](caduceus-ep7.md), [OMKit](omkit.md), [OM-Emu](om-emu.md), [Oly Firmware Notes and Mods (E-M5 Mark III)](em5-iii-notes.md), [Caduceus for OM-5](caduceus-om5.md), [Caduceus for OM-3](caduceus-om3.md)
 
 ## Sources and record
 
@@ -184,4 +188,4 @@ First release, 1.0 (firmware build U5f), on 2026-12-19 for the E-P7 on firmware 
 - [om-usb automation guide](../sources/om-usb.automation.md)
 - [om-usb 1.0 release notes](../sources/om-usb.v10.md)
 
-[Canonical record](../../records/projects/om-usb.yaml) · Substantively reviewed: 2026-12-19.
+[Canonical record](../../records/projects/om-usb.yaml) · Last reviewed 19 Dec 2026.

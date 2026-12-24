@@ -6,7 +6,7 @@ The release is known to be partly broken; an early positive owner report was wit
 
 **Camera:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md) · **Project:** [Caduceus for OM-5](../projects/caduceus-om5.md)
 
-**Firmware:** [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md) · **Mod build:** v0.2.0-alpha1
+**Firmware:** [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) · **Mod build:** v0.2.0-alpha1
 
 The owner reports v0.2.0-alpha1 as partly broken (2026-12-13), withdrawing an overall positive report of 20 November.
 
@@ -29,4 +29,4 @@ The owner reports v0.2.0-alpha1 as partly broken (2026-12-13), withdrawing an ov
 
 - [Mark II v0.2.0-alpha1 release notes](../sources/om5.v020-alpha1.md)
 
-[Canonical record](../../records/capabilities/om5-ii/om5-ii-v020-alpha1-overall.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/capabilities/om5-ii/om5-ii-v020-alpha1-overall.yaml) · Last reviewed 13 Dec 2026.

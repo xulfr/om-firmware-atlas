@@ -14,4 +14,4 @@ Early test version with new Picture Mode pages; the maintainer reports camera te
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 24 Nov 2026.

@@ -19,8 +19,27 @@ Looks and a full colour editor for the OM-5 Mark II. Experimental.
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii) · **Latest release:** [v0.3.0-alpha1 (pre-release)](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1), 22 Dec 2026 · **Maintained by** [xulfr](https://github.com/xulfr)
+**Type:** mod · **Cameras:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii) · **Latest release:** [v0.3.0-alpha1 (pre-release)](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1), 22 Dec 2026 · **Maintained by** [xulfr](https://github.com/xulfr)
 { .facts }
+
+![The OM-5 Mark II Picture Mode screen showing Color Profile 2 with the look Portra 160](../../docs/assets/projects/caduceus-om5/picture-mode-look.png)
+{ .hero-image }
+
+A look's name on the Picture Mode screen. *Caduceus for OM-5 website.*
+{ .image-caption }
+
+
+## About
+
+Caduceus for OM-5 adds Studio, a full-screen recipe editor, to the OM-5 Mark II, with recipes for colour and monochrome and grain, halation, glow and clarity in the photo.
+
+It runs on OMKit. OMKit's loader patch is flashed once and everything else is files on the SD card.
+
+This is an experimental alpha. A frozen camera does not restart itself and needs its battery taken out. There is no working version for the original OM-5. Read the project's safety page before anything else.
+
+### What it's working towards
+
+- Feedback on v0.3.0-alpha1 from owners other than the developer.
 
 ## Cameras
 
@@ -34,7 +53,7 @@ Looks and a full colour editor for the OM-5 Mark II. Experimental.
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/om5.md) · [Test results](../research/om5.md#evidence)
+[Install a mod on this camera](../cameras/om5.md) · [Research and tests](../cameras/om5.md#research)
 
 </div>
 
@@ -50,32 +69,14 @@ Looks and a full colour editor for the OM-5 Mark II. Experimental.
 **Get it:** [v0.3.0-alpha1 (pre-release)](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1), 22 Dec 2026 · [Install guide](https://github.com/xulfr/caduceus-om5/blob/main/docs/INSTALL-OMKIT.md)
 { .card-get }
 
-[Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)
+[Install a mod on this camera](../cameras/om5-ii.md) · [Research and tests](../cameras/om5-ii.md#research)
 
 </div>
 
 
-![The OM-5 Mark II Picture Mode screen showing Color Profile 2 with the look Portra 160](../../docs/assets/projects/caduceus-om5/picture-mode-look.png)
-{ .hero-image }
-
-A look's name on the Picture Mode screen. *Caduceus for OM-5 website.*
-{ .image-caption }
-
-## About
-
-Caduceus for OM-5 adds Studio, a full-screen recipe editor, to the OM-5 Mark II, with recipes for colour and monochrome and grain, halation, glow and clarity in the photo.
-
-It runs on OMKit. OMKit's loader patch is flashed once and everything else is files on the SD card.
-
-This is an experimental alpha. A frozen camera does not restart itself and needs its battery taken out. There is no working version for the original OM-5. Read the project's safety page before anything else.
-
-### What it's working towards
-
-- Feedback on v0.3.0-alpha1 from owners other than the developer.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -228,7 +229,7 @@ The hue page of the colour editor. *Caduceus for OM-5 website.*
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -238,60 +239,32 @@ The hue page of the colour editor. *Caduceus for OM-5 website.*
 - Studio, a recipe editor on the camera, on OMKit's loader and run from the SD card.
 - Grain, halation, glow and clarity in the photo.
 
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-5+%C2%B7+v0.3.0-alpha1)
-
 Experimental alpha, run on one camera. A frozen camera does not restart itself; take the battery out. For E148 firmware 1.1 only.
 { .release-warning }
 
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus OM-5 Mark II v0.2.0-alpha1](https://github.com/xulfr/caduceus-om5/releases/tag/v0.2.0-alpha1)** <span class="pill pill-alpha">Pre-release</span> · 20 Nov 2026
-{ .release-head }
-
-- Black and White points, split-tone controls and live-view updates without a half-press.
-- Picture Mode stays open 30 seconds; startup guard on the gamma hook after an intermittent boot loop on a development build.
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-5+%C2%B7+v0.2.0-alpha1)
-
-Known to be partly broken (owner, 2026-12-13); the early report that it worked was withdrawn and what fails is not yet written up. For E148 firmware 1.1. Verify the file on the card against the checksum in the release notes.
-{ .release-warning }
+OM-5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-5+%C2%B7+v0.3.0-alpha1)
+{ .release-scope }
 
 </div>
 
-<div class="release-item" markdown="1">
+[All 3 releases](../releases/caduceus-om5.md)
 
-**[Caduceus OM-5 Mark II v0.1.0-alpha12](https://github.com/xulfr/caduceus-om5/releases/tag/v0.1.0-alpha12)** <span class="pill pill-alpha">Pre-release</span> · 16 Nov 2026
-{ .release-head }
-
-- Restores the Monochrome Color Filter graphic.
-- The owner reports that the alpha12 checks were completed, without a step-by-step record.
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-5+%C2%B7+v0.1.0-alpha12)
-
-Experimental. The installer keeps its experimental-build acknowledgement; installing can leave a camera unable to start.
-{ .release-warning }
-
-</div>
-
-
-## Where to talk
-
-[Caduceus Discord](../community/caduceus-discord.md), [r/M43](../community/m43.md). For a reproducible bug, use the project's issue tracker.
-
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
-
-## Related work
-
-[Caduceus for OM-3](caduceus-om3.md), [Caduceus for E-P7](caduceus-ep7.md), [Olympus firmware research](oly-fw-analysis.md), [OM-Emu](om-emu.md), [OMKit](omkit.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 v0.3.0-alpha1 is the current release: Caduceus Studio on OMKit, run from the SD card, for the OM-5 Mark II only. It is an alpha that has run on one camera, the owner's. The earlier flashed builds are superseded; v0.2.0-alpha1 was reported partly broken on 2026-12-13.
 
-- [OM-5 Mark II flash space near capacity (#other-firmware 20 Nov, Xulfer): [observed] stock firmware space reported almost completely full, motivating SD-card payload loading.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — open; owner: xulfr.
-- [Unverified cross-body OM-5 Mark II firmware report (#other-firmware 20 Nov, Xulfer): [unverified lead] second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — needs evidence; owner: not assigned here.
+- [OM-5 Mark II flash space near capacity (#other-firmware 20 Nov, Xulfer): [observed] stock firmware space reported almost completely full, motivating SD-card payload loading.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> (open)
+- [Unverified cross-body OM-5 Mark II firmware report (#other-firmware 20 Nov, Xulfer): [unverified lead] second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> (needs evidence)
+
+## Talk and report { #where-to-talk }
+
+Talk about it at [Caduceus Discord](../../docs/community.md#caduceus-discord), [r/M43](../../docs/community.md#m43). For a bug you can repeat, use the project's issue tracker.
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
+
+## Related work
+
+[Caduceus for OM-3](caduceus-om3.md), [Caduceus for E-P7](caduceus-ep7.md), [Olympus firmware research](oly-fw-analysis.md), [OM-Emu](om-emu.md), [OMKit](omkit.md)
 
 ## Sources and record
 
@@ -312,4 +285,4 @@ v0.3.0-alpha1 is the current release: Caduceus Studio on OMKit, run from the SD 
 - [Caduceus OM-5 Mark II v0.3.0-alpha1 release notes](../sources/om5.v030-alpha1.md)
 - [Caduceus Discord — #other-firmware](../sources/caduceus-discord.other-firmware.md)
 
-[Canonical record](../../records/projects/caduceus-om5.yaml) · Substantively reviewed: 2026-12-22.
+[Canonical record](../../records/projects/caduceus-om5.yaml) · Last reviewed 22 Dec 2026.

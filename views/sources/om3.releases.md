@@ -14,4 +14,4 @@ Release notes through v0.41.1 and its SD card edition v0.41.1-sd (2026-12-12). v
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 13 Dec 2026.

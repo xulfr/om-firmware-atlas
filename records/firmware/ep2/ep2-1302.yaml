@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.ep2-1302
-  title: E-P2 firmware 1.3, build 1302
+  title: PEN E-P2 firmware 1.3
   summary: Stock update file OLY_E_070_1302_0000_0000.BIN.
   source_refs:
   - source.penep.hashes

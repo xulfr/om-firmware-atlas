@@ -14,4 +14,4 @@ Version history through 94, the known limits of 94 and the User Hue reset on eac
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Last reviewed 25 Nov 2026.

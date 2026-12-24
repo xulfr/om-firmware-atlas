@@ -14,4 +14,4 @@ Running custom image-DSP kernels on E-M10 Mark II 1.4 via CPU1 setup wrapper at 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fenykl.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/fenykl.yaml) · Last reviewed 6 Dec 2026.

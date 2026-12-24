@@ -5,12 +5,10 @@
 Model E146
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/om1-ii.md)
-
-<span id="features"></span><span id="projects"></span>
-
+<section class="camera-view" id="install" data-view markdown="1">
 
 There is no finished firmware release to download for this camera yet. [See what is being worked on](#in-development).
 
@@ -21,3 +19,74 @@ There is no finished firmware release to download for this camera yet. [See what
 Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
 
 [Full project details](../projects/om-startrack.md#for-om1-ii)
+
+
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothing is possible.
+
+## Firmware and platform { #platform }
+
+### OM-1 Mark II firmware 1.3 { #firmware-om1-ii-1300 }
+
+Stock OM-1 Mark II 1.3 firmware referenced in cross-body comparisons and Discord platform analysis.
+
+- **Internal build:** 1300
+- **Container SHA-256:** `f60b5bbd305e67caf5d1b5e80eb426f6d911de244abb3aaa68f420ef61e05449`
+- **Identity:** Advertised version 1.3 (E_146 1300) from upstream comparison notes; SHA-256 of OLY_E_146_1300_0000_0000.BIN as published independently by two of the cited projects. Not hashed by the Atlas.
+
+#### Platform
+
+| | Value | Status |
+|---|---|---|
+| [Main CPU](../reference/om1-ii-1300.main-cpu.md) | MN103/AM33-2, 4 cores (CPU0 to CPU3) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [ARM co-processor](../reference/om1-ii-1300.arm-coprocessor.md) | 2x Cortex-A53, 64-bit Linux 4.14.222 (~82 MiB RAM) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [SoC identifier](../reference/om1-ii-1300.soc-id.md) | ntcj,nep1 (Nuvoton Technology Corp. Japan, ex-Panasonic) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Subject-detection / AI block](../reference/om1-ii-1300.subject-accelerator.md) | CPU3 tasks driving dedicated NPU / deep-learning block (~9 MB nets) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Graphics / display GPU](../reference/om1-ii-1300.gpu.md) | Present (used for slideshows and thumbnails) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Video encoder blocks](../reference/om1-ii-1300.video-encoders.md) | 3 identical encoders (2 paired above 4096 px width) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+
+
+## Projects and repositories
+
+- [OM-Emu](../projects/om-emu.md#for-om1-ii) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [Historical manual update research](../projects/manual-update.md#for-om1-ii) · [Repository or project home](https://github.com/iKenndac/om-1-manual-firmware-install)
+- [OM Startrack](../projects/om-startrack.md#for-om1-ii) · [Repository or project home](https://github.com/kingoflolz/om-startrack)
+
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### OM-1 Mark II firmware 1.3: 4 addresses
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [Main CPU code base](../reference/om1-ii-1300.main-code-base.md) | `0x60021020` | Layout | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Memory PLL frequency table](../reference/om1-ii-1300.memory-pll-table.md) | `0x600841ed` | Table | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Dual video-encoder pairing routine](../reference/om1-ii-1300.video-encoder-pair.md) | `0x617639da` | Function | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Memory controller clock register](../reference/om1-ii-1300.memory-clock-reg.md) | `0x9880050c` | Data | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+
+</div>
+
+## Sources and record
+
+- [Body comparison](../sources/em5n.comparison.md)
+- [oly-truepic-harness camera compatibility survey](../sources/harness.compatibility.md)
+
+[Canonical record](../../records/cameras/om1-ii.yaml) · Last reviewed 6 Dec 2026.
+
+</section>

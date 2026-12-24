@@ -102,6 +102,83 @@
     finder.hidden = false;
   });
 
+  /* A camera page holds two views, Install and Research. Show one at a time, and open the one a link points into. */
+  var views = Array.from(document.querySelectorAll('[data-view]'));
+  if (views.length) {
+    var tabs = Array.from(document.querySelectorAll('.view-switch a'));
+    function targetOf(link) { return document.getElementById(decodeURIComponent(link.hash.slice(1))); }
+    function showView(view) {
+      views.forEach(function (other) { other.hidden = other !== view; });
+      tabs.forEach(function (tab) {
+        if (targetOf(tab) === view) tab.setAttribute('aria-current', 'true'); else tab.removeAttribute('aria-current');
+      });
+      document.querySelectorAll('.doc-toc a').forEach(function (link) {
+        var target = targetOf(link);
+        link.parentElement.hidden = !!target && !view.contains(target);
+      });
+    }
+    function followHash() {
+      var target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      var view = target && target.closest('[data-view]');
+      showView(view || views[0]);
+      if (view && target !== view) target.scrollIntoView();
+    }
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function (event) {
+        event.preventDefault();
+        if (location.hash !== tab.hash) history.pushState(null, '', tab.hash);
+        showView(targetOf(tab));
+      });
+    });
+    window.addEventListener('hashchange', followHash);
+    window.addEventListener('popstate', followHash);
+    followHash();
+  }
+
+  /* Filters. A bar names the block it filters. Table rows are matched by their column headings, cards by data attributes,
+     and a whole group by its own data attribute. Groups with nothing left are hidden. */
+  document.querySelectorAll('[data-filter]').forEach(function (bar) {
+    var scope = document.getElementById(bar.dataset.filter);
+    if (!scope) return;
+    var field = bar.querySelector('[data-filter-text]');
+    var selects = Array.from(bar.querySelectorAll('[data-filter-by]'));
+    var status = bar.querySelector('[data-filter-status]');
+    var groups = Array.from(scope.querySelectorAll('[data-filter-group]'));
+    var items = Array.from(scope.querySelectorAll('[data-filter-item], tbody tr')).map(function (element) {
+      var values = {};
+      var table = element.closest('table');
+      selects.forEach(function (select) {
+        var name = select.dataset.filterBy;
+        var group = element.closest('[data-filter-group]');
+        var column = table ? Array.from(table.tHead.rows[0].cells).findIndex(function (cell) { return cell.textContent.trim().toLowerCase() === name; }) : -1;
+        values[name] = element.dataset[name] ? element.dataset[name].split('|')
+          : column >= 0 ? element.cells[column].textContent.trim().split(', ')
+          : group && group.dataset[name] ? [group.dataset[name]] : [];
+      });
+      return { element: element, text: element.textContent.toLowerCase(), values: values };
+    });
+    function filter() {
+      var words = field.value.toLowerCase().split(/\s+/).filter(Boolean);
+      var count = 0;
+      items.forEach(function (item) {
+        var keep = words.every(function (word) { return item.text.includes(word); }) && selects.every(function (select) {
+          return !select.value || item.values[select.dataset.filterBy].includes(select.value);
+        });
+        item.element.hidden = !keep;
+        if (keep) count++;
+      });
+      groups.forEach(function (group) {
+        group.hidden = !group.querySelector('tbody tr:not([hidden]), [data-filter-item]:not([hidden])');
+      });
+      var active = words.length || selects.some(function (select) { return select.value; });
+      status.textContent = !active ? '' : count ? count + ' of ' + items.length + ' shown' : 'Nothing matches. Try fewer words or another choice.';
+    }
+    field.addEventListener('input', filter);
+    selects.forEach(function (select) { select.addEventListener('change', filter); });
+    bar.hidden = false;
+    filter();
+  });
+
   /* Wide tables scroll inside a rounded frame instead of stretching the page. */
   document.querySelectorAll('.prose table').forEach(function (table) {
     if (table.parentElement.classList.contains('table-wrap')) return;
@@ -149,9 +226,8 @@
     var modelCards = Array.from(models.querySelectorAll('article'));
     var searchResults = dialog.querySelector('.search-results');
     var resultKinds = {
-      cameras: 'Camera', research: 'Camera research', projects: 'Project or tool',
-      firmware: 'Firmware', reference: 'Reference', evidence: 'Test evidence',
-      capabilities: 'Feature claim', sources: 'Source', community: 'Community'
+      cameras: 'Camera', mods: 'Mods', research: 'Research', projects: 'Project or tool', releases: 'Release history',
+      reference: 'Reference', evidence: 'Test result', capabilities: 'Claim', sources: 'Source'
     };
 
     function showModelMatches() {
@@ -180,7 +256,7 @@
 
     /* The search plugin lists every page and section that contains any word, by text score alone. Put titles that
        match the query first, then guides, cameras and projects above individual records. Show one entry per page. */
-    var pageRank = { cameras: 0, projects: 0, research: 1, community: 1, firmware: 2, capabilities: 2, evidence: 3, reference: 3, sources: 4 };
+    var pageRank = { cameras: 0, mods: 0, projects: 0, research: 1, capabilities: 2, evidence: 3, reference: 3, releases: 4, sources: 4, library: 5, repos: 5 };
     var SHOWN = 12;
     var CONSIDERED = 150;
     var stopWords = ['the', 'and', 'for', 'how', 'can', 'what', 'with', 'from', 'my', 'to', 'a', 'on', 'in', 'of', 'do', 'i', 'is'];
@@ -197,10 +273,10 @@
           article: article, path: path, order: order, section: section, whole: !new URL(link.href).hash,
           kind: section ? resultKinds[section] : /\/knowledge\//.test(path) ? 'Guide' : '',
           titled: words.length && words.every(function (word) { return title.includes(' ' + word); }) ? 0 : 1,
-          rank: section ? pageRank[section] : 0
+          rank: section in pageRank ? pageRank[section] : 0
         };
       }).filter(function (entry) {
-        var keep = entry.section !== 'showcases' && entry.order < CONSIDERED;
+        var keep = entry.order < CONSIDERED;
         if (!keep) entry.article.remove();
         return keep;
       });
@@ -246,7 +322,8 @@
 
     input.addEventListener('input', showAnswers);
     input.addEventListener('input', showModelMatches);
-    dialog.addEventListener('click', function (event) { if (event.target === dialog) dialog.close(); });
+    /* A result can be a section of this same page, so close on a followed link too. */
+    dialog.addEventListener('click', function (event) { if (event.target === dialog || event.target.closest('a')) dialog.close(); });
     dialog.querySelector('.search-close').addEventListener('click', function () { dialog.close(); });
     dialog.querySelector('form').addEventListener('submit', function (event) {
       event.preventDefault();

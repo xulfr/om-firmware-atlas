@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.ep3-1600
-  title: E-P3 firmware 1.6, build 1600
+  title: PEN E-P3 firmware 1.6
   summary: Stock update file OLY_E_085_1600_0000_0000.BIN.
   source_refs:
   - source.penep.hashes

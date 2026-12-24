@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.om5-ii-1100
-  title: om5-ii firmware 1.1, build 1100
+  title: OM-5 Mark II firmware 1.1
   summary: Stock update file OLY_E_148_1100_0000_0000.BIN, 90,832,896 bytes, with its SHA-256 from OMKit's pinned manifest.
   source_refs:
   - source.om5.readme

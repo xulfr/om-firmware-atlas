@@ -14,4 +14,4 @@ SHA-256 of each vendor update file the lab uses. They match the seven digests ot
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/emu.yaml) · Last reviewed 23 Dec 2026.

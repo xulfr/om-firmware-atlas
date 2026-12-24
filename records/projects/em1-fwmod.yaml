@@ -50,28 +50,33 @@ records:
     camera_ids:
     - camera.em1
     status: released
+    themes: [focus-stacking]
     source_ref: source.em1fwmod.readme
   - name: Higher 1080p bitrate
     summary: Raises the Fine limit from 24 to 75 Mbps.
     camera_ids:
     - camera.em1
     status: released
+    themes: [video]
     source_ref: source.em1fwmod.readme
   - name: Assignable arrow buttons
     summary: The right and down buttons take any of 29 functions.
     camera_ids:
     - camera.em1
     status: released
+    themes: [controls]
     source_ref: source.em1fwmod.readme
   - name: Battery voltage over USB
     summary: Lets the companion app show the battery as a percentage.
     camera_ids:
     - camera.em1
     status: released
+    themes: [computer]
     source_ref: source.em1fwmod.readme
   - name: Longer video
     summary: Removes the 29:59 timer; the 4 GB file limit stays. The longer recording itself is unconfirmed.
     camera_ids:
     - camera.em1
     status: testing
+    themes: [video]
     source_ref: source.em1fwmod.readme

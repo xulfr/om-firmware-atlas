@@ -14,4 +14,4 @@ Payload load address and size, the stock file identity, the main-code-01 run add
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fovea.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/fovea.yaml) · Last reviewed 6 Dec 2026.

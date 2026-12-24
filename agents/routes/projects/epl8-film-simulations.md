@@ -8,7 +8,7 @@ Turns the 14 Art Filters of the E-PL8 on 1.1 into film looks and adds instant-fi
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [epl8-film-simulations.yaml](../../../records/projects/epl8-film-simulations.yaml) | Project scope, related work and contribution destination | 2,696 | ~674 |
+| [epl8-film-simulations.yaml](../../../records/projects/epl8-film-simulations.yaml) | Project scope, related work and contribution destination | 2,750 | ~688 |
 | [epl8-film-simulations.yaml](../../../records/sources/epl8-film-simulations.yaml) | Find the relevant source/observation ID; use bounded reads | 704 | ~176 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

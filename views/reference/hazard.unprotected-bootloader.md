@@ -7,7 +7,7 @@ On the OM-5 Mark II the bootloader region is neither read- nor write-protected a
 **Category:** hazard · <span class="pill pill-draft">Draft, unverified (Discord)</span>
 { .facts }
 
-**Build:** [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md) · **Cameras:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md)
+**Build:** [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) · **Cameras:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md)
 
 [observed] Keep all flash and update writes strictly out of the bootloader range; boot ROM access for bricked recovery is unknown.
 
@@ -25,4 +25,4 @@ On the OM-5 Mark II the bootloader region is neither read- nor write-protected a
 
 - [Caduceus Discord — #central-repo](../sources/caduceus-discord.central-repo.md)
 
-[Canonical record](../../records/reference/hazards-sections.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/reference/hazards-sections.yaml) · Last reviewed 6 Dec 2026.

@@ -14,4 +14,4 @@ Install steps, troubleshooting and restoring stock 3.1.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-pen-f.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/caduceus-pen-f.yaml) · Last reviewed 23 Dec 2026.

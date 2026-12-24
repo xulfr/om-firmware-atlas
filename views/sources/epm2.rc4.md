@@ -14,4 +14,4 @@ Adds a signed and notarised macOS installer and resets settings on stock restore
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-22.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 22 Nov 2026.

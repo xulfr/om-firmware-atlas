@@ -14,4 +14,4 @@ Findings about E-M5 firmware 2.3, USB, live view and firmware updates, with risk
 
 ## Sources and record
 
-[Canonical record](../../records/sources/mark-one.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/mark-one.yaml) · Last reviewed 23 Dec 2026.

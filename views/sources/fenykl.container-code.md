@@ -14,4 +14,4 @@ Block header layout, type and model signatures, scrambling and the checksum rule
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fenykl.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/fenykl.yaml) · Last reviewed 2 Dec 2026.

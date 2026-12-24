@@ -16,8 +16,16 @@ Six looks, longer video and wider focus stacking for the OM-D E-M1X.
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M1X](#for-em1x) · **Latest release:** [v2.3.0](https://github.com/bk2gf59w5d-ui/em1x-mod/releases/tag/v2.3.0), 13 Dec 2026 · **Maintained by** [bk2gf59w5d-ui](https://github.com/bk2gf59w5d-ui)
+**Type:** mod · **Cameras:** [OM-D E-M1X](#for-em1x) · **Latest release:** [v2.3.0](https://github.com/bk2gf59w5d-ui/em1x-mod/releases/tag/v2.3.0), 13 Dec 2026 · **Maintained by** [bk2gf59w5d-ui](https://github.com/bk2gf59w5d-ui)
 { .facts }
+
+## About
+
+The Stage13 build adds Astia, Portra 400, Classic Neg, Eterna, Polaroid and Cross Process looks, lifts the 29:59 video limit and removes the lens check for focus stacking.
+
+Version 2.3.0 adds a second patch with eight switchable look slots on a custom button and a 65:24 frame.
+
+The builder downloads the official 2.4 file, checks it and makes the update on your computer. The documentation is in Chinese.
 
 ## Cameras
 
@@ -33,22 +41,14 @@ Six looks, longer video and wider focus stacking for the OM-D E-M1X.
 **Get it:** [v2.3.0](https://github.com/bk2gf59w5d-ui/em1x-mod/releases/tag/v2.3.0), 13 Dec 2026 · [Install guide](https://github.com/bk2gf59w5d-ui/em1x-mod/blob/main/docs/INSTALL.md)
 { .card-get }
 
-[Mods and installation](../cameras/em1x.md) · [Test results](../research/em1x.md#evidence)
+[Install a mod on this camera](../cameras/em1x.md) · [Research and tests](../cameras/em1x.md#research)
 
 </div>
 
 
-## About
-
-The Stage13 build adds Astia, Portra 400, Classic Neg, Eterna, Polaroid and Cross Process looks, lifts the 29:59 video limit and removes the lens check for focus stacking.
-
-Version 2.3.0 adds a second patch with eight switchable look slots on a custom button and a 65:24 frame.
-
-The builder downloads the official 2.4 file, checks it and makes the update on your computer. The documentation is in Chinese.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -102,7 +102,7 @@ Removes the lens check; experimental.
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -112,20 +112,24 @@ Removes the lens check; experimental.
 - Eight switchable look slots on a custom button
 - 65:24 frame from the 3:2 menu entry
 
-OM-D E-M1X · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1X+%C2%B7+stock+firmware%3A+&package=E-M1X+Stage13+%C2%B7+v2.3.0)
+OM-D E-M1X: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1X+%C2%B7+stock+firmware%3A+&package=E-M1X+Stage13+%C2%B7+v2.3.0)
+{ .release-scope }
 
 </div>
 
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+The README reports camera confirmation of the look switching in 2.3.0. Focus stacking has not been checked with every lens, and video still stops after five files. v2.3.0 is dated 2026-12-13.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md), [OM-Emu](om-emu.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-The README reports camera confirmation of the look switching in 2.3.0. Focus stacking has not been checked with every lens, and video still stops after five files. v2.3.0 is dated 2026-12-13.
+[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md), [OM-Emu](om-emu.md)
 
 ## Sources and record
 
@@ -133,4 +137,4 @@ The README reports camera confirmation of the look switching in 2.3.0. Focus sta
 - [E-M1X Stage13 changelog](../sources/em1xmod.changelog.md)
 - [E-M1X Stage13 checks](../sources/em1xmod.checks.md)
 
-[Canonical record](../../records/projects/em1x-stage13.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/em1x-stage13.yaml) · Last reviewed 23 Dec 2026.

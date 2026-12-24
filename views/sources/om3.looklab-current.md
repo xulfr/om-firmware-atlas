@@ -14,4 +14,4 @@ Upstream changelog for LookLab's multi-photo previews, card curves and recipe JS
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-26.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 26 Nov 2026.

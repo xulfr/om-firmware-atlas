@@ -14,4 +14,4 @@ Update file structure, section load order and the sections-loaded word, the card
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omkit.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/omkit.yaml) · Last reviewed 21 Nov 2026.

@@ -14,4 +14,4 @@ What it does, limitations, supported camera, how the session works, plans for 1.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om-usb.yaml) · Substantively reviewed: 2026-12-19.
+[Canonical record](../../records/sources/om-usb.yaml) · Last reviewed 19 Dec 2026.

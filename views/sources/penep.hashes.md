@@ -14,4 +14,4 @@ SHA-256 of the stock files the builds start from.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/pen-ep-mods.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/pen-ep-mods.yaml) · Last reviewed 23 Dec 2026.

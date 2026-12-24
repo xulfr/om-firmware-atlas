@@ -8,7 +8,7 @@ A Caduceus port for the PEN-F on 3.1 with 39 film looks on the creative dial and
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-pen-f.yaml](../../../records/projects/caduceus-pen-f.yaml) | Project scope, related work and contribution destination | 2,904 | ~726 |
+| [caduceus-pen-f.yaml](../../../records/projects/caduceus-pen-f.yaml) | Project scope, related work and contribution destination | 3,012 | ~753 |
 | [caduceus-pen-f.yaml](../../../records/releases/caduceus-pen-f.yaml) | Releases, newest first, with install details and warnings | 552 | ~138 |
 | [caduceus-pen-f.yaml](../../../records/sources/caduceus-pen-f.yaml) | Find the relevant source/observation ID; use bounded reads | 667 | ~167 |
 

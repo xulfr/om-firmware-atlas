@@ -14,4 +14,4 @@ Model codes (including E134 E-M1X and E146 OM-1 Mark II), TruePic generations an
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Last reviewed 6 Dec 2026.

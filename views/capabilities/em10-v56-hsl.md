@@ -6,7 +6,7 @@ The owner reports the 12-sector colour editor visible and effective in photos on
 
 **Camera:** [Olympus OM-D E-M10 (Mark I)](../cameras/em10.md) · **Project:** [om10mi-mods](../projects/om10mi-mods.md)
 
-**Firmware:** [E-M10 firmware 1.4, build 1400](../firmware/em10-1400.md) · **Mod build:** 56
+**Firmware:** [OM-D E-M10 (Mark I) firmware 1.4](../cameras/em10.md#firmware-em10-1400) · **Mod build:** 56
 
 In version 56 on firmware 1.4, Hue, Saturation and Lightness can be set for 12 named colour sectors, and the owner reports the effect visible in photos.
 
@@ -25,4 +25,4 @@ In version 56 on firmware 1.4, Hue, Saturation and Lightness can be set for 12 n
 
 - [om10mi-mods overview](../sources/om10mi.readme.md)
 
-[Canonical record](../../records/capabilities/em10/em10-v56-hsl.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/capabilities/em10/em10-v56-hsl.yaml) · Last reviewed 21 Nov 2026.

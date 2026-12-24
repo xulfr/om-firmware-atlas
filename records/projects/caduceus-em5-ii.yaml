@@ -54,24 +54,28 @@ records:
     camera_ids:
     - camera.em5-ii
     status: released
+    themes: [film-looks, monochrome]
     source_ref: source.cem5ii.readme
   - name: Preset MF
     summary: An extra AF mode that keeps the lens at a distance you saved, for shooting without waiting for autofocus.
     camera_ids:
     - camera.em5-ii
     status: released
+    themes: [focus-aids]
     source_ref: source.cem5ii.readme
   - name: Focus distance bar
     summary: A distance scale in live view with the depth of field marked.
     camera_ids:
     - camera.em5-ii
     status: released
+    themes: [focus-aids]
     source_ref: source.cem5ii.readme
   - name: Screenshot button
     summary: A button function that saves the camera's screen to the card.
     camera_ids:
     - camera.em5-ii
     status: released
+    themes: [controls]
     source_ref: source.cem5ii.readme
   - name: Custom Features menu
     summary: A menu tab with a switch for the distance bar, focus stacking with more lenses and movies past 29 minutes,
@@ -79,4 +83,5 @@ records:
     camera_ids:
     - camera.em5-ii
     status: testing
+    themes: [screens, focus-stacking, video]
     source_ref: source.cem5ii.readme

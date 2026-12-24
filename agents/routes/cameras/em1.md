@@ -9,7 +9,7 @@ Exact ID: `camera.em1`. Codes: E109. [Human status view](../../../views/cameras/
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [em1.yaml](../../../records/cameras/em1.yaml) | Identity and aliases | 558 | ~140 |
-| [em1-4600.yaml](../../../records/firmware/em1/em1-4600.yaml) | E-M1 firmware 4.6, build 4600 | 546 | ~137 |
+| [em1-4600.yaml](../../../records/firmware/em1/em1-4600.yaml) | OM-D E-M1 firmware 4.6 | 539 | ~135 |
 
 ## Existing project homes
 

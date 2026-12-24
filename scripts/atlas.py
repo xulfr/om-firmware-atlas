@@ -13,14 +13,19 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+from html import escape
 from pathlib import Path
 
 import yaml
 
 from atlas_core import Catalogue, LINK_RE, REPO, cost, markdown_links, read_yaml, routing_checks
-from atlas_observe import observe, read_summary
-from atlas_generate import atlas_counts, camera_finder, camera_research_path, generated_diff, people_markdown, recent_findings, render, spotlight, view_path, write_generated
+from atlas_forward import write_forwards
+from atlas_generate import generated_diff, render, write_generated
 from atlas_home import fill as fill_home
+from atlas_markup import camera_finder, nice_date, view_path
+from atlas_observe import observe, read_summary
+from atlas_pages import atlas_counts, spotlight
+from atlas_research import news, people_markdown, recent_news, venues
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -43,14 +48,21 @@ def checked(catalogue, generated=True, links=True):
 
 
 def review_notice(catalogue, row, day):
+    """When the page's sources were last read. Older than a month is worth saying in words."""
     sources = [row] if row.get("type") == "source" else [catalogue.records[s] for s in row.get("source_refs", [])]
     if not sources:
         return ""
     oldest = min(source["last_checked"] for source in sources)
-    age = (day - dt.date.fromisoformat(oldest)).days
-    if age <= 30:
-        return ""
-    return f"\n\n> **Source review due:** the oldest linked source check was {oldest} ({age} days before this publication). Historical observations are retained; review current upstream state before relying on a current-status claim.\n"
+    late = " It may have changed since." if (day - dt.date.fromisoformat(oldest)).days > 30 else ""
+    return f"\n\nSources last checked {nice_date(oldest)}.{late}\n{{ .checked-date }}\n"
+
+
+def with_upstream_notice(text, notice):
+    """Put a newer-release notice where the reader decides: under a camera's view switch, or a project's facts."""
+    for marker in ("{ .view-switch }\n", "{ .facts }\n"):
+        if marker in text:
+            return text.replace(marker, marker + notice + "\n", 1)
+    return text + notice
 
 
 def stage_site(catalogue, revision=None, timestamp=None):
@@ -63,8 +75,16 @@ def stage_site(catalogue, revision=None, timestamp=None):
     stage.mkdir(parents=True)
     publication_day = dt.datetime.fromisoformat(timestamp).date() if timestamp else dt.datetime.now(dt.timezone.utc).date()
     record_pages = {view_path(row): row for row in catalogue.records.values()}
-    record_pages.update({camera_research_path(row): row for row in catalogue.of_type("camera")})
     observed = read_summary(root)
+    blocks = {
+        "camera-finder": lambda origin: camera_finder(catalogue, origin),
+        "research-finder": lambda origin: camera_finder(catalogue, origin, research=True),
+        "recent-news": lambda origin: recent_news(catalogue, origin),
+        "spotlight": lambda origin: spotlight(catalogue, origin, publication_day),
+        "counts": lambda origin: atlas_counts(catalogue),
+        "people": lambda origin: people_markdown(catalogue, origin),
+        "venues": lambda origin: venues(catalogue, origin),
+    }
     mapping = {}
     for directory in ("docs", "knowledge", "views"):
         for source in (root / directory).rglob("*"):
@@ -72,7 +92,11 @@ def stage_site(catalogue, revision=None, timestamp=None):
                 relative = source.relative_to(root)
                 target_relative = source.relative_to(root / "docs") if directory == "docs" else relative
                 mapping[source.resolve()] = stage / target_relative
+    # The topic list is part of the Research page on the site; in the repository it is the index of knowledge/.
+    mapping[(root / "knowledge/README.md").resolve()] = stage / "research.md"
     for source, destination in mapping.items():
+        if source == (root / "knowledge/README.md").resolve():
+            continue
         destination.parent.mkdir(parents=True, exist_ok=True)
         if source.suffix != ".md":
             shutil.copyfile(source, destination)
@@ -82,24 +106,15 @@ def stage_site(catalogue, revision=None, timestamp=None):
         record = record_pages.get(origin)
         if record:
             text += review_notice(catalogue, record, publication_day)
-            if observed and origin == view_path(record):
-                text += upstream_notice(catalogue, record, observed)
-            if origin == view_path(record):
-                metadata = yaml.safe_dump({"title": record["title"]}, allow_unicode=True)
-                text = f"---\n{metadata}---\n\n{text}"
-        if "<!-- atlas:camera-finder -->" in text:
-            text = text.replace("<!-- atlas:camera-finder -->", camera_finder(catalogue, origin))
-        if "<!-- atlas:research-finder -->" in text:
-            text = text.replace("<!-- atlas:research-finder -->", camera_finder(catalogue, origin, research=True))
-        if "<!-- atlas:recent-findings -->" in text:
-            text = text.replace("<!-- atlas:recent-findings -->", recent_findings(catalogue, origin))
-        if "<!-- atlas:spotlight -->" in text:
-            text = text.replace("<!-- atlas:spotlight -->", spotlight(catalogue, origin, publication_day))
+            if observed:
+                text = with_upstream_notice(text, upstream_notice(catalogue, record, observed))
+            metadata = yaml.safe_dump({"title": record["title"]}, allow_unicode=True)
+            text = f"---\n{metadata}---\n\n{text}"
+        for name, fill in blocks.items():
+            marker = f"<!-- atlas:{name} -->"
+            if marker in text:
+                text = text.replace(marker, fill(origin))
         text = fill_home(catalogue, origin, text)
-        if "<!-- atlas:counts -->" in text:
-            text = text.replace("<!-- atlas:counts -->", atlas_counts(catalogue))
-        if "<!-- atlas:people -->" in text:
-            text = text.replace("<!-- atlas:people -->", people_markdown(catalogue, source.relative_to(root).as_posix()))
 
         def rewrite(match):
             target = match.group(1)
@@ -135,7 +150,7 @@ def stage_site(catalogue, revision=None, timestamp=None):
     config["extra"] = dict(config.get("extra", {}), atlas_revision=revision, atlas_built_at=timestamp)
     config["extra"]["atlas_cameras"] = [
         {"title": row["title"], "codes": row["model_codes"], "aliases": row["aliases"],
-         "owner": view_path(row).removesuffix(".md") + "/", "research": camera_research_path(row).removesuffix(".md") + "/"}
+         "owner": view_path(row).removesuffix(".md") + "/", "research": view_path(row).removesuffix(".md") + "/#research"}
         for row in catalogue.of_type("camera")
     ]
     config_path = root / ".build/mkdocs.yml"
@@ -144,20 +159,28 @@ def stage_site(catalogue, revision=None, timestamp=None):
 
 
 def label_search_sections(path):
-    """Name the page in each section's search title, and leave out pages that only forward old links."""
+    """Name the page in each section's search title."""
     data = json.loads(path.read_text(encoding="utf-8"))
     pages = {doc["location"]: doc["title"] for doc in data["docs"] if "#" not in doc["location"]}
-    kept = []
     for doc in data["docs"]:
         page, _, anchor = doc["location"].partition("#")
-        if page.startswith("views/showcases/"):
-            continue
         name = pages.get(page)
         if anchor and name and doc["title"] != name:
             doc["title"] = f"{name}: {doc['title']}"
-        kept.append(doc)
-    data["docs"] = kept
     path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def write_feed(catalogue, site, site_url, limit=40):
+    """An Atom feed of the releases and test results on What's new."""
+    entries = [e for e in news(catalogue) if e["kind"] != "Research notes"][:limit]
+    text = ('<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n<title>OM Firmware Atlas</title>\n'
+            f'<id>{site_url}feed.xml</id>\n<link rel="self" href="{site_url}feed.xml"/>\n<link href="{site_url}views/whats-new/"/>\n'
+            f'<updated>{entries[0]["date"]}T00:00:00Z</updated>\n<author><name>OM Firmware Atlas</name></author>\n')
+    for entry in entries:
+        url = entry.get("url") or site_url + view_path(entry["record"]).removesuffix(".md") + "/"
+        text += (f'<entry><title>{escape(entry["title"])}</title><id>{site_url}#{escape(entry["id"])}</id><link href="{escape(url)}"/>'
+                 f'<updated>{entry["date"]}T00:00:00Z</updated><category term="{entry["kind"]}"/><summary>{escape(entry["detail"])}</summary></entry>\n')
+    (site / "feed.xml").write_text(text + "</feed>\n", encoding="utf-8")
 
 
 def get_remote(url, json_response=False):
@@ -412,7 +435,10 @@ def main():
             config = stage_site(catalogue)
             status = subprocess.call([sys.executable, "-m", "mkdocs", "build", "--strict", "--config-file", str(config)], cwd=ROOT)
             if status == 0:
+                site_url = read_yaml(ROOT / "mkdocs.yml")["site_url"]
                 label_search_sections(ROOT / "site/search/search_index.json")
+                write_forwards(catalogue, ROOT / "site", site_url)
+                write_feed(catalogue, ROOT / "site", site_url)
             return status
     elif args.command == "route":
         try:

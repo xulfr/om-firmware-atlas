@@ -14,4 +14,4 @@ Fn lever Drive and Subject Detection kept per custom mode (#144); camera-tested 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 13 Dec 2026.

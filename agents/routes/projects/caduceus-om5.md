@@ -8,7 +8,7 @@ Separate original OM-5 and Mark II work, strict builders and failures.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-om5.yaml](../../../records/projects/caduceus-om5.yaml) | Project scope, related work and contribution destination | 8,168 | ~2,042 |
+| [caduceus-om5.yaml](../../../records/projects/caduceus-om5.yaml) | Project scope, related work and contribution destination | 8,478 | ~2,120 |
 | [caduceus-om5.yaml](../../../records/releases/caduceus-om5.yaml) | Releases, newest first, with install details and warnings | 2,272 | ~568 |
 | [caduceus-discord.yaml](../../../records/sources/caduceus-discord.yaml) | Find the relevant source/observation ID; use bounded reads | 4,094 | ~1,024 |
 | [om5.yaml](../../../records/sources/om5.yaml) | Find the relevant source/observation ID; use bounded reads | 11,161 | ~2,791 |

@@ -84,6 +84,7 @@ records:
     camera_ids:
     - camera.epl3
     status: testing
+    themes: [card-loaded]
     source_ref: source.fovea.sdk
     capability_id: capability.epl3-fovea-loader
   - name: Film looks
@@ -93,6 +94,7 @@ records:
     camera_ids:
     - camera.epl3
     status: testing
+    themes: [film-looks]
     source_ref: source.fovea.film-looks
   - name: Looks fitted to Lightroom presets
     summary: Rose Matte, Coral Haze and Nineties, fitted from before-and-after photo pairs, add per-channel and
@@ -100,6 +102,7 @@ records:
     camera_ids:
     - camera.epl3
     status: in-development
+    themes: [film-looks, own-looks]
     source_ref: source.fovea.imgparam
   - name: Tone curves, grain and halation
     summary: Replacement tone and RGB curves and a Color Chrome style effect on stills, with grain and halation
@@ -108,6 +111,7 @@ records:
     camera_ids:
     - camera.epl3
     status: testing
+    themes: [grain-and-glow]
     source_ref: source.fovea.imgparam
   - name: Look name and manual lens data in EXIF
     summary: The look's name in the image description, and focal length, aperture and lens model for lenses without
@@ -122,6 +126,7 @@ records:
     - camera.epl3
     - camera.em10-ii
     status: testing
+    themes: [focus-aids]
     source_ref: source.fovea.readme
   - name: Focus peaking
     summary: Red edges over the still live view on the rear screen, Off, Low, Medium or High. Tried by hand on the
@@ -130,6 +135,7 @@ records:
     camera_ids:
     - camera.epl3
     status: testing
+    themes: [focus-aids]
     source_ref: source.fovea.sdk
   - name: Battery percentage
     summary: An estimated percentage on the info screen.
@@ -137,6 +143,7 @@ records:
     - camera.epl3
     - camera.em10-ii
     status: testing
+    themes: [screens]
     source_ref: source.fovea.readme
   - name: Pre-capture
     summary: While the shutter is half pressed a silent burst keeps the last 6 frames; the full press saves them
@@ -144,6 +151,7 @@ records:
     camera_ids:
     - camera.em10-ii
     status: testing
+    themes: [bursts]
     source_ref: source.fovea.readme
   - name: Settings page in the camera menu
     summary: A Fovea row on Custom menu tab J, in place of the Eye-Fi row, opens the settings; values are saved to

@@ -14,4 +14,4 @@ Static and emulator analysis of OM-5 1.2, the C1–C5 camera ladder and the emul
 
 ## Sources and record
 
-[Canonical record](../../records/sources/tadejs-om5.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/sources/tadejs-om5.yaml) · Last reviewed 20 Nov 2026.

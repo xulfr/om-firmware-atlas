@@ -6,7 +6,7 @@ Test builds show the Live ND blur in live view, averaged by image-engine job 12.
 
 **Camera:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md) · **Project:** [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)
 
-**Firmware:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Mod build:** unpublished test builds (to 2026-11-17)
+**Firmware:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Mod build:** unpublished test builds (to 2026-11-17)
 
 With LV Simulation on, live view averages up to 240 recent frames with the OM-5's job 12, as on the OM-5, and restarts on shutter changes and camera movement.
 
@@ -25,4 +25,4 @@ With LV Simulation on, live view averages up to 240 recent frames with the OM-5'
 
 - [Live ND on the E-M5 III](../sources/em5n.live-nd.md)
 
-[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Last reviewed 18 Nov 2026.

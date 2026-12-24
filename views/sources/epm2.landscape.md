@@ -14,4 +14,4 @@ Known projects by camera on 2026-12-04, including ports of EPM2Mod to the E-P1, 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 5 Dec 2026.

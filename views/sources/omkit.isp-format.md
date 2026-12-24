@@ -14,4 +14,4 @@ Card format of FILMLOOK presets: a set of the camera's own colour tables with a 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omkit.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/omkit.yaml) · Last reviewed 13 Dec 2026.

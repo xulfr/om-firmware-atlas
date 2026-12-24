@@ -14,4 +14,4 @@ Colour wheel in Color Creator at the ART dial (since 87): controls, value ranges
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Last reviewed 24 Nov 2026.

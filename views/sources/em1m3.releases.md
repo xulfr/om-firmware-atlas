@@ -14,4 +14,4 @@ Mac and Windows builder releases through mod-builder-1.32. Tags mod-builder-1.29
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Last reviewed 13 Dec 2026.

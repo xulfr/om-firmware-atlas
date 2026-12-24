@@ -8,7 +8,7 @@ A Mac app and firmware change that turn the original E-M5 into a webcam over one
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [mark-one.yaml](../../../records/projects/mark-one.yaml) | Project scope, related work and contribution destination | 2,625 | ~657 |
+| [mark-one.yaml](../../../records/projects/mark-one.yaml) | Project scope, related work and contribution destination | 2,701 | ~676 |
 | [mark-one.yaml](../../../records/releases/mark-one.yaml) | Releases, newest first, with install details and warnings | 312 | ~78 |
 | [mark-one.yaml](../../../records/sources/mark-one.yaml) | Find the relevant source/observation ID; use bounded reads | 1,019 | ~255 |
 

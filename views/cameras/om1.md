@@ -2,12 +2,10 @@
 
 # OM SYSTEM OM-1
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/om1.md)
-
-<span id="features"></span><span id="projects"></span>
-
+<section class="camera-view" id="install" data-view markdown="1">
 
 There is no finished firmware release to download for this camera yet. [See what is being worked on](#in-development).
 
@@ -18,3 +16,36 @@ There is no finished firmware release to download for this camera yet. [See what
 Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
 
 [Full project details](../projects/om-startrack.md#for-om1)
+
+
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothing is possible.
+
+## Firmware and platform { #platform }
+
+No stock firmware build is catalogued for this camera.
+
+## Projects and repositories
+
+- [OM Startrack](../projects/om-startrack.md#for-om1) · [Repository or project home](https://github.com/kingoflolz/om-startrack)
+
+## Sources and record
+
+- [OM Startrack overview](../sources/startrack.readme.md)
+
+[Canonical record](../../records/cameras/om1.yaml) · Last reviewed 23 Dec 2026.
+
+</section>

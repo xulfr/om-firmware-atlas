@@ -6,7 +6,7 @@ The research README links a PEN-F HSL release and source build.
 
 **Camera:** [Olympus PEN-F](../cameras/pen-f.md) · **Project:** [Olympus firmware research](../projects/oly-fw-analysis.md)
 
-**Firmware:** [pen-f firmware 3.1, build 3101](../firmware/pen-f-3101.md) · **Mod build:** alpha-20261017
+**Firmware:** [PEN-F firmware 3.1](../cameras/pen-f.md#firmware-pen-f-3101) · **Mod build:** alpha-20261017
 
 The research README links a PEN-F HSL release and source build.
 
@@ -24,4 +24,4 @@ No separate test observation is catalogued. The assertion is attributed to its s
 
 - [Olympus research overview](../sources/fishcu.readme.md)
 
-[Canonical record](../../records/capabilities/pen-f/pen-f-hsl.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/capabilities/pen-f/pen-f-hsl.yaml) · Last reviewed 17 Nov 2026.

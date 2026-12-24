@@ -8,7 +8,7 @@ Release-centred controls, localisation and other modifications.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [db-firmware.yaml](../../../records/projects/db-firmware.yaml) | Project scope, related work and contribution destination | 17,710 | ~4,428 |
+| [db-firmware.yaml](../../../records/projects/db-firmware.yaml) | Project scope, related work and contribution destination | 18,040 | ~4,510 |
 | [db-firmware.yaml](../../../records/releases/db-firmware.yaml) | Releases, newest first, with install details and warnings | 12,361 | ~3,091 |
 | [db.yaml](../../../records/sources/db.yaml) | Find the relevant source/observation ID; use bounded reads | 8,637 | ~2,160 |
 

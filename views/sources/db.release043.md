@@ -14,4 +14,4 @@ No longer available upstream (checked 23 Dec 2026). The original address was `ht
 
 ## Sources and record
 
-[Canonical record](../../records/sources/db.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/db.yaml) · Last reviewed 21 Nov 2026.

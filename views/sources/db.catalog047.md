@@ -14,4 +14,4 @@ The maintainer's v0.4.7 release notes (dated 2026-11-27, Korean and English) and
 
 ## Sources and record
 
-[Canonical record](../../records/sources/db.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/db.yaml) · Last reviewed 2 Dec 2026.

@@ -9,7 +9,7 @@ Exact ID: `camera.ep3`. Codes: E085. [Human status view](../../../views/cameras/
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [ep3.yaml](../../../records/cameras/ep3.yaml) | Identity and aliases | 451 | ~113 |
-| [ep3-1600.yaml](../../../records/firmware/ep3/ep3-1600.yaml) | E-P3 firmware 1.6, build 1600 | 543 | ~136 |
+| [ep3-1600.yaml](../../../records/firmware/ep3/ep3-1600.yaml) | PEN E-P3 firmware 1.6 | 535 | ~134 |
 
 ## Existing project homes
 

@@ -14,4 +14,4 @@ Changes in each version, including 1.1.2 and the 1.2.0 test versions.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em5-ii.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/caduceus-em5-ii.yaml) · Last reviewed 23 Dec 2026.

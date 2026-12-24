@@ -8,7 +8,7 @@ A research wiki on E-M5 III 1.7 firmware and hardware, with advice on how mods c
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em5-iii-notes.yaml](../../../records/projects/em5-iii-notes.yaml) | Project scope, related work and contribution destination | 26,878 | ~6,720 |
+| [em5-iii-notes.yaml](../../../records/projects/em5-iii-notes.yaml) | Project scope, related work and contribution destination | 27,137 | ~6,785 |
 | [em5-iii-notes-drawing.yaml](../../../records/sources/em5-iii-notes-drawing.yaml) | Find the relevant source/observation ID; use bounded reads | 3,554 | ~889 |
 | [em5-iii-notes-platform.yaml](../../../records/sources/em5-iii-notes-platform.yaml) | Find the relevant source/observation ID; use bounded reads | 5,356 | ~1,339 |
 | [em5-iii-notes-research.yaml](../../../records/sources/em5-iii-notes-research.yaml) | Find the relevant source/observation ID; use bounded reads | 15,671 | ~3,918 |

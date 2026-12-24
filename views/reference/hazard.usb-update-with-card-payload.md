@@ -7,7 +7,7 @@ A PC/USB update runs inside the running application, so the loader and its paylo
 **Category:** hazard · <span class="pill pill-planned">Single source</span>
 { .facts }
 
-**Build:** [E-M10 Mark II firmware 1.4, build 1400](../firmware/em10-ii-1400.md) · **Cameras:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md)
+**Build:** [OM-D E-M10 Mark II firmware 1.4](../cameras/em10-ii.md#firmware-em10-ii-1400) · **Cameras:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md)
 
 On the E-M10 Mark II the OK-held card update starts before the loader and is not affected; the PC update is driven by the booted camera. Take FENYKL.BIN and FENYKL.TST off the card first. Other card loaders have their own rules for update cards.
 
@@ -26,4 +26,4 @@ On the E-M10 Mark II the OK-held card update starts before the loader and is not
 - [fenykl overview and install](../sources/fenykl.readme.md)
 - [fenykl plugin SDK](../sources/fenykl.sdk.md)
 
-[Canonical record](../../records/reference/hazards-em10-ii.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/reference/hazards-em10-ii.yaml) · Last reviewed 21 Nov 2026.

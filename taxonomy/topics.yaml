@@ -75,3 +75,27 @@ symptoms:
   symptom.wrong-output: {title: 'Wrong picture, screen or card file'}
   symptom.recovery-at-risk: {title: Firmware update or recovery at risk}
   symptom.power-control: {title: Cannot switch off cleanly or ignores power switch}
+# What an owner might look for. Project features list the ones they belong to; the order is the page order.
+themes:
+  film-looks: {title: Film looks, summary: "Ready-made looks inspired by film stocks, chosen on the camera."}
+  own-looks: {title: Make or import your own looks, summary: "Browser and desktop editors, LUTs and Lightroom presets."}
+  colour-editing: {title: Colour editing, summary: "Hue, saturation and lightness per colour, colour wheels, tone curves and split toning."}
+  grain-and-glow: {title: "Grain, halation and glow", summary: "Film grain and light effects added to photos."}
+  monochrome: {title: Black and white, summary: "Monochrome profiles, filters and toning."}
+  aspect-ratios: {title: Wide and other aspect ratios, summary: "XPan, 21:9 and other shapes the camera does not offer."}
+  focus-stacking: {title: Focus stacking with more lenses, summary: "In-camera stacking beyond the lenses Olympus approved."}
+  focus-aids: {title: Focus peaking and distance, summary: "Peaking, focus distance, depth of field and preset focus."}
+  live-nd: {title: Live ND, summary: "Long-exposure blur without a filter, or stronger steps where the camera has it."}
+  high-res: {title: High Res Shot and multiple exposure, summary: "More freedom in the modes that combine frames."}
+  bursts: {title: "Bursts, pre-capture and intervals", summary: "Shoot faster, shoot earlier or shoot on a timer."}
+  video: {title: Video, summary: "Recording limits, looks, log and bitrate."}
+  exposure: {title: "ISO, metering and exposure", summary: "Auto ISO limits, spot metering and shutter behaviour."}
+  controls: {title: Buttons and dials, summary: "More functions on more buttons."}
+  lenses: {title: Lens support, summary: "Aperture rings and lenses without electronic contacts."}
+  infrared: {title: Infrared, summary: "Red and blue swapped in the camera, for converted bodies."}
+  stabilisation: {title: Stabilisation and star tracking, summary: "Changes to how the sensor and lens hold the picture still."}
+  computer: {title: "Webcam and computer control", summary: "Use the camera from a computer, over USB or Wi-Fi."}
+  subject-detection: {title: Subject detection and tracking, summary: "Autofocus that recognises or follows a subject."}
+  screens: {title: Screens and menus, summary: "What the display shows and how the menus look."}
+  languages: {title: Languages, summary: "Menus in languages the camera did not ship with."}
+  card-loaded: {title: Loaded from the memory card, summary: "A small loader is installed once. Features then live on the card."}

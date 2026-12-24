@@ -7,7 +7,7 @@ RAM kept across a short power-off can still hold code a start has not loaded yet
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [E-PM2 firmware 1.6, build 1600](../firmware/epm2-1600.md) · **Cameras:** [Olympus PEN E-PM2](../cameras/epm2.md)
+**Build:** [PEN E-PM2 firmware 1.6](../cameras/epm2.md#firmware-epm2-1600) · **Cameras:** [Olympus PEN E-PM2](../cameras/epm2.md)
 
 On the E-PM2 a start within about 30 s of power-off still found segment 2 in RAM from the last start; after 45 to 60 s off it had decayed. The project's test sheets now include starts after 2 minutes off and with the battery out. Its emulator could not show the fault, because it has no live view and copies segments in about 1 ms.
 
@@ -26,4 +26,4 @@ On the E-PM2 a start within about 30 s of power-off still found segment 2 in RAM
 
 - [EPM2Mod slow cold start investigation](../sources/epm2.slow-boot.md)
 
-[Canonical record](../../records/reference/hazards-sections.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/reference/hazards-sections.yaml) · Last reviewed 25 Nov 2026.

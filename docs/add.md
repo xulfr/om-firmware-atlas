@@ -27,4 +27,4 @@ A discussion can lead to a useful finding. Share a link to the specific post or 
 - Public links and permission to republish are separate. Private messages and channels need permission for what is published.
 - Leave out serial numbers and unrelated personal details.
 
-To add or correct a [community venue](../views/community/index.md), send it as a source. A venue listing helps people find each other; it is not evidence that any modification works.
+To add or correct a [community venue](community.md#where-to-talk), send it as a source. A venue listing helps people find each other; it is not evidence that any modification works.
