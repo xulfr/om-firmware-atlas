@@ -8,7 +8,7 @@ Mac and Windows app that builds a modified firmware file for the E-M1 Mark III f
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1-iii-mod-builder.yaml](../../../records/projects/em1-iii-mod-builder.yaml) | Project scope, related work and contribution destination | 14,643 | ~3,661 |
+| [em1-iii-mod-builder.yaml](../../../records/projects/em1-iii-mod-builder.yaml) | Project scope, related work and contribution destination | 15,232 | ~3,808 |
 | [em1-iii-mod-builder.yaml](../../../records/releases/em1-iii-mod-builder.yaml) | Releases, newest first, with install details and warnings | 7,870 | ~1,968 |
 | [em1-iii-mod-builder.yaml](../../../records/sources/em1-iii-mod-builder.yaml) | Find the relevant source/observation ID; use bounded reads | 10,752 | ~2,688 |
 

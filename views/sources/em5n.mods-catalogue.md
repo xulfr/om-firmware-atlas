@@ -14,4 +14,4 @@ The notes' catalogue of their own card mods and probes, what each does and how f
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Last reviewed 13 Dec 2026.

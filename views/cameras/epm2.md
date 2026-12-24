@@ -5,31 +5,39 @@
 Model E101
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/epm2.md)
-
-<span id="features"></span><span id="projects"></span>
+<section class="camera-view" id="install" data-view markdown="1">
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
+- **Check the model.** These mods are for the PEN E-PM2 only.
+- **Check the firmware.** The mods below start from official firmware 1.6. Your camera's settings show its version.
+
+
 <section class="model-panel" markdown="1">
 
 ## EPM2Mod { #epm2mod }
 
-Mysets on Fn and the top menu, Film simulations, Interval shooting.
-
-**v2026.12.11** · Stock firmware 1.6
+**v2026.12.11**, 11 Dec 2026 · For official firmware 1.6
 { .release-scope }
-
-No camera test recorded for this release. See the camera report for [film-tables-fix](../evidence/epm2-film-tables-fix.md).
 
 Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk. If the IS icon blinks at power-on the stabilizer is broken; use Disable IBIS in the installer.
 { .release-warning }
 
 [Install guide](https://github.com/cfu288/EPM2Mod/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11)
+
+**What you get**
+
+- **Mysets on Fn and the top menu.** Switch to a saved Myset with one press of Fn, or pick My1 to My4 on the top menu in place of iAUTO.
+- **Film simulations.** Up to 12 of 32 film simulations in the ART entries, loaded from a card file with Load Looks; kept after power-off. For photos and live view; the photo records the film's name.
+- **Interval shooting.** Time Lapse Settings with up to 240 frames.
+- [9 more features](../projects/epm2mod.md#features)
+
+**How it was tested.** No camera test recorded for this release. See the camera report for [film-tables-fix](../evidence/epm2-film-tables-fix.md).
 
 <div class="install-facts" markdown="1">
 
@@ -38,16 +46,93 @@ Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk. If the IS 
 
 </div>
 
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Mysets on Fn and the top menu.** Switch to a saved Myset with one press of Fn, or pick My1 to My4 on the top menu in place of iAUTO.
-- **Film simulations.** Up to 12 of 32 film simulations in the ART entries, loaded from a card file with Load Looks; kept after power-off. For photos and live view; the photo records the film's name.
-- **Interval shooting.** Time Lapse Settings with up to 240 frames.
-
-</details>
-
 [Full project details](../projects/epm2mod.md#for-epm2)
 
 </section>
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+Each result belongs to the project and build in its row. An emulator run does not show how a real camera behaves.
+
+<div class="stack-table" markdown="1">
+
+| Finding | Tested | Project and build | Available as |
+|---|---|---|---|
+| [E-PM2 card-loaded film simulations, films-look-exif](../capabilities/epm2-films-look-exif.md) | [Camera test · reported working](../evidence/epm2-films-look-exif.md), complete report | [EPM2Mod](../projects/epm2mod.md#for-epm2), films-look-exif | Candidate |
+
+</div>
+
+### Other observations
+
+- **Camera test · reported working** · [E-PM2 film-tables-fix owner camera test](../evidence/epm2-film-tables-fix.md)
+- **Camera test · reported working** · [E-PM2 cold-start-fix owner camera test](../evidence/epm2-cold-start-fix.md)
+- **Camera test · reported working** · [E-PM2 peaking-mf owner camera test](../evidence/epm2-peaking-mf.md)
+- **Camera test · reported working** · [E-PM2 films-twelve-off: owner camera test](../evidence/epm2-films-twelve-off.md)
+
+## Firmware and platform { #platform }
+
+### PEN E-PM2 firmware 1.6 { #firmware-epm2-1600 }
+
+Stock update file OLY_E_101_1600_0000_0000.BIN, 43,319,360 bytes; the input EPM2Mod patches.
+
+- **Internal build:** 1600
+- **Container SHA-256:** `34d339ac3986ba8c10f494dbe2e4ae8f143ebf5bbfaa356e3ff9b7f40fc3e300`
+- **Identity:** SHA-256 of the stock file as published by EPM2Mod, whose tools download it from OM Digital Solutions and check it. Not hashed by the Atlas.
+
+#### Platform
+
+| | Value | Status |
+|---|---|---|
+| [Image processor generation](../reference/epm2-1600.image-processor.md) | TruePic VI | Single source |
+| [Main CPU](../reference/epm2-1600.main-cpu.md) | MN103, two cores, uITRON | Single source |
+| [ARM co-processor](../reference/epm2-1600.arm-coprocessor.md) | None | Single source |
+| [Update file magic](../reference/epm2-1600.container-magic.md) | OE 10 10 | Single source |
+| [Firmware blocks](../reference/epm2-1600.firmware-blocks.md) | 4, plus an image-stabiliser tail | Single source |
+| [Main program compression](../reference/epm2-1600.main-compression.md) | None | Single source |
+
+
+## Known trouble spots { #trouble-spots }
+
+- [Check hook targets in the built image, not in each patch's own bytes](../reference/hazard.check-built-image.md) (single source)
+- [Test start-up changes after a long power-off, not a quick restart](../reference/hazard.kept-ram-hides-cold-start.md) (camera-confirmed)
+- [Only call code in a section that has already loaded](../reference/hazard.section-load-order.md) (camera-confirmed)
+
+## Projects and repositories
+
+- [EPM2Mod](../projects/epm2mod.md#for-epm2) · [Repository or project home](https://github.com/cfu288/EPM2Mod)
+
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### PEN E-PM2 firmware 1.6: 1 address
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [Main CPU base, E-PM2 1.6](../reference/epm2-1600.main-cpu-base.md) | `0x7e421020` | Layout | Camera-confirmed |
+
+</div>
+
+## Sources and record
+
+- [EPM2Mod overview](../sources/epm2.readme.md)
+- [Olympus generations for modding](../sources/epm2.model-matrix.md)
+
+[Canonical record](../../records/cameras/epm2.yaml) · Last reviewed 20 Nov 2026.
+
+</section>

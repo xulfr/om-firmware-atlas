@@ -7,7 +7,7 @@ Running look or state updates on power-on or dial events caused freezes, lag and
 **Category:** hazard · <span class="pill pill-draft">Draft, unverified (Discord)</span>
 { .facts }
 
-**Build:** [om3 firmware 1.1, build 1100](../firmware/om3-1100.md) · **Cameras:** [OM SYSTEM OM-3](../cameras/om3.md)
+**Build:** [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100) · **Cameras:** [OM SYSTEM OM-3](../cameras/om3.md)
 
 [observed] Stock OM-3 firmware applies its own shooting updates at shutter half-press; moving Caduceus work to switch-on or dial turns caused instability, while overloading half-press itself risks shutter lag.
 
@@ -25,4 +25,4 @@ Running look or state updates on power-on or dial events caused freezes, lag and
 
 - [Caduceus Discord — #dev-general](../sources/caduceus-discord.dev-general.md)
 
-[Canonical record](../../records/reference/hazards-om3.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/reference/hazards-om3.yaml) · Last reviewed 6 Dec 2026.

@@ -18,8 +18,16 @@ Full manual exposure for the Tough TG-7.
 
 </div>
 
-**Type:** mod · **Camera details:** [Tough TG-7](#for-tg7) · **Maintained by** [norcms](https://github.com/norcms)
+**Type:** mod · **Cameras:** [Tough TG-7](#for-tg7) · **Maintained by** [norcms](https://github.com/norcms)
 { .facts }
+
+## About
+
+The A position on the dial becomes M, so you can set the aperture, shutter speed and ISO yourself. Aperture priority is no longer there.
+
+Focus peaking can stay on in manual focus and super macro manual focus.
+
+Two versions do the same and differ only in the picture shown at power-off. The guide is in Chinese, with pictures of each step.
 
 ## Cameras
 
@@ -33,22 +41,14 @@ Full manual exposure for the Tough TG-7.
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/tg7.md) · [Test results](../research/tg7.md#evidence)
+[Install a mod on this camera](../cameras/tg7.md) · [Research and tests](../cameras/tg7.md#research)
 
 </div>
 
 
-## About
-
-The A position on the dial becomes M, so you can set the aperture, shutter speed and ISO yourself. Aperture priority is no longer there.
-
-Focus peaking can stay on in manual focus and super macro manual focus.
-
-Two versions do the same and differ only in the picture shown at power-off. The guide is in Chinese, with pictures of each step.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -78,19 +78,22 @@ Outlines stay on the screen in manual focus and super macro manual focus.
 
 </div>
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+The current version is 1.0.11, which removed a trap focus experiment. Files are labelled experimental. The README cites user reports of installing it on a TG-7; the developer notes say flash behaviour and exposure times are not fully confirmed.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[OM-Emu](om-emu.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-The current version is 1.0.11, which removed a trap focus experiment. Files are labelled experimental. The README cites user reports of installing it on a TG-7; the developer notes say flash behaviour and exposure times are not fully confirmed.
+[OM-Emu](om-emu.md)
 
 ## Sources and record
 
 - [TG-7 Unlocked overview and install](../sources/tg7-unlocked.readme.md)
 - [TG-7 manual mode notes](../sources/tg7-unlocked.mmode.md)
 
-[Canonical record](../../records/projects/tg7-unlocked.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/tg7-unlocked.yaml) · Last reviewed 23 Dec 2026.

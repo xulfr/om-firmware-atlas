@@ -14,4 +14,4 @@ Research notes behind the mods. The Multiple Exposure section was removed with t
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Last reviewed 5 Dec 2026.

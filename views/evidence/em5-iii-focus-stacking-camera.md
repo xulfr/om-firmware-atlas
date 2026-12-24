@@ -8,7 +8,7 @@ The notes' author flashed the lens-check patch and reports focus stacking workin
 
 **Camera:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md) · **Project:** [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)
 
-**Firmware:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Mod build:** focus-stacking lens check patch
+**Firmware:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Mod build:** focus-stacking lens check patch
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=Oly+Firmware+Notes+and+Mods+%28E-M5+Mark+III%29+%C2%B7+focus-stacking+lens+check+patch)
 
@@ -31,4 +31,4 @@ Replaced the branch after the per-lens flag check with two no-ops, flashed from 
 
 - [Focus stacking lens check patch](../sources/em5n.focus-patch.md)
 
-[Canonical record](../../records/evidence/em5-iii-notes.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/evidence/em5-iii-notes.yaml) · Last reviewed 18 Nov 2026.

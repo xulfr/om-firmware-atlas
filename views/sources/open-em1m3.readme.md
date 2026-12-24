@@ -14,4 +14,4 @@ Features, tools, build and emulator steps, and flashing.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/open-em1m3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/open-em1m3.yaml) · Last reviewed 23 Dec 2026.

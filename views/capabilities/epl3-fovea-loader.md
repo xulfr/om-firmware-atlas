@@ -6,7 +6,7 @@ After one flash, the loader runs FOVEA.BIN from the card root at every normal bo
 
 **Camera:** [Olympus PEN E-PL3](../cameras/epl3.md) · **Project:** [fovea](../projects/fovea.md)
 
-**Firmware:** [E-PL3 firmware 1.6, build 1600](../firmware/epl3-1600.md) · **Mod build:** fovea-loader (epl3/fovea-loader v3, FNL2 header)
+**Firmware:** [PEN E-PL3 firmware 1.6](../cameras/epl3.md#firmware-epl3-1600) · **Mod build:** fovea-loader (epl3/fovea-loader v3, FNL2 header)
 
 With the fovea loader on firmware 1.6, a normal boot reads C:\FOVEA.BIN, checks its FNL2 header, checksum and model and runs it in its own task; without the file the camera behaves as stock.
 
@@ -30,4 +30,4 @@ With the fovea loader on firmware 1.6, a normal boot reads C:\FOVEA.BIN, checks 
 - [fovea plugin SDK](../sources/fovea.sdk.md)
 - [fovea loader patch for E-PL3 1.6](../sources/fovea.loader-patch.md)
 
-[Canonical record](../../records/capabilities/epl3/epl3-fovea-loader.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/capabilities/epl3/epl3-fovea-loader.yaml) · Last reviewed 6 Dec 2026.

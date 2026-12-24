@@ -14,4 +14,4 @@ What the owner confirmed on a camera and what was checked in an emulator.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3-minigame.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om3-minigame.yaml) · Last reviewed 23 Dec 2026.

@@ -16,8 +16,16 @@ Focus peaking for the PEN E-PL2.
 
 </div>
 
-**Type:** mod · **Camera details:** [PEN E-PL2](#for-epl2) · **Latest release:** [v0.1.0-beta.3 (pre-release)](https://github.com/citymacro/epl2-mod/releases/tag/v0.1.0-beta.3), 19 Dec 2026 · **Maintained by** [citymacro](https://github.com/citymacro)
+**Type:** mod · **Cameras:** [PEN E-PL2](#for-epl2) · **Latest release:** [v0.1.0-beta.3 (pre-release)](https://github.com/citymacro/epl2-mod/releases/tag/v0.1.0-beta.3), 19 Dec 2026 · **Maintained by** [citymacro](https://github.com/citymacro)
 { .facts }
+
+## About
+
+Coloured lines mark sharp edges while you turn the focus ring, in normal and magnified view. Two new rows in Custom Menu A set the strength and colour.
+
+Only edition B is for cameras. Edition A4 turns the stabiliser off and is for research on a computer: the project says not to flash it.
+
+You make the update from your own copy of the official 1.4 file. The project says it has no tested way to recover a camera that stops working.
 
 ## Cameras
 
@@ -33,22 +41,14 @@ Focus peaking for the PEN E-PL2.
 **Get it:** [v0.1.0-beta.3 (pre-release)](https://github.com/citymacro/epl2-mod/releases/tag/v0.1.0-beta.3), 19 Dec 2026 · [Install guide](https://github.com/citymacro/epl2-mod/blob/main/README.md#install-from-an-sd-card)
 { .card-get }
 
-[Mods and installation](../cameras/epl2.md) · [Test results](../research/epl2.md#evidence)
+[Install a mod on this camera](../cameras/epl2.md) · [Research and tests](../cameras/epl2.md#research)
 
 </div>
 
 
-## About
-
-Coloured lines mark sharp edges while you turn the focus ring, in normal and magnified view. Two new rows in Custom Menu A set the strength and colour.
-
-Only edition B is for cameras. Edition A4 turns the stabiliser off and is for research on a computer: the project says not to flash it.
-
-You make the update from your own copy of the official 1.4 file. The project says it has no tested way to recover a camera that stops working.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -66,7 +66,7 @@ Coloured outlines on sharp edges, in four strengths and in red, yellow, white or
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -76,23 +76,27 @@ Coloured outlines on sharp edges, in four strengths and in red, yellow, white or
 - Edition B is the same file as beta 2
 - Edition A is for offline research only
 
-PEN E-PL2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PL2+%C2%B7+stock+firmware%3A+&package=EPL2+Mod+%C2%B7+v0.1.0-beta.3)
-
 Beta. Install edition B only: edition A4 is for study on a computer and must not go on a camera. Don't use either on a camera with an unexplained fault.
 { .release-warning }
+
+PEN E-PL2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PL2+%C2%B7+stock+firmware%3A+&package=EPL2+Mod+%C2%B7+v0.1.0-beta.3)
+{ .release-scope }
 
 </div>
 
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+Edition B of beta 3 (2026-12-19) is identical to beta 2, which was tried on one E-PL2. Edition A4 is for offline study only.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[pen-ep-mods](pen-ep-mods.md), [fovea](fovea.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-Edition B of beta 3 (2026-12-19) is identical to beta 2, which was tried on one E-PL2. Edition A4 is for offline study only.
+[pen-ep-mods](pen-ep-mods.md), [fovea](fovea.md)
 
 ## Sources and record
 
@@ -100,4 +104,4 @@ Edition B of beta 3 (2026-12-19) is identical to beta 2, which was tried on one 
 - [EPL2 Mod changelog](../sources/epl2-mod.changelog.md)
 - [EPL2 Mod menu builder](../sources/epl2-mod.menu.md)
 
-[Canonical record](../../records/projects/epl2-mod.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/epl2-mod.yaml) · Last reviewed 23 Dec 2026.

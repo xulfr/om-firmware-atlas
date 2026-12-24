@@ -16,8 +16,16 @@ Pick-and-choose firmware patches for the original OM-D E-M1.
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M1](#for-em1) · **Latest release:** [v0.1.0](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.1.0), 16 Dec 2026 · **Maintained by** [HolmHaensel](https://github.com/HolmHaensel)
+**Type:** mod · **Cameras:** [OM-D E-M1](#for-em1) · **Latest release:** [v0.1.0](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.1.0), 16 Dec 2026 · **Maintained by** [HolmHaensel](https://github.com/HolmHaensel)
 { .facts }
+
+## About
+
+Choices include focus stacking with any lens, a higher 1080p bitrate, 15 second sleep, freely assignable arrow buttons and battery voltage over USB for the companion app omcap.
+
+The tool checks your original 4.6 file, applies the patches you name and writes a new file. It never talks to a camera.
+
+Two patches, for focus stacking and longer video, come from the xdel collection. Their author and terms are unknown, and the project's licence does not cover them.
 
 ## Cameras
 
@@ -33,22 +41,14 @@ Pick-and-choose firmware patches for the original OM-D E-M1.
 **Get it:** [v0.1.0](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.1.0), 16 Dec 2026 · [Install guide](https://github.com/HolmHaensel/em1-fwmod/blob/main/INSTALL.md)
 { .card-get }
 
-[Mods and installation](../cameras/em1.md) · [Test results](../research/em1.md#evidence)
+[Install a mod on this camera](../cameras/em1.md) · [Research and tests](../cameras/em1.md#research)
 
 </div>
 
 
-## About
-
-Choices include focus stacking with any lens, a higher 1080p bitrate, 15 second sleep, freely assignable arrow buttons and battery voltage over USB for the companion app omcap.
-
-The tool checks your original 4.6 file, applies the patches you name and writes a new file. It never talks to a camera.
-
-Two patches, for focus stacking and longer video, come from the xdel collection. Their author and terms are unknown, and the project's licence does not cover them.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -114,7 +114,7 @@ Removes the 29:59 timer; the 4 GB file limit stays. The longer recording itself 
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -123,20 +123,24 @@ Removes the 29:59 timer; the 4 GB file limit stays. The longer recording itself 
 
 - First tagged version of the patch tool
 
-OM-D E-M1 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=em1-fwmod+%C2%B7+v0.1.0)
+OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=em1-fwmod+%C2%B7+v0.1.0)
+{ .release-scope }
 
 </div>
 
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+Most patches are marked camera-tested, many on two bodies. Two are marked not camera-tested, and no clip over 29:59 has been recorded to confirm the video patch. v0.1.0 is dated 2026-12-16.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[E-M1 Capture (omcap)](omcap.md), [E-M1 Panasonic Dual I.S.](em1-dual-is.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-Most patches are marked camera-tested, many on two bodies. Two are marked not camera-tested, and no clip over 29:59 has been recorded to confirm the video patch. v0.1.0 is dated 2026-12-16.
+[E-M1 Capture (omcap)](omcap.md), [E-M1 Panasonic Dual I.S.](em1-dual-is.md)
 
 ## Sources and record
 
@@ -145,4 +149,4 @@ Most patches are marked camera-tested, many on two bodies. Two are marked not ca
 - [em1-fwmod builds and hashes](../sources/em1fwmod.builds.md)
 - [em1-fwmod test log](../sources/em1fwmod.tests.md)
 
-[Canonical record](../../records/projects/em1-fwmod.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/em1-fwmod.yaml) · Last reviewed 23 Dec 2026.

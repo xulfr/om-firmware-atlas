@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.om3-1100
-  title: om3 firmware 1.1, build 1100
+  title: OM-3 firmware 1.1
   summary: Several official filenames appear upstream; advertised version alone is not byte identity.
   source_refs:
   - source.om3.readme

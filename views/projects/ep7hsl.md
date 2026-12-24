@@ -19,8 +19,16 @@ Colour, dynamic range and handheld stacking for the PEN E-P7.
 
 </div>
 
-**Type:** mod · **Camera details:** [PEN E-P7](#for-ep7) · **Latest release:** [ep7hsl-052 (pre-release)](https://github.com/JDui/oly_fw_analysis_ep7/releases/tag/ep7hsl-052), 12 Dec 2026 · **Maintained by** [JDui](https://github.com/JDui)
+**Type:** mod · **Cameras:** [PEN E-P7](#for-ep7) · **Latest release:** [ep7hsl-052 (pre-release)](https://github.com/JDui/oly_fw_analysis_ep7/releases/tag/ep7hsl-052), 12 Dec 2026 · **Maintained by** [JDui](https://github.com/JDui)
 { .facts }
+
+## About
+
+The stock colour wheel changes only strength. This one also changes the hue and lightness of each colour, saved with COLOR 1 to 4.
+
+Raising the built-in flash moves the camera from the silent shutter to one that works with flash, and lowering it moves back. A button can take four handheld frames and merge three of them into one RAW file.
+
+It builds on fishcu's research and on high-resolution work from the Caduceus community.
 
 ## Cameras
 
@@ -36,22 +44,14 @@ Colour, dynamic range and handheld stacking for the PEN E-P7.
 **Get it:** [ep7hsl-052 (pre-release)](https://github.com/JDui/oly_fw_analysis_ep7/releases/tag/ep7hsl-052), 12 Dec 2026 · [Install guide](https://github.com/JDui/oly_fw_analysis_ep7/blob/EP7/README.md)
 { .card-get }
 
-[Mods and installation](../cameras/ep7.md) · [Test results](../research/ep7.md#evidence)
+[Install a mod on this camera](../cameras/ep7.md) · [Research and tests](../cameras/ep7.md#research)
 
 </div>
 
 
-## About
-
-The stock colour wheel changes only strength. This one also changes the hue and lightness of each colour, saved with COLOR 1 to 4.
-
-Raising the built-in flash moves the camera from the silent shutter to one that works with flash, and lowering it moves back. A button can take four handheld frames and merge three of them into one RAW file.
-
-It builds on fishcu's research and on high-resolution work from the Caduceus community.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -105,7 +105,7 @@ Four quick frames, of which three become one RAW file: 20 megapixels, or 5 at 2x
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -116,27 +116,31 @@ Four quick frames, of which three become one RAW file: 20 megapixels, or 5 at 2x
 - Handheld 2x merges the central 5 megapixels
 - Shorter wait after a stacked photo, still to be confirmed
 
-PEN E-P7 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=EP7HSL+%C2%B7+ep7hsl-052)
-
 Trial version. An abnormal update can leave a camera that does not start, and going back depends on the card update still working.
 { .release-warning }
+
+PEN E-P7: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=EP7HSL+%C2%B7+ep7hsl-052)
+{ .release-scope }
 
 </div>
 
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+Version 052 (2026-12-12) is a trial version. The flash link has a camera test for version 033. For 052 the README says results, timing and the shorter wait are still to be confirmed on a camera.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[Caduceus for E-P7](caduceus-ep7.md), [Olympus firmware research](oly-fw-analysis.md), [firmware-ep7 (phocean)](phocean-ep7.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-Version 052 (2026-12-12) is a trial version. The flash link has a camera test for version 033. For 052 the README says results, timing and the shorter wait are still to be confirmed on a camera.
+[Caduceus for E-P7](caduceus-ep7.md), [Olympus firmware research](oly-fw-analysis.md), [firmware-ep7 (phocean)](phocean-ep7.md)
 
 ## Sources and record
 
 - [EP7HSL overview and install](../sources/ep7hsl.readme.md)
 - [EP7HSL 052 trial notes](../sources/ep7hsl.v052.md)
 
-[Canonical record](../../records/projects/ep7hsl.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/ep7hsl.yaml) · Last reviewed 23 Dec 2026.

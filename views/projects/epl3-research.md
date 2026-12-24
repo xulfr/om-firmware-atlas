@@ -11,8 +11,16 @@ A reference map of the PEN E-PL3 firmware that anyone can check.
 
 </div>
 
-**Type:** research · **Camera details:** [PEN E-PL3](#for-epl3) · **Maintained by** [sympho-ru](https://github.com/sympho-ru)
+**Type:** research · **Cameras:** [PEN E-PL3](#for-epl3) · **Maintained by** [sympho-ru](https://github.com/sympho-ru)
 { .facts }
+
+## About
+
+Every published range has a position and a hash, so you can confirm it against your own copy of the official file. No firmware is included.
+
+It covers start-up, live view, the shutter release path and USB. Separate notes record what was seen on a camera, including one failed start and its recovery.
+
+A list of open questions and a contribution guide show where help is wanted.
 
 ## Cameras
 
@@ -26,22 +34,14 @@ A reference map of the PEN E-PL3 firmware that anyone can check.
 **Get it:** [Project home](https://github.com/sympho-ru/olympus-e-pl3-research)
 { .card-get }
 
-[Mods and installation](../cameras/epl3.md) · [Test results](../research/epl3.md#evidence)
+[Install a mod on this camera](../cameras/epl3.md) · [Research and tests](../cameras/epl3.md#research)
 
 </div>
 
 
-## About
-
-Every published range has a position and a hash, so you can confirm it against your own copy of the official file. No firmware is included.
-
-It covers start-up, live view, the shutter release path and USB. Separate notes record what was seen on a camera, including one failed start and its recovery.
-
-A list of open questions and a contribution guide show where help is wanted.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -71,13 +71,13 @@ Confirms every published range against your own official file.
 
 </div>
 
-## Related work
-
-[fovea](fovea.md), [fenykl](fenykl.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 The newest commit is from 2026-09-21. The path from a USB command to a new photo is still unsolved.
+
+## Related work
+
+[fovea](fovea.md), [fenykl](fenykl.md)
 
 ## Sources and record
 
@@ -85,4 +85,4 @@ The newest commit is from 2026-09-21. The path from a USB command to a new photo
 - [E-PL3 firmware map](../sources/epl3-research.map.md)
 - [E-PL3 open research questions](../sources/epl3-research.open.md)
 
-[Canonical record](../../records/projects/epl3-research.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/epl3-research.yaml) · Last reviewed 23 Dec 2026.

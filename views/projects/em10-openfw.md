@@ -11,8 +11,14 @@ An open firmware experiment for the original OM-D E-M10, on a computer only.
 
 </div>
 
-**Type:** research · **Camera details:** [OM-D E-M10 (Mark I)](#for-em10) · **Latest release:** [v0.0.1-dev (pre-release)](https://github.com/CoralHymn/EM10-OpenFW/releases/tag/v0.0.1-dev), 20 Dec 2026 · **Maintained by** [CoralHymn](https://github.com/CoralHymn)
+**Type:** research · **Cameras:** [OM-D E-M10 (Mark I)](#for-em10) · **Latest release:** [v0.0.1-dev (pre-release)](https://github.com/CoralHymn/EM10-OpenFW/releases/tag/v0.0.1-dev), 20 Dec 2026 · **Maintained by** [CoralHymn](https://github.com/CoralHymn)
 { .facts }
+
+## About
+
+The project writes its own minimal firmware and its own emulator for the camera's processor. A demo runs preview, focus, capture and playback with a made-up sensor.
+
+It is not for cameras. The README says not to flash it, and that flashing stays out of scope until recovery and storage have been worked out.
 
 ## Cameras
 
@@ -26,20 +32,14 @@ An open firmware experiment for the original OM-D E-M10, on a computer only.
 **Get it:** [v0.0.1-dev (pre-release)](https://github.com/CoralHymn/EM10-OpenFW/releases/tag/v0.0.1-dev), 20 Dec 2026. See the release notes for this model.
 { .card-get }
 
-[Mods and installation](../cameras/em10.md) · [Test results](../research/em10.md#evidence)
+[Install a mod on this camera](../cameras/em10.md) · [Research and tests](../cameras/em10.md#research)
 
 </div>
 
 
-## About
-
-The project writes its own minimal firmware and its own emulator for the camera's processor. A demo runs preview, focus, capture and playback with a made-up sensor.
-
-It is not for cameras. The README says not to flash it, and that flashing stays out of scope until recovery and storage have been worked out.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -69,7 +69,7 @@ Preview, focus, capture and playback with a simulated sensor.
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -79,22 +79,23 @@ Preview, focus, capture and playback with a simulated sensor.
 - Emulator, image format and minimal firmware
 - Not for use on a camera
 
-OM-D E-M10 (Mark I) · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+%28Mark+I%29+%C2%B7+stock+firmware%3A+&package=EM10-OpenFW+%C2%B7+v0.0.1-dev)
+OM-D E-M10 (Mark I): [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+%28Mark+I%29+%C2%B7+stock+firmware%3A+&package=EM10-OpenFW+%C2%B7+v0.0.1-dev)
+{ .release-scope }
 
 </div>
 
 
-## Related work
-
-[em10-fw](em10-fw.md), [OM-Emu](om-emu.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 Version 0.0.1-dev (2026-12-20) starts, passes its self-test and handles a timer in the emulator. The camera demo is in development for 0.0.2.
+
+## Related work
+
+[em10-fw](em10-fw.md), [OM-Emu](om-emu.md)
 
 ## Sources and record
 
 - [EM10-OpenFW overview](../sources/em10-openfw.readme.md)
 - [EM10-OpenFW architecture](../sources/em10-openfw.architecture.md)
 
-[Canonical record](../../records/projects/em10-openfw.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/em10-openfw.yaml) · Last reviewed 23 Dec 2026.

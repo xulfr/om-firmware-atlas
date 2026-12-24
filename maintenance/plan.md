@@ -16,7 +16,7 @@ The OM-5 evidence slice retains a named-package failure, restoration from that i
 
 ## Since bootstrap
 
-The catalogue now spans bodies from the PEN E-PM2 to the OM-5 Mark II, with mod builders, research notes, emulators and analysis tools listed in the [project directory](../views/projects/index.md). Project showcase pages (features, releases, goals) and the per-build technical reference were added. Weekly freshness checks feed reviewed release and source updates.
+The catalogue now spans bodies from the PEN E-PM2 to the OM-5 Mark II, with mod builders, research notes, emulators and analysis tools listed in the [project directory](../views/mods/index.md). Project showcase pages (features, releases, goals) and the per-build technical reference were added. Weekly freshness checks feed reviewed release and source updates.
 
 ## Remaining work
 

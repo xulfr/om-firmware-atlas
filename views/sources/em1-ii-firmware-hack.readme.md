@@ -14,4 +14,4 @@ Three builds with their test state, install steps and what was not carried over.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-ii-firmware-hack.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em1-ii-firmware-hack.yaml) · Last reviewed 23 Dec 2026.

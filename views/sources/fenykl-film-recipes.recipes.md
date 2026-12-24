@@ -14,4 +14,4 @@ The recipes, setup on the camera, all options, building and known limits.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fenykl-film-recipes.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/fenykl-film-recipes.yaml) · Last reviewed 23 Dec 2026.

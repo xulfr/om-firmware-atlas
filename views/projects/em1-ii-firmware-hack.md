@@ -18,8 +18,14 @@ A red frame around the screen while the E-M1 Mark II records.
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M1 Mark II](#for-em1-ii) · **Maintained by** [muen-labs](https://github.com/muen-labs)
+**Type:** mod · **Cameras:** [OM-D E-M1 Mark II](#for-em1-ii) · **Maintained by** [muen-labs](https://github.com/muen-labs)
 { .facts }
+
+## About
+
+The recommended build takes version 2 of em1II-final-mod and adds a thin red border that appears on its own while a movie is being recorded.
+
+Two other builds are experiments: EM12 Firmware 1.6.0 with English labels, and shutter sounds on the version 2 base. The owner saw continuous autofocus problems with the first and went back.
 
 ## Cameras
 
@@ -33,20 +39,14 @@ A red frame around the screen while the E-M1 Mark II records.
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/em1-ii.md) · [Test results](../research/em1-ii.md#evidence)
+[Install a mod on this camera](../cameras/em1-ii.md) · [Research and tests](../cameras/em1-ii.md#research)
 
 </div>
 
 
-## About
-
-The recommended build takes version 2 of em1II-final-mod and adds a thin red border that appears on its own while a movie is being recorded.
-
-Two other builds are experiments: EM12 Firmware 1.6.0 with English labels, and shutter sounds on the version 2 base. The owner saw continuous autofocus problems with the first and went back.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -76,19 +76,22 @@ Version 1.6.0 with English menu text. Continuous autofocus did not work properly
 
 </div>
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+The red frame build was confirmed on the owner's camera on 2026-12-22. The English-label build had an autofocus problem on a camera, and the shutter sound build was run in an emulator only.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[em1II-final-mod](em1-ii-final-mod.md), [EM12 Firmware](em12-firmware.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-The red frame build was confirmed on the owner's camera on 2026-12-22. The English-label build had an autofocus problem on a camera, and the shutter sound build was run in an emulator only.
+[em1II-final-mod](em1-ii-final-mod.md), [EM12 Firmware](em12-firmware.md)
 
 ## Sources and record
 
 - [E-M1 Mark II firmware hack overview](../sources/em1-ii-firmware-hack.readme.md)
 - [E-M1 Mark II port notes](../sources/em1-ii-firmware-hack.notes.md)
 
-[Canonical record](../../records/projects/em1-ii-firmware-hack.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/em1-ii-firmware-hack.yaml) · Last reviewed 23 Dec 2026.

@@ -14,4 +14,4 @@ Changes and test state of each version.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epl2-mod.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/epl2-mod.yaml) · Last reviewed 23 Dec 2026.

@@ -15,8 +15,16 @@ Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-1](#for-om1), [OM-1 Mark II](#for-om1-ii) · **Maintained by** [kingoflolz](https://github.com/kingoflolz)
+**Type:** mod · **Cameras:** [OM-1](#for-om1), [OM-1 Mark II](#for-om1-ii) · **Maintained by** [kingoflolz](https://github.com/kingoflolz)
 { .facts }
+
+## About
+
+The camera finds stars, an Android phone works out where it points, and the stabiliser then moves the sensor to follow the sky during the exposure.
+
+You need your own official firmware file and Linux to build the update. The Android app has to be built from source.
+
+The README warns that this firmware could permanently brick the camera or damage it physically. It calls the repository a snapshot of a side project, with no support or new features to expect.
 
 ## Cameras
 
@@ -30,7 +38,7 @@ Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/om1.md) · [Test results](../research/om1.md#evidence)
+[Install a mod on this camera](../cameras/om1.md) · [Research and tests](../cameras/om1.md#research)
 
 </div>
 
@@ -44,22 +52,14 @@ Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/om1-ii.md) · [Test results](../research/om1-ii.md#evidence)
+[Install a mod on this camera](../cameras/om1-ii.md) · [Research and tests](../cameras/om1-ii.md#research)
 
 </div>
 
 
-## About
-
-The camera finds stars, an Android phone works out where it points, and the stabiliser then moves the sensor to follow the sky during the exposure.
-
-You need your own official firmware file and Linux to build the update. The Android app has to be built from source.
-
-The README warns that this firmware could permanently brick the camera or damage it physically. It calls the repository a snapshot of a side project, with no support or new features to expect.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -77,19 +77,22 @@ Moves the stabilised sensor to follow the stars, using star positions solved on 
 
 </div>
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+The author reports testing the generated firmware on their own cameras. The code is described as AI generated. v0.1.0 (2026-11-18) is the only tag.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[OM-Emu](om-emu.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-The author reports testing the generated firmware on their own cameras. The code is described as AI generated. v0.1.0 (2026-11-18) is the only tag.
+[OM-Emu](om-emu.md)
 
 ## Sources and record
 
 - [OM Startrack overview](../sources/startrack.readme.md)
 - [OM Startrack supported firmware](../sources/startrack.targets.md)
 
-[Canonical record](../../records/projects/om-startrack.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/om-startrack.yaml) · Last reviewed 23 Dec 2026.

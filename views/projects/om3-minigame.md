@@ -15,8 +15,16 @@ Games, shutter sounds and in-camera photo enlargement for the OM-3.
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-3](#for-om3) · **Maintained by** [WaltNara](https://github.com/WaltNara)
+**Type:** mod · **Cameras:** [OM-3](#for-om3) · **Maintained by** [WaltNara](https://github.com/WaltNara)
 { .facts }
+
+## About
+
+Five small games open from the Picture Mode list: 2048, Minesweeper, a side-scroller, Breakout and Flappy. Live view pauses while you play, and a half-press goes back to shooting.
+
+The silent shutter can play a sound, either built in or from the SD card. Enhance 2x enlarges part of a photo in playback with a small neural network and saves a new JPEG.
+
+It is based on Caduceus for OM-3 0.26.2. The installer packages are made on a developer's computer and are not offered as a download in the repository.
 
 ## Cameras
 
@@ -30,22 +38,14 @@ Games, shutter sounds and in-camera photo enlargement for the OM-3.
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/om3.md) · [Test results](../research/om3.md#evidence)
+[Install a mod on this camera](../cameras/om3.md) · [Research and tests](../cameras/om3.md#research)
 
 </div>
 
 
-## About
-
-Five small games open from the Picture Mode list: 2048, Minesweeper, a side-scroller, Breakout and Flappy. Live view pauses while you play, and a half-press goes back to shooting.
-
-The silent shutter can play a sound, either built in or from the SD card. Enhance 2x enlarges part of a photo in playback with a small neural network and saves a new JPEG.
-
-It is based on Caduceus for OM-3 0.26.2. The installer packages are made on a developer's computer and are not offered as a download in the repository.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -87,15 +87,18 @@ Doubles the width and height of a crop in playback. The largest took about 2 min
 
 </div>
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+The README says the combined build passed a camera test on the owner's OM-3. It is mainly for people who can build it: the enhancer also needs data captured from a camera.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[Caduceus for OM-3](caduceus-om3.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-The README says the combined build passed a camera test on the owner's OM-3. It is mainly for people who can build it: the enhancer also needs data captured from a camera.
+[Caduceus for OM-3](caduceus-om3.md)
 
 ## Sources and record
 
@@ -103,4 +106,4 @@ The README says the combined build passed a camera test on the owner's OM-3. It 
 - [OM-3 Minigames test record](../sources/om3-minigame.status.md)
 - [OM-3 Enhance 2x install and use](../sources/om3-minigame.enhance.md)
 
-[Canonical record](../../records/projects/om3-minigame.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/om3-minigame.yaml) · Last reviewed 23 Dec 2026.

@@ -11,8 +11,16 @@ Find firmware mistakes on your computer before they reach the camera.
 
 </div>
 
-**Type:** tool · **Camera details:** [OM-D E-M5 Mark III](#for-em5-iii) · **Maintained by** [nsud-dev](https://github.com/nsud-dev)
+**Type:** tool · **Cameras:** [OM-D E-M5 Mark III](#for-em5-iii) · **Maintained by** [nsud-dev](https://github.com/nsud-dev)
 { .facts }
+
+## About
+
+It compares your build with your own stock 1.7 file and looks for 16 kinds of mistake that have stopped cameras from starting or made them hang.
+
+The report says what passed, what to look at and what must be fixed. A pass does not prove that a build is safe.
+
+It is for people who write firmware changes, and comes from the author of the E-M5 Mark III notes.
 
 ## Cameras
 
@@ -26,22 +34,14 @@ Find firmware mistakes on your computer before they reach the camera.
 **Get it:** [Project home](https://github.com/nsud-dev/preflash-mn103)
 { .card-get }
 
-[Mods and installation](../cameras/em5-iii.md) · [Test results](../research/em5-iii.md#evidence)
+[Install a mod on this camera](../cameras/em5-iii.md) · [Research and tests](../cameras/em5-iii.md#research)
 
 </div>
 
 
-## About
-
-It compares your build with your own stock 1.7 file and looks for 16 kinds of mistake that have stopped cameras from starting or made them hang.
-
-The report says what passed, what to look at and what must be fixed. A pass does not prove that a build is safe.
-
-It is for people who write firmware changes, and comes from the author of the E-M5 Mark III notes.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -71,13 +71,13 @@ Breaks a stock file in memory in known ways to show that the checks notice.
 
 </div>
 
-## Related work
-
-[Oly Firmware Notes and Mods (E-M5 Mark III)](em5-iii-notes.md), [om-emu additions (patch set)](om-emu-additions.md), [Ghidra MN103 processor module](ghidra-mn103.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 A self-test covers 12 of the 16 checks. It supports the E-M5 Mark III on 1.7 only. The newest commit is from 2026-12-14.
+
+## Related work
+
+[Oly Firmware Notes and Mods (E-M5 Mark III)](em5-iii-notes.md), [om-emu additions (patch set)](om-emu-additions.md), [Ghidra MN103 processor module](ghidra-mn103.md)
 
 ## Sources and record
 
@@ -85,4 +85,4 @@ A self-test covers 12 of the 16 checks. It supports the E-M5 Mark III on 1.7 onl
 - [preflash-mn103 checks](../sources/preflash-mn103.checks.md)
 - [Choosing a hook site](../sources/preflash-mn103.hooks.md)
 
-[Canonical record](../../records/projects/preflash-mn103.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/preflash-mn103.yaml) · Last reviewed 23 Dec 2026.

@@ -14,4 +14,4 @@ OE container fields, scrambling, checksum and the v1.6 blocks with their runtime
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 20 Nov 2026.

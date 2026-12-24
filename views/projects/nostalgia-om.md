@@ -16,8 +16,16 @@ A film darkroom inside the OM-3, with a film box and a browser workbench.
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-3](#for-om3), [PEN E-P1](#for-ep1) · **Latest release:** [v0.8.0 (pre-release)](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0), 14 Dec 2026 · **Maintained by** [SengokuCola](https://github.com/SengokuCola)
+**Type:** mod · **Cameras:** [OM-3](#for-om3), [PEN E-P1](#for-ep1) · **Latest release:** [v0.8.0 (pre-release)](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0), 14 Dec 2026 · **Maintained by** [SengokuCola](https://github.com/SengokuCola)
 { .facts }
+
+## About
+
+Most film looks change the finished JPEG. The physical films here start from the 12-bit RAW data and model film layers, grain and halation, then save a 20 megapixel JPEG in the camera. Looks from the Caduceus film list still work beside them.
+
+You pick a roll in the film box, with live preview. LookLab, a browser page that is also a Windows program, makes film cards and can build the update file.
+
+It began as a fork of Caduceus for OM-3 and builds on its version 0.40.2. The documents are mostly in Chinese.
 
 ## Cameras
 
@@ -33,7 +41,7 @@ A film darkroom inside the OM-3, with a film box and a browser workbench.
 **Get it:** [v0.8.0 (pre-release)](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0), 14 Dec 2026 · [Install guide](https://github.com/SengokuCola/Nostalgia-OM/blob/main/README.md)
 { .card-get }
 
-[Mods and installation](../cameras/om3.md) · [Test results](../research/om3.md#evidence)
+[Install a mod on this camera](../cameras/om3.md) · [Research and tests](../cameras/om3.md#research)
 
 </div>
 
@@ -49,22 +57,14 @@ A film darkroom inside the OM-3, with a film box and a browser workbench.
 **Get it:** [v0.8.0 (pre-release)](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0), 14 Dec 2026. See the release notes for this model.
 { .card-get }
 
-[Mods and installation](../cameras/ep1.md) · [Test results](../research/ep1.md#evidence)
+[Install a mod on this camera](../cameras/ep1.md) · [Research and tests](../cameras/ep1.md#research)
 
 </div>
 
 
-## About
-
-Most film looks change the finished JPEG. The physical films here start from the 12-bit RAW data and model film layers, grain and halation, then save a 20 megapixel JPEG in the camera. Looks from the Caduceus film list still work beside them.
-
-You pick a roll in the film box, with live preview. LookLab, a browser page that is also a Windows program, makes film cards and can build the update file.
-
-It began as a fork of Caduceus for OM-3 and builds on its version 0.40.2. The documents are mostly in Chinese.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -130,7 +130,7 @@ A browser page and Windows program for making films, previewing RAW files and bu
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -140,29 +140,31 @@ A browser page and Windows program for making films, previewing RAW files and bu
 - Date stamp for physical films on the OM-3
 - OM-3 and E-P1 built from one project
 
-OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=Nostalgia-OM+%C2%B7+v0.8.0)
-
-PEN E-P1 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P1+%C2%B7+stock+firmware%3A+&package=Nostalgia-OM+%C2%B7+v0.8.0)
-
 Pre-release. The OM-3 and E-P1 files are not interchangeable: use only the one made for your camera.
 { .release-warning }
+
+OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=Nostalgia-OM+%C2%B7+v0.8.0) · PEN E-P1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P1+%C2%B7+stock+firmware%3A+&package=Nostalgia-OM+%C2%B7+v0.8.0)
+{ .release-scope }
 
 </div>
 
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+Version 0.8.0 (2026-12-14) is a pre-release. The OM-3 side is called a beta, and its date stamp was tested only in an emulator. The E-P1 side is an alpha: reading the card and taking photos are still to be confirmed on a camera.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[Caduceus for OM-3](caduceus-om3.md), [Caduceus for E-P7](caduceus-ep7.md), [pen-ep-mods](pen-ep-mods.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-Version 0.8.0 (2026-12-14) is a pre-release. The OM-3 side is called a beta, and its date stamp was tested only in an emulator. The E-P1 side is an alpha: reading the card and taking photos are still to be confirmed on a camera.
+[Caduceus for OM-3](caduceus-om3.md), [Caduceus for E-P7](caduceus-ep7.md), [pen-ep-mods](pen-ep-mods.md)
 
 ## Sources and record
 
 - [Nostalgia-OM overview and install](../sources/nostalgia-om.readme.md)
 - [Nostalgia-OM on the PEN E-P1](../sources/nostalgia-om.ep1.md)
 
-[Canonical record](../../records/projects/nostalgia-om.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/nostalgia-om.yaml) · Last reviewed 23 Dec 2026.

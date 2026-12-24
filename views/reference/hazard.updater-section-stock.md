@@ -7,7 +7,7 @@ On the OM-5 Mark II the card updater is in compressed section 7; repacking it pu
 **Category:** hazard · <span class="pill pill-planned">Single source</span>
 { .facts }
 
-**Build:** [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md) · **Cameras:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md)
+**Build:** [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) · **Cameras:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md)
 
 Preserve the stored span at main-payload offset 0xc9d7e0, and preferably section 6 too. This is the project's inference: no failure has been traced to it.
 
@@ -25,4 +25,4 @@ Preserve the stored span at main-payload offset 0xc9d7e0, and preferably section
 
 - [OM-5 Mark II stock section 7](../sources/om5.section7.md)
 
-[Canonical record](../../records/reference/hazards-sections.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/reference/hazards-sections.yaml) · Last reviewed 18 Nov 2026.

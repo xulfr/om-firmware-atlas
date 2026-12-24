@@ -14,4 +14,4 @@ Rules for changing E-M1 Mark III firmware, written after a camera stopped workin
 
 ## Sources and record
 
-[Canonical record](../../records/sources/open-em1m3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/open-em1m3.yaml) · Last reviewed 23 Dec 2026.

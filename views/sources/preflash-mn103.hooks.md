@@ -14,4 +14,4 @@ How to pick a safe place in the firmware for a hook.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/preflash-mn103.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/preflash-mn103.yaml) · Last reviewed 23 Dec 2026.

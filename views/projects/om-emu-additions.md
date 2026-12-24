@@ -13,8 +13,14 @@ Extra screen layers and crash checks for om-emu, as patch files.
 
 </div>
 
-**Type:** tool · **Camera details:** [OM-D E-M5 Mark III](#for-em5-iii) · **Maintained by** [nsud-dev](https://github.com/nsud-dev)
+**Type:** tool · **Cameras:** [OM-D E-M5 Mark III](#for-em5-iii) · **Maintained by** [nsud-dev](https://github.com/nsud-dev)
 { .facts }
+
+## About
+
+Eleven small patches to om-emu, the emulator by the om-emu contributors. They ship as git diff files with an apply script and om-emu's MIT notice. There is no fork. Four patches add drawing, such as the 32-bit layer the vector GPU draws into and a still picture under the overlays. Seven add optional checks that are off by default.
+
+Each check was added after a real failure on a camera. It had to fail the broken image and pass both the fixed image and the stock firmware. Eight of the eleven patches are not tied to one camera body. The two that start the second and third processor cores carry E-M5 III addresses, and the kernel-check patch names one E-M5 III address.
 
 ## Cameras
 
@@ -28,20 +34,14 @@ Extra screen layers and crash checks for om-emu, as patch files.
 **Get it:** [Apply and use](https://github.com/nsud-dev/olympus-firmware-notes/blob/main/tools/om-emu-c3d/patches/README.md)
 { .card-get }
 
-[Mods and installation](../cameras/em5-iii.md) · [Test results](../research/em5-iii.md#evidence)
+[Install a mod on this camera](../cameras/em5-iii.md) · [Research and tests](../cameras/em5-iii.md#research)
 
 </div>
 
 
-## About
-
-Eleven small patches to om-emu, the emulator by the om-emu contributors. They ship as git diff files with an apply script and om-emu's MIT notice. There is no fork. Four patches add drawing, such as the 32-bit layer the vector GPU draws into and a still picture under the overlays. Seven add optional checks that are off by default.
-
-Each check was added after a real failure on a camera. It had to fail the broken image and pass both the fixed image and the stock firmware. Eight of the eleven patches are not tied to one camera body. The two that start the second and third processor cores carry E-M5 III addresses, and the kernel-check patch names one E-M5 III address.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -86,17 +86,17 @@ Starts CPU 1 and CPU 2 natively beside the main core.
 
 </div>
 
-## Related work
-
-[OM-Emu](om-emu.md), [Oly Firmware Notes and Mods (E-M5 Mark III)](em5-iii-notes.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 Plain patch files for a fixed om-emu commit. Offered here until om-emu takes them upstream. Tested on E-M5 III 1.7, and briefly on OM-5 1.2 and OM-5 II 1.1 block 0.
+
+## Related work
+
+[OM-Emu](om-emu.md), [Oly Firmware Notes and Mods (E-M5 Mark III)](em5-iii-notes.md)
 
 ## Sources and record
 
 - [om-emu additions](../sources/em5n.om-emu-additions.md)
 - [om-emu patch set README](../sources/em5n.om-emu-patches-readme.md)
 
-[Canonical record](../../records/projects/om-emu-additions.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/projects/om-emu-additions.yaml) · Last reviewed 24 Nov 2026.

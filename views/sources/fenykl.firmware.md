@@ -14,4 +14,4 @@ File name, size and SHA-256 of the stock E-M10 Mark II 1.4 update file the loade
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fenykl.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/fenykl.yaml) · Last reviewed 21 Nov 2026.

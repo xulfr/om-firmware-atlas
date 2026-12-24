@@ -14,4 +14,4 @@ State, install steps and build notes of the E-P1 alpha.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/nostalgia-om.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/nostalgia-om.yaml) · Last reviewed 23 Dec 2026.

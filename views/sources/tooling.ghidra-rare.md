@@ -14,4 +14,4 @@ Alternative SLEIGH specification for MN10300, AM33 and AM33-2 targeting Ghidra 1
 
 ## Sources and record
 
-[Canonical record](../../records/sources/external-tools.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/external-tools.yaml) · Last reviewed 6 Dec 2026.

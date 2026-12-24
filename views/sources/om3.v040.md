@@ -14,4 +14,4 @@ Release notes for the v0.40-alpha test version, read at its tag.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 18 Nov 2026.

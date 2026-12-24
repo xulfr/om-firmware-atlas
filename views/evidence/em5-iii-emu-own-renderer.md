@@ -8,7 +8,7 @@ A renderer written in C, loaded in place of a stock c3d draw kind, draws and ani
 
 **Camera:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md) · **Project:** [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)
 
-**Firmware:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Mod build:** notes' om-emu patch set (2026-11-21)
+**Firmware:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Mod build:** notes' om-emu patch set (2026-11-21)
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=Oly+Firmware+Notes+and+Mods+%28E-M5+Mark+III%29+%C2%B7+notes%27+om-emu+patch+set+%282026-11-21%29)
 
@@ -37,4 +37,4 @@ Stand-ins: The notes' om-emu patches (IMG plane compositing, generated live-view
 - [E-M5 III guide: drawing with the vector GPU](../sources/em5n.guide-vector-gpu.md)
 - [om-emu c3d patches and runner](../sources/em5n.tool-omemu-c3d.md)
 
-[Canonical record](../../records/evidence/em5-iii-emulator-drawing.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/evidence/em5-iii-emulator-drawing.yaml) · Last reviewed 21 Nov 2026.

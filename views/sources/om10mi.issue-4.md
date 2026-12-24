@@ -14,4 +14,4 @@ The reporter describes freezes and automatic restarts while taking single-shot J
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-11-22.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Last reviewed 22 Nov 2026.

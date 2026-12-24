@@ -5,17 +5,19 @@
 Model E086
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/epl3.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
-
-
-No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
+
+- **Check the model.** These mods are for the PEN E-PL3 only.
+- **Check the firmware.** The mods below start from official firmware 1.6. Your camera's settings show its version.
+
+No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
 ## In development { #in-development }
 
@@ -40,3 +42,80 @@ No release is published, so you build this yourself.
 </div>
 
 [Full project details](../projects/fovea.md#for-epl3)
+
+
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+Each result belongs to the project and build in its row. An emulator run does not show how a real camera behaves.
+
+<div class="stack-table" markdown="1">
+
+| Finding | Tested | Project and build | Available as |
+|---|---|---|---|
+| [E-PL3 code loaded from the card, fovea loader](../capabilities/epl3-fovea-loader.md) | [Camera test · reported working](../evidence/epl3-fovea-loader.md), partial report | [fovea](../projects/fovea.md#for-epl3), fovea-loader (epl3/fovea-loader v3, FNL2 header) | Experimental branch |
+
+</div>
+
+## Firmware and platform { #platform }
+
+### PEN E-PL3 firmware 1.6 { #firmware-epl3-1600 }
+
+Stock update file OLY_E_086_1600_0000_0000.BIN, 46,596,160 bytes; the input the fovea loader patch applies to.
+
+- **Internal build:** 1600
+- **Container SHA-256:** `89b70dd65c6739de1cd762777205953ee15864df73369b84815df7ed8a0eb4b1`
+- **Identity:** SHA-256 of the stock file as published by fovea, which does not distribute it; the README says dumps circulate online or it can be extracted from the Olympus updater. Not hashed by the Atlas.
+
+#### Platform
+
+| | Value | Status |
+|---|---|---|
+| [Main CPU](../reference/epl3-1600.main-cpu.md) | MN10300 base ISA (no AM33), cores CPU0 and CPU1 | Camera-confirmed |
+| [Firmware blocks](../reference/epl3-1600.firmware-blocks.md) | 5 | Single source |
+
+
+## Known trouble spots { #trouble-spots }
+
+- [Stop card writes once a USB cable has been seen](../reference/hazard.card-writes-under-usb-storage.md) (camera-confirmed)
+
+## Projects and repositories
+
+- [fovea](../projects/fovea.md#for-epl3) · [Repository or project home](https://github.com/leanderkuehnel0/fovea)
+- [E-PL3 firmware research](../projects/epl3-research.md#for-epl3) · [Repository or project home](https://github.com/sympho-ru/olympus-e-pl3-research)
+
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### PEN E-PL3 firmware 1.6: 3 addresses
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [Power-on factor word, E-PL3 1.6](../reference/epl3-1600.power-on-factor.md) | `0x60551630` | Data | Camera-confirmed |
+| [main-code-01 run address, E-PL3 1.6](../reference/epl3-1600.main-code-base.md) | `0x6e601420` | Layout | Camera-confirmed |
+| [RAM the fovea loader reads FOVEA.BIN into, E-PL3 1.6](../reference/epl3-1600.payload-region.md) | `0x6ea70000` | Free space | Camera-confirmed |
+
+</div>
+
+## Sources and record
+
+- [fovea overview and install](../sources/fovea.readme.md)
+- [fovea stock firmware identity](../sources/fovea.firmware.md)
+
+[Canonical record](../../records/cameras/epl3.yaml) · Last reviewed 6 Dec 2026.
+
+</section>

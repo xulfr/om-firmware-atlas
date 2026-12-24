@@ -8,7 +8,7 @@ The settings tab ran with the main plugin's options, saving values over a reboot
 
 **Camera:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md) · **Project:** [fenykl](../projects/fenykl.md)
 
-**Firmware:** [E-M10 Mark II firmware 1.4, build 1400](../firmware/em10-ii-1400.md) · **Mod build:** main plugin (2026-11-20 builds)
+**Firmware:** [OM-D E-M10 Mark II firmware 1.4](../cameras/em10-ii.md#firmware-em10-ii-1400) · **Mod build:** main plugin (2026-11-20 builds)
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+&package=fenykl+%C2%B7+main+plugin+%282026-11-20+builds%29)
 
@@ -35,4 +35,4 @@ No step-by-step procedure was supplied.
 
 - [fenykl settings tab library](../sources/fenykl.ui.md)
 
-[Canonical record](../../records/evidence/fenykl.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/evidence/fenykl.yaml) · Last reviewed 21 Nov 2026.

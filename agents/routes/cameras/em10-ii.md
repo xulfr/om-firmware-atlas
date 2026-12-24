@@ -9,7 +9,7 @@ Exact ID: `camera.em10-ii`. Codes: E120. [Human status view](../../../views/came
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [em10-ii.yaml](../../../records/cameras/em10-ii.yaml) | Identity and aliases | 677 | ~170 |
-| [em10-ii-1400.yaml](../../../records/firmware/em10-ii/em10-ii-1400.yaml) | E-M10 Mark II firmware 1.4, build 1400 | 716 | ~179 |
+| [em10-ii-1400.yaml](../../../records/firmware/em10-ii/em10-ii-1400.yaml) | OM-D E-M10 Mark II firmware 1.4 | 709 | ~178 |
 
 ## Existing project homes
 

@@ -14,4 +14,4 @@ Status table with camera dates, startup and USB boots, the card gate, ABI and pa
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fenykl.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/fenykl.yaml) · Last reviewed 2 Dec 2026.

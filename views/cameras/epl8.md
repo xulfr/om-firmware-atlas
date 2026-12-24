@@ -5,17 +5,19 @@
 Model E126
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/epl8.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
-
-
-No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
+
+- **Check the model.** These mods are for the PEN E-PL8 only.
+- **Check the firmware.** The mods below start from official firmware 1.1. Your camera's settings show its version.
+
+No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
 ## In development { #in-development }
 
@@ -38,3 +40,43 @@ No release is published, so you build this yourself.
 </div>
 
 [Full project details](../projects/epl8-film-simulations.md#for-epl8)
+
+
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothing is possible.
+
+## Firmware and platform { #platform }
+
+### PEN E-PL8 firmware 1.1 { #firmware-epl8-1100 }
+
+Stock update file OLY_E_126_1100_0000_0000.BIN.
+
+- **Internal build:** 1100
+- **Container SHA-256:** `923aab3d8e761c3b4a3108bcc6059b10ff6a9055a0630e0aea8a4707c59daeeb`
+- **Identity:** SHA-256 of the stock file as published by the project, which does not include the file. Not hashed by the Atlas.
+
+
+## Projects and repositories
+
+- [E-PL8 film simulations](../projects/epl8-film-simulations.md#for-epl8) · [Repository or project home](https://github.com/myxro/Olympus-E-PL8-firmware-modifying)
+
+## Sources and record
+
+- [E-PL8 film simulations overview and install](../sources/epl8film.readme.md)
+
+[Canonical record](../../records/cameras/epl8.yaml) · Last reviewed 23 Dec 2026.
+
+</section>

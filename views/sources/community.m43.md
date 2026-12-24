@@ -14,4 +14,4 @@ Public photography venue; Caduceus relevance supplied by the Atlas maintainer.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/community.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/sources/community.yaml) · Last reviewed 17 Nov 2026.

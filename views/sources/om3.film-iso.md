@@ -14,4 +14,4 @@ Film ISO, merged on 2026-12-04 into the test branch try/v0.41-beta7 and not rele
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 5 Dec 2026.

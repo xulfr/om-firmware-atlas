@@ -17,8 +17,18 @@ Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
 
 </div>
 
-**Type:** mod · **Camera details:** [PEN E-PL3](#for-epl3), [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [leanderkuehnel0](https://github.com/leanderkuehnel0)
+**Type:** mod · **Cameras:** [PEN E-PL3](#for-epl3), [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [leanderkuehnel0](https://github.com/leanderkuehnel0)
 { .facts }
+
+## About
+
+fovea started as a fork of fenykl by Josef Gajdusek (atx), taken on 2026-10-28 while fenykl still supported the E-PL3. fenykl dropped the E-PL3 on 2026-11-18 and kept the E-M10 Mark II; fovea made the E-PL3 on body firmware 1.6 its main target, added film simulation and renamed the project on 2026-11-26.
+
+The camera is flashed once with a small loader patch; at every normal boot the loader reads FOVEA.BIN from the card root, checks its header, checksum and model and runs it next to the stock firmware. Removing the file gives the stock camera back. A cable-started boot skips the plugin.
+
+The main plugin adds film looks through the camera's own colour matrix and white-balance gains, so live view shows the look, with tone curves, grain and halation on stills, the look's name in EXIF and a quick panel on Fn. It also shows focus distance, depth of field, a focus meter, focus peaking and a battery percentage, and writes manual lens data to EXIF. Settings live on a page in the camera's own Custom menu.
+
+The README states that most of the code and the reverse engineering were written with frontier LLMs.
 
 ## Cameras
 
@@ -32,7 +42,7 @@ Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/epl3.md) · [Test results](../research/epl3.md#evidence)
+[Install a mod on this camera](../cameras/epl3.md) · [Research and tests](../cameras/epl3.md#research)
 
 </div>
 
@@ -46,24 +56,14 @@ Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/em10-ii.md) · [Test results](../research/em10-ii.md#evidence)
+[Install a mod on this camera](../cameras/em10-ii.md) · [Research and tests](../cameras/em10-ii.md#research)
 
 </div>
 
 
-## About
-
-fovea started as a fork of fenykl by Josef Gajdusek (atx), taken on 2026-10-28 while fenykl still supported the E-PL3. fenykl dropped the E-PL3 on 2026-11-18 and kept the E-M10 Mark II; fovea made the E-PL3 on body firmware 1.6 its main target, added film simulation and renamed the project on 2026-11-26.
-
-The camera is flashed once with a small loader patch; at every normal boot the loader reads FOVEA.BIN from the card root, checks its header, checksum and model and runs it next to the stock firmware. Removing the file gives the stock camera back. A cable-started boot skips the plugin.
-
-The main plugin adds film looks through the camera's own colour matrix and white-balance gains, so live view shows the look, with tone curves, grain and halation on stills, the look's name in EXIF and a quick panel on Fn. It also shows focus distance, depth of field, a focus meter, focus peaking and a battery percentage, and writes manual lens data to EXIF. Settings live on a page in the camera's own Custom menu.
-
-The README states that most of the code and the reverse engineering were written with frontier LLMs.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -201,15 +201,18 @@ A Fovea row on Custom menu tab J, in place of the Eye-Fi row, opens the settings
 
 </div>
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+No release or tag; users build the patched update file and the plugin from the repository and a stock file they supply. The README calls it experimental software that can brick the camera. The SDK reports the loader and the main plugin working on an E-PL3 on 1.6; several image-pipeline features, including the looks fitted to Lightroom presets, are marked built but not yet run on the camera.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[fenykl](fenykl.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-No release or tag; users build the patched update file and the plugin from the repository and a stock file they supply. The README calls it experimental software that can brick the camera. The SDK reports the loader and the main plugin working on an E-PL3 on 1.6; several image-pipeline features, including the looks fitted to Lightroom presets, are marked built but not yet run on the camera.
+[fenykl](fenykl.md)
 
 ## Sources and record
 
@@ -224,4 +227,4 @@ No release or tag; users build the patched update file and the plugin from the r
 - [fovea image pipeline notes, E-PL3](../sources/fovea.imgparam.md)
 - [fovea EXIF notes, E-PL3](../sources/fovea.exif.md)
 
-[Canonical record](../../records/projects/fovea.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/projects/fovea.yaml) · Last reviewed 6 Dec 2026.

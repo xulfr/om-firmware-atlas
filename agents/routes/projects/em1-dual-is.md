@@ -8,7 +8,7 @@ Lets the original E-M1 on 4.6 use its body stabiliser together with a Panasonic 
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1-dual-is.yaml](../../../records/projects/em1-dual-is.yaml) | Project scope, related work and contribution destination | 2,345 | ~587 |
+| [em1-dual-is.yaml](../../../records/projects/em1-dual-is.yaml) | Project scope, related work and contribution destination | 2,417 | ~605 |
 | [em1-dual-is.yaml](../../../records/releases/em1-dual-is.yaml) | Releases, newest first, with install details and warnings | 508 | ~127 |
 | [em1-dual-is.yaml](../../../records/sources/em1-dual-is.yaml) | Find the relevant source/observation ID; use bounded reads | 696 | ~174 |
 

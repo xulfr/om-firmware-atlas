@@ -11,8 +11,14 @@ Reference documents for the inside of the original OM-D E-M10.
 
 </div>
 
-**Type:** research · **Camera details:** [OM-D E-M10 (Mark I)](#for-em10) · **Maintained by** [meukmachine](https://github.com/meukmachine)
+**Type:** research · **Cameras:** [OM-D E-M10 (Mark I)](#for-em10) · **Maintained by** [meukmachine](https://github.com/meukmachine)
 { .facts }
+
+## About
+
+The documents describe the update file, memory, tasks, classes, debug shell, USB commands, Wi-Fi interface, live view stream and settings files.
+
+The aim is an app that replaces OM Workspace for this camera. The owner has never flashed changed firmware and works from the files, USB and Wi-Fi only.
 
 ## Cameras
 
@@ -26,20 +32,14 @@ Reference documents for the inside of the original OM-D E-M10.
 **Get it:** [Project home](https://github.com/meukmachine/em10_mk1)
 { .card-get }
 
-[Mods and installation](../cameras/em10.md) · [Test results](../research/em10.md#evidence)
+[Install a mod on this camera](../cameras/em10.md) · [Research and tests](../cameras/em10.md#research)
 
 </div>
 
 
-## About
-
-The documents describe the update file, memory, tasks, classes, debug shell, USB commands, Wi-Fi interface, live view stream and settings files.
-
-The aim is an app that replaces OM Workspace for this camera. The owner has never flashed changed firmware and works from the files, USB and Wi-Fi only.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -69,13 +69,13 @@ Command tables, the Wi-Fi interface and the live view stream.
 
 </div>
 
-## Related work
-
-[em10-fw](em10-fw.md), [om10mi-mods](om10mi-mods.md), [E-M1 Capture (omcap)](omcap.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 Documentation, last changed on 2026-11-18. The repository states no licence.
+
+## Related work
+
+[em10-fw](em10-fw.md), [om10mi-mods](om10mi-mods.md), [E-M1 Capture (omcap)](omcap.md)
 
 ## Sources and record
 
@@ -84,4 +84,4 @@ Documentation, last changed on 2026-11-18. The repository states no licence.
 - [E-M10 Mark I memory map](../sources/em10-mk1-docs.memory.md)
 - [E-M10 Mark I update file format](../sources/em10-mk1-docs.container.md)
 
-[Canonical record](../../records/projects/em10-mk1-docs.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/em10-mk1-docs.yaml) · Last reviewed 23 Dec 2026.

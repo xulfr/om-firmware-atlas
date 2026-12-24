@@ -7,7 +7,7 @@ Image buffers must be read through the bus window mapper, row by row.
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [ep7 firmware 1.1, build 1100](../firmware/ep7-1100.md) · **Cameras:** [Olympus PEN E-P7](../cameras/ep7.md)
+**Build:** [PEN E-P7 firmware 1.1](../cameras/ep7.md#firmware-ep7-1100) · **Cameras:** [Olympus PEN E-P7](../cameras/ep7.md)
 
 Large buffers can cross a window boundary, so map each piece and restore the previous window mode before unlocking.
 
@@ -25,4 +25,4 @@ Large buffers can cross a window boundary, so map each piece and restore the pre
 
 - [E-P7 firmware guide](../sources/ep7.guide.md)
 
-[Canonical record](../../records/reference/hazards.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/reference/hazards.yaml) · Last reviewed 18 Nov 2026.

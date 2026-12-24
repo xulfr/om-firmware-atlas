@@ -8,7 +8,7 @@ An early overall owner report (20 November) that the release candidate worked, w
 
 **Camera:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md) · **Project:** [Caduceus for OM-5](../projects/caduceus-om5.md)
 
-**Firmware:** [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md) · **Mod build:** v0.2.0-alpha1
+**Firmware:** [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) · **Mod build:** v0.2.0-alpha1
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-5+%C2%B7+v0.2.0-alpha1)
 
@@ -36,4 +36,4 @@ No step-by-step procedure was supplied.
 - [Mark II v0.2.0-alpha1 release notes](../sources/om5.v020-alpha1.md)
 - [Caduceus OM-5 overview](../sources/om5.readme.md)
 
-[Canonical record](../../records/evidence/caduceus-om5.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/evidence/caduceus-om5.yaml) · Last reviewed 20 Nov 2026.

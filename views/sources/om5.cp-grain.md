@@ -14,4 +14,4 @@ Why Film Grain for Color Profiles was removed after showing no grain on the came
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 20 Nov 2026.

@@ -9,7 +9,7 @@ Exact ID: `camera.om3`. Codes: E147. [Human status view](../../../views/cameras/
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [om3.yaml](../../../records/cameras/om3.yaml) | Identity and aliases | 564 | ~141 |
-| [om3-1100.yaml](../../../records/firmware/om3/om3-1100.yaml) | om3 firmware 1.1, build 1100 | 520 | ~130 |
+| [om3-1100.yaml](../../../records/firmware/om3/om3-1100.yaml) | OM-3 firmware 1.1 | 509 | ~128 |
 
 ## Existing project homes
 

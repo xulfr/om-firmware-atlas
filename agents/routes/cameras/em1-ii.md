@@ -9,7 +9,7 @@ Exact ID: `camera.em1-ii`. Codes: E125. [Human status view](../../../views/camer
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [em1-ii.yaml](../../../records/cameras/em1-ii.yaml) | Identity and aliases | 518 | ~130 |
-| [em1-ii-3700.yaml](../../../records/firmware/em1-ii/em1-ii-3700.yaml) | E-M1 II firmware 3.7, build 3700 | 557 | ~140 |
+| [em1-ii-3700.yaml](../../../records/firmware/em1-ii/em1-ii-3700.yaml) | OM-D E-M1 Mark II firmware 3.7 | 555 | ~139 |
 
 ## Existing project homes
 

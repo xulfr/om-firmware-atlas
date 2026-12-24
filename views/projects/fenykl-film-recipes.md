@@ -15,8 +15,16 @@ Film recipes on one button for the OM-D E-M10 Mark II.
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [Jakob-zett](https://github.com/Jakob-zett)
+**Type:** mod · **Cameras:** [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [Jakob-zett](https://github.com/Jakob-zett)
 { .facts }
+
+## About
+
+Each press of a button moves to the next recipe, with colour, tone curve, grain and split toning set together. The recipe name shows in the viewfinder and can be saved in the photo.
+
+It runs as a plugin of fenykl from the SD card. Take the plugin file off the card and the camera behaves as stock again.
+
+Building it takes work: two parts are made from your own firmware files and from Fujifilm files you download yourself, so no finished plugin is offered.
 
 ## Cameras
 
@@ -30,22 +38,14 @@ Film recipes on one button for the OM-D E-M10 Mark II.
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/em10-ii.md) · [Test results](../research/em10-ii.md#evidence)
+[Install a mod on this camera](../cameras/em10-ii.md) · [Research and tests](../cameras/em10-ii.md#research)
 
 </div>
 
 
-## About
-
-Each press of a button moves to the next recipe, with colour, tone curve, grain and split toning set together. The recipe name shows in the viewfinder and can be saved in the photo.
-
-It runs as a plugin of fenykl from the SD card. Take the plugin file off the card and the camera behaves as stock again.
-
-Building it takes work: two parts are made from your own firmware files and from Fujifilm files you download yourself, so no finished plugin is offered.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -87,19 +87,22 @@ An option writes the recipe's name in the photo's Artist field.
 
 </div>
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+Experimental. The author reports several test sessions on one E-M10 Mark II. The newest commit is from 2026-11-26.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[fenykl](fenykl.md), [Olympus firmware research](oly-fw-analysis.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-Experimental. The author reports several test sessions on one E-M10 Mark II. The newest commit is from 2026-11-26.
+[fenykl](fenykl.md), [Olympus firmware research](oly-fw-analysis.md)
 
 ## Sources and record
 
 - [fenykl film recipes overview](../sources/fenykl-film-recipes.readme.md)
 - [Film recipes guide](../sources/fenykl-film-recipes.recipes.md)
 
-[Canonical record](../../records/projects/fenykl-film-recipes.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/fenykl-film-recipes.yaml) · Last reviewed 23 Dec 2026.

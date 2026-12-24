@@ -27,4 +27,4 @@ An image-engine network program written by the notes' authors (built on atx's fe
 
 - [Subject detection research](../sources/em5n.subject-detection.md)
 
-[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Substantively reviewed: 2026-12-07.
+[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Last reviewed 7 Dec 2026.

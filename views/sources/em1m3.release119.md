@@ -14,4 +14,4 @@ Packaged builder for E-M1 Mark III firmware 1.6, with Windows and macOS assets.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-11-22.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Last reviewed 22 Nov 2026.

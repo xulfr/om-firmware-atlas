@@ -8,7 +8,7 @@ The maintainer reports plugins running from the card through the loader, includi
 
 **Camera:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md) · **Project:** [fenykl](../projects/fenykl.md)
 
-**Firmware:** [E-M10 Mark II firmware 1.4, build 1400](../firmware/em10-ii-1400.md) · **Mod build:** fenykl-loader with FENYKL.TST and battery-connect boots
+**Firmware:** [OM-D E-M10 Mark II firmware 1.4](../cameras/em10-ii.md#firmware-em10-ii-1400) · **Mod build:** fenykl-loader with FENYKL.TST and battery-connect boots
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+&package=fenykl+%C2%B7+fenykl-loader+with+FENYKL.TST+and+battery-connect+boots)
 
@@ -40,4 +40,4 @@ No step-by-step procedure was supplied.
 - [fenykl overview and install](../sources/fenykl.readme.md)
 - [fenykl dev monitor](../sources/fenykl.devmon.md)
 
-[Canonical record](../../records/evidence/fenykl.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/evidence/fenykl.yaml) · Last reviewed 21 Nov 2026.

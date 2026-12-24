@@ -8,7 +8,7 @@ The developers report the loader patch installed since 2026-10-30, with core sta
 
 **Camera:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md) · **Project:** [OMKit](../projects/omkit.md)
 
-**Firmware:** [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md) · **Mod build:** loader fw1100 (OMKit 0.1.0)
+**Firmware:** [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) · **Mod build:** loader fw1100 (OMKit 0.1.0)
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=OMKit+%C2%B7+loader+fw1100+%28OMKit+0.1.0%29)
 
@@ -42,4 +42,4 @@ Patched update file installed from the card with OK held, then used over repeate
 - [Installing OMKit on the OM-5 Mark II 1.1](../sources/omkit.install.md)
 - [OM-5 Mark II firmware, startup, updates and recovery](../sources/omkit.firmware.md)
 
-[Canonical record](../../records/evidence/omkit.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/evidence/omkit.yaml) · Last reviewed 21 Nov 2026.

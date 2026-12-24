@@ -14,4 +14,4 @@ Each patch with its origin, effect and test status, plus credits and licence lim
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-fwmod.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em1-fwmod.yaml) · Last reviewed 23 Dec 2026.

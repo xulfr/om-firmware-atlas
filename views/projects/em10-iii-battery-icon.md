@@ -18,8 +18,16 @@ Clean HDMI video from the OM-D E-M10 Mark III.
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M10 Mark III](#for-em10-iii) · **Maintained by** [adrian3](https://github.com/adrian3)
+**Type:** mod · **Cameras:** [OM-D E-M10 Mark III](#for-em10-iii) · **Maintained by** [adrian3](https://github.com/adrian3)
 { .facts }
+
+## About
+
+The E-M10 Mark III always draws a battery icon into its HDMI picture. This change makes the full-battery icon see-through, so a camera used as a webcam on external power shows a clean picture.
+
+The icon also disappears from the camera's own screen. The icons for a partly used battery are unchanged, but the author has not yet seen them on a camera.
+
+It does not change the movie time limit or anything else.
 
 ## Cameras
 
@@ -33,22 +41,14 @@ Clean HDMI video from the OM-D E-M10 Mark III.
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/em10-iii.md) · [Test results](../research/em10-iii.md#evidence)
+[Install a mod on this camera](../cameras/em10-iii.md) · [Research and tests](../cameras/em10-iii.md#research)
 
 </div>
 
 
-## About
-
-The E-M10 Mark III always draws a battery icon into its HDMI picture. This change makes the full-battery icon see-through, so a camera used as a webcam on external power shows a clean picture.
-
-The icon also disappears from the camera's own screen. The icons for a partly used battery are unchanged, but the author has not yet seen them on a camera.
-
-It does not change the movie time limit or anything else.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -66,18 +66,21 @@ The icon is gone from HDMI and from the camera screen while the battery is full.
 
 </div>
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+The author installed it on one E-M10 Mark III with 1.2 and saw the icon go from both screens. Low-battery warnings and long HDMI sessions are not tested. The newest commit is from 2026-10-28.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[Mark One](mark-one.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-The author installed it on one E-M10 Mark III with 1.2 and saw the icon go from both screens. Low-battery warnings and long HDMI sessions are not tested. The newest commit is from 2026-10-28.
+[Mark One](mark-one.md)
 
 ## Sources and record
 
 - [Battery icon fix overview and install](../sources/em10-iii-battery-icon.readme.md)
 
-[Canonical record](../../records/projects/em10-iii-battery-icon.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/em10-iii-battery-icon.yaml) · Last reviewed 23 Dec 2026.

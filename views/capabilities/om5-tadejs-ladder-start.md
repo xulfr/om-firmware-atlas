@@ -6,7 +6,7 @@ The owner reports the ladder's last package, a half-press hook with a card read,
 
 **Camera:** [OM SYSTEM OM-5](../cameras/om5.md) · **Project:** [Caduceus port for the original OM-5 (tadejs)](../projects/caduceus-om5-tadejs.md)
 
-**Firmware:** [om5 firmware 1.2, build 1200](../firmware/om5-1200.md) · **Mod build:** om5-ladder-c5
+**Firmware:** [OM-5 firmware 1.2](../cameras/om5.md#firmware-om5-1200) · **Mod build:** om5-ladder-c5
 
 The owner reports that the C5 package, the last of five ladder steps, starts and leaves shooting, playback, menus and video normal. Earlier steps C1–C4 are separate evidence records.
 
@@ -26,4 +26,4 @@ The owner reports that the C5 package, the last of five ladder steps, starts and
 - [Original OM-5 port notes (tadejs)](../sources/tom5.port.md)
 - [OM-5 camera ladder log (tadejs)](../sources/tom5.worklog.md)
 
-[Canonical record](../../records/capabilities/om5/om5-tadejs-ladder-start.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/capabilities/om5/om5-tadejs-ladder-start.yaml) · Last reviewed 20 Nov 2026.

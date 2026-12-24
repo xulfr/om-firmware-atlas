@@ -1,6 +1,6 @@
 # Read a status with its evidence
 
-The Atlas stores capability assertions separately from observations. Each assertion names a camera, firmware, project and mod build, then links supporting or contradicting evidence. [Browse the observations](../views/evidence/index.md).
+The Atlas stores capability assertions separately from observations. Each assertion names a camera, firmware, project and mod build, then links supporting or contradicting evidence. [Browse the observations](../views/library/index.md).
 
 | Information | What it establishes |
 |---|---|

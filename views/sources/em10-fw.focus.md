@@ -14,4 +14,4 @@ Why in-camera focus stacking cannot simply be copied from newer bodies.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em10-fw.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em10-fw.yaml) · Last reviewed 23 Dec 2026.

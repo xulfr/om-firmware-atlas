@@ -7,7 +7,7 @@ Stores into the loaded program image have restarted cameras; stock firmware does
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [ep7 firmware 1.1, build 1100](../firmware/ep7-1100.md), [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md) · **Cameras:** [Olympus PEN E-P7](../cameras/ep7.md), [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md)
+**Build:** [PEN E-P7 firmware 1.1](../cameras/ep7.md#firmware-ep7-1100), [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) · **Cameras:** [Olympus PEN E-P7](../cameras/ep7.md), [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md)
 
 Keep runtime state in heap or .bss, not in the loaded program image. On the E-P7 a sweep of every absolute store found none into the image.
 
@@ -29,4 +29,4 @@ Keep runtime state in heap or .bss, not in the loaded program image. On the E-P7
 - [E-P7 firmware guide](../sources/ep7.guide.md)
 - [Image-store fault investigation](../sources/om5.image-store.md)
 
-[Canonical record](../../records/reference/hazards.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/reference/hazards.yaml) · Last reviewed 18 Nov 2026.

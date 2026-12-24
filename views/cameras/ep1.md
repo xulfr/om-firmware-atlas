@@ -5,28 +5,39 @@
 Model E068
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/ep1.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
+On this page: [pen-ep-mods](#pen-ep-mods) · [Nostalgia-OM](#nostalgia-om)
+{ .page-jumps }
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
+- **Check the model.** These mods are for the PEN E-P1 only.
+- **Check the firmware.** The mods below start from official firmware 1.4. Your camera's settings show its version.
+
+
 <section class="model-panel" markdown="1">
 
 ## pen-ep-mods { #pen-ep-mods }
 
-Stabiliser off, Film looks, Focus peaking and zebra.
-
-**e-p1-v2.6** · Stock firmware 1.4
+**e-p1-v2.6**, 8 Dec 2026 · For official firmware 1.4
 { .release-scope }
 
-No camera test recorded for this release.
-
 [Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start){ .btn .btn-primary } · [Release notes & files](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6)
+
+**What you get**
+
+- **Stabiliser off.** Stops a broken stabiliser from being started, for sharp photos and no blinking icon.
+- **Film looks.** Looks from the SD card in the Art Filter slots and in P, A, S and M.
+- **Focus peaking and zebra.** Coloured edges in manual focus and stripes on bright areas.
+- [1 more feature](../projects/pen-ep-mods.md#features)
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -34,14 +45,6 @@ No camera test recorded for this release.
 - **Going back to stock.** Copy the official file to the card and update the same way. The project has not yet tested this on a camera.
 
 </div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Stabiliser off.** Stops a broken stabiliser from being started, for sharp photos and no blinking icon.
-- **Film looks.** Looks from the SD card in the Art Filter slots and in P, A, S and M.
-- **Focus peaking and zebra.** Coloured edges in manual focus and stripes on bright areas.
-
-</details>
 
 [Full project details](../projects/pen-ep-mods.md#for-ep1)
 
@@ -53,25 +56,62 @@ No camera test recorded for this release.
 
 An alpha for stock 1.4 or pen-ep-mods 2.6. Reading the card and taking photos are not yet confirmed on a camera, so no install guide is linked here.
 
-**v0.8.0 (pre-release)**
+**v0.8.0 (pre-release)**, 14 Dec 2026
 { .release-scope }
-
-No camera test recorded for this release.
 
 Pre-release. The OM-3 and E-P1 files are not interchangeable: use only the one made for your camera.
 { .release-warning }
 
 [Read release notes](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0) · No separate install guide is recorded. Look for instructions in the release notes.
 
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+**What you get**
 
 - **Film box.** Choose a roll beside a live preview; holding OK turns the film on or off.
 - **LookLab.** A browser page and Windows program for making films, previewing RAW files and building the update.
 
-</details>
+**How it was tested.** No camera test recorded for this release.
 
 [Full project details](../projects/nostalgia-om.md#for-ep1)
 
 </section>
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P1+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P1+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothing is possible.
+
+## Firmware and platform { #platform }
+
+### PEN E-P1 firmware 1.4 { #firmware-ep1-1402 }
+
+Stock update file OLY_E_068_1402_0000_0000.BIN.
+
+- **Internal build:** 1402
+- **Container SHA-256:** `5d132d8482714294a8157f3dc857a93550fdd9a3c3e2cb42714daf4c2dcbe654`
+- **Identity:** SHA-256 of the stock file as published by the project, which does not include the file. Not hashed by the Atlas.
+
+
+## Projects and repositories
+
+- [pen-ep-mods](../projects/pen-ep-mods.md#for-ep1) · [Repository or project home](https://github.com/Ilia/pen-ep-mods)
+- [Nostalgia-OM](../projects/nostalgia-om.md#for-ep1) · [Repository or project home](https://github.com/SengokuCola/Nostalgia-OM)
+
+## Sources and record
+
+- [pen-ep-mods overview and builds](../sources/penep.readme.md)
+
+[Canonical record](../../records/cameras/ep1.yaml) · Last reviewed 23 Dec 2026.
+
+</section>

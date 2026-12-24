@@ -14,4 +14,4 @@ Build steps, features, what was tested on a camera and supported stock files.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om1-color-profiles.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om1-color-profiles.yaml) · Last reviewed 23 Dec 2026.

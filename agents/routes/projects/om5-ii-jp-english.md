@@ -8,7 +8,7 @@ English menus on Japanese-market bodies by a resource-only change.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om5-ii-jp-english.yaml](../../../records/projects/om5-ii-jp-english.yaml) | Project scope, related work and contribution destination | 3,680 | ~920 |
+| [om5-ii-jp-english.yaml](../../../records/projects/om5-ii-jp-english.yaml) | Project scope, related work and contribution destination | 3,704 | ~926 |
 | [jp-english.yaml](../../../records/sources/jp-english.yaml) | Find the relevant source/observation ID; use bounded reads | 2,573 | ~644 |
 | [om5-ii-jp-english.yaml](../../../records/evidence/om5-ii-jp-english.yaml) | Find the relevant source/observation ID; use bounded reads | 2,040 | ~510 |
 

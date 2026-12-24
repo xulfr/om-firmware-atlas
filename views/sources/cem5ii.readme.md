@@ -14,4 +14,4 @@ Features, install steps, stock file hashes, use, lens results and going back to 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em5-ii.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/caduceus-em5-ii.yaml) · Last reviewed 23 Dec 2026.

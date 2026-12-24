@@ -5,15 +5,21 @@
 Model E144
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/om5.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
+On this page: [db firmware / om-c-firmware](#db-firmware) · [In development](#in-development)
+{ .page-jumps }
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
+
+- **Check the model.** These mods are for the OM-5 only. The [OM-5 Mark II](om5-ii.md) is a different camera.
+- **Check the firmware.** The mods below start from official firmware 1.2. Your camera's settings show its version.
+
 
 <section class="model-panel" markdown="1">
 
@@ -21,15 +27,22 @@ Model E144
 
 Beta patches include Panasonic aperture rings, Korean menus and Hybrid Shutter. The Mark II-based port’s boot fix has only simulator and emulator results in the release notes.
 
-**dbv0.5.0.a** · Stock firmware 1.2
+**dbv0.5.0.a**, 15 Dec 2026 · For official firmware 1.2
 { .release-scope }
-
-No camera test recorded for this release.
 
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
 [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+**What you get**
+
+- **Back to Film.** A film-camera mode in the wrench menu: ISO, frame count, look and shooting mode are chosen first, and the rear dial must be wound before each shot. The OM-5 needs the project's Mark II port, which it marks as a test.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+- **Korean menus.** Korean language support on several bodies.
+- [4 more features](../projects/db-firmware.md#features)
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -37,14 +50,6 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 - **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
 
 </div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Back to Film.** A film-camera mode in the wrench menu: ISO, frame count, look and shooting mode are chosen first, and the rear dial must be wound before each shot. The OM-5 needs the project's Mark II port, which it marks as a test.
-- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
-- **Korean menus.** Korean language support on several bodies.
-
-</details>
 
 [Full project details](../projects/db-firmware.md#for-om5)
 
@@ -65,4 +70,110 @@ Not released: an experimental branch offered to Caduceus for OM-5 as a pull requ
 [Full project details](../projects/caduceus-om5-tadejs.md#for-om5)
 
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+Each result belongs to the project and build in its row. An emulator run does not show how a real camera behaves.
+
+<div class="stack-table" markdown="1">
+
+| Finding | Tested | Project and build | Available as |
+|---|---|---|---|
+| [db firmware OM-5 aperture-ring claim](../capabilities/om5-db-aperture.md) | No test recorded | [db firmware / om-c-firmware](../projects/db-firmware.md#for-om5), dbv0.4.1 | Published release |
+| [Restoration after pre-alpha 1](../capabilities/om5-prealpha1-recovery.md) | [Camera test · reported working](../evidence/om5-prealpha1-restore.md), partial report | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5), original-om5-prealpha1 | Candidate |
+| [Original OM-5 pre-alpha 1 startup](../capabilities/om5-prealpha1-start.md) | [Camera test · reported failure](../evidence/om5-prealpha1-boot.md), partial report | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5), original-om5-prealpha1 | Candidate |
+| [Original OM-5 patched startup, tadejs ladder C5](../capabilities/om5-tadejs-ladder-start.md) | [Camera test · reported working](../evidence/om5-tadejs-c5.md), partial report | [Caduceus port for the original OM-5 (tadejs)](../projects/caduceus-om5-tadejs.md#for-om5), om5-ladder-c5 | Experimental branch |
+
+</div>
+
+### Other observations
+
+- **Emulator test · reported working** · [Original OM-5 COLOR 1–3 back end: emulator runs](../evidence/om5-tadejs-color-core-emu.md)
+- **Camera test · reported working** · [Original OM-5 C4: half-press no-op hook](../evidence/om5-tadejs-c4.md)
+- **Camera test · reported working** · [Original OM-5 C3: firmware-screen label](../evidence/om5-tadejs-c3.md)
+- **Camera test · reported working** · [Original OM-5 C2: re-encoded LZ4 parts](../evidence/om5-tadejs-c2.md)
+- **Camera test · reported working** · [Original OM-5 C1: official 1.2 file through the SD updater](../evidence/om5-tadejs-c1.md)
+
+## Firmware and platform { #platform }
+
+### OM-5 firmware 1.2 { #firmware-om5-1200 }
+
+Version/build scope only; exact stock-container digest is not imported.
+
+- **Internal build:** 1200
+- **Container SHA-256:** not recorded
+- **Identity:** Version/build scope only; exact stock-container digest is not imported.
+
+#### Platform
+
+| | Value | Status |
+|---|---|---|
+| [Image processor generation](../reference/om5-1200.image-processor.md) | TruePic IX | Single source |
+| [Main CPU](../reference/om5-1200.main-cpu.md) | MN103/AM33-2, cores CPU0 to CPU2 | Single source |
+| [ARM co-processor](../reference/om5-1200.arm-coprocessor.md) | Cortex-A9, Linux 4.4 | Single source |
+| [Image memory class](../reference/om5-1200.memory-class.md) | 1 GB (same buffer map span as the E-M5 III) | Single source |
+| [Update file magic](../reference/om5-1200.container-magic.md) | OE 14 40 | Single source |
+| [Firmware blocks](../reference/om5-1200.firmware-blocks.md) | 5 | Single source |
+| [Main program compression](../reference/om5-1200.main-compression.md) | Two LZ4 sections | Single source |
+| [Wi-Fi chip](../reference/om5-1200.wifi-chip.md) | CYW43455 | Single source |
+
+#### Built-in features
+
+| | Value | Status |
+|---|---|---|
+| [Live ND](../reference/om5-1200.native-nd.md) | Native: ND2 to ND16 | Single source |
+| [USB webcam (UVC)](../reference/om5-1200.native-uvc-webcam.md) | Native | Single source |
+| [Live GND](../reference/om5-1200.native-live-gnd.md) | Absent | Single source |
+| [Handheld High Res Shot](../reference/om5-1200.native-hhhr.md) | Native: 50 MP handheld | Single source |
+| [Starry Sky AF](../reference/om5-1200.native-starry-sky-af.md) | Native | Single source |
+| [AI subject detection AF](../reference/om5-1200.native-subject-detect.md) | Dormant code: Code present, not reachable | Single source |
+
+
+## Projects and repositories
+
+- [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5) · [Repository or project home](https://github.com/xulfr/caduceus-om5)
+- [Caduceus port for the original OM-5 (tadejs)](../projects/caduceus-om5-tadejs.md#for-om5) · [Repository or project home](https://github.com/tadejs/caduceus-om5)
+- [db firmware / om-c-firmware](../projects/db-firmware.md#for-om5) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
+- [Olympus firmware research](../projects/oly-fw-analysis.md#for-om5) · [Repository or project home](https://github.com/fishcu/oly_fw_analysis)
+- [OM-Emu](../projects/om-emu.md#for-om5) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [Historical manual update research](../projects/manual-update.md#for-om5) · [Repository or project home](https://github.com/iKenndac/om-1-manual-firmware-install)
+- [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-om5) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
+
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### OM-5 firmware 1.2: 4 addresses
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [Main CPU base, OM-5 1.2](../reference/om5-1200.main-cpu-base.md) | `0x60021020` | Layout | Camera-confirmed |
+| [Half-press (S1) event hook site, OM-5 1.2](../reference/om5-1200.s1-hook.md) | `0x602ed768` | Hook site | Camera-confirmed |
+| [Section 1 loaded tail, OM-5 1.2](../reference/om5-1200.section-1-loaded-tail.md) | `0x605a76c8` | Free space | Camera-confirmed |
+| [Section 8 loaded tail, OM-5 1.2](../reference/om5-1200.section-8-loaded-tail.md) | `0x615e9848` | Free space | Camera-confirmed |
+
+</div>
+
+## Sources and record
+
+- [Caduceus OM-5 overview](../sources/om5.readme.md)
+- [db firmware v0.4.1 release](../sources/db.release041.md)
+- [Original OM-5 port notes (tadejs)](../sources/tom5.port.md)
+
+[Canonical record](../../records/cameras/om5.yaml) · Last reviewed 17 Nov 2026.
+
+</section>

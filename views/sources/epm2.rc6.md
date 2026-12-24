@@ -14,4 +14,4 @@ Pre-release with project-site changes and release tooling for named camera-teste
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 25 Nov 2026.

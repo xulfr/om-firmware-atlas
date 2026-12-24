@@ -7,7 +7,7 @@ Long names and uncached source buffers produced empty files.
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Cameras:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
+**Build:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Cameras:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
 
 Firmware paths are 8.3 only. Write from a cached heap buffer, and only from task context.
 
@@ -25,4 +25,4 @@ Firmware paths are 8.3 only. Write from a cached heap buffer, and only from task
 
 - [Gotchas](../sources/em5n.gotchas.md)
 
-[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Last reviewed 18 Nov 2026.

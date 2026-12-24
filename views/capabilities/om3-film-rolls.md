@@ -6,7 +6,7 @@ A roll of 24, 36 or 72 exposures fixes film and ISO, counts down, hides review u
 
 **Camera:** [OM SYSTEM OM-3](../cameras/om3.md) · **Project:** [Caduceus for OM-3](../projects/caduceus-om3.md)
 
-**Firmware:** [om3 firmware 1.1, build 1100](../firmware/om3-1100.md) · **Mod build:** v0.41-beta2 (fr9 with FILMROLL.BIN of test 39); v0.41-beta3 (fix116-1); v0.41-beta4 (framing-lines-3)
+**Firmware:** [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100) · **Mod build:** v0.41-beta2 (fr9 with FILMROLL.BIN of test 39); v0.41-beta3 (fix116-1); v0.41-beta4 (framing-lines-3)
 
 With the release's FILMROLL folder in OM3MOD, a roll picked on Picture Mode's film row keeps its film and ISO, counts the frames left, keeps Playback and Image Review off and stops bursts at the last frame, locks the shutter at the end, winds back with the rear dial and is listed in OM3MOD/FILMROLL/ROLLS.TXT. Without the folder the flashed hooks run as stock.
 
@@ -33,4 +33,4 @@ No separate test observation is catalogued. The assertion is attributed to its s
 - [Caduceus for OM-3 v0.41-beta4 (test version)](../sources/om3.v041-beta4.md)
 - [Caduceus for OM-3 v0.41-beta5 (test version)](../sources/om3.v041-beta5.md)
 
-[Canonical record](../../records/capabilities/om3/om3-film-rolls.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/capabilities/om3/om3-film-rolls.yaml) · Last reviewed 2 Dec 2026.

@@ -14,4 +14,4 @@ Ground rules, camera facts, finished work and open questions.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em10-mk1-docs.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em10-mk1-docs.yaml) · Last reviewed 23 Dec 2026.

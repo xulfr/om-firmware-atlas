@@ -14,4 +14,4 @@ E148 section-ready words, the section 5 loaded extent and an overlay defect.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 18 Nov 2026.

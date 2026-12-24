@@ -14,4 +14,4 @@ The maintainer reports that test build w1 keeps film and stock white-balance com
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-22.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 22 Nov 2026.

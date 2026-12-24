@@ -14,4 +14,4 @@ Developer notes on the manual mode, flash settings, tests, limits and file hashe
 
 ## Sources and record
 
-[Canonical record](../../records/sources/tg7-unlocked.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/tg7-unlocked.yaml) · Last reviewed 23 Dec 2026.

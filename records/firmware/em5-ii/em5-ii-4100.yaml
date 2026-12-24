@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.em5-ii-4100
-  title: E-M5 II firmware 4.1, build 4100
+  title: OM-D E-M5 Mark II firmware 4.1
   summary: Stock update file OLY_E_118_4100_0000_0000.BIN.
   source_refs:
   - source.cem5ii.readme

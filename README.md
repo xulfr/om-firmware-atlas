@@ -2,7 +2,7 @@
 
 An independent map of Olympus and OM SYSTEM firmware research, tools, modifications and test evidence.
 
-**[Explore the Atlas](https://xulfr.github.io/om-firmware-atlas/)** · [Camera directory](views/cameras/index.md) · [Projects](views/projects/index.md) · [Community](views/community/index.md) · [Contribute](CONTRIBUTING.md) · [How it works](docs/how-it-works.md)
+**[Explore the Atlas](https://xulfr.github.io/om-firmware-atlas/)** · [Camera directory](views/cameras/index.md) · [Mods](views/mods/index.md) · [Community](docs/community.md) · [Contribute](CONTRIBUTING.md) · [How it works](docs/how-it-works.md)
 
 Find existing work for your exact camera, understand what has actually been tested, and contribute to the project that owns the implementation. This is a documentation repository: firmware, emulators, patch builders and look editors stay with their authors.
 
@@ -11,7 +11,7 @@ Find existing work for your exact camera, understand what has actually been test
 - **Camera owners:** choose your [camera](views/cameras/index.md), then follow a project's own documentation. Listing a model does not mean a working modification exists.
 - **Researchers:** read [the research starting guide](docs/research.md), the relevant [topic](knowledge/README.md) and the [technical reference](views/reference/index.md) of addresses, hazards, platform facts and built-in features per firmware build. Keep model, firmware and package identity explicit.
 - **AI agents:** read [AGENTS.md](AGENTS.md), then [agents/start.md](agents/start.md). Routes show what to read and its estimated cost.
-- **Community:** find [r/M43 and Caduceus Discord](views/community/index.md). Discussion links are discovery routes, not test evidence.
+- **Community:** find [r/M43 and Caduceus Discord](docs/community.md). Discussion links are discovery routes, not test evidence.
 
 The catalogue grows through reviewed source PRs and is not an exhaustive list of every Olympus project. It records reviewed sources and visible gaps. Project pages describe features and releases in each project's own terms; evidence pages record what was actually reported or observed. A successful emulator run, published release and physical-camera report are different facts. Read [how to interpret evidence](docs/evidence.md).
 

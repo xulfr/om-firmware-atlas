@@ -65,6 +65,7 @@ records:
     camera_ids:
     - camera.ep7
     status: released
+    themes: [computer]
     since: v1.0
     capability_id: capability.ep7-om-usb-v10
     source_ref: source.om-usb.acceptance
@@ -74,6 +75,7 @@ records:
     camera_ids:
     - camera.ep7
     status: released
+    themes: [computer]
     since: v1.0
     source_ref: source.om-usb.acceptance
   - name: Photos, aperture, shutter speed and ISO
@@ -81,6 +83,7 @@ records:
     camera_ids:
     - camera.ep7
     status: released
+    themes: [computer]
     since: v1.0
     source_ref: source.om-usb.acceptance
   - name: Scripts, command line and local web interface
@@ -89,6 +92,7 @@ records:
     camera_ids:
     - camera.ep7
     status: released
+    themes: [computer]
     since: v1.0
     source_ref: source.om-usb.automation
   - name: Simulator
@@ -110,4 +114,5 @@ records:
     camera_ids:
     - camera.ep7
     status: planned
+    themes: [computer]
     source_ref: source.om-usb.readme

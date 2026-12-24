@@ -5,17 +5,19 @@
 Model E145
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/tg7.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
-
-
-No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
+
+- **Check the model.** These mods are for the Tough TG-7 only.
+- **Check the firmware.** The mods below start from official firmware 1.1. Your camera's settings show its version.
+
+No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
 ## In development { #in-development }
 
@@ -41,3 +43,43 @@ No release page is published. The install guide says where to get the file.
 </div>
 
 [Full project details](../projects/tg7-unlocked.md#for-tg7)
+
+
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothing is possible.
+
+## Firmware and platform { #platform }
+
+### TG-7 firmware 1.1, build 1103 { #firmware-tg7-1103 }
+
+Stock update file OLY_E_145_1103_0000_0000.BIN.
+
+- **Internal build:** 1103
+- **Container SHA-256:** `61cb79cd7f5106484a5eee41c36fb6934ebfe2f3a25d3400aa5e7f37ea212994`
+- **Identity:** SHA-256 of the stock file as published by the cited project. Not hashed by the Atlas.
+
+
+## Projects and repositories
+
+- [TG-7 Unlocked](../projects/tg7-unlocked.md#for-tg7) · [Repository or project home](https://github.com/norcms/tg7-unlocked)
+
+## Sources and record
+
+- [TG-7 Unlocked overview and install](../sources/tg7-unlocked.readme.md)
+
+[Canonical record](../../records/cameras/tg7.yaml) · Last reviewed 23 Dec 2026.
+
+</section>

@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.pen-f-3101
-  title: pen-f firmware 3.1, build 3101
+  title: PEN-F firmware 3.1
   summary: The guide specifically targets build 3101, not every file labelled 3.1.
   source_refs:
   - source.fishcu.reproduce

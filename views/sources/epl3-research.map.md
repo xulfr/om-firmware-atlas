@@ -14,4 +14,4 @@ What each block does and what was seen on hardware.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epl3-research.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/epl3-research.yaml) · Last reviewed 23 Dec 2026.

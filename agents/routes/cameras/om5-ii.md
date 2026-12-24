@@ -9,7 +9,7 @@ Exact ID: `camera.om5-ii`. Codes: E148. [Human status view](../../../views/camer
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [om5-ii.yaml](../../../records/cameras/om5-ii.yaml) | Identity and aliases | 598 | ~150 |
-| [om5-ii-1100.yaml](../../../records/firmware/om5-ii/om5-ii-1100.yaml) | om5-ii firmware 1.1, build 1100 | 758 | ~190 |
+| [om5-ii-1100.yaml](../../../records/firmware/om5-ii/om5-ii-1100.yaml) | OM-5 Mark II firmware 1.1 | 752 | ~188 |
 
 ## Existing project homes
 

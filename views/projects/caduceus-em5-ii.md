@@ -16,8 +16,16 @@ Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark 
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M5 Mark II](#for-em5-ii) · **Latest release:** [v1.1.2](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.1.2), 22 Dec 2026 · **Maintained by** [yogihybo](https://github.com/yogihybo)
+**Type:** mod · **Cameras:** [OM-D E-M5 Mark II](#for-em5-ii) · **Latest release:** [v1.1.2](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.1.2), 22 Dec 2026 · **Maintained by** [yogihybo](https://github.com/yogihybo)
 { .facts }
+
+## About
+
+This is a port of cakelesscoder's Caduceus for the PEN E-P7. Looks sit on the Color Creator dial and come from a LOOKS.BIN file on the SD card, so changing them needs no new flash.
+
+You build the update on your own computer from two official files: E-M5 Mark II firmware 4.1 and PEN-F firmware 3.1, which supplies a small piece of colour code. The builder stops unless the result matches the build the author tested.
+
+Taking LOOKS.BIN off the card turns the looks off. Flashing the stock file, which the builder also prepares, removes the mod.
 
 ## Cameras
 
@@ -33,22 +41,14 @@ Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark 
 **Get it:** [v1.1.2](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.1.2), 22 Dec 2026 · [Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install)
 { .card-get }
 
-[Mods and installation](../cameras/em5-ii.md) · [Test results](../research/em5-ii.md#evidence)
+[Install a mod on this camera](../cameras/em5-ii.md) · [Research and tests](../cameras/em5-ii.md#research)
 
 </div>
 
 
-## About
-
-This is a port of cakelesscoder's Caduceus for the PEN E-P7. Looks sit on the Color Creator dial and come from a LOOKS.BIN file on the SD card, so changing them needs no new flash.
-
-You build the update on your own computer from two official files: E-M5 Mark II firmware 4.1 and PEN-F firmware 3.1, which supplies a small piece of colour code. The builder stops unless the result matches the build the author tested.
-
-Taking LOOKS.BIN off the card turns the looks off. Flashing the stock file, which the builder also prepares, removes the mod.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -114,7 +114,7 @@ A menu tab with a switch for the distance bar, focus stacking with more lenses a
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -124,24 +124,28 @@ A menu tab with a switch for the distance bar, focus stacking with more lenses a
 - Preset MF works with the Panasonic 12-32mm
 - Safer handling of lenses that do not answer a focus command
 
-OM-D E-M5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M5+Mark+II+%C2%B7+v1.1.2)
+OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M5+Mark+II+%C2%B7+v1.1.2)
+{ .release-scope }
 
 </div>
 
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+Version 1.1.2 (2026-12-22) is the current release. The README says every build was flashed and tested on a real E-M5 Mark II. One Preset MF correction for the Panasonic 12-32mm was still marked as untried on that lens, and 1.2.0-alpha.3 is a test version.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[Caduceus for E-P7](caduceus-ep7.md), [Caduceus for E-M10 Mark II](caduceus-em10-ii.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-Version 1.1.2 (2026-12-22) is the current release. The README says every build was flashed and tested on a real E-M5 Mark II. One Preset MF correction for the Panasonic 12-32mm was still marked as untried on that lens, and 1.2.0-alpha.3 is a test version.
+[Caduceus for E-P7](caduceus-ep7.md), [Caduceus for E-M10 Mark II](caduceus-em10-ii.md)
 
 ## Sources and record
 
 - [Caduceus for E-M5 Mark II overview and install](../sources/cem5ii.readme.md)
 - [Caduceus for E-M5 Mark II changelog](../sources/cem5ii.changelog.md)
 
-[Canonical record](../../records/projects/caduceus-em5-ii.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/caduceus-em5-ii.yaml) · Last reviewed 23 Dec 2026.

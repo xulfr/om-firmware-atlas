@@ -19,8 +19,16 @@ Eight film looks on a dial for the OM-D E-M1 Mark III.
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [v1.6.1-lut](https://github.com/Cribug2022/open-em1m3/releases/tag/v1.6.1-lut), 13 Dec 2026 · **Maintained by** [Cribug2022](https://github.com/Cribug2022)
+**Type:** mod · **Cameras:** [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [v1.6.1-lut](https://github.com/Cribug2022/open-em1m3/releases/tag/v1.6.1-lut), 13 Dec 2026 · **Maintained by** [Cribug2022](https://github.com/Cribug2022)
 { .facts }
+
+## About
+
+Looks live in two files on the SD card. You switch them while shooting, and a short name in the corner shows which one is on.
+
+A Windows program turns .cube and Lightroom looks into card files, and a second one previews them on your photos.
+
+It builds on E-M1 Mark III Mod Builder and db firmware. The project keeps a list of safety rules written after a camera stopped working.
 
 ## Cameras
 
@@ -36,22 +44,14 @@ Eight film looks on a dial for the OM-D E-M1 Mark III.
 **Get it:** [v1.6.1-lut](https://github.com/Cribug2022/open-em1m3/releases/tag/v1.6.1-lut), 13 Dec 2026 · [Install guide](https://github.com/Cribug2022/open-em1m3/blob/main/README.md#5-flashing)
 { .card-get }
 
-[Mods and installation](../cameras/em1-iii.md) · [Test results](../research/em1-iii.md#evidence)
+[Install a mod on this camera](../cameras/em1-iii.md) · [Research and tests](../cameras/em1-iii.md#research)
 
 </div>
 
 
-## About
-
-Looks live in two files on the SD card. You switch them while shooting, and a short name in the corner shows which one is on.
-
-A Windows program turns .cube and Lightroom looks into card files, and a second one previews them on your photos.
-
-It builds on E-M1 Mark III Mod Builder and db firmware. The project keeps a list of safety rules written after a camera stopped working.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -93,7 +93,7 @@ Shows looks on your own photo, side by side or as a grid.
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -104,23 +104,27 @@ Shows looks on your own photo, side by side or as a grid.
 - Set of eight film looks for the card
 - Look converter and preview programs for Windows
 
-OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=open-em1m3+%C2%B7+v1.6.1-lut)
-
 Unofficial, and only for the E-M1 Mark III on 1.6. The changelog describes menu crashes that this version is meant to fix.
 { .release-warning }
+
+OM-D E-M1 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=open-em1m3+%C2%B7+v1.6.1-lut)
+{ .release-scope }
 
 </div>
 
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+Release v1.6.1-lut (2026-12-13) fixes a look name that updated late. The README reports the build as tested on a camera. Its changelog describes several rounds of fixes to menu crashes found on real hardware.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md), [db firmware / om-c-firmware](db-firmware.md), [OM-Emu](om-emu.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-Release v1.6.1-lut (2026-12-13) fixes a look name that updated late. The README reports the build as tested on a camera. Its changelog describes several rounds of fixes to menu crashes found on real hardware.
+[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md), [db firmware / om-c-firmware](db-firmware.md), [OM-Emu](om-emu.md)
 
 ## Sources and record
 
@@ -128,4 +132,4 @@ Release v1.6.1-lut (2026-12-13) fixes a look name that updated late. The README 
 - [open-em1m3 changelog](../sources/open-em1m3.changelog.md)
 - [open-em1m3 safety rules](../sources/open-em1m3.safety.md)
 
-[Canonical record](../../records/projects/open-em1m3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/open-em1m3.yaml) · Last reviewed 23 Dec 2026.

@@ -12,17 +12,26 @@ theme:
   navigation_depth: 2
 nav:
   - Home: index.md
-  - For camera owners:
-      - Cameras: views/cameras/index.md
-      - TruePic generations: truepic-generations.md
+  - My camera:
+      - All cameras: views/cameras/index.md
       - Before you install: before-you-install.md
-  - For developers:
-      - Firmware research: research.md
-      - Research by camera: views/research/index.md
-      - Research by topic: knowledge/README.md
+      - Go back to stock: going-back.md
+      - TruePic generations: truepic-generations.md
+  - Mods:
+      - Gallery: views/mods/index.md
+      - Browse by feature: views/mods/features.md
+  - Research:
+      - Start here: research.md
+      - "What's new": views/whats-new.md
       - Technical reference: views/reference/index.md
-      - Test evidence: views/evidence/index.md
-      - Projects and tools: views/projects/index.md
+      - Risks and pitfalls: cross-body.md
+      - Library: views/library/index.md
+      - Tools and notes: views/research/tools.md
+      - Open questions: views/research/questions.md
+  - Community:
+      - Talk and take part: community.md
+      - Report a result: report.md
+      - Add a project or source: add.md
 plugins:
   - search
 markdown_extensions:
@@ -36,11 +45,11 @@ extra:
   # Plain-language answers shown above the search results. Each phrase in `words` matches whole words in a query.
   atlas_answers:
     - title: Go back to stock, or uninstall
-      url: before-you-install/#going-back
+      url: going-back/
       text: How to remove a mod by reinstalling the official firmware.
       words: [uninstall, uninstalling, remove, removing, restore, restoring, revert, undo, downgrade, go back, going back, back to stock, official firmware, original firmware, factory firmware]
     - title: If the camera will not start
-      url: before-you-install/#if-the-camera-will-not-start
+      url: going-back/#if-the-camera-will-not-start
       text: What recovery means, and when a memory card can help.
       words: [brick, bricked, unbrick, dead camera, black screen, boot loop, bootloop, wont start, will not start, wont turn on, recover, recovery, frozen, stuck, crash]
     - title: Find mods and install guides for your camera
@@ -52,7 +61,7 @@ extra:
       text: The risks, what to check first and what other owners have reported.
       words: [install, installing, installation, how to install, flash, flashing, safe, safety, risk, risks, warranty, dangerous]
     - title: What projects have built
-      url: views/projects/#camera-modifications
+      url: views/mods/features/
       text: Film looks, colour editors and shooting features, with pictures.
       words: [film simulation, film simulations, film sim, film sims, film look, film looks, lut, luts, features, recipes, presets]
     - title: Community

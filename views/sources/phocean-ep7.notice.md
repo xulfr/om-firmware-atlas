@@ -14,4 +14,4 @@ Licence, what is derived from Caduceus for the E-P7 (four sets of frozen data by
 
 ## Sources and record
 
-[Canonical record](../../records/sources/phocean-ep7.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/phocean-ep7.yaml) · Last reviewed 13 Dec 2026.

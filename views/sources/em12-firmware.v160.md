@@ -14,4 +14,4 @@ New functions and the warning that it was not tested on a camera.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em12-firmware.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em12-firmware.yaml) · Last reviewed 23 Dec 2026.

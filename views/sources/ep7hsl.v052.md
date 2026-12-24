@@ -14,4 +14,4 @@ Changes in 052, image sizes, timing log and what is unconfirmed.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/ep7hsl.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/ep7hsl.yaml) · Last reviewed 23 Dec 2026.

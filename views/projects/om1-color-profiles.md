@@ -15,8 +15,16 @@ A colour wheel and wide photo shapes for the original OM-1.
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-1](#for-om1) · **Maintained by** [BlueRibbonBeer](https://github.com/BlueRibbonBeer)
+**Type:** mod · **Cameras:** [OM-1](#for-om1) · **Maintained by** [BlueRibbonBeer](https://github.com/BlueRibbonBeer)
 { .facts }
+
+## About
+
+The colour wheel gives the OM-1 something the OM-3 has: five profiles where each of 12 colours gets its own strength.
+
+Three extra photo shapes appear in the Image Aspect menu, with frame lines on the rear screen and in the viewfinder.
+
+One Python program adds both to your own copy of the firmware. It works on stock 1.9 and on a community version of OM-1 Mark II firmware for the OM-1, and stops if the file is anything else.
 
 ## Cameras
 
@@ -30,22 +38,14 @@ A colour wheel and wide photo shapes for the original OM-1.
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/om1.md) · [Test results](../research/om1.md#evidence)
+[Install a mod on this camera](../cameras/om1.md) · [Research and tests](../cameras/om1.md#research)
 
 </div>
 
 
-## About
-
-The colour wheel gives the OM-1 something the OM-3 has: five profiles where each of 12 colours gets its own strength.
-
-Three extra photo shapes appear in the Image Aspect menu, with frame lines on the rear screen and in the viewfinder.
-
-One Python program adds both to your own copy of the firmware. It works on stock 1.9 and on a community version of OM-1 Mark II firmware for the OM-1, and stops if the file is anything else.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -75,15 +75,18 @@ Extra choices in Image Aspect with frame lines on both screens. Saved photos are
 
 </div>
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+Partly tested. The README says the camera starts, shows the frame lines and moves the focus point normally. Saved photos, the histogram, playback and magnified focus are still to be checked on a camera.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[Caduceus for OM-3](caduceus-om3.md), [OM-Emu](om-emu.md), [OM Startrack](om-startrack.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-Partly tested. The README says the camera starts, shows the frame lines and moves the focus point normally. Saved photos, the histogram, playback and magnified focus are still to be checked on a camera.
+[Caduceus for OM-3](caduceus-om3.md), [OM-Emu](om-emu.md), [OM Startrack](om-startrack.md)
 
 ## Sources and record
 
@@ -91,4 +94,4 @@ Partly tested. The README says the camera starts, shows the frame lines and move
 - [OM-1 colour wheel notes](../sources/om1-color-profiles.ccwheel.md)
 - [OM-1 photo shapes notes](../sources/om1-color-profiles.crop.md)
 
-[Canonical record](../../records/projects/om1-color-profiles.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/om1-color-profiles.yaml) · Last reviewed 23 Dec 2026.

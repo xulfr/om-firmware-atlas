@@ -14,4 +14,4 @@ Versions, features, camera test results and install steps.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em12-firmware.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em12-firmware.yaml) · Last reviewed 23 Dec 2026.

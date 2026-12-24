@@ -14,4 +14,4 @@ Contents, build steps, what ran on the camera and how one failed update was reco
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em10-fw.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em10-fw.yaml) · Last reviewed 23 Dec 2026.

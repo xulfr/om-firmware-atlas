@@ -5,17 +5,22 @@
 Model E143
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/om1.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
+On this page: [In development](#in-development)
+{ .page-jumps }
 
-
-No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
+
+- **Check the model.** These mods are for the OM-1 only. The [OM-1 Mark II](om1-ii.md) is a different camera.
+- **Check the firmware.** The mods below start from official firmware 1.9. Your camera's settings show its version.
+
+No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
 ## In development { #in-development }
 
@@ -44,3 +49,45 @@ No release is published, so you build this yourself.
 Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
 
 [Full project details](../projects/om-startrack.md#for-om1)
+
+
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothing is possible.
+
+## Firmware and platform { #platform }
+
+### OM-1 firmware 1.9, build 1900 { #firmware-om1-1900 }
+
+Stock update file OLY_E_143_1900_0000_0000.BIN.
+
+- **Internal build:** 1900
+- **Container SHA-256:** `342954a48b60bb900614791d6c44d2ba88a67e7a0e03a065069160daa5fbd75a`
+- **Identity:** SHA-256 of the stock file as published by the cited project. Not hashed by the Atlas.
+
+
+## Projects and repositories
+
+- [OM Startrack](../projects/om-startrack.md#for-om1) · [Repository or project home](https://github.com/kingoflolz/om-startrack)
+- [OM-1 colour profiles](../projects/om1-color-profiles.md#for-om1) · [Repository or project home](https://github.com/BlueRibbonBeer/om1-color-profiles)
+
+## Sources and record
+
+- [OM Startrack overview](../sources/startrack.readme.md)
+- [OM-1 colour profiles overview and build](../sources/om1-color-profiles.readme.md)
+
+[Canonical record](../../records/cameras/om1.yaml) · Last reviewed 23 Dec 2026.
+
+</section>

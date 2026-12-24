@@ -63,6 +63,7 @@ records:
     camera_ids:
     - camera.pen-f
     status: alpha
+    themes: [colour-editing]
     since: null
     source_ref: source.fishcu.releases
     capability_id: capability.pen-f-hsl

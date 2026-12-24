@@ -7,7 +7,7 @@ A special job can skip the setup a hook relies on. The E-M1 III Sharpness hook r
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [E-M1 Mark III firmware 1.6, build 1600](../firmware/em1-iii-1600.md) · **Cameras:** [Olympus OM-D E-M1 Mark III](../cameras/em1-iii.md)
+**Build:** [OM-D E-M1 Mark III firmware 1.6](../cameras/em1-iii.md#firmware-em1-iii-1600) · **Cameras:** [Olympus OM-D E-M1 Mark III](../cameras/em1-iii.md)
 
 In E-M1 III 1.6 the sharpening routine has an early exit for special jobs, which HDR takes after the shutter release. That exit skips setting a stack slot that the linear Sharpness stub read. The fix returns at once when there is no gain to scale. Check each caller and early exit of a hooked routine, not only the normal path.
 
@@ -27,4 +27,4 @@ In E-M1 III 1.6 the sharpening routine has an early exit for special jobs, which
 - [E-M1 III linear Sharpness patch tool](../sources/em1m3.sharp-off.md)
 - [E-M1 III mod pack](../sources/em1m3.mods.md)
 
-[Canonical record](../../records/reference/hazards.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/reference/hazards.yaml) · Last reviewed 25 Nov 2026.

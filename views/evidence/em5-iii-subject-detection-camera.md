@@ -38,4 +38,4 @@ The authors' own image-engine network program ("NN player") and OWN-1 bird model
 - [Subject detection research](../sources/em5n.subject-detection.md)
 - [E-M5 III and OM-5 II: how close they are](../sources/em5n.em5iii-and-om5ii.md)
 
-[Canonical record](../../records/evidence/em5-iii-notes.yaml) · Substantively reviewed: 2026-12-07.
+[Canonical record](../../records/evidence/em5-iii-notes.yaml) · Last reviewed 7 Dec 2026.

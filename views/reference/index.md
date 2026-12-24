@@ -2,9 +2,10 @@
 
 # Technical reference
 
-Compact, sourced facts that projects and agents reuse: named addresses for one exact firmware build, platform facts and built-in features per build, and known trouble spots. Each entry links the upstream section that holds the full explanation; derivations, disassembly and code stay there. Status is worked out from the observations: single source, corroborated by independent projects, camera-confirmed, or disputed.
+Short, sourced facts to build on: known trouble spots, what each stock firmware contains and how the platforms differ. Each entry links the upstream section that explains it.
 
-[Firmware builds](../firmware/index.md) · [Known hazards](#trouble-spots) · [Diagnose by symptom](#diagnose-by-symptom) · [Stock features](#built-in-features-by-build) · [Platform comparison](#platform-by-build)
+[Trouble spots](#trouble-spots) · [Diagnose by symptom](#diagnose-by-symptom) · [Firmware builds](#firmware-builds) · [Built-in features](#built-in-features-by-build) · [Platforms](#platform-by-build)
+{ .page-jumps }
 
 <div class="draft-filter" data-draft-filter hidden>
   <label><input type="checkbox" data-draft-toggle checked> Show unverified Discord drafts</label>
@@ -114,6 +115,39 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 
 - [Do not remap the power lever without handling the hardware power-on state](hazard.power-lever-remap.md): OM-3 (draft, unverified (discord))
 
+## Firmware builds and their addresses { #firmware-builds }
+
+The stock versions that work starts from. Named addresses are listed on each camera's page.
+
+| Firmware | Camera | Internal build | Named addresses |
+|---|---|---|---|
+| [OM-D E-M1 firmware 4.6](../cameras/em1.md#firmware-em1-4600) | OM-D E-M1 | 4600 | None yet |
+| [OM-D E-M1 Mark II firmware 3.7](../cameras/em1-ii.md#firmware-em1-ii-3700) | OM-D E-M1 Mark II | 3700 | None yet |
+| [OM-D E-M1 Mark III firmware 1.6](../cameras/em1-iii.md#firmware-em1-iii-1600) | OM-D E-M1 Mark III | 1600 | None yet |
+| [OM-D E-M10 (Mark I) firmware 1.4](../cameras/em10.md#firmware-em10-1400) | OM-D E-M10 (Mark I) | 1400 | None yet |
+| [OM-D E-M10 Mark II firmware 1.4](../cameras/em10-ii.md#firmware-em10-ii-1400) | OM-D E-M10 Mark II | 1400 | [8](../cameras/em10-ii.md#address-list) |
+| [E-M10 III firmware 1.2, build 1200](../cameras/em10-iii.md#firmware-em10-iii-1200) | OM-D E-M10 Mark III | 1200 | None yet |
+| [OM-D E-M10 Mark IV firmware 1.1](../cameras/em10-iv.md#firmware-em10-iv-1100) | OM-D E-M10 Mark IV | 1100 | [2](../cameras/em10-iv.md#address-list) |
+| [OM-D E-M1X firmware 2.4](../cameras/em1x.md#firmware-em1x-2400) | OM-D E-M1X | 2400 | None yet |
+| [OM-D E-M5 firmware 2.3](../cameras/em5.md#firmware-em5-2300) | OM-D E-M5 | 2300 | None yet |
+| [OM-D E-M5 Mark II firmware 4.1](../cameras/em5-ii.md#firmware-em5-ii-4100) | OM-D E-M5 Mark II | 4100 | None yet |
+| [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) | OM-D E-M5 Mark III | 1700 | [133](../cameras/em5-iii.md#address-list) |
+| [PEN E-P1 firmware 1.4](../cameras/ep1.md#firmware-ep1-1402) | PEN E-P1 | 1402 | None yet |
+| [PEN E-P2 firmware 1.3](../cameras/ep2.md#firmware-ep2-1302) | PEN E-P2 | 1302 | None yet |
+| [PEN E-P3 firmware 1.6](../cameras/ep3.md#firmware-ep3-1600) | PEN E-P3 | 1600 | None yet |
+| [PEN E-P7 firmware 1.1](../cameras/ep7.md#firmware-ep7-1100) | PEN E-P7 | 1100 | [17](../cameras/ep7.md#address-list) |
+| [E-PL2 firmware 1.4, build 1402](../cameras/epl2.md#firmware-epl2-1402) | PEN E-PL2 | 1402 | None yet |
+| [PEN E-PL3 firmware 1.6](../cameras/epl3.md#firmware-epl3-1600) | PEN E-PL3 | 1600 | [3](../cameras/epl3.md#address-list) |
+| [PEN E-PL8 firmware 1.1](../cameras/epl8.md#firmware-epl8-1100) | PEN E-PL8 | 1100 | None yet |
+| [PEN E-PM2 firmware 1.6](../cameras/epm2.md#firmware-epm2-1600) | PEN E-PM2 | 1600 | [1](../cameras/epm2.md#address-list) |
+| [OM-1 firmware 1.9, build 1900](../cameras/om1.md#firmware-om1-1900) | OM-1 | 1900 | None yet |
+| [OM-1 Mark II firmware 1.3](../cameras/om1-ii.md#firmware-om1-ii-1300) | OM-1 Mark II | 1300 | [4](../cameras/om1-ii.md#address-list) |
+| [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100) | OM-3 | 1100 | [23](../cameras/om3.md#address-list) |
+| [OM-5 firmware 1.2](../cameras/om5.md#firmware-om5-1200) | OM-5 | 1200 | [4](../cameras/om5.md#address-list) |
+| [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) | OM-5 Mark II | 1100 | [13](../cameras/om5-ii.md#address-list) |
+| [PEN-F firmware 3.1](../cameras/pen-f.md#firmware-pen-f-3101) | PEN-F | 3101 | [9](../cameras/pen-f.md#address-list) |
+| [TG-7 firmware 1.1, build 1103](../cameras/tg7.md#firmware-tg7-1103) | Tough TG-7 | 1103 | None yet |
+
 ## Built-in features by build
 
 What each stock firmware contains, before any project changes it. Absent means checked and not found; a blank cell means nobody has recorded it.
@@ -150,277 +184,5 @@ Hardware and layout facts per stock firmware build.
 | Wi-Fi controller MCU | [BCM43362 with internal Cortex-M3 (blob loaded at boot)](em10-ii-1400.wifi-mcu.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |  |  |  |  |  |  |  |  |
 | Face-detection hardware block | [Fixed Omron face-detection block (not reconfigurable)](em10-ii-1400.face-detect-block.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |  |  |  |  |  |  |  |  |
 | Hardware watchdog | [Auto-reboot hardware watchdog](em10-ii-1400.watchdog.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |  |  |  |  |  |  |  |  |
-
-## Olympus OM-D E-M10 Mark II, E-M10 Mark II firmware 1.4, build 1400
-
-| Name | Address | Category | Status |
-|---|---|---|---|
-| [main-code-01 run address](em10-ii-1400.main-code-base.md) | `0x60021020` | layout | Camera-confirmed |
-| [boot1 padding](em10-ii-1400.boot1-padding.md) | `0x6005b7c0` | free space | Camera-confirmed |
-| [End of startup stage Usr3](em10-ii-1400.usr3-end.md) | `0x6018d73a` | hook site | Camera-confirmed |
-| [Never-loaded gap between sec4 and sec5](em10-ii-1400.payload-gap.md) | `0x60da5000` | free space | Camera-confirmed |
-| [Never-loaded gap between sec5 and sec6](em10-ii-1400.sec5-sec6-gap.md) | `0x60f8a800` | free space | Camera-confirmed |
-| [Usr3 card-mount flag](em10-ii-1400.mount-gate.md) | `0x61843f64` | data | Single source |
-| [Uncached DRAM alias rule](em10-ii-1400.uncached-alias.md) | `0xa0000000` | layout | Single source |
-| [Power-on factor word](em10-ii-1400.power-on-factor.md) | `0xa1c17c14` | data | Camera-confirmed |
-
-## Olympus OM-D E-M10 Mark IV, E-M10 Mark IV firmware 1.1, build 1100
-
-| Name | Address | Category | Status |
-|---|---|---|---|
-| [Main code component 0x100 base, E-M10 Mark IV 1.1](em10-iv-1100.main-code-base.md) | `0x60020020` | layout | Camera-confirmed |
-| [Half-press event hook site, E-M10 Mark IV 1.1](em10-iv-1100.appevent-s1-hook.md) | `0x602d70a1` | hook site | Camera-confirmed |
-
-## Olympus OM-D E-M5 Mark III, E-M5 Mark III firmware 1.7, build 1700
-
-| Name | Address | Category | Status |
-|---|---|---|---|
-| [Main CPU base](em5-iii-1700.main-cpu-base.md) | `0x60021020` | layout | Camera-confirmed |
-| [Boot main stub](em5-iii-1700.boot-main-stub.md) | `0x600210f9` | function | Single source |
-| [NAND logical to physical page](em5-iii-1700.nand-page-map.md) | `0x600217a9` | function | Single source |
-| [NAND read pages](em5-iii-1700.nand-read-pages.md) | `0x600218c1` | function | Single source |
-| [NAND read blocks](em5-iii-1700.nand-read-blocks.md) | `0x60021ada` | function | Single source |
-| [NAND init](em5-iii-1700.nand-init.md) | `0x6002209e` | function | Single source |
-| [Boot copy routine](em5-iii-1700.boot-copy-routine.md) | `0x60022180` | function | Single source |
-| [Watchdog set](em5-iii-1700.watchdog-set.md) | `0x600226e1` | function | Single source |
-| [Hardware tick counter](em5-iii-1700.tick-counter.md) | `0x60022e5c` | function | Camera-confirmed |
-| [malloc](em5-iii-1700.malloc.md) | `0x600232c5` | function | Single source |
-| [Section table](em5-iii-1700.section-table.md) | `0x600272a4` | table | Single source |
-| [Always-ready range copied by the boot stub](em5-iii-1700.always-ready-range.md) | `0x60030000` | layout | Camera-confirmed |
-| [Current task id](em5-iii-1700.task-id.md) | `0x600317b4` | function | Single source |
-| [Sleep (milliseconds)](em5-iii-1700.sleep-ms.md) | `0x60036eeb` | function | Single source |
-| [Interrupt-context test](em5-iii-1700.in-interrupt.md) | `0x600386ae` | function | Single source |
-| [Interrupt level handler table](em5-iii-1700.interrupt-level-table.md) | `0x6003c354` | table | Single source |
-| [CPU1 static task table](em5-iii-1700.cpu1-task-table.md) | `0x6003c460` | table | Single source |
-| [CPU2 static task table](em5-iii-1700.cpu2-task-table.md) | `0x6003d544` | table | Single source |
-| [Start-up stage 0](em5-iii-1700.startup-stage-0.md) | `0x60045103` | function | Single source |
-| [Start-up stage 1](em5-iii-1700.startup-stage-1.md) | `0x60045841` | function | Single source |
-| [Section ready test](em5-iii-1700.section-ready-test.md) | `0x60045d92` | function | Single source |
-| [Section loader switch](em5-iii-1700.section-loader-switch.md) | `0x60045dc5` | function | Single source |
-| [Section loader](em5-iii-1700.section-loader.md) | `0x60045e2e` | function | Single source |
-| [Take a lock with timeout](em5-iii-1700.lock-take.md) | `0x60051679` | function | Single source |
-| [Give a lock back](em5-iii-1700.lock-give.md) | `0x6005174e` | function | Single source |
-| [Sleep (d0 milliseconds)](em5-iii-1700.sleep-d0-ms.md) | `0x60051a24` | function | Single source |
-| [Create a task](em5-iii-1700.task-create.md) | `0x60051d55` | function | Single source |
-| [CPU0 interrupt controller set-up](em5-iii-1700.cpu0-interrupt-setup.md) | `0x6005210b` | function | Single source |
-| [CPUCONN post](em5-iii-1700.cpuconn-post.md) | `0x60053d86` | function | Single source |
-| [CPU0 inter-core handler](em5-iii-1700.cpu0-intercore-handler.md) | `0x60053f11` | function | Single source |
-| [ARM console input loop](em5-iii-1700.arm-console-loop.md) | `0x600570bd` | function | Single source |
-| [sys_callrequest](em5-iii-1700.sys-callrequest.md) | `0x6005730b` | function | Single source |
-| [CPUCALL call service](em5-iii-1700.cpucall-service.md) | `0x600576e2` | function | Single source |
-| [ARM image loader](em5-iii-1700.arm-image-loader.md) | `0x60058c3c` | function | Single source |
-| [Convert an address for the image engine](em5-iii-1700.engine-address.md) | `0x600590c9` | function | Single source |
-| [ARM power manager call](em5-iii-1700.ca9-power-call.md) | `0x6005978d` | function | Single source |
-| [Settings store save](em5-iii-1700.settings-save.md) | `0x6005aaaf` | function | Single source |
-| [Property getter](em5-iii-1700.property-getter.md) | `0x6005ce6b` | function | Single source |
-| [Fatal error](em5-iii-1700.fatal-error.md) | `0x6005f9c9` | function | Single source |
-| [Write back and invalidate the data cache](em5-iii-1700.dcache-flush.md) | `0x600644ae` | function | Single source |
-| [Image address range check](em5-iii-1700.image-range-check.md) | `0x60064634` | function | Single source |
-| [Enter a critical section](em5-iii-1700.critical-enter.md) | `0x60069e11` | function | Single source |
-| [Leave a critical section](em5-iii-1700.critical-leave.md) | `0x60069e5a` | function | Single source |
-| [NMI handler](em5-iii-1700.nmi-handler.md) | `0x60069f5a` | function | Single source |
-| [Create a timer](em5-iii-1700.timer-create.md) | `0x6006be97` | function | Camera-confirmed |
-| [Serial driver init](em5-iii-1700.serial-driver-init.md) | `0x6006e7aa` | function | Single source |
-| [Flash write guard](em5-iii-1700.flash-write-guard.md) | `0x600c4680` | function | Single source |
-| [Gap before section 1](em5-iii-1700.gap-before-section-1.md) | `0x600d0800` | free space | Single source |
-| [Shutter shell lsnc start](em5-iii-1700.lsnc-start.md) | `0x600e7a11` | function | Single source |
-| [Stabiliser reply handler](em5-iii-1700.stabiliser-reply.md) | `0x601146f2` | function | Single source |
-| [Stabiliser command submit](em5-iii-1700.stabiliser-submit.md) | `0x60116bc5` | function | Single source |
-| [Key state](em5-iii-1700.key-state.md) | `0x60120227` | function | Single source |
-| [Simulated key press](em5-iii-1700.simulated-key.md) | `0x60120327` | function | Single source |
-| [Sensor packet sender](em5-iii-1700.sensor-packet-send.md) | `0x60148165` | function | Single source |
-| [Sensor set-up loader](em5-iii-1700.sensor-setup-loader.md) | `0x6015a42a` | function | Single source |
-| [STB_SEQ task entry](em5-iii-1700.stb-seq-task.md) | `0x6017dfc3` | function | Single source |
-| [STBD_POST](em5-iii-1700.stbd-post.md) | `0x6017ebda` | function | Single source |
-| [DISP request switch](em5-iii-1700.disp-request-switch.md) | `0x6017f904` | function | Single source |
-| [display_update_through_image](em5-iii-1700.update-through-image.md) | `0x601907cb` | function | Single source |
-| [display_vscdrv_update_set_through_addr](em5-iii-1700.set-through-addr.md) | `0x60194e50` | function | Single source |
-| [touchpanel_main](em5-iii-1700.touchpanel-main.md) | `0x60197536` | function | Single source |
-| [Touch event read](em5-iii-1700.touch-event-read.md) | `0x60198ed2` | function | Single source |
-| [FastEndCb](em5-iii-1700.fast-end-cb.md) | `0x6019c68c` | function | Single source |
-| [User shell executor](em5-iii-1700.shell-executor.md) | `0x6019c8d8` | function | Single source |
-| [Firmware update service start](em5-iii-1700.firmup-srv-start.md) | `0x6019de8a` | function | Single source |
-| [Stabiliser packet table](em5-iii-1700.stabiliser-packet-table.md) | `0x601b6598` | table | Single source |
-| [User shell command table](em5-iii-1700.user-shell-table.md) | `0x601fbe38` | table | Camera-confirmed |
-| [Sensor mode request sender](em5-iii-1700.sensor-request.md) | `0x601fce30` | function | Camera-confirmed |
-| [Lens-type check](em5-iii-1700.lens-type-check.md) | `0x60206a03` | function | Single source |
-| [Panasonic lens status check](em5-iii-1700.panasonic-lens-status.md) | `0x6020d094` | function | Single source |
-| [Lens serial block open](em5-iii-1700.lens-serial-open.md) | `0x6021c34c` | function | Single source |
-| [disp shell command table](em5-iii-1700.disp-command-table.md) | `0x60253784` | table | Single source |
-| [Display controller register name table](em5-iii-1700.vsc-register-names.md) | `0x60253888` | table | Single source |
-| [Image-engine job setter table](em5-iii-1700.engine-setter-table.md) | `0x60257b88` | table | Camera-confirmed |
-| [eglGetProcAddress table](em5-iii-1700.egl-proc-table.md) | `0x6028c1d4` | table | Single source |
-| [Shooting-state event dispatcher](em5-iii-1700.state-dispatcher.md) | `0x602a0f90` | function | Camera-confirmed |
-| [seq_set_next_state](em5-iii-1700.seq-set-next-state.md) | `0x602a1341` | function | Single source |
-| [No-op state event handler](em5-iii-1700.state-noop-handler.md) | `0x602a14bb` | function | Camera-confirmed |
-| [Standby take handler](em5-iii-1700.standby-take-handler.md) | `0x602b255f` | function | Single source |
-| [StlTake](em5-iii-1700.stl-take.md) | `0x602b34c6` | function | Single source |
-| [Picture mode loader](em5-iii-1700.picture-mode-loader.md) | `0x602bccd3` | function | Single source |
-| [Setting getter](em5-iii-1700.setting-getter.md) | `0x602e69f9` | function | Single source |
-| [Menu setting getter](em5-iii-1700.menu-setting-getter.md) | `0x602e6a02` | hook site | Camera-confirmed |
-| [Setting lookup](em5-iii-1700.setting-lookup.md) | `0x602e6b2a` | function | Single source |
-| [Submit an image-engine job](em5-iii-1700.engine-job-submit.md) | `0x603185eb` | function | Camera-confirmed |
-| [Raw size set-up](em5-iii-1700.raw-size-setup.md) | `0x60318eed` | function | Single source |
-| [MVR request send](em5-iii-1700.mvr-request-send.md) | `0x60320515` | function | Single source |
-| [MVR_ENC task](em5-iii-1700.mvr-enc-task.md) | `0x60344f67` | function | Single source |
-| [MVR_MAIN task](em5-iii-1700.mvr-main-task.md) | `0x6034804e` | function | Single source |
-| [WB_MOV task entry](em5-iii-1700.wb-mov-task.md) | `0x60352daf` | function | Single source |
-| [Photo develop tone check and ROM-to-RAM tone table lead](em5-iii-1700.photo-develop-tone-check.md) | `0x6036f16e` | hook site | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
-| [Movie recording size switch](em5-iii-1700.movie-size-switch.md) | `0x603ecf4b` | function | Single source |
-| [AVM_FILE_MAIN task](em5-iii-1700.avm-file-main-task.md) | `0x603f1fa5` | function | Single source |
-| [TAKE_EXPOSE task entry](em5-iii-1700.take-expose-task.md) | `0x60442be9` | function | Single source |
-| [Shooting state table](em5-iii-1700.state-table.md) | `0x6044f9e4` | table | Camera-confirmed |
-| [COLOR table](em5-iii-1700.color-table.md) | `0x605229cc` | table | Single source |
-| [Movie bitrate rows](em5-iii-1700.movie-bitrate-rows.md) | `0x6053da84` | table | Single source |
-| [Frame pool table](em5-iii-1700.frame-pool-table.md) | `0x6053e158` | table | Single source |
-| [Section 3 slack](em5-iii-1700.section-3-slack.md) | `0x605d4000` | free space | Camera-confirmed |
-| [fopen (card file)](em5-iii-1700.fopen.md) | `0x60631f63` | function | Single source |
-| [fclose (card file)](em5-iii-1700.fclose.md) | `0x60631f6c` | function | Single source |
-| [fwrite (card file)](em5-iii-1700.fwrite.md) | `0x60631fe8` | function | Camera-confirmed |
-| [fread (card file)](em5-iii-1700.fread.md) | `0x606320f2` | function | Camera-confirmed |
-| [ftell (card file)](em5-iii-1700.ftell.md) | `0x60632180` | function | Single source |
-| [fseek (card file)](em5-iii-1700.fseek.md) | `0x606321ea` | function | Single source |
-| [Focus stacking lens check](em5-iii-1700.focus-stacking-lens-check.md) | `0x6065e5d6` | function | Camera-confirmed |
-| [Audio codec bus sender](em5-iii-1700.audio-codec-bus-send.md) | `0x60794674` | function | Single source |
-| [Section 4 slack](em5-iii-1700.section-4-slack.md) | `0x6079d800` | free space | Camera-confirmed |
-| [Audio converter interrupt handler](em5-iii-1700.audio-converter-irq.md) | `0x607bb643` | function | Single source |
-| [Disp_Start_Histogram_Calculation](em5-iii-1700.histogram-start.md) | `0x608dc23b` | function | Single source |
-| [start_usb_firmup](em5-iii-1700.usb-firmup-start.md) | `0x609ee601` | function | Single source |
-| [EGL set-up](em5-iii-1700.egl-setup.md) | `0x60c26187` | function | Single source |
-| [GcCreate](em5-iii-1700.gc-create.md) | `0x60c92194` | function | Single source |
-| [GUI string lookup](em5-iii-1700.menu-string-lookup.md) | `0x60c9350c` | hook site | Camera-confirmed |
-| [GPIInitPlatform](em5-iii-1700.gpi-init-platform.md) | `0x60c93eee` | function | Single source |
-| [GPISetPalette](em5-iii-1700.gpi-set-palette.md) | `0x60c94f90` | function | Single source |
-| [Show the drawn GUI layers (gpiUpdateDisplay)](em5-iii-1700.gpi-update-display.md) | `0x60c9588b` | function | Single source |
-| [GPISetOsdOrder](em5-iii-1700.gpi-set-osd-order.md) | `0x60c95b1b` | function | Single source |
-| [c3d_exe command table](em5-iii-1700.c3d-exe-commands.md) | `0x60e55ab8` | table | Single source |
-| [Menu tab descriptors](em5-iii-1700.menu-tab-descriptors.md) | `0x610938b0` | table | Single source |
-| [Menu option descriptors](em5-iii-1700.menu-option-descriptors.md) | `0x610d02b8` | table | Single source |
-| [eglSwapBuffers](em5-iii-1700.egl-swap-buffers.md) | `0x6119e454` | function | Single source |
-| [Discard a cache range](em5-iii-1700.cache-discard-range.md) | `0x61206803` | function | Single source |
-| [Start the debug Wi-Fi network](em5-iii-1700.debug-wifi-start.md) | `0x6122e9f6` | function | Camera-confirmed |
-| [Wi-Fi shell command handler](em5-iii-1700.wifi-shell-handler.md) | `0x6122ec89` | function | Single source |
-| [USB PID selection](em5-iii-1700.usb-pid-select.md) | `0x6129ece5` | function | Single source |
-| [play_load_header_exec](em5-iii-1700.play-load-header.md) | `0x612b8815` | function | Single source |
-| [play_load_thumb_exec](em5-iii-1700.play-load-thumb.md) | `0x612b8e01` | function | Single source |
-| [play_load_prim_exec](em5-iii-1700.play-load-prim.md) | `0x612b90c1` | function | Single source |
-| [Playback load kind table](em5-iii-1700.play-load-kinds.md) | `0x613b443c` | table | Single source |
-| [Space after section 10](em5-iii-1700.after-section-10.md) | `0x61478000` | free space | Camera-confirmed |
-| [User settings image (store 50)](em5-iii-1700.settings-image.md) | `0x623d1000` | data | Camera-confirmed |
-| [Section ready bits](em5-iii-1700.section-ready-bits.md) | `0xa26565c0` | data | Camera-confirmed |
-
-## Olympus PEN E-P7, ep7 firmware 1.1, build 1100
-
-| Name | Address | Category | Status |
-|---|---|---|---|
-| [Main container address](ep7-1100.main-container.md) | `0x406a0020` | layout | Single source |
-| [Main program CPU base](ep7-1100.main-cpu-base.md) | `0x60020020` | layout | Single source |
-| [malloc](ep7-1100.malloc.md) | `0x60022782` | function | Single source |
-| [free](ep7-1100.free.md) | `0x600227b4` | function | Single source |
-| [Section descriptor table](ep7-1100.section-table.md) | `0x60027068` | table | Single source |
-| [Section loader](ep7-1100.section-loader.md) | `0x600457e7` | function | Single source |
-| [Property getter](ep7-1100.property-getter.md) | `0x6005e971` | function | Single source |
-| [Dead EVF gamma tables](ep7-1100.evf-gamma-tables.md) | `0x601de13c` | free space | Camera-confirmed |
-| [Section 1 free tail](ep7-1100.section-1-tail.md) | `0x602108ec` | free space | Camera-confirmed |
-| [Settings id table](ep7-1100.sid-table.md) | `0x604d6c14` | table | Single source |
-| [Developer command names (api, starttimer, stoptimer)](ep7-1100.sdk-command-names.md) | `0x60a9a918` | table | Camera-confirmed |
-| [Settings facade vtable](ep7-1100.settings-facade.md) | `0x60acb0dc` | table | Single source |
-| [USB (PTP) command registration](ep7-1100.ptp-register.md) | `0x60c409d0` | hook site | Camera-confirmed |
-| [USB (PTP) command switch](ep7-1100.ptp-dispatch.md) | `0x60c45d43` | hook site | Camera-confirmed |
-| [Card updater task](ep7-1100.firmup-cli.md) | `0x60c95bab` | function | Camera-confirmed |
-| [Update file validator](ep7-1100.update-validator.md) | `0x60c964c1` | function | Single source |
-| [Section loaded mask](ep7-1100.loaded-mask.md) | `0xa272e420` | data | Single source |
-
-## Olympus PEN E-PL3, E-PL3 firmware 1.6, build 1600
-
-| Name | Address | Category | Status |
-|---|---|---|---|
-| [Power-on factor word, E-PL3 1.6](epl3-1600.power-on-factor.md) | `0x60551630` | data | Camera-confirmed |
-| [main-code-01 run address, E-PL3 1.6](epl3-1600.main-code-base.md) | `0x6e601420` | layout | Camera-confirmed |
-| [RAM the fovea loader reads FOVEA.BIN into, E-PL3 1.6](epl3-1600.payload-region.md) | `0x6ea70000` | free space | Camera-confirmed |
-
-## Olympus PEN E-PM2, E-PM2 firmware 1.6, build 1600
-
-| Name | Address | Category | Status |
-|---|---|---|---|
-| [Main CPU base, E-PM2 1.6](epm2-1600.main-cpu-base.md) | `0x7e421020` | layout | Camera-confirmed |
-
-## OM SYSTEM OM-1 Mark II, om1-ii firmware 1.3, build 1300
-
-| Name | Address | Category | Status |
-|---|---|---|---|
-| [Main CPU code base](om1-ii-1300.main-code-base.md) | `0x60021020` | layout | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
-| [Memory PLL frequency table](om1-ii-1300.memory-pll-table.md) | `0x600841ed` | table | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
-| [Dual video-encoder pairing routine](om1-ii-1300.video-encoder-pair.md) | `0x617639da` | function | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
-| [Memory controller clock register](om1-ii-1300.memory-clock-reg.md) | `0x9880050c` | data | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
-
-## OM SYSTEM OM-3, om3 firmware 1.1, build 1100
-
-| Name | Address | Category | Status |
-|---|---|---|---|
-| [malloc](om3-1100.malloc.md) | `0x60024068` | function | Camera-confirmed |
-| [free](om3-1100.free.md) | `0x6002409a` | function | Camera-confirmed |
-| [Section descriptor table](om3-1100.section-table.md) | `0x60029b28` | table | Corroborated |
-| [Section loader](om3-1100.section-loader.md) | `0x60045ed5` | function | Corroborated |
-| [Settings getter (active profile)](om3-1100.profile-getter.md) | `0x60063380` | function | Camera-confirmed |
-| [Lock (masks interrupts)](om3-1100.interrupt-lock.md) | `0x60075f73` | function | Corroborated |
-| [Section 1 free tail](om3-1100.section-1-tail.md) | `0x6031e910` | free space | Camera-confirmed |
-| [Software timer table](om3-1100.timer-table.md) | `0x6036f984` | data | Single source |
-| [GUI state word pointer](om3-1100.gui-state-pointer.md) | `0x603713a4` | data | Camera-confirmed |
-| [Setting getter by id](om3-1100.setting-getter.md) | `0x603f0111` | function | Single source |
-| [Half-press hook](om3-1100.half-press-hook.md) | `0x60415216` | hook site | Camera-confirmed |
-| [Hue/lightness builder call site](om3-1100.hue-lightness-call.md) | `0x60518615` | hook site | Camera-confirmed |
-| [fopen](om3-1100.fopen.md) | `0x608d4d22` | function | Camera-confirmed |
-| [fclose](om3-1100.fclose.md) | `0x608d4d2b` | function | Camera-confirmed |
-| [fread](om3-1100.fread.md) | `0x608d4eb7` | function | Camera-confirmed |
-| [Section 4 free tail](om3-1100.section-4-tail.md) | `0x60a8f088` | free space | Single source |
-| [Section 6 post-end gap and remaining code space](om3-1100.section-6-gap.md) | `0x60f49800` | free space | Disputed <span class="pill pill-draft" data-review-status="draft">Draft</span> |
-| [Start a software timer](om3-1100.timer-start.md) | `0x612970e8` | function | Camera-confirmed |
-| [Touch timer re-arm](om3-1100.touch-timer-rearm.md) | `0x612a8db3` | hook site | Camera-confirmed |
-| [Screen factory table](om3-1100.screen-factory.md) | `0x615025d8` | table | Single source |
-| [Section 9 free tail](om3-1100.section-9-tail.md) | `0x619a966c` | free space | Single source |
-| [Settings store M unused tail](om3-1100.settings-store-m-tail.md) | `0x6295a700` | free space | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
-| [Section copied mask](om3-1100.copied-mask.md) | `0xa32de590` | data | Corroborated |
-
-## OM SYSTEM OM-5, om5 firmware 1.2, build 1200
-
-| Name | Address | Category | Status |
-|---|---|---|---|
-| [Main CPU base, OM-5 1.2](om5-1200.main-cpu-base.md) | `0x60021020` | layout | Camera-confirmed |
-| [Half-press (S1) event hook site, OM-5 1.2](om5-1200.s1-hook.md) | `0x602ed768` | hook site | Camera-confirmed |
-| [Section 1 loaded tail, OM-5 1.2](om5-1200.section-1-loaded-tail.md) | `0x605a76c8` | free space | Camera-confirmed |
-| [Section 8 loaded tail, OM-5 1.2](om5-1200.section-8-loaded-tail.md) | `0x615e9848` | free space | Camera-confirmed |
-
-## OM SYSTEM OM-5 Mark II, om5-ii firmware 1.1, build 1100
-
-| Name | Address | Category | Status |
-|---|---|---|---|
-| [Section descriptor table](om5-ii-1100.section-table.md) | `0x600284fc` | table | Single source |
-| [Debug shell damage command handler](om5-ii-1100.debug-damage-cmd.md) | `0x60174685` | function | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
-| [FastEndCb hook site](om5-ii-1100.fastendcb-hook.md) | `0x601b1362` | hook site | Camera-confirmed |
-| [White balance commit](om5-ii-1100.wb-commit.md) | `0x602d19b6` | hook site | Single source |
-| [Section 2 tail filler](om5-ii-1100.section-2-tail.md) | `0x605af4c0` | free space | Camera-confirmed |
-| [Section 5 loaded range](om5-ii-1100.section-5.md) | `0x60843000` | layout | Single source |
-| [Picture editor setting read](om5-ii-1100.editor-read.md) | `0x6091c66d` | hook site | Single source |
-| [Section 7 loaded range](om5-ii-1100.section-7.md) | `0x60cbe800` | layout | Single source |
-| [Update component kind dispatch](om5-ii-1100.update-dispatch.md) | `0x60ce6aa5` | function | Single source |
-| [Section 9 flag word](om5-ii-1100.section-9-flag.md) | `0x615ee7c0` | data | Camera-confirmed |
-| [Section ready bits](om5-ii-1100.ready-bits.md) | `0xa26e2694` | data | Single source |
-| [Section requested bits](om5-ii-1100.requested-bits.md) | `0xa26e2698` | data | Disputed |
-| [Free DRAM gap](om5-ii-1100.dram-free-gap.md) | `0xa3456d74` | free space | Camera-confirmed |
-
-## Olympus PEN-F, pen-f firmware 3.1, build 3101
-
-| Name | Address | Category | Status |
-|---|---|---|---|
-| [Main container address](pen-f-3101.main-container.md) | `0x403a0020` | layout | Single source |
-| [Main CPU base](pen-f-3101.main-base.md) | `0x60021020` | layout | Single source |
-| [Section 3 descriptor](pen-f-3101.section-3-descriptor.md) | `0x60026d94` | table | Single source |
-| [Section load request](pen-f-3101.section-load-request.md) | `0x60042063` | function | Single source |
-| [Queued section loader](pen-f-3101.queued-loader.md) | `0x600421e1` | function | Single source |
-| [Start a task](pen-f-3101.task-start.md) | `0x600697ff` | function | Single source |
-| [COLOR builder call site](pen-f-3101.color-builder-call.md) | `0x604f7506` | hook site | Single source |
-| [COLOR table](pen-f-3101.color-table.md) | `0x60622d74` | table | Camera-confirmed |
-| [Section 3 free tail](pen-f-3101.section-3-tail.md) | `0x6069b26c` | free space | Single source |
 
 What belongs here, and what stays upstream: [the reference policy](../../maintenance/reference-policy.md). For detailed research, start with [Olympus firmware research](../projects/oly-fw-analysis.md).

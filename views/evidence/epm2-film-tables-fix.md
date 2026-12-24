@@ -8,7 +8,7 @@ The owner reports five film simulations working in P and ART with the film table
 
 **Camera:** [Olympus PEN E-PM2](../cameras/epm2.md) · **Project:** [EPM2Mod](../projects/epm2mod.md)
 
-**Firmware:** [E-PM2 firmware 1.6, build 1600](../firmware/epm2-1600.md) · **Mod build:** film-tables-fix
+**Firmware:** [PEN E-PM2 firmware 1.6](../cameras/epm2.md#firmware-epm2-1600) · **Mod build:** film-tables-fix
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+film-tables-fix)
 
@@ -35,4 +35,4 @@ Before the flash, free-space, op, hook, film, boot and update-path checks passed
 - [E-PM2 film-tables-fix camera log](../sources/epm2.camera-log-film-tables-fix.md)
 - [E-PM2 load order, space and open risks](../sources/epm2.load-order.md)
 
-[Canonical record](../../records/evidence/epm2mod.yaml) · Substantively reviewed: 2026-11-26.
+[Canonical record](../../records/evidence/epm2mod.yaml) · Last reviewed 26 Nov 2026.

@@ -14,4 +14,4 @@ Releases v0.1.0 (core 1.32, CREATPRF 1.5, FILMLOOK 1.12, 2026-11-20), v0.2.0 (co
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omkit.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/omkit.yaml) · Last reviewed 13 Dec 2026.

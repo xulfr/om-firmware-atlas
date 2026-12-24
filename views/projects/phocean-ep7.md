@@ -18,8 +18,16 @@ Profile lever without the list, JPEG-only COLOR/MONO profiles and a free dial fo
 
 </div>
 
-**Type:** mod · **Camera details:** [PEN E-P7](#for-ep7) · **Maintained by** [phocean](https://github.com/phocean)
+**Type:** mod · **Cameras:** [PEN E-P7](#for-ep7) · **Maintained by** [phocean](https://github.com/phocean)
 { .facts }
+
+## About
+
+firmware-ep7 is the stock E-P7 1.1 firmware plus a few dozen byte-level edits, by Jean-Christophe Baptiste (phocean). It aims at ergonomics rather than looks. No firmware is distributed; a Go tool downloads the official update, checks its SHA-256, applies the edit lists and builds a matching restore file.
+
+The README says it was written from scratch and is not a fork of Caduceus for the E-P7. Its NOTICE keeps four sets of frozen data bytes from Caduceus (the button-function lists, the LCD tint table and the version label) under Caduceus's Apache-2.0 licence; the rest is GPL-3.0-or-later. fishcu's oly_fw_analysis MN103 emulator is used, as a submodule, only to verify patches.
+
+Each of the project's own modules has a document, a builder and emulator verifiers that run the real firmware routines; the documents separate what was shown in the emulator from what needs the camera.
 
 ## Cameras
 
@@ -33,22 +41,14 @@ Profile lever without the list, JPEG-only COLOR/MONO profiles and a free dial fo
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/ep7.md) · [Test results](../research/ep7.md#evidence)
+[Install a mod on this camera](../cameras/ep7.md) · [Research and tests](../cameras/ep7.md#research)
 
 </div>
 
 
-## About
-
-firmware-ep7 is the stock E-P7 1.1 firmware plus a few dozen byte-level edits, by Jean-Christophe Baptiste (phocean). It aims at ergonomics rather than looks. No firmware is distributed; a Go tool downloads the official update, checks its SHA-256, applies the edit lists and builds a matching restore file.
-
-The README says it was written from scratch and is not a fork of Caduceus for the E-P7. Its NOTICE keeps four sets of frozen data bytes from Caduceus (the button-function lists, the LCD tint table and the version label) under Caduceus's Apache-2.0 licence; the rest is GPL-3.0-or-later. fishcu's oly_fw_analysis MN103 emulator is used, as a submodule, only to verify patches.
-
-Each of the project's own modules has a document, a builder and emulator verifiers that run the real firmware routines; the documents separate what was shown in the emulator from what needs the camera.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -114,15 +114,18 @@ The Go build tool downloads OM's 1.1 update, refuses edits outside declared rang
 
 </div>
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+No release or tag; users build the update file from the repository and OM's own 1.1 download, and the build refuses any output that does not match the pinned hashes. The README says its author has used it daily on one E-P7 on firmware 1.1 and that nothing is guaranteed on another body. The module documents list what each patch has not proven on the camera; the jpeg_always document, last changed on 2026-11-16, still says it was not camera-tested.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[Caduceus for E-P7](caduceus-ep7.md), [Olympus firmware research](oly-fw-analysis.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-No release or tag; users build the update file from the repository and OM's own 1.1 download, and the build refuses any output that does not match the pinned hashes. The README says its author has used it daily on one E-P7 on firmware 1.1 and that nothing is guaranteed on another body. The module documents list what each patch has not proven on the camera; the jpeg_always document, last changed on 2026-11-16, still says it was not camera-tested.
+[Caduceus for E-P7](caduceus-ep7.md), [Olympus firmware research](oly-fw-analysis.md)
 
 ## Sources and record
 
@@ -133,4 +136,4 @@ No release or tag; users build the update file from the repository and OM's own 
 - [firmware-ep7 dial_iso module](../sources/phocean-ep7.dial-iso.md)
 - [firmware-ep7 jpeg_always module](../sources/phocean-ep7.jpeg-always.md)
 
-[Canonical record](../../records/projects/phocean-ep7.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/projects/phocean-ep7.yaml) · Last reviewed 13 Dec 2026.

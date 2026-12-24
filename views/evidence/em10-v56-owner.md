@@ -8,7 +8,7 @@ The owner reports version 56 working well on their camera after two independent 
 
 **Camera:** [Olympus OM-D E-M10 (Mark I)](../cameras/em10.md) · **Project:** [om10mi-mods](../projects/om10mi-mods.md)
 
-**Firmware:** [E-M10 firmware 1.4, build 1400](../firmware/em10-1400.md) · **Mod build:** 56
+**Firmware:** [OM-D E-M10 (Mark I) firmware 1.4](../cameras/em10.md#firmware-em10-1400) · **Mod build:** 56
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+%28Mark+I%29+%C2%B7+stock+firmware%3A+&package=om10mi-mods+%C2%B7+56)
 
@@ -37,4 +37,4 @@ No step-by-step procedure was supplied.
 - [Looks and colour editors guide and test list (since 56)](../sources/om10mi.guide.md)
 - [om10mi-mods changes](../sources/om10mi.changelog.md)
 
-[Canonical record](../../records/evidence/om10mi-mods.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/evidence/om10mi-mods.yaml) · Last reviewed 21 Nov 2026.

@@ -14,4 +14,4 @@ Reported coverage for 18 ports, native card support and EVF display limits.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/sources/emu.yaml) · Last reviewed 20 Nov 2026.

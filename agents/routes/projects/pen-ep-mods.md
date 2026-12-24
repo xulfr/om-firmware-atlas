@@ -8,7 +8,7 @@ Builds for the E-P1, E-P2 and E-P3 that turn off a broken stabiliser, with film 
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [pen-ep-mods.yaml](../../../records/projects/pen-ep-mods.yaml) | Project scope, related work and contribution destination | 4,833 | ~1,209 |
+| [pen-ep-mods.yaml](../../../records/projects/pen-ep-mods.yaml) | Project scope, related work and contribution destination | 4,974 | ~1,244 |
 | [pen-ep-mods.yaml](../../../records/releases/pen-ep-mods.yaml) | Releases, newest first, with install details and warnings | 539 | ~135 |
 | [pen-ep-mods.yaml](../../../records/sources/pen-ep-mods.yaml) | Find the relevant source/observation ID; use bounded reads | 993 | ~249 |
 

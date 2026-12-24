@@ -14,4 +14,4 @@ The hidden Color/Monochrome Profile back end on the E-M5 III, and an on-camera w
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-profiles.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/em5-iii-notes-profiles.yaml) · Last reviewed 13 Dec 2026.

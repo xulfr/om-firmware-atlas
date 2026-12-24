@@ -14,4 +14,4 @@ The two edits of the loader patch, the end of the usr1 task and a stub over an u
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fovea.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/fovea.yaml) · Last reviewed 6 Dec 2026.

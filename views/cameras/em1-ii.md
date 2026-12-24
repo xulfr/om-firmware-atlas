@@ -5,15 +5,21 @@
 Model E125
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/em1-ii.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
+On this page: [EM12 Firmware](#em12-firmware) · [em1II-final-mod](#em1-ii-final-mod) · [In development](#in-development)
+{ .page-jumps }
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
+
+- **Check the model.** These mods are for the OM-D E-M1 Mark II only. The [OM-D E-M1](em1.md) and [OM-D E-M1 Mark III](em1-iii.md) are different cameras.
+- **Check the firmware.** The mods below start from official firmware 3.7. Your camera's settings show its version.
+
 
 <section class="model-panel" markdown="1">
 
@@ -22,17 +28,22 @@ Model E125
 **Includes camera firmware files.** This project's repository or downloads contain Olympus or OM SYSTEM firmware. The Atlas links to it for the work it documents and doesn't endorse sharing firmware.
 { .install-note }
 
-XPan 65:24, 12-colour wheel, Looks on a button.
-
-**v1.5.2** · Stock firmware 3.7
+**v1.5.2**, 18 Dec 2026 · For official firmware 3.7
 { .release-scope }
-
-No camera test recorded for this release.
 
 Unofficial, and only for the E-M1 Mark II. The newer 1.6.0 alpha is marked unstable and untested on a camera.
 { .release-warning }
 
 [Install guide](https://github.com/jinl1874/em12-firmware/blob/main/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/jinl1874/em12-firmware/releases/tag/v1.5.2)
+
+**What you get**
+
+- **XPan 65:24.** A wide 5184 x 1920 photo with matching frame lines and playback. It takes the place of 3:4.
+- **12-colour wheel.** Sets the strength of 12 colours from the Super Control Panel.
+- **Looks on a button.** Eight looks from the SD card, switched with one button and named on the screen.
+- [2 more features](../projects/em12-firmware.md#features)
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -40,14 +51,6 @@ Unofficial, and only for the E-M1 Mark II. The newer 1.6.0 alpha is marked unsta
 - **Going back to stock.** The README says the official 3.7 file is offered beside version 1.0.15. Copy it to the card and update the same way.
 
 </div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **XPan 65:24.** A wide 5184 x 1920 photo with matching frame lines and playback. It takes the place of 3:4.
-- **12-colour wheel.** Sets the strength of 12 colours from the Super Control Panel.
-- **Looks on a button.** Eight looks from the SD card, switched with one button and named on the screen.
-
-</details>
 
 [Full project details](../projects/em12-firmware.md#for-em1-ii)
 
@@ -57,14 +60,19 @@ Unofficial, and only for the E-M1 Mark II. The newer 1.6.0 alpha is marked unsta
 
 ## em1II-final-mod { #em1-ii-final-mod }
 
-Wider ISO-Auto range, 9 hour movie limit, More button functions.
-
-**v2.0** · Stock firmware 3.7
+**v2.0**, 20 Dec 2026 · For official firmware 3.7
 { .release-scope }
 
-No camera test recorded for this release.
-
 [Install guide](https://github.com/Rezurmas/em1ii-final-mod/blob/main/README.md#how-to-install){ .btn .btn-primary } · [Release notes & files](https://github.com/Rezurmas/em1ii-final-mod/releases/tag/v2.0)
+
+**What you get**
+
+- **Wider ISO-Auto range.** An upper limit of 12800 or 25600 and a default from ISO 64.
+- **9 hour movie limit.** Replaces the 29 minute or 2 hour limit. Files are still split at 4 GB.
+- **More button functions.** The right and down arrows take the full list, and the trash key acts as B-Fn1 while shooting.
+- [2 more features](../projects/em1-ii-final-mod.md#features)
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -72,14 +80,6 @@ No camera test recorded for this release.
 - **Going back to stock.** First set the changed menu items back to values the official firmware knows, as the guide lists. Then copy the official file to the card and update the same way.
 
 </div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Wider ISO-Auto range.** An upper limit of 12800 or 25600 and a default from ISO 64.
-- **9 hour movie limit.** Replaces the 29 minute or 2 hour limit. Files are still split at 4 GB.
-- **More button functions.** The right and down arrows take the full list, and the trash key acts as B-Fn1 while shooting.
-
-</details>
 
 [Full project details](../projects/em1-ii-final-mod.md#for-em1-ii)
 
@@ -110,4 +110,44 @@ No release page is published. The install guide says where to get the file.
 [Full project details](../projects/em1-ii-firmware-hack.md#for-em1-ii)
 
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothing is possible.
+
+## Firmware and platform { #platform }
+
+### OM-D E-M1 Mark II firmware 3.7 { #firmware-em1-ii-3700 }
+
+Stock update file OLY_E_125_3700_0000_0000.BIN.
+
+- **Internal build:** 3700
+- **Container SHA-256:** `691a8a8e90af75b3848b70856a3a49ef24d72394cdfd2766fa37bdfe6325de70`
+- **Identity:** SHA-256 of the stock file as published by the project, which does not include the file. Not hashed by the Atlas.
+
+
+## Projects and repositories
+
+- [em1II-final-mod](../projects/em1-ii-final-mod.md#for-em1-ii) · [Repository or project home](https://github.com/Rezurmas/em1ii-final-mod)
+- [EM12 Firmware](../projects/em12-firmware.md#for-em1-ii) · [Repository or project home](https://github.com/jinl1874/em12-firmware)
+- [E-M1 Mark II firmware hack](../projects/em1-ii-firmware-hack.md#for-em1-ii) · [Repository or project home](https://github.com/muen-labs/em1-2-firmware-hack)
+
+## Sources and record
+
+- [em1II-final-mod overview and install](../sources/em1iifinal.readme.md)
+
+[Canonical record](../../records/cameras/em1-ii.yaml) · Last reviewed 23 Dec 2026.
+
+</section>

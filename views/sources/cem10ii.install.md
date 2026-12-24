@@ -14,4 +14,4 @@ Checks, install steps and what to do if something goes wrong.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em10-ii.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/caduceus-em10-ii.yaml) · Last reviewed 23 Dec 2026.

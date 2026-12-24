@@ -14,4 +14,4 @@ Setting up Windows WSL, building, checking the stock file, patching and flashing
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-dual-is.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em1-dual-is.yaml) · Last reviewed 23 Dec 2026.

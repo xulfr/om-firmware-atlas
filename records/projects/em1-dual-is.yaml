@@ -44,10 +44,12 @@ records:
     camera_ids:
     - camera.em1
     status: testing
+    themes: [stabilisation, lenses]
     source_ref: source.em1dualis.readme
   - name: Dual I.S. 2
     summary: Shares tilt and pan between lens and body. With the one lens tried, it hands them to the body.
     camera_ids:
     - camera.em1
     status: testing
+    themes: [stabilisation, lenses]
     source_ref: source.em1dualis.readme

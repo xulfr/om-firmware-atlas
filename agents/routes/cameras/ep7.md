@@ -9,7 +9,7 @@ Exact ID: `camera.ep7`. Codes: E142. [Human status view](../../../views/cameras/
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [ep7.yaml](../../../records/cameras/ep7.yaml) | Identity and aliases | 545 | ~137 |
-| [ep7-1100.yaml](../../../records/firmware/ep7/ep7-1100.yaml) | ep7 firmware 1.1, build 1100 | 476 | ~119 |
+| [ep7-1100.yaml](../../../records/firmware/ep7/ep7-1100.yaml) | PEN E-P7 firmware 1.1 | 469 | ~118 |
 
 ## Existing project homes
 

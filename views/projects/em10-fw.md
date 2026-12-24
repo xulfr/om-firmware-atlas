@@ -11,8 +11,16 @@ A deep look inside the original OM-D E-M10, with plugins that load from the SD c
 
 </div>
 
-**Type:** research · **Camera details:** [OM-D E-M10 (Mark I)](#for-em10) · **Maintained by** [cmdada](https://github.com/cmdada)
+**Type:** research · **Cameras:** [OM-D E-M10 (Mark I)](#for-em10) · **Maintained by** [cmdada](https://github.com/cmdada)
 { .facts }
+
+## About
+
+The notes cover memory, start-up, the operating system, USB, Wi-Fi, movies, focus, menus and what a firmware update really writes.
+
+A small loader is added to the firmware once. After that, plugins go on the SD card and get their own page in the Setup menu. Nine come with it, for things like single-colour photos, raw monochrome and film looks.
+
+The emulator starts the real firmware as far as the menus, and an open kernel runs in that emulator only. The author bought the camera to take apart, and asks you not to use this on a camera you need.
 
 ## Cameras
 
@@ -26,22 +34,14 @@ A deep look inside the original OM-D E-M10, with plugins that load from the SD c
 **Get it:** [Project home](https://github.com/cmdada/em10-fw)
 { .card-get }
 
-[Mods and installation](../cameras/em10.md) · [Test results](../research/em10.md#evidence)
+[Install a mod on this camera](../cameras/em10.md) · [Research and tests](../cameras/em10.md#research)
 
 </div>
 
 
-## About
-
-The notes cover memory, start-up, the operating system, USB, Wi-Fi, movies, focus, menus and what a firmware update really writes.
-
-A small loader is added to the firmware once. After that, plugins go on the SD card and get their own page in the Setup menu. Nine come with it, for things like single-colour photos, raw monochrome and film looks.
-
-The emulator starts the real firmware as far as the menus, and an open kernel runs in that emulator only. The author bought the camera to take apart, and asks you not to use this on a camera you need.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -95,13 +95,13 @@ FreeRTOS running on the camera's processor type, in the emulator only.
 
 </div>
 
-## Related work
-
-[om10mi-mods](om10mi-mods.md), [OM-Emu](om-emu.md), [Ghidra MN103 processor module](ghidra-mn103.md), [fenykl](fenykl.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 The README lists what ran on the author's camera: the loader, the capture plugins, the theme and the web pages work; focus bracketing does not move the lens, and photo upload never got a network address. The newest commit is from 2026-10-20.
+
+## Related work
+
+[om10mi-mods](om10mi-mods.md), [OM-Emu](om-emu.md), [Ghidra MN103 processor module](ghidra-mn103.md), [fenykl](fenykl.md)
 
 ## Sources and record
 
@@ -111,4 +111,4 @@ The README lists what ran on the author's camera: the loader, the capture plugin
 - [em10-fw focus notes](../sources/em10-fw.focus.md)
 - [em10-fw plugin loader notes](../sources/em10-fw.plugins.md)
 
-[Canonical record](../../records/projects/em10-fw.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/em10-fw.yaml) · Last reviewed 23 Dec 2026.

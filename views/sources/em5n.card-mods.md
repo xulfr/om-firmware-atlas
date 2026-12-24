@@ -14,4 +14,4 @@ How small mods load from the SD card at start-up and switch on and off from a Cu
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/em5-iii-notes.yaml) · Last reviewed 13 Dec 2026.

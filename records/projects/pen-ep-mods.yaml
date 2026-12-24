@@ -82,28 +82,33 @@ records:
     - camera.ep2
     - camera.ep3
     status: released
+    themes: [stabilisation]
     source_ref: source.penep.readme
   - name: Film looks
     summary: Looks from the SD card in the Art Filter slots and in P, A, S and M.
     camera_ids:
     - camera.ep1
     status: released
+    themes: [film-looks]
     source_ref: source.penep.readme
   - name: Focus peaking and zebra
     summary: Coloured edges in manual focus and stripes on bright areas.
     camera_ids:
     - camera.ep1
     status: released
+    themes: [focus-aids, exposure]
     source_ref: source.penep.readme
   - name: 5:4, 21:9 and XPan formats
     summary: Extra aspect ratios with their own live view frame; the raw file stays full size.
     camera_ids:
     - camera.ep1
     status: released
+    themes: [aspect-ratios]
     source_ref: source.penep.readme
   - name: Portra 400 look
     summary: Replaces the Cross Process filter; the author was still judging the look.
     camera_ids:
     - camera.ep3
     status: testing
+    themes: [film-looks]
     source_ref: source.penep.readme

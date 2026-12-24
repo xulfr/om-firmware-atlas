@@ -19,8 +19,16 @@ The widest set of extras for the OM-D E-M1 Mark II.
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M1 Mark II](#for-em1-ii) · **Latest release:** [v1.5.2](https://github.com/jinl1874/em12-firmware/releases/tag/v1.5.2), 18 Dec 2026 · **Maintained by** [jinl1874](https://github.com/jinl1874)
+**Type:** mod · **Cameras:** [OM-D E-M1 Mark II](#for-em1-ii) · **Latest release:** [v1.5.2](https://github.com/jinl1874/em12-firmware/releases/tag/v1.5.2), 18 Dec 2026 · **Maintained by** [jinl1874](https://github.com/jinl1874)
 { .facts }
+
+## About
+
+Version 1.5.2 brings the project's earlier work together: a 12-colour wheel, a 65:24 XPan format, eight looks from the SD card switched with one button, nine shutter sounds for the electronic shutter and digital crop from 1.2x to 2x.
+
+It also raises the ISO limit to 25600, removes the movie time limit and adds an AF-ON button function.
+
+The menus and documents are in Chinese. The camera keeps showing 3.7.0 as its version.
 
 ## Cameras
 
@@ -36,22 +44,14 @@ The widest set of extras for the OM-D E-M1 Mark II.
 **Get it:** [v1.5.2](https://github.com/jinl1874/em12-firmware/releases/tag/v1.5.2), 18 Dec 2026 · [Install guide](https://github.com/jinl1874/em12-firmware/blob/main/README.md)
 { .card-get }
 
-[Mods and installation](../cameras/em1-ii.md) · [Test results](../research/em1-ii.md#evidence)
+[Install a mod on this camera](../cameras/em1-ii.md) · [Research and tests](../cameras/em1-ii.md#research)
 
 </div>
 
 
-## About
-
-Version 1.5.2 brings the project's earlier work together: a 12-colour wheel, a 65:24 XPan format, eight looks from the SD card switched with one button, nine shutter sounds for the electronic shutter and digital crop from 1.2x to 2x.
-
-It also raises the ISO limit to 25600, removes the movie time limit and adds an AF-ON button function.
-
-The menus and documents are in Chinese. The camera keeps showing 3.7.0 as its version.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -129,7 +129,7 @@ Shutter angle, OM-Cinema profiles and de-squeezed view for anamorphic lenses, in
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -140,23 +140,27 @@ Shutter angle, OM-Cinema profiles and de-squeezed view for anamorphic lenses, in
 - AF-ON button function
 - Nine shutter sounds joined with the colour wheel version
 
-OM-D E-M1 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=EM12+Firmware+%C2%B7+v1.5.2)
-
 Unofficial, and only for the E-M1 Mark II. The newer 1.6.0 alpha is marked unstable and untested on a camera.
 { .release-warning }
+
+OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=EM12+Firmware+%C2%B7+v1.5.2)
+{ .release-scope }
 
 </div>
 
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+Version 1.5.2 (2026-12-18) is the newest that the README reports as tested on a camera. Version 1.6.0 alpha (2026-12-21) was checked on a computer only, and its own notes call it unstable.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[em1II-final-mod](em1-ii-final-mod.md), [E-M1 Mark III Mod Builder](em1-iii-mod-builder.md), [db firmware / om-c-firmware](db-firmware.md), [E-M1 Mark II firmware hack](em1-ii-firmware-hack.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-Version 1.5.2 (2026-12-18) is the newest that the README reports as tested on a camera. Version 1.6.0 alpha (2026-12-21) was checked on a computer only, and its own notes call it unstable.
+[em1II-final-mod](em1-ii-final-mod.md), [E-M1 Mark III Mod Builder](em1-iii-mod-builder.md), [db firmware / om-c-firmware](db-firmware.md), [E-M1 Mark II firmware hack](em1-ii-firmware-hack.md)
 
 ## Sources and record
 
@@ -164,4 +168,4 @@ Version 1.5.2 (2026-12-18) is the newest that the README reports as tested on a 
 - [EM12 Firmware 1.5.2 notes](../sources/em12-firmware.v152.md)
 - [EM12 Firmware 1.6.0 alpha notes](../sources/em12-firmware.v160.md)
 
-[Canonical record](../../records/projects/em12-firmware.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/em12-firmware.yaml) · Last reviewed 23 Dec 2026.

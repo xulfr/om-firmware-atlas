@@ -8,7 +8,7 @@ A Japanese-market OM-5 Mark II on official 1.1 booted normally with English menu
 
 **Camera:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md) · **Project:** [OM-5 Mark II JP English research](../projects/om5-ii-jp-english.md)
 
-**Firmware:** [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md) · **Mod build:** r01 resource-only (82aebb31…)
+**Firmware:** [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) · **Mod build:** r01 resource-only (82aebb31…)
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=OM-5+Mark+II+JP+English+research+%C2%B7+r01+resource-only+%2882aebb31%E2%80%A6%29)
 
@@ -38,4 +38,4 @@ After an official update from 1.0 to 1.1 through OI.Share and a baseline check, 
 - [OM-5 Mark II JP English one-camera report](../sources/jpen.hardware.md)
 - [OM-5 Mark II JP English research overview](../sources/jpen.readme.md)
 
-[Canonical record](../../records/evidence/om5-ii-jp-english.yaml) · Substantively reviewed: 2026-11-26.
+[Canonical record](../../records/evidence/om5-ii-jp-english.yaml) · Last reviewed 26 Nov 2026.

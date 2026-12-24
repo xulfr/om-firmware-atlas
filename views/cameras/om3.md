@@ -5,44 +5,72 @@
 Model E147
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/om3.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
+On this page: [db firmware / om-c-firmware](#db-firmware) · [Caduceus for OM-3](#caduceus-om3) · [Nostalgia-OM](#nostalgia-om) · [In development](#in-development)
+{ .page-jumps }
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
+- **Check the model.** These mods are for the OM-3 only.
+- **Check the firmware.** The mods below start from official firmware 1.1. Your camera's settings show its version.
+
+
+<section class="model-panel" markdown="1">
+
+## db firmware / om-c-firmware { #db-firmware }
+
+**dbv0.5.0.a**, 15 Dec 2026 · For official firmware 1.1
+{ .release-scope }
+
+The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
+{ .release-warning }
+
+[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+**What you get**
+
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+- **Korean menus.** Korean language support on several bodies.
+- **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
+- [2 more features](../projects/db-firmware.md#features)
+
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official firmware file, because the app no longer downloads it.
+- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
+
+</div>
+
+[Full project details](../projects/db-firmware.md#for-om3)
+
+</section>
+
 <section class="model-panel" markdown="1">
 
 ## Caduceus for OM-3 { #caduceus-om3 }
 
-Peaking from the menu, Dials and the Fn lever, SD card build.
-
-**v0.42-beta (pre-release)** · Stock firmware 1.1
+**v0.42-beta (pre-release)**, 16 Dec 2026 · For official firmware 1.1
 { .release-scope }
-
-No camera test recorded for this release.
 
 A test version: the notes keep v0.41.1 as the current version. Hue settings in looks you made yourself turn by a new amount. The launcher asks before replacing your own films; after flashing, delete DCOLYMP/E1479999.BIN.
 { .release-warning }
 
 [Install guide](https://androidfanman.github.io/caduceus-om3/pages/install/){ .btn .btn-primary } · [Release notes & files](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42-beta)
 
-<div class="install-facts" markdown="1">
-
-- **Easiest: download it and follow the steps.** About 15 minutes, a Windows, macOS or Linux computer, a charged battery and an SD card. A small program makes the update file for you.
-- **Going back to stock.** The program also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/androidfanman/caduceus-om3/blob/main/docs/INSTALL.md#going-back-to-the-cameras-own-firmware)
-
-</div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+**What you get**
 
 - **Peaking from the menu.** Rows on the camera's MF Assist page keep a button's peaking on at half-press, show it only at half-press, or bring it back by itself after menus and playback.
 - **Dials and the Fn lever.** Dial Swap swaps the dials' jobs; in A a dial can set Auto ISO's slowest shutter speed or highest ISO; each Fn lever position keeps its own Drive and Subject Detection, and from v0.41.1 per custom mode.
 - **SD card build.** The same release with only a small loader flashed; Caduceus is read from OM3MOD on the card at each switch-on, using a method credited to OMKit. Without the card files the camera runs stock until the next switch-on.
+- [20 more features](../projects/caduceus-om3.md#features)
 
 ![A Paris street scene at night with warm, soft colour](../../docs/assets/projects/caduceus-om3/film-portra-400.jpg)
 { .hero-image }
@@ -50,7 +78,14 @@ A test version: the notes keep v0.41.1 as the current version. Hue settings in l
 FILM 1, Portra 400, on a sample photo from the project's tour. *Caduceus for OM-3 tour; photo by Pierre Blaché, public domain.*
 { .image-caption }
 
-</details>
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download it and follow the steps.** About 15 minutes, a Windows, macOS or Linux computer, a charged battery and an SD card. A small program makes the update file for you.
+- **Going back to stock.** The program also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/androidfanman/caduceus-om3/blob/main/docs/INSTALL.md#going-back-to-the-cameras-own-firmware)
+
+</div>
 
 [Full project details](../projects/caduceus-om3.md#for-om3)
 
@@ -60,17 +95,22 @@ FILM 1, Portra 400, on a sample photo from the project's tour. *Caduceus for OM-
 
 ## Nostalgia-OM { #nostalgia-om }
 
-Physical films, Film box, Sensor-shift composites.
-
-**v0.8.0 (pre-release)** · Stock firmware 1.1
+**v0.8.0 (pre-release)**, 14 Dec 2026 · For official firmware 1.1
 { .release-scope }
-
-No camera test recorded for this release.
 
 Pre-release. The OM-3 and E-P1 files are not interchangeable: use only the one made for your camera.
 { .release-warning }
 
 [Install guide](https://github.com/SengokuCola/Nostalgia-OM/blob/main/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0)
+
+**What you get**
+
+- **Physical films.** Film rolls developed from the RAW data in the camera, with halation and grain, saved as a 20 megapixel JPEG.
+- **Film box.** Choose a roll beside a live preview; holding OK turns the film on or off.
+- **Sensor-shift composites.** A 28.3 megapixel four-corner image or an XPan-shaped panorama, made in the camera from shifted frames.
+- [1 more feature](../projects/nostalgia-om.md#features)
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -79,50 +119,7 @@ Pre-release. The OM-3 and E-P1 files are not interchangeable: use only the one m
 
 </div>
 
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Physical films.** Film rolls developed from the RAW data in the camera, with halation and grain, saved as a 20 megapixel JPEG.
-- **Film box.** Choose a roll beside a live preview; holding OK turns the film on or off.
-- **Sensor-shift composites.** A 28.3 megapixel four-corner image or an XPan-shaped panorama, made in the camera from shifted frames.
-
-</details>
-
 [Full project details](../projects/nostalgia-om.md#for-om3)
-
-</section>
-
-<section class="model-panel" markdown="1">
-
-## db firmware / om-c-firmware { #db-firmware }
-
-Panasonic aperture rings, Korean menus, Quasi-LUT and DBLink.
-
-**dbv0.5.0.a** · Stock firmware 1.1
-{ .release-scope }
-
-No camera test recorded for this release.
-
-The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
-{ .release-warning }
-
-[Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
-
-<div class="install-facts" markdown="1">
-
-- **Some setup: install a tool or find a file first.** A Windows computer or an Apple silicon Mac, a charged battery and an SD card. You must already have the official firmware file, because the app no longer downloads it.
-- **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
-
-</div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
-- **Korean menus.** Korean language support on several bodies.
-- **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
-
-</details>
-
-[Full project details](../projects/db-firmware.md#for-om3)
 
 </section>
 
@@ -141,4 +138,130 @@ Nothing to install from here. It is a fork where fixes are tried on an OM-3 befo
 [Full project details](../projects/camera-stuff.md#for-om3)
 
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+Each result belongs to the project and build in its row. An emulator run does not show how a real camera behaves.
+
+<div class="stack-table" markdown="1">
+
+| Finding | Tested | Project and build | Available as |
+|---|---|---|---|
+| [OM-3 Film Rolls from the card, v0.41-beta2 to beta4](../capabilities/om3-film-rolls.md) | No test recorded | [Caduceus for OM-3](../projects/caduceus-om3.md#for-om3), v0.41-beta2 (fr9 with FILMROLL.BIN of test 39); v0.41-beta3 (fix116-1); v0.41-beta4 (framing-lines-3) | Published release |
+| [OM-3 HSL editor](../capabilities/om3-hsl.md) | No test recorded | [Caduceus for OM-3](../projects/caduceus-om3.md#for-om3), v0.30.3 | Published release |
+
+</div>
+
+### Other observations
+
+- **Emulator test · reported working** · [OM-3 1.1 in om-emu: Caduceus v0.30.4-alpha to v0.40.2 pass the v0.30.3 flow](../evidence/om3-emu-v0304-to-v0402-flow.md)
+
+## Firmware and platform { #platform }
+
+### OM-3 firmware 1.1 { #firmware-om3-1100 }
+
+Several official filenames appear upstream; advertised version alone is not byte identity.
+
+- **Internal build:** 1100
+- **Container SHA-256:** not recorded
+- **Identity:** Several official filenames appear upstream; advertised version alone is not byte identity.
+
+#### Platform
+
+| | Value | Status |
+|---|---|---|
+| [Main CPU](../reference/om3-1100.main-cpu.md) | MN103/AM33-2, 4 cores (CPU0 to CPU3) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [ARM co-processor](../reference/om3-1100.arm-coprocessor.md) | 2x Cortex-A53, 64-bit Linux 4.14.222 (~82 MiB RAM) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [SoC identifier](../reference/om3-1100.soc-id.md) | ntcj,nep1 (Nuvoton Technology Corp. Japan, ex-Panasonic) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Subject-detection / AI block](../reference/om3-1100.subject-accelerator.md) | CPU3 tasks driving dedicated NPU / deep-learning block (~9 MB nets) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Graphics / display GPU](../reference/om3-1100.gpu.md) | Present (used for slideshows and thumbnails) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+
+#### Built-in features
+
+| | Value | Status |
+|---|---|---|
+| [Live GND](../reference/om3-1100.native-live-gnd.md) | Native: Same iseq_half_nd module and FULL_LQ_GND mode as the OM-1 II 1.3 | Single source |
+
+
+## Known trouble spots { #trouble-spots }
+
+- [Avoid heavy mod work on switch-on or dial turns, and keep half-press lean](../reference/hazard.defer-work-to-half-press.md) (draft, unverified (discord))
+- [Take section bounds from the loader, not from 0xFF runs](../reference/hazard.ff-is-not-free.md) (camera-confirmed)
+- [Point OSD picture descriptors into the heap](../reference/hazard.osd-pictures-in-heap.md) (camera-confirmed)
+- [Do not remap the power lever without handling the hardware power-on state](../reference/hazard.power-lever-remap.md) (draft, unverified (discord))
+- [Gate on section initialisation, not on the load request](../reference/hazard.ready-not-requested.md) (disputed)
+- [Only call code in a section that has already loaded](../reference/hazard.section-load-order.md) (camera-confirmed)
+- [Keep work done with interrupts masked short](../reference/hazard.short-masked-windows.md) (corroborated)
+
+## Projects and repositories
+
+- [Caduceus for OM-3](../projects/caduceus-om3.md#for-om3) · [Repository or project home](https://github.com/androidfanman/caduceus-om3)
+- [db firmware / om-c-firmware](../projects/db-firmware.md#for-om3) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
+- [Olympus firmware research](../projects/oly-fw-analysis.md#for-om3) · [Repository or project home](https://github.com/fishcu/oly_fw_analysis)
+- [OM-Emu](../projects/om-emu.md#for-om3) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [OM-3 downstream experiments](../projects/camera-stuff.md#for-om3) · [Repository or project home](https://github.com/fernandezk26/camera-stuff)
+- [Historical manual update research](../projects/manual-update.md#for-om3) · [Repository or project home](https://github.com/iKenndac/om-1-manual-firmware-install)
+- [Nostalgia-OM](../projects/nostalgia-om.md#for-om3) · [Repository or project home](https://github.com/SengokuCola/Nostalgia-OM)
+- [OM-3 Minigames](../projects/om3-minigame.md#for-om3) · [Repository or project home](https://github.com/WaltNara/om3-minigame)
+
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div class="filter-bar" data-filter="addresses" hidden>
+<label>Search<input type="search" data-filter-text placeholder="Name or address" autocomplete="off"></label>
+<label>Kind<select data-filter-by="kind"><option value="">All</option><option value="Data">Data</option><option value="Free space">Free space</option><option value="Function">Function</option><option value="Hook site">Hook site</option><option value="Table">Table</option></select></label>
+<p role="status" data-filter-status></p>
+</div>
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### OM-3 firmware 1.1: 23 addresses
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [malloc](../reference/om3-1100.malloc.md) | `0x60024068` | Function | Camera-confirmed |
+| [free](../reference/om3-1100.free.md) | `0x6002409a` | Function | Camera-confirmed |
+| [Section descriptor table](../reference/om3-1100.section-table.md) | `0x60029b28` | Table | Corroborated |
+| [Section loader](../reference/om3-1100.section-loader.md) | `0x60045ed5` | Function | Corroborated |
+| [Settings getter (active profile)](../reference/om3-1100.profile-getter.md) | `0x60063380` | Function | Camera-confirmed |
+| [Lock (masks interrupts)](../reference/om3-1100.interrupt-lock.md) | `0x60075f73` | Function | Corroborated |
+| [Section 1 free tail](../reference/om3-1100.section-1-tail.md) | `0x6031e910` | Free space | Camera-confirmed |
+| [Software timer table](../reference/om3-1100.timer-table.md) | `0x6036f984` | Data | Single source |
+| [GUI state word pointer](../reference/om3-1100.gui-state-pointer.md) | `0x603713a4` | Data | Camera-confirmed |
+| [Setting getter by id](../reference/om3-1100.setting-getter.md) | `0x603f0111` | Function | Single source |
+| [Half-press hook](../reference/om3-1100.half-press-hook.md) | `0x60415216` | Hook site | Camera-confirmed |
+| [Hue/lightness builder call site](../reference/om3-1100.hue-lightness-call.md) | `0x60518615` | Hook site | Camera-confirmed |
+| [fopen](../reference/om3-1100.fopen.md) | `0x608d4d22` | Function | Camera-confirmed |
+| [fclose](../reference/om3-1100.fclose.md) | `0x608d4d2b` | Function | Camera-confirmed |
+| [fread](../reference/om3-1100.fread.md) | `0x608d4eb7` | Function | Camera-confirmed |
+| [Section 4 free tail](../reference/om3-1100.section-4-tail.md) | `0x60a8f088` | Free space | Single source |
+| [Section 6 post-end gap and remaining code space](../reference/om3-1100.section-6-gap.md) | `0x60f49800` | Free space | Disputed <span class="pill pill-draft" data-review-status="draft">Draft</span> |
+| [Start a software timer](../reference/om3-1100.timer-start.md) | `0x612970e8` | Function | Camera-confirmed |
+| [Touch timer re-arm](../reference/om3-1100.touch-timer-rearm.md) | `0x612a8db3` | Hook site | Camera-confirmed |
+| [Screen factory table](../reference/om3-1100.screen-factory.md) | `0x615025d8` | Table | Single source |
+| [Section 9 free tail](../reference/om3-1100.section-9-tail.md) | `0x619a966c` | Free space | Single source |
+| [Settings store M unused tail](../reference/om3-1100.settings-store-m-tail.md) | `0x6295a700` | Free space | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Section copied mask](../reference/om3-1100.copied-mask.md) | `0xa32de590` | Data | Corroborated |
+
+</div>
+
+## Sources and record
+
+- [Caduceus OM-3 overview](../sources/om3.readme.md)
+
+[Canonical record](../../records/cameras/om3.yaml) · Last reviewed 17 Nov 2026.
+
+</section>

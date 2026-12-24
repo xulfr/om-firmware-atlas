@@ -31,11 +31,13 @@ def owner_journey(page, base, phone):
     finder.fill("E148")
     finder.press("Enter")
     expect(page).to_have_url(base + "views/cameras/om5-ii/")
-    expect(page.locator("#primary-nav").get_by_text("For camera owners", exact=True)).to_have_attribute(
+    expect(page.locator("#primary-nav").get_by_text("My camera", exact=True)).to_have_attribute(
         "aria-current", "true")
     project = page.locator(".model-panel:has(> #caduceus-om5)")
     guide = project.get_by_role("link", name="Install guide")
-    expect(guide).to_be_in_viewport()
+    if phone:
+        page.locator(".page-jumps").get_by_role("link", name="OMKit").click()
+    expect(page.locator(".model-panel:has(> #omkit)").get_by_role("link", name="Install guide")).to_be_in_viewport()
     expect(project.get_by_role("link", name="Full project details")).to_have_attribute(
         "href", re.compile(r"caduceus-om5/#for-om5-ii$"))
     # Click the actual link with pointer hit testing. Do not fetch upstream.
@@ -45,16 +47,24 @@ def owner_journey(page, base, phone):
     expect(page).to_have_url(destination)
     page.go_back()
 
-    project.locator("summary").click()
     expect(project.get_by_role("img")).to_have_attribute("src", re.compile(r"picture-mode-look\.png$"))
 
+    # One view shows at a time; a link into the other view opens it, and Back returns.
+    install, research = page.locator("#install"), page.locator("#research")
     page.goto(base + "views/showcases/om5-ii/#omkit")
     expect(page).to_have_url(base + "views/cameras/om5-ii/#omkit")
-    page.get_by_role("link", name="Developer research for this camera").click()
-    expect(page).to_have_url(base + "views/research/om5-ii/")
-    page.get_by_role("link", name="Mods & installation for this camera").click()
-    expect(page).to_have_url(base + "views/cameras/om5-ii/")
+    expect(research).to_be_hidden()
+    page.locator(".view-switch").get_by_role("link", name="Research").click()
+    expect(page).to_have_url(base + "views/cameras/om5-ii/#research")
+    expect(research).to_be_visible()
+    expect(install).to_be_hidden()
+    page.go_back()
+    expect(install).to_be_visible()
+    page.goto(base + "views/research/om5-ii/#platform")
+    expect(page).to_have_url(base + "views/cameras/om5-ii/#platform")
+    expect(page.get_by_role("heading", name="Firmware and platform")).to_be_in_viewport()
 
+    page.goto(base + "views/cameras/om5-ii/")
     open_search(page)
     search = page.get_by_role("searchbox", name="Search terms")
     expect(search).to_be_focused()
@@ -65,7 +75,7 @@ def owner_journey(page, base, phone):
     search.fill("uninstall")
     expect(page.locator(".search-answers article:visible")).to_have_count(1)
     search.press("Enter")
-    expect(page).to_have_url(base + "before-you-install/#going-back")
+    expect(page).to_have_url(base + "going-back/")
     page.goto(base + "views/cameras/om5-ii/")
     open_search(page)
     search.fill("OM-5 Mark II")
@@ -132,11 +142,12 @@ def developer_journey(page, base, phone):
     page.goto(base + "views/evidence/om5-ii-v020-alpha1-owner/")
     if phone:
         page.locator("[data-menu-toggle]").click()
-    page.locator("#primary-nav").get_by_role("link", name="For developers").click()
+    page.locator("#primary-nav").get_by_role("link", name="Research").click()
     expect(page).to_have_url(base + "research/")
-    expect(page.get_by_role("heading", name="Recent research findings")).to_be_visible()
-    page.get_by_role("link", name="By topic", exact=True).click()
-    page.get_by_role("link", name="Display and drawing").click()
+    expect(page.get_by_role("heading", name="What's new")).to_be_visible()
+    page.goto(base + "knowledge/")
+    expect(page).to_have_url(base + "research/#topics")
+    page.locator(".explore-grid").get_by_role("link", name="Display and drawing").click()
     expect(page).to_have_url(base + "knowledge/subsystems/display/")
     expect(page.get_by_role("link", name="Drawing to the screen")).to_be_visible()
 
@@ -144,11 +155,11 @@ def developer_journey(page, base, phone):
     finder = page.get_by_label("Find your camera")
     finder.fill("E148")
     finder.press("Enter")
-    expect(page).to_have_url(base + "views/research/om5-ii/")
-    page.get_by_role("link", name="Firmware & platform").click()
-    expect(page).to_have_url(base + "views/research/om5-ii/#platform")
-    page.get_by_role("link", name="File identity, platform and stock features").click()
-    expect(page).to_have_url(base + "views/firmware/om5-ii-1100/")
+    expect(page).to_have_url(base + "views/cameras/om5-ii/#research")
+    page.locator(".page-jumps:visible").get_by_role("link", name="Firmware and platform").click()
+    expect(page).to_have_url(base + "views/cameras/om5-ii/#platform")
+    page.goto(base + "views/firmware/om5-ii-1100/")
+    expect(page).to_have_url(base + "views/cameras/om5-ii/#firmware-om5-ii-1100")
 
     open_search(page)
     search = page.get_by_role("searchbox", name="Search terms")
@@ -162,13 +173,38 @@ def developer_journey(page, base, phone):
     expect(result.locator('.search-kind')).to_have_text('Project or tool')
     expect(result.get_by_role('link')).to_have_attribute('href', re.compile(r'views/projects/ghidra-mn103/'))
 
-    page.goto(base + "research/")
-    page.get_by_role("link", name="Test evidence", exact=True).filter(visible=True).last.click()
-    expect(page).to_have_url(base + "views/evidence/")
+    page.goto(base + "views/evidence/")
+    expect(page).to_have_url(base + "views/library/#tests")
     expect(page.get_by_text("Camera test · reported working", exact=False).first).to_be_visible()
-    expect(page.get_by_text("Emulator test ·", exact=False).first).to_be_visible()
+    rows = page.locator("#library tbody tr:visible")
+    page.locator("[data-filter-by=kind]").select_option("Claim")
+    page.locator("[data-filter-by=camera]").select_option("OM-5 Mark II")
+    expect(page.get_by_role("heading", name="Sources")).to_be_hidden()
+    expect(rows.first).to_contain_text("OM-5 Mark II")
+    page.locator("[data-filter-text]").fill("no such record")
+    expect(rows).to_have_count(0)
+    expect(page.locator("[data-filter-status]")).to_contain_text("Nothing matches")
     page.get_by_role("link", name="Use with AI").click()
     expect(page).to_have_url(base + "research-with-ai/")
+
+
+def mods_journey(page, base):
+    page.goto(base + "views/projects/#open-research-questions")
+    expect(page).to_have_url(base + "views/research/questions/")
+    page.goto(base + "views/projects/")
+    expect(page).to_have_url(base + "views/mods/")
+    cards = page.locator(".project-card:visible")
+    everything = cards.count()
+    page.locator("[data-filter-by=camera]").select_option("PEN E-PM2")
+    expect(cards).to_have_count(1)
+    assert everything > 10
+    page.goto(base + "views/mods/features/")
+    page.locator("[data-filter-by=camera]").select_option("OM-3")
+    expect(page.get_by_role("heading", name="Focus stacking with more lenses")).to_be_visible()
+    expect(page.get_by_role("heading", name="Infrared")).to_be_hidden()
+    for path in ("views/mods/", "views/mods/features/", "views/whats-new/", "views/library/", "views/cameras/em5-iii/#research"):
+        page.goto(base + path)
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"{path} scrolls sideways"
 
 
 if __name__ == "__main__":
@@ -189,8 +225,9 @@ if __name__ == "__main__":
                     owner_journey(page, f"http://127.0.0.1:{server.server_port}/", width == 390)
                     developer_journey(page, f"http://127.0.0.1:{server.server_port}/", width == 390)
                     truepic_journey(page, f"http://127.0.0.1:{server.server_port}/")
+                    mods_journey(page, f"http://127.0.0.1:{server.server_port}/")
                     home_journey(page, f"http://127.0.0.1:{server.server_port}/")
-                    print(f"Home, owner, developer and TruePic journeys passed at {width} x {height}")
+                    print(f"Home, owner, mods, developer and TruePic journeys passed at {width} x {height}")
                 browser.close()
         finally:
             server.shutdown()

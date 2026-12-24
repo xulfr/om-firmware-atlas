@@ -8,7 +8,7 @@ om-emu's maintainers report that eight Caduceus for OM-3 releases, from v0.30.4-
 
 **Camera:** [OM SYSTEM OM-3](../cameras/om3.md) · **Project:** [Caduceus for OM-3](../projects/caduceus-om3.md)
 
-**Firmware:** [om3 firmware 1.1, build 1100](../firmware/om3-1100.md) · **Mod build:** v0.30.4-alpha to v0.40.2 (eight releases)
+**Firmware:** [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100) · **Mod build:** v0.30.4-alpha to v0.40.2 (eight releases)
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-3+%C2%B7+v0.30.4-alpha+to+v0.40.2+%28eight+releases%29)
 
@@ -41,4 +41,4 @@ Stand-ins: om-emu's lab model of E147, which runs no CPU 1 and has no card timin
 
 - [OM-Emu study of Caduceus OM-3](../sources/emu.caduceus-om3.md)
 
-[Canonical record](../../records/evidence/caduceus-om3-emu.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/evidence/caduceus-om3-emu.yaml) · Last reviewed 25 Nov 2026.

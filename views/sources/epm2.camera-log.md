@@ -14,4 +14,4 @@ Owner camera result for the pinned build on 2026-11-20, with the emulator checks
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 20 Nov 2026.

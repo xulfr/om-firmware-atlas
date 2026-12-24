@@ -5,17 +5,19 @@
 Model E130
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/em10-iii.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
-
-
-No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
+
+- **Check the model.** These mods are for the OM-D E-M10 Mark III only. The [OM-D E-M10 (Mark I)](em10.md) and [OM-D E-M10 Mark II](em10-ii.md) and [OM-D E-M10 Mark IV](em10-iv.md) are different cameras.
+- **Check the firmware.** The mods below start from official firmware 1.2. Your camera's settings show its version.
+
+No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
 ## In development { #in-development }
 
@@ -40,3 +42,43 @@ No release page is published. The install guide says where to get the file.
 </div>
 
 [Full project details](../projects/em10-iii-battery-icon.md#for-em10-iii)
+
+
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothing is possible.
+
+## Firmware and platform { #platform }
+
+### E-M10 III firmware 1.2, build 1200 { #firmware-em10-iii-1200 }
+
+Stock update file OLY_E_130_1200_0000_0000.BIN.
+
+- **Internal build:** 1200
+- **Container SHA-256:** `a2283338a79f8d0fa212d9a6d2677b9b686f6a9cd4bd664fd9b0709af63f94e1`
+- **Identity:** SHA-256 of the stock file as published by the cited project. Not hashed by the Atlas.
+
+
+## Projects and repositories
+
+- [E-M10 Mark III battery icon fix](../projects/em10-iii-battery-icon.md#for-em10-iii) · [Repository or project home](https://github.com/adrian3/olympus-e-m10-mark-iii-battery-icon-fix)
+
+## Sources and record
+
+- [Battery icon fix overview and install](../sources/em10-iii-battery-icon.readme.md)
+
+[Canonical record](../../records/cameras/em10-iii.yaml) · Last reviewed 23 Dec 2026.
+
+</section>

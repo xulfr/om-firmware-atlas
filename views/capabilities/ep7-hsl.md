@@ -6,7 +6,7 @@ The README describes HSLFX with feature-specific states and caveats.
 
 **Camera:** [Olympus PEN E-P7](../cameras/ep7.md) · **Project:** [Caduceus for E-P7](../projects/caduceus-ep7.md)
 
-**Firmware:** [ep7 firmware 1.1, build 1100](../firmware/ep7-1100.md) · **Mod build:** v0.34a
+**Firmware:** [PEN E-P7 firmware 1.1](../cameras/ep7.md#firmware-ep7-1100) · **Mod build:** v0.34a
 
 The README describes HSLFX with feature-specific states and caveats.
 
@@ -24,4 +24,4 @@ No separate test observation is catalogued. The assertion is attributed to its s
 
 - [Caduceus E-P7 overview](../sources/ep7.readme.md)
 
-[Canonical record](../../records/capabilities/ep7/ep7-hsl.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/capabilities/ep7/ep7-hsl.yaml) · Last reviewed 17 Nov 2026.

@@ -14,4 +14,4 @@ Community tracker page for Caduceus for OM-3 releases and activity, reported on 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/community.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/community.yaml) · Last reviewed 6 Dec 2026.

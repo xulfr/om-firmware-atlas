@@ -6,17 +6,15 @@
 {%- set schemes = {'chart': ['Chart', '#bfe3ee', '#13242e', '#c40f72'], 'studio': ['Studio', '#eceff2', '#22262c', '#1b4fe0'],
                    'tan': ['Tan', '#efe9e1', '#8c4a28', '#f2b27c'], 'green': ['Green', '#e3e9e2', '#1d5a43', '#ffd23f']} -%}
 {%- set homes = {
-  'views/cameras/': ['For camera owners', 'views/cameras/'],
-  'views/showcases/': ['For camera owners', 'views/cameras/'],
-  'views/research/': ['For developers', 'views/research/'],
-  'views/projects/': ['For developers', 'views/projects/'],
-  'views/firmware/': ['For developers', 'views/reference/'],
-  'views/capabilities/': ['For developers', 'views/evidence/'],
-  'views/evidence/': ['For developers', 'views/evidence/'],
-  'views/sources/': ['For developers', 'views/reference/'],
-  'views/reference/': ['For developers', 'views/reference/'],
-  'knowledge/': ['For developers', 'knowledge/'],
-  'cross-body/': ['For developers', 'knowledge/']
+  'views/cameras/': ['My camera', 'views/cameras/'],
+  'views/projects/': ['Mods', 'views/mods/'],
+  'views/releases/': ['Mods', 'views/mods/'],
+  'views/reference/': ['Research', 'views/reference/'],
+  'views/evidence/': ['Research', 'views/library/'],
+  'views/capabilities/': ['Research', 'views/library/'],
+  'views/sources/': ['Research', 'views/library/'],
+  'views/repos/': ['Research', 'views/research/tools/'],
+  'knowledge/': ['Research', 'research/']
 } -%}
 {%- set ns = namespace(section=none, parent=none, parent_title=none, item=none, top=none) -%}
 {%- for item in nav -%}
@@ -50,8 +48,6 @@
 {%- endmacro -%}
 {%- set is_home = page and page.is_homepage -%}
 {%- set is_owner_camera = page and page.url and page.url.startswith('views/cameras/') and page.url != 'views/cameras/' -%}
-{%- set is_research_camera = page and page.url and page.url.startswith('views/research/') and page.url != 'views/research/' -%}
-{%- set is_research_home = page and page.url == 'research/' -%}
 <!DOCTYPE html>
 <html lang="{{ config.theme.locale|default('en') }}">
 <head>
@@ -59,17 +55,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{% if page and page.meta and page.meta.description %}{{ page.meta.description }}{% else %}{{ config.site_description }}{% endif %}">
   <meta name="color-scheme" content="dark light">
-  {% if page and page.url and page.url.startswith('views/showcases/') %}
-    {% set destination = page.url | replace('views/showcases/', 'views/cameras/') | url %}
-    <link rel="canonical" href="{{ page.canonical_url | replace('views/showcases/', 'views/cameras/') }}">
-    <script>
-      (function () {
-        var fragment = window.location.hash;
-        window.location.replace({{ destination | tojson }} + window.location.search + (fragment.endsWith('-showcase') ? '' : fragment));
-      })();
-    </script>
-  {% elif page and page.canonical_url %}<link rel="canonical" href="{{ page.canonical_url }}">{% endif %}
+  {% if page and page.canonical_url %}<link rel="canonical" href="{{ page.canonical_url }}">{% endif %}
   <link rel="icon" href="{{ 'assets/favicon.svg'|url }}" type="image/svg+xml">
+  <link rel="alternate" type="application/atom+xml" title="OM Firmware Atlas: releases and test results" href="{{ 'feed.xml'|url }}">
   <title>{% if page and page.title and not is_home %}{{ page.title|striptags }} · {% endif %}{{ config.site_name }}</title>
   <script>
     /* Apply the saved or system theme before first paint. */
@@ -145,8 +133,8 @@
     </article>
   </main>
   {%- else %}
-  <div class="doc-shell{% if ns.item and not is_research_home %} has-side{% endif %}">
-    {%- if ns.item and not is_research_home %}
+  <div class="doc-shell{% if ns.item %} has-side{% endif %}">
+    {%- if ns.item %}
     <nav class="doc-side" aria-label="{{ ns.item.title }}">
       <div class="side-sticky">
         <p class="side-title">{{ ns.item.title }}</p>
@@ -160,7 +148,7 @@
         {%- if ns.item %}<a href="{{ first_url(ns.item)|trim|url }}">{{ ns.section }}</a>{% else %}{{ ns.section }}{% endif %}
         {%- if ns.parent_title %}<span aria-hidden="true">/</span><a href="{{ ns.parent|url }}">{{ ns.parent_title }}</a>{% endif %}</p>
       {%- endif %}
-      {%- if ns.item and not (is_owner_camera or is_research_camera or is_research_home) %}
+      {%- if ns.item and not is_owner_camera %}
       <details class="side-mobile">
         <summary>In {{ ns.item.title }}</summary>
         {{ side_list(ns.item.children, ns.parent) }}
@@ -195,7 +183,7 @@
       {%- endif %}
     </main>
 
-    {%- if page and not is_research_home and page.toc and (page.toc|first) and (page.toc|first).children %}
+    {%- if page and page.toc and (page.toc|first) and (page.toc|first).children %}
     <aside class="doc-toc" aria-label="On this page">
       <div class="toc-sticky">
         <p class="toc-title">On this page</p>
@@ -227,8 +215,8 @@
       </div>
       <nav class="footer-links" aria-label="Footer">
         {%- for item in nav %}{% if not item.is_homepage %}<a href="{{ first_url(item)|trim|url }}">{{ item.title }}</a>{% endif %}{% endfor %}
-        <a href="{{ 'community/'|url }}">Community</a>
-        <a href="{{ 'add/'|url }}">Contribute</a>
+        <a href="{{ 'evidence/'|url }}">Reading the evidence</a>
+        <a href="{{ 'how-it-works/'|url }}">How it works</a>
         <a href="{{ 'research-with-ai/'|url }}">Use with AI</a>
         <a href="{{ 'about/'|url }}">About</a>
         {%- if config.repo_url %}<a href="{{ config.repo_url }}">{{ config.repo_name }}</a>{% endif %}
@@ -263,10 +251,10 @@
         {% for camera in config.extra.atlas_cameras %}
         <article data-model="{{ ([camera.title] + camera.aliases + camera.codes) | join('|') | e }}" hidden>
           <h3>{{ camera.title }} · {{ camera.codes | join(', ') }}</h3>
-          {% if ns.section == 'For developers' %}
-          <a href="{{ camera.research | url }}">Developer research</a> · <a href="{{ camera.owner | url }}">Mods &amp; installation</a>
+          {% if ns.section == 'Research' %}
+          <a href="{{ camera.research | url }}">Research</a> · <a href="{{ camera.owner | url }}">Install a mod</a>
           {% else %}
-          <a href="{{ camera.owner | url }}">Mods &amp; installation</a> · <a href="{{ camera.research | url }}">Developer research</a>
+          <a href="{{ camera.owner | url }}">Install a mod</a> · <a href="{{ camera.research | url }}">Research</a>
           {% endif %}
         </article>
         {% endfor %}

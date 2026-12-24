@@ -7,7 +7,7 @@ Sections load one after another; a hook calling a later section can run before i
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [ep7 firmware 1.1, build 1100](../firmware/ep7-1100.md), [om3 firmware 1.1, build 1100](../firmware/om3-1100.md), [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md), [E-M10 Mark II firmware 1.4, build 1400](../firmware/em10-ii-1400.md), [E-PM2 firmware 1.6, build 1600](../firmware/epm2-1600.md) · **Cameras:** [Olympus PEN E-P7](../cameras/ep7.md), [OM SYSTEM OM-3](../cameras/om3.md), [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md), [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md), [Olympus PEN E-PM2](../cameras/epm2.md)
+**Build:** [PEN E-P7 firmware 1.1](../cameras/ep7.md#firmware-ep7-1100), [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100), [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700), [OM-D E-M10 Mark II firmware 1.4](../cameras/em10-ii.md#firmware-em10-ii-1400), [PEN E-PM2 firmware 1.6](../cameras/epm2.md#firmware-epm2-1600) · **Cameras:** [Olympus PEN E-P7](../cameras/ep7.md), [OM SYSTEM OM-3](../cameras/om3.md), [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md), [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md), [Olympus PEN E-PM2](../cameras/epm2.md)
 
 Put code a hook calls in the hook's own section or one loaded earlier, or guard the jump with the section's ready bit. Load order differs by body: the E-P7 guide gives 1, 7, 2, 3, 4, 5, 6, 8, 9; the OM-3 notes give 1 to 10 in order; the E-M5 III notes give 1, 7, 2, 3, 4, 5, 6, 8, 9, 10. On the E-M5 III sections become ready in number order whatever the read order, and an access monitor covers sections not yet ready; check the ready order, not the read order.
 
@@ -41,4 +41,4 @@ Put code a hook calls in the hook's own section or one loaded earlier, or guard 
 - [E-PM2 load order, space and open risks](../sources/epm2.load-order.md)
 - [om-usb porting guide](../sources/om-usb.porting.md)
 
-[Canonical record](../../records/reference/hazards.yaml) · Substantively reviewed: 2026-11-26.
+[Canonical record](../../records/reference/hazards.yaml) · Last reviewed 26 Nov 2026.

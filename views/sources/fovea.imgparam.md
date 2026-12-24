@@ -14,4 +14,4 @@ The image parameters, tone and RGB curves and fitted looks, marking what was mea
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fovea.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/fovea.yaml) · Last reviewed 13 Dec 2026.

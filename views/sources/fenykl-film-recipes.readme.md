@@ -14,4 +14,4 @@ The fenykl loader's install steps, with a pointer to the recipes.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fenykl-film-recipes.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/fenykl-film-recipes.yaml) · Last reviewed 23 Dec 2026.

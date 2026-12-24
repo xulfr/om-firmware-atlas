@@ -6,7 +6,7 @@ With om-usb 1.0 a Windows PC presses buttons, walks menus, sets exposure and tak
 
 **Camera:** [Olympus PEN E-P7](../cameras/ep7.md) · **Project:** [om-usb](../projects/om-usb.md)
 
-**Firmware:** [ep7 firmware 1.1, build 1100](../firmware/ep7-1100.md) · **Mod build:** v1.0
+**Firmware:** [PEN E-P7 firmware 1.1](../cameras/ep7.md#firmware-ep7-1100) · **Mod build:** v1.0
 
 In om-usb 1.0 a Windows PC can press the camera's buttons and dials, open allowed menu rows, set aperture, shutter speed and ISO, take a photo and copy it over USB, and then hand the camera back.
 
@@ -29,4 +29,4 @@ In om-usb 1.0 a Windows PC can press the camera's buttons and dials, open allowe
 - [om-usb USB protocol 2](../sources/om-usb.protocol.md)
 - [om-usb 1.0 release notes](../sources/om-usb.v10.md)
 
-[Canonical record](../../records/capabilities/ep7/ep7-om-usb.yaml) · Substantively reviewed: 2026-12-19.
+[Canonical record](../../records/capabilities/ep7/ep7-om-usb.yaml) · Last reviewed 19 Dec 2026.

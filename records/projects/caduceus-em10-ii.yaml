@@ -56,28 +56,33 @@ records:
     camera_ids:
     - camera.em10-ii
     status: testing
+    themes: [film-looks]
     source_ref: source.cem10ii.readme
   - name: Manual lens list
     summary: Stores ten lenses and writes the marked one into new photos.
     camera_ids:
     - camera.em10-ii
     status: testing
+    themes: [lenses]
     source_ref: source.cem10ii.readme
   - name: Screenshot button
     summary: Saves the camera's screen to the card.
     camera_ids:
     - camera.em10-ii
     status: testing
+    themes: [controls]
     source_ref: source.cem10ii.readme
   - name: Lens correction button
     summary: Turns distortion and colour fringe correction off and on.
     camera_ids:
     - camera.em10-ii
     status: testing
+    themes: [controls, lenses]
     source_ref: source.cem10ii.readme
   - name: 65:24 and 21:9 formats
     summary: Wide photo formats, not confirmed on a camera.
     camera_ids:
     - camera.em10-ii
     status: testing
+    themes: [aspect-ratios]
     source_ref: source.cem10ii.readme
