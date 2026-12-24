@@ -19,6 +19,11 @@
 **Type:** mod · **Cameras:** [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [jbierling](https://github.com/jbierling)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks</li><li>Manual lens list</li><li>Screenshot button</li><li>Lens correction button</li><li>65:24 and 21:9 formats</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 Film-inspired looks take the place of the Art Filters. The first 14 have grain, halation and other settings on the camera, and all 30 are on Color Creator as colour only.

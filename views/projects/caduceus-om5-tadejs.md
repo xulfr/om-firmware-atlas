@@ -20,6 +20,11 @@ Groundwork for bringing Caduceus to the original OM-5. Not released.
 **Type:** experimental fork · **Cameras:** [OM-5](#for-om5) · **Maintained by** [tadejs](https://github.com/tadejs)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Camera test ladder C1–C5</li><li>COLOR 1–3 back end</li><li>LCD tint fix</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 tadejs's fork of Caduceus for E-P7 carries a port to the original OM-5 (2022, firmware 1.2). It is a separate project from Caduceus for OM-5, which targets the Mark II and has no working build for the original body. The fork's main branch is an unchanged copy of the E-P7 project; the OM-5 work is on the om5-port branch and its open pull request.

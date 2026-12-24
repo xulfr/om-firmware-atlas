@@ -9,7 +9,7 @@ from atlas_markup import (CAMERA_LINES, MOD_KINDS, REFERENCE_STATUS, asset_link,
                           camera_note, camera_picture, cell, draft_pill, feature_anchor, filter_bar, firmware_anchor,
                           firmware_note, install_details, install_guide, installs, label, latest_release, menu_screen,
                           nice_date, observation_heading, page_link, picture_markdown, pill, plural, project_group,
-                          project_target, record_link, ref_status_cell, release_limit, release_line, release_name,
+                          project_target, record_link, ref_status_cell, release_limit, release_line, release_name, result_mark,
                           release_notices, releases_path, report_link, risk_note, short_name, testing_requests,
                           trait_rows, trait_title, trait_value, view_path)
 
@@ -81,7 +81,7 @@ def test_summary(origin, project, release, install, observations):
     same_release = [ev for ev in reports if ev["mod_build"] == release["tag"]]
     exact = [ev for ev in same_release if not install or ev["firmware_id"] == install["firmware_id"]]
     if exact:
-        return " · ".join(f"[{observation_heading(ev)}]({link(origin, view_path(ev))})"
+        return " · ".join(f"{result_mark(ev)} [{observation_heading(ev)}]({link(origin, view_path(ev))})"
                           + (" (partial report)" if ev["quality"] == "partial" else "") for ev in exact)
     text = "No camera test recorded for this release on the listed stock firmware." if same_release else (
         "No camera test recorded for this release.")
@@ -199,9 +199,9 @@ def findings_table(catalogue, origin, camera, observations):
                  '<div class="stack-table" markdown="1">\n\n'
                  "| Finding | Tested | Project and build | Available as |\n|---|---|---|---|\n")
         for cap in claims:
-            tests = [f"[{observation_heading(records[o])}]({page_link(origin, records[o])}), {records[o]['quality']} report"
+            tests = [f"{result_mark(records[o])} [{observation_heading(records[o])}]({page_link(origin, records[o])}), {records[o]['quality']} report"
                      for o in cap["evidence_refs"]]
-            tests += [f"Contradicting: [{observation_heading(records[o])}]({page_link(origin, records[o])})" for o in cap["contradicting_refs"]]
+            tests += [f"Contradicting: {result_mark(records[o])} [{observation_heading(records[o])}]({page_link(origin, records[o])})" for o in cap["contradicting_refs"]]
             project = records[cap["project_id"]]
             text += (f"| {record_link(origin, cap)}{draft_pill(cap)} | {'<br>'.join(tests) or 'No test recorded'} | "
                      f"[{cell(project['title'])}]({project_target(origin, project, camera['id'])}), {cell(cap['mod_build'] or 'build not stated')} | "
@@ -212,7 +212,7 @@ def findings_table(catalogue, origin, camera, observations):
     others = [ev for ev in observations if ev["id"] not in linked]
     if others:
         text += "\n### Other observations\n\n"
-        text += "".join(f"- **{observation_heading(ev)}** · {record_link(origin, ev)}\n" for ev in others)
+        text += "".join(f"- {result_mark(ev)} **{observation_heading(ev)}** · {record_link(origin, ev)}\n" for ev in others)
     return text
 
 
@@ -320,7 +320,9 @@ def camera_index(catalogue):
             meta += [f"{release_name(r)}: {limit}" for r in releases if (limit := release_limit(r, row["id"]))]
             text += '<div class="camera-card" markdown="1">\n\n'
             text += f"[{cell(short_name(row['title']))}]({link(path, view_path(row))}){{ .card-title }}\n\n"
-            text += f"{', '.join(row['model_codes'])}\n{{ .model-code }}\n\n{row['summary']}\n\n"
+            if row["model_codes"]:
+                text += f"{', '.join(row['model_codes'])}\n{{ .model-code }}\n\n"
+            text += f"{row['summary']}\n\n"
             text += " · ".join(meta) + "\n{ .card-meta }\n\n</div>\n\n"
         text += "</div>\n\n"
     return text + camera_updates(catalogue, path)
@@ -536,6 +538,9 @@ def project_page(catalogue, row):
     images = row.get("images", [])
     if images:
         text += "\n" + picture_markdown(path, images[0])
+    elif row.get("features"):
+        text += (f'\n<div class="drawn-screen">{menu_screen(row["features"])}</div>\n\n'
+                 "Drawn by the Atlas from the project's feature list. Not a screenshot.\n{ .image-caption }\n")
     text += "\n## About\n\n" + "\n\n".join(row.get("description", [row["status_summary"]])) + "\n"
     if row.get("goals"):
         text += "\n### What it's working towards\n\n" + "\n".join(f"- {g}" for g in row["goals"]) + "\n"

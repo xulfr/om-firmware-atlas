@@ -19,6 +19,11 @@ Pick-and-choose firmware patches for the original OM-D E-M1.
 **Type:** mod · **Cameras:** [OM-D E-M1](#for-em1) · **Latest release:** [v0.1.0](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.1.0), 16 Dec 2026 · **Maintained by** [HolmHaensel](https://github.com/HolmHaensel)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Focus stacking with any lens</li><li>Higher 1080p bitrate</li><li>Assignable arrow buttons</li><li>Battery voltage over USB</li><li>Longer video</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 Choices include focus stacking with any lens, a higher 1080p bitrate, 15 second sleep, freely assignable arrow buttons and battery voltage over USB for the companion app omcap.

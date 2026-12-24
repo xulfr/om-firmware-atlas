@@ -21,52 +21,52 @@ What one person saw on one build, on a camera, in an emulator or in the code.
 
 | Observation | Result | Camera | Date |
 |---|---|---|---|
-| [E-P7 om-usb 1.0 (U5f): camera and automation tests](../evidence/ep7-om-usb-u5f.md) | Camera test · reported working | PEN E-P7 | 19 Dec 2026 |
-| [E-P7 om-usb test builds U5a to U5e: session, live view and recovery](../evidence/ep7-om-usb-u5-test-builds.md) | Camera test · reported working | PEN E-P7 | 19 Dec 2026 |
-| [Mark II v0.2.0-alpha1: owner withdraws the overall report](../evidence/om5-ii-v020-alpha1-withdrawn.md) | Camera test · reported failure | OM-5 Mark II | 13 Dec 2026 |
-| [E-PL3 fovea loader: developers' camera](../evidence/epl3-fovea-loader.md) | Camera test · reported working | PEN E-PL3 | 6 Dec 2026 |
-| [E-M5 III on OM-5 II-based test firmware: own subject detection network on the image engine](../evidence/em5-iii-subject-detection-camera.md) | Camera test · reported working | OM-D E-M5 Mark III | 6 Dec 2026 |
-| [E-M10 Mark IV Caduceus safety ladder, steps 1 to 6](../evidence/em10-iv-caduceus-ladder.md) | Camera test · reported working | OM-D E-M10 Mark IV | 5 Dec 2026 |
-| [E-M10 Mark IV Caduceus combined build with base curve and LCD tint](../evidence/em10-iv-caduceus-both-base-curve.md) | Camera test · reported working | OM-D E-M10 Mark IV | 5 Dec 2026 |
-| [E-M10 Mark IV Caduceus v0.1.0 ART build: release Gate A](../evidence/em10-iv-caduceus-v010-art.md) | Camera test · reported working | OM-D E-M10 Mark IV | 4 Dec 2026 |
-| [E-M10 Mark IV Caduceus Color Creator build: release Gates B and C](../evidence/em10-iv-caduceus-color-creator-gates.md) | Camera test · reported working | OM-D E-M10 Mark IV | 4 Dec 2026 |
-| [OM-5 Mark II JP English r01: one owner's camera](../evidence/om5-ii-jp-english-r01.md) | Camera test · reported working | OM-5 Mark II | 26 Nov 2026 |
-| [E-PM2 film-tables-fix owner camera test](../evidence/epm2-film-tables-fix.md) | Camera test · reported working | PEN E-PM2 | 25 Nov 2026 |
-| [E-PM2 cold-start-fix owner camera test](../evidence/epm2-cold-start-fix.md) | Camera test · reported working | PEN E-PM2 | 25 Nov 2026 |
-| [OM-3 1.1 in om-emu: Caduceus v0.30.4-alpha to v0.40.2 pass the v0.30.3 flow](../evidence/om3-emu-v0304-to-v0402-flow.md) | Emulator test · reported working | OM-3 | 22 Nov 2026 |
-| [E-PM2 peaking-mf owner camera test](../evidence/epm2-peaking-mf.md) | Camera test · reported working | PEN E-PM2 | 21 Nov 2026 |
-| [E-PM2 films-twelve-off: owner camera test](../evidence/epm2-films-twelve-off.md) | Camera test · reported working | PEN E-PM2 | 21 Nov 2026 |
-| [E-M5 III 1.7: Color / Monochrome Profile editor on the camera](../evidence/em5-iii-profile-editor-camera.md) | Camera test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
-| [E-M5 III 1.7 in om-emu: own vector-GPU renderer](../evidence/em5-iii-emu-own-renderer.md) | Emulator test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
-| [E-M5 III 1.7 in om-emu: own 2D overlay](../evidence/em5-iii-emu-own-overlay.md) | Emulator test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
-| [E-M5 III 1.7 in om-emu: stock c3d screens drawn](../evidence/em5-iii-emu-c3d-stock.md) | Emulator test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
-| [E-M10 version 87: owner field test](../evidence/em10-v87-owner.md) | Camera test · reported working | OM-D E-M10 (Mark I) | 21 Nov 2026 |
-| [E-M10 om10mi-mods: freeze and reboot with filters (user report)](../evidence/em10-filters-reboot.md) | Camera test · reported failure | OM-D E-M10 (Mark I) | 21 Nov 2026 |
-| [Mark II v0.2.0-alpha1: overall owner report](../evidence/om5-ii-v020-alpha1-owner.md) | Camera test · reported working | OM-5 Mark II | 20 Nov 2026 |
-| [OM-5 Mark II OMKit loader patch: developers' camera](../evidence/om5-ii-omkit-loader.md) | Camera test · reported working | OM-5 Mark II | 20 Nov 2026 |
-| [Mark II dev package 0565540a: flash failure, then intermittent boot loop](../evidence/om5-ii-dev0565-boot.md) | Camera test · reported failure | OM-5 Mark II | 20 Nov 2026 |
-| [E-PM2 films-look-exif: owner camera test](../evidence/epm2-films-look-exif.md) | Camera test · reported working | PEN E-PM2 | 20 Nov 2026 |
-| [E-M10 om10mi-mods: RAW white balance in Lightroom Classic (user report)](../evidence/em10-raw-wb-lightroom.md) | Camera test · inconclusive | OM-D E-M10 (Mark I) | 20 Nov 2026 |
-| [E-M10 Mark II fenykl settings tab: maintainer's camera](../evidence/em10-ii-fenykl-settings-tab.md) | Camera test · reported working | OM-D E-M10 Mark II | 20 Nov 2026 |
-| [E-M10 Mark II fenykl loader: maintainer's camera](../evidence/em10-ii-fenykl-loader-current.md) | Camera test · reported working | OM-D E-M10 Mark II | 20 Nov 2026 |
-| [E-M5 III 1.7: native Live ND menu rows, values after power-off](../evidence/em5-iii-saved-settings-camera.md) | Camera test · reported working | OM-D E-M5 Mark III | 19 Nov 2026 |
-| [E-M5 III 1.7: Live ND photos from test builds](../evidence/em5-iii-live-nd-photo.md) | Camera test · reported working | OM-D E-M5 Mark III | 19 Nov 2026 |
-| [E-M10 version 56: owner field test](../evidence/em10-v56-owner.md) | Camera test · reported working | OM-D E-M10 (Mark I) | 18 Nov 2026 |
-| [Original OM-5: restoration after that failure](../evidence/om5-prealpha1-restore.md) | Camera test · reported working | OM-5 | 17 Nov 2026 |
-| [Original OM-5 pre-alpha 1: startup failure](../evidence/om5-prealpha1-boot.md) | Camera test · reported failure | OM-5 | 17 Nov 2026 |
-| [E-M5 III 1.7: Live ND live-view preview from test builds](../evidence/em5-iii-live-nd-preview.md) | Camera test · reported working | OM-D E-M5 Mark III | 17 Nov 2026 |
-| [Mark II alpha12: overall owner report](../evidence/om5-ii-alpha12-owner.md) | Camera test · reported working | OM-5 Mark II | 16 Nov 2026 |
-| [E-M5 III 1.7: card-file debug shell tested](../evidence/em5-iii-wifi-shell-camera.md) | Camera test · passed | OM-D E-M5 Mark III | 12 Nov 2026 |
-| [Mark II image-store probe](../evidence/om5-ii-image-store-probe.md) | Emulator test · reported working | OM-5 Mark II | 11 Nov 2026 |
-| [Original OM-5 COLOR 1–3 back end: emulator runs](../evidence/om5-tadejs-color-core-emu.md) | Emulator test · reported working | OM-5 | 8 Nov 2026 |
-| [Original OM-5 C5: card read from the half-press hook](../evidence/om5-tadejs-c5.md) | Camera test · reported working | OM-5 | 8 Nov 2026 |
-| [Original OM-5 C4: half-press no-op hook](../evidence/om5-tadejs-c4.md) | Camera test · reported working | OM-5 | 8 Nov 2026 |
-| [Original OM-5 C3: firmware-screen label](../evidence/om5-tadejs-c3.md) | Camera test · reported working | OM-5 | 8 Nov 2026 |
-| [Original OM-5 C2: re-encoded LZ4 parts](../evidence/om5-tadejs-c2.md) | Camera test · reported working | OM-5 | 8 Nov 2026 |
-| [Original OM-5 C1: official 1.2 file through the SD updater](../evidence/om5-tadejs-c1.md) | Camera test · reported working | OM-5 | 8 Nov 2026 |
-| [E-M5 III 1.7: live view over UVC failed](../evidence/em5-iii-uvc-live-view-fail.md) | Camera test · reported failure | OM-D E-M5 Mark III | 20 Oct 2026 |
-| [E-M5 III 1.7: UVC webcam enumerates and streams](../evidence/em5-iii-uvc-enumerate-stream.md) | Camera test · reported working | OM-D E-M5 Mark III | 20 Oct 2026 |
-| [E-M5 III 1.7: focus stacking with a non-listed lens](../evidence/em5-iii-focus-stacking-camera.md) | Camera test · reported working | OM-D E-M5 Mark III | 19 Oct 2026 |
+| [E-P7 om-usb 1.0 (U5f): camera and automation tests](../evidence/ep7-om-usb-u5f.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-P7 | 19 Dec 2026 |
+| [E-P7 om-usb test builds U5a to U5e: session, live view and recovery](../evidence/ep7-om-usb-u5-test-builds.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-P7 | 19 Dec 2026 |
+| [Mark II v0.2.0-alpha1: owner withdraws the overall report](../evidence/om5-ii-v020-alpha1-withdrawn.md) | <span class="mark mark-fail"></span> Camera test · reported failure | OM-5 Mark II | 13 Dec 2026 |
+| [E-PL3 fovea loader: developers' camera](../evidence/epl3-fovea-loader.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PL3 | 6 Dec 2026 |
+| [E-M5 III on OM-5 II-based test firmware: own subject detection network on the image engine](../evidence/em5-iii-subject-detection-camera.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M5 Mark III | 6 Dec 2026 |
+| [E-M10 Mark IV Caduceus safety ladder, steps 1 to 6](../evidence/em10-iv-caduceus-ladder.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 Mark IV | 5 Dec 2026 |
+| [E-M10 Mark IV Caduceus combined build with base curve and LCD tint](../evidence/em10-iv-caduceus-both-base-curve.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 Mark IV | 5 Dec 2026 |
+| [E-M10 Mark IV Caduceus v0.1.0 ART build: release Gate A](../evidence/em10-iv-caduceus-v010-art.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 Mark IV | 4 Dec 2026 |
+| [E-M10 Mark IV Caduceus Color Creator build: release Gates B and C](../evidence/em10-iv-caduceus-color-creator-gates.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 Mark IV | 4 Dec 2026 |
+| [OM-5 Mark II JP English r01: one owner's camera](../evidence/om5-ii-jp-english-r01.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 Mark II | 26 Nov 2026 |
+| [E-PM2 film-tables-fix owner camera test](../evidence/epm2-film-tables-fix.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PM2 | 25 Nov 2026 |
+| [E-PM2 cold-start-fix owner camera test](../evidence/epm2-cold-start-fix.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PM2 | 25 Nov 2026 |
+| [OM-3 1.1 in om-emu: Caduceus v0.30.4-alpha to v0.40.2 pass the v0.30.3 flow](../evidence/om3-emu-v0304-to-v0402-flow.md) | <span class="mark mark-emulator"></span> Emulator test · reported working | OM-3 | 22 Nov 2026 |
+| [E-PM2 peaking-mf owner camera test](../evidence/epm2-peaking-mf.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PM2 | 21 Nov 2026 |
+| [E-PM2 films-twelve-off: owner camera test](../evidence/epm2-films-twelve-off.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PM2 | 21 Nov 2026 |
+| [E-M5 III 1.7: Color / Monochrome Profile editor on the camera](../evidence/em5-iii-profile-editor-camera.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
+| [E-M5 III 1.7 in om-emu: own vector-GPU renderer](../evidence/em5-iii-emu-own-renderer.md) | <span class="mark mark-emulator"></span> Emulator test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
+| [E-M5 III 1.7 in om-emu: own 2D overlay](../evidence/em5-iii-emu-own-overlay.md) | <span class="mark mark-emulator"></span> Emulator test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
+| [E-M5 III 1.7 in om-emu: stock c3d screens drawn](../evidence/em5-iii-emu-c3d-stock.md) | <span class="mark mark-emulator"></span> Emulator test · reported working | OM-D E-M5 Mark III | 21 Nov 2026 |
+| [E-M10 version 87: owner field test](../evidence/em10-v87-owner.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 (Mark I) | 21 Nov 2026 |
+| [E-M10 om10mi-mods: freeze and reboot with filters (user report)](../evidence/em10-filters-reboot.md) | <span class="mark mark-fail"></span> Camera test · reported failure | OM-D E-M10 (Mark I) | 21 Nov 2026 |
+| [Mark II v0.2.0-alpha1: overall owner report](../evidence/om5-ii-v020-alpha1-owner.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 Mark II | 20 Nov 2026 |
+| [OM-5 Mark II OMKit loader patch: developers' camera](../evidence/om5-ii-omkit-loader.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 Mark II | 20 Nov 2026 |
+| [Mark II dev package 0565540a: flash failure, then intermittent boot loop](../evidence/om5-ii-dev0565-boot.md) | <span class="mark mark-fail"></span> Camera test · reported failure | OM-5 Mark II | 20 Nov 2026 |
+| [E-PM2 films-look-exif: owner camera test](../evidence/epm2-films-look-exif.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PM2 | 20 Nov 2026 |
+| [E-M10 om10mi-mods: RAW white balance in Lightroom Classic (user report)](../evidence/em10-raw-wb-lightroom.md) | <span class="mark mark-other"></span> Camera test · inconclusive | OM-D E-M10 (Mark I) | 20 Nov 2026 |
+| [E-M10 Mark II fenykl settings tab: maintainer's camera](../evidence/em10-ii-fenykl-settings-tab.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 Mark II | 20 Nov 2026 |
+| [E-M10 Mark II fenykl loader: maintainer's camera](../evidence/em10-ii-fenykl-loader-current.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 Mark II | 20 Nov 2026 |
+| [E-M5 III 1.7: native Live ND menu rows, values after power-off](../evidence/em5-iii-saved-settings-camera.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M5 Mark III | 19 Nov 2026 |
+| [E-M5 III 1.7: Live ND photos from test builds](../evidence/em5-iii-live-nd-photo.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M5 Mark III | 19 Nov 2026 |
+| [E-M10 version 56: owner field test](../evidence/em10-v56-owner.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M10 (Mark I) | 18 Nov 2026 |
+| [Original OM-5: restoration after that failure](../evidence/om5-prealpha1-restore.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 | 17 Nov 2026 |
+| [Original OM-5 pre-alpha 1: startup failure](../evidence/om5-prealpha1-boot.md) | <span class="mark mark-fail"></span> Camera test · reported failure | OM-5 | 17 Nov 2026 |
+| [E-M5 III 1.7: Live ND live-view preview from test builds](../evidence/em5-iii-live-nd-preview.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M5 Mark III | 17 Nov 2026 |
+| [Mark II alpha12: overall owner report](../evidence/om5-ii-alpha12-owner.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 Mark II | 16 Nov 2026 |
+| [E-M5 III 1.7: card-file debug shell tested](../evidence/em5-iii-wifi-shell-camera.md) | <span class="mark mark-pass"></span> Camera test · passed | OM-D E-M5 Mark III | 12 Nov 2026 |
+| [Mark II image-store probe](../evidence/om5-ii-image-store-probe.md) | <span class="mark mark-emulator"></span> Emulator test · reported working | OM-5 Mark II | 11 Nov 2026 |
+| [Original OM-5 COLOR 1–3 back end: emulator runs](../evidence/om5-tadejs-color-core-emu.md) | <span class="mark mark-emulator"></span> Emulator test · reported working | OM-5 | 8 Nov 2026 |
+| [Original OM-5 C5: card read from the half-press hook](../evidence/om5-tadejs-c5.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 | 8 Nov 2026 |
+| [Original OM-5 C4: half-press no-op hook](../evidence/om5-tadejs-c4.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 | 8 Nov 2026 |
+| [Original OM-5 C3: firmware-screen label](../evidence/om5-tadejs-c3.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 | 8 Nov 2026 |
+| [Original OM-5 C2: re-encoded LZ4 parts](../evidence/om5-tadejs-c2.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 | 8 Nov 2026 |
+| [Original OM-5 C1: official 1.2 file through the SD updater](../evidence/om5-tadejs-c1.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-5 | 8 Nov 2026 |
+| [E-M5 III 1.7: live view over UVC failed](../evidence/em5-iii-uvc-live-view-fail.md) | <span class="mark mark-fail"></span> Camera test · reported failure | OM-D E-M5 Mark III | 20 Oct 2026 |
+| [E-M5 III 1.7: UVC webcam enumerates and streams](../evidence/em5-iii-uvc-enumerate-stream.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M5 Mark III | 20 Oct 2026 |
+| [E-M5 III 1.7: focus stacking with a non-listed lens](../evidence/em5-iii-focus-stacking-camera.md) | <span class="mark mark-pass"></span> Camera test · reported working | OM-D E-M5 Mark III | 19 Oct 2026 |
 
 </div>
 

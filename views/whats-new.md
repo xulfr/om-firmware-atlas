@@ -36,8 +36,8 @@ Releases, test results and research notes, by the date each was published or, fo
 | 20 Dec | [em1II-final-mod v2.0](https://github.com/Rezurmas/em1ii-final-mod/releases/tag/v2.0)<br>9 hour movie limit | Release | OM-D E-M1 Mark II |
 | 19 Dec | [om-usb v1.0](https://github.com/r-hg/om-usb/releases/tag/v1.0)<br>First release, firmware build U5f, for the PEN E-P7 on firmware 1.1. | Release | PEN E-P7 |
 | 19 Dec | [7 pages read from r-hg/om-usb](https://github.com/r-hg/om-usb)<br>om-usb camera test record; om-usb automation guide; om-usb user guide; and 4 more | Research notes |  |
-| 19 Dec | [E-P7 om-usb 1.0 (U5f): camera and automation tests](evidence/ep7-om-usb-u5f.md)<br>Camera test · reported working | Test result | PEN E-P7 |
-| 19 Dec | [E-P7 om-usb test builds U5a to U5e: session, live view and recovery](evidence/ep7-om-usb-u5-test-builds.md)<br>Camera test · reported working | Test result | PEN E-P7 |
+| 19 Dec | [E-P7 om-usb 1.0 (U5f): camera and automation tests](evidence/ep7-om-usb-u5f.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-P7 |
+| 19 Dec | [E-P7 om-usb test builds U5a to U5e: session, live view and recovery](evidence/ep7-om-usb-u5-test-builds.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-P7 |
 | 17 Dec | [E-M1 Panasonic Dual I.S. v1.3](https://github.com/elenhinan/em1-mft-dual-is/releases/tag/v1.3)<br>Dual I.S. 2 sharing worked out from each lens's own data | Release | OM-D E-M1 |
 | 17 Dec | [Caduceus for E-M10 Mark IV v0.5.0](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.0)<br>Film looks in video at the full frame rate, photo borders, and XPan 65:24 and 21:9 aspects. | Release | OM-D E-M10 Mark IV |
 | 16 Dec | [E-M1 Capture (omcap) v0.11.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.11.0)<br>Newest tagged version | Release | OM-D E-M1, PEN-F |
@@ -56,7 +56,7 @@ Releases, test results and research notes, by the date each was published or, fo
 | 13 Dec | [7 pages read from necrostaz/omkit](https://github.com/necrostaz/omkit)<br>OMKit architecture; OMKit changelog; FILMLOOK module; and 4 more | Research notes |  |
 | 13 Dec | [3 pages read from leanderkuehnel0/fovea](https://github.com/leanderkuehnel0/fovea)<br>fovea image pipeline notes, E-PL3; fovea overview and install; fovea plugin SDK | Research notes |  |
 | 13 Dec | [4 pages read from hessius/Caduceus-EM10IV](https://github.com/hessius/Caduceus-EM10IV)<br>Caduceus for E-M10 Mark IV address map, E140 1.1; Caduceus for E-M10 Mark IV hardware test log; Caduceus for E-M10 Mark IV install guide; and 1 more | Research notes |  |
-| 13 Dec | [Mark II v0.2.0-alpha1: owner withdraws the overall report](evidence/om5-ii-v020-alpha1-withdrawn.md)<br>Camera test · reported failure | Test result | OM-5 Mark II |
+| 13 Dec | [Mark II v0.2.0-alpha1: owner withdraws the overall report](evidence/om5-ii-v020-alpha1-withdrawn.md)<br><span class="mark mark-fail"></span> Camera test · reported failure | Test result | OM-5 Mark II |
 | 13 Dec | [6 pages read from androidfanman/caduceus-om3](https://github.com/androidfanman/caduceus-om3)<br>Caduceus OM-3 overview; Caduceus for OM-3 v0.41 notes; Caduceus for OM-3 v0.41-beta8 notes; and 3 more | Research notes |  |
 | 12 Dec | [Caduceus for OM-3 v0.41.1-sd](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41.1-sd)<br>The same v0.41.1 with only a small loader flashed: a 764-byte hook at the end of start-up reads OM3MOD/CORE.BIN and loads Caduceus from the card about a second after switch-on. The notes credit the method to OMKit. | Release | OM-3 |
 | 12 Dec | [Caduceus for OM-3 v0.41.1](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41.1)<br>The Fn lever's Drive and Subject Detection are kept per custom mode (#144): P/A/S/M/B share one set, C1 to C5 each have their own. | Release | OM-3 |
@@ -75,19 +75,19 @@ Releases, test results and research notes, by the date each was published or, fo
 | 6 Dec | [E-M1 Mark III Mod Builder mod-builder-1.27](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.27)<br>A 2:1 aspect (5184 x 2592), exclusive with XPAN 65:24. | Release | OM-D E-M1 Mark III |
 | 6 Dec | [Caduceus for OM-3 v0.41-beta8](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta8)<br>Peaking at half-press and Peaking stays on rows on the MF Assist page, for a button's peaking. | Release | OM-3 |
 | 6 Dec | [8 pages read from leanderkuehnel0/fovea](https://github.com/leanderkuehnel0/fovea)<br>fovea stock-image unpack tests; fovea EXIF notes, E-PL3; fovea film look table; and 5 more | Research notes |  |
-| 6 Dec | [E-PL3 fovea loader: developers' camera](evidence/epl3-fovea-loader.md)<br>Camera test · reported working | Test result | PEN E-PL3 |
-| 6 Dec | [E-M5 III on OM-5 II-based test firmware: own subject detection network on the image engine](evidence/em5-iii-subject-detection-camera.md)<br>Camera test · reported working | Test result | OM-D E-M5 Mark III |
+| 6 Dec | [E-PL3 fovea loader: developers' camera](evidence/epl3-fovea-loader.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-PL3 |
+| 6 Dec | [E-M5 III on OM-5 II-based test firmware: own subject detection network on the image engine](evidence/em5-iii-subject-detection-camera.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M5 Mark III |
 | 5 Dec | [5 pages read from xulfr/caduceus-om5](https://github.com/xulfr/caduceus-om5)<br>OM-5 strict builder; OM-5 Mark II card-only loader camera diagnosis (2026-12-03); OM-5 Mark II spike, Caduceus on OMKit (2026-12-05); and 2 more | Research notes |  |
-| 5 Dec | [E-M10 Mark IV Caduceus safety ladder, steps 1 to 6](evidence/em10-iv-caduceus-ladder.md)<br>Camera test · reported working | Test result | OM-D E-M10 Mark IV |
-| 5 Dec | [E-M10 Mark IV Caduceus combined build with base curve and LCD tint](evidence/em10-iv-caduceus-both-base-curve.md)<br>Camera test · reported working | Test result | OM-D E-M10 Mark IV |
+| 5 Dec | [E-M10 Mark IV Caduceus safety ladder, steps 1 to 6](evidence/em10-iv-caduceus-ladder.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M10 Mark IV |
+| 5 Dec | [E-M10 Mark IV Caduceus combined build with base curve and LCD tint](evidence/em10-iv-caduceus-both-base-curve.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M10 Mark IV |
 | 5 Dec | [5 pages read from dfeldt91-blip/E-M1-Miii](https://github.com/dfeldt91-blip/E-M1-Miii)<br>E-M1 III mod builder guide; E-M1 III firmware findings; E-M1 III mod pack; and 2 more | Research notes |  |
 | 5 Dec | [5 pages read from cfu288/EPM2Mod](https://github.com/cfu288/EPM2Mod)<br>E-PM2 ISO LOW candidate camera log; E-PM2 1/8000 s shutter camera log; E-PM2 feasibility and real limits; and 2 more | Research notes |  |
 | 5 Dec | [4 pages read from androidfanman/caduceus-om3](https://github.com/androidfanman/caduceus-om3)<br>Caduceus OM-3 Film ISO notes; OM-3 card formats; OM-3 LookLab; and 1 more | Research notes |  |
 | 4 Dec | [E-M1 Mark III Mod Builder mod-builder-1.26](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.26)<br>The mod-builder-1.24 set plus Saturation −2 as zero saturation, which the owner reports camera-tested. | Release | OM-D E-M1 Mark III |
 | 4 Dec | [E-M1 Mark III Mod Builder mod-builder-1.25](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.25)<br>Custom Modes in video works for C1, C2 and C3 as well as C4; the owner reports assign and recall verified on the camera. | Release | OM-D E-M1 Mark III |
 | 4 Dec | [Caduceus for E-M10 Mark IV v0.1.0](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.1.0)<br>Film looks from LOOKS.BIN in the 31 ART Filter slots with their names, loaded at boot with silent stock fallback. | Release | OM-D E-M10 Mark IV |
-| 4 Dec | [E-M10 Mark IV Caduceus v0.1.0 ART build: release Gate A](evidence/em10-iv-caduceus-v010-art.md)<br>Camera test · reported working | Test result | OM-D E-M10 Mark IV |
-| 4 Dec | [E-M10 Mark IV Caduceus Color Creator build: release Gates B and C](evidence/em10-iv-caduceus-color-creator-gates.md)<br>Camera test · reported working | Test result | OM-D E-M10 Mark IV |
+| 4 Dec | [E-M10 Mark IV Caduceus v0.1.0 ART build: release Gate A](evidence/em10-iv-caduceus-v010-art.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M10 Mark IV |
+| 4 Dec | [E-M10 Mark IV Caduceus Color Creator build: release Gates B and C](evidence/em10-iv-caduceus-color-creator-gates.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M10 Mark IV |
 | 2 Dec | [EPM2Mod v2026.12.02-rc.1](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.02-rc.1)<br>Carries the build snap-focus, with experimental Preset MF (snap focus) on an Fn button, and film names written by RAW Data Edit's Custom1 and Custom2. | Release | PEN E-PM2 |
 | 2 Dec | [4 pages read from cfu288/EPM2Mod](https://github.com/cfu288/EPM2Mod)<br>E-PM2 snap-focus camera log; EPM2Mod pinned build; EPM2Mod pinned build at v2026.11.30; and 1 more | Research notes |  |
 | 2 Dec | [5 pages read from atx/fenykl](https://github.com/atx/fenykl)<br>fenykl update-file container code; fenykl dev monitor; fenykl firmware symbol table for E-M10 Mark II 1.4; and 2 more | Research notes |  |
@@ -113,12 +113,12 @@ Releases, test results and research notes, by the date each was published or, fo
 | 27 Nov | [Caduceus for OM-3 v0.41-beta4](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta4)<br>Cross and Ticks centre lines in Displayed Grid (#104). | Release | OM-3 |
 | 26 Nov | [Caduceus for OM-3 v0.41-beta3](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta3)<br>Custom mode C5 brings back its own films at every dial turn, follows Save Settings Hold, and gets Color Mix and the RGB curves (#116, | Release | OM-3 |
 | 26 Nov | [Caduceus for OM-3 v0.41-beta2](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta2)<br>Film Rolls: shoot 24, 36 or 72 exposures at a fixed film and ISO, with no review until the rewind. Turned on by copying the release's FILMROLL folder into OM3MOD. | Release | OM-3 |
-| 26 Nov | [OM-5 Mark II JP English r01: one owner's camera](evidence/om5-ii-jp-english-r01.md)<br>Camera test · reported working | Test result | OM-5 Mark II |
+| 26 Nov | [OM-5 Mark II JP English r01: one owner's camera](evidence/om5-ii-jp-english-r01.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-5 Mark II |
 | 26 Nov | [5 pages read from androidfanman/caduceus-om3](https://github.com/androidfanman/caduceus-om3)<br>Caduceus OM-3 Film Rolls on the SD card, roadmap and lab status; Caduceus OM-3 user guide, Film Rolls; LookLab import and preview updates; and 2 more | Research notes |  |
 | 26 Nov | [4 pages read from aabramovsky/om5-ii-jp-english-research](https://github.com/aabramovsky/om5-ii-jp-english-research)<br>OM-5 Mark II JP English r01 design; OM-5 Mark II JP English one-camera report; OM-5 Mark II JP English research overview; and 1 more | Research notes |  |
 | 25 Nov | [EPM2Mod v2026.11.25-rc.1](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.25-rc.1)<br>Fixes the slow cold start of rc.3 to v2026.11.20 (GitHub issue 6) by moving the peaking code that live view reaches at start-up into early-loaded space (build cold-start-fix). | Release | PEN E-PM2 |
-| 25 Nov | [E-PM2 film-tables-fix owner camera test](evidence/epm2-film-tables-fix.md)<br>Camera test · reported working | Test result | PEN E-PM2 |
-| 25 Nov | [E-PM2 cold-start-fix owner camera test](evidence/epm2-cold-start-fix.md)<br>Camera test · reported working | Test result | PEN E-PM2 |
+| 25 Nov | [E-PM2 film-tables-fix owner camera test](evidence/epm2-film-tables-fix.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-PM2 |
+| 25 Nov | [E-PM2 cold-start-fix owner camera test](evidence/epm2-cold-start-fix.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-PM2 |
 | 24 Nov | [om10mi-mods v94](https://github.com/Meghnus/om10mi-mods/releases/tag/v94)<br>The RAW Data Edit Custom1 and Custom2 Sector, Hue, Sat and Light rows now change the developed picture. | Release | OM-D E-M10 (Mark I) |
 | 24 Nov | [Caduceus for OM-3 v0.41-beta](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta)<br>INFO hints on the colour wheel's H / S / L bar and the Split toning bar; Balance shows only its bar. | Release | OM-3 |
 | 24 Nov | [5 pages read from cakelesscoder/caduceus-ep7](https://github.com/cakelesscoder/caduceus-ep7)<br>E-P7 firmware guide; E-P7 looks kept in the camera's own memory; E-P7 look-format additions; and 2 more | Research notes |  |
@@ -133,21 +133,21 @@ Releases, test results and research notes, by the date each was published or, fo
 | 22 Nov | [EPM2Mod v2026.11.20-rc.4](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.20-rc.4)<br>Adds a signed and notarised Mac disk image. Windows and Linux continue to use the zip. | Release | PEN E-PM2 |
 | 22 Nov | [EPM2Mod v2026.11.20-rc.3](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.20-rc.3)<br>Adds continuous focus peaking in normal live view in MF with any lens. | Release | PEN E-PM2 |
 | 22 Nov | [E-M1 Mark III Mod Builder mod-builder-1.19](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.19)<br>Packages the builder for Windows and macOS, including a universal Mac build. | Release | OM-D E-M1 Mark III |
-| 22 Nov | [OM-3 1.1 in om-emu: Caduceus v0.30.4-alpha to v0.40.2 pass the v0.30.3 flow](evidence/om3-emu-v0304-to-v0402-flow.md)<br>Emulator test · reported working | Test result | OM-3 |
+| 22 Nov | [OM-3 1.1 in om-emu: Caduceus v0.30.4-alpha to v0.40.2 pass the v0.30.3 flow](evidence/om3-emu-v0304-to-v0402-flow.md)<br><span class="mark mark-emulator"></span> Emulator test · reported working | Test result | OM-3 |
 | 21 Nov | [om10mi-mods v87](https://github.com/Meghnus/om10mi-mods/releases/tag/v87)<br>Colour wheel in Color Creator at the ART dial, with an on-screen key hint and a COLOR WHEEL mode guide. | Release | OM-D E-M10 (Mark I) |
 | 21 Nov | [EPM2Mod v2026.11.20-rc.2](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.20-rc.2)<br>Ships the refitted films without the stock picture mode’s selective colour adjustments. | Release | PEN E-PM2 |
 | 21 Nov | [E-M1 Mark III Mod Builder mod-builder-1.18](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.18)<br>Adds Fill Flash to handheld High Res, so Fill In and Manual flash are both offered (test 1.745). | Release | OM-D E-M1 Mark III |
 | 21 Nov | [Caduceus for OM-3 v0.40.3-beta4](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40.3-beta4)<br>Films and COLOR keep their own white-balance shift in live view and stills. The stock picture modes keep the camera’s own setting. | Release | OM-3 |
 | 21 Nov | [Caduceus for OM-3 v0.40.3-beta3](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40.3-beta3)<br>Replaces the withdrawn v0.40.3-beta2, with the same #91, #97 and #99 fixes and without its boot loop on some start-ups or its restart on a film change after the Creative Dial's centre. | Release | OM-3 |
 | 21 Nov | [4 pages read from necrostaz/omkit](https://github.com/necrostaz/omkit)<br>OMKit preset programs; OM-5 Mark II firmware, startup, updates and recovery; OM-5 Mark II firmware 1.1 identity; and 1 more | Research notes |  |
-| 21 Nov | [E-PM2 peaking-mf owner camera test](evidence/epm2-peaking-mf.md)<br>Camera test · reported working | Test result | PEN E-PM2 |
-| 21 Nov | [E-PM2 films-twelve-off: owner camera test](evidence/epm2-films-twelve-off.md)<br>Camera test · reported working | Test result | PEN E-PM2 |
-| 21 Nov | [E-M5 III 1.7: Color / Monochrome Profile editor on the camera](evidence/em5-iii-profile-editor-camera.md)<br>Camera test · reported working | Test result | OM-D E-M5 Mark III |
-| 21 Nov | [E-M5 III 1.7 in om-emu: own vector-GPU renderer](evidence/em5-iii-emu-own-renderer.md)<br>Emulator test · reported working | Test result | OM-D E-M5 Mark III |
-| 21 Nov | [E-M5 III 1.7 in om-emu: own 2D overlay](evidence/em5-iii-emu-own-overlay.md)<br>Emulator test · reported working | Test result | OM-D E-M5 Mark III |
-| 21 Nov | [E-M5 III 1.7 in om-emu: stock c3d screens drawn](evidence/em5-iii-emu-c3d-stock.md)<br>Emulator test · reported working | Test result | OM-D E-M5 Mark III |
-| 21 Nov | [E-M10 version 87: owner field test](evidence/em10-v87-owner.md)<br>Camera test · reported working | Test result | OM-D E-M10 (Mark I) |
-| 21 Nov | [E-M10 om10mi-mods: freeze and reboot with filters (user report)](evidence/em10-filters-reboot.md)<br>Camera test · reported failure | Test result | OM-D E-M10 (Mark I) |
+| 21 Nov | [E-PM2 peaking-mf owner camera test](evidence/epm2-peaking-mf.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-PM2 |
+| 21 Nov | [E-PM2 films-twelve-off: owner camera test](evidence/epm2-films-twelve-off.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-PM2 |
+| 21 Nov | [E-M5 III 1.7: Color / Monochrome Profile editor on the camera](evidence/em5-iii-profile-editor-camera.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M5 Mark III |
+| 21 Nov | [E-M5 III 1.7 in om-emu: own vector-GPU renderer](evidence/em5-iii-emu-own-renderer.md)<br><span class="mark mark-emulator"></span> Emulator test · reported working | Test result | OM-D E-M5 Mark III |
+| 21 Nov | [E-M5 III 1.7 in om-emu: own 2D overlay](evidence/em5-iii-emu-own-overlay.md)<br><span class="mark mark-emulator"></span> Emulator test · reported working | Test result | OM-D E-M5 Mark III |
+| 21 Nov | [E-M5 III 1.7 in om-emu: stock c3d screens drawn](evidence/em5-iii-emu-c3d-stock.md)<br><span class="mark mark-emulator"></span> Emulator test · reported working | Test result | OM-D E-M5 Mark III |
+| 21 Nov | [E-M10 version 87: owner field test](evidence/em10-v87-owner.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M10 (Mark I) |
+| 21 Nov | [E-M10 om10mi-mods: freeze and reboot with filters (user report)](evidence/em10-filters-reboot.md)<br><span class="mark mark-fail"></span> Camera test · reported failure | Test result | OM-D E-M10 (Mark I) |
 | 21 Nov | [8 pages read from atx/fenykl](https://github.com/atx/fenykl)<br>fenykl contrast client; fenykl stock-image unpack tests; fenykl stock firmware identity; and 5 more | Research notes |  |
 | 21 Nov | [3 pages read from androidfanman/caduceus-om3](https://github.com/androidfanman/caduceus-om3)<br>Caduceus for OM-3 v0.40.3-beta notes; Caduceus for OM-3 v0.40.3-beta2 notes; Caduceus for OM-3 v0.40.3-beta3 notes | Research notes |  |
 | 20 Nov | [7 pages read from xulfr/caduceus-om5](https://github.com/xulfr/caduceus-om5)<br>Mark II alpha12 report; OM-5 Mark II brick-risk review; Color Profile grain note; and 4 more | Research notes |  |
@@ -157,36 +157,36 @@ Releases, test results and research notes, by the date each was published or, fo
 | 20 Nov | [Caduceus for OM-3 v0.40.3-beta2](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40.3-beta2)<br>No shut-down with Film Grain, Sequential drive and JPEG only when Low ISO Processing is Drive Priority (#91): grain photos now take the Detail processing. | Release | OM-3 |
 | 20 Nov | [Caduceus for OM-3 v0.40.3-beta](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40.3-beta)<br>Halation Radius row (Bloom, Tight, Medium, Wide), per film; LookLab cannot set it yet. | Release | OM-3 |
 | 20 Nov | [Caduceus for OM-3 v0.40.2](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40.2)<br>Produces colour grain on every row to remove faint banding and reduces red–green speckling. | Release | OM-3 |
-| 20 Nov | [Mark II v0.2.0-alpha1: overall owner report](evidence/om5-ii-v020-alpha1-owner.md)<br>Camera test · reported working | Test result | OM-5 Mark II |
-| 20 Nov | [OM-5 Mark II OMKit loader patch: developers' camera](evidence/om5-ii-omkit-loader.md)<br>Camera test · reported working | Test result | OM-5 Mark II |
-| 20 Nov | [Mark II dev package 0565540a: flash failure, then intermittent boot loop](evidence/om5-ii-dev0565-boot.md)<br>Camera test · reported failure | Test result | OM-5 Mark II |
-| 20 Nov | [E-PM2 films-look-exif: owner camera test](evidence/epm2-films-look-exif.md)<br>Camera test · reported working | Test result | PEN E-PM2 |
-| 20 Nov | [E-M10 om10mi-mods: RAW white balance in Lightroom Classic (user report)](evidence/em10-raw-wb-lightroom.md)<br>Camera test · inconclusive | Test result | OM-D E-M10 (Mark I) |
-| 20 Nov | [E-M10 Mark II fenykl settings tab: maintainer's camera](evidence/em10-ii-fenykl-settings-tab.md)<br>Camera test · reported working | Test result | OM-D E-M10 Mark II |
-| 20 Nov | [E-M10 Mark II fenykl loader: maintainer's camera](evidence/em10-ii-fenykl-loader-current.md)<br>Camera test · reported working | Test result | OM-D E-M10 Mark II |
+| 20 Nov | [Mark II v0.2.0-alpha1: overall owner report](evidence/om5-ii-v020-alpha1-owner.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-5 Mark II |
+| 20 Nov | [OM-5 Mark II OMKit loader patch: developers' camera](evidence/om5-ii-omkit-loader.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-5 Mark II |
+| 20 Nov | [Mark II dev package 0565540a: flash failure, then intermittent boot loop](evidence/om5-ii-dev0565-boot.md)<br><span class="mark mark-fail"></span> Camera test · reported failure | Test result | OM-5 Mark II |
+| 20 Nov | [E-PM2 films-look-exif: owner camera test](evidence/epm2-films-look-exif.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-PM2 |
+| 20 Nov | [E-M10 om10mi-mods: RAW white balance in Lightroom Classic (user report)](evidence/em10-raw-wb-lightroom.md)<br><span class="mark mark-other"></span> Camera test · inconclusive | Test result | OM-D E-M10 (Mark I) |
+| 20 Nov | [E-M10 Mark II fenykl settings tab: maintainer's camera](evidence/em10-ii-fenykl-settings-tab.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M10 Mark II |
+| 20 Nov | [E-M10 Mark II fenykl loader: maintainer's camera](evidence/em10-ii-fenykl-loader-current.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M10 Mark II |
 | 19 Nov | [EPM2Mod v2026.11.19-rc.3](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.19-rc.3)<br>Shooting information kept on the level gauge screen. | Release | PEN E-PM2 |
 | 19 Nov | [Caduceus for OM-3 v0.40.1](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40.1)<br>Medium and Coarse grain use rounder clumps with fewer repeated patterns. | Release | OM-3 |
 | 19 Nov | [Caduceus for OM-3 v0.40-beta3](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40-beta3)<br>Fixes missed quick single shots with debug logging, speeds up Halation and fixes new film sets in custom modes. | Release | OM-3 |
 | 19 Nov | [Caduceus for OM-3 v0.40-beta2](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40-beta2)<br>Adds separate rear-screen toggles for subject detection, the exposure level meter and image aspect. | Release | OM-3 |
 | 19 Nov | [Caduceus for OM-3 v0.40-beta](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40-beta)<br>Restores crop at startup, draws crop-edge framelines and adds black JPEG borders. | Release | OM-3 |
 | 19 Nov | [Caduceus for OM-3 v0.40](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40)<br>Releases XPan, 21:9 and 5:4 crops, black and white JPEG borders, and adjustable film grain. | Release | OM-3 |
-| 19 Nov | [E-M5 III 1.7: native Live ND menu rows, values after power-off](evidence/em5-iii-saved-settings-camera.md)<br>Camera test · reported working | Test result | OM-D E-M5 Mark III |
-| 19 Nov | [E-M5 III 1.7: Live ND photos from test builds](evidence/em5-iii-live-nd-photo.md)<br>Camera test · reported working | Test result | OM-D E-M5 Mark III |
+| 19 Nov | [E-M5 III 1.7: native Live ND menu rows, values after power-off](evidence/em5-iii-saved-settings-camera.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M5 Mark III |
+| 19 Nov | [E-M5 III 1.7: Live ND photos from test builds](evidence/em5-iii-live-nd-photo.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M5 Mark III |
 | 18 Nov | [E-M1 Mark III Mod Builder mod-builder-1.17](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.17)<br>Mac (universal, Apple silicon, Intel) and Windows builds of the builder for firmware 1.6. | Release | OM-D E-M1 Mark III |
 | 18 Nov | [Caduceus for OM-3 v0.40-alpha](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40-alpha)<br>Crop modes XPan, 21:9 and 5:4 for JPEGs; RAW keeps the whole sensor with the crop marked. | Release | OM-3 |
 | 18 Nov | [4 pages read from fishcu/oly_fw_analysis](https://github.com/fishcu/oly_fw_analysis)<br>Finding space for added code; PEN-F startup function and service map; PEN-F HSL tables; and 1 more | Research notes |  |
-| 18 Nov | [E-M10 version 56: owner field test](evidence/em10-v56-owner.md)<br>Camera test · reported working | Test result | OM-D E-M10 (Mark I) |
+| 18 Nov | [E-M10 version 56: owner field test](evidence/em10-v56-owner.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M10 (Mark I) |
 | 17 Nov | [Caduceus for OM-3 v0.30.4-alpha](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.30.4-alpha)<br>Fixes a camera restart when switching films quickly. | Release | OM-3 |
 | 17 Nov | [5 pages read from fishcu/oly_fw_analysis](https://github.com/fishcu/oly_fw_analysis)<br>OE container reference; IDA 4.9 profile; Olympus research overview; and 2 more | Research notes |  |
-| 17 Nov | [Original OM-5: restoration after that failure](evidence/om5-prealpha1-restore.md)<br>Camera test · reported working | Test result | OM-5 |
-| 17 Nov | [Original OM-5 pre-alpha 1: startup failure](evidence/om5-prealpha1-boot.md)<br>Camera test · reported failure | Test result | OM-5 |
-| 17 Nov | [E-M5 III 1.7: Live ND live-view preview from test builds](evidence/em5-iii-live-nd-preview.md)<br>Camera test · reported working | Test result | OM-D E-M5 Mark III |
+| 17 Nov | [Original OM-5: restoration after that failure](evidence/om5-prealpha1-restore.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-5 |
+| 17 Nov | [Original OM-5 pre-alpha 1: startup failure](evidence/om5-prealpha1-boot.md)<br><span class="mark mark-fail"></span> Camera test · reported failure | Test result | OM-5 |
+| 17 Nov | [E-M5 III 1.7: Live ND live-view preview from test builds](evidence/em5-iii-live-nd-preview.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M5 Mark III |
 | 16 Nov | [Caduceus for OM-5 v0.1.0-alpha12](https://github.com/xulfr/caduceus-om5/releases/tag/v0.1.0-alpha12)<br>Restores the Monochrome Color Filter graphic. | Release | OM-5 Mark II |
 | 16 Nov | [Caduceus for OM-3 v0.30.3](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.30.3)<br>Halation photos save about twice as fast, with a smoother halo fade. | Release | OM-3 |
 | 16 Nov | [Caduceus for OM-3 v0.30.2](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.30.2)<br>Fixes a black review picture and a frozen live view with Glow, Clarity or Halation. | Release | OM-3 |
 | 16 Nov | [Caduceus for OM-3 v0.30.1](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.30.1)<br>Fixes a one-frame menu flash in Picture Mode. | Release | OM-3 |
 | 16 Nov | [Caduceus for OM-3 v0.30](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.30)<br>New: Color Mix and RGB curves on the camera, with the 20 films regraded to use them. | Release | OM-3 |
-| 16 Nov | [Mark II alpha12: overall owner report](evidence/om5-ii-alpha12-owner.md)<br>Camera test · reported working | Test result | OM-5 Mark II |
+| 16 Nov | [Mark II alpha12: overall owner report](evidence/om5-ii-alpha12-owner.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-5 Mark II |
 | 15 Nov | [Caduceus for OM-3 v0.29.5](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.29.5)<br>Custom modes keep their own copy of your films and changes. | Release | OM-3 |
 | 15 Nov | [Caduceus for OM-3 v0.29.4](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.29.4)<br>Fixes the * markers in Picture Mode and keeps changes when switching off straight after. | Release | OM-3 |
 | 15 Nov | [Caduceus for E-P7 v0.34a](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.34a)<br>Halation now applies in brighter scenes. | Release | PEN E-P7 |
@@ -199,18 +199,18 @@ Releases, test results and research notes, by the date each was published or, fo
 | 13 Nov | [Caduceus for OM-3 v0.29.1](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.29.1)<br>Films load with no card in the camera. | Release | OM-3 |
 | 13 Nov | [Caduceus for E-P7 v0.32a](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.32a)<br>Fewer freezes with grain. | Release | PEN E-P7 |
 | 13 Nov | [Caduceus for E-P7 v0.32](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.32)<br>Split toning on any COLOR profile and two Extras pages. | Release | PEN E-P7 |
-| 12 Nov | [E-M5 III 1.7: card-file debug shell tested](evidence/em5-iii-wifi-shell-camera.md)<br>Camera test · passed | Test result | OM-D E-M5 Mark III |
+| 12 Nov | [E-M5 III 1.7: card-file debug shell tested](evidence/em5-iii-wifi-shell-camera.md)<br><span class="mark mark-pass"></span> Camera test · passed | Test result | OM-D E-M5 Mark III |
 | 11 Nov | [Caduceus for E-P7 v0.31d](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.31d)<br>The look's name is written into the JPEG's EXIF. | Release | PEN E-P7 |
-| 11 Nov | [Mark II image-store probe](evidence/om5-ii-image-store-probe.md)<br>Emulator test · reported working | Test result | OM-5 Mark II |
+| 11 Nov | [Mark II image-store probe](evidence/om5-ii-image-store-probe.md)<br><span class="mark mark-emulator"></span> Emulator test · reported working | Test result | OM-5 Mark II |
 | 10 Nov | [om10mi-mods v56](https://github.com/Meghnus/om10mi-mods/releases/tag/v56)<br>Four new looks (Portra 400, Kodachrome 64, Ektar 100, Gold 200) and per-bank editing rows in RAW Data Edit. | Release | OM-D E-M10 (Mark I) |
 | 10 Nov | [Caduceus for E-P7 v0.31c](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.31c)<br>Effects locked to stills on the Movie and AP colour wheels; Muted reads 8-BIT LOG. | Release | PEN E-P7 |
 | 10 Nov | [Caduceus for E-P7 v0.31b](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.31b)<br>Fixes a crash on bright scenes with grain and halation. | Release | PEN E-P7 |
-| 8 Nov | [Original OM-5 COLOR 1–3 back end: emulator runs](evidence/om5-tadejs-color-core-emu.md)<br>Emulator test · reported working | Test result | OM-5 |
-| 8 Nov | [Original OM-5 C5: card read from the half-press hook](evidence/om5-tadejs-c5.md)<br>Camera test · reported working | Test result | OM-5 |
-| 8 Nov | [Original OM-5 C4: half-press no-op hook](evidence/om5-tadejs-c4.md)<br>Camera test · reported working | Test result | OM-5 |
-| 8 Nov | [Original OM-5 C3: firmware-screen label](evidence/om5-tadejs-c3.md)<br>Camera test · reported working | Test result | OM-5 |
-| 8 Nov | [Original OM-5 C2: re-encoded LZ4 parts](evidence/om5-tadejs-c2.md)<br>Camera test · reported working | Test result | OM-5 |
-| 8 Nov | [Original OM-5 C1: official 1.2 file through the SD updater](evidence/om5-tadejs-c1.md)<br>Camera test · reported working | Test result | OM-5 |
+| 8 Nov | [Original OM-5 COLOR 1–3 back end: emulator runs](evidence/om5-tadejs-color-core-emu.md)<br><span class="mark mark-emulator"></span> Emulator test · reported working | Test result | OM-5 |
+| 8 Nov | [Original OM-5 C5: card read from the half-press hook](evidence/om5-tadejs-c5.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-5 |
+| 8 Nov | [Original OM-5 C4: half-press no-op hook](evidence/om5-tadejs-c4.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-5 |
+| 8 Nov | [Original OM-5 C3: firmware-screen label](evidence/om5-tadejs-c3.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-5 |
+| 8 Nov | [Original OM-5 C2: re-encoded LZ4 parts](evidence/om5-tadejs-c2.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-5 |
+| 8 Nov | [Original OM-5 C1: official 1.2 file through the SD updater](evidence/om5-tadejs-c1.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-5 |
 
 </div>
 
@@ -220,9 +220,9 @@ Releases, test results and research notes, by the date each was published or, fo
 
 | Date | What | Kind | Camera |
 |---|---|---|---|
-| 20 Oct | [E-M5 III 1.7: live view over UVC failed](evidence/em5-iii-uvc-live-view-fail.md)<br>Camera test · reported failure | Test result | OM-D E-M5 Mark III |
-| 20 Oct | [E-M5 III 1.7: UVC webcam enumerates and streams](evidence/em5-iii-uvc-enumerate-stream.md)<br>Camera test · reported working | Test result | OM-D E-M5 Mark III |
-| 19 Oct | [E-M5 III 1.7: focus stacking with a non-listed lens](evidence/em5-iii-focus-stacking-camera.md)<br>Camera test · reported working | Test result | OM-D E-M5 Mark III |
+| 20 Oct | [E-M5 III 1.7: live view over UVC failed](evidence/em5-iii-uvc-live-view-fail.md)<br><span class="mark mark-fail"></span> Camera test · reported failure | Test result | OM-D E-M5 Mark III |
+| 20 Oct | [E-M5 III 1.7: UVC webcam enumerates and streams](evidence/em5-iii-uvc-enumerate-stream.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M5 Mark III |
+| 19 Oct | [E-M5 III 1.7: focus stacking with a non-listed lens](evidence/em5-iii-focus-stacking-camera.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M5 Mark III |
 | 18 Oct | [Olympus firmware research alpha-20261017](https://github.com/fishcu/oly_fw_analysis/releases/tag/alpha-20261017)<br>Hue, saturation and lightness now span −7 to +7. | Release | PEN-F |
 | 18 Oct | [Olympus firmware research alpha-20261013](https://github.com/fishcu/oly_fw_analysis/releases/tag/alpha-20261013)<br>Adds hue and lightness to the 12-colour saturation editor, −5 to +5. | Release | PEN-F |
 

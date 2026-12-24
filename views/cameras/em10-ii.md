@@ -133,8 +133,8 @@ Each result belongs to the project and build in its row. An emulator run does no
 
 | Finding | Tested | Project and build | Available as |
 |---|---|---|---|
-| [E-M10 Mark II code loaded from the card, fenykl loader](../capabilities/em10-ii-fenykl-loader.md) | [Camera test · reported working](../evidence/em10-ii-fenykl-loader-current.md), partial report | [fenykl](../projects/fenykl.md#for-em10-ii), fenykl-loader with FENYKL.TST and battery-connect boots | Experimental branch |
-| [E-M10 Mark II native settings tab with saved values, fenykl main plugin](../capabilities/em10-ii-fenykl-settings-tab.md) | [Camera test · reported working](../evidence/em10-ii-fenykl-settings-tab.md), partial report | [fenykl](../projects/fenykl.md#for-em10-ii), main plugin (2026-11-20 builds) | Experimental branch |
+| [E-M10 Mark II code loaded from the card, fenykl loader](../capabilities/em10-ii-fenykl-loader.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/em10-ii-fenykl-loader-current.md), partial report | [fenykl](../projects/fenykl.md#for-em10-ii), fenykl-loader with FENYKL.TST and battery-connect boots | Experimental branch |
+| [E-M10 Mark II native settings tab with saved values, fenykl main plugin](../capabilities/em10-ii-fenykl-settings-tab.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/em10-ii-fenykl-settings-tab.md), partial report | [fenykl](../projects/fenykl.md#for-em10-ii), main plugin (2026-11-20 builds) | Experimental branch |
 
 </div>
 

@@ -24,6 +24,11 @@ Film looks, a colour wheel, colour editors and a longer video limit for the orig
 **Type:** mod · **Cameras:** [OM-D E-M10 (Mark I)](#for-em10) · **Latest release:** [v132](https://github.com/Meghnus/om10mi-mods/releases/tag/v132), 20 Dec 2026 · **Maintained by** [Meghnus](https://github.com/Meghnus)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Film grain and peaking colours</li><li>Film looks</li><li>Per-sector colour editor</li><li>Per-look colour editor</li><li>59:50 video limit</li><li>Colour wheel</li></ul><p>and 1 more</p></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 om10mi-mods adds firmware features to the Olympus OM-D E-M10 Mark I (E113) on firmware 1.4. It has 18 film looks, each with its own colour matrix, tone curve and icon, a PEN-F-style colour wheel in Color Creator, a per-sector Hue, Saturation and Lightness editor for 12 colours, a colour page for each look, looks in RAW Data Edit Custom1 and Custom2, and a video recording limit raised from 29:59 to 59:50. An optional look pack builder replaces, renames and reorders looks from .cube or .xmp files, on the image the user built.

@@ -116,15 +116,15 @@ Each result belongs to the project and build in its row. An emulator run does no
 
 | Finding | Tested | Project and build | Available as |
 |---|---|---|---|
-| [E-M10 Mark IV film looks in ART Filter, Caduceus v0.1.0](../capabilities/em10-iv-caduceus-art-v010.md) | [Camera test · reported working](../evidence/em10-iv-caduceus-v010-art.md), partial report | [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv), v0.1.0 | Published release |
-| [E-M10 Mark IV film looks on the Color Creator wheel, Caduceus v0.1.0 source build](../capabilities/em10-iv-caduceus-color-creator.md) | [Camera test · reported working](../evidence/em10-iv-caduceus-color-creator-gates.md), partial report | [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv), v0.1.0 Color Creator (--ux color_creator) | Experimental branch |
+| [E-M10 Mark IV film looks in ART Filter, Caduceus v0.1.0](../capabilities/em10-iv-caduceus-art-v010.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/em10-iv-caduceus-v010-art.md), partial report | [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv), v0.1.0 | Published release |
+| [E-M10 Mark IV film looks on the Color Creator wheel, Caduceus v0.1.0 source build](../capabilities/em10-iv-caduceus-color-creator.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/em10-iv-caduceus-color-creator-gates.md), partial report | [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv), v0.1.0 Color Creator (--ux color_creator) | Experimental branch |
 
 </div>
 
 ### Other observations
 
-- **Camera test · reported working** · [E-M10 Mark IV Caduceus safety ladder, steps 1 to 6](../evidence/em10-iv-caduceus-ladder.md)
-- **Camera test · reported working** · [E-M10 Mark IV Caduceus combined build with base curve and LCD tint](../evidence/em10-iv-caduceus-both-base-curve.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [E-M10 Mark IV Caduceus safety ladder, steps 1 to 6](../evidence/em10-iv-caduceus-ladder.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [E-M10 Mark IV Caduceus combined build with base curve and LCD tint](../evidence/em10-iv-caduceus-both-base-curve.md)
 
 ## Firmware and platform { #platform }
 

@@ -21,6 +21,11 @@ Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color 
 **Type:** mod · **Cameras:** [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1), 21 Dec 2026 · **Maintained by** [hessius](https://github.com/hessius)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li><li>Shared LOOKS.BIN, loaded at boot</li></ul><p>and 4 more</p></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 hessius's port brings Caduceus for the PEN E-P7 by cakelesscoder to the OM-D E-M10 Mark IV (E140) on firmware 1.1, with research and tooling credited to om-emu, Caduceus for E-M1 II, Caduceus for OM-3 and tadejs's OM-5 port. Every E140 address was located again for this body; none were copied from the E-P7.

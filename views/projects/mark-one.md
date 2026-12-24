@@ -19,6 +19,11 @@ Use the original OM-D E-M5 as a Mac webcam over USB.
 **Type:** mod · **Cameras:** [OM-D E-M5](#for-em5) · **Latest release:** [1.0.9](https://github.com/superhighfives/mark-one/releases/tag/1.0.9), 22 Nov 2026 · **Maintained by** [superhighfives](https://github.com/superhighfives)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>USB webcam</li><li>Webcam choice on the camera</li><li>Updates over USB</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 Mark One appears as a camera in FaceTime, Zoom, OBS and other Mac video apps. It starts the picture when an app asks for it and stops soon after the last app closes.

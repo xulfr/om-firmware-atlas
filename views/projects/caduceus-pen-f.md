@@ -19,6 +19,11 @@
 **Type:** mod · **Cameras:** [PEN-F](#for-pen-f) · **Latest release:** [v0.6.1-dof](https://github.com/Jezzman12/caduceus-penf/releases/tag/v0.6.1-dof), 16 Dec 2026 · **Maintained by** [Jezzman12](https://github.com/Jezzman12)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>39 film looks</li><li>Focus distance and depth of field</li><li>Look names</li><li>LookPenF editor</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 This port of Caduceus puts 29 colour and 10 black and white looks on the Color Creator position of the PEN-F's front dial. They are read from a LOOKS.BIN file on the SD card.

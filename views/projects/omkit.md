@@ -23,6 +23,11 @@ A loader flashed once, then core, modules and settings from the SD card. OM-5 Ma
 **Type:** mod · **Cameras:** [OM-5 Mark II](#for-om5-ii) · **Latest release:** [v0.4.0](https://github.com/necrostaz/omkit/releases/tag/v0.4.0), 23 Dec 2026 · **Maintained by** [necrostaz](https://github.com/necrostaz)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Live ND32 and ND64 (LIVEND)</li><li>Filters and favourites for film looks</li><li>Lenses on stills</li><li>Card-loaded core and modules</li><li>Creative profiles (CREATPRF)</li><li>Film look (FILMLOOK)</li></ul><p>and 3 more</p></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 OMKit is a modular custom firmware for the OM SYSTEM OM-5 Mark II on firmware 1.1. It takes a different route from the other mods in the Atlas. The camera is flashed once with a small loader patch, and from then on the OMKit core, its modules, their updates and all their settings live in an OMKIT folder on the SD card. Adding, updating or removing a module means copying files, not reflashing.

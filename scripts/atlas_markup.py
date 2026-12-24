@@ -283,6 +283,16 @@ def observation_heading(row):
     return f"{method} · {outcome}"
 
 
+def result_mark(row):
+    """The map's symbol for a test: a triangle worked, a cross failed, a dashed ring is an emulator. Always beside the words."""
+    outcome = {"pass": "pass", "reported-pass": "pass", "fail": "fail", "reported-fail": "fail"}.get(row["outcome"], "other")
+    if row["method"] == "emulator":
+        outcome = "emulator" if outcome == "pass" else "other"
+    elif row["method"] != "physical-camera":
+        outcome = "other"
+    return f'<span class="mark mark-{outcome}"></span>'
+
+
 def symptom_title(catalogue, symptom_id):
     return catalogue.taxonomy["symptoms"][symptom_id]["title"]
 
