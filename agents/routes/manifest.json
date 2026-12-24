@@ -616,8 +616,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/om-usb.yaml": {
-      "approx_tokens": 1240,
-      "bytes": 4957,
+      "approx_tokens": 1330,
+      "bytes": 5320,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/om10mi-mods.yaml": {
@@ -901,8 +901,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/om-usb.yaml": {
-      "approx_tokens": 705,
-      "bytes": 2820,
+      "approx_tokens": 738,
+      "bytes": 2951,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/om10mi-mods.yaml": {

@@ -43,7 +43,7 @@ Releases, test results and research notes, by the date each was published or, fo
 | 20 Dec | [E-M1 Mark III Mod Builder mod-builder-1.38](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38)<br>Highlight and Shadow Control keeps separate values for every picture mode. It came in 1.36, was moved in 1.37 and leaves out the Diorama filter from 1.38. The author reports a camera test on 2026-12-18. | Release | OM-D E-M1 Mark III |
 | 20 Dec | [em1II-final-mod v2.0](https://github.com/Rezurmas/em1ii-final-mod/releases/tag/v2.0)<br>9 hour movie limit | Release | OM-D E-M1 Mark II |
 | 19 Dec | [om-usb v1.0](https://github.com/r-hg/om-usb/releases/tag/v1.0)<br>First release, firmware build U5f, for the PEN E-P7 on firmware 1.1. | Release | PEN E-P7 |
-| 19 Dec | [7 pages read from r-hg/om-usb](https://github.com/r-hg/om-usb)<br>om-usb camera test record; om-usb automation guide; om-usb user guide; and 4 more | Research notes |  |
+| 19 Dec | [5 pages read from r-hg/om-usb](https://github.com/r-hg/om-usb)<br>om-usb camera test record; om-usb automation guide; om-usb user guide; and 2 more | Research notes |  |
 | 19 Dec | [E-P7 om-usb 1.0 (U5f): camera and automation tests](evidence/ep7-om-usb-u5f.md)<br>Camera test · reported working | Test result | PEN E-P7 |
 | 19 Dec | [E-P7 om-usb test builds U5a to U5e: session, live view and recovery](evidence/ep7-om-usb-u5-test-builds.md)<br>Camera test · reported working | Test result | PEN E-P7 |
 | 17 Dec | [E-M1 Panasonic Dual I.S. v1.3](https://github.com/elenhinan/em1-mft-dual-is/releases/tag/v1.3)<br>Dual I.S. 2 sharing worked out from each lens's own data | Release | OM-D E-M1 |

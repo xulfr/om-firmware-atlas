@@ -25,6 +25,7 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Trace logger | runtime-cached | `0x614a4fd9` | function | single-source | [d4] |
 | Debug shell code | runtime-cached | `0x615cfc00` | layout | single-source | [d4] |
 | Image parameter dump | runtime-cached | `0x615e078a` | function | single-source | [d7] |
+| Section loaded mask | runtime-uncached | `0xa26d69d8` | data | single-source | [d8] |
 
 [d1]: https://github.com/dfeldt91-blip/E-M1-Miii/blob/01cfa048d7cae0e748669e55293f48ccf0eed9d4/docs/FINDINGS.md#base-section-0xff-ranges-that-are-not-free-boot-ram-pools
 [d2]: https://github.com/dfeldt91-blip/E-M1-Miii/blob/64ebb28d23e4d5aa11d3350774aa9c76a137fea0/tools/patch_sharp_off.py
@@ -33,5 +34,6 @@ Exact-build facts only: never apply an address to another build or body. Status:
 [d5]: https://github.com/dfeldt91-blip/E-M1-Miii/blob/01cfa048d7cae0e748669e55293f48ccf0eed9d4/docs/FINDINGS.md#normal-path-writerreader-of-snapshot-26087-resolved-via-0x65e7--2026-12-06
 [d6]: https://github.com/dfeldt91-blip/E-M1-Miii/blob/01cfa048d7cae0e748669e55293f48ccf0eed9d4/docs/FINDINGS.md#imgpro-system-block-0-parameter-builder-dump-code-image-applier-2026-12-06
 [d7]: https://github.com/dfeldt91-blip/E-M1-Miii/blob/01cfa048d7cae0e748669e55293f48ccf0eed9d4/docs/FINDINGS.md#adjustable-picture-mode-parameter-tables-probed-2026-12-06
+[d8]: https://github.com/r-hg/om-usb/blob/b185b99dd31b6efb9396448a5641e4ca5f674a72/docs/PORTING.md#check-the-loading-order
 
 Records: [em1-iii-1600.yaml](../../../records/reference/em1-iii-1600.yaml), [hazards.yaml](../../../records/reference/hazards.yaml).

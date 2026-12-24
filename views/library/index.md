@@ -468,10 +468,10 @@ Everything the Atlas cites, at the version it read.
 | [om-usb automation guide](../sources/om-usb.automation.md) | r-hg/om-usb | 19 Dec 2026 |
 | [om-usb camera test record](../sources/om-usb.acceptance.md) | r-hg/om-usb | 19 Dec 2026 |
 | [om-usb overview](../sources/om-usb.readme.md) | r-hg/om-usb | 19 Dec 2026 |
-| [om-usb porting guide](../sources/om-usb.porting.md) | r-hg/om-usb | 19 Dec 2026 |
+| [om-usb porting guide](../sources/om-usb.porting.md) | r-hg/om-usb | 24 Dec 2026 |
 | [om-usb USB protocol 2](../sources/om-usb.protocol.md) | r-hg/om-usb | 19 Dec 2026 |
 | [om-usb user guide](../sources/om-usb.guide.md) | r-hg/om-usb | 19 Dec 2026 |
-| [om-usb with other E-P7 mods](../sources/om-usb.integration.md) | r-hg/om-usb | 19 Dec 2026 |
+| [om-usb with other E-P7 mods](../sources/om-usb.integration.md) | r-hg/om-usb | 24 Dec 2026 |
 | [em1II-final-mod overview and install](../sources/em1iifinal.readme.md) | Rezurmas/em1ii-final-mod | 23 Dec 2026 |
 | [Mark One firmware builder](../sources/markone.build.md) | superhighfives/mark-one | 23 Dec 2026 |
 | [Mark One overview](../sources/markone.readme.md) | superhighfives/mark-one | 23 Dec 2026 |

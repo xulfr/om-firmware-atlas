@@ -176,7 +176,7 @@ Latest: mod-builder-1.38, 20 Dec 2026
 
 <div class="project-card" data-filter-item data-camera="PEN E-P7" markdown="1">
 
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Buttons, dials and menus from the PC</li><li>Live view, screens and focus boxes on the PC</li><li>Photos, aperture, shutter speed and ISO</li><li>Scripts, command line and local web interface</li><li>Simulator</li><li>Merging with other E-P7 mods</li></ul><p>and 1 more</p></div></div>
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Buttons, dials and menus from the PC</li><li>Live view, screens and focus boxes on the PC</li><li>Photos, aperture, shutter speed and ISO</li><li>Scripts, command line and local web interface</li><li>Simulator</li><li>Merging with other E-P7 mods</li></ul><p>and 2 more</p></div></div>
 
 [om-usb](../projects/om-usb.md){ .card-title }
 

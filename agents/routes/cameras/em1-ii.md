@@ -15,4 +15,6 @@ Exact ID: `camera.em1-ii`. Codes: E125. [Human status view](../../../views/camer
 
 - [em1II-final-mod](../projects/em1-ii-final-mod.md): Ten menu, button and movie changes for the E-M1 Mark II on 3.7, applied to your own copy of the official file.
 
+Compact technical reference for this camera: [reference shard](../reference/em1-ii.md).
+
 Then choose the [task topic](../topics/index.md). Read exact upstream sections only as needed. Do not transfer test results between models or packages.

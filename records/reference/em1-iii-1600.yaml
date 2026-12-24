@@ -255,3 +255,27 @@ records:
   detail:
     source_ref: source.em1m3.findings
     section: base-section-0xff-ranges-that-are-not-free-boot-ram-pools
+- type: reference
+  id: reference.em1-iii-1600.loaded-mask
+  title: Section loaded mask
+  summary: One bit per section, set once that section is in memory (E-M1 III 1.6).
+  topics:
+  - patching
+  last_reviewed: '2026-12-24'
+  category: data
+  firmware_ids:
+  - firmware.em1-iii-1600
+  address:
+    space: runtime-uncached
+    value: '0xa26d69d8'
+  note: The program has 10 sections, loaded in number order. The lowest bit is section 1. Sections 6 and 7 are compressed,
+    so a simple edit cannot change code there.
+  observations:
+  - method: static-analysis
+    source_ref: source.om-usb.porting
+    project_id: project.om-usb
+    summary: Read from the official firmware file with the loading-order script; not used on this camera.
+  conflicts: []
+  detail:
+    source_ref: source.om-usb.porting
+    section: check-the-loading-order

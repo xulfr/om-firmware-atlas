@@ -132,7 +132,7 @@ Each address belongs to one exact build and never transfers to another.
 
 <div id="addresses" class="stack-table" markdown="1">
 
-### OM-D E-M1 Mark III firmware 1.6: 10 addresses
+### OM-D E-M1 Mark III firmware 1.6: 11 addresses
 
 | Name | Address | Kind | Status |
 |---|---|---|---|
@@ -146,6 +146,7 @@ Each address belongs to one exact build and never transfers to another.
 | [Trace logger](../reference/em1-iii-1600.trace-logger.md) | `0x614a4fd9` | Function | Single source |
 | [Debug shell code](../reference/em1-iii-1600.debug-shell.md) | `0x615cfc00` | Layout | Single source |
 | [Image parameter dump](../reference/em1-iii-1600.image-parameter-dump.md) | `0x615e078a` | Function | Single source |
+| [Section loaded mask](../reference/em1-iii-1600.loaded-mask.md) | `0xa26d69d8` | Data | Single source |
 
 </div>
 

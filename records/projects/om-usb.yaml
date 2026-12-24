@@ -17,7 +17,7 @@ records:
   - capture
   - tooling
   - patching
-  last_reviewed: '2026-12-19'
+  last_reviewed: '2026-12-24'
   url: https://github.com/r-hg/om-usb
   kind: mod
   camera_ids:
@@ -116,3 +116,10 @@ records:
     status: planned
     themes: [computer]
     source_ref: source.om-usb.readme
+  - name: Loading-order check
+    status: released
+    summary: A script that lists every jump in a changed firmware file into a section that may not be loaded yet, for six
+      cameras. It finds the fault that restarted one of the project's own builds. A clean result is not a camera test.
+    camera_ids:
+    - camera.ep7
+    source_ref: source.om-usb.porting

@@ -2,16 +2,16 @@
 
 # om-usb with other E-P7 mods
 
-Merge tool, the code, memory, task and USB command numbers om-usb uses, and how to resolve overlaps.
+Merge tool, the loading-order check to run before a merged build is flashed, the code, memory, task and USB command numbers om-usb uses, and how to resolve overlaps.
 
-**[Open original source](https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/FIRMWARE-INTEGRATION.md)**
+**[Open original source](https://github.com/r-hg/om-usb/blob/b185b99dd31b6efb9396448a5641e4ca5f674a72/docs/FIRMWARE-INTEGRATION.md)**
 
 **Kind:** github file. **Locator:** docs/FIRMWARE-INTEGRATION.md.
 
-**Revision / release:** `418933a2fd43934cf792e99baaefdc87105eb316`. **Retrieved:** 2026-12-19. **Last source check:** 2026-12-19.
+**Revision / release:** `b185b99dd31b6efb9396448a5641e4ca5f674a72`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om-usb.yaml) · Last reviewed 19 Dec 2026.
+[Canonical record](../../records/sources/om-usb.yaml) · Last reviewed 24 Dec 2026.

@@ -2,16 +2,16 @@
 
 # om-usb porting guide
 
-Staged port method, rules learned from camera restarts and the hook table for the E-P7 with matches in five other firmwares.
+Staged port method, rules learned from camera restarts, a loading-order check with the section table of six cameras, and the hook table for the E-P7 with matches in five other firmwares.
 
-**[Open original source](https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/PORTING.md)**
+**[Open original source](https://github.com/r-hg/om-usb/blob/b185b99dd31b6efb9396448a5641e4ca5f674a72/docs/PORTING.md)**
 
 **Kind:** github file. **Locator:** docs/PORTING.md.
 
-**Revision / release:** `418933a2fd43934cf792e99baaefdc87105eb316`. **Retrieved:** 2026-12-19. **Last source check:** 2026-12-19.
+**Revision / release:** `b185b99dd31b6efb9396448a5641e4ca5f674a72`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om-usb.yaml) · Last reviewed 19 Dec 2026.
+[Canonical record](../../records/sources/om-usb.yaml) · Last reviewed 24 Dec 2026.

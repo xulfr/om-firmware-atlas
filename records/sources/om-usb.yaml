@@ -40,22 +40,23 @@ records:
 - type: source
   id: source.om-usb.porting
   title: om-usb porting guide
-  summary: Staged port method, rules learned from camera restarts and the hook table for the E-P7 with matches in five other
-    firmwares.
+  summary: Staged port method, rules learned from camera restarts, a loading-order check with the section table of six cameras,
+    and the hook table for the E-P7 with matches in five other firmwares.
   source_kind: github-file
   repo_id: repo.r-hg-om-usb
   path: docs/PORTING.md
-  commit: 418933a2fd43934cf792e99baaefdc87105eb316
-  last_reviewed: '2026-12-19'
+  commit: b185b99dd31b6efb9396448a5641e4ca5f674a72
+  last_reviewed: '2026-12-24'
 - type: source
   id: source.om-usb.integration
   title: om-usb with other E-P7 mods
-  summary: Merge tool, the code, memory, task and USB command numbers om-usb uses, and how to resolve overlaps.
+  summary: Merge tool, the loading-order check to run before a merged build is flashed, the code, memory, task and USB command
+    numbers om-usb uses, and how to resolve overlaps.
   source_kind: github-file
   repo_id: repo.r-hg-om-usb
   path: docs/FIRMWARE-INTEGRATION.md
-  commit: 418933a2fd43934cf792e99baaefdc87105eb316
-  last_reviewed: '2026-12-19'
+  commit: b185b99dd31b6efb9396448a5641e4ca5f674a72
+  last_reviewed: '2026-12-24'
 - type: source
   id: source.om-usb.automation
   title: om-usb automation guide

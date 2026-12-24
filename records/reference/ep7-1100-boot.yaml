@@ -54,7 +54,7 @@ records:
   summary: Bit (id-1) set by the loader per section.
   topics:
   - patching
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-24'
   category: data
   firmware_ids:
   - firmware.ep7-1100
@@ -67,6 +67,10 @@ records:
     source_ref: source.ep7.guide
     project_id: project.caduceus-ep7
     summary: Written by the loader.
+  - method: static-analysis
+    source_ref: source.om-usb.porting
+    project_id: project.om-usb
+    summary: Read the same word from the firmware file; the start-up guard of om-usb tests it.
   conflicts: []
   detail:
     source_ref: source.ep7.guide

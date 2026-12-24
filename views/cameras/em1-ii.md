@@ -79,6 +79,20 @@ Stock update file OLY_E_125_3700_0000_0000.BIN.
 
 - [em1II-final-mod](../projects/em1-ii-final-mod.md#for-em1-ii) · [Repository or project home](https://github.com/Rezurmas/em1ii-final-mod)
 
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### OM-D E-M1 Mark II firmware 3.7: 1 address
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [Section loaded mask](../reference/em1-ii-3700.loaded-mask.md) | `0xa2767afc` | Data | Single source |
+
+</div>
+
 ## Sources and record
 
 - [em1II-final-mod overview and install](../sources/em1iifinal.readme.md)
