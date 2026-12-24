@@ -21,9 +21,11 @@ The card-file method from Olympus firmware research (documented for the PEN-F) s
 - Method and discovery: Olympus firmware research (oly_fw_analysis); a forum user first reported it on the E-M5 III.
 - The E-M5 III camera report comes from the E-M5 III firmware notes.
 - The network has no password; one shell connection per power-on.
+- Turning it off is not proven: a stock E-M5 III user reports that the open network setting stayed after the file was removed and the camera restarted. The notes have not checked this.
+- The same user reports that the camera cannot shoot with the file on the card; the notes shot normally on their own camera.
 
 ## Sources and record
 
 - [Stock Wi-Fi debug shell](../sources/em5n.wifi-shell.md)
 
-[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Last reviewed 18 Nov 2026.
+[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Last reviewed 23 Dec 2026.

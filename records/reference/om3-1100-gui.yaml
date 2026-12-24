@@ -6,7 +6,7 @@ records:
   summary: 'Ten 28-byte software timers: active, start time, event id and duration in ms.'
   topics:
   - interfaces
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: data
   firmware_ids:
   - firmware.om3-1100
@@ -17,20 +17,19 @@ records:
     panel uses 510.'
   observations:
   - method: static-analysis
-    source_ref: source.om3.notes
+    source_ref: source.om3.note-timers
     project_id: project.caduceus-om3
     summary: 'Read for issue #75; the Picture Mode timeout fix built on it passed on the camera.'
   conflicts: []
   detail:
-    source_ref: source.om3.notes
-    section: 75-picture-mode-closes-after-30-s-idle-not-8-s-2026-11-17-experimentfilm-page-timeout-fix-camera-tested
+    source_ref: source.om3.note-timers
 - type: reference
   id: reference.om3-1100.timer-start
   title: Start a software timer
   summary: 'Arms a software timer: d0 = event id, d1 = duration in ms.'
   topics:
   - interfaces
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: function
   firmware_ids:
   - firmware.om3-1100
@@ -41,20 +40,19 @@ records:
     reaches 32767 ms at most.
   observations:
   - method: physical-camera
-    source_ref: source.om3.notes
+    source_ref: source.om3.note-timers
     project_id: project.caduceus-om3
     summary: Picture Mode stayed open 30 s after its arms were changed; other screens kept 8 s.
   conflicts: []
   detail:
-    source_ref: source.om3.notes
-    section: 75-picture-mode-closes-after-30-s-idle-not-8-s-2026-11-17-experimentfilm-page-timeout-fix-camera-tested
+    source_ref: source.om3.note-timers
 - type: reference
   id: reference.om3-1100.touch-timer-rearm
   title: Touch timer re-arm
   summary: Shared touch code re-arms event 500 at 8000 ms here after a tap.
   topics:
   - interfaces
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: hook-site
   firmware_ids:
   - firmware.om3-1100
@@ -65,24 +63,23 @@ records:
     call to give Picture Mode 30 s on a tap and leaves other screens unchanged.
   observations:
   - method: emulator
-    source_ref: source.om3.notes
+    source_ref: source.om3.note-timers
     project_id: project.caduceus-om3
     summary: A tap on a COLOR tab reaches this re-arm; of 35 touch layouts only layout 28 re-arms id 500.
   - method: physical-camera
-    source_ref: source.om3.notes
+    source_ref: source.om3.note-timers
     project_id: project.caduceus-om3
     summary: With the hook, a tap gives Picture Mode 30 s; other touch menus close after 8 s.
   conflicts: []
   detail:
-    source_ref: source.om3.notes
-    section: 75-picture-mode-closes-after-30-s-idle-not-8-s-2026-11-17-experimentfilm-page-timeout-fix-camera-tested
+    source_ref: source.om3.note-timers
 - type: reference
   id: reference.om3-1100.screen-factory
   title: Screen factory table
   summary: Pairs GUI screen classes with screen ids.
   topics:
   - interfaces
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: table
   firmware_ids:
   - firmware.om3-1100
@@ -92,13 +89,12 @@ records:
   note: Picture Mode (id 0x3d) is built at 0x611c20ad; the white balance screen ID_ST_DIRECT_WB (id 0x3c) at 0x611c3cc2.
   observations:
   - method: emulator
-    source_ref: source.om3.notes
+    source_ref: source.om3.note-timers
     project_id: project.caduceus-om3
     summary: 'Used to tell which code builds which screen while fixing issue #75.'
   conflicts: []
   detail:
-    source_ref: source.om3.notes
-    section: 75-picture-mode-closes-after-30-s-idle-not-8-s-2026-11-17-experimentfilm-page-timeout-fix-camera-tested
+    source_ref: source.om3.note-timers
 - type: reference
   id: reference.om3-1100.gui-state-pointer
   title: GUI state word pointer

@@ -118,17 +118,17 @@ OM-D E-M1 Mark III: [Report your result](https://github.com/xulfr/om-firmware-at
 
 <div class="release-item" markdown="1">
 
-**[E-M1 III Mod Builder mod-builder-1.25](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.25)** · 4 Dec 2026
+**E-M1 III Mod Builder mod-builder-1.25** · 4 Dec 2026
 { .release-head }
 
 - Custom Modes in video works for C1, C2 and C3 as well as C4; the owner reports assign and recall verified on the camera.
 - Built from the work after 1.24, so it also offers an Art Filter stage editor and a second long-press function on 12 buttons, both marked not camera-tested. Its line was moved to a side branch the same day.
 
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
+
 Unofficial firmware builder; the apps are unsigned.
 { .release-warning }
-
-OM-D E-M1 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.25)
-{ .release-scope }
 
 </div>
 
@@ -182,17 +182,17 @@ OM-D E-M1 Mark III: [Report your result](https://github.com/xulfr/om-firmware-at
 
 <div class="release-item" markdown="1">
 
-**[E-M1 III Mod Builder mod-builder-1.17](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.17)** · 18 Nov 2026
+**E-M1 III Mod Builder mod-builder-1.17** · 18 Nov 2026
 { .release-head }
 
 - Mac (universal, Apple silicon, Intel) and Windows builds of the builder for firmware 1.6.
 - The release notes are the same for 1.12 to 1.17 and list no per-version changes.
 
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
+
 Unofficial; flashing modified firmware is at your own risk. The apps are unsigned.
 { .release-warning }
-
-OM-D E-M1 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.17)
-{ .release-scope }
 
 </div>
 

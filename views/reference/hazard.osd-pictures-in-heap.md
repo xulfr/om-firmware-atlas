@@ -17,12 +17,12 @@ Every picture the camera has shown points into the heap (0xa2...). OM-Emu draws 
 
 ## Observations
 
-- **Physical camera** ([Caduceus for OM-3](../projects/caduceus-om3.md)): A test build with a descriptor at 0x60f9... blanked the menu; heap descriptors work. Source: [OM-3 research notebook](../sources/om3.notes.md).
+- **Physical camera** ([Caduceus for OM-3](../projects/caduceus-om3.md)): A test build with a descriptor at 0x60f9... blanked the menu; heap descriptors work. Source: [OM-3 note: dial label per page](../sources/om3.note-dial-label.md).
 
-**[Full detail upstream](https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/research/NOTES.md#issue-64-the-wheels-dial-label-names-the-page-2026-11-16-featuredial-label-per-page-camera-tested)**
+**[Full detail upstream](https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/2026-11-16-issue-64-the-wheel-s-dial-label-names-the.md)**
 
 ## Sources and record
 
-- [OM-3 research notebook](../sources/om3.notes.md)
+- [OM-3 note: dial label per page](../sources/om3.note-dial-label.md)
 
-[Canonical record](../../records/reference/hazards-om3.yaml) · Last reviewed 18 Nov 2026.
+[Canonical record](../../records/reference/hazards-om3.yaml) · Last reviewed 23 Dec 2026.

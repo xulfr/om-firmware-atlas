@@ -19,7 +19,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M1 Mark III](#for-em1-iii), [OM-D E-M1X](#for-em1x), [OM-D E-M5 Mark III](#for-em5-iii), [OM-D E-M10 Mark IV](#for-em10-iv), [OM-D E-M10 Mark II](#for-em10-ii), [OM-D E-M10 (Mark I)](#for-em10) · **Latest release:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · **Maintained by** [azqeurio](https://github.com/azqeurio)
+**Type:** mod · **Cameras:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M1 Mark III](#for-em1-iii), [OM-D E-M1X](#for-em1x), [OM-D E-M5 Mark III](#for-em5-iii), [OM-D E-M10 Mark IV](#for-em10-iv), [OM-D E-M10 Mark II](#for-em10-ii), [OM-D E-M10 (Mark I)](#for-em10), [OM-1](#for-om1), [OM-1 Mark II](#for-om1-ii), [OM-D E-M1 Mark II](#for-em1-ii), [OM-D E-M1](#for-em1), [OM-D E-M5 Mark II](#for-em5-ii), [OM-D E-M5](#for-em5), [PEN E-PL8](#for-epl8) · **Latest release:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · **Maintained by** [azqeurio](https://github.com/azqeurio)
 { .facts }
 
 ## About
@@ -80,7 +80,7 @@ v0.4.7 unifies the Quasi LUT controls on seven bodies: a Q1 to Q8 badge in live 
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 6 features, including Subject tracking change, Panasonic aperture rings and Korean menus.
+**For this camera:** 11 features, including Subject tracking change, Panasonic aperture rings and Korean menus.
 { .card-for }
 
 **Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
@@ -96,7 +96,7 @@ v0.4.7 unifies the Quasi LUT controls on seven bodies: a Q1 to Q8 badge in live 
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 5 features, including OM-5 Mark II interface port, Panasonic aperture rings and Quasi-LUT and DBLink.
+**For this camera:** 7 features, including OM-5 Mark II interface port, Panasonic aperture rings and Quasi-LUT and DBLink.
 { .card-for }
 
 **Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use)
@@ -218,6 +218,118 @@ v0.4.7 unifies the Quasi LUT controls on seven bodies: a Q1 to Q8 badge in live 
 
 </div>
 
+<div class="model-panel" markdown="1">
+
+### OM-1 { #for-om1 }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** v0.5.0 lists Korean menus, the Panasonic aperture ring, Hybrid Shutter, Quasi LUT, extra burst rates and a changed subject tracker, plus a separate port of OM-1 Mark II firmware. The maintainer can test this body on a camera; no result per feature is given.
+{ .card-for }
+
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+{ .card-get }
+
+[Install a mod on this camera](../cameras/om1.md) · [Research and tests](../cameras/om1.md#research)
+
+</div>
+
+<div class="model-panel" markdown="1">
+
+### OM-1 Mark II { #for-om1-ii }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** v0.5.0 lists Korean menus, the Panasonic aperture ring, Hybrid Shutter, Quasi LUT, a 5 GHz hotspot and a changed subject tracker for this body. Checked by offline simulation only.
+{ .card-for }
+
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+{ .card-get }
+
+[Install a mod on this camera](../cameras/om1-ii.md) · [Research and tests](../cameras/om1-ii.md#research)
+
+</div>
+
+<div class="model-panel" markdown="1">
+
+### OM-D E-M1 Mark II { #for-em1-ii }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, the Panasonic aperture ring and the infrared red-blue swap for this body. Checked by offline simulation only.
+{ .card-for }
+
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+{ .card-get }
+
+[Install a mod on this camera](../cameras/em1-ii.md) · [Research and tests](../cameras/em1-ii.md#research)
+
+</div>
+
+<div class="model-panel" markdown="1">
+
+### OM-D E-M1 { #for-em1 }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and focus stacking with any lens for this body. Checked by offline simulation only.
+{ .card-for }
+
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+{ .card-get }
+
+[Install a mod on this camera](../cameras/em1.md) · [Research and tests](../cameras/em1.md#research)
+
+</div>
+
+<div class="model-panel" markdown="1">
+
+### OM-D E-M5 Mark II { #for-em5-ii }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** v0.5.0 lists the OM-5 Mark II interface port, the Panasonic aperture ring, the infrared red-blue swap and a slowest shutter speed for ISO-Auto for this body. Checked by offline simulation only.
+{ .card-for }
+
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+{ .card-get }
+
+[Install a mod on this camera](../cameras/em5-ii.md) · [Research and tests](../cameras/em5-ii.md#research)
+
+</div>
+
+<div class="model-panel" markdown="1">
+
+### OM-D E-M5 { #for-em5 }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** v0.5.0 lists the infrared red-blue swap and a slowest shutter speed for ISO-Auto for this body. Checked by offline simulation only.
+{ .card-for }
+
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+{ .card-get }
+
+[Install a mod on this camera](../cameras/em5.md) · [Research and tests](../cameras/em5.md#research)
+
+</div>
+
+<div class="model-panel" markdown="1">
+
+### PEN E-PL8 { #for-epl8 }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** v0.5.0 lists the Panasonic aperture ring and the infrared red-blue swap for this body. Checked by offline simulation only.
+{ .card-for }
+
+**Get it:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026. See the release notes for this model.
+{ .card-get }
+
+[Install a mod on this camera](../cameras/epl8.md) · [Research and tests](../cameras/epl8.md#research)
+
+</div>
+
 
 ## Features
 
@@ -232,7 +344,7 @@ As the project describes them. Status is the project's own; linked evidence is w
 
 Replaces C-AF+TR tracking with a tracker the project calls STAPLE; with subject detection on, the stock detector finds the subject. The project says holding on through a short detection drop is not yet checked on a camera.
 
-[OM-3](../cameras/om3.md) · since dbv0.5.0.a
+[OM-3](../cameras/om3.md), [OM-1](../cameras/om1.md), [OM-1 Mark II](../cameras/om1-ii.md) · since dbv0.5.0.a
 { .card-meta }
 
 </div>
@@ -244,7 +356,7 @@ Replaces C-AF+TR tracking with a tracker the project calls STAPLE; with subject 
 
 Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
 
-[OM-D E-M1X](../cameras/em1x.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md), [OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-D E-M10 Mark IV](../cameras/em10-iv.md), [PEN E-P7](../cameras/ep7.md) · since dbv0.5.0.a
+[OM-D E-M1X](../cameras/em1x.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md), [OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-D E-M10 Mark IV](../cameras/em10-iv.md), [PEN E-P7](../cameras/ep7.md), [OM-D E-M1 Mark II](../cameras/em1-ii.md), [OM-D E-M5 Mark II](../cameras/em5-ii.md) · since dbv0.5.0.a
 { .card-meta }
 
 </div>
@@ -268,7 +380,7 @@ A film-camera mode in the wrench menu: ISO, frame count, look and shooting mode 
 
 Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
 
-[OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-D E-M10 Mark IV](../cameras/em10-iv.md), [OM-D E-M10 Mark II](../cameras/em10-ii.md), [OM-D E-M10 (Mark I)](../cameras/em10.md), [PEN-F](../cameras/pen-f.md) · since dbv0.5.0.a
+[OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-D E-M10 Mark IV](../cameras/em10-iv.md), [OM-D E-M10 Mark II](../cameras/em10-ii.md), [OM-D E-M10 (Mark I)](../cameras/em10.md), [PEN-F](../cameras/pen-f.md), [OM-D E-M1 Mark II](../cameras/em1-ii.md), [OM-D E-M1](../cameras/em1.md), [OM-D E-M5 Mark II](../cameras/em5-ii.md), [OM-D E-M5](../cameras/em5.md), [PEN E-PL8](../cameras/epl8.md) · since dbv0.5.0.a
 { .card-meta }
 
 </div>
@@ -280,7 +392,7 @@ Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF
 
 The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
 
-[OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-3](../cameras/om3.md), [PEN E-P7](../cameras/ep7.md), [PEN-F](../cameras/pen-f.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md), [OM-D E-M1X](../cameras/em1x.md), [OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-D E-M10 Mark IV](../cameras/em10-iv.md), [OM-D E-M10 Mark II](../cameras/em10-ii.md), [OM-D E-M10 (Mark I)](../cameras/em10.md) · [Evidence](../capabilities/om5-db-aperture.md)
+[OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-3](../cameras/om3.md), [PEN E-P7](../cameras/ep7.md), [PEN-F](../cameras/pen-f.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md), [OM-D E-M1X](../cameras/em1x.md), [OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-D E-M10 Mark IV](../cameras/em10-iv.md), [OM-D E-M10 Mark II](../cameras/em10-ii.md), [OM-D E-M10 (Mark I)](../cameras/em10.md), [OM-1](../cameras/om1.md), [OM-1 Mark II](../cameras/om1-ii.md), [OM-D E-M1 Mark II](../cameras/em1-ii.md), [OM-D E-M1](../cameras/em1.md), [OM-D E-M5 Mark II](../cameras/em5-ii.md), [PEN E-PL8](../cameras/epl8.md) · [Evidence](../capabilities/om5-db-aperture.md)
 { .card-meta }
 
 </div>
@@ -292,7 +404,7 @@ The aperture ring on Panasonic lenses that have one controls the aperture in A a
 
 Korean language support on several bodies.
 
-[OM-3](../cameras/om3.md), [OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md)
+[OM-3](../cameras/om3.md), [OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-1](../cameras/om1.md), [OM-1 Mark II](../cameras/om1-ii.md)
 { .card-meta }
 
 </div>
@@ -304,7 +416,7 @@ Korean language support on several bodies.
 
 Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
 
-[OM-3](../cameras/om3.md), [OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md), [PEN E-P7](../cameras/ep7.md) · since dbv0.4.1
+[OM-3](../cameras/om3.md), [OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md), [OM-D E-M1X](../cameras/em1x.md), [OM-D E-M1 Mark II](../cameras/em1-ii.md), [OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-D E-M10 Mark IV](../cameras/em10-iv.md), [PEN E-P7](../cameras/ep7.md), [OM-1](../cameras/om1.md), [OM-1 Mark II](../cameras/om1-ii.md) · since dbv0.4.1
 { .card-meta }
 
 </div>
@@ -338,9 +450,9 @@ The OM-5 Mark II's Flash/drive and AF/Meter buttons appear in Button Function an
 **Focus stacking with any lens** <span class="pill pill-beta">Beta</span>
 { .feature-head #feature-focus-stacking-with-any-lens }
 
-v0.4.6 removes the lens restriction on in-camera focus stacking on the bodies that support it. The notes do not list those bodies.
+Removes the lens restriction on in-camera focus stacking. v0.5.0 lists it for 13 profiles, checked by offline simulation except on the bodies the maintainer tests.
 
-since dbv0.4.6
+[OM-1](../cameras/om1.md), [OM-1 Mark II](../cameras/om1-ii.md), [OM-3](../cameras/om3.md), [OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-D E-M1X](../cameras/em1x.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md), [OM-D E-M1 Mark II](../cameras/em1-ii.md), [OM-D E-M1](../cameras/em1.md), [OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-D E-M5 Mark II](../cameras/em5-ii.md) · since dbv0.4.6
 { .card-meta }
 
 </div>
@@ -364,6 +476,9 @@ The Korean notes say most of a new user interface is ported to the E-M1 Mark III
 
 A port of OM-1 Mark II firmware to the OM-1, without ND128 or the larger buffer.
 
+[OM-1](../cameras/om1.md)
+{ .card-meta }
+
 </div>
 
 <div class="feature-card" markdown="1">
@@ -373,6 +488,9 @@ A port of OM-1 Mark II firmware to the OM-1, without ND128 or the larger buffer.
 
 Extra burst rates on the OM-1 with the SH2 shutter mode.
 
+[OM-1](../cameras/om1.md)
+{ .card-meta }
+
 </div>
 
 <div class="feature-card" markdown="1">
@@ -380,7 +498,10 @@ Extra burst rates on the OM-1 with the SH2 shutter mode.
 **5 GHz hotspot and shutter sound** <span class="pill pill-beta">Beta</span>
 { .feature-head #feature-5-ghz-hotspot-and-shutter-sound }
 
-A 5 GHz Wi-Fi hotspot, and the electronic shutter sound through the speaker.
+A 5 GHz Wi-Fi hotspot on the OM-1, OM-1 Mark II, OM-5, E-M1X and E-M1 Mark III, and the electronic shutter sound through the speaker on the OM-1, OM-1 Mark II and OM-3.
+
+[OM-1](../cameras/om1.md), [OM-1 Mark II](../cameras/om1-ii.md), [OM-3](../cameras/om3.md), [OM-5](../cameras/om5.md), [OM-D E-M1X](../cameras/em1x.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md)
+{ .card-meta }
 
 </div>
 
@@ -391,7 +512,67 @@ A 5 GHz Wi-Fi hotspot, and the electronic shutter sound through the speaker.
 
 Switches to the electronic shutter on overexposure in P or A mode and, since v0.4.3, below the slowest mechanical speed in S or M mode. In v0.4.3b the project adds retention of the selected mode across power cycles.
 
-[OM-3](../cameras/om3.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-5](../cameras/om5.md), [PEN E-P7](../cameras/ep7.md) · since dbv0.4.2
+[OM-1](../cameras/om1.md), [OM-1 Mark II](../cameras/om1-ii.md), [OM-3](../cameras/om3.md), [OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-D E-M1X](../cameras/em1x.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md), [PEN E-P7](../cameras/ep7.md) · since dbv0.4.2
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Film camera viewfinder** <span class="pill pill-beta">Beta</span>
+{ .feature-head #feature-film-camera-viewfinder }
+
+The film-camera look in the electronic viewfinder without the shooting limits of Back to Film. On the OM-5 it needs the project's Mark II port.
+
+[OM-1](../cameras/om1.md), [OM-1 Mark II](../cameras/om1-ii.md), [OM-3](../cameras/om3.md), [OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md) · since dbv0.5.0.a
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Panasonic Sync IS test** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-panasonic-sync-is-test }
+
+Links the stabilisation of Panasonic O.I.S. lenses with the body's own. The project calls it a test, not verified on a camera.
+
+[OM-1](../cameras/om1.md), [OM-1 Mark II](../cameras/om1-ii.md), [OM-3](../cameras/om3.md), [OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md) · since dbv0.5.0.a
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Any function on any button** <span class="pill pill-beta">Beta</span>
+{ .feature-head #feature-any-function-on-any-button }
+
+Lifts the limits on which function each button can take, on 11 profiles.
+
+[OM-1](../cameras/om1.md), [OM-1 Mark II](../cameras/om1-ii.md), [OM-3](../cameras/om3.md), [OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-D E-M1X](../cameras/em1x.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md), [OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-D E-M10 Mark IV](../cameras/em10-iv.md), [PEN E-P7](../cameras/ep7.md) · since dbv0.5.0.a
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Battery percentage** <span class="pill pill-beta">Beta</span>
+{ .feature-head #feature-battery-percentage }
+
+Shows the remaining charge as a percentage, on six profiles.
+
+[OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-D E-M10 Mark IV](../cameras/em10-iv.md), [PEN E-P7](../cameras/ep7.md) · since dbv0.5.0.a
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Slowest shutter speed for ISO-Auto** <span class="pill pill-beta">Beta</span>
+{ .feature-head #feature-slowest-shutter-speed-for-iso-auto }
+
+Sets the shutter speed at which ISO-Auto starts to raise ISO, on six older bodies.
+
+[OM-D E-M5 Mark II](../cameras/em5-ii.md), [OM-D E-M5](../cameras/em5.md), [OM-D E-M10 Mark IV](../cameras/em10-iv.md), [OM-D E-M10 Mark II](../cameras/em10-ii.md), [OM-D E-M10 (Mark I)](../cameras/em10.md) · since dbv0.5.0.a
 { .card-meta }
 
 </div>
@@ -413,7 +594,7 @@ Switches to the electronic shutter on overexposure in P or A mode and, since v0.
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
-OM-5: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · PEN E-P7: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · PEN-F: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M1 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M1X: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1X+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M5 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M10 Mark IV: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M10 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M10 (Mark I): [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+%28Mark+I%29+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
+OM-5: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · PEN E-P7: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · PEN-F: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M1 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M1X: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1X+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M5 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M10 Mark IV: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M10 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M10 (Mark I): [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+%28Mark+I%29+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-1+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-1+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · OM-D E-M5: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a) · PEN E-PL8: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PL8+%C2%B7+stock+firmware%3A+&package=db+firmware+%2F+om-c-firmware+%C2%B7+dbv0.5.0.a)
 { .release-scope }
 
 </div>

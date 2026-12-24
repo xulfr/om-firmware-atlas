@@ -4,14 +4,14 @@
 
 Whether the E-M5 III hardware could record video from the whole 4:3 sensor. Research from the firmware, nothing built.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/open-gate.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/open-gate.md)**
 
 **Kind:** github file. **Locator:** docs/features/open-gate.md.
 
-**Revision / release:** `0a5472fbd546ac69480eff6fd57a3f2babc8eed7`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `eece56a34d817cc688fc03363ba4c4b93edd5f05`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Written by the notes' author; CC BY 4.0 per the repo licence.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-platform.yaml) · Last reviewed 13 Dec 2026.
+[Canonical record](../../records/sources/em5-iii-notes-platform.yaml) · Last reviewed 23 Dec 2026.

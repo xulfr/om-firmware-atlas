@@ -16,13 +16,17 @@ Short, sourced facts to build on: known trouble spots, what each stock firmware 
 | Rule | Cameras | Status |
 |---|---|---|
 | [Start or stop the ARM co-processor only between shots](hazard.arm-power-mid-shot.md) | OM-D E-M5 Mark III | Camera-confirmed |
+| [Avoid the bare data-cache invalidate](hazard.bare-cache-invalidate.md) | OM-5 Mark II, OM-D E-M5 Mark III | Single source |
 | [Write card files with 8.3 names from cached heap buffers](hazard.card-file-names.md) | OM-D E-M5 Mark III | Camera-confirmed |
 | [Stop card writes once a USB cable has been seen](hazard.card-writes-under-usb-storage.md) | OM-D E-M10 Mark II, PEN E-PL3 | Camera-confirmed |
 | [Check hook targets in the built image, not in each patch's own bytes](hazard.check-built-image.md) | PEN E-PM2 | Single source |
 | [Keep CPU reads of image memory below 0xc0000000](hazard.cpu-read-high-ram.md) | OM-D E-M5 Mark III | Camera-confirmed |
 | [Avoid heavy mod work on switch-on or dial turns, and keep half-press lean](hazard.defer-work-to-half-press.md) | OM-3 | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Blank 0xff areas that the E-M1 III uses as memory at start-up](hazard.em1-iii-boot-pools.md) | OM-D E-M1 Mark III | Camera-confirmed |
 | [Check image-engine records against the bridge's limits](hazard.engine-record-refused.md) | OM-D E-M5 Mark III | Camera-confirmed |
 | [Take section bounds from the loader, not from 0xFF runs](hazard.ff-is-not-free.md) | OM-3, OM-5 Mark II, PEN-F | Camera-confirmed |
+| [Do not write a film's white balance shift into the camera's own fine-tunes](hazard.fine-tune-swap.md) | OM-3 | Camera-confirmed |
+| [Guide pictures can use palette entries 0 to 127 only](hazard.guide-palette-128.md) | OM-3 | Camera-confirmed |
 | [A hook must work on every path through the routine it patches](hazard.hook-early-out-paths.md) | OM-D E-M1 Mark III | Camera-confirmed |
 | [Do not rely on the in-camera updater to reject every malformed image](hazard.inactive-flasher-checks.md) | PEN-F | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Test start-up changes after a long power-off, not a quick restart](hazard.kept-ram-hides-cold-start.md) | PEN E-PM2 | Camera-confirmed |
@@ -53,6 +57,7 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 **Fails to start, restarts or loops at power-on**
 
 - [Check hook targets in the built image, not in each patch's own bytes](hazard.check-built-image.md): PEN E-PM2 (single source)
+- [Blank 0xff areas that the E-M1 III uses as memory at start-up](hazard.em1-iii-boot-pools.md): OM-D E-M1 Mark III (camera-confirmed)
 - [Take section bounds from the loader, not from 0xFF runs](hazard.ff-is-not-free.md): OM-3, OM-5 Mark II, PEN-F (camera-confirmed)
 - [Do not rely on the in-camera updater to reject every malformed image](hazard.inactive-flasher-checks.md): PEN-F (draft, unverified (discord))
 - [Test start-up changes after a long power-off, not a quick restart](hazard.kept-ram-hides-cold-start.md): PEN E-PM2 (camera-confirmed)
@@ -73,8 +78,10 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 **Restarts or crashes when a feature runs**
 
 - [Start or stop the ARM co-processor only between shots](hazard.arm-power-mid-shot.md): OM-D E-M5 Mark III (camera-confirmed)
+- [Avoid the bare data-cache invalidate](hazard.bare-cache-invalidate.md): OM-5 Mark II, OM-D E-M5 Mark III (single source)
 - [Keep CPU reads of image memory below 0xc0000000](hazard.cpu-read-high-ram.md): OM-D E-M5 Mark III (camera-confirmed)
 - [Avoid heavy mod work on switch-on or dial turns, and keep half-press lean](hazard.defer-work-to-half-press.md): OM-3 (draft, unverified (discord))
+- [Do not write a film's white balance shift into the camera's own fine-tunes](hazard.fine-tune-swap.md): OM-3 (camera-confirmed)
 - [A hook must work on every path through the routine it patches](hazard.hook-early-out-paths.md): OM-D E-M1 Mark III (camera-confirmed)
 - [Reuse a dormant menu slot rather than growing fixed-length menu arrays](hazard.menu-array-length-loops.md): OM-D E-M10 Mark II (draft, unverified (discord))
 - [Never CPU-read an image buffer through its raw descriptor address](hazard.raw-image-buffer-read.md): PEN E-P7 (camera-confirmed)
@@ -96,6 +103,7 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 
 - [Write card files with 8.3 names from cached heap buffers](hazard.card-file-names.md): OM-D E-M5 Mark III (camera-confirmed)
 - [Stop card writes once a USB cable has been seen](hazard.card-writes-under-usb-storage.md): OM-D E-M10 Mark II, PEN E-PL3 (camera-confirmed)
+- [Guide pictures can use palette entries 0 to 127 only](hazard.guide-palette-128.md): OM-3 (camera-confirmed)
 - [Reuse a dormant menu slot rather than growing fixed-length menu arrays](hazard.menu-array-length-loops.md): OM-D E-M10 Mark II (draft, unverified (discord))
 - [Point OSD picture descriptors into the heap](hazard.osd-pictures-in-heap.md): OM-3 (camera-confirmed)
 - [Runtime card loaders run too late to alter boot layouts or early IBIS init](hazard.runtime-loader-after-boot-layout.md): OM-D E-M5 Mark III, OM-D E-M10 Mark II (draft, unverified (discord))
@@ -123,7 +131,7 @@ The stock versions that work starts from. Named addresses are listed on each cam
 |---|---|---|---|
 | [OM-D E-M1 firmware 4.6](../cameras/em1.md#firmware-em1-4600) | OM-D E-M1 | 4600 | None yet |
 | [OM-D E-M1 Mark II firmware 3.7](../cameras/em1-ii.md#firmware-em1-ii-3700) | OM-D E-M1 Mark II | 3700 | None yet |
-| [OM-D E-M1 Mark III firmware 1.6](../cameras/em1-iii.md#firmware-em1-iii-1600) | OM-D E-M1 Mark III | 1600 | None yet |
+| [OM-D E-M1 Mark III firmware 1.6](../cameras/em1-iii.md#firmware-em1-iii-1600) | OM-D E-M1 Mark III | 1600 | [10](../cameras/em1-iii.md#address-list) |
 | [OM-D E-M10 (Mark I) firmware 1.4](../cameras/em10.md#firmware-em10-1400) | OM-D E-M10 (Mark I) | 1400 | None yet |
 | [OM-D E-M10 Mark II firmware 1.4](../cameras/em10-ii.md#firmware-em10-ii-1400) | OM-D E-M10 Mark II | 1400 | [8](../cameras/em10-ii.md#address-list) |
 | [OM-D E-M10 Mark IV firmware 1.1](../cameras/em10-iv.md#firmware-em10-iv-1100) | OM-D E-M10 Mark IV | 1100 | [2](../cameras/em10-iv.md#address-list) |
@@ -139,9 +147,9 @@ The stock versions that work starts from. Named addresses are listed on each cam
 | [PEN E-PL8 firmware 1.1](../cameras/epl8.md#firmware-epl8-1100) | PEN E-PL8 | 1100 | None yet |
 | [PEN E-PM2 firmware 1.6](../cameras/epm2.md#firmware-epm2-1600) | PEN E-PM2 | 1600 | [1](../cameras/epm2.md#address-list) |
 | [OM-1 Mark II firmware 1.3](../cameras/om1-ii.md#firmware-om1-ii-1300) | OM-1 Mark II | 1300 | [4](../cameras/om1-ii.md#address-list) |
-| [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100) | OM-3 | 1100 | [23](../cameras/om3.md#address-list) |
+| [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100) | OM-3 | 1100 | [40](../cameras/om3.md#address-list) |
 | [OM-5 firmware 1.2](../cameras/om5.md#firmware-om5-1200) | OM-5 | 1200 | [4](../cameras/om5.md#address-list) |
-| [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) | OM-5 Mark II | 1100 | [13](../cameras/om5-ii.md#address-list) |
+| [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) | OM-5 Mark II | 1100 | [14](../cameras/om5-ii.md#address-list) |
 | [PEN-F firmware 3.1](../cameras/pen-f.md#firmware-pen-f-3101) | PEN-F | 3101 | [9](../cameras/pen-f.md#address-list) |
 
 ## Built-in features by build

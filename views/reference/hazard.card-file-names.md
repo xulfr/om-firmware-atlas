@@ -19,10 +19,10 @@ Firmware paths are 8.3 only. Write from a cached heap buffer, and only from task
 
 - **Physical camera** ([Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)): Early E-M5 III card logs came out empty until names were 8.3 and the buffer was cached heap memory. Source: [Gotchas](../sources/em5n.gotchas.md).
 
-**[Full detail upstream](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/reference/gotchas.md#cache-and-card-files)**
+**[Full detail upstream](https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/reference/gotchas.md#cache-and-card-files)**
 
 ## Sources and record
 
 - [Gotchas](../sources/em5n.gotchas.md)
 
-[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Last reviewed 18 Nov 2026.
+[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Last reviewed 23 Dec 2026.

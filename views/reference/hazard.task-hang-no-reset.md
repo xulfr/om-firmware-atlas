@@ -20,10 +20,10 @@ Faults reset the camera in about a second, but a task waiting forever does not. 
 - **Static analysis** ([Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)): Watchdog kick task and reset path read from the code. Source: [E-M5 III boot and section loading](../sources/em5n.boot.md).
 - **Physical camera** ([Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)): One E-M5 III test build hung without resetting and needed a battery pull. Source: [E-M5 III boot and section loading](../sources/em5n.boot.md).
 
-**[Full detail upstream](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/boot-and-sections.md#boot-order-and-why-hooks-need-a-guard)**
+**[Full detail upstream](https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/boot-and-sections.md#boot-order-and-why-hooks-need-a-guard)**
 
 ## Sources and record
 
 - [E-M5 III boot and section loading](../sources/em5n.boot.md)
 
-[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Last reviewed 18 Nov 2026.
+[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Last reviewed 23 Dec 2026.

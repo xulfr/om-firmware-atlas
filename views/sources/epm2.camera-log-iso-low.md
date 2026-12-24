@@ -2,16 +2,16 @@
 
 # E-PM2 ISO LOW candidate camera log
 
-Emulator checks of the candidate build iso-low on 2026-12-04 and the owner's first two camera frames on 2026-12-05, with what the two frames cannot separate and what is not yet tested. On the branch exp/iso-low (pull request 43), not on main.
+Camera log of the ISO LOW candidates to 2026-12-10. The first design worked with one stop more exposure; a second one hung the camera; the setting was taken out of the release build.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/7d23afed0b6f9a70420ea572851bd6b4fbf17c84/docs/camera-log/2026-12-04-iso-low.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/3e519f19fc02129d877cd02f4be1353f6099b01b/docs/camera-log/2026-12-04-iso-low.md)**
 
 **Kind:** github file. **Locator:** docs/camera-log/2026-12-04-iso-low.md.
 
-**Revision / release:** `7d23afed0b6f9a70420ea572851bd6b4fbf17c84`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
+**Revision / release:** `3e519f19fc02129d877cd02f4be1353f6099b01b`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 5 Dec 2026.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 23 Dec 2026.

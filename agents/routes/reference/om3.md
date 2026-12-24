@@ -10,11 +10,13 @@ Exact-build facts only: never apply an address to another build or body. Status:
 |---|---|---|
 | Avoid heavy mod work on switch-on or dial turns, and keep half-press lean | draft | — |
 | Take section bounds from the loader, not from 0xFF runs | camera-confirmed | [d1] |
-| Point OSD picture descriptors into the heap | camera-confirmed | [d2] |
+| Do not write a film's white balance shift into the camera's own fine-tunes | camera-confirmed | [d2] |
+| Guide pictures can use palette entries 0 to 127 only | camera-confirmed | [d3] |
+| Point OSD picture descriptors into the heap | camera-confirmed | [d4] |
 | Do not remap the power lever without handling the hardware power-on state | draft | — |
-| Gate on section initialisation, not on the load request | disputed | [d3] |
-| Only call code in a section that has already loaded | camera-confirmed | [d4] |
-| Keep work done with interrupts masked short | corroborated | [d5] |
+| Gate on section initialisation, not on the load request | disputed | [d5] |
+| Only call code in a section that has already loaded | camera-confirmed | [d6] |
+| Keep work done with interrupts masked short | corroborated | [d7] |
 
 ## firmware.om3-1100: platform and built-in features
 
@@ -25,48 +27,75 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | SoC identifier | ntcj,nep1 (Nuvoton Technology Corp. Japan, ex-Panasonic) | draft | — |
 | Subject-detection / AI block | CPU3 tasks driving dedicated NPU / deep-learning block (~9 MB nets) | draft | — |
 | Graphics / display GPU | Present (used for slideshows and thumbnails) | draft | — |
-| Live GND | Native: Same iseq_half_nd module and FULL_LQ_GND mode as the OM-1 II 1.3 | single-source | [d6] |
+| Live GND | Native: Same iseq_half_nd module and FULL_LQ_GND mode as the OM-1 II 1.3 | single-source | [d8] |
 
 ## firmware.om3-1100
 
 | Name | Space | Address | Kind | Status | Detail |
 |---|---|---|---|---|---|
-| malloc | runtime-cached | `0x60024068` | function | camera-confirmed | [d7] |
-| free | runtime-cached | `0x6002409a` | function | camera-confirmed | [d7] |
-| Section descriptor table | runtime-cached | `0x60029b28` | table | corroborated | [d8] |
-| Section loader | runtime-cached | `0x60045ed5` | function | corroborated | [d9] |
-| Settings getter (active profile) | runtime-cached | `0x60063380` | function | camera-confirmed | [d7] |
-| Lock (masks interrupts) | runtime-cached | `0x60075f73` | function | corroborated | [d5] |
-| Section 1 free tail | runtime-cached | `0x6031e910..0x6031f000` | free-space | camera-confirmed | [d7] |
-| Software timer table | runtime-cached | `0x6036f984` | data | single-source | [d10] |
-| GUI state word pointer | runtime-cached | `0x603713a4` | data | camera-confirmed | [d11] |
-| Setting getter by id | runtime-cached | `0x603f0111` | function | single-source | [d12] |
-| Half-press hook | runtime-cached | `0x60415216` | hook-site | camera-confirmed | [d7] |
-| Hue/lightness builder call site | runtime-cached | `0x60518615` | hook-site | camera-confirmed | [d7] |
-| fopen | runtime-cached | `0x608d4d22` | function | camera-confirmed | [d7] |
-| fclose | runtime-cached | `0x608d4d2b` | function | camera-confirmed | [d7] |
-| fread | runtime-cached | `0x608d4eb7` | function | camera-confirmed | [d7] |
+| Time since power-on | runtime-cached | `0x60023c0d` | function | camera-confirmed | [d9] |
+| malloc | runtime-cached | `0x60024068` | function | camera-confirmed | [d10] |
+| free | runtime-cached | `0x6002409a` | function | camera-confirmed | [d10] |
+| Section descriptor table | runtime-cached | `0x60029b28` | table | corroborated | [d11] |
+| Section loader | runtime-cached | `0x60045ed5` | function | corroborated | [d12] |
+| Settings getter (active profile) | runtime-cached | `0x60063380` | function | camera-confirmed | [d10] |
+| Write back the data cache | runtime-cached | `0x60070e69` | function | single-source | [d9] |
+| Lock (masks interrupts) | runtime-cached | `0x60075f73` | function | corroborated | [d7] |
+| Section 1 free tail | runtime-cached | `0x6031e910..0x6031f000` | free-space | camera-confirmed | [d10] |
+| Software timer table | runtime-cached | `0x6036f984` | data | single-source | [d13] |
+| GUI state word pointer | runtime-cached | `0x603713a4` | data | camera-confirmed | [d14] |
+| Font table | runtime-cached | `0x603794ec` | table | camera-confirmed | [d15] |
+| Setting getter by id | runtime-cached | `0x603f0111` | function | single-source | [d16] |
+| Half-press hook | runtime-cached | `0x60415216` | hook-site | camera-confirmed | [d10] |
+| RGB gamma curve copier | runtime-cached | `0x605169a4` | function | single-source | [d9] |
+| Hue/lightness builder call site | runtime-cached | `0x60518615` | hook-site | camera-confirmed | [d10] |
+| Setting validator table | runtime-cached | `0x6061912c` | table | single-source | [d17] |
+| Image Aspect setting and its hidden values | runtime-cached | `0x6061b670` | data | camera-confirmed | [d18] |
+| The 12 colour areas | runtime-cached | `0x606ba608` | table | camera-confirmed | [d19] |
+| fopen | runtime-cached | `0x608d4d22` | function | camera-confirmed | [d10] |
+| fclose | runtime-cached | `0x608d4d2b` | function | camera-confirmed | [d10] |
+| fwrite | runtime-cached | `0x608d4da9` | function | camera-confirmed | [d20] |
+| fread | runtime-cached | `0x608d4eb7` | function | camera-confirmed | [d10] |
+| ftell | runtime-cached | `0x608d4f47` | function | camera-confirmed | [d20] |
+| fseek | runtime-cached | `0x608d4fb1` | function | camera-confirmed | [d20] |
 | Section 4 free tail | runtime-cached | `0x60a8f088..0x60a8f800` | free-space | single-source | [d1] |
-| Section 6 post-end gap and remaining code space | runtime-cached | `0x60f49800..0x6103f000` | free-space | disputed | [d8] |
-| Start a software timer | runtime-cached | `0x612970e8` | function | camera-confirmed | [d10] |
-| Touch timer re-arm | runtime-cached | `0x612a8db3` | hook-site | camera-confirmed | [d10] |
-| Screen factory table | runtime-cached | `0x615025d8` | table | single-source | [d10] |
+| Section 6 post-end gap and remaining code space | runtime-cached | `0x60f49800..0x6103f000` | free-space | disputed | [d11] |
+| Facade setting setter | runtime-cached | `0x61085d05` | function | camera-confirmed | [d17] |
+| Draw text | runtime-cached | `0x610e7818` | function | camera-confirmed | [d21] |
+| Build and send an interface message | runtime-cached | `0x610f48c3` | function | single-source | [d9] |
+| Interface picture by id | runtime-cached | `0x610f5611` | function | camera-confirmed | [d22] |
+| Interface string by id | runtime-cached | `0x610f56a6` | function | camera-confirmed | [d21] |
+| Interface state dispatcher | runtime-cached | `0x610f5f88` | function | single-source | [d9] |
+| Set palette entries | runtime-cached | `0x610f717b` | function | single-source | [d9] |
+| Start a software timer | runtime-cached | `0x612970e8` | function | camera-confirmed | [d13] |
+| Touch timer re-arm | runtime-cached | `0x612a8db3` | hook-site | camera-confirmed | [d13] |
+| Screen factory table | runtime-cached | `0x615025d8` | table | single-source | [d13] |
 | Section 9 free tail | runtime-cached | `0x619a966c..0x619a9800` | free-space | single-source | [d1] |
-| Settings store M unused tail | runtime-cached | `0x6295a700..0x62960700` | free-space | draft | [d13] |
-| Section copied mask | runtime-uncached | `0xa32de590` | data | corroborated | [d9] |
+| Settings store M unused tail | runtime-cached | `0x6295a700..0x62960700` | free-space | draft | [d23] |
+| Section copied mask | runtime-uncached | `0xa32de590` | data | corroborated | [d12] |
 
 [d1]: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/safety/CODE_SPACE.md#om-3-v22-precedent
-[d2]: https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/research/NOTES.md#issue-64-the-wheels-dial-label-names-the-page-2026-11-16-featuredial-label-per-page-camera-tested
-[d3]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-STARTUP-FIX-2026-11-06.md
-[d4]: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md
-[d5]: https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/research/NOTES.md#per-film-r--g--b-tone-curves-build-2026-11-15-featurergb-curves-emulator-only
-[d6]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-gnd.md#donor-choice
-[d7]: https://github.com/androidfanman/caduceus-om3/blob/5f5d972cc326873ebee7c3011651140319a5e474/docs/DEVELOPER_NOTES.md#proven-on-the-camera
-[d8]: https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/analysis/caduceus-om3/README.md#21-the-section-table-and-the-loaders-end-words
-[d9]: https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/analysis/caduceus-om3/README.md#22-the-copied-mask-and-its-single-writer
-[d10]: https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/research/NOTES.md#75-picture-mode-closes-after-30-s-idle-not-8-s-2026-11-17-experimentfilm-page-timeout-fix-camera-tested
-[d11]: https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/analysis/caduceus-om3/README.md#83-what-in-their-recent-work-is-useful-to-om-emu
-[d12]: https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/analysis/caduceus-om3/README.md#27-the-creative-dial-and-the-settings-getters
-[d13]: https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/analysis/caduceus-om3/README.md#25-store-ms-tail
+[d2]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/areas/tone-colour.md
+[d3]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/2026-12-14-guide-palette-128-and-up-not-shown.md
+[d4]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/2026-11-16-issue-64-the-wheel-s-dial-label-names-the.md
+[d5]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-STARTUP-FIX-2026-11-06.md
+[d6]: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md
+[d7]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/2026-11-15-per-film-r-g-b-tone-curves-build.md
+[d8]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-gnd.md#donor-choice
+[d9]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/areas/stock-reuse.md#other
+[d10]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/docs/DEVELOPER_NOTES.md#proven-on-the-camera
+[d11]: https://github.com/flatpanda/om-emu/blob/75333b9eb9158986d0d8054c1b997501914cb361/analysis/caduceus-om3/README.md#21-the-section-table-and-the-loaders-end-words
+[d12]: https://github.com/flatpanda/om-emu/blob/75333b9eb9158986d0d8054c1b997501914cb361/analysis/caduceus-om3/README.md#22-the-copied-mask-and-its-single-writer
+[d13]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/2026-11-17-75-picture-mode-closes-after-30-s-idle-not-8.md
+[d14]: https://github.com/flatpanda/om-emu/blob/75333b9eb9158986d0d8054c1b997501914cb361/analysis/caduceus-om3/README.md#83-what-in-their-recent-work-is-useful-to-om-emu
+[d15]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/2026-12-14-camera-font-table-read-over-usb.md
+[d16]: https://github.com/flatpanda/om-emu/blob/75333b9eb9158986d0d8054c1b997501914cb361/analysis/caduceus-om3/README.md#27-the-creative-dial-and-the-settings-getters
+[d17]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/areas/stock-reuse.md#settings-storage
+[d18]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/areas/stock-reuse.md#crop-modes-image-aspect-54-xpan-219
+[d19]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/2026-12-17-stock-colour-areas-found.md
+[d20]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/areas/stock-reuse.md#files-and-card
+[d21]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/areas/stock-reuse.md#text-and-fonts
+[d22]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/areas/stock-reuse.md#pictures-and-icons
+[d23]: https://github.com/flatpanda/om-emu/blob/75333b9eb9158986d0d8054c1b997501914cb361/analysis/caduceus-om3/README.md#25-store-ms-tail
 
-Records: [hazards-om3.yaml](../../../records/reference/hazards-om3.yaml), [hazards-sections.yaml](../../../records/reference/hazards-sections.yaml), [hazards.yaml](../../../records/reference/hazards.yaml), [om3-1100-boot.yaml](../../../records/reference/om3-1100-boot.yaml), [om3-1100-gui.yaml](../../../records/reference/om3-1100-gui.yaml), [om3-1100-platform.yaml](../../../records/reference/om3-1100-platform.yaml), [om3-1100.yaml](../../../records/reference/om3-1100.yaml).
+Records: [hazards-om3.yaml](../../../records/reference/hazards-om3.yaml), [hazards-sections.yaml](../../../records/reference/hazards-sections.yaml), [hazards.yaml](../../../records/reference/hazards.yaml), [om3-1100-boot.yaml](../../../records/reference/om3-1100-boot.yaml), [om3-1100-gui.yaml](../../../records/reference/om3-1100-gui.yaml), [om3-1100-platform.yaml](../../../records/reference/om3-1100-platform.yaml), [om3-1100-stock.yaml](../../../records/reference/om3-1100-stock.yaml), [om3-1100.yaml](../../../records/reference/om3-1100.yaml).

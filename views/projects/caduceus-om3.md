@@ -36,7 +36,7 @@ Caduceus for OM-3 adds 20 film simulations and a colour editor to the OM-3's own
 
 Looks are made and shared in LookLab, a browser tool that previews a film on sample photos or your own and saves one file for the card. Since v0.29 the films and your changes live in the camera's own memory, so any card works, or none at all.
 
-Film Rolls, tried in the v0.41-beta2 to beta4 test versions, made the camera shoot like a roll of film: pick a film and 24, 36 or 72 exposures, and the roll kept that film and its ISO, counted down the frames and hid your photos until you wound it back. It was left out from v0.41-beta5 (2026-11-30) while it is reworked.
+Film Rolls, tried in the v0.41-beta2 to beta4 test versions, made the camera shoot like a roll of film: pick a film and 24, 36 or 72 exposures, and the roll kept that film and its ISO, counted down the frames and hid your photos until you wound it back. It was left out from v0.41-beta5 (2026-11-30) and removed from the code in December.
 
 It is open source, for the OM-3 on firmware 1.1 only, and grew out of Caduceus for the E-P7. The project calls it experimental: it can crash or freeze the camera, and the launcher keeps a restore file so you can go back to OM's firmware.
 
@@ -44,7 +44,7 @@ It is open source, for the OM-3 on firmware 1.1 only, and grew out of Caduceus f
 
 - Make Color Profile mode the best JPEG maker of any camera. The owner now lists the colour profiles as complete.
 - Photos only. On 2026-11-25 the owner closed the video requests (films in video, 10-bit, H.265, open gate) as not planned after video-mode trials caused lag, freezes and reboots; video keeps working as stock, and a change that breaks it is still treated as a bug.
-- Film Rolls is being reworked after it was left out of v0.41-beta5; its separate roadmap file was removed from the repository by 2026-12-01.
+- Film Rolls was taken out of the code on 2026-12-20 and 21. The roadmap says it was not used and could come back as a new proposal.
 - Panasonic aperture-ring and lens stabilisation support were marked not planned on 2026-11-25; until mid-November the roadmap had the aperture ring as planned.
 
 ## Cameras
@@ -338,10 +338,10 @@ Choose which of 17 items appear on the rear screen in Information 1, 2 and 3.
 
 <div class="feature-card" markdown="1">
 
-**Film Rolls** <span class="pill pill-in-development">In development</span>
+**Film Rolls** <span class="pill pill-research">Research</span>
 { .feature-head #feature-film-rolls }
 
-Tried in v0.41-beta2 to beta4 and left out from beta5 while it is reworked. Load a roll of 24, 36 or 72 exposures on Picture Mode's film row. The roll fixes the film and ISO (the film's box speed, at least 200), counts the frames left, keeps Playback and Image Review closed until you wind it back, locks the shutter at the end and logs every roll on the card.
+Tried in v0.41-beta2 to beta4: a roll of 24, 36 or 72 exposures fixed the film and ISO, counted down and hid your photos until you wound it back. The code left the firmware and LookLab on 2026-12-20 and 21. The roadmap says it was not used and may come back as a new proposal.
 
 [OM-3](../cameras/om3.md) · since v0.41-beta2 · [Evidence](../capabilities/om3-film-rolls.md)
 { .card-meta }
@@ -419,7 +419,7 @@ OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new
 
 ## Status and open questions { #research-notes }
 
-The current release is v0.41.1 (2026-12-12) for OM-3 firmware 1.1, in a flashed build and an SD card build that flashes only a small loader; the maintainer reports both camera-tested on 2026-12-12, and the SD card files were re-issued that day to fix restarts with a half-press at switch-on. v0.41 (2026-12-11) replaced v0.40.3 and brought Film ISO, peaking from the menu, Dial Swap, Channel Swap and one films file. Film Rolls is still left out while it is reworked, and EVF Style 1 is known to be off centre. On 2026-11-25 the owner made the port photo-only. A test version, v0.42-beta (2026-12-16), is newer; its notes keep v0.41.1 as the current version.
+The current release is v0.41.1 (2026-12-12) for OM-3 firmware 1.1, in a flashed build and an SD card build that flashes only a small loader; the maintainer reports both camera-tested on 2026-12-12, and the SD card files were re-issued that day to fix restarts with a half-press at switch-on. v0.41 (2026-12-11) replaced v0.40.3 and brought Film ISO, peaking from the menu, Dial Swap, Channel Swap and one films file. Film Rolls was taken out of the code on 2026-12-20 and 21, and EVF Style 1 is known to be off centre. On 2026-11-25 the owner made the port photo-only. A test version, v0.42-beta (2026-12-16), is newer; its notes keep v0.41.1 as the current version.
 
 - [Battery drain reports (#dev-general 22–23 Nov, androidfanman & fishku; #om3-help 23 Nov, Yima): early v0.40.x observation of ~21.6% per 100 shots (~460 vs CIPA 590), alongside a v0.40.3-beta4 counter-report of 136 shots over 2 h at −2 °C with 94% left when switched off between shots.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> (needs evidence)
 - [Cold start-up speed (#om3-help 23 Nov, Yima): start-up reported about 2× slower than stock on v0.40.3-beta4.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> (needs evidence)
@@ -483,5 +483,7 @@ Talk about it at [Caduceus Discord](../../docs/community.md#caduceus-discord), [
 - [Caduceus for OM-3 v0.41.1 notes](../sources/om3.v0411.md)
 - [Caduceus for OM-3 v0.41.1-sd notes](../sources/om3.v0411-sd.md)
 - [Caduceus for OM-3 v0.42-beta notes](../sources/om3.v042-beta.md)
+- [OM-3 stock routines that can be reused](../sources/om3.note-stock-reuse.md)
+- [OM-3 tone and colour summary](../sources/om3.note-tone-colour.md)
 
 [Canonical record](../../records/projects/caduceus-om3.yaml) · Last reviewed 23 Dec 2026.

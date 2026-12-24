@@ -2,7 +2,24 @@
 
 # Caduceus for E-M10 Mark IV: releases
 
-7 releases, newest first. [Back to the project](../projects/caduceus-em10-iv.md).
+8 releases, newest first. [Back to the project](../projects/caduceus-em10-iv.md).
+
+<div class="release-item" markdown="1">
+
+**[Caduceus for OM-D E-M10 Mark IV v0.5.2-rc1 (test version)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc1)** <span class="pill pill-alpha">Pre-release</span> · 22 Dec 2026
+{ .release-head }
+
+- More button choices: the Delete and Super Control Panel buttons can be assigned, with new button actions and a shutter-button option in video.
+- The look recipe is written into each JPEG, and the aperture ring on Panasonic lenses is on by default. The ring was camera-tested with a DJI 15 mm lens only.
+- A main and an experimental build. The experimental one can save custom modes, which overwrites the stored ones.
+
+A test version: the notes say neither exact image had been flashed, and "For everyday use, stay on v0.5.1". The installer at this tag still builds v0.5.1.
+{ .release-warning }
+
+OM-D E-M10 Mark IV: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.5.2-rc1)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

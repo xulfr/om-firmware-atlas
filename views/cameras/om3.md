@@ -38,7 +38,7 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 - **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
 - **Korean menus.** Korean language support on several bodies.
 - **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
-- [2 more features](../projects/db-firmware.md#features)
+- [6 more features](../projects/db-firmware.md#features)
 
 **How it was tested.** No camera test recorded for this release.
 
@@ -161,6 +161,8 @@ Several official filenames appear upstream; advertised version alone is not byte
 
 - [Avoid heavy mod work on switch-on or dial turns, and keep half-press lean](../reference/hazard.defer-work-to-half-press.md) (draft, unverified (discord))
 - [Take section bounds from the loader, not from 0xFF runs](../reference/hazard.ff-is-not-free.md) (camera-confirmed)
+- [Do not write a film's white balance shift into the camera's own fine-tunes](../reference/hazard.fine-tune-swap.md) (camera-confirmed)
+- [Guide pictures can use palette entries 0 to 127 only](../reference/hazard.guide-palette-128.md) (camera-confirmed)
 - [Point OSD picture descriptors into the heap](../reference/hazard.osd-pictures-in-heap.md) (camera-confirmed)
 - [Do not remap the power lever without handling the hardware power-on state](../reference/hazard.power-lever-remap.md) (draft, unverified (discord))
 - [Gate on section initialisation, not on the load request](../reference/hazard.ready-not-requested.md) (disputed)
@@ -188,27 +190,44 @@ Each address belongs to one exact build and never transfers to another.
 
 <div id="addresses" class="stack-table" markdown="1">
 
-### OM-3 firmware 1.1: 23 addresses
+### OM-3 firmware 1.1: 40 addresses
 
 | Name | Address | Kind | Status |
 |---|---|---|---|
+| [Time since power-on](../reference/om3-1100.clock.md) | `0x60023c0d` | Function | Camera-confirmed |
 | [malloc](../reference/om3-1100.malloc.md) | `0x60024068` | Function | Camera-confirmed |
 | [free](../reference/om3-1100.free.md) | `0x6002409a` | Function | Camera-confirmed |
 | [Section descriptor table](../reference/om3-1100.section-table.md) | `0x60029b28` | Table | Corroborated |
 | [Section loader](../reference/om3-1100.section-loader.md) | `0x60045ed5` | Function | Corroborated |
 | [Settings getter (active profile)](../reference/om3-1100.profile-getter.md) | `0x60063380` | Function | Camera-confirmed |
+| [Write back the data cache](../reference/om3-1100.cache-write-back.md) | `0x60070e69` | Function | Single source |
 | [Lock (masks interrupts)](../reference/om3-1100.interrupt-lock.md) | `0x60075f73` | Function | Corroborated |
 | [Section 1 free tail](../reference/om3-1100.section-1-tail.md) | `0x6031e910` | Free space | Camera-confirmed |
 | [Software timer table](../reference/om3-1100.timer-table.md) | `0x6036f984` | Data | Single source |
 | [GUI state word pointer](../reference/om3-1100.gui-state-pointer.md) | `0x603713a4` | Data | Camera-confirmed |
+| [Font table](../reference/om3-1100.font-table.md) | `0x603794ec` | Table | Camera-confirmed |
 | [Setting getter by id](../reference/om3-1100.setting-getter.md) | `0x603f0111` | Function | Single source |
 | [Half-press hook](../reference/om3-1100.half-press-hook.md) | `0x60415216` | Hook site | Camera-confirmed |
+| [RGB gamma curve copier](../reference/om3-1100.gamma-copier.md) | `0x605169a4` | Function | Single source |
 | [Hue/lightness builder call site](../reference/om3-1100.hue-lightness-call.md) | `0x60518615` | Hook site | Camera-confirmed |
+| [Setting validator table](../reference/om3-1100.setting-validators.md) | `0x6061912c` | Table | Single source |
+| [Image Aspect setting and its hidden values](../reference/om3-1100.image-aspect-setting.md) | `0x6061b670` | Data | Camera-confirmed |
+| [The 12 colour areas](../reference/om3-1100.colour-areas.md) | `0x606ba608` | Table | Camera-confirmed |
 | [fopen](../reference/om3-1100.fopen.md) | `0x608d4d22` | Function | Camera-confirmed |
 | [fclose](../reference/om3-1100.fclose.md) | `0x608d4d2b` | Function | Camera-confirmed |
+| [fwrite](../reference/om3-1100.fwrite.md) | `0x608d4da9` | Function | Camera-confirmed |
 | [fread](../reference/om3-1100.fread.md) | `0x608d4eb7` | Function | Camera-confirmed |
+| [ftell](../reference/om3-1100.ftell.md) | `0x608d4f47` | Function | Camera-confirmed |
+| [fseek](../reference/om3-1100.fseek.md) | `0x608d4fb1` | Function | Camera-confirmed |
 | [Section 4 free tail](../reference/om3-1100.section-4-tail.md) | `0x60a8f088` | Free space | Single source |
 | [Section 6 post-end gap and remaining code space](../reference/om3-1100.section-6-gap.md) | `0x60f49800` | Free space | Disputed <span class="pill pill-draft" data-review-status="draft">Draft</span> |
+| [Facade setting setter](../reference/om3-1100.setting-setter.md) | `0x61085d05` | Function | Camera-confirmed |
+| [Draw text](../reference/om3-1100.draw-text.md) | `0x610e7818` | Function | Camera-confirmed |
+| [Build and send an interface message](../reference/om3-1100.gui-message.md) | `0x610f48c3` | Function | Single source |
+| [Interface picture by id](../reference/om3-1100.picture-lookup.md) | `0x610f5611` | Function | Camera-confirmed |
+| [Interface string by id](../reference/om3-1100.string-getter.md) | `0x610f56a6` | Function | Camera-confirmed |
+| [Interface state dispatcher](../reference/om3-1100.gui-state-dispatch.md) | `0x610f5f88` | Function | Single source |
+| [Set palette entries](../reference/om3-1100.set-palette.md) | `0x610f717b` | Function | Single source |
 | [Start a software timer](../reference/om3-1100.timer-start.md) | `0x612970e8` | Function | Camera-confirmed |
 | [Touch timer re-arm](../reference/om3-1100.touch-timer-rearm.md) | `0x612a8db3` | Hook site | Camera-confirmed |
 | [Screen factory table](../reference/om3-1100.screen-factory.md) | `0x615025d8` | Table | Single source |

@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: README.md
-  commit: 931d1a4992d5d2e97b6aece9bdb0b2c9c773f61f
-  last_reviewed: '2026-12-13'
+  commit: 75333b9eb9158986d0d8054c1b997501914cb361
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.emu.container
   title: Acquisition and containers
@@ -21,14 +21,13 @@ records:
 - type: source
   id: source.emu.architecture
   title: OM-Emu architecture
-  summary: Harness-driven startup, model translation and verification, including structured comparison results, and the
-    fidelity defect table; from 2026-12-02 and 2026-12-03 machine-owned time and, on E143, E146 and E147, a natively scheduled
-    DISPLAY task are defaults, while native interrupt delivery remains open.
+  summary: Startup, model translation and verification, the comparison results and the fidelity defect table, with machine-owned
+    time and a natively scheduled start on E143, E146 and E147. The look model (F03) was removed on 2026-12-14.
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: emu/ARCHITECTURE.md
-  commit: ffb0edce1ebdd7a13db32245d03edd6ead2459e9
-  last_reviewed: '2026-12-05'
+  commit: 75333b9eb9158986d0d8054c1b997501914cb361
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.emu.cores
   title: OM-1 processor roles
@@ -41,14 +40,14 @@ records:
 - type: source
   id: source.emu.readme-current
   title: OM-Emu overview (current)
-  summary: Current browser player, 18-port model-check coverage, native card file systems and per-model display limits.
+  summary: Browser player, coverage of 18 ports, 76 lens models, native card file systems and display limits per model.
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: README.md
-  commit: 931d1a4992d5d2e97b6aece9bdb0b2c9c773f61f
+  commit: 75333b9eb9158986d0d8054c1b997501914cb361
   locator: 'README.md: introduction, What works today, body table'
   published_on: null
-  last_reviewed: '2026-12-13'
+  last_reviewed: '2026-12-23'
   reuse_note: Attributed summary; no firmware or code imported.
 - type: source
   id: source.emu.caduceus-om3
@@ -58,8 +57,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: analysis/caduceus-om3/README.md
-  commit: cafd92d94126006b3099e360f188bc2bf5493c31
-  last_reviewed: '2026-11-25'
+  commit: 75333b9eb9158986d0d8054c1b997501914cb361
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.emu.modelcheck-nov19
   title: OM-Emu model check on 19 November
@@ -68,6 +67,7 @@ records:
   repo_id: repo.flatpanda-om-emu
   path: README.md
   commit: ccfe2e0b39b90c0880f85f1ff2b3781663154dbb
+  tracked_ref: ccfe2e0b39b90c0880f85f1ff2b3781663154dbb
   published_on: null
   last_reviewed: '2026-11-20'
   reuse_note: Attributed synthesis of upstream documentation.
@@ -79,5 +79,15 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: BLOBS.sha256
+  commit: 75333b9eb9158986d0d8054c1b997501914cb361
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.emu.mcp
+  title: OM-Emu MCP server
+  summary: How an AI coding tool can start a camera in the emulator, press keys, read the display and work with settings
+    and memory, one call at a time.
+  source_kind: github-file
+  repo_id: repo.flatpanda-om-emu
+  path: docs/mcp.md
   commit: 75333b9eb9158986d0d8054c1b997501914cb361
   last_reviewed: '2026-12-23'

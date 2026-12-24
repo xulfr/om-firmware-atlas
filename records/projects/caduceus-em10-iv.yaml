@@ -16,6 +16,7 @@ records:
   - source.cem10iv.v041
   - source.cem10iv.v050
   - source.cem10iv.v051
+  - source.cem10iv.v052rc1
   topics:
   - colour
   - interfaces
@@ -31,11 +32,11 @@ records:
   - project.om-emu
   - project.caduceus-om3
   - project.caduceus-om5-tadejs
-  status_summary: "v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 file. Its notes report a
-    short camera test on 2026-12-21; the longer video limit past 30 minutes is untested, and the hidden settings and
-    Panasonic aperture ring were checked in an emulator only. v0.4.1 brought the Color Creator looks back after the freezes
-    of earlier versions (#115, #117), and v0.5.0 added looks in video, borders and wide aspects. A v0.5.2-rc1 tag of
-    2026-12-22 is marked unreleased in its own notes."
+  status_summary: 'v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 file. Its notes report
+    a short camera test on 2026-12-21; the longer video limit past 30 minutes is untested, and the hidden settings and Panasonic
+    aperture ring were checked in an emulator only. v0.4.1 brought the Color Creator looks back after the freezes of earlier
+    versions (#115, #117), and v0.5.0 added looks in video, borders and wide aspects. A test version, v0.5.2-rc1 (2026-12-22),
+    is newer; its notes say neither of its two builds had been flashed and advise staying on v0.5.1 for everyday use.'
   install_guides:
   - camera_id: camera.em10-iv
     firmware_id: firmware.em10-iv-1100
@@ -150,3 +151,57 @@ records:
     status: released
     since: v0.1.0
     source_ref: source.cem10iv.v010
+  - name: Look recipe in every photo
+    status: released
+    since: v0.5.0
+    summary: Each JPEG records the name of its look since v0.5.0; the test version v0.5.2-rc1 adds the full recipe.
+    camera_ids:
+    - camera.em10-iv
+    source_ref: source.cem10iv.v050
+    themes:
+    - film-looks
+  - name: Photo borders
+    status: released
+    since: v0.5.0
+    summary: Borders around the JPEG, chosen on the camera.
+    camera_ids:
+    - camera.em10-iv
+    source_ref: source.cem10iv.v050
+  - name: Log-style video
+    status: released
+    since: v0.5.0
+    summary: A flat picture for grading, made by redefining the Muted picture mode in video.
+    camera_ids:
+    - camera.em10-iv
+    source_ref: source.cem10iv.v050
+    themes:
+    - video
+  - name: Noise Filter per look
+    status: released
+    since: v0.5.1
+    summary: Each look can carry its own Noise Filter setting.
+    camera_ids:
+    - camera.em10-iv
+    source_ref: source.cem10iv.v051
+    themes:
+    - film-looks
+  - name: Panasonic aperture ring
+    status: testing
+    since: v0.5.1
+    summary: The ring on Panasonic lenses sets the aperture. An option in v0.5.1, checked in an emulator only; on by default
+      in the test version v0.5.2-rc1, with a camera test on one DJI 15 mm lens.
+    camera_ids:
+    - camera.em10-iv
+    source_ref: source.cem10iv.v052rc1
+    themes:
+    - lenses
+  - name: Buttons for Delete and Super Control Panel
+    status: testing
+    since: v0.5.2-rc1
+    summary: The Delete and Super Control Panel buttons can take other functions, with new actions to choose from. In a
+      test version only.
+    camera_ids:
+    - camera.em10-iv
+    source_ref: source.cem10iv.v052rc1
+    themes:
+    - controls
