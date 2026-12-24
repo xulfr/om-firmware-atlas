@@ -18,6 +18,11 @@ A colour wheel and wide photo shapes for the original OM-1.
 **Type:** mod · **Cameras:** [OM-1](#for-om1) · **Maintained by** [BlueRibbonBeer](https://github.com/BlueRibbonBeer)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Colour wheel</li><li>5:4, XPan and 21:9 shapes</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 The colour wheel gives the OM-1 something the OM-3 has: five profiles where each of 12 colours gets its own strength.

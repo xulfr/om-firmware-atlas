@@ -22,6 +22,11 @@ Eight film looks on a dial for the OM-D E-M1 Mark III.
 **Type:** mod · **Cameras:** [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [v1.6.1-lut](https://github.com/Cribug2022/open-em1m3/releases/tag/v1.6.1-lut), 13 Dec 2026 · **Maintained by** [Cribug2022](https://github.com/Cribug2022)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Eight film looks</li><li>Look converter for Windows</li><li>Look preview for Windows</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 Looks live in two files on the SD card. You switch them while shooting, and a short name in the corner shows which one is on.

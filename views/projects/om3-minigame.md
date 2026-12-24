@@ -18,6 +18,11 @@ Games, shutter sounds and in-camera photo enlargement for the OM-3.
 **Type:** mod · **Cameras:** [OM-3](#for-om3) · **Maintained by** [WaltNara](https://github.com/WaltNara)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Five games</li><li>Shutter sounds</li><li>Enhance 2x</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 Five small games open from the Picture Mode list: 2048, Minesweeper, a side-scroller, Breakout and Flappy. Live view pauses while you play, and a half-press goes back to shooting.

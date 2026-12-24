@@ -161,19 +161,19 @@ Each result belongs to the project and build in its row. An emulator run does no
 |---|---|---|---|
 | [Mark II alpha12 HSL](../capabilities/om5-ii-alpha12-hsl.md) | No test recorded | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5-ii), v0.1.0-alpha12 | Published release |
 | [Mark II alpha12 ND32/ND64](../capabilities/om5-ii-alpha12-nd.md) | No test recorded | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5-ii), v0.1.0-alpha12 | Published release |
-| [Mark II alpha12 overall report](../capabilities/om5-ii-alpha12-overall.md) | [Camera test · reported working](../evidence/om5-ii-alpha12-owner.md), partial report | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5-ii), v0.1.0-alpha12 | Published release |
-| [OM-5 Mark II 1.1 English in the Japanese slot, resource-only r01](../capabilities/om5-ii-jp-english-r01.md) | [Camera test · reported working](../evidence/om5-ii-jp-english-r01.md), partial report | [OM-5 Mark II JP English research](../projects/om5-ii-jp-english.md#for-om5-ii), r01 resource-only (82aebb31…) | Research |
-| [OM-5 Mark II FILMLOOK presets from the card, OMKit 0.1.0](../capabilities/om5-ii-omkit-filmlook.md) | [Camera test · reported working](../evidence/om5-ii-omkit-loader.md), partial report | [OMKit](../projects/omkit.md#for-om5-ii), loader fw1100 (OMKit 0.1.0) | Published release |
-| [OM-5 Mark II code loaded from the card, OMKit loader](../capabilities/om5-ii-omkit-loader.md) | [Camera test · reported working](../evidence/om5-ii-omkit-loader.md), partial report | [OMKit](../projects/omkit.md#for-om5-ii), loader fw1100 (OMKit 0.1.0) | Published release |
-| [Mark II v0.2.0-alpha1 overall report](../capabilities/om5-ii-v020-alpha1-overall.md) | [Camera test · reported working](../evidence/om5-ii-v020-alpha1-owner.md), partial report<br>Contradicting: [Camera test · reported failure](../evidence/om5-ii-v020-alpha1-withdrawn.md) | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5-ii), v0.2.0-alpha1 | Published release |
-| [Mark II v0.2.0-alpha1 Black/White and split toning](../capabilities/om5-ii-v020-alpha1-tone.md) | [Camera test · reported working](../evidence/om5-ii-v020-alpha1-owner.md), partial report<br>Contradicting: [Camera test · reported failure](../evidence/om5-ii-v020-alpha1-withdrawn.md) | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5-ii), v0.2.0-alpha1 | Published release |
+| [Mark II alpha12 overall report](../capabilities/om5-ii-alpha12-overall.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/om5-ii-alpha12-owner.md), partial report | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5-ii), v0.1.0-alpha12 | Published release |
+| [OM-5 Mark II 1.1 English in the Japanese slot, resource-only r01](../capabilities/om5-ii-jp-english-r01.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/om5-ii-jp-english-r01.md), partial report | [OM-5 Mark II JP English research](../projects/om5-ii-jp-english.md#for-om5-ii), r01 resource-only (82aebb31…) | Research |
+| [OM-5 Mark II FILMLOOK presets from the card, OMKit 0.1.0](../capabilities/om5-ii-omkit-filmlook.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/om5-ii-omkit-loader.md), partial report | [OMKit](../projects/omkit.md#for-om5-ii), loader fw1100 (OMKit 0.1.0) | Published release |
+| [OM-5 Mark II code loaded from the card, OMKit loader](../capabilities/om5-ii-omkit-loader.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/om5-ii-omkit-loader.md), partial report | [OMKit](../projects/omkit.md#for-om5-ii), loader fw1100 (OMKit 0.1.0) | Published release |
+| [Mark II v0.2.0-alpha1 overall report](../capabilities/om5-ii-v020-alpha1-overall.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/om5-ii-v020-alpha1-owner.md), partial report<br>Contradicting: <span class="mark mark-fail"></span> [Camera test · reported failure](../evidence/om5-ii-v020-alpha1-withdrawn.md) | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5-ii), v0.2.0-alpha1 | Published release |
+| [Mark II v0.2.0-alpha1 Black/White and split toning](../capabilities/om5-ii-v020-alpha1-tone.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/om5-ii-v020-alpha1-owner.md), partial report<br>Contradicting: <span class="mark mark-fail"></span> [Camera test · reported failure](../evidence/om5-ii-v020-alpha1-withdrawn.md) | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5-ii), v0.2.0-alpha1 | Published release |
 
 </div>
 
 ### Other observations
 
-- **Camera test · reported failure** · [Mark II dev package 0565540a: flash failure, then intermittent boot loop](../evidence/om5-ii-dev0565-boot.md)
-- **Emulator test · reported working** · [Mark II image-store probe](../evidence/om5-ii-image-store-probe.md)
+- <span class="mark mark-fail"></span> **Camera test · reported failure** · [Mark II dev package 0565540a: flash failure, then intermittent boot loop](../evidence/om5-ii-dev0565-boot.md)
+- <span class="mark mark-emulator"></span> **Emulator test · reported working** · [Mark II image-store probe](../evidence/om5-ii-image-store-probe.md)
 
 ## Firmware and platform { #platform }
 

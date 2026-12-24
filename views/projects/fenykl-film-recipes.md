@@ -18,6 +18,11 @@ Film recipes on one button for the OM-D E-M10 Mark II.
 **Type:** mod · **Cameras:** [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [Jakob-zett](https://github.com/Jakob-zett)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Twelve recipes</li><li>One-button switching</li><li>Recipe name in the photo</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 Each press of a button moves to the next recipe, with colour, tone curve, grain and split toning set together. The recipe name shows in the viewfinder and can be saved in the photo.

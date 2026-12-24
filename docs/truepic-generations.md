@@ -3,7 +3,7 @@
 Find where your camera sits among 37 Olympus and OM SYSTEM Micro Four Thirds bodies, plus one compact, the TG-7. The list runs from the newest TruePic generation to the oldest, with newer bodies first within each group. Years refer to announcements.
 
 ![TruePic generations at a glance. X and IX have four bodies each, VIII, VII and VI have eight each, and V has five.](assets/truepic-generations.jpg)
-{ .hero-image }
+{ .hero-image .is-plain }
 
 Linked models have Atlas camera pages. Before sharing firmware, tools or research across models, check the exact camera and firmware version. A shared TruePic generation alone does not establish compatibility.
 

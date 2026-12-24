@@ -14,6 +14,11 @@ Find firmware mistakes on your computer before they reach the camera.
 **Type:** tool · **Cameras:** [OM-D E-M5 Mark III](#for-em5-iii) · **Maintained by** [nsud-dev](https://github.com/nsud-dev)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Checks before flashing</li><li>Self-test</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 It compares your build with your own stock 1.7 file and looks for 16 kinds of mistake that have stopped cameras from starting or made them hang.

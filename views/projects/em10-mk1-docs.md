@@ -14,6 +14,11 @@ Reference documents for the inside of the original OM-D E-M10.
 **Type:** research · **Cameras:** [OM-D E-M10 (Mark I)](#for-em10) · **Maintained by** [meukmachine](https://github.com/meukmachine)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Firmware reference</li><li>USB and Wi-Fi reference</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 The documents describe the update file, memory, tasks, classes, debug shell, USB commands, Wi-Fi interface, live view stream and settings files.

@@ -20,6 +20,11 @@ Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
 **Type:** mod · **Cameras:** [PEN E-PL3](#for-epl3), [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [leanderkuehnel0](https://github.com/leanderkuehnel0)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>MySet</li><li>Card-loaded plugins</li><li>Film looks</li><li>Looks fitted to Lightroom presets</li><li>Tone curves, grain and halation</li><li>Look name and manual lens data in EXIF</li></ul><p>and 5 more</p></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 fovea started as a fork of fenykl by Josef Gajdusek (atx), taken on 2026-10-28 while fenykl still supported the E-PL3. fenykl dropped the E-PL3 on 2026-11-18 and kept the E-M10 Mark II; fovea made the E-PL3 on body firmware 1.6 its main target, added film simulation and renamed the project on 2026-11-26.

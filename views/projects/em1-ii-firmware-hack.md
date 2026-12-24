@@ -21,6 +21,11 @@ A red frame around the screen while the E-M1 Mark II records.
 **Type:** mod · **Cameras:** [OM-D E-M1 Mark II](#for-em1-ii) · **Maintained by** [muen-labs](https://github.com/muen-labs)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Red recording frame</li><li>English labels for EM12 Firmware</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 The recommended build takes version 2 of em1II-final-mod and adds a thin red border that appears on its own while a movie is being recorded.

@@ -22,6 +22,11 @@ Colour, dynamic range and handheld stacking for the PEN E-P7.
 **Type:** mod · **Cameras:** [PEN E-P7](#for-ep7) · **Latest release:** [ep7hsl-052 (pre-release)](https://github.com/JDui/oly_fw_analysis_ep7/releases/tag/ep7hsl-052), 12 Dec 2026 · **Maintained by** [JDui](https://github.com/JDui)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Hue, strength and lightness wheel</li><li>Flash link</li><li>Automatic dynamic range</li><li>Handheld stacking</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 The stock colour wheel changes only strength. This one also changes the hue and lightness of each colour, saved with COLOR 1 to 4.

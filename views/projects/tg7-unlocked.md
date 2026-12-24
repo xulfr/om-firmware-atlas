@@ -21,6 +21,11 @@ Full manual exposure for the Tough TG-7.
 **Type:** mod · **Cameras:** [Tough TG-7](#for-tg7) · **Maintained by** [norcms](https://github.com/norcms)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Manual exposure</li><li>Lasting focus peaking</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 The A position on the dial becomes M, so you can set the aperture, shutter speed and ISO yourself. Aperture priority is no longer there.

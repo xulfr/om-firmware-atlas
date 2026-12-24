@@ -17,6 +17,11 @@ English menus on a Japanese-market OM-5 Mark II, by changing only its language r
 **Type:** research · **Cameras:** [OM-5 Mark II](#for-om5-ii) · **Maintained by** [aabramovsky](https://github.com/aabramovsky)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>English menus in the Japanese slot</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 Japanese-market OM-5 Mark II bodies show their menus in Japanese. This research found that the official 1.1 update already contains the English text, and builds a replacement for the language component only (component 0101). The Japanese language slot is pointed at an English-based table, keeping the original Japanese font. No program code and no region setting is changed.

@@ -16,6 +16,11 @@ Extra screen layers and crash checks for om-emu, as patch files.
 **Type:** tool · **Cameras:** [OM-D E-M5 Mark III](#for-em5-iii) · **Maintained by** [nsud-dev](https://github.com/nsud-dev)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Screen drawing</li><li>Start-up and memory checks</li><li>Kernel and bus checks</li><li>Second and third processor cores</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 Eleven small patches to om-emu, the emulator by the om-emu contributors. They ship as git diff files with an apply script and om-emu's MIT notice. There is no fork. Four patches add drawing, such as the 32-bit layer the vector GPU draws into and a still picture under the overlays. Seven add optional checks that are off by default.

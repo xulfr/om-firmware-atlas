@@ -23,6 +23,11 @@ Film simulations, interval shooting, focus peaking and a level gauge for the PEN
 **Type:** mod · **Cameras:** [PEN E-PM2](#for-epm2) · **Latest release:** [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11), 11 Dec 2026 · **Maintained by** [cfu288](https://github.com/cfu288)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Mysets on Fn and the top menu</li><li>Film simulations</li><li>Interval shooting</li><li>Level gauge</li><li>Focus peaking</li><li>Lowest S/S Setting for ISO Auto</li></ul><p>and 8 more</p></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 EPM2Mod is a firmware mod for the Olympus PEN E-PM2 (2012). It loads film simulations such as Portra, Ektachrome and Velvia into the art-filter entries, and adds interval shooting up to 240 frames, a level gauge, focus peaking, a lowest shutter speed for ISO Auto and spot metering at the AF point. In playback, Light Box shows two photos side by side, and ART BKT in RAW Data Edit develops one RAW in several film simulations.

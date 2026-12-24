@@ -21,6 +21,11 @@ Clean HDMI video from the OM-D E-M10 Mark III.
 **Type:** mod · **Cameras:** [OM-D E-M10 Mark III](#for-em10-iii) · **Maintained by** [adrian3](https://github.com/adrian3)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>No full-battery icon</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 The E-M10 Mark III always draws a battery icon into its HDMI picture. This change makes the full-battery icon see-through, so a camera used as a webcam on external power shows a clean picture.

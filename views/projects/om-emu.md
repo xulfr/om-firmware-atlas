@@ -15,6 +15,11 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 **Type:** emulator · **Cameras:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M10 Mark IV](#for-em10-iv), [OM-D E-M10 Mark II](#for-em10-ii), [OM-D E-M1 Mark III](#for-em1-iii), [OM-D E-M5 Mark III](#for-em5-iii) · **Maintained by** [flatpanda](https://github.com/flatpanda)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Browser player</li><li>Patch overlays</li><li>Caduceus release checks</li><li>Scripted sessions and debug API</li><li>Native card file system</li><li>Lens models</li></ul><p>and 1 more</p></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 OM-Emu is a lab that runs Olympus and OM SYSTEM camera firmware outside the camera. It emulates the camera's processor and the devices its screens depend on, then runs the firmware's own menus and camera application. You can try it in your browser: you supply the official firmware file, and nothing is uploaded.

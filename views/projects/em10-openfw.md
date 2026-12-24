@@ -14,6 +14,11 @@ An open firmware experiment for the original OM-D E-M10, on a computer only.
 **Type:** research · **Cameras:** [OM-D E-M10 (Mark I)](#for-em10) · **Latest release:** [v0.0.1-dev (pre-release)](https://github.com/CoralHymn/EM10-OpenFW/releases/tag/v0.0.1-dev), 20 Dec 2026 · **Maintained by** [CoralHymn](https://github.com/CoralHymn)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Minimal open firmware</li><li>Camera demo</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 The project writes its own minimal firmware and its own emulator for the camera's processor. A demo runs preview, focus, capture and playback with a made-up sensor.

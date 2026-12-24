@@ -19,6 +19,11 @@ A film darkroom inside the OM-3, with a film box and a browser workbench.
 **Type:** mod · **Cameras:** [OM-3](#for-om3), [PEN E-P1](#for-ep1) · **Latest release:** [v0.8.0 (pre-release)](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0), 14 Dec 2026 · **Maintained by** [SengokuCola](https://github.com/SengokuCola)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Physical films</li><li>Film box</li><li>Sensor-shift composites</li><li>Date stamp</li><li>LookLab</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 Most film looks change the finished JPEG. The physical films here start from the 12-bit RAW data and model film layers, grain and halation, then save a 20 megapixel JPEG in the camera. Looks from the Caduceus film list still work beside them.

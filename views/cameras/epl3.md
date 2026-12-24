@@ -64,7 +64,7 @@ Each result belongs to the project and build in its row. An emulator run does no
 
 | Finding | Tested | Project and build | Available as |
 |---|---|---|---|
-| [E-PL3 code loaded from the card, fovea loader](../capabilities/epl3-fovea-loader.md) | [Camera test · reported working](../evidence/epl3-fovea-loader.md), partial report | [fovea](../projects/fovea.md#for-epl3), fovea-loader (epl3/fovea-loader v3, FNL2 header) | Experimental branch |
+| [E-PL3 code loaded from the card, fovea loader](../capabilities/epl3-fovea-loader.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/epl3-fovea-loader.md), partial report | [fovea](../projects/fovea.md#for-epl3), fovea-loader (epl3/fovea-loader v3, FNL2 header) | Experimental branch |
 
 </div>
 

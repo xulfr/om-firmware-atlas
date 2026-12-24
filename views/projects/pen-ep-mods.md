@@ -19,6 +19,11 @@ Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
 **Type:** mod · **Cameras:** [PEN E-P1](#for-ep1), [PEN E-P2](#for-ep2), [PEN E-P3](#for-ep3) · **Latest release:** [e-p1-v2.6](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6), 8 Dec 2026 · **Maintained by** [Ilia](https://github.com/Ilia)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Stabiliser off</li><li>Film looks</li><li>Focus peaking and zebra</li><li>5:4, 21:9 and XPan formats</li><li>Portra 400 look</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 The main use is a body whose stabiliser has failed: these builds do not start it, which removes the blinking icon and gives sharp photos. The E-P2 and E-P3 builds switch stabilisation off for good, so they are only for a broken one. On the E-P1, versions 2.5 and later follow the camera's own stabiliser setting.

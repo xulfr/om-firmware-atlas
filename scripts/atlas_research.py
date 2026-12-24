@@ -5,13 +5,13 @@ import re
 
 from atlas_core import GENERATED, link, slug
 from atlas_markup import (MOD_KINDS, camera_names, cell, draft_pill, filter_bar, label, nice_date,
-                          observation_heading, page_link, plural, record_link, ref_status_cell, shares_firmware, short_name,
+                          observation_heading, page_link, plural, record_link, ref_status_cell, result_mark, shares_firmware, short_name,
                           symptom_index, trait_rows, trait_title, trait_value, view_path)
 from atlas_pages import project_card
 
 
 def news(catalogue):
-    """Dated entries for What's new: (date, kind, Markdown-ready title, link target or record, camera IDs, detail)."""
+    """Dated entries for What's new: (date, kind, Markdown-ready title, link target or record, camera IDs, detail). A test also has its result mark."""
     records, entries = catalogue.records, []
     for release in catalogue.of_type("release"):
         if not release.get("removed_upstream"):
@@ -21,7 +21,7 @@ def news(catalogue):
     for row in catalogue.of_type("evidence"):
         if row["method"] != "upstream-description":
             entries.append(dict(date=row["reported_on"], kind="Test result", title=row["title"], record=row,
-                                camera_ids=[row["camera_id"]] if row["camera_id"] else [], detail=observation_heading(row), id=row["id"]))
+                                camera_ids=[row["camera_id"]] if row["camera_id"] else [], detail=observation_heading(row), mark=result_mark(row) + " ", id=row["id"]))
     notes = {}
     for row in catalogue.of_type("source"):
         if row["source_kind"] == "github-file" and row.get("upstream_repo"):
@@ -56,7 +56,7 @@ def whats_new(catalogue):
             month = entry["date"][:7]
             text += f'<div data-filter-group markdown="1">\n\n## {month_name(entry["date"])}\n\n| Date | What | Kind | Camera |\n|---|---|---|---|\n'
         target = entry.get("url") or page_link(path, entry["record"])
-        text += (f"| {nice_date(entry['date']).rsplit(' ', 1)[0]} | [{cell(entry['title'])}]({target})<br>{cell(entry['detail'])} | "
+        text += (f"| {nice_date(entry['date']).rsplit(' ', 1)[0]} | [{cell(entry['title'])}]({target})<br>{entry.get('mark', '')}{cell(entry['detail'])} | "
                  f"{entry['kind']} | {camera_names(records, entry['camera_ids'])} |\n")
     return text + "\n</div>\n\n</div>\n"
 
@@ -69,7 +69,7 @@ def recent_news(catalogue, origin, limit=6):
             shown[entry["kind"]] += 1
             target = entry.get("url") or page_link(origin, entry["record"])
             scope = camera_names(catalogue.records, entry["camera_ids"][:3])
-            detail = f" · {entry['detail']}" if entry["kind"] == "Test result" else ""
+            detail = f" · {entry['mark']}{entry['detail']}" if entry["kind"] == "Test result" else ""
             lines.append(f"- [{cell(entry['title'])}]({target}) · {entry['kind']}{detail} · "
                          + (f"{scope} · " if scope else "") + nice_date(entry["date"]))
     return "\n".join(lines)
@@ -91,7 +91,7 @@ def library(catalogue):
     text += "## Tests and observations { #tests }\n\nWhat one person saw on one build, on a camera, in an emulator or in the code.\n\n"
     text += "| Observation | Result | Camera | Date |\n|---|---|---|---|\n"
     for row in sorted(catalogue.of_type("evidence"), key=lambda r: (r["reported_on"], r["id"]), reverse=True):
-        text += f"| {record_link(path, row)}{draft_pill(row)} | {observation_heading(row)} | {camera(row)} | {nice_date(row['reported_on'])} |\n"
+        text += f"| {record_link(path, row)}{draft_pill(row)} | {result_mark(row)} {observation_heading(row)} | {camera(row)} | {nice_date(row['reported_on'])} |\n"
     text += ('\n</div>\n\n<div data-filter-group data-kind="Claim" markdown="1">\n\n## Claims { #claims }\n\n'
              "What a project says one build does on one camera, with the tests that support or contradict it.\n\n"
              "| Claim | Project and build | Camera | Tests |\n|---|---|---|---|\n")

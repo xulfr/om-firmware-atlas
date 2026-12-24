@@ -22,6 +22,11 @@ The widest set of extras for the OM-D E-M1 Mark II.
 **Type:** mod · **Cameras:** [OM-D E-M1 Mark II](#for-em1-ii) · **Latest release:** [v1.5.2](https://github.com/jinl1874/em12-firmware/releases/tag/v1.5.2), 18 Dec 2026 · **Maintained by** [jinl1874](https://github.com/jinl1874)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>XPan 65:24</li><li>12-colour wheel</li><li>Looks on a button</li><li>Shutter sounds</li><li>Digital crop and AF-ON</li><li>Movie tools</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 Version 1.5.2 brings the project's earlier work together: a 12-colour wheel, a 65:24 XPan format, eight looks from the SD card switched with one button, nine shutter sounds for the electronic shutter and digital crop from 1.2x to 2x.

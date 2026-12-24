@@ -14,6 +14,11 @@ A deep look inside the original OM-D E-M10, with plugins that load from the SD c
 **Type:** research · **Cameras:** [OM-D E-M10 (Mark I)](#for-em10) · **Maintained by** [cmdada](https://github.com/cmdada)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>SD card plugins</li><li>Capture plugins</li><li>System emulator</li><li>Open kernel</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 The notes cover memory, start-up, the operating system, USB, Wi-Fi, movies, focus, menus and what a firmware update really writes.

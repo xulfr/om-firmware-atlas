@@ -14,6 +14,11 @@ A reference map of the PEN E-PL3 firmware that anyone can check.
 **Type:** research · **Cameras:** [PEN E-PL3](#for-epl3) · **Maintained by** [sympho-ru](https://github.com/sympho-ru)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Firmware map</li><li>Checker</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 Every published range has a position and a hash, so you can confirm it against your own copy of the official file. No firmware is included.

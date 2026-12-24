@@ -19,6 +19,11 @@ Focus peaking for the PEN E-PL2.
 **Type:** mod · **Cameras:** [PEN E-PL2](#for-epl2) · **Latest release:** [v0.1.0-beta.3 (pre-release)](https://github.com/citymacro/epl2-mod/releases/tag/v0.1.0-beta.3), 19 Dec 2026 · **Maintained by** [citymacro](https://github.com/citymacro)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Focus peaking</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 Coloured lines mark sharp edges while you turn the focus ring, in normal and magnified view. Two new rows in Custom Menu A set the strength and colour.
