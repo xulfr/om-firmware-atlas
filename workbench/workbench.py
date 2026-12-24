@@ -2,6 +2,8 @@
 """OM firmware research workbench: reproducible Ghidra analysis, exports and indexes for Atlas firmware.
 
     python workbench/workbench.py targets                       what the Atlas covers and what is set up here
+    python workbench/workbench.py doctor                        what this computer has and what is missing
+    python workbench/workbench.py setup --research-only         public research only: no firmware or Ghidra
     python workbench/workbench.py setup --camera "OM-5 Mark II" --camera OM-3
                                                                  restore from the private cache if authorised,
                                                                  otherwise acquire, analyse and export afresh;

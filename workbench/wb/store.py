@@ -19,6 +19,7 @@ import sqlite3
 from . import catalog
 from .common import WorkbenchError, read_json
 
+LAYOUT = 2  # raise when load_firmware stores something new: exports are then loaded again
 PRIVATE_SCHEMA = """
 CREATE TABLE IF NOT EXISTS firmware(id TEXT PRIMARY KEY, camera TEXT, stock_sha256 TEXT, program_sha256 TEXT,
   runtime_base TEXT, functions INT, decompiled INT, analysis_key TEXT, export_meta TEXT);
@@ -35,6 +36,9 @@ CREATE INDEX IF NOT EXISTS strings_value ON strings(value);
 CREATE VIRTUAL TABLE IF NOT EXISTS strings_fts USING fts5(fw UNINDEXED, addr UNINDEXED, value);
 CREATE VIRTUAL TABLE IF NOT EXISTS decomp USING fts5(fw UNINDEXED, addr UNINDEXED, name, code,
   tokenize="unicode61 tokenchars '_'");
+CREATE TABLE IF NOT EXISTS data_refs(fw TEXT, address INT, function INT);
+CREATE INDEX IF NOT EXISTS data_refs_address ON data_refs(fw, address);
+CREATE TABLE IF NOT EXISTS layout(fw TEXT PRIMARY KEY, version INT);
 CREATE TABLE IF NOT EXISTS ranges(fw TEXT, start INT, end INT, function INT);
 CREATE INDEX IF NOT EXISTS ranges_start ON ranges(fw, start);
 CREATE TABLE IF NOT EXISTS atlas_links(fw TEXT, addr INT, function INT, record_id TEXT, category TEXT, title TEXT,
@@ -50,7 +54,10 @@ CREATE TABLE IF NOT EXISTS mentions(repo TEXT, revision TEXT, path TEXT, line IN
   cameras TEXT, scope TEXT);
 CREATE INDEX IF NOT EXISTS mentions_address ON mentions(address);
 CREATE TABLE IF NOT EXISTS repositories(repo TEXT PRIMARY KEY, revision TEXT, indexed_at TEXT, files INT,
-  licence TEXT);
+  licence TEXT, key TEXT);
+CREATE TABLE IF NOT EXISTS address_map(repo TEXT, revision TEXT, model TEXT, name TEXT, file TEXT, ref INT, address INT);
+CREATE INDEX IF NOT EXISTS address_map_address ON address_map(file, address);
+CREATE INDEX IF NOT EXISTS address_map_ref ON address_map(repo, ref);
 """
 
 
@@ -82,11 +89,11 @@ def load_firmware(ws, slug, export_dir, inventory, state):
         raise WorkbenchError('%s: no export to index' % slug)
     db = connect(ws.private_index(), PRIVATE_SCHEMA)
     with db:
-        for table in ('functions', 'ranges', 'calls', 'strings', 'atlas_links'):
+        for table in ('functions', 'ranges', 'data_refs', 'calls', 'strings', 'atlas_links'):
             db.execute('DELETE FROM %s WHERE fw=?' % table, (slug,))
         db.execute('DELETE FROM strings_fts WHERE fw=?', (slug,))
         db.execute('DELETE FROM decomp WHERE fw=?', (slug,))
-        rows, ranges = [], []
+        rows, ranges, data = [], [], []
         with open(export_dir / 'functions.jsonl', encoding='utf-8') as handle:
             for line in handle:
                 r = json.loads(line)
@@ -96,8 +103,12 @@ def load_firmware(ws, slug, export_dir, inventory, state):
                 # exports from before "body" give only the outer extent of a split function
                 ranges.extend((slug, _int(a), _int(b), _int(r['addr'])) for a, b in
                               r.get('body') or [(r['addr'], r.get('end') or r['addr'])])
+                data.extend((slug, _int(a), _int(r['addr'])) for a in r.get('data_refs', []) + r['strings']
+                            if re.fullmatch('0x[0-9a-f]+', a))  # not stack slots, which older exports list too
         db.executemany('INSERT INTO functions VALUES (%s)' % ','.join('?' * 14), rows)
         db.executemany('INSERT INTO ranges VALUES (?,?,?,?)', ranges)
+        db.executemany('INSERT INTO data_refs VALUES (?,?,?)', data)
+        db.execute('INSERT OR REPLACE INTO layout VALUES (?,?)', (slug, LAYOUT))
 
         def calls():
             with open(export_dir / 'calls.jsonl', encoding='utf-8') as handle:
@@ -155,7 +166,8 @@ def is_current(ws, slug):
     if not ws.private_index().is_file():
         return False
     db = connect(ws.private_index(), PRIVATE_SCHEMA)
-    row = db.execute('SELECT export_meta FROM firmware WHERE id=?', (slug,)).fetchone()
+    row = db.execute('SELECT export_meta FROM firmware JOIN layout ON fw=id WHERE id=? AND version=?',
+                     (slug, LAYOUT)).fetchone()
     db.close()
     return bool(row) and json.loads(row[0]) == read_json(ws.analysis_dir(slug) / 'export/meta.json')
 
@@ -196,8 +208,9 @@ def public_db(ws, create=False):
     if not path.is_file() and not create:
         raise WorkbenchError('no public research index yet: run `workbench.py index`')
     db = connect(path, PUBLIC_SCHEMA)
-    if 'scope' not in {row[1] for row in db.execute('PRAGMA table_info(mentions)')}:
-        db.execute('ALTER TABLE mentions ADD COLUMN scope TEXT')  # empty until the repository is re-indexed
+    for table, column in (('mentions', 'scope'), ('repositories', 'key')):  # empty until re-indexed
+        if column not in {row[1] for row in db.execute('PRAGMA table_info(%s)' % table)}:
+            db.execute('ALTER TABLE %s ADD COLUMN %s TEXT' % (table, column))
     return db
 
 

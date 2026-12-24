@@ -301,11 +301,11 @@ Everything the Atlas cites, at the version it read.
 | [OM-1 processor roles](../sources/emu.cores.md) | flatpanda/om-emu | 2 Dec 2026 |
 | [OM-Emu architecture](../sources/emu.architecture.md) | flatpanda/om-emu | 23 Dec 2026 |
 | [OM-Emu camera table](../sources/emu.models.md) | flatpanda/om-emu | 23 Dec 2026 |
+| [OM-Emu firmware file digests](../sources/emu.blobs.md) | flatpanda/om-emu | 23 Dec 2026 |
 | [OM-Emu MCP server](../sources/emu.mcp.md) | flatpanda/om-emu | 23 Dec 2026 |
 | [OM-Emu model check on 19 November](../sources/emu.modelcheck-nov19.md) | flatpanda/om-emu | 20 Nov 2026 |
 | [OM-Emu overview (current)](../sources/emu.readme-current.md) | flatpanda/om-emu | 23 Dec 2026 |
 | [OM-Emu scope](../sources/emu.readme.md) | flatpanda/om-emu | 23 Dec 2026 |
-| [OM-Emu stock file hashes](../sources/emu.blobs.md) | flatpanda/om-emu | 23 Dec 2026 |
 | [OM-Emu study of Caduceus OM-3](../sources/emu.caduceus-om3.md) | flatpanda/om-emu | 23 Dec 2026 |
 | [Caduceus for E-M10 Mark IV address map, E140 1.1](../sources/cem10iv.address-map.md) | hessius/Caduceus-EM10IV | 23 Dec 2026 |
 | [Caduceus for E-M10 Mark IV hardware test log](../sources/cem10iv.hardware.md) | hessius/Caduceus-EM10IV | 23 Dec 2026 |
