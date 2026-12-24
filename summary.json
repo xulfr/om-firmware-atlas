@@ -12,15 +12,7 @@
   },
   "project.caduceus-em5-ii": {
    "gone_releases": [],
-   "new_releases": [
-    {
-     "confirmed": true,
-     "date": "2026-12-23",
-     "prerelease": true,
-     "tag": "v1.2.0-alpha.2",
-     "url": "https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0-alpha.2"
-    }
-   ]
+   "new_releases": []
   },
   "project.caduceus-ep7": {
    "gone_releases": [],
@@ -88,22 +80,7 @@
   },
   "project.em12-firmware": {
    "gone_releases": [],
-   "new_releases": [
-    {
-     "confirmed": true,
-     "date": "2026-12-22",
-     "prerelease": false,
-     "tag": "v1.6.0",
-     "url": "https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.0"
-    },
-    {
-     "confirmed": true,
-     "date": "2026-12-21",
-     "prerelease": true,
-     "tag": "v1.6.0-alpha",
-     "url": "https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.0-alpha"
-    }
-   ]
+   "new_releases": []
   },
   "project.em1x-stage13": {
    "gone_releases": [],
@@ -1275,7 +1252,7 @@
   },
   "source.em12-firmware.v160": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "7dd9f8c79ce75b2fe1d4142200687861df1ec5e0",
+   "observed_revision": "eec0e3267b9c1fa490a57a0e7b8d7f1bfa2d295f",
    "state": "file-unchanged"
   },
   "source.em1dualis.guide": {
@@ -1361,7 +1338,7 @@
   "source.em1m3.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "7dbc7d6c67827a67fe28e86ff48fc2bb8b529fe6",
-   "state": "file-changed"
+   "state": "file-unchanged"
   },
   "source.em1m3.readme-1221": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
@@ -1901,17 +1878,17 @@
   "source.emu.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "23d35f9939ff1b87a31721d43e4209b103503dfc",
-   "state": "file-changed"
+   "state": "file-unchanged"
   },
   "source.emu.readme-current": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "23d35f9939ff1b87a31721d43e4209b103503dfc",
-   "state": "file-changed"
+   "state": "file-unchanged"
   },
   "source.ep7.bodies": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "7303b18868addb3405e26ce94d7e45cc64306b5a",
-   "state": "file-changed"
+   "state": "file-unchanged"
   },
   "source.ep7.changelog": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
@@ -1931,7 +1908,7 @@
   "source.ep7.look-v4": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "7303b18868addb3405e26ce94d7e45cc64306b5a",
-   "state": "file-changed"
+   "state": "file-unchanged"
   },
   "source.ep7.panel": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
