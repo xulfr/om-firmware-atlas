@@ -14,4 +14,4 @@ Corrects the dark Tri-X look and expands the online film comparison.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-22.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 22 Nov 2026.

@@ -236,6 +236,7 @@ records:
     - camera.om1
     - camera.om1-ii
     status: testing
+    themes: [subject-detection]
     since: dbv0.5.0.a
     source_ref: source.db.readme050
   - name: OM-5 Mark II interface port
@@ -250,6 +251,7 @@ records:
     - camera.em1-ii
     - camera.em5-ii
     status: beta
+    themes: [screens]
     since: dbv0.5.0.a
     source_ref: source.db.readme050
   - name: Back to Film
@@ -259,6 +261,7 @@ records:
     - camera.om5-ii
     - camera.om5
     status: beta
+    themes: [film-looks]
     since: dbv0.4.8a
     source_ref: source.db.readme050
   - name: Infrared red-blue swap
@@ -276,6 +279,7 @@ records:
     - camera.em5
     - camera.epl8
     status: beta
+    themes: [infrared]
     since: dbv0.5.0.a
     source_ref: source.db.readme050
   - name: Panasonic aperture rings
@@ -300,6 +304,7 @@ records:
     - camera.em5-ii
     - camera.epl8
     status: beta
+    themes: [lenses]
     since: null
     source_ref: source.db.readme050
     capability_id: capability.om5-db-aperture
@@ -312,6 +317,7 @@ records:
     - camera.om1
     - camera.om1-ii
     status: beta
+    themes: [languages]
     since: null
     source_ref: source.db.releases
   - name: Quasi-LUT and DBLink
@@ -333,6 +339,7 @@ records:
     - camera.om1
     - camera.om1-ii
     status: beta
+    themes: [own-looks, film-looks]
     since: dbv0.4.1
     source_ref: source.db.readme050
   - name: Film grain in Quasi LUT
@@ -346,6 +353,7 @@ records:
     - camera.em1-iii
     - camera.ep7
     status: beta
+    themes: [grain-and-glow]
     since: dbv0.4.8
     source_ref: source.db.catalog048
   - name: Flash/drive and AF/metering buttons on the dials
@@ -355,6 +363,7 @@ records:
     - camera.om5-ii
     - camera.om5
     status: beta
+    themes: [controls]
     since: dbv0.4.7
     source_ref: source.db.catalog047
   - name: Focus stacking with any lens
@@ -373,6 +382,7 @@ records:
     - camera.em5-iii
     - camera.em5-ii
     status: beta
+    themes: [focus-stacking]
     since: dbv0.4.6
     source_ref: source.db.readme050
   - name: New user interface on the E-M1 Mark III
@@ -381,6 +391,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: beta
+    themes: [screens]
     since: dbv0.4.6
     source_ref: source.db.release046
   - name: OM-1 Mark II features on the OM-1
@@ -395,6 +406,7 @@ records:
     camera_ids:
     - camera.om1
     status: beta
+    themes: [bursts]
     since: null
     source_ref: source.db.releases
   - name: 5 GHz hotspot and shutter sound
@@ -423,6 +435,7 @@ records:
     - camera.em1-iii
     - camera.ep7
     status: beta
+    themes: [exposure]
     since: dbv0.4.2
     source_ref: source.db.readme050
   - name: Film camera viewfinder
@@ -437,6 +450,8 @@ records:
     - camera.om5
     - camera.om5-ii
     source_ref: source.db.readme050
+    themes:
+    - screens
   - name: Panasonic Sync IS test
     status: testing
     since: dbv0.5.0.a
@@ -449,6 +464,9 @@ records:
     - camera.om5
     - camera.om5-ii
     source_ref: source.db.readme050
+    themes:
+    - stabilisation
+    - lenses
   - name: Any function on any button
     status: beta
     since: dbv0.5.0.a
@@ -465,6 +483,8 @@ records:
     - camera.em10-iv
     - camera.ep7
     source_ref: source.db.readme050
+    themes:
+    - controls
   - name: Battery percentage
     status: beta
     since: dbv0.5.0.a
@@ -476,6 +496,8 @@ records:
     - camera.em10-iv
     - camera.ep7
     source_ref: source.db.readme050
+    themes:
+    - screens
   - name: Slowest shutter speed for ISO-Auto
     status: beta
     since: dbv0.5.0.a
@@ -487,3 +509,5 @@ records:
     - camera.em10-ii
     - camera.em10
     source_ref: source.db.readme050
+    themes:
+    - exposure

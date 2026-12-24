@@ -14,4 +14,4 @@ The one roadmap from 2026-12-06 (owner): Caduceus Studio on OMKit, full screen f
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 23 Dec 2026.

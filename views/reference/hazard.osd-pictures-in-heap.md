@@ -7,7 +7,7 @@ A picture descriptor pointing into a patch code tail blanked the rest of the OM-
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [om3 firmware 1.1, build 1100](../firmware/om3-1100.md) · **Cameras:** [OM SYSTEM OM-3](../cameras/om3.md)
+**Build:** [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100) · **Cameras:** [OM SYSTEM OM-3](../cameras/om3.md)
 
 Every picture the camera has shown points into the heap (0xa2...). OM-Emu draws from either address, so no emulator test catches this.
 
@@ -25,4 +25,4 @@ Every picture the camera has shown points into the heap (0xa2...). OM-Emu draws 
 
 - [OM-3 note: dial label per page](../sources/om3.note-dial-label.md)
 
-[Canonical record](../../records/reference/hazards-om3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/reference/hazards-om3.yaml) · Last reviewed 23 Dec 2026.

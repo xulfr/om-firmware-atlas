@@ -14,4 +14,4 @@ Features of version 132, the colour wheel, the look pack builder and in-browser 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Last reviewed 23 Dec 2026.

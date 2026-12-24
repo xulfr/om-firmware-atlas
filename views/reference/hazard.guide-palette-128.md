@@ -7,7 +7,7 @@ On the OM-3 an index of 128 or more wraps round to index and 0x7f.
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [om3 firmware 1.1, build 1100](../firmware/om3-1100.md) · **Cameras:** [OM SYSTEM OM-3](../cameras/om3.md)
+**Build:** [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100) · **Cameras:** [OM SYSTEM OM-3](../cameras/om3.md)
 
 Applies to the guide layer the row pages draw on.
 
@@ -25,4 +25,4 @@ Applies to the guide layer the row pages draw on.
 
 - [OM-3 note: guide palette limit](../sources/om3.note-palette.md)
 
-[Canonical record](../../records/reference/hazards-om3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/reference/hazards-om3.yaml) · Last reviewed 23 Dec 2026.

@@ -9,7 +9,7 @@ Exact ID: `camera.em5-iii`. Codes: E137. [Human status view](../../../views/came
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [em5-iii.yaml](../../../records/cameras/em5-iii.yaml) | Identity and aliases | 626 | ~157 |
-| [em5-iii-1700.yaml](../../../records/firmware/em5-iii/em5-iii-1700.yaml) | E-M5 Mark III firmware 1.7, build 1700 | 682 | ~171 |
+| [em5-iii-1700.yaml](../../../records/firmware/em5-iii/em5-iii-1700.yaml) | OM-D E-M5 Mark III firmware 1.7 | 675 | ~169 |
 
 ## Existing project homes
 

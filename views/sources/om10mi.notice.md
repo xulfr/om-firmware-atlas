@@ -14,4 +14,4 @@ What the repository does and does not contain, its licences and the references t
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Last reviewed 23 Dec 2026.

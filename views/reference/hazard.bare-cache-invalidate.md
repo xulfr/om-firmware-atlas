@@ -7,7 +7,7 @@ Discarding the data cache without writing it back can lose other pending writes.
 **Category:** hazard · <span class="pill pill-planned">Single source</span>
 { .facts }
 
-**Build:** [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md), [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Cameras:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md), [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
+**Build:** [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100), [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Cameras:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md), [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
 
 The call is at 0x608442e6 on the OM-5 Mark II 1.1 and 0x61206a60 on the E-M5 III 1.7. On the OM-5 Mark II use the clean and invalidate at 0x60844232 instead.
 
@@ -25,4 +25,4 @@ The call is at 0x608442e6 on the OM-5 Mark II 1.1 and 0x61206a60 on the E-M5 III
 
 - [Gotchas](../sources/em5n.gotchas.md)
 
-[Canonical record](../../records/reference/hazards-sections.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/reference/hazards-sections.yaml) · Last reviewed 23 Dec 2026.

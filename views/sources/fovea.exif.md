@@ -14,4 +14,4 @@ What a lens without contacts leaves in EXIF and the plugin's manual lens and fil
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fovea.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/fovea.yaml) · Last reviewed 6 Dec 2026.

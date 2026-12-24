@@ -9,7 +9,7 @@ Exact ID: `camera.em5`. Codes: E097. [Human status view](../../../views/cameras/
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [em5.yaml](../../../records/cameras/em5.yaml) | Identity and aliases | 428 | ~107 |
-| [em5-2300.yaml](../../../records/firmware/em5/em5-2300.yaml) | E-M5 firmware 2.3, build 2300 | 544 | ~136 |
+| [em5-2300.yaml](../../../records/firmware/em5/em5-2300.yaml) | OM-D E-M5 firmware 2.3 | 537 | ~135 |
 
 ## Existing project homes
 

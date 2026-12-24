@@ -5,31 +5,42 @@
 Model E139
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/em1-iii.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
+On this page: [E-M1 Mark III Mod Builder](#em1-iii-mod-builder) · [db firmware / om-c-firmware](#db-firmware)
+{ .page-jumps }
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
+- **Check the model.** These mods are for the OM-D E-M1 Mark III only. The [OM-D E-M1](em1.md) and [OM-D E-M1 Mark II](em1-ii.md) are different cameras.
+- **Check the firmware.** The mods below start from official firmware 1.6. Your camera's settings show its version.
+
+
 <section class="model-panel" markdown="1">
 
 ## E-M1 Mark III Mod Builder { #em1-iii-mod-builder }
 
-Highlight and Shadow per picture mode, 2:1 aspect, Panorama 65:24.
-
-**mod-builder-1.38** · Stock firmware 1.6
+**mod-builder-1.38**, 20 Dec 2026 · For official firmware 1.6
 { .release-scope }
-
-No camera test recorded for this release.
 
 Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
 { .release-warning }
 
 [Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38)
+
+**What you get**
+
+- **Highlight and Shadow per picture mode.** Each picture mode and art filter keeps its own shadow, midtone and highlight values, which survive a power cycle. The author reports it working on the camera on 2026-12-18. The Diorama filter is left out.
+- **2:1 aspect.** A 2:1 aspect (5184 x 2592) that could be built instead of XPAN 65:24. The release notes report it camera-tested. Removed from the builder in mod-builder-1.34; last offered in 1.33.
+- **Panorama 65:24.** Replaces the 7:6 aspect with 65:24 in the menu, live-view frame, AF areas and raw frame. Worked on the camera (1.5 build). From mod-builder-1.21 it includes the XPAN icons as one option.
+- [17 more features](../projects/em1-iii-mod-builder.md#features)
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -37,14 +48,6 @@ Unofficial firmware builder; flashing modified firmware is at your own risk, and
 - **Going back to stock.** Build again in the app with no changes ticked, then update the camera from the card the same way. [Steps for going back](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md#install-on-the-camera)
 
 </div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Highlight and Shadow per picture mode.** Each picture mode and art filter keeps its own shadow, midtone and highlight values, which survive a power cycle. The author reports it working on the camera on 2026-12-18. The Diorama filter is left out.
-- **2:1 aspect.** A 2:1 aspect (5184 x 2592) that could be built instead of XPAN 65:24. The release notes report it camera-tested. Removed from the builder in mod-builder-1.34; last offered in 1.33.
-- **Panorama 65:24.** Replaces the 7:6 aspect with 65:24 in the menu, live-view frame, AF areas and raw frame. Worked on the camera (1.5 build). From mod-builder-1.21 it includes the XPAN icons as one option.
-
-</details>
 
 [Full project details](../projects/em1-iii-mod-builder.md#for-em1-iii)
 
@@ -56,15 +59,22 @@ Unofficial firmware builder; flashing modified firmware is at your own risk, and
 
 v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter, the aperture ring and a 5 GHz hotspot for this body, checked by offline simulation only.
 
-**dbv0.5.0.a** · Stock firmware 1.6
+**dbv0.5.0.a**, 15 Dec 2026 · For official firmware 1.6
 { .release-scope }
-
-No camera test recorded for this release.
 
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
 [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+**What you get**
+
+- **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+- **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
+- [6 more features](../projects/db-firmware.md#features)
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -73,16 +83,76 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 </div>
 
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
-- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
-- **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
-
-</details>
-
 [Full project details](../projects/db-firmware.md#for-em1-iii)
 
 </section>
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothing is possible.
+
+## Firmware and platform { #platform }
+
+### OM-D E-M1 Mark III firmware 1.6 { #firmware-em1-iii-1600 }
+
+Stock update file OLY_E_139_1600_0000_0000.BIN, the input the E-M1 III mod builder downloads and checks.
+
+- **Internal build:** 1600
+- **Container SHA-256:** `4f9ea315a2f2280dd5746abc39b5e4b038f183836eadfbe9d96b266e49a09aac`
+- **Identity:** The SHA-256 (109 838 336 bytes) the mod builder requires of the official file, from its mods.json. Not downloaded or hashed by the Atlas.
+
+
+## Known trouble spots { #trouble-spots }
+
+- [Blank 0xff areas that the E-M1 III uses as memory at start-up](../reference/hazard.em1-iii-boot-pools.md) (camera-confirmed)
+- [A hook must work on every path through the routine it patches](../reference/hazard.hook-early-out-paths.md) (camera-confirmed)
+
+## Projects and repositories
+
+- [E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md#for-em1-iii) · [Repository or project home](https://github.com/dfeldt91-blip/E-M1-Miii)
+- [db firmware / om-c-firmware](../projects/db-firmware.md#for-em1-iii) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
+- [OM-Emu](../projects/om-emu.md#for-em1-iii) · [Repository or project home](https://github.com/flatpanda/om-emu)
+
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### OM-D E-M1 Mark III firmware 1.6: 10 addresses
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [Main program address range](../reference/em1-iii-1600.main-code-base.md) | `0x60021020` | Layout | Single source |
+| [Flash reader](../reference/em1-iii-1600.flash-reader.md) | `0x60022454` | Function | Single source |
+| [Debug printf](../reference/em1-iii-1600.debug-printf.md) | `0x6002372a` | Function | Single source |
+| [Task dispatcher](../reference/em1-iii-1600.task-dispatcher.md) | `0x60038885` | Function | Single source |
+| [Property getter](../reference/em1-iii-1600.property-getter.md) | `0x6005fa9c` | Function | Single source |
+| [strcmp](../reference/em1-iii-1600.strcmp.md) | `0x600ee604` | Function | Single source |
+| [Image effect applier](../reference/em1-iii-1600.image-effect-applier.md) | `0x6039d792` | Function | Single source |
+| [Trace logger](../reference/em1-iii-1600.trace-logger.md) | `0x614a4fd9` | Function | Single source |
+| [Debug shell code](../reference/em1-iii-1600.debug-shell.md) | `0x615cfc00` | Layout | Single source |
+| [Image parameter dump](../reference/em1-iii-1600.image-parameter-dump.md) | `0x615e078a` | Function | Single source |
+
+</div>
+
+## Sources and record
+
+- [E-M1 III mod builder guide](../sources/em1m3.builder.md)
+
+[Canonical record](../../records/cameras/em1-iii.yaml) · Last reviewed 21 Nov 2026.
+
+</section>

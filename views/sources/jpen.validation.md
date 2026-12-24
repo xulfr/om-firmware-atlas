@@ -14,4 +14,4 @@ Offline tests, earlier AI-assisted reviews, om-emu string lookups and updater fi
 
 ## Sources and record
 
-[Canonical record](../../records/sources/jp-english.yaml) · Substantively reviewed: 2026-11-26.
+[Canonical record](../../records/sources/jp-english.yaml) · Last reviewed 26 Nov 2026.

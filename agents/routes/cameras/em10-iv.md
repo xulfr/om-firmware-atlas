@@ -9,7 +9,7 @@ Exact ID: `camera.em10-iv`. Codes: E140. [Human status view](../../../views/came
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [em10-iv.yaml](../../../records/cameras/em10-iv.yaml) | Identity and aliases | 576 | ~144 |
-| [em10-iv-1100.yaml](../../../records/firmware/em10-iv/em10-iv-1100.yaml) | E-M10 Mark IV firmware 1.1, build 1100 | 732 | ~183 |
+| [em10-iv-1100.yaml](../../../records/firmware/em10-iv/em10-iv-1100.yaml) | OM-D E-M10 Mark IV firmware 1.1 | 725 | ~182 |
 
 ## Existing project homes
 

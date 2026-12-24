@@ -14,4 +14,4 @@ Checks before the flash, the function-harness result with segments 2 and 3 not c
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-26.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 26 Nov 2026.

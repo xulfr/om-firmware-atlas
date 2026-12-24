@@ -7,7 +7,7 @@ The watchdog is kicked by one ordinary CPU0 task; a busy loop that outranks it l
 **Category:** hazard · <span class="pill pill-planned">Single source</span>
 { .facts }
 
-**Build:** [E-M10 Mark II firmware 1.4, build 1400](../firmware/em10-ii-1400.md) · **Cameras:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md)
+**Build:** [OM-D E-M10 Mark II firmware 1.4](../cameras/em10-ii.md#firmware-em10-ii-1400) · **Cameras:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md)
 
 On the E-M10 Mark II the kicker PER_WDT runs at priority 55, the level fenykl's loader task also uses. Wait with a task sleep or a queue, semaphore or flag wait in every task a payload creates.
 
@@ -25,4 +25,4 @@ On the E-M10 Mark II the kicker PER_WDT runs at priority 55, the level fenykl's 
 
 - [fenykl plugin SDK](../sources/fenykl.sdk.md)
 
-[Canonical record](../../records/reference/hazards-em10-ii.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/reference/hazards-em10-ii.yaml) · Last reviewed 21 Nov 2026.

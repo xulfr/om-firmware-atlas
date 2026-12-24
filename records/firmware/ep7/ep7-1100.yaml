@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.ep7-1100
-  title: ep7 firmware 1.1, build 1100
+  title: PEN E-P7 firmware 1.1
   summary: The guide separates container and runtime mappings; full digest is not imported.
   source_refs:
   - source.ep7.guide

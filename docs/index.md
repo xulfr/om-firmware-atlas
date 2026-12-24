@@ -59,7 +59,7 @@ For people building the next mod: what was tested, on which camera, and how it w
 
 <!-- atlas:findings -->
 
-[Open developer research](research.md){ .btn .btn-primary } [Technical reference](../views/reference/index.md){ .btn .btn-ghost } [All projects and tools](../views/projects/index.md){ .btn .btn-ghost }
+[Open developer research](research.md){ .btn .btn-primary } [Technical reference](../views/reference/index.md){ .btn .btn-ghost } [All mods](../views/mods/index.md){ .btn .btn-ghost }
 { .cta-row }
 
 <!-- atlas:counts -->

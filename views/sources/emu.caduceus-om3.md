@@ -14,4 +14,4 @@ OM-Emu's checks of Caduceus OM-3's E147 claims against its own image and lab, an
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/emu.yaml) · Last reviewed 23 Dec 2026.

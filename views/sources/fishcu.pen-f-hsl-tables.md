@@ -14,4 +14,4 @@ PEN-F 3101 COLOR table layout, sector order and the HSL extension point.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fishcu.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/sources/fishcu.yaml) · Last reviewed 18 Nov 2026.

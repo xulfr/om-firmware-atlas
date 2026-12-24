@@ -14,4 +14,4 @@ No longer available upstream (checked 2 Dec 2026). The original address was `htt
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 24 Nov 2026.

@@ -14,4 +14,4 @@ Vendor API acquisition and address notation.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/sources/emu.yaml) · Last reviewed 25 Nov 2026.

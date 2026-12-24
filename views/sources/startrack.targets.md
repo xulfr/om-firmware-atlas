@@ -14,4 +14,4 @@ Size and SHA-256 of the supported OM-1 1.9 and OM-1 Mark II 1.3 files.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om-startrack.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om-startrack.yaml) · Last reviewed 23 Dec 2026.

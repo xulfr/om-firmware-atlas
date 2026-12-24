@@ -6,7 +6,7 @@ Test builds take a full Live ND shot from one press; not released.
 
 **Camera:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md) · **Project:** [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)
 
-**Firmware:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Mod build:** unpublished test builds (to 2026-11-19)
+**Firmware:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Mod build:** unpublished test builds (to 2026-11-19)
 
 A port of the OM-5 1.2 Live ND shooting states and image-engine job 11 merges N frames at the set shutter speed into one photo, ND2 to ND16, from one press.
 
@@ -26,4 +26,4 @@ A port of the OM-5 1.2 Live ND shooting states and image-engine job 11 merges N 
 
 - [Live ND on the E-M5 III](../sources/em5n.live-nd.md)
 
-[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Last reviewed 20 Nov 2026.

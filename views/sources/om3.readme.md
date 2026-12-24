@@ -14,4 +14,4 @@ Latest v0.41.1 (2026-12-12) in two builds, firmware and SD card, with the same f
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 23 Dec 2026.

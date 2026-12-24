@@ -14,4 +14,4 @@ Direct printing over USB and print orders saved on the card, with the OM-5 and O
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-systems.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/em5-iii-notes-systems.yaml) · Last reviewed 13 Dec 2026.

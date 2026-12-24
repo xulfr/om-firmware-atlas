@@ -20,8 +20,21 @@ A loader flashed once, then core, modules and settings from the SD card. OM-5 Ma
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-5 Mark II](#for-om5-ii) · **Latest release:** [v0.4.0](https://github.com/necrostaz/omkit/releases/tag/v0.4.0), 23 Dec 2026 · **Maintained by** [necrostaz](https://github.com/necrostaz)
+**Type:** mod · **Cameras:** [OM-5 Mark II](#for-om5-ii) · **Latest release:** [v0.4.0](https://github.com/necrostaz/omkit/releases/tag/v0.4.0), 23 Dec 2026 · **Maintained by** [necrostaz](https://github.com/necrostaz)
 { .facts }
+
+## About
+
+OMKit is a modular custom firmware for the OM SYSTEM OM-5 Mark II on firmware 1.1. It takes a different route from the other mods in the Atlas. The camera is flashed once with a small loader patch, and from then on the OMKit core, its modules, their updates and all their settings live in an OMKIT folder on the SD card. Adding, updating or removing a module means copying files, not reflashing.
+
+The patch is one 5-byte hook late in startup, after the live picture is shown. It only starts a low-priority task. That task waits for the firmware's sections, skips everything if OK is held, reads OMKIT\CORE.BIN, checks its header and checksum, and jumps into it. Core then checks the firmware's fingerprint and loads the modules listed in OMKIT.INI. With no card or no file, the camera runs as stock.
+
+The main modules are CREATPRF and FILMLOOK; 0.4.0 adds LIVEND. CREATPRF shows the three Color and three Monochrome Profiles the firmware hides and applies them from memory. FILMLOOK replaces one picture mode with a film look whose presets are .ISP files on the card, with 32 bundled; from 0.2.0 each preset can add Bloom and Halation to its stills. A module SDK and three PC programs for making presets come with it. The documentation labels each finding as code, emulator, camera, inference or assumption.
+
+### What it's working towards
+
+- Support more cameras and firmware versions with a new driver and loader per build; core, the SDK and modules stay the same.
+- Modules from other authors, written against the published SDK.
 
 ## Cameras
 
@@ -37,27 +50,14 @@ A loader flashed once, then core, modules and settings from the SD card. OM-5 Ma
 **Get it:** [v0.4.0](https://github.com/necrostaz/omkit/releases/tag/v0.4.0), 23 Dec 2026 · [Install guide](https://github.com/necrostaz/omkit/blob/main/docs/platform/om5m2/fw1100/install.md)
 { .card-get }
 
-[Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)
+[Install a mod on this camera](../cameras/om5-ii.md) · [Research and tests](../cameras/om5-ii.md#research)
 
 </div>
 
 
-## About
-
-OMKit is a modular custom firmware for the OM SYSTEM OM-5 Mark II on firmware 1.1. It takes a different route from the other mods in the Atlas. The camera is flashed once with a small loader patch, and from then on the OMKit core, its modules, their updates and all their settings live in an OMKIT folder on the SD card. Adding, updating or removing a module means copying files, not reflashing.
-
-The patch is one 5-byte hook late in startup, after the live picture is shown. It only starts a low-priority task. That task waits for the firmware's sections, skips everything if OK is held, reads OMKIT\CORE.BIN, checks its header and checksum, and jumps into it. Core then checks the firmware's fingerprint and loads the modules listed in OMKIT.INI. With no card or no file, the camera runs as stock.
-
-The main modules are CREATPRF and FILMLOOK; 0.4.0 adds LIVEND. CREATPRF shows the three Color and three Monochrome Profiles the firmware hides and applies them from memory. FILMLOOK replaces one picture mode with a film look whose presets are .ISP files on the card, with 32 bundled; from 0.2.0 each preset can add Bloom and Halation to its stills. A module SDK and three PC programs for making presets come with it. The documentation labels each finding as code, emulator, camera, inference or assumption.
-
-### What it's working towards
-
-- Support more cameras and firmware versions with a new driver and loader per build; core, the SDK and modules stay the same.
-- Modules from other authors, written against the published SDK.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -195,7 +195,7 @@ Modules can share one hook, offer services to each other and add support for the
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -207,71 +207,28 @@ Modules can share one hook, offer services to each other and add support for the
 - A safe mode, and 31 of the 32 bundled film looks refitted to match their sources more closely.
 - The last picture profile is ready sooner after power-on.
 
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=OMKit+%C2%B7+v0.4.0)
-
 Unofficial; only for the OM-5 Mark II on firmware 1.1. Update CORE.BIN, the MODULES files and OMKIT.INI together. Copying the new presets drops the camera's edits and favourites of the 31 refitted ones, so note them first.
 { .release-warning }
 
-</div>
-
-<div class="release-item" markdown="1">
-
-**[OMKit 0.3.0](https://github.com/necrostaz/omkit/releases/tag/v0.3.0)** · 10 Dec 2026
-{ .release-head }
-
-- Bloom and Halation are now made from the still's RAW on the camera's image engine before it develops, so they pass through the preset's colours and tone curve; Halation is a new red to orange ring around lamps.
-- A lens item (L) per preset with six types (MONOCLE, KOLOSOV, SOFT, PINHOLE, ZONE PLATE, SIEVE) in four variants, Off by default.
-- With EXIF on, the JPEG's UserComment reports RAWFX=ok or the reason the effects were skipped; new card folders OMKIT\DSP and OMKIT\LENS; core 1.47 and FILMLOOK 1.14.
-- Effects are on stills only, never in live view; such a still is written about 0.3 to 0.6 s later; not on multi-frame shots, video or other picture modes. The notes make no camera-test claim; the developers' emulator suite runs 84 cases.
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=OMKit+%C2%B7+v0.3.0)
-
-Unofficial; only for the OM-5 Mark II on firmware 1.1. Copy the DSP and LENS folders with the update or the stills get no effects. The update drops edits of four B&W presets (Tri-X 400, Tri-X 400 HC, Tri-X 400 SHC, Double-X 5222 HC).
-{ .release-warning }
+OM-5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=OMKit+%C2%B7+v0.4.0)
+{ .release-scope }
 
 </div>
 
-<div class="release-item" markdown="1">
+[All 4 releases](../releases/omkit.md)
 
-**[OMKit 0.2.0](https://github.com/necrostaz/omkit/releases/tag/v0.2.0)** · 27 Nov 2026
-{ .release-head }
+## Status and open questions { #research-notes }
 
-- Bloom and Halation per film-look preset, on stills only; core 1.46, CREATPRF 1.6, FILMLOOK 1.13, which need this release's core.
-- Releases are release builds without development code; OMKit no longer writes to the card during a half-press, and a reset during a card write no longer damages the card's volume.
-- The power-lever issue (#2) no longer happens on the developers' camera with this release build; the exact mechanism is not proven.
+Release 0.4.0 (2026-12-23) for the OM-5 Mark II on firmware 1.1 adds filters and favourites for film looks, an experimental Live ND module and a safe mode. 0.3.0 (2026-12-10) made Bloom and Halation from the still's RAW and added per-preset lenses. The developers report the loader patch running on their camera since 2026-10-30, and say the power-lever issue (#2) no longer happens with the 0.2.0 release build, though its mechanism is not proven. The project calls itself young software. Caduceus for OM-5 and Caduceus for OM-3's SD card build both build on its loader approach.
 
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=OMKit+%C2%B7+v0.2.0)
-
-Unofficial; only for the OM-5 Mark II on firmware 1.1. Updating copies the release's OMKIT.INI over the card's, so save your own settings first. Going back to 0.1.0 drops FILMLOOK edits made since the update.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[OMKit 0.1.0](https://github.com/necrostaz/omkit/releases/tag/v0.1.0)** · 20 Nov 2026
-{ .release-head }
-
-- First public release, for the OM-5 Mark II on firmware 1.1; core 1.32, CREATPRF 1.5, FILMLOOK 1.12.
-- Firmware tool for Windows, macOS and Linux that makes the patched and original update files locally.
-
-OM-5 Mark II · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+&package=OMKit+%C2%B7+v0.1.0)
-
-Unofficial; only for the OM-5 Mark II on firmware 1.1. Never interrupt the firmware update; a power loss while writing leaves no known recovery path.
-{ .release-warning }
-
-</div>
+## Talk and report { #where-to-talk }
 
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[Caduceus for OM-5](caduceus-om5.md), [Caduceus for OM-3](caduceus-om3.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-Release 0.4.0 (2026-12-23) for the OM-5 Mark II on firmware 1.1 adds filters and favourites for film looks, an experimental Live ND module and a safe mode. 0.3.0 (2026-12-10) made Bloom and Halation from the still's RAW and added per-preset lenses. The developers report the loader patch running on their camera since 2026-10-30, and say the power-lever issue (#2) no longer happens with the 0.2.0 release build, though its mechanism is not proven. The project calls itself young software. Caduceus for OM-5 and Caduceus for OM-3's SD card build both build on its loader approach.
+[Caduceus for OM-5](caduceus-om5.md), [Caduceus for OM-3](caduceus-om3.md)
 
 ## Sources and record
 
@@ -290,4 +247,4 @@ Release 0.4.0 (2026-12-23) for the OM-5 Mark II on firmware 1.1 adds filters and
 - [OMKit releases](../sources/omkit.releases.md)
 - [OMKit 0.4.0 changes](../sources/omkit.v040.md)
 
-[Canonical record](../../records/projects/omkit.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/omkit.yaml) · Last reviewed 23 Dec 2026.

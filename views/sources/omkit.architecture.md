@@ -14,4 +14,4 @@ How the loader, core, driver and modules fit together: card files, boot sequence
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omkit.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/omkit.yaml) · Last reviewed 23 Dec 2026.

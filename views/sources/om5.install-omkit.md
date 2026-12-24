@@ -14,4 +14,4 @@ Install guide for v0.3.0-alpha1: flash OMKit's loader once, then copy the OMKIT 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 23 Dec 2026.

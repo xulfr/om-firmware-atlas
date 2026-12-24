@@ -5,28 +5,38 @@
 Model E134
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/em1x.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
+On this page: [E-M1X Stage13](#em1x-stage13) · [db firmware / om-c-firmware](#db-firmware)
+{ .page-jumps }
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
+- **Check the model.** These mods are for the OM-D E-M1X only.
+- **Check the firmware.** The mods below start from official firmware 2.4. Your camera's settings show its version.
+
+
 <section class="model-panel" markdown="1">
 
 ## E-M1X Stage13 { #em1x-stage13 }
 
-Switchable looks, Six built-in looks, Longer video.
-
-**v2.3.0** · Stock firmware 2.4
+**v2.3.0**, 13 Dec 2026 · For official firmware 2.4
 { .release-scope }
 
-No camera test recorded for this release.
-
 [Install guide](https://github.com/bk2gf59w5d-ui/em1x-mod/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/bk2gf59w5d-ui/em1x-mod/releases/tag/v2.3.0)
+
+**What you get**
+
+- **Switchable looks.** Eight look slots on a custom button, loaded from files on the card, added in v2.3.0.
+- **Six built-in looks.** Astia, Portra 400, Classic Neg, Eterna, Polaroid and Cross Process.
+- **Longer video.** Lifts the 29:59 limit. Recording still ends after five files of about 2 GB.
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -34,14 +44,6 @@ No camera test recorded for this release.
 - **Going back to stock.** Copy the official 2.4 file to the card and update the same way. [Steps for going back](https://github.com/bk2gf59w5d-ui/em1x-mod/blob/main/docs/INSTALL.md)
 
 </div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Switchable looks.** Eight look slots on a custom button, loaded from files on the card, added in v2.3.0.
-- **Six built-in looks.** Astia, Portra 400, Classic Neg, Eterna, Polaroid and Cross Process.
-- **Longer video.** Lifts the 29:59 limit. Recording still ends after five files of about 2 GB.
-
-</details>
 
 [Full project details](../projects/em1x-stage13.md#for-em1x)
 
@@ -53,15 +55,22 @@ No camera test recorded for this release.
 
 v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter and ISO-Auto up to 25600 for this body, checked by offline simulation only.
 
-**dbv0.5.0.a** · Stock firmware 2.4
+**dbv0.5.0.a**, 15 Dec 2026 · For official firmware 2.4
 { .release-scope }
-
-No camera test recorded for this release.
 
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
 [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+**What you get**
+
+- **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+- **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
+- [4 more features](../projects/db-firmware.md#features)
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -70,16 +79,56 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 </div>
 
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
-- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
-- **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
-
-</details>
-
 [Full project details](../projects/db-firmware.md#for-em1x)
 
 </section>
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1X+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1X+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothing is possible.
+
+## Firmware and platform { #platform }
+
+### OM-D E-M1X firmware 2.4 { #firmware-em1x-2400 }
+
+Stock E-M1X 2.4 firmware referenced in subject-detection benchmarks and dual-SoC platform notes.
+
+- **Internal build:** 2400
+- **Container SHA-256:** `275995ec4cbe58fc40d0a54f670fd4308e2261584fa4c0b1089206a4250cb712`
+- **Identity:** SHA-256 of the stock file as published by the cited project. Not hashed by the Atlas.
+
+#### Platform
+
+| | Value | Status |
+|---|---|---|
+| [Main CPU](../reference/em1x-2400.main-cpu.md) | Dual TruePic VIII SoCs (second chip adds 3 MN103 cores) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Subject-detection / AI block](../reference/em1x-2400.subject-accelerator.md) | Second TruePic VIII DSP detection job (results over serial) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+
+
+## Projects and repositories
+
+- [OM-Emu](../projects/om-emu.md#for-em1x) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [db firmware / om-c-firmware](../projects/db-firmware.md#for-em1x) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
+- [E-M1X Stage13](../projects/em1x-stage13.md#for-em1x) · [Repository or project home](https://github.com/bk2gf59w5d-ui/em1x-mod)
+
+## Sources and record
+
+- [Subject detection research](../sources/em5n.subject-detection.md)
+- [oly-truepic-harness camera compatibility survey](../sources/harness.compatibility.md)
+
+[Canonical record](../../records/cameras/em1x.yaml) · Last reviewed 6 Dec 2026.
+
+</section>

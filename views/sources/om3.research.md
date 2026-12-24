@@ -14,4 +14,4 @@ How the research notes are organised: one dated entry per finding, an index and 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 23 Dec 2026.

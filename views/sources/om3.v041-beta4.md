@@ -14,4 +14,4 @@ Test version adding Cross and Ticks grid lines (#104) and fixing restarts with F
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 2 Dec 2026.

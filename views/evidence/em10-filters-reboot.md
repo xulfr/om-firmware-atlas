@@ -36,4 +36,4 @@ Shooting with filters enabled; no filter, look or Picture Mode named.
 - [Freezes and reboots with filters (issue 4)](../sources/om10mi.issue-4.md)
 - [om10mi-mods changes](../sources/om10mi.changelog.md)
 
-[Canonical record](../../records/evidence/om10mi-mods.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/evidence/om10mi-mods.yaml) · Last reviewed 21 Nov 2026.

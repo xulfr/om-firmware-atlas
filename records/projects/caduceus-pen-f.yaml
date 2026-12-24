@@ -51,22 +51,26 @@ records:
     camera_ids:
     - camera.pen-f
     status: released
+    themes: [film-looks, monochrome]
     source_ref: source.cpenf.readme
   - name: Focus distance and depth of field
     summary: A live distance bar with the depth of field range.
     camera_ids:
     - camera.pen-f
     status: released
+    themes: [focus-aids]
     source_ref: source.cpenf.readme
   - name: Look names
     summary: The look's name on the screen and in the photo's playback information.
     camera_ids:
     - camera.pen-f
     status: released
+    themes: [screens]
     source_ref: source.cpenf.readme
   - name: LookPenF editor
     summary: A browser editor that previews looks on your own photos and exports LOOKS.BIN.
     camera_ids:
     - camera.pen-f
     status: released
+    themes: [own-looks]
     source_ref: source.cpenf.readme

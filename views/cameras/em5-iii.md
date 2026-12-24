@@ -5,15 +5,18 @@
 Model E137
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/em5-iii.md)
-
-<span id="features"></span><span id="projects"></span>
+<section class="camera-view" id="install" data-view markdown="1">
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
+
+- **Check the model.** These mods are for the OM-D E-M5 Mark III only. The [OM-D E-M5](em5.md) and [OM-D E-M5 Mark II](em5-ii.md) are different cameras.
+- **Check the firmware.** The mods below start from official firmware 1.7. Your camera's settings show its version.
+
 
 <section class="model-panel" markdown="1">
 
@@ -21,15 +24,22 @@ Model E137
 
 v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, the infrared red-blue swap and a battery percentage for this body, checked by offline simulation only.
 
-**dbv0.5.0.a** · Stock firmware 1.7
+**dbv0.5.0.a**, 15 Dec 2026 · For official firmware 1.7
 { .release-scope }
-
-No camera test recorded for this release.
 
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
 [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+**What you get**
+
+- **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
+- **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+- [4 more features](../projects/db-firmware.md#features)
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -37,14 +47,6 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 - **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
 
 </div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
-- **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
-- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
-
-</details>
 
 [Full project details](../projects/db-firmware.md#for-em5-iii)
 
@@ -74,4 +76,257 @@ Editing a colour profile, in the om-emu emulator with our c3d patches. The hue, 
 [See everything this project covers](../projects/em5-iii-notes.md#for-em5-iii)
 
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+Each result belongs to the project and build in its row. An emulator run does not show how a real camera behaves.
+
+<div class="stack-table" markdown="1">
+
+| Finding | Tested | Project and build | Available as |
+|---|---|---|---|
+| [E-M5 III 1.7 focus stacking with any lens](../capabilities/em5-iii-focus-stacking-any-lens.md) | [Camera test · reported working](../evidence/em5-iii-focus-stacking-camera.md), partial report | [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md#for-em5-iii), focus-stacking lens check patch | Research |
+| [E-M5 III 1.7 Live ND photo (OM-5 port)](../capabilities/em5-iii-live-nd.md) | [Camera test · reported working](../evidence/em5-iii-live-nd-photo.md), partial report | [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md#for-em5-iii), unpublished test builds (to 2026-11-19) | Experimental branch |
+| [E-M5 III 1.7 Live ND live-view simulation (OM-5 port)](../capabilities/em5-iii-live-nd-preview.md) | [Camera test · reported working](../evidence/em5-iii-live-nd-preview.md), partial report | [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md#for-em5-iii), unpublished test builds (to 2026-11-17) | Experimental branch |
+| [E-M5 III 1.7 Color / Monochrome Profile with an on-camera wheel editor](../capabilities/em5-iii-profile-editor.md) | [Camera test · reported working](../evidence/em5-iii-profile-editor-camera.md), partial report | [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md#for-em5-iii), unpublished test builds (2026-11-19 to 2026-11-20) | Experimental branch |
+| [E-M5 III 1.7 native menu rows with mod settings kept across power-off](../capabilities/em5-iii-saved-settings-menu-rows.md) | [Camera test · reported working](../evidence/em5-iii-saved-settings-camera.md), partial report | [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md#for-em5-iii), unpublished test build (2026-11-19) | Experimental branch |
+| [E-M5 III own subject detection on the image engine (OM-5 II-based test firmware)](../capabilities/em5-iii-subject-detection.md) | [Camera test · reported working](../evidence/em5-iii-subject-detection-camera.md), partial report | [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md#for-em5-iii), unpublished test firmware based on the OM-5 II software (2026-11-24 to 2026-11-28) | Experimental branch |
+| [E-M5 III 1.7 USB webcam (partial port)](../capabilities/em5-iii-uvc-webcam.md) | [Camera test · reported working](../evidence/em5-iii-uvc-enumerate-stream.md), partial report<br>[Camera test · reported failure](../evidence/em5-iii-uvc-live-view-fail.md), partial report | [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md#for-em5-iii), unpublished webcam test builds | Research |
+| [Card-file debug Wi-Fi shell on stock E-M5 III 1.7](../capabilities/em5-iii-wifi-debug-shell.md) | [Camera test · passed](../evidence/em5-iii-wifi-shell-camera.md), partial report | [Olympus firmware research](../projects/oly-fw-analysis.md#for-em5-iii), stock 1.7 with a card settings file | Research |
+
+</div>
+
+### Other observations
+
+- **Emulator test · reported working** · [E-M5 III 1.7 in om-emu: own vector-GPU renderer](../evidence/em5-iii-emu-own-renderer.md)
+- **Emulator test · reported working** · [E-M5 III 1.7 in om-emu: own 2D overlay](../evidence/em5-iii-emu-own-overlay.md)
+- **Emulator test · reported working** · [E-M5 III 1.7 in om-emu: stock c3d screens drawn](../evidence/em5-iii-emu-c3d-stock.md)
+
+## Firmware and platform { #platform }
+
+### OM-D E-M5 Mark III firmware 1.7 { #firmware-em5-iii-1700 }
+
+Stock update file OLY_E_137_1700_0000_0000.BIN; the notes' addresses refer to its MN103 main program.
+
+- **Internal build:** 1700
+- **Container SHA-256:** `939260fc22b4217fce64274eb5a6707d307a499804d8a316b6b39019c4afded2`
+- **Identity:** SHA-256 of the stock update file as downloaded from OM System. Addresses for this build are in the technical reference (main CPU base and section entries).
+
+#### Platform
+
+| | Value | Status |
+|---|---|---|
+| [Image processor generation](../reference/em5-iii-1700.image-processor.md) | TruePic VIII | Single source |
+| [Main CPU](../reference/em5-iii-1700.main-cpu.md) | MN103/AM33-2, cores CPU0 to CPU2 | Single source |
+| [ARM co-processor](../reference/em5-iii-1700.arm-coprocessor.md) | Cortex-A9, Linux 4.4 | Single source |
+| [Image memory class](../reference/em5-iii-1700.memory-class.md) | 1 GB (image buffer map 924 MB) | Single source |
+| [Update file magic](../reference/em5-iii-1700.container-magic.md) | OE 13 70 | Single source |
+| [Firmware blocks](../reference/em5-iii-1700.firmware-blocks.md) | 5 | Single source |
+| [Main program compression](../reference/em5-iii-1700.main-compression.md) | None | Single source |
+| [Wi-Fi chip](../reference/em5-iii-1700.wifi-chip.md) | CYW43455 | Single source |
+
+#### Built-in features
+
+| | Value | Status |
+|---|---|---|
+| [Live ND](../reference/em5-iii-1700.native-nd.md) | Partial: Plumbing compiled in but off; no DSP jobs or states | Single source |
+| [USB webcam (UVC)](../reference/em5-iii-1700.native-uvc-webcam.md) | Absent | Single source |
+| [Live GND](../reference/em5-iii-1700.native-live-gnd.md) | Absent | Single source |
+| [Handheld High Res Shot](../reference/em5-iii-1700.native-hhhr.md) | Partial: Tripod High Res only; ARM hhhr helper present | Single source |
+| [Starry Sky AF](../reference/em5-iii-1700.native-starry-sky-af.md) | Absent | Single source |
+| [AI subject detection AF](../reference/em5-iii-1700.native-subject-detect.md) | Absent | Single source |
+
+
+## Known trouble spots { #trouble-spots }
+
+- [Start or stop the ARM co-processor only between shots](../reference/hazard.arm-power-mid-shot.md) (camera-confirmed)
+- [Avoid the bare data-cache invalidate](../reference/hazard.bare-cache-invalidate.md) (single source)
+- [Write card files with 8.3 names from cached heap buffers](../reference/hazard.card-file-names.md) (camera-confirmed)
+- [Keep CPU reads of image memory below 0xc0000000](../reference/hazard.cpu-read-high-ram.md) (camera-confirmed)
+- [Check image-engine records against the bridge's limits](../reference/hazard.engine-record-refused.md) (camera-confirmed)
+- [Never write to the logical flash range](../reference/hazard.logical-flash-writes.md) (corroborated)
+- [Runtime card loaders run too late to alter boot layouts or early IBIS init](../reference/hazard.runtime-loader-after-boot-layout.md) (draft, unverified (discord))
+- [Only call code in a section that has already loaded](../reference/hazard.section-load-order.md) (camera-confirmed)
+- [A code patch refreshes only the patching core's I-cache](../reference/hazard.stale-icache-other-cores.md) (single source)
+- [A hung task does not trigger the watchdog](../reference/hazard.task-hang-no-reset.md) (camera-confirmed)
+- [Give added shooting states a handler for every event they can receive](../reference/hazard.unhandled-state-event.md) (camera-confirmed)
+
+## Projects and repositories
+
+- [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md#for-em5-iii) · [Repository or project home](https://github.com/nsud-dev/olympus-firmware-notes)
+- [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-em5-iii) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
+- [Olympus firmware research](../projects/oly-fw-analysis.md#for-em5-iii) · [Repository or project home](https://github.com/fishcu/oly_fw_analysis)
+- [OM-Emu](../projects/om-emu.md#for-em5-iii) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [db firmware / om-c-firmware](../projects/db-firmware.md#for-em5-iii) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
+
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div class="filter-bar" data-filter="addresses" hidden>
+<label>Search<input type="search" data-filter-text placeholder="Name or address" autocomplete="off"></label>
+<label>Kind<select data-filter-by="kind"><option value="">All</option><option value="Data">Data</option><option value="Free space">Free space</option><option value="Function">Function</option><option value="Hook site">Hook site</option><option value="Layout">Layout</option><option value="Table">Table</option></select></label>
+<p role="status" data-filter-status></p>
+</div>
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### OM-D E-M5 Mark III firmware 1.7: 133 addresses
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [Main CPU base](../reference/em5-iii-1700.main-cpu-base.md) | `0x60021020` | Layout | Camera-confirmed |
+| [Boot main stub](../reference/em5-iii-1700.boot-main-stub.md) | `0x600210f9` | Function | Single source |
+| [NAND logical to physical page](../reference/em5-iii-1700.nand-page-map.md) | `0x600217a9` | Function | Single source |
+| [NAND read pages](../reference/em5-iii-1700.nand-read-pages.md) | `0x600218c1` | Function | Single source |
+| [NAND read blocks](../reference/em5-iii-1700.nand-read-blocks.md) | `0x60021ada` | Function | Single source |
+| [NAND init](../reference/em5-iii-1700.nand-init.md) | `0x6002209e` | Function | Single source |
+| [Boot copy routine](../reference/em5-iii-1700.boot-copy-routine.md) | `0x60022180` | Function | Single source |
+| [Watchdog set](../reference/em5-iii-1700.watchdog-set.md) | `0x600226e1` | Function | Single source |
+| [Hardware tick counter](../reference/em5-iii-1700.tick-counter.md) | `0x60022e5c` | Function | Camera-confirmed |
+| [malloc](../reference/em5-iii-1700.malloc.md) | `0x600232c5` | Function | Single source |
+| [Section table](../reference/em5-iii-1700.section-table.md) | `0x600272a4` | Table | Single source |
+| [Always-ready range copied by the boot stub](../reference/em5-iii-1700.always-ready-range.md) | `0x60030000` | Layout | Camera-confirmed |
+| [Current task id](../reference/em5-iii-1700.task-id.md) | `0x600317b4` | Function | Single source |
+| [Sleep (milliseconds)](../reference/em5-iii-1700.sleep-ms.md) | `0x60036eeb` | Function | Single source |
+| [Interrupt-context test](../reference/em5-iii-1700.in-interrupt.md) | `0x600386ae` | Function | Single source |
+| [Interrupt level handler table](../reference/em5-iii-1700.interrupt-level-table.md) | `0x6003c354` | Table | Single source |
+| [CPU1 static task table](../reference/em5-iii-1700.cpu1-task-table.md) | `0x6003c460` | Table | Single source |
+| [CPU2 static task table](../reference/em5-iii-1700.cpu2-task-table.md) | `0x6003d544` | Table | Single source |
+| [Start-up stage 0](../reference/em5-iii-1700.startup-stage-0.md) | `0x60045103` | Function | Single source |
+| [Start-up stage 1](../reference/em5-iii-1700.startup-stage-1.md) | `0x60045841` | Function | Single source |
+| [Section ready test](../reference/em5-iii-1700.section-ready-test.md) | `0x60045d92` | Function | Single source |
+| [Section loader switch](../reference/em5-iii-1700.section-loader-switch.md) | `0x60045dc5` | Function | Single source |
+| [Section loader](../reference/em5-iii-1700.section-loader.md) | `0x60045e2e` | Function | Single source |
+| [Take a lock with timeout](../reference/em5-iii-1700.lock-take.md) | `0x60051679` | Function | Single source |
+| [Give a lock back](../reference/em5-iii-1700.lock-give.md) | `0x6005174e` | Function | Single source |
+| [Sleep (d0 milliseconds)](../reference/em5-iii-1700.sleep-d0-ms.md) | `0x60051a24` | Function | Single source |
+| [Create a task](../reference/em5-iii-1700.task-create.md) | `0x60051d55` | Function | Single source |
+| [CPU0 interrupt controller set-up](../reference/em5-iii-1700.cpu0-interrupt-setup.md) | `0x6005210b` | Function | Single source |
+| [CPUCONN post](../reference/em5-iii-1700.cpuconn-post.md) | `0x60053d86` | Function | Single source |
+| [CPU0 inter-core handler](../reference/em5-iii-1700.cpu0-intercore-handler.md) | `0x60053f11` | Function | Single source |
+| [ARM console input loop](../reference/em5-iii-1700.arm-console-loop.md) | `0x600570bd` | Function | Single source |
+| [sys_callrequest](../reference/em5-iii-1700.sys-callrequest.md) | `0x6005730b` | Function | Single source |
+| [CPUCALL call service](../reference/em5-iii-1700.cpucall-service.md) | `0x600576e2` | Function | Single source |
+| [ARM image loader](../reference/em5-iii-1700.arm-image-loader.md) | `0x60058c3c` | Function | Single source |
+| [Convert an address for the image engine](../reference/em5-iii-1700.engine-address.md) | `0x600590c9` | Function | Single source |
+| [ARM power manager call](../reference/em5-iii-1700.ca9-power-call.md) | `0x6005978d` | Function | Single source |
+| [Settings store save](../reference/em5-iii-1700.settings-save.md) | `0x6005aaaf` | Function | Single source |
+| [Property getter](../reference/em5-iii-1700.property-getter.md) | `0x6005ce6b` | Function | Single source |
+| [Fatal error](../reference/em5-iii-1700.fatal-error.md) | `0x6005f9c9` | Function | Single source |
+| [Write back and invalidate the data cache](../reference/em5-iii-1700.dcache-flush.md) | `0x600644ae` | Function | Single source |
+| [Image address range check](../reference/em5-iii-1700.image-range-check.md) | `0x60064634` | Function | Single source |
+| [Enter a critical section](../reference/em5-iii-1700.critical-enter.md) | `0x60069e11` | Function | Single source |
+| [Leave a critical section](../reference/em5-iii-1700.critical-leave.md) | `0x60069e5a` | Function | Single source |
+| [NMI handler](../reference/em5-iii-1700.nmi-handler.md) | `0x60069f5a` | Function | Single source |
+| [Create a timer](../reference/em5-iii-1700.timer-create.md) | `0x6006be97` | Function | Camera-confirmed |
+| [Serial driver init](../reference/em5-iii-1700.serial-driver-init.md) | `0x6006e7aa` | Function | Single source |
+| [Flash write guard](../reference/em5-iii-1700.flash-write-guard.md) | `0x600c4680` | Function | Single source |
+| [Gap before section 1](../reference/em5-iii-1700.gap-before-section-1.md) | `0x600d0800` | Free space | Single source |
+| [Shutter shell lsnc start](../reference/em5-iii-1700.lsnc-start.md) | `0x600e7a11` | Function | Single source |
+| [Stabiliser reply handler](../reference/em5-iii-1700.stabiliser-reply.md) | `0x601146f2` | Function | Single source |
+| [Stabiliser command submit](../reference/em5-iii-1700.stabiliser-submit.md) | `0x60116bc5` | Function | Single source |
+| [Key state](../reference/em5-iii-1700.key-state.md) | `0x60120227` | Function | Single source |
+| [Simulated key press](../reference/em5-iii-1700.simulated-key.md) | `0x60120327` | Function | Single source |
+| [Sensor packet sender](../reference/em5-iii-1700.sensor-packet-send.md) | `0x60148165` | Function | Single source |
+| [Sensor set-up loader](../reference/em5-iii-1700.sensor-setup-loader.md) | `0x6015a42a` | Function | Single source |
+| [STB_SEQ task entry](../reference/em5-iii-1700.stb-seq-task.md) | `0x6017dfc3` | Function | Single source |
+| [STBD_POST](../reference/em5-iii-1700.stbd-post.md) | `0x6017ebda` | Function | Single source |
+| [DISP request switch](../reference/em5-iii-1700.disp-request-switch.md) | `0x6017f904` | Function | Single source |
+| [display_update_through_image](../reference/em5-iii-1700.update-through-image.md) | `0x601907cb` | Function | Single source |
+| [display_vscdrv_update_set_through_addr](../reference/em5-iii-1700.set-through-addr.md) | `0x60194e50` | Function | Single source |
+| [touchpanel_main](../reference/em5-iii-1700.touchpanel-main.md) | `0x60197536` | Function | Single source |
+| [Touch event read](../reference/em5-iii-1700.touch-event-read.md) | `0x60198ed2` | Function | Single source |
+| [FastEndCb](../reference/em5-iii-1700.fast-end-cb.md) | `0x6019c68c` | Function | Single source |
+| [User shell executor](../reference/em5-iii-1700.shell-executor.md) | `0x6019c8d8` | Function | Single source |
+| [Firmware update service start](../reference/em5-iii-1700.firmup-srv-start.md) | `0x6019de8a` | Function | Single source |
+| [Stabiliser packet table](../reference/em5-iii-1700.stabiliser-packet-table.md) | `0x601b6598` | Table | Single source |
+| [User shell command table](../reference/em5-iii-1700.user-shell-table.md) | `0x601fbe38` | Table | Camera-confirmed |
+| [Sensor mode request sender](../reference/em5-iii-1700.sensor-request.md) | `0x601fce30` | Function | Camera-confirmed |
+| [Lens-type check](../reference/em5-iii-1700.lens-type-check.md) | `0x60206a03` | Function | Single source |
+| [Panasonic lens status check](../reference/em5-iii-1700.panasonic-lens-status.md) | `0x6020d094` | Function | Single source |
+| [Lens serial block open](../reference/em5-iii-1700.lens-serial-open.md) | `0x6021c34c` | Function | Single source |
+| [disp shell command table](../reference/em5-iii-1700.disp-command-table.md) | `0x60253784` | Table | Single source |
+| [Display controller register name table](../reference/em5-iii-1700.vsc-register-names.md) | `0x60253888` | Table | Single source |
+| [Image-engine job setter table](../reference/em5-iii-1700.engine-setter-table.md) | `0x60257b88` | Table | Camera-confirmed |
+| [eglGetProcAddress table](../reference/em5-iii-1700.egl-proc-table.md) | `0x6028c1d4` | Table | Single source |
+| [Shooting-state event dispatcher](../reference/em5-iii-1700.state-dispatcher.md) | `0x602a0f90` | Function | Camera-confirmed |
+| [seq_set_next_state](../reference/em5-iii-1700.seq-set-next-state.md) | `0x602a1341` | Function | Single source |
+| [No-op state event handler](../reference/em5-iii-1700.state-noop-handler.md) | `0x602a14bb` | Function | Camera-confirmed |
+| [Standby take handler](../reference/em5-iii-1700.standby-take-handler.md) | `0x602b255f` | Function | Single source |
+| [StlTake](../reference/em5-iii-1700.stl-take.md) | `0x602b34c6` | Function | Single source |
+| [Picture mode loader](../reference/em5-iii-1700.picture-mode-loader.md) | `0x602bccd3` | Function | Single source |
+| [Setting getter](../reference/em5-iii-1700.setting-getter.md) | `0x602e69f9` | Function | Single source |
+| [Menu setting getter](../reference/em5-iii-1700.menu-setting-getter.md) | `0x602e6a02` | Hook site | Camera-confirmed |
+| [Setting lookup](../reference/em5-iii-1700.setting-lookup.md) | `0x602e6b2a` | Function | Single source |
+| [Submit an image-engine job](../reference/em5-iii-1700.engine-job-submit.md) | `0x603185eb` | Function | Camera-confirmed |
+| [Raw size set-up](../reference/em5-iii-1700.raw-size-setup.md) | `0x60318eed` | Function | Single source |
+| [MVR request send](../reference/em5-iii-1700.mvr-request-send.md) | `0x60320515` | Function | Single source |
+| [MVR_ENC task](../reference/em5-iii-1700.mvr-enc-task.md) | `0x60344f67` | Function | Single source |
+| [MVR_MAIN task](../reference/em5-iii-1700.mvr-main-task.md) | `0x6034804e` | Function | Single source |
+| [WB_MOV task entry](../reference/em5-iii-1700.wb-mov-task.md) | `0x60352daf` | Function | Single source |
+| [Photo develop tone check and ROM-to-RAM tone table lead](../reference/em5-iii-1700.photo-develop-tone-check.md) | `0x6036f16e` | Hook site | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Movie recording size switch](../reference/em5-iii-1700.movie-size-switch.md) | `0x603ecf4b` | Function | Single source |
+| [AVM_FILE_MAIN task](../reference/em5-iii-1700.avm-file-main-task.md) | `0x603f1fa5` | Function | Single source |
+| [TAKE_EXPOSE task entry](../reference/em5-iii-1700.take-expose-task.md) | `0x60442be9` | Function | Single source |
+| [Shooting state table](../reference/em5-iii-1700.state-table.md) | `0x6044f9e4` | Table | Camera-confirmed |
+| [COLOR table](../reference/em5-iii-1700.color-table.md) | `0x605229cc` | Table | Single source |
+| [Movie bitrate rows](../reference/em5-iii-1700.movie-bitrate-rows.md) | `0x6053da84` | Table | Single source |
+| [Frame pool table](../reference/em5-iii-1700.frame-pool-table.md) | `0x6053e158` | Table | Single source |
+| [Section 3 slack](../reference/em5-iii-1700.section-3-slack.md) | `0x605d4000` | Free space | Camera-confirmed |
+| [fopen (card file)](../reference/em5-iii-1700.fopen.md) | `0x60631f63` | Function | Single source |
+| [fclose (card file)](../reference/em5-iii-1700.fclose.md) | `0x60631f6c` | Function | Single source |
+| [fwrite (card file)](../reference/em5-iii-1700.fwrite.md) | `0x60631fe8` | Function | Camera-confirmed |
+| [fread (card file)](../reference/em5-iii-1700.fread.md) | `0x606320f2` | Function | Camera-confirmed |
+| [ftell (card file)](../reference/em5-iii-1700.ftell.md) | `0x60632180` | Function | Single source |
+| [fseek (card file)](../reference/em5-iii-1700.fseek.md) | `0x606321ea` | Function | Single source |
+| [Focus stacking lens check](../reference/em5-iii-1700.focus-stacking-lens-check.md) | `0x6065e5d6` | Function | Camera-confirmed |
+| [Audio codec bus sender](../reference/em5-iii-1700.audio-codec-bus-send.md) | `0x60794674` | Function | Single source |
+| [Section 4 slack](../reference/em5-iii-1700.section-4-slack.md) | `0x6079d800` | Free space | Camera-confirmed |
+| [Audio converter interrupt handler](../reference/em5-iii-1700.audio-converter-irq.md) | `0x607bb643` | Function | Single source |
+| [Disp_Start_Histogram_Calculation](../reference/em5-iii-1700.histogram-start.md) | `0x608dc23b` | Function | Single source |
+| [start_usb_firmup](../reference/em5-iii-1700.usb-firmup-start.md) | `0x609ee601` | Function | Single source |
+| [EGL set-up](../reference/em5-iii-1700.egl-setup.md) | `0x60c26187` | Function | Single source |
+| [GcCreate](../reference/em5-iii-1700.gc-create.md) | `0x60c92194` | Function | Single source |
+| [GUI string lookup](../reference/em5-iii-1700.menu-string-lookup.md) | `0x60c9350c` | Hook site | Camera-confirmed |
+| [GPIInitPlatform](../reference/em5-iii-1700.gpi-init-platform.md) | `0x60c93eee` | Function | Single source |
+| [GPISetPalette](../reference/em5-iii-1700.gpi-set-palette.md) | `0x60c94f90` | Function | Single source |
+| [Show the drawn GUI layers (gpiUpdateDisplay)](../reference/em5-iii-1700.gpi-update-display.md) | `0x60c9588b` | Function | Single source |
+| [GPISetOsdOrder](../reference/em5-iii-1700.gpi-set-osd-order.md) | `0x60c95b1b` | Function | Single source |
+| [c3d_exe command table](../reference/em5-iii-1700.c3d-exe-commands.md) | `0x60e55ab8` | Table | Single source |
+| [Menu tab descriptors](../reference/em5-iii-1700.menu-tab-descriptors.md) | `0x610938b0` | Table | Single source |
+| [Menu option descriptors](../reference/em5-iii-1700.menu-option-descriptors.md) | `0x610d02b8` | Table | Single source |
+| [eglSwapBuffers](../reference/em5-iii-1700.egl-swap-buffers.md) | `0x6119e454` | Function | Single source |
+| [Discard a cache range](../reference/em5-iii-1700.cache-discard-range.md) | `0x61206803` | Function | Single source |
+| [Start the debug Wi-Fi network](../reference/em5-iii-1700.debug-wifi-start.md) | `0x6122e9f6` | Function | Camera-confirmed |
+| [Wi-Fi shell command handler](../reference/em5-iii-1700.wifi-shell-handler.md) | `0x6122ec89` | Function | Single source |
+| [USB PID selection](../reference/em5-iii-1700.usb-pid-select.md) | `0x6129ece5` | Function | Single source |
+| [play_load_header_exec](../reference/em5-iii-1700.play-load-header.md) | `0x612b8815` | Function | Single source |
+| [play_load_thumb_exec](../reference/em5-iii-1700.play-load-thumb.md) | `0x612b8e01` | Function | Single source |
+| [play_load_prim_exec](../reference/em5-iii-1700.play-load-prim.md) | `0x612b90c1` | Function | Single source |
+| [Playback load kind table](../reference/em5-iii-1700.play-load-kinds.md) | `0x613b443c` | Table | Single source |
+| [Space after section 10](../reference/em5-iii-1700.after-section-10.md) | `0x61478000` | Free space | Camera-confirmed |
+| [User settings image (store 50)](../reference/em5-iii-1700.settings-image.md) | `0x623d1000` | Data | Camera-confirmed |
+| [Section ready bits](../reference/em5-iii-1700.section-ready-bits.md) | `0xa26565c0` | Data | Camera-confirmed |
+
+</div>
+
+## Sources and record
+
+- [What the E-M5 III project has looked into](../sources/em5n.overview.md)
+
+[Canonical record](../../records/cameras/em5-iii.yaml) · Last reviewed 18 Nov 2026.
+
+</section>

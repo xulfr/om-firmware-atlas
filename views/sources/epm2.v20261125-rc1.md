@@ -14,4 +14,4 @@ Pre-release with the cold-start fix (peaking-mf-2), spot metering at the AF targ
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 25 Nov 2026.

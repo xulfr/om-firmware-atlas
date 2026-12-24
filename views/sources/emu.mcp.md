@@ -14,4 +14,4 @@ How an AI coding tool can start a camera in the emulator, press keys, read the d
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/emu.yaml) · Last reviewed 23 Dec 2026.

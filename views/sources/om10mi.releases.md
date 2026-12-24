@@ -14,4 +14,4 @@ Four releases: v94 (2026-11-24), v88 (2026-11-23, pre-release, superseded), v87 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Last reviewed 24 Nov 2026.

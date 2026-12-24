@@ -14,4 +14,4 @@ Caduceus OM-3 lab notebook: camera, emulator and static findings per issue.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 5 Dec 2026.

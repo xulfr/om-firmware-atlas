@@ -14,4 +14,4 @@ The font lookup and the one filled entry, read from the camera over USB.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 23 Dec 2026.

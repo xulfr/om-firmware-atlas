@@ -14,4 +14,4 @@ The specific optional tested IDA/MN103 combination.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fishcu.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/sources/fishcu.yaml) · Last reviewed 17 Nov 2026.

@@ -9,7 +9,7 @@ Exact ID: `camera.ep2`. Codes: E070. [Human status view](../../../views/cameras/
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [ep2.yaml](../../../records/cameras/ep2.yaml) | Identity and aliases | 423 | ~106 |
-| [ep2-1302.yaml](../../../records/firmware/ep2/ep2-1302.yaml) | E-P2 firmware 1.3, build 1302 | 543 | ~136 |
+| [ep2-1302.yaml](../../../records/firmware/ep2/ep2-1302.yaml) | PEN E-P2 firmware 1.3 | 535 | ~134 |
 
 ## Existing project homes
 

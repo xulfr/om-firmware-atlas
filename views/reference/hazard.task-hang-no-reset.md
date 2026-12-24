@@ -7,7 +7,7 @@ The watchdog is fed by its own task, so a hang in another task leaves the camera
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Cameras:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
+**Build:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Cameras:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
 
 Faults reset the camera in about a second, but a task waiting forever does not. Plan for a battery pull in any test that could block a task.
 
@@ -26,4 +26,4 @@ Faults reset the camera in about a second, but a task waiting forever does not. 
 
 - [E-M5 III boot and section loading](../sources/em5n.boot.md)
 
-[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Last reviewed 23 Dec 2026.

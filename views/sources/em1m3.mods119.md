@@ -14,4 +14,4 @@ Monochrome II, the author’s camera report for its profile and labels, and the 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-11-22.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Last reviewed 22 Nov 2026.

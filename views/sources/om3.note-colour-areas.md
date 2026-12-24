@@ -14,4 +14,4 @@ The stock table that says which hues each of the 12 colours covers, checked on t
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 23 Dec 2026.

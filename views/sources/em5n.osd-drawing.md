@@ -14,4 +14,4 @@ Reference for the GUI layers: draw commands, palettes, pictures, text and the di
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-drawing.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em5-iii-notes-drawing.yaml) · Last reviewed 23 Dec 2026.

@@ -14,4 +14,4 @@ PEN-F 3101 startup tasks, section loading and kernel services, with evidence per
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fishcu.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/sources/fishcu.yaml) · Last reviewed 18 Nov 2026.

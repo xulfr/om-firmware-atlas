@@ -14,4 +14,4 @@ Every added feature with its guide, how releases are tested, and install steps. 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 23 Dec 2026.

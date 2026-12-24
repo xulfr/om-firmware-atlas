@@ -14,4 +14,4 @@ Release notes for the first OMKit-based alpha: Studio on OMKit, install route, k
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-22.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 22 Dec 2026.

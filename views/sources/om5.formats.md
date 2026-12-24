@@ -14,4 +14,4 @@ OM5F wrapper, names and supported record fields; the same LOOKS.BIN goes in OMKI
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 23 Dec 2026.

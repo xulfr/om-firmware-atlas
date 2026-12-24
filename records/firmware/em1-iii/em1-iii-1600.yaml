@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.em1-iii-1600
-  title: E-M1 Mark III firmware 1.6, build 1600
+  title: OM-D E-M1 Mark III firmware 1.6
   summary: Stock update file OLY_E_139_1600_0000_0000.BIN, the input the E-M1 III mod builder downloads and checks.
   source_refs:
   - source.em1m3.mods

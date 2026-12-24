@@ -12,8 +12,16 @@ Control the original E-M1 from your computer, with no firmware change.
 
 </div>
 
-**Type:** tool · **Camera details:** [OM-D E-M1](#for-em1), [PEN-F](#for-pen-f) · **Latest release:** [v0.11.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.11.0), 16 Dec 2026 · **Maintained by** [HolmHaensel](https://github.com/HolmHaensel)
+**Type:** tool · **Cameras:** [OM-D E-M1](#for-em1), [PEN-F](#for-pen-f) · **Latest release:** [v0.11.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.11.0), 16 Dec 2026 · **Maintained by** [HolmHaensel](https://github.com/HolmHaensel)
 { .facts }
+
+## About
+
+The app shows live view in your browser, with tap to focus, exposure settings, playback and saving pictures to the computer. Over USB it can shoot without a card.
+
+It also has a focus aid for stars, film-style looks, noise reduction and a webcam output for OBS. Everything runs on your own computer.
+
+It never writes firmware. The separate em1-fwmod patches add a few extras, such as the battery percentage.
 
 ## Cameras
 
@@ -27,7 +35,7 @@ Control the original E-M1 from your computer, with no firmware change.
 **Get it:** [v0.11.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.11.0), 16 Dec 2026. See the release notes for this model.
 { .card-get }
 
-[Mods and installation](../cameras/em1.md) · [Test results](../research/em1.md#evidence)
+[Install a mod on this camera](../cameras/em1.md) · [Research and tests](../cameras/em1.md#research)
 
 </div>
 
@@ -41,22 +49,14 @@ Control the original E-M1 from your computer, with no firmware change.
 **Get it:** [v0.11.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.11.0), 16 Dec 2026. See the release notes for this model.
 { .card-get }
 
-[Mods and installation](../cameras/pen-f.md) · [Test results](../research/pen-f.md#evidence)
+[Install a mod on this camera](../cameras/pen-f.md) · [Research and tests](../cameras/pen-f.md#research)
 
 </div>
 
 
-## About
-
-The app shows live view in your browser, with tap to focus, exposure settings, playback and saving pictures to the computer. Over USB it can shoot without a card.
-
-It also has a focus aid for stars, film-style looks, noise reduction and a webcam output for OBS. Everything runs on your own computer.
-
-It never writes firmware. The separate em1-fwmod patches add a few extras, such as the battery percentage.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -110,7 +110,7 @@ A picture for OBS, Zoom and Teams.
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -119,20 +119,19 @@ A picture for OBS, Zoom and Teams.
 
 - Newest tagged version
 
-OM-D E-M1 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.11.0)
-
-PEN-F · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.11.0)
+OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.11.0) · PEN-F: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.11.0)
+{ .release-scope }
 
 </div>
 
 
-## Related work
-
-[em1-fwmod](em1-fwmod.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F. Windows had not been tried on a real PC. v0.11.0 (2026-12-16) is the newest tag.
+
+## Related work
+
+[em1-fwmod](em1-fwmod.md)
 
 ## Sources and record
 
@@ -140,4 +139,4 @@ Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F.
 - [omcap setup guide](../sources/omcap.setup.md)
 - [omcap features](../sources/omcap.features.md)
 
-[Canonical record](../../records/projects/omcap.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/omcap.yaml) · Last reviewed 23 Dec 2026.

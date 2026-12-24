@@ -14,4 +14,4 @@ Open PR bringing branch om5-port into the fork's main; summarises scope, camera 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/tadejs-om5.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/sources/tadejs-om5.yaml) · Last reviewed 20 Nov 2026.

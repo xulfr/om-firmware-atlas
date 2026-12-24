@@ -14,4 +14,4 @@ Index of stock text, picture, file, settings, clock and cache routines on 1.1 an
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 23 Dec 2026.

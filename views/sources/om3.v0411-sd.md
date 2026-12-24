@@ -14,4 +14,4 @@ SD card edition of v0.41.1: a 764-byte loader hook flashed once, Caduceus read f
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 13 Dec 2026.

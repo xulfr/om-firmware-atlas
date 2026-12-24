@@ -14,8 +14,16 @@ English menus on a Japanese-market OM-5 Mark II, by changing only its language r
 
 </div>
 
-**Type:** research · **Camera details:** [OM-5 Mark II](#for-om5-ii) · **Maintained by** [aabramovsky](https://github.com/aabramovsky)
+**Type:** research · **Cameras:** [OM-5 Mark II](#for-om5-ii) · **Maintained by** [aabramovsky](https://github.com/aabramovsky)
 { .facts }
+
+## About
+
+Japanese-market OM-5 Mark II bodies show their menus in Japanese. This research found that the official 1.1 update already contains the English text, and builds a replacement for the language component only (component 0101). The Japanese language slot is pointed at an English-based table, keeping the original Japanese font. No program code and no region setting is changed.
+
+English has no text for 39 messages the Japanese firmware shows; the researchers wrote their own translations for those, which are not official. The table fits within the firmware's own string buffer, though that does not prove every line fits every screen.
+
+The repository holds Python code, tests and exact hashes to rebuild the file offline from your own copy of the stock 1.1 update, and no firmware. The research was carried out with AI agents and the camera steps by the owner. It is experimental; even a resource-only update erases and rewrites a 12 MiB range, and recovery after a damaged resource is unknown.
 
 ## Cameras
 
@@ -29,22 +37,14 @@ English menus on a Japanese-market OM-5 Mark II, by changing only its language r
 **Get it:** [Project home](https://github.com/aabramovsky/om5-ii-jp-english-research)
 { .card-get }
 
-[Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)
+[Install a mod on this camera](../cameras/om5-ii.md) · [Research and tests](../cameras/om5-ii.md#research)
 
 </div>
 
 
-## About
-
-Japanese-market OM-5 Mark II bodies show their menus in Japanese. This research found that the official 1.1 update already contains the English text, and builds a replacement for the language component only (component 0101). The Japanese language slot is pointed at an English-based table, keeping the original Japanese font. No program code and no region setting is changed.
-
-English has no text for 39 messages the Japanese firmware shows; the researchers wrote their own translations for those, which are not official. The table fits within the firmware's own string buffer, though that does not prove every line fits every screen.
-
-The repository holds Python code, tests and exact hashes to rebuild the file offline from your own copy of the stock 1.1 update, and no firmware. The research was carried out with AI agents and the camera steps by the owner. It is experimental; even a resource-only update erases and rewrites a 12 MiB range, and recovery after a damaged resource is unknown.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -62,13 +62,13 @@ The Japanese language setting shows English text, with 39 research translations 
 
 </div>
 
-## Related work
-
-[OMKit](omkit.md), [Caduceus for OM-5](caduceus-om5.md), [db firmware / om-c-firmware](db-firmware.md), [OM-Emu](om-emu.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 One owner reports a normal boot and English menus on a Japanese-market OM-5 Mark II on official 1.1 after installing the resource-only r01 on 26 November 2026, with only partial follow-up checks. The repository reproduces the bytes offline from a separately supplied stock file whose digest matches the Atlas's 1.1 record. Full UI coverage, long-term reliability and recovery after a damaged resource are unverified. Native E148 only; it makes no claim for the original OM-5 (E144) or ports.
+
+## Related work
+
+[OMKit](omkit.md), [Caduceus for OM-5](caduceus-om5.md), [db firmware / om-c-firmware](db-firmware.md), [OM-Emu](om-emu.md)
 
 ## Sources and record
 
@@ -78,4 +78,4 @@ One owner reports a normal boot and English menus on a Japanese-market OM-5 Mark
 - [OM-5 Mark II JP English one-camera report](../sources/jpen.hardware.md)
 - [Atlas source issue 45, E148 1.1 English in the Japanese slot](../sources/jpen.atlas-issue.md)
 
-[Canonical record](../../records/projects/om5-ii-jp-english.yaml) · Substantively reviewed: 2026-11-26.
+[Canonical record](../../records/projects/om5-ii-jp-english.yaml) · Last reviewed 26 Nov 2026.

@@ -5,26 +5,32 @@
 Model E109
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/em1.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
+On this page: [E-M1 Panasonic Dual I.S.](#em1-dual-is) · [em1-fwmod](#em1-fwmod)
+{ .page-jumps }
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
+- **Check the model.** These mods are for the OM-D E-M1 only. The [OM-D E-M1 Mark II](em1-ii.md) and [OM-D E-M1 Mark III](em1-iii.md) are different cameras.
+- **Check the firmware.** The mods below start from official firmware 4.6. Your camera's settings show its version.
+
+
 <section class="model-panel" markdown="1">
 
 ## E-M1 Panasonic Dual I.S. { #em1-dual-is }
 
-**v1.3** · Stock firmware 4.6
+**v1.3**, 17 Dec 2026 · For official firmware 4.6
 { .release-scope }
 
-No camera test recorded for this release.
-
 [Install guide](https://github.com/elenhinan/em1-mft-dual-is/blob/main/docs/build-guide.md){ .btn .btn-primary } · [Release notes & files](https://github.com/elenhinan/em1-mft-dual-is/releases/tag/v1.3)
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -41,14 +47,19 @@ No camera test recorded for this release.
 
 ## em1-fwmod { #em1-fwmod }
 
-Focus stacking with any lens, Higher 1080p bitrate, Assignable arrow buttons.
-
-**v0.1.0** · Stock firmware 4.6
+**v0.1.0**, 16 Dec 2026 · For official firmware 4.6
 { .release-scope }
 
-No camera test recorded for this release.
-
 [Install guide](https://github.com/HolmHaensel/em1-fwmod/blob/main/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.1.0)
+
+**What you get**
+
+- **Focus stacking with any lens.** Removes the lens list check. Results with unlisted lenses are not verified.
+- **Higher 1080p bitrate.** Raises the Fine limit from 24 to 75 Mbps.
+- **Assignable arrow buttons.** The right and down buttons take any of 29 functions.
+- [1 more feature](../projects/em1-fwmod.md#features)
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -57,16 +68,50 @@ No camera test recorded for this release.
 
 </div>
 
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Focus stacking with any lens.** Removes the lens list check. Results with unlisted lenses are not verified.
-- **Higher 1080p bitrate.** Raises the Fine limit from 24 to 75 Mbps.
-- **Assignable arrow buttons.** The right and down buttons take any of 29 functions.
-
-</details>
-
 [Full project details](../projects/em1-fwmod.md#for-em1)
 
 </section>
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothing is possible.
+
+## Firmware and platform { #platform }
+
+### OM-D E-M1 firmware 4.6 { #firmware-em1-4600 }
+
+Stock update file OLY_E_109_4600_0000_0000.BIN.
+
+- **Internal build:** 4600
+- **Container SHA-256:** `0fa4b14cb6361eddfbe6f9e94b4f5e3ded428a522fda79d2ce747bab34b21339`
+- **Identity:** SHA-256 of the stock file as published by the project, which does not include the file. Not hashed by the Atlas.
+
+
+## Projects and repositories
+
+- [E-M1 Panasonic Dual I.S.](../projects/em1-dual-is.md#for-em1) · [Repository or project home](https://github.com/elenhinan/em1-mft-dual-is)
+- [em1-fwmod](../projects/em1-fwmod.md#for-em1) · [Repository or project home](https://github.com/HolmHaensel/em1-fwmod)
+- [E-M1 Capture (omcap)](../projects/omcap.md#for-em1) · [Repository or project home](https://github.com/HolmHaensel/omcap)
+
+## Sources and record
+
+- [E-M1 Dual I.S. overview](../sources/em1dualis.readme.md)
+- [em1-fwmod overview and patches](../sources/em1fwmod.readme.md)
+- [omcap overview](../sources/omcap.readme.md)
+
+[Canonical record](../../records/cameras/em1.yaml) · Last reviewed 23 Dec 2026.
+
+</section>

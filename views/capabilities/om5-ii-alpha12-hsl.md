@@ -6,7 +6,7 @@ The project describes per-colour Hue, Saturation and Lightness.
 
 **Camera:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md) · **Project:** [Caduceus for OM-5](../projects/caduceus-om5.md)
 
-**Firmware:** [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md) · **Mod build:** v0.1.0-alpha12
+**Firmware:** [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) · **Mod build:** v0.1.0-alpha12
 
 The project describes per-colour Hue, Saturation and Lightness.
 
@@ -24,4 +24,4 @@ No separate test observation is catalogued. The assertion is attributed to its s
 
 - [Caduceus OM-5 overview](../sources/om5.readme.md)
 
-[Canonical record](../../records/capabilities/om5-ii/om5-ii-alpha12-hsl.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/capabilities/om5-ii/om5-ii-alpha12-hsl.yaml) · Last reviewed 17 Nov 2026.

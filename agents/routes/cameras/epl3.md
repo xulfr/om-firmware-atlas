@@ -9,7 +9,7 @@ Exact ID: `camera.epl3`. Codes: E086. [Human status view](../../../views/cameras
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [epl3.yaml](../../../records/cameras/epl3.yaml) | Identity and aliases | 498 | ~125 |
-| [epl3-1600.yaml](../../../records/firmware/epl3/epl3-1600.yaml) | E-PL3 firmware 1.6, build 1600 | 714 | ~179 |
+| [epl3-1600.yaml](../../../records/firmware/epl3/epl3-1600.yaml) | PEN E-PL3 firmware 1.6 | 706 | ~177 |
 
 ## Existing project homes
 

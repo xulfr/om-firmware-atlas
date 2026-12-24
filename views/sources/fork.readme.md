@@ -14,4 +14,4 @@ Experimental changes intended to contribute upstream.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fork.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/sources/fork.yaml) · Last reviewed 17 Nov 2026.

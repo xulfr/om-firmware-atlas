@@ -5,72 +5,42 @@
 Model E148
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/om5-ii.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
+On this page: [OMKit](#omkit) · [db firmware / om-c-firmware](#db-firmware) · [Caduceus for OM-5](#caduceus-om5)
+{ .page-jumps }
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
-<section class="model-panel" markdown="1">
+- **Check the model.** These mods are for the OM-5 Mark II only. The [OM-5](om5.md) is a different camera.
+- **Check the firmware.** The mods below start from official firmware 1.1. Your camera's settings show its version.
 
-## Caduceus for OM-5 { #caduceus-om5 }
-
-Studio recipe editor, Effects in the photo, Color Profiles 1–3 and Monochrome Profiles 1–3.
-
-**v0.3.0-alpha1 (pre-release)** · Stock firmware 1.1
-{ .release-scope }
-
-No camera test recorded for this release. See the camera report for [v0.2.0-alpha1](../evidence/om5-ii-v020-alpha1-withdrawn.md).
-
-Experimental alpha, run on one camera. A frozen camera does not restart itself; take the battery out. For E148 firmware 1.1 only.
-{ .release-warning }
-
-[Install guide](https://github.com/xulfr/caduceus-om5/blob/main/docs/INSTALL-OMKIT.md){ .btn .btn-primary } · [Release notes & files](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1)
-
-<div class="install-facts" markdown="1">
-
-- **Some setup: install a tool or find a file first.** About 20 minutes, a computer with Python installed, a card reader, a charged battery and an SD card. Owners of an older Caduceus build have extra steps first.
-- **Going back to stock.** Remove the OMKIT folder from the card for stock behaviour. To remove the loader too, install the restore file the program saved. [Steps for going back](https://github.com/xulfr/caduceus-om5/blob/main/docs/RETURN-TO-STOCK.md)
-
-</div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Studio recipe editor.** Full-screen recipes for colour and monochrome with HSL, colour grade, white balance, tone curve, channel mix and detail, opened from the control panel.
-- **Effects in the photo.** Grain, halation, glow and clarity in the saved JPEG; they do not show on the live screen.
-- **Color Profiles 1–3 and Monochrome Profiles 1–3.** Six hidden Picture Mode slots restored after Color Creator.
-
-![The OM-5 Mark II Picture Mode screen showing Color Profile 2 with the look Portra 160](../../docs/assets/projects/caduceus-om5/picture-mode-look.png)
-{ .hero-image }
-
-A look's name on the Picture Mode screen. *Caduceus for OM-5 website.*
-{ .image-caption }
-
-</details>
-
-[Full project details](../projects/caduceus-om5.md#for-om5-ii)
-
-</section>
 
 <section class="model-panel" markdown="1">
 
 ## OMKit { #omkit }
 
-Filters and favourites for film looks, Lenses on stills, Card-loaded core and modules.
-
-**v0.4.0** · Stock firmware 1.1
+**v0.4.0**, 23 Dec 2026 · For official firmware 1.1
 { .release-scope }
-
-No camera test recorded for this release. See the camera report for [loader fw1100 (OMKit 0.1.0)](../evidence/om5-ii-omkit-loader.md).
 
 Unofficial; only for the OM-5 Mark II on firmware 1.1. Update CORE.BIN, the MODULES files and OMKIT.INI together. Copying the new presets drops the camera's edits and favourites of the 31 refitted ones, so note them first.
 { .release-warning }
 
 [Install guide](https://github.com/necrostaz/omkit/blob/main/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary } · [Release notes & files](https://github.com/necrostaz/omkit/releases/tag/v0.4.0)
+
+**What you get**
+
+- **Filters and favourites for film looks.** A Color filter and its Level for black and white looks, and favourite presets, set in the camera's own column.
+- **Lenses on stills.** A lens item per film-look preset with six types (two monocles, soft focus, pinhole, zone plate and a sieve stop) in four variants, made from the RAW like Bloom and Halation. Off by default; the release notes make no camera-test claim.
+- **Card-loaded core and modules.** A one-time loader patch starts OMKIT\CORE.BIN from the card on every power-on. Updates are file copies; no card, or OK held at power-on, gives a stock camera.
+- [7 more features](../projects/omkit.md#features)
+
+**How it was tested.** No camera test recorded for this release. See the camera report for [loader fw1100 (OMKit 0.1.0)](../evidence/om5-ii-omkit-loader.md).
 
 <div class="install-facts" markdown="1">
 
@@ -78,14 +48,6 @@ Unofficial; only for the OM-5 Mark II on firmware 1.1. Update CORE.BIN, the MODU
 - **Going back to stock.** Remove the OMKIT folder from the card for stock behaviour. To remove the loader too, install the original file the tool saved. [Steps for going back](https://github.com/necrostaz/omkit/blob/main/docs/platform/om5m2/fw1100/install.md#8-going-back-to-the-stock-firmware)
 
 </div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Filters and favourites for film looks.** A Color filter and its Level for black and white looks, and favourite presets, set in the camera's own column.
-- **Lenses on stills.** A lens item per film-look preset with six types (two monocles, soft focus, pinhole, zone plate and a sieve stop) in four variants, made from the RAW like Bloom and Halation. Off by default; the release notes make no camera-test claim.
-- **Card-loaded core and modules.** A one-time loader patch starts OMKIT\CORE.BIN from the card on every power-on. Updates are file copies; no card, or OK held at power-on, gives a stock camera.
-
-</details>
 
 [Full project details](../projects/omkit.md#for-om5-ii)
 
@@ -97,15 +59,22 @@ Unofficial; only for the OM-5 Mark II on firmware 1.1. Update CORE.BIN, the MODU
 
 Korean menus, Hybrid Shutter and, since v0.4.6, Quasi LUT looks converted from .cube, .xmp or Lightroom files on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and AF/metering buttons. All beta; the 0.4.7 changes are emulator-tested only.
 
-**dbv0.5.0.a** · Stock firmware 1.1
+**dbv0.5.0.a**, 15 Dec 2026 · For official firmware 1.1
 { .release-scope }
-
-No camera test recorded for this release.
 
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
 [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+**What you get**
+
+- **Back to Film.** A film-camera mode in the wrench menu: ISO, frame count, look and shooting mode are chosen first, and the rear dial must be wound before each shot. The OM-5 needs the project's Mark II port, which it marks as a test.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+- **Korean menus.** Korean language support on several bodies.
+- [8 more features](../projects/db-firmware.md#features)
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -114,15 +83,45 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 </div>
 
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Back to Film.** A film-camera mode in the wrench menu: ISO, frame count, look and shooting mode are chosen first, and the rear dial must be wound before each shot. The OM-5 needs the project's Mark II port, which it marks as a test.
-- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
-- **Korean menus.** Korean language support on several bodies.
-
-</details>
-
 [Full project details](../projects/db-firmware.md#for-om5-ii)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
+## Caduceus for OM-5 { #caduceus-om5 }
+
+**v0.3.0-alpha1 (pre-release)**, 22 Dec 2026 · For official firmware 1.1
+{ .release-scope }
+
+Experimental alpha, run on one camera. A frozen camera does not restart itself; take the battery out. For E148 firmware 1.1 only.
+{ .release-warning }
+
+[Install guide](https://github.com/xulfr/caduceus-om5/blob/main/docs/INSTALL-OMKIT.md){ .btn .btn-primary } · [Release notes & files](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1)
+
+**What you get**
+
+- **Studio recipe editor.** Full-screen recipes for colour and monochrome with HSL, colour grade, white balance, tone curve, channel mix and detail, opened from the control panel.
+- **Effects in the photo.** Grain, halation, glow and clarity in the saved JPEG; they do not show on the live screen.
+- **Color Profiles 1–3 and Monochrome Profiles 1–3.** Six hidden Picture Mode slots restored after Color Creator.
+- [6 more features](../projects/caduceus-om5.md#features)
+
+![The OM-5 Mark II Picture Mode screen showing Color Profile 2 with the look Portra 160](../../docs/assets/projects/caduceus-om5/picture-mode-look.png)
+{ .hero-image }
+
+A look's name on the Picture Mode screen. *Caduceus for OM-5 website.*
+{ .image-caption }
+
+**How it was tested.** No camera test recorded for this release. See the camera report for [v0.2.0-alpha1](../evidence/om5-ii-v020-alpha1-withdrawn.md).
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** About 20 minutes, a computer with Python installed, a card reader, a charged battery and an SD card. Owners of an older Caduceus build have extra steps first.
+- **Going back to stock.** Remove the OMKIT folder from the card for stock behaviour. To remove the loader too, install the restore file the program saved. [Steps for going back](https://github.com/xulfr/caduceus-om5/blob/main/docs/RETURN-TO-STOCK.md)
+
+</div>
+
+[Full project details](../projects/caduceus-om5.md#for-om5-ii)
 
 </section>
 
@@ -139,4 +138,135 @@ English menus on a Japanese-market OM-5 Mark II, by changing only its language r
 [See everything this project covers](../projects/om5-ii-jp-english.md#for-om5-ii)
 
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+Mark+II+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+Each result belongs to the project and build in its row. An emulator run does not show how a real camera behaves.
+
+<div class="stack-table" markdown="1">
+
+| Finding | Tested | Project and build | Available as |
+|---|---|---|---|
+| [Mark II alpha12 HSL](../capabilities/om5-ii-alpha12-hsl.md) | No test recorded | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5-ii), v0.1.0-alpha12 | Published release |
+| [Mark II alpha12 ND32/ND64](../capabilities/om5-ii-alpha12-nd.md) | No test recorded | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5-ii), v0.1.0-alpha12 | Published release |
+| [Mark II alpha12 overall report](../capabilities/om5-ii-alpha12-overall.md) | [Camera test · reported working](../evidence/om5-ii-alpha12-owner.md), partial report | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5-ii), v0.1.0-alpha12 | Published release |
+| [OM-5 Mark II 1.1 English in the Japanese slot, resource-only r01](../capabilities/om5-ii-jp-english-r01.md) | [Camera test · reported working](../evidence/om5-ii-jp-english-r01.md), partial report | [OM-5 Mark II JP English research](../projects/om5-ii-jp-english.md#for-om5-ii), r01 resource-only (82aebb31…) | Research |
+| [OM-5 Mark II FILMLOOK presets from the card, OMKit 0.1.0](../capabilities/om5-ii-omkit-filmlook.md) | [Camera test · reported working](../evidence/om5-ii-omkit-loader.md), partial report | [OMKit](../projects/omkit.md#for-om5-ii), loader fw1100 (OMKit 0.1.0) | Published release |
+| [OM-5 Mark II code loaded from the card, OMKit loader](../capabilities/om5-ii-omkit-loader.md) | [Camera test · reported working](../evidence/om5-ii-omkit-loader.md), partial report | [OMKit](../projects/omkit.md#for-om5-ii), loader fw1100 (OMKit 0.1.0) | Published release |
+| [Mark II v0.2.0-alpha1 overall report](../capabilities/om5-ii-v020-alpha1-overall.md) | [Camera test · reported working](../evidence/om5-ii-v020-alpha1-owner.md), partial report<br>Contradicting: [Camera test · reported failure](../evidence/om5-ii-v020-alpha1-withdrawn.md) | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5-ii), v0.2.0-alpha1 | Published release |
+| [Mark II v0.2.0-alpha1 Black/White and split toning](../capabilities/om5-ii-v020-alpha1-tone.md) | [Camera test · reported working](../evidence/om5-ii-v020-alpha1-owner.md), partial report<br>Contradicting: [Camera test · reported failure](../evidence/om5-ii-v020-alpha1-withdrawn.md) | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5-ii), v0.2.0-alpha1 | Published release |
+
+</div>
+
+### Other observations
+
+- **Camera test · reported failure** · [Mark II dev package 0565540a: flash failure, then intermittent boot loop](../evidence/om5-ii-dev0565-boot.md)
+- **Emulator test · reported working** · [Mark II image-store probe](../evidence/om5-ii-image-store-probe.md)
+
+## Firmware and platform { #platform }
+
+### OM-5 Mark II firmware 1.1 { #firmware-om5-ii-1100 }
+
+Stock update file OLY_E_148_1100_0000_0000.BIN, 90,832,896 bytes, with its SHA-256 from OMKit's pinned manifest.
+
+- **Internal build:** 1100
+- **Container SHA-256:** `9de5d77e1d290fa2ed4ebc7d75cee0ed490befbc89566722467d1d421d66d637`
+- **Identity:** SHA-256 of the official file as published by OMKit, whose firmware tool accepts the stock file only by this digest (docs and release/platforms/om5m2/fw1100/platform.json at a29db07). Not hashed by the Atlas.
+
+#### Platform
+
+| | Value | Status |
+|---|---|---|
+| [Image processor generation](../reference/om5-ii-1100.image-processor.md) | TruePic IX | Single source |
+| [Main CPU](../reference/om5-ii-1100.main-cpu.md) | MN103/AM33-2, cores CPU0 to CPU2 | Single source |
+| [ARM co-processor](../reference/om5-ii-1100.arm-coprocessor.md) | Cortex-A9, Linux 5.10 | Single source |
+| [Image memory class](../reference/om5-ii-1100.memory-class.md) | 1 GB (same layout as the OM-5) | Single source |
+| [Update file magic](../reference/om5-ii-1100.container-magic.md) | OE 14 80 | Single source |
+| [Firmware blocks](../reference/om5-ii-1100.firmware-blocks.md) | 5 | Single source |
+| [Main program compression](../reference/om5-ii-1100.main-compression.md) | Two LZ4 sections | Single source |
+| [Wi-Fi chip](../reference/om5-ii-1100.wifi-chip.md) | CYW43439 | Single source |
+
+#### Built-in features
+
+| | Value | Status |
+|---|---|---|
+| [Live ND](../reference/om5-ii-1100.native-nd.md) | Native: ND2 to ND16; ND32 to ND128 strings are shared UI only | Single source |
+| [USB webcam (UVC)](../reference/om5-ii-1100.native-uvc-webcam.md) | Native | Single source |
+| [Live GND](../reference/om5-ii-1100.native-live-gnd.md) | Partial: Settings and UI only; the shooting API methods are empty stubs | Single source |
+| [Handheld High Res Shot](../reference/om5-ii-1100.native-hhhr.md) | Native: Jobs 14 and 15 changed from the OM-5 | Single source |
+| [Starry Sky AF](../reference/om5-ii-1100.native-starry-sky-af.md) | Native: Adds start triggers | Single source |
+| [AI subject detection AF](../reference/om5-ii-1100.native-subject-detect.md) | Dormant code: Code and menu present, not reachable | Single source |
+
+
+## Known trouble spots { #trouble-spots }
+
+- [Avoid the bare data-cache invalidate](../reference/hazard.bare-cache-invalidate.md) (single source)
+- [Take section bounds from the loader, not from 0xFF runs](../reference/hazard.ff-is-not-free.md) (camera-confirmed)
+- [Gate on section initialisation, not on the load request](../reference/hazard.ready-not-requested.md) (disputed)
+- [Keep patch state out of the loaded firmware image](../reference/hazard.state-in-loaded-image.md) (camera-confirmed)
+- [Never write into the unprotected bootloader region](../reference/hazard.unprotected-bootloader.md) (draft, unverified (discord))
+- [Leave the compressed section holding the card updater stock](../reference/hazard.updater-section-stock.md) (single source)
+
+## Projects and repositories
+
+- [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5-ii) · [Repository or project home](https://github.com/xulfr/caduceus-om5)
+- [db firmware / om-c-firmware](../projects/db-firmware.md#for-om5-ii) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
+- [OM-Emu](../projects/om-emu.md#for-om5-ii) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-om5-ii) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
+- [OMKit](../projects/omkit.md#for-om5-ii) · [Repository or project home](https://github.com/necrostaz/omkit)
+- [OM-5 Mark II JP English research](../projects/om5-ii-jp-english.md#for-om5-ii) · [Repository or project home](https://github.com/aabramovsky/om5-ii-jp-english-research)
+
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div class="filter-bar" data-filter="addresses" hidden>
+<label>Search<input type="search" data-filter-text placeholder="Name or address" autocomplete="off"></label>
+<label>Kind<select data-filter-by="kind"><option value="">All</option><option value="Data">Data</option><option value="Free space">Free space</option><option value="Function">Function</option><option value="Hook site">Hook site</option><option value="Layout">Layout</option><option value="Table">Table</option></select></label>
+<p role="status" data-filter-status></p>
+</div>
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### OM-5 Mark II firmware 1.1: 14 addresses
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [Section descriptor table](../reference/om5-ii-1100.section-table.md) | `0x600284fc` | Table | Single source |
+| [Debug shell damage command handler](../reference/om5-ii-1100.debug-damage-cmd.md) | `0x60174685` | Function | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [FastEndCb hook site](../reference/om5-ii-1100.fastendcb-hook.md) | `0x601b1362` | Hook site | Camera-confirmed |
+| [White balance commit](../reference/om5-ii-1100.wb-commit.md) | `0x602d19b6` | Hook site | Single source |
+| [Section 2 tail filler](../reference/om5-ii-1100.section-2-tail.md) | `0x605af4c0` | Free space | Camera-confirmed |
+| [Section 5 loaded range](../reference/om5-ii-1100.section-5.md) | `0x60843000` | Layout | Single source |
+| [Picture editor setting read](../reference/om5-ii-1100.editor-read.md) | `0x6091c66d` | Hook site | Single source |
+| [Japan-only language check](../reference/om5-ii-1100.japan-only-check.md) | `0x6091fa32` | Function | Single source |
+| [Section 7 loaded range](../reference/om5-ii-1100.section-7.md) | `0x60cbe800` | Layout | Single source |
+| [Update component kind dispatch](../reference/om5-ii-1100.update-dispatch.md) | `0x60ce6aa5` | Function | Single source |
+| [Section 9 flag word](../reference/om5-ii-1100.section-9-flag.md) | `0x615ee7c0` | Data | Camera-confirmed |
+| [Section ready bits](../reference/om5-ii-1100.ready-bits.md) | `0xa26e2694` | Data | Single source |
+| [Section requested bits](../reference/om5-ii-1100.requested-bits.md) | `0xa26e2698` | Data | Disputed |
+| [Free DRAM gap](../reference/om5-ii-1100.dram-free-gap.md) | `0xa3456d74` | Free space | Camera-confirmed |
+
+</div>
+
+## Sources and record
+
+- [Caduceus OM-5 overview](../sources/om5.readme.md)
+- [Mark II alpha12 report](../sources/om5.alpha12.md)
+- [Mark II v0.2.0-alpha1 release notes](../sources/om5.v020-alpha1.md)
+
+[Canonical record](../../records/cameras/om5-ii.yaml) · Last reviewed 20 Nov 2026.
+
+</section>

@@ -14,4 +14,4 @@ The main chip shared by the family: its processors, how they talk and how bodies
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Last reviewed 23 Dec 2026.

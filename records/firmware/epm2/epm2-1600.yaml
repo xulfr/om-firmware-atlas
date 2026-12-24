@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.epm2-1600
-  title: E-PM2 firmware 1.6, build 1600
+  title: PEN E-PM2 firmware 1.6
   summary: Stock update file OLY_E_101_1600_0000_0000.BIN, 43,319,360 bytes; the input EPM2Mod patches.
   source_refs:
   - source.epm2.install

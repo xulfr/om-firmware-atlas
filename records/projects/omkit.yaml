@@ -88,6 +88,7 @@ records:
     camera_ids:
     - camera.om5-ii
     status: testing
+    themes: [live-nd]
     since: v0.4.0
     source_ref: source.omkit.v040
   - name: Filters and favourites for film looks
@@ -95,6 +96,7 @@ records:
     camera_ids:
     - camera.om5-ii
     status: released
+    themes: [film-looks, monochrome]
     since: v0.4.0
     source_ref: source.omkit.v040
   - name: Lenses on stills
@@ -104,6 +106,7 @@ records:
     camera_ids:
     - camera.om5-ii
     status: released
+    themes: [grain-and-glow]
     since: v0.3.0
     source_ref: source.omkit.changelog
   - name: Card-loaded core and modules
@@ -112,6 +115,7 @@ records:
     camera_ids: &id001
     - camera.om5-ii
     status: released
+    themes: [card-loaded]
     since: v0.1.0
     source_ref: source.omkit.patch
     capability_id: capability.om5-ii-omkit-loader
@@ -120,6 +124,7 @@ records:
       (12-sector saturation, tone curve, filter, toning, grain); applied to stills, live view and video.
     camera_ids: *id001
     status: released
+    themes: [colour-editing, monochrome]
     since: v0.1.0
     source_ref: source.omkit.creatprf
   - name: Film look (FILMLOOK)
@@ -127,6 +132,7 @@ records:
       card, 32 bundled, with a tone curve per preset and grain on stills.
     camera_ids: *id001
     status: released
+    themes: [film-looks]
     since: v0.1.0
     source_ref: source.omkit.filmlook
     capability_id: capability.om5-ii-omkit-filmlook
@@ -136,6 +142,7 @@ records:
       multi-frame shots or video.
     camera_ids: *id001
     status: released
+    themes: [grain-and-glow]
     since: v0.2.0
     source_ref: source.omkit.changelog
   - name: Module SDK
@@ -149,6 +156,7 @@ records:
       driven by an AI agent), run on a computer.
     camera_ids: *id001
     status: released
+    themes: [own-looks]
     since: v0.1.0
     source_ref: source.omkit.apps
   - name: Safe mode
@@ -158,6 +166,8 @@ records:
     camera_ids:
     - camera.om5-ii
     source_ref: source.omkit.architecture
+    themes:
+    - card-loaded
   - name: Extensions and shared hooks
     status: released
     since: v0.4.0
@@ -166,3 +176,5 @@ records:
     camera_ids:
     - camera.om5-ii
     source_ref: source.omkit.architecture
+    themes:
+    - card-loaded

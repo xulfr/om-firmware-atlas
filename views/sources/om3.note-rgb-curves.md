@@ -14,4 +14,4 @@ How the RGB curves were built, with the interrupt lock and the cost of saving un
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 23 Dec 2026.

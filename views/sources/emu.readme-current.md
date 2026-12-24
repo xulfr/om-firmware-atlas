@@ -14,4 +14,4 @@ Browser player, coverage of 18 ports, 76 lens models, native card file systems a
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/emu.yaml) · Last reviewed 23 Dec 2026.

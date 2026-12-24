@@ -14,4 +14,4 @@ How the live and playback histograms are measured, and what a live RGB histogram
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-platform.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em5-iii-notes-platform.yaml) · Last reviewed 23 Dec 2026.

@@ -14,4 +14,4 @@ Staged port method, rules learned from camera restarts and the hook table for th
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om-usb.yaml) · Substantively reviewed: 2026-12-19.
+[Canonical record](../../records/sources/om-usb.yaml) · Last reviewed 19 Dec 2026.

@@ -34,4 +34,4 @@ Shot RAW at 5400 K and 5600 K in camera and opened the files in Lightroom Classi
 - [RAW white balance in Lightroom Classic (issue 3)](../sources/om10mi.issue-3.md)
 - [om10mi-mods overview](../sources/om10mi.readme.md)
 
-[Canonical record](../../records/evidence/om10mi-mods.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/evidence/om10mi-mods.yaml) · Last reviewed 21 Nov 2026.

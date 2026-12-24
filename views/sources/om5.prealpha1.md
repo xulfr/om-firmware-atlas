@@ -14,4 +14,4 @@ One named-package startup failure and restoration report.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5-report.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/sources/om5-report.yaml) · Last reviewed 17 Nov 2026.

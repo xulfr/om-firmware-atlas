@@ -7,7 +7,7 @@ Swapping the values at a dial turn or film pick restarted the OM-3.
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [om3 firmware 1.1, build 1100](../firmware/om3-1100.md) · **Cameras:** [OM SYSTEM OM-3](../cameras/om3.md)
+**Build:** [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100) · **Cameras:** [OM SYSTEM OM-3](../cameras/om3.md)
 
 Keep the shift in the film's own slot and leave the camera's settings alone.
 
@@ -25,4 +25,4 @@ Keep the shift in the film's own slot and leave the camera's settings alone.
 
 - [OM-3 tone and colour summary](../sources/om3.note-tone-colour.md)
 
-[Canonical record](../../records/reference/hazards-om3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/reference/hazards-om3.yaml) · Last reviewed 23 Dec 2026.

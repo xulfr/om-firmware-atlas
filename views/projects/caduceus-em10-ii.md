@@ -16,8 +16,16 @@
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [jbierling](https://github.com/jbierling)
+**Type:** mod · **Cameras:** [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [jbierling](https://github.com/jbierling)
 { .facts }
+
+## About
+
+Film-inspired looks take the place of the Art Filters. The first 14 have grain, halation and other settings on the camera, and all 30 are on Color Creator as colour only.
+
+It can store details for ten manual lenses, save screenshots, switch lens correction off, swap red and blue for infrared cameras and shoot 65:24 and 21:9.
+
+It is a port of Caduceus for the E-M10 Mark IV. Your computer downloads the official 1.4 file and adds the mod. The author asks you to make a rescue card with the stock file first.
 
 ## Cameras
 
@@ -31,22 +39,14 @@
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/em10-ii.md) · [Test results](../research/em10-ii.md#evidence)
+[Install a mod on this camera](../cameras/em10-ii.md) · [Research and tests](../cameras/em10-ii.md#research)
 
 </div>
 
 
-## About
-
-Film-inspired looks take the place of the Art Filters. The first 14 have grain, halation and other settings on the camera, and all 30 are on Color Creator as colour only.
-
-It can store details for ten manual lenses, save screenshots, switch lens correction off, swap red and blue for infrared cameras and shoot 65:24 and 21:9.
-
-It is a port of Caduceus for the E-M10 Mark IV. Your computer downloads the official 1.4 file and adds the mod. The author asks you to make a rescue card with the stock file first.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -112,15 +112,18 @@ Wide photo formats, not confirmed on a camera.
 
 </div>
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+Version 0.3.0 is experimental and runs on one real camera. Menus, one look in a photo, lens data, screenshots, lens correction and glow were seen there. The other looks, wide formats, infrared swap and aperture ring are unconfirmed.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[Caduceus for E-M10 Mark IV](caduceus-em10-iv.md), [Caduceus for E-P7](caduceus-ep7.md), [fenykl](fenykl.md), [Caduceus for E-M5 Mark II](caduceus-em5-ii.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-Version 0.3.0 is experimental and runs on one real camera. Menus, one look in a photo, lens data, screenshots, lens correction and glow were seen there. The other looks, wide formats, infrared swap and aperture ring are unconfirmed.
+[Caduceus for E-M10 Mark IV](caduceus-em10-iv.md), [Caduceus for E-P7](caduceus-ep7.md), [fenykl](fenykl.md), [Caduceus for E-M5 Mark II](caduceus-em5-ii.md)
 
 ## Sources and record
 
@@ -128,4 +131,4 @@ Version 0.3.0 is experimental and runs on one real camera. Menus, one look in a 
 - [Caduceus for E-M10 Mark II install guide](../sources/cem10ii.install.md)
 - [Caduceus for E-M10 Mark II release notes](../sources/cem10ii.notes.md)
 
-[Canonical record](../../records/projects/caduceus-em10-ii.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/caduceus-em10-ii.yaml) · Last reviewed 23 Dec 2026.

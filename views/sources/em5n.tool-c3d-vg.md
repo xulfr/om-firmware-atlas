@@ -14,4 +14,4 @@ Header, two example renderers and a GPU command-list decoder for writing c3d ren
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-drawing.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/em5-iii-notes-drawing.yaml) · Last reviewed 13 Dec 2026.

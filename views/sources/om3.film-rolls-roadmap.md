@@ -14,4 +14,4 @@ The flash-once design (thin flashed sockets, code and hooks in a card file), the
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-26.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 26 Nov 2026.

@@ -14,4 +14,4 @@ Pins the unpacked blocks of the stock E-PL3 1.6 file: names, sizes and digests.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fovea.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/fovea.yaml) · Last reviewed 6 Dec 2026.

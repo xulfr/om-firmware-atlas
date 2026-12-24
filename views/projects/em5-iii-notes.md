@@ -16,8 +16,25 @@ How the E-M5 Mark III firmware works, and how much of its design newer bodies sh
 
 </div>
 
-**Type:** research · **Camera details:** [OM-D E-M5 Mark III](#for-em5-iii), [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii) · **Maintained by** [nsud-dev](https://github.com/nsud-dev)
+**Type:** research · **Cameras:** [OM-D E-M5 Mark III](#for-em5-iii), [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii) · **Maintained by** [nsud-dev](https://github.com/nsud-dev)
 { .facts }
+
+![The Color Profile editor over a generated lake scene. A colour is picked on the wheel, its hue and lightness sliders move, then the side bar steps down to the tone curve and five points are moved into an S curve](../../docs/assets/projects/em5-iii-notes/profile-editor-animation.webp)
+{ .hero-image }
+
+Editing a colour profile, in the om-emu emulator with our c3d patches. The hue, saturation and lightness row and the free tone curve are our own additions. In the emulator the curve type and the raised points were set by writing the settings directly, because two dial steps don't work there. *olympus-firmware-notes; om-emu by its contributors (MIT); generated backdrop, no photo.*
+{ .image-caption }
+
+
+## About
+
+A study of the Olympus OM-D E-M5 Mark III firmware 1.7: container format, boot and section loading, recovery, the MN103 CPU and its second and third cores, memory map, image engine, ARM co-processor, display, stabiliser, lens communication, shutter, exposure and white balance, the C++ shooting layer, the still and movie back ends, audio, maintenance data, printing, shooting sequencer, settings and menus, with comparisons against the OM-5, OM-5 II, E-M1 III, OM-1 and PEN-F.
+
+The project began by studying Live ND and Handheld High Res on the OM-5 and testing ports on one E-M5 III. That research closed on 2026-11-24, and its findings stay in the notes. The work since documents the camera's systems and how far this hardware shares its design with the OM-5 and OM-5 II. Each page tags claims as seen on the camera, read in the code, or inferred, and gives dates.
+
+Since late November 2026 the authors' E-M5 III runs test firmware based on the OM-5 II software, and the notes record each hardware difference found that way. On it they run their own subject detection network on the image engine, about a dozen card mods (focus stacking extras, red night and RGB clipping views, zebras, a steadiest-moment release, a lightning trap and others), probes that log the camera's behaviour, and Doom. Neither the test firmware nor the mods are published.
+
+Tools: olyfw.py unpacks E-M5 III update files; ptpinfo.py reads PTP device info; osdlab and c3d_vg draw on the GUI layers and the vector GPU in the om-emu emulator; eleven om-emu patches (with om-emu's MIT notice) add screen layers and pre-flash crash checks. No firmware images, disassembly or patched builds are included.
 
 ## Cameras
 
@@ -31,7 +48,7 @@ How the E-M5 Mark III firmware works, and how much of its design newer bodies sh
 **Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/guides/README.md)
 { .card-get }
 
-[Mods and installation](../cameras/em5-iii.md) · [Test results](../research/em5-iii.md#evidence)
+[Install a mod on this camera](../cameras/em5-iii.md) · [Research and tests](../cameras/em5-iii.md#research)
 
 </div>
 
@@ -45,7 +62,7 @@ How the E-M5 Mark III firmware works, and how much of its design newer bodies sh
 **Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/guides/README.md)
 { .card-get }
 
-[Mods and installation](../cameras/om5.md) · [Test results](../research/om5.md#evidence)
+[Install a mod on this camera](../cameras/om5.md) · [Research and tests](../cameras/om5.md#research)
 
 </div>
 
@@ -59,30 +76,14 @@ How the E-M5 Mark III firmware works, and how much of its design newer bodies sh
 **Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/guides/README.md)
 { .card-get }
 
-[Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)
+[Install a mod on this camera](../cameras/om5-ii.md) · [Research and tests](../cameras/om5-ii.md#research)
 
 </div>
 
 
-![The Color Profile editor over a generated lake scene. A colour is picked on the wheel, its hue and lightness sliders move, then the side bar steps down to the tone curve and five points are moved into an S curve](../../docs/assets/projects/em5-iii-notes/profile-editor-animation.webp)
-{ .hero-image }
-
-Editing a colour profile, in the om-emu emulator with our c3d patches. The hue, saturation and lightness row and the free tone curve are our own additions. In the emulator the curve type and the raised points were set by writing the settings directly, because two dial steps don't work there. *olympus-firmware-notes; om-emu by its contributors (MIT); generated backdrop, no photo.*
-{ .image-caption }
-
-## About
-
-A study of the Olympus OM-D E-M5 Mark III firmware 1.7: container format, boot and section loading, recovery, the MN103 CPU and its second and third cores, memory map, image engine, ARM co-processor, display, stabiliser, lens communication, shutter, exposure and white balance, the C++ shooting layer, the still and movie back ends, audio, maintenance data, printing, shooting sequencer, settings and menus, with comparisons against the OM-5, OM-5 II, E-M1 III, OM-1 and PEN-F.
-
-The project began by studying Live ND and Handheld High Res on the OM-5 and testing ports on one E-M5 III. That research closed on 2026-11-24, and its findings stay in the notes. The work since documents the camera's systems and how far this hardware shares its design with the OM-5 and OM-5 II. Each page tags claims as seen on the camera, read in the code, or inferred, and gives dates.
-
-Since late November 2026 the authors' E-M5 III runs test firmware based on the OM-5 II software, and the notes record each hardware difference found that way. On it they run their own subject detection network on the image engine, about a dozen card mods (focus stacking extras, red night and RGB clipping views, zebras, a steadiest-moment release, a lightning trap and others), probes that log the camera's behaviour, and Doom. Neither the test firmware nor the mods are published.
-
-Tools: olyfw.py unpacks E-M5 III update files; ptpinfo.py reads PTP device info; osdlab and c3d_vg draw on the GUI layers and the vector GPU in the om-emu emulator; eleven om-emu patches (with om-emu's MIT notice) add screen layers and pre-flash crash checks. No firmware images, disassembly or patched builds are included.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -673,13 +674,13 @@ Our own renderer on the camera's vector GPU, running in the om-emu emulator with
 
 </div>
 
-## Related work
-
-[Ghidra MN103 processor module](ghidra-mn103.md), [Olympus firmware research](oly-fw-analysis.md), [OM-Emu](om-emu.md), [om-emu additions (patch set)](om-emu-additions.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 A research wiki with advice on mods. It ships no mods, builds, firmware or decompiled code. Every claim is tagged [camera], [code] or [inferred]. Camera results come from one E-M5 III; since late November 2026 most run on the authors' test firmware based on the OM-5 II software rather than on stock 1.7. Earlier results the notes credit to 1.7 came from test builds based on stock 1.7. C mods built with the authors' own GCC kit run on stock 1.7.
+
+## Related work
+
+[Ghidra MN103 processor module](ghidra-mn103.md), [Olympus firmware research](oly-fw-analysis.md), [OM-Emu](om-emu.md), [om-emu additions (patch set)](om-emu-additions.md)
 
 ## Sources and record
 
@@ -752,4 +753,4 @@ A research wiki with advice on mods. It ships no mods, builds, firmware or decom
 - [Sweep panorama](../sources/em5n.panorama.md)
 - [Cameras](../sources/em5n.cameras.md)
 
-[Canonical record](../../records/projects/em5-iii-notes.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/em5-iii-notes.yaml) · Last reviewed 23 Dec 2026.

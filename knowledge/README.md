@@ -1,4 +1,4 @@
-# Research by topic
+# Topic guides
 
 ## Firmware and validation
 
@@ -17,5 +17,5 @@
 
 ## Comparing cameras
 
-- [Cross-body research](../docs/cross-body.md)
+- [Risks and pitfalls when changing firmware](../docs/cross-body.md)
 - [Cross-model reasoning](comparisons/models.md)

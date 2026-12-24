@@ -5,15 +5,21 @@
 Model E120
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/em10-ii.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
+On this page: [db firmware / om-c-firmware](#db-firmware) · [In development](#in-development)
+{ .page-jumps }
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
+
+- **Check the model.** These mods are for the OM-D E-M10 Mark II only. The [OM-D E-M10 (Mark I)](em10.md) and [OM-D E-M10 Mark IV](em10-iv.md) are different cameras.
+- **Check the firmware.** The mods below start from official firmware 1.4. Your camera's settings show its version.
+
 
 <section class="model-panel" markdown="1">
 
@@ -21,15 +27,21 @@ Model E120
 
 v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a minimum shutter speed for ISO-Auto. The maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given.
 
-**dbv0.5.0.a** · Stock firmware 1.4
+**dbv0.5.0.a**, 15 Dec 2026 · For official firmware 1.4
 { .release-scope }
-
-No camera test recorded for this release.
 
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
 [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+**What you get**
+
+- **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+- **Slowest shutter speed for ISO-Auto.** Sets the shutter speed at which ISO-Auto starts to raise ISO, on six older bodies.
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -37,14 +49,6 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 - **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
 
 </div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
-- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
-- **Slowest shutter speed for ISO-Auto.** Sets the shutter speed at which ISO-Auto starts to raise ISO, on six older bodies.
-
-</details>
 
 [Full project details](../projects/db-firmware.md#for-em10-ii)
 
@@ -109,4 +113,100 @@ Partial and without an install guide. The main plugin builds for the E-M10 Mark 
 [Full project details](../projects/fovea.md#for-em10-ii)
 
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+Each result belongs to the project and build in its row. An emulator run does not show how a real camera behaves.
+
+<div class="stack-table" markdown="1">
+
+| Finding | Tested | Project and build | Available as |
+|---|---|---|---|
+| [E-M10 Mark II code loaded from the card, fenykl loader](../capabilities/em10-ii-fenykl-loader.md) | [Camera test · reported working](../evidence/em10-ii-fenykl-loader-current.md), partial report | [fenykl](../projects/fenykl.md#for-em10-ii), fenykl-loader with FENYKL.TST and battery-connect boots | Experimental branch |
+| [E-M10 Mark II native settings tab with saved values, fenykl main plugin](../capabilities/em10-ii-fenykl-settings-tab.md) | [Camera test · reported working](../evidence/em10-ii-fenykl-settings-tab.md), partial report | [fenykl](../projects/fenykl.md#for-em10-ii), main plugin (2026-11-20 builds) | Experimental branch |
+
+</div>
+
+## Firmware and platform { #platform }
+
+### OM-D E-M10 Mark II firmware 1.4 { #firmware-em10-ii-1400 }
+
+Stock update file OLY_E_120_1400_0000_0000.BIN, 69,599,232 bytes; the only input fenykl's loader patch applies to.
+
+- **Internal build:** 1400
+- **Container SHA-256:** `ff9d302318ecf6e06c0b31c181fc6a185e93623e819749db31cec7977fa92052`
+- **Identity:** SHA-256 and size as published by fenykl, whose patch tool checks them before patching. fenykl does not distribute the file. Not hashed by the Atlas.
+
+#### Platform
+
+| | Value | Status |
+|---|---|---|
+| [Main CPU](../reference/em10-ii-1400.main-cpu.md) | MN103 base ISA (no AM33 or AM33-2), cores CPU0 to CPU2 | Single source |
+| [Update file magic](../reference/em10-ii-1400.container-magic.md) | OE 12 00 | Single source |
+| [Firmware blocks](../reference/em10-ii-1400.firmware-blocks.md) | 3 | Single source |
+| [Image DSP architecture](../reference/em10-ii-1400.image-dsp.md) | Proprietary horizontal-microcode VLIW DSP coprocessor | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [IBIS controller MCU](../reference/em10-ii-1400.ibis-mcu.md) | Renesas H8S ("Alex" firmware) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Wi-Fi controller MCU](../reference/em10-ii-1400.wifi-mcu.md) | BCM43362 with internal Cortex-M3 (blob loaded at boot) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Face-detection hardware block](../reference/em10-ii-1400.face-detect-block.md) | Fixed Omron face-detection block (not reconfigurable) | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Hardware watchdog](../reference/em10-ii-1400.watchdog.md) | Auto-reboot hardware watchdog | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+
+
+## Known trouble spots { #trouble-spots }
+
+- [Stop card writes once a USB cable has been seen](../reference/hazard.card-writes-under-usb-storage.md) (camera-confirmed)
+- [Reuse a dormant menu slot rather than growing fixed-length menu arrays](../reference/hazard.menu-array-length-loops.md) (draft, unverified (discord))
+- [Runtime card loaders run too late to alter boot layouts or early IBIS init](../reference/hazard.runtime-loader-after-boot-layout.md) (draft, unverified (discord))
+- [Only call code in a section that has already loaded](../reference/hazard.section-load-order.md) (camera-confirmed)
+- [Block, never spin, at or above the watchdog task's priority](../reference/hazard.spin-starves-watchdog.md) (single source)
+- [A code patch refreshes only the patching core's I-cache](../reference/hazard.stale-icache-other-cores.md) (single source)
+- [Remove a card-loaded payload before a PC firmware update](../reference/hazard.usb-update-with-card-payload.md) (single source)
+
+## Projects and repositories
+
+- [fenykl](../projects/fenykl.md#for-em10-ii) · [Repository or project home](https://github.com/atx/fenykl)
+- [fovea](../projects/fovea.md#for-em10-ii) · [Repository or project home](https://github.com/leanderkuehnel0/fovea)
+- [OM-Emu](../projects/om-emu.md#for-em10-ii) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [db firmware / om-c-firmware](../projects/db-firmware.md#for-em10-ii) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
+- [Caduceus for E-M10 Mark II](../projects/caduceus-em10-ii.md#for-em10-ii) · [Repository or project home](https://github.com/jbierling/Caduceus-EM10II)
+
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### OM-D E-M10 Mark II firmware 1.4: 8 addresses
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [main-code-01 run address](../reference/em10-ii-1400.main-code-base.md) | `0x60021020` | Layout | Camera-confirmed |
+| [boot1 padding](../reference/em10-ii-1400.boot1-padding.md) | `0x6005b7c0` | Free space | Camera-confirmed |
+| [End of startup stage Usr3](../reference/em10-ii-1400.usr3-end.md) | `0x6018d73a` | Hook site | Camera-confirmed |
+| [Never-loaded gap between sec4 and sec5](../reference/em10-ii-1400.payload-gap.md) | `0x60da5000` | Free space | Camera-confirmed |
+| [Never-loaded gap between sec5 and sec6](../reference/em10-ii-1400.sec5-sec6-gap.md) | `0x60f8a800` | Free space | Camera-confirmed |
+| [Usr3 card-mount flag](../reference/em10-ii-1400.mount-gate.md) | `0x61843f64` | Data | Single source |
+| [Uncached DRAM alias rule](../reference/em10-ii-1400.uncached-alias.md) | `0xa0000000` | Layout | Single source |
+| [Power-on factor word](../reference/em10-ii-1400.power-on-factor.md) | `0xa1c17c14` | Data | Camera-confirmed |
+
+</div>
+
+## Sources and record
+
+- [fenykl overview and install](../sources/fenykl.readme.md)
+- [fenykl stock firmware identity](../sources/fenykl.firmware.md)
+
+[Canonical record](../../records/cameras/em10-ii.yaml) · Last reviewed 21 Nov 2026.
+
+</section>

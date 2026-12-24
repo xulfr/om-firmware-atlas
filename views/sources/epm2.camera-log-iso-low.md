@@ -14,4 +14,4 @@ Camera log of the ISO LOW candidates to 2026-12-10. The first design worked with
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 23 Dec 2026.

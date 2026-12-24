@@ -14,4 +14,4 @@ Highlights, build command, release-candidate hashes, verification status and kno
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Last reviewed 6 Dec 2026.

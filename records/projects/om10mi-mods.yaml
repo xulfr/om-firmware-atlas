@@ -102,6 +102,7 @@ records:
     camera_ids: &id001
     - camera.em10
     status: released
+    themes: [grain-and-glow, focus-aids]
     since: v132
     source_ref: source.om10mi.v132
   - name: Film looks
@@ -111,12 +112,14 @@ records:
       Gradation act on them.
     camera_ids: *id001
     status: released
+    themes: [film-looks]
     since: v56
     source_ref: source.om10mi.readme
   - name: Per-sector colour editor
     summary: Hue, Saturation and Lightness for 12 named colour sectors, also per bank in RAW Data Edit.
     camera_ids: *id001
     status: released
+    themes: [colour-editing]
     since: v56
     source_ref: source.om10mi.readme
     capability_id: capability.em10-v56-hsl
@@ -125,6 +128,7 @@ records:
       Hue, Sector Sat and Lightness; it moved there from the Custom page in 88.
     camera_ids: *id001
     status: released
+    themes: [colour-editing]
     since: v56
     source_ref: source.om10mi.readme
   - name: 59:50 video limit
@@ -132,6 +136,7 @@ records:
       stop earlier. Recording past 30 minutes is not yet confirmed.
     camera_ids: *id001
     status: released
+    themes: [video]
     since: v56
     source_ref: source.om10mi.readme
   - name: Colour wheel
@@ -141,6 +146,7 @@ records:
       longer reaches the stock art filters.
     camera_ids: *id001
     status: released
+    themes: [colour-editing]
     since: v87
     source_ref: source.om10mi.color-wheel
     capability_id: capability.em10-v87-colour-wheel
@@ -151,5 +157,6 @@ records:
       the LUT; hiding looks is refused because it is not proven on a camera.
     camera_ids: *id001
     status: released
+    themes: [own-looks]
     since: v94
     source_ref: source.om10mi.readme

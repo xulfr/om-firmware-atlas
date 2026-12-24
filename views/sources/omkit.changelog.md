@@ -14,4 +14,4 @@ Changelog through 0.4.0 (2026-12-23); each section is the text of its GitHub rel
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omkit.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/omkit.yaml) · Last reviewed 23 Dec 2026.

@@ -14,4 +14,4 @@ The service data kept next to the settings, how faults are recorded, and the ser
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-systems.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em5-iii-notes-systems.yaml) · Last reviewed 23 Dec 2026.

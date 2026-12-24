@@ -14,4 +14,4 @@ OM3P layout and release-specific semantics, including the v0.40 border and film 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 23 Dec 2026.

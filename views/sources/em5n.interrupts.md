@@ -14,4 +14,4 @@ How the main chip handles hardware events, keeps time and moves data without the
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Last reviewed 23 Dec 2026.

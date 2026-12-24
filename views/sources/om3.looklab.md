@@ -14,4 +14,4 @@ OM-3-only editor, sharing schema and export targets, including CURVES.BIN export
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 23 Dec 2026.

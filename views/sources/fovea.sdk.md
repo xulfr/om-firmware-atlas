@@ -14,4 +14,4 @@ Status table with camera results, USB boots and the card gate, payload rules, th
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fovea.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/fovea.yaml) · Last reviewed 13 Dec 2026.

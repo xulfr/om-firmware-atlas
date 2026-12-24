@@ -93,6 +93,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [colour-editing]
     since: mod-builder-1.38
     source_ref: source.em1m3.mods138
   - name: 2:1 aspect
@@ -101,6 +102,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [aspect-ratios]
     since: mod-builder-1.27
     source_ref: source.em1m3.release127
   - name: Digital Teleconverter 1x, 2x and 3x
@@ -116,6 +118,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: testing
+    themes: [screens]
     since: mod-builder-1.31
     source_ref: source.em1m3.release131
   - name: 'Panorama 65:24'
@@ -123,6 +126,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [aspect-ratios]
     since: null
     source_ref: source.em1m3.mods119
   - name: 'Focus stacking with any lens'
@@ -130,6 +134,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [focus-stacking]
     since: null
     source_ref: source.em1m3.mods119
   - name: 'Key Line II in black and white'
@@ -137,6 +142,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [monochrome]
     since: null
     source_ref: source.em1m3.mods119
   - name: 'More arrow-key functions'
@@ -144,6 +150,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: testing
+    themes: [controls]
     since: null
     source_ref: source.em1m3.mods119
   - name: Picture Mode on a custom button
@@ -153,6 +160,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: testing
+    themes: [controls]
     since: mod-builder-1.20
     source_ref: source.em1m3.mods124
   - name: 'Flash in handheld High Res'
@@ -160,6 +168,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [high-res]
     since: null
     source_ref: source.em1m3.mods119
   - name: 'Art filters in High Res'
@@ -167,6 +176,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [high-res]
     since: null
     source_ref: source.em1m3.mods119
   - name: 'Super Control Panel menu cell'
@@ -174,6 +184,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [screens]
     since: null
     source_ref: source.em1m3.mods119
   - name: 'Sharpness as a linear scale'
@@ -188,6 +199,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [video]
     since: null
     source_ref: source.em1m3.mods135
   - name: 'Underscore in Edit Filename'
@@ -202,6 +214,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: testing
+    themes: [exposure]
     since: null
     source_ref: source.em1m3.mods119
   - name: 'Movie recording limit 9 hours'
@@ -209,6 +222,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: testing
+    themes: [video]
     since: null
     source_ref: source.em1m3.mods119
   - name: 'More Gradation tone curves'
@@ -216,6 +230,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: testing
+    themes: [colour-editing]
     since: null
     source_ref: source.em1m3.mods119
   - name: 'White Frame art effect'
@@ -230,6 +245,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [aspect-ratios]
     since: null
     source_ref: source.em1m3.mods119
   - name: 'XPAN icons for Panorama'
@@ -237,6 +253,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: testing
+    themes: [aspect-ratios]
     since: null
     source_ref: source.em1m3.mods119
   - name: 'Owner name in the main menu'
@@ -244,6 +261,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [screens]
     since: null
     source_ref: source.em1m3.mods119
   - name: Saturation −2 as zero saturation
@@ -252,6 +270,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [monochrome]
     since: mod-builder-1.26
     source_ref: source.em1m3.mods126
   - name: Digital Teleconverter in High Res
@@ -261,6 +280,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [high-res]
     since: mod-builder-1.20
     source_ref: source.em1m3.mods124
   - name: ISO-Auto up to ISO 25600
@@ -269,6 +289,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [exposure]
     since: mod-builder-1.23
     source_ref: source.em1m3.mods124
   - name: Mechanical Single checkbox
@@ -284,6 +305,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [high-res]
     since: null
     source_ref: source.em1m3.mods119
   - name: 'Film looks in Custom'
@@ -291,6 +313,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [film-looks]
     since: null
     source_ref: source.em1m3.mods119
   - name: Monochrome II
@@ -298,6 +321,7 @@ records:
     camera_ids:
     - camera.em1-iii
     status: released
+    themes: [monochrome]
     since: mod-builder-1.19
     source_ref: source.em1m3.mods119
   - name: PEN-F colour profiles
@@ -307,3 +331,5 @@ records:
     camera_ids:
     - camera.em1-iii
     source_ref: source.em1m3.readme
+    themes:
+    - colour-editing

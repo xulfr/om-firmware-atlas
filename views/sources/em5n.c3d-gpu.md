@@ -14,4 +14,4 @@ Reference for the c3d task, the OpenVG/EGL library, draw kinds, renderer interfa
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-drawing.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em5-iii-notes-drawing.yaml) · Last reviewed 23 Dec 2026.

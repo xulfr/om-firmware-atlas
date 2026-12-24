@@ -20,27 +20,8 @@ Film simulations, interval shooting, focus peaking and a level gauge for the PEN
 
 </div>
 
-**Type:** mod · **Camera details:** [PEN E-PM2](#for-epm2) · **Latest release:** [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11), 11 Dec 2026 · **Maintained by** [cfu288](https://github.com/cfu288)
+**Type:** mod · **Cameras:** [PEN E-PM2](#for-epm2) · **Latest release:** [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11), 11 Dec 2026 · **Maintained by** [cfu288](https://github.com/cfu288)
 { .facts }
-
-## Cameras
-
-<div class="model-panel" markdown="1">
-
-### PEN E-PM2 { #for-epm2 }
-
-[Before you install: risks and recovery](../../docs/before-you-install.md)
-
-**For this camera:** 14 features, including Mysets on Fn and the top menu, Film simulations and Interval shooting.
-{ .card-for }
-
-**Get it:** [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11), 11 Dec 2026 · [Install guide](https://github.com/cfu288/EPM2Mod/blob/main/README.md#install)
-{ .card-get }
-
-[Mods and installation](../cameras/epm2.md) · [Test results](../research/epm2.md#evidence)
-
-</div>
-
 
 ## About
 
@@ -57,9 +38,28 @@ Not every limit can be lifted. A test build that raised the shutter limit to 1/8
 - Add Effects on film simulations, and a higher movie bit rate without the 29-minute limit.
 - The other E-PL6 additions, such as a small AF target, and a simple on-camera editor.
 
+## Cameras
+
+<div class="model-panel" markdown="1">
+
+### PEN E-PM2 { #for-epm2 }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** 14 features, including Mysets on Fn and the top menu, Film simulations and Interval shooting.
+{ .card-for }
+
+**Get it:** [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11), 11 Dec 2026 · [Install guide](https://github.com/cfu288/EPM2Mod/blob/main/README.md#install)
+{ .card-get }
+
+[Install a mod on this camera](../cameras/epm2.md) · [Research and tests](../cameras/epm2.md#research)
+
+</div>
+
+
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -233,7 +233,7 @@ Sends each photo over the USB cable to a folder on a Mac as you shoot. Newer tha
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -246,206 +246,30 @@ Sends each photo over the USB cable to a folder on a Mac as you shoot. Newer tha
 - Fixes for ART BKT EXIF metadata, the LV Close Up Mode label and SD corruption over USB with Debug Log on; a USB camera shell and on-camera scripts for developers.
 - The notes call it the camera-tested build with the release date put on the Firmware screen, so the released file's checksum differs from the tested build's.
 
-PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.11)
-
 Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk. If the IS icon blinks at power-on the stabilizer is broken; use Disable IBIS in the installer.
 { .release-warning }
 
-</div>
-
-<div class="release-item" markdown="1">
-
-**[EPM2Mod 2026.12.11-rc.1](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11-rc.1)** <span class="pill pill-alpha">Pre-release</span> · 11 Dec 2026
-{ .release-head }
-
-- The release candidate of 2026.12.11, on the same commit and with the same notes.
-
-PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.11-rc.1)
-
-Unofficial pre-release for the Olympus PEN E-PM2.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[EPM2Mod 2026.12.02-rc.1](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.02-rc.1)** <span class="pill pill-alpha">Pre-release</span> · 2 Dec 2026
-{ .release-head }
-
-- Carries the build snap-focus, with experimental Preset MF (snap focus) on an Fn button, and film names written by RAW Data Edit's Custom1 and Custom2.
-- The owner reports a camera test of snap-focus on 2 December with the M.Zuiko 17mm F2.8 and 40-150.
-
-PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.02-rc.1)
-
-Unofficial pre-release for the Olympus PEN E-PM2.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[EPM2Mod 2026.11.30](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.30)** · 30 Nov 2026
-{ .release-head }
-
-- The installer writes the build light-box-dial, which the owner reports camera-tested on 28 November.
-- Adds Light Box, ART BKT in RAW Data Edit and a Disable IBIS option to the films, interval shooting, level gauge, focus peaking, Lowest S/S and spot metering. Pre-releases 2026.11.28-rc.1 to 2026.11.30-rc.1 led up to it.
-
-PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.11.30)
-
-Unofficial firmware, only for the Olympus PEN E-PM2.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[EPM2Mod 2026.11.25-rc.1](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.25-rc.1)** <span class="pill pill-alpha">Pre-release</span> · 25 Nov 2026
-{ .release-head }
-
-- Fixes the slow cold start of rc.3 to v2026.11.20 (GitHub issue 6) by moving the peaking code that live view reaches at start-up into early-loaded space (build cold-start-fix).
-- Adds spot metering at the touched AF point or the selected AF target, Off by default.
-- The project's hook check now reads the built bytes, so it catches the jump that caused the slow start.
-
-PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.11.25-rc.1)
-
-Unofficial pre-release for the Olympus PEN E-PM2. The owner's test bodies never showed the slow start.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[EPM2Mod 2026.11.20-rc.6](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.20-rc.6)** <span class="pill pill-alpha">Pre-release</span> · 23 Nov 2026
-{ .release-head }
-
-- Project-site changes (a Look Pack section and likes for films) and release tooling for named camera-tested builds.
-- Lists the same firmware digest as v2026.11.20, so it has the same slow cold start.
-
-PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.11.20-rc.6)
-
-Unofficial pre-release for the Olympus PEN E-PM2.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**EPM2Mod 2026.11.20** · 23 Nov 2026
-{ .release-head }
-
-- The final release of the 2026.11.20 installer, with the films, interval shooting, level gauge, MF focus peaking, Lowest S/S Setting and Debug Log of the release candidates.
-- A Mac disk image, or a zip for Windows and Linux, opens a page that writes the card.
-
-No longer on GitHub (checked 2 Dec 2026). Kept here as history.
+PEN E-PM2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.11)
 { .release-scope }
 
-Unofficial firmware, only for the Olympus PEN E-PM2. On some bodies a cold start after about a minute off takes about 10 s (GitHub issue 6); the fix is in 2026.11.25-rc.1. The tag and release were no longer published by 2026-12-02.
-{ .release-warning }
-
 </div>
 
-<div class="release-item" markdown="1">
+[All 13 releases](../releases/epm2mod.md)
 
-**[EPM2Mod 2026.11.20-rc.5](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.20-rc.5)** <span class="pill pill-alpha">Pre-release</span> · 22 Nov 2026
-{ .release-head }
-
-- Corrects the Tri-X look pack entry and shows 32 films across nine scenes on the project site.
-- Upstream lists the same expected firmware digest for rc.3 through rc.5.
-
-PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.11.20-rc.5)
-
-Unofficial pre-release for the Olympus PEN E-PM2.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[EPM2Mod 2026.11.20-rc.4](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.20-rc.4)** <span class="pill pill-alpha">Pre-release</span> · 22 Nov 2026
-{ .release-head }
-
-- Adds a signed and notarised Mac disk image. Windows and Linux continue to use the zip.
-- The project says the restore flow resets the camera’s settings.
-
-PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.11.20-rc.4)
-
-Unofficial pre-release for the Olympus PEN E-PM2.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[EPM2Mod 2026.11.20-rc.3](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.20-rc.3)** <span class="pill pill-alpha">Pre-release</span> · 22 Nov 2026
-{ .release-head }
-
-- Adds continuous focus peaking in normal live view in MF with any lens.
-- Applies stored films at startup and shows the added menu text in every language.
-
-PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.11.20-rc.3)
-
-Unofficial pre-release for the Olympus PEN E-PM2.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[EPM2Mod 2026.11.20-rc.2](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.20-rc.2)** <span class="pill pill-alpha">Pre-release</span> · 21 Nov 2026
-{ .release-head }
-
-- Ships the refitted films without the stock picture mode’s selective colour adjustments.
-- Adds an installer choice for copying just the look pack to a camera already running EPM2Mod.
-
-PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.11.20-rc.2)
-
-Unofficial pre-release for the Olympus PEN E-PM2.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[EPM2Mod 2026.11.20-rc.1](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.20-rc.1)** <span class="pill pill-alpha">Pre-release</span> · 20 Nov 2026
-{ .release-head }
-
-- Film simulations use the identity look and record each film's name in the photo's metadata.
-- Ten more films and corrected fits for 24; all 32 films developed on the owner's camera.
-
-PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.11.20-rc.1)
-
-Unofficial and for the E-PM2 only; installing is at your own risk. Charge the battery fully first.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[EPM2Mod 2026.11.19-rc.3](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.19-rc.3)** <span class="pill pill-alpha">Pre-release</span> · 19 Nov 2026
-{ .release-head }
-
-- Shooting information kept on the level gauge screen.
-- Experimental Full HD movie and bit-rate candidates.
-
-PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.11.19-rc.3)
-
-Unofficial and for the E-PM2 only; installing is at your own risk.
-{ .release-warning }
-
-</div>
-
-
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
-
-## Related work
-
-[OM-Emu](om-emu.md), [Caduceus for E-P7](caduceus-ep7.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 The latest final release is v2026.12.11, which its notes call the camera-tested build. It adds Mysets on Fn and the top menu, snap focus (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix lenses), three more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge, focus peaking, Lowest S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured as not usable on 2026-12-04. The v2026.11.20 release is no longer published. The project calls the firmware unofficial and at the user's own risk. Work since then adds a webcam and tethered shooting for a Mac, which are not in a final release yet.
 
-- [ISO LOW (about ISO 100, as on the E-PL6) was taken out of the release build on 2026-12-10. The E-P5 design worked on the camera but costs highlights in the RAW; a design using the ISO 200 gain hung the camera on bursts, and a third gives JPEGs 0.2 to 0.7 stop too dark.](https://github.com/cfu288/EPM2Mod/pull/43) — paused; owner: not assigned here.
+- [ISO LOW (about ISO 100, as on the E-PL6) was taken out of the release build on 2026-12-10. The E-P5 design worked on the camera but costs highlights in the RAW; a design using the ISO 200 gain hung the camera on bursts, and a third gives JPEGs 0.2 to 0.7 stop too dark.](https://github.com/cfu288/EPM2Mod/pull/43) (paused)
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
+
+## Related work
+
+[OM-Emu](om-emu.md), [Caduceus for E-P7](caduceus-ep7.md)
 
 ## Sources and record
 
@@ -479,4 +303,4 @@ The latest final release is v2026.12.11, which its notes call the camera-tested 
 - [EPM2Mod webcam guide](../sources/epm2.guide-webcam.md)
 - [EPM2Mod tethered shooting guide](../sources/epm2.guide-tethered.md)
 
-[Canonical record](../../records/projects/epm2mod.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/epm2mod.yaml) · Last reviewed 23 Dec 2026.

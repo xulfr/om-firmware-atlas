@@ -14,4 +14,4 @@ Reverse-engineered OlyGin.dll/OlyBar.dll PTP-over-SCSI service protocol, firmwar
 
 ## Sources and record
 
-[Canonical record](../../records/sources/external-tools.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/external-tools.yaml) · Last reviewed 6 Dec 2026.

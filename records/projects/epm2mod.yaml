@@ -116,6 +116,7 @@ records:
     camera_ids:
     - camera.epm2
     status: released
+    themes: [controls]
     since: v2026.12.11
     source_ref: source.epm2.v20261211
   - name: Film simulations
@@ -124,6 +125,7 @@ records:
     camera_ids: &id001
     - camera.epm2
     status: beta
+    themes: [film-looks]
     since: v2026.11.20-rc.1
     source_ref: source.epm2.install
     capability_id: capability.epm2-films-look-exif
@@ -131,6 +133,7 @@ records:
     summary: Time Lapse Settings with up to 240 frames.
     camera_ids: *id001
     status: beta
+    themes: [bursts]
     since: null
     source_ref: source.epm2.install
   - name: Level gauge
@@ -138,6 +141,7 @@ records:
       information. Three data edits, no new code.
     camera_ids: *id001
     status: beta
+    themes: [screens]
     since: null
     source_ref: source.epm2.feasibility
   - name: Focus peaking
@@ -145,12 +149,14 @@ records:
       peaking when the focus ring turns. 2026.11.25-rc.1 moves part of it so that cold starts are no longer slow.
     camera_ids: *id001
     status: beta
+    themes: [focus-aids]
     since: v2026.11.20-rc.3
     source_ref: source.epm2.rc3
   - name: Lowest S/S Setting for ISO Auto
     summary: In P and A, the shutter speed at which ISO Auto starts to rise; a copy of the PEN-F 3.1's logic.
     camera_ids: *id001
     status: beta
+    themes: [exposure]
     since: null
     source_ref: source.epm2.feasibility
   - name: Spot metering at the AF point
@@ -159,6 +165,7 @@ records:
     camera_ids:
     - camera.epm2
     status: beta
+    themes: [exposure]
     since: v2026.11.25-rc.1
     source_ref: source.epm2.v20261125-rc1
   - name: Light Box
@@ -166,6 +173,7 @@ records:
       bodies; the control dial zooms one step per click. The display code was already in the firmware.
     camera_ids: *id001
     status: beta
+    themes: [screens]
     since: null
     source_ref: source.epm2.feasibility
   - name: ART BKT in RAW Data Edit
@@ -173,6 +181,7 @@ records:
       film's name. Not camera-tested with keys or power-off during the run, or a full card.
     camera_ids: *id001
     status: beta
+    themes: [film-looks]
     since: null
     source_ref: source.epm2.feasibility
   - name: Disable IBIS
@@ -188,6 +197,7 @@ records:
       Lumix lenses.
     camera_ids: *id001
     status: released
+    themes: [focus-aids, controls]
     since: v2026.12.11
     source_ref: source.epm2.readme
   - name: Debug Log
@@ -203,9 +213,13 @@ records:
     camera_ids:
     - camera.epm2
     source_ref: source.epm2.guide-webcam
+    themes:
+    - computer
   - name: Tethered shooting for Mac
     status: in-development
     summary: Sends each photo over the USB cable to a folder on a Mac as you shoot. Newer than the v2026.12.11 release.
     camera_ids:
     - camera.epm2
     source_ref: source.epm2.guide-tethered
+    themes:
+    - computer

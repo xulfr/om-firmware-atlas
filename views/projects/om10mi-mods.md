@@ -21,27 +21,8 @@ Film looks, a colour wheel, colour editors and a longer video limit for the orig
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M10 (Mark I)](#for-em10) · **Latest release:** [v132](https://github.com/Meghnus/om10mi-mods/releases/tag/v132), 20 Dec 2026 · **Maintained by** [Meghnus](https://github.com/Meghnus)
+**Type:** mod · **Cameras:** [OM-D E-M10 (Mark I)](#for-em10) · **Latest release:** [v132](https://github.com/Meghnus/om10mi-mods/releases/tag/v132), 20 Dec 2026 · **Maintained by** [Meghnus](https://github.com/Meghnus)
 { .facts }
-
-## Cameras
-
-<div class="model-panel" markdown="1">
-
-### OM-D E-M10 (Mark I) { #for-em10 }
-
-[Before you install: risks and recovery](../../docs/before-you-install.md)
-
-**For this camera:** 7 features, including Film grain and peaking colours, Film looks and Per-sector colour editor.
-{ .card-for }
-
-**Get it:** [v132](https://github.com/Meghnus/om10mi-mods/releases/tag/v132), 20 Dec 2026 · [Install guide](https://github.com/Meghnus/om10mi-mods/blob/main/INSTALL.md)
-{ .card-get }
-
-[Mods and installation](../cameras/em10.md) · [Test results](../research/em10.md#evidence)
-
-</div>
-
 
 ## About
 
@@ -57,9 +38,28 @@ DEVELOPMENT.md describes how changes are checked before a camera trial: a byte c
 
 - Extending oly-truepic-harness (MN10300/AM33 emulator, parallel test lane and negative-control checks) with per-body profiles across TruePic cameras, keeping any GPL disassembler separate.
 
+## Cameras
+
+<div class="model-panel" markdown="1">
+
+### OM-D E-M10 (Mark I) { #for-em10 }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** 7 features, including Film grain and peaking colours, Film looks and Per-sector colour editor.
+{ .card-for }
+
+**Get it:** [v132](https://github.com/Meghnus/om10mi-mods/releases/tag/v132), 20 Dec 2026 · [Install guide](https://github.com/Meghnus/om10mi-mods/blob/main/INSTALL.md)
+{ .card-get }
+
+[Install a mod on this camera](../cameras/em10.md) · [Research and tests](../cameras/em10.md#research)
+
+</div>
+
+
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -149,7 +149,7 @@ An optional PC tool and browser pages replace looks from a .cube or .xmp file, r
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -161,89 +161,31 @@ An optional PC tool and browser pages replace looks from a .cube or .xmp file, r
 - Eterna is split-toned, Acros has a red filter, and Vivid Pop, Teal Orange, Matte Fade and Superia 200 replace four looks.
 - Built and tested on the maintainer's camera. The builder can still make version 94.
 
-OM-D E-M10 (Mark I) · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+%28Mark+I%29+%C2%B7+stock+firmware%3A+&package=om10mi-mods+%C2%B7+v132)
-
 Unofficial, for the E-M10 Mark I on firmware 1.4 only; made and tested on a single body. Grain is untried with RAW+JPEG, HDR, bracketing and video, and look packs on this version are not camera-tested. The ART dial no longer reaches the stock art filters.
 { .release-warning }
 
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Version 94: RAW edit rows fixed, EVF-centred colour wheel, optional look pack builder](https://github.com/Meghnus/om10mi-mods/releases/tag/v94)** · 24 Nov 2026
-{ .release-head }
-
-- The RAW Data Edit Custom1 and Custom2 Sector, Hue, Sat and Light rows now change the developed picture.
-- The colour wheel is roughly centred in the viewfinder, and white balance can be set inside Color Creator.
-- The SCP Contrast, Sharpness and Saturation follow each look's own rows.
-- An optional look pack builder makes looks from your own .cube or .xmp files.
-
-OM-D E-M10 (Mark I) · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+%28Mark+I%29+%C2%B7+stock+firmware%3A+&package=om10mi-mods+%C2%B7+v94)
-
-Unofficial, for the E-M10 Mark I on firmware 1.4 only; made and tested on a single body. No warranty; installing custom firmware is risky. The ART dial no longer reaches the stock art filters.
-{ .release-warning }
+OM-D E-M10 (Mark I): [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+%28Mark+I%29+%C2%B7+stock+firmware%3A+&package=om10mi-mods+%C2%B7+v132)
+{ .release-scope }
 
 </div>
 
-<div class="release-item" markdown="1">
+[All 5 releases](../releases/om10mi-mods.md)
 
-**[Version 88: per-look colour pages](https://github.com/Meghnus/om10mi-mods/releases/tag/v88)** <span class="pill pill-alpha">Pre-release</span> · 23 Nov 2026
-{ .release-head }
-
-- Each colour look gets its own User Hue page from Picture Mode's right arrow; User Hue Reset moved there.
-
-OM-D E-M10 (Mark I) · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+%28Mark+I%29+%C2%B7+stock+firmware%3A+&package=om10mi-mods+%C2%B7+v88)
-
-Superseded pre-release. Its RAW Data Edit Sector, Hue, Sat and Light rows had little or no effect, fixed in 94.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Version 87: colour wheel + own look icons](https://github.com/Meghnus/om10mi-mods/releases/tag/v87)** · 21 Nov 2026
-{ .release-head }
-
-- Colour wheel in Color Creator at the ART dial, with an on-screen key hint and a COLOR WHEEL mode guide.
-- Own icons for Portra 400, Kodachrome 64, Ektar 100 and Gold 200.
-- Contrast/Gradation code on looks made safe when two images are processed at once (related to issue 4).
-- Pop-up message frames use the correct graphic again; the builder makes version 87 only.
-
-OM-D E-M10 (Mark I) · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+%28Mark+I%29+%C2%B7+stock+firmware%3A+&package=om10mi-mods+%C2%B7+v87)
-
-Superseded by 94. Unofficial, for the E-M10 Mark I on firmware 1.4 only; tested on one body. No warranty; installing custom firmware is risky. The ART dial no longer reaches the stock art filters.
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Look pack 56 for the Olympus OM-D E-M10 Mark I (firmware 1.4)](https://github.com/Meghnus/om10mi-mods/releases/tag/v56)** · 10 Nov 2026
-{ .release-head }
-
-- Four new looks (Portra 400, Kodachrome 64, Ektar 100, Gold 200) and per-bank editing rows in RAW Data Edit.
-- Builder for Windows (exe, no Python) or any system (zip, Python 3.10+); downloads and checks the stock file.
-
-OM-D E-M10 (Mark I) · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+%28Mark+I%29+%C2%B7+stock+firmware%3A+&package=om10mi-mods+%C2%B7+v56)
-
-Unofficial, for the E-M10 Mark I on firmware 1.4 only; tested on one body. Do not flash on any other model. Installing is at your own risk.
-{ .release-warning }
-
-</div>
-
-
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
-
-## Related work
-
-[Caduceus for E-P7](caduceus-ep7.md), [Olympus firmware research](oly-fw-analysis.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 Version 132 (2026-12-20) is the current build for the original E-M10 on firmware 1.4. It adds film grain on JPEGs, four peaking colours and four new looks. The maintainer reports field tests on one camera; recording past 30 minutes is still unconfirmed, and look packs built on version 132 are not camera-tested. A filter-related reboot report remains open. The reporter closed the Lightroom white-balance display issue after a second look.
 
-- [The reporter confirmed immediate freeze and automatic restart during single-shot JPEG + RAW while trying looks, with no reset of User Hue. The exact look and build remain unspecified.](https://github.com/Meghnus/om10mi-mods/issues/4) — needs evidence; owner: not assigned here.
-- [E-M10 Mark I export from the Caduceus Control Panel, using the draft look file](https://github.com/Meghnus/om10mi-mods/issues/2) — proposed; owner: not assigned here.
+- [The reporter confirmed immediate freeze and automatic restart during single-shot JPEG + RAW while trying looks, with no reset of User Hue. The exact look and build remain unspecified.](https://github.com/Meghnus/om10mi-mods/issues/4) (needs evidence)
+- [E-M10 Mark I export from the Caduceus Control Panel, using the draft look file](https://github.com/Meghnus/om10mi-mods/issues/2) (proposed)
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
+
+## Related work
+
+[Caduceus for E-P7](caduceus-ep7.md), [Olympus firmware research](oly-fw-analysis.md)
 
 ## Sources and record
 
@@ -263,4 +205,4 @@ Version 132 (2026-12-20) is the current build for the original E-M10 on firmware
 - [om10mi-mods development and testing method](../sources/om10mi.development.md)
 - [oly-truepic-harness overview](../sources/harness.readme.md)
 
-[Canonical record](../../records/projects/om10mi-mods.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/om10mi-mods.yaml) · Last reviewed 23 Dec 2026.

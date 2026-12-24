@@ -7,7 +7,7 @@ Long work between the firmware lock and unlock runs with interrupts off.
 **Category:** hazard · <span class="pill pill-beta">Corroborated</span>
 { .facts }
 
-**Build:** [om3 firmware 1.1, build 1100](../firmware/om3-1100.md) · **Cameras:** [OM SYSTEM OM-3](../cameras/om3.md)
+**Build:** [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100) · **Cameras:** [OM SYSTEM OM-3](../cameras/om3.md)
 
 Pack and checksum into a buffer before the lock and only copy inside it. That a missed interrupt froze the camera is the project's inference.
 
@@ -27,4 +27,4 @@ Pack and checksum into a buffer before the lock and only copy inside it. That a 
 - [OM-3 note: per-film RGB curves](../sources/om3.note-rgb-curves.md)
 - [OM-Emu study of Caduceus OM-3](../sources/emu.caduceus-om3.md)
 
-[Canonical record](../../records/reference/hazards-om3.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/reference/hazards-om3.yaml) · Last reviewed 23 Dec 2026.

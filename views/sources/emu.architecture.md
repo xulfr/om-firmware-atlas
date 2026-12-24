@@ -14,4 +14,4 @@ Startup, model translation and verification, the comparison results and the fide
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/emu.yaml) · Last reviewed 23 Dec 2026.

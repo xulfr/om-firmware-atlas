@@ -49,16 +49,19 @@ records:
     camera_ids:
     - camera.em5
     status: released
+    themes: [computer, video]
     source_ref: source.markone.readme
   - name: Webcam choice on the camera
     summary: A Webcam entry when the USB cable is plugged in, beside the stock ones.
     camera_ids:
     - camera.em5
     status: released
+    themes: [computer]
     source_ref: source.markone.readme
   - name: Updates over USB
     summary: After the first card install, the app can update the camera firmware by cable.
     camera_ids:
     - camera.em5
     status: released
+    themes: [computer]
     source_ref: source.markone.readme

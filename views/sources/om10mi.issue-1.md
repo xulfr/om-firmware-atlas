@@ -14,4 +14,4 @@ Port request for the E-M10 II and original E-M1; the maintainer declined for now
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Last reviewed 21 Nov 2026.

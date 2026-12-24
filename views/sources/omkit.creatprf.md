@@ -14,4 +14,4 @@ Three colour and three monochrome profiles shown and applied from memory, their 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omkit.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/omkit.yaml) · Last reviewed 23 Dec 2026.

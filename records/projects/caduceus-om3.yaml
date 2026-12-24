@@ -182,6 +182,7 @@ records:
     camera_ids:
     - camera.om3
     status: released
+    themes: [focus-aids]
     since: v0.41
     source_ref: source.om3.v041
   - name: Dials and the Fn lever
@@ -190,6 +191,7 @@ records:
     camera_ids:
     - camera.om3
     status: released
+    themes: [controls]
     since: v0.41
     source_ref: source.om3.v041
   - name: SD card build
@@ -199,6 +201,7 @@ records:
     camera_ids:
     - camera.om3
     status: released
+    themes: [card-loaded]
     since: v0.41.1-sd
     source_ref: source.om3.v0411-sd
   - name: Centre lines in the grid list
@@ -207,6 +210,7 @@ records:
     camera_ids: &id001
     - camera.om3
     status: released
+    themes: [screens]
     since: v0.41
     source_ref: source.om3.v041
   - name: Films that follow the card
@@ -222,6 +226,7 @@ records:
       and viewfinder.
     camera_ids: *id001
     status: released
+    themes: [film-looks]
     since: v0.24.1
     source_ref: source.om3.readme
   - name: 20 film simulations
@@ -229,6 +234,7 @@ records:
       Superia and more, made only from the camera's own settings.
     camera_ids: *id001
     status: released
+    themes: [film-looks]
     since: null
     source_ref: source.om3.readme
   - name: Colour editor on the camera
@@ -236,6 +242,7 @@ records:
       and RGB curves since v0.30.
     camera_ids: *id001
     status: released
+    themes: [colour-editing]
     since: v0.11
     source_ref: source.om3.readme
     capability_id: capability.om3-hsl
@@ -244,18 +251,21 @@ records:
       view.
     camera_ids: *id001
     status: released
+    themes: [colour-editing]
     since: v0.26
     source_ref: source.om3.readme
   - name: Film grain
     summary: Colour grain made by the camera's image processor, as fast as a photo without grain.
     camera_ids: *id001
     status: released
+    themes: [grain-and-glow]
     since: v0.25
     source_ref: source.om3.readme
   - name: Glow, clarity and halation
     summary: 'A Glow / Clarity row, and halation: a red glow around bright lights, strength 0–5.'
     camera_ids: *id001
     status: released
+    themes: [grain-and-glow]
     since: v0.28
     source_ref: source.om3.readme
   - name: Changes kept per film
@@ -283,6 +293,7 @@ records:
       or MONO, with its own film.
     camera_ids: *id001
     status: released
+    themes: [controls]
     since: v0.27
     source_ref: source.om3.readme
   - name: Film recipe in every photo
@@ -298,6 +309,7 @@ records:
       and roll ISO. Everything stays in the browser.
     camera_ids: *id001
     status: released
+    themes: [own-looks]
     since: null
     source_ref: source.om3.looklab-current
   - name: Films from your LUTs and Lightroom presets
@@ -305,18 +317,21 @@ records:
       Capture One style, with a match score; since 2026-11-30 the fit includes RGB curves and Color Mix.
     camera_ids: *id001
     status: released
+    themes: [own-looks]
     since: null
     source_ref: source.om3.roadmap
   - name: Focus stacking with more lenses
     summary: Extends in-camera focus stacking to more lenses, including the M.Zuiko 17mm F1.8 II.
     camera_ids: *id001
     status: released
+    themes: [focus-stacking]
     since: v0.40
     source_ref: source.om3.v040-release
   - name: Crop modes
     summary: XPan, 21:9 and 5:4 for JPEGs. RAW retains the full sensor with crop metadata.
     camera_ids: *id001
     status: released
+    themes: [aspect-ratios]
     since: v0.40-alpha
     source_ref: source.om3.v040-release
   - name: Photo borders and film grain
@@ -324,12 +339,14 @@ records:
       v0.40.2 reduces colour banding and red–green speckle.
     camera_ids: *id001
     status: released
+    themes: [grain-and-glow]
     since: v0.40-alpha
     source_ref: source.om3.v0402
   - name: Shooting screen information
     summary: Choose which of 17 items appear on the rear screen in Information 1, 2 and 3.
     camera_ids: *id001
     status: released
+    themes: [screens]
     since: v0.40
     source_ref: source.om3.v040-release
   - name: Film Rolls
@@ -338,6 +355,7 @@ records:
       it was not used and may come back as a new proposal.'
     camera_ids: *id001
     status: research
+    themes: [film-looks]
     since: v0.41-beta2
     source_ref: source.om3.roadmap
     capability_id: capability.om3-film-rolls
@@ -347,6 +365,7 @@ records:
       v0.41 after camera tests of the test versions; which shooting modes were tried is not stated.
     camera_ids: *id001
     status: released
+    themes: [exposure]
     since: v0.41
     source_ref: source.om3.v041
   images:

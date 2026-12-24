@@ -14,4 +14,4 @@ Expected digest and an explicitly incomplete owner report.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 17 Nov 2026.

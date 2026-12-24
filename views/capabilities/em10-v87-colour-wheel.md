@@ -6,7 +6,7 @@ The owner reports a 12-sector Hue/Saturation/Lightness wheel in Color Creator at
 
 **Camera:** [Olympus OM-D E-M10 (Mark I)](../cameras/em10.md) · **Project:** [om10mi-mods](../projects/om10mi-mods.md)
 
-**Firmware:** [E-M10 firmware 1.4, build 1400](../firmware/em10-1400.md) · **Mod build:** 87
+**Firmware:** [OM-D E-M10 (Mark I) firmware 1.4](../cameras/em10.md#firmware-em10-1400) · **Mod build:** 87
 
 In version 87 on firmware 1.4, Color Creator at the ART dial position shows a wheel of 12 sectors, each with Hue, Saturation and Lightness from -7 to +7; the recipe applies to JPEG and live view, survives power-off and does not apply in P, A, S or M.
 
@@ -28,4 +28,4 @@ In version 87 on firmware 1.4, Color Creator at the ART dial position shows a wh
 - [om10mi-mods overview](../sources/om10mi.readme.md)
 - [om10mi-mods colour wheel guide](../sources/om10mi.color-wheel.md)
 
-[Canonical record](../../records/capabilities/em10/em10-v87-colour-wheel.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/capabilities/em10/em10-v87-colour-wheel.yaml) · Last reviewed 21 Nov 2026.

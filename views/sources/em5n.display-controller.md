@@ -14,4 +14,4 @@ The display controller (VSC) and the view assists built on it (red night view, R
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/em5-iii-notes.yaml) · Last reviewed 23 Dec 2026.

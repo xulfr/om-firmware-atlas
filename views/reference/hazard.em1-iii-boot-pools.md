@@ -7,7 +7,7 @@ Four blank areas and the one at 0x600e0800 are memory pools, not free space.
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [E-M1 Mark III firmware 1.6, build 1600](../firmware/em1-iii-1600.md) · **Cameras:** [Olympus OM-D E-M1 Mark III](../cameras/em1-iii.md)
+**Build:** [OM-D E-M1 Mark III firmware 1.6](../cameras/em1-iii.md#firmware-em1-iii-1600) · **Cameras:** [Olympus OM-D E-M1 Mark III](../cameras/em1-iii.md)
 
 Pools start at 0x602859a0, 0x6028f0c4, 0x60292804, 0x6029952c and 0x600e0800. The project uses the padding from 0x600d24f0 to 0x600dffff instead.
 
@@ -25,4 +25,4 @@ Pools start at 0x602859a0, 0x6028f0c4, 0x60292804, 0x6029952c and 0x600e0800. Th
 
 - [E-M1 III firmware findings](../sources/em1m3.findings.md)
 
-[Canonical record](../../records/reference/em1-iii-1600.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/reference/em1-iii-1600.yaml) · Last reviewed 23 Dec 2026.

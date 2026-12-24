@@ -7,7 +7,7 @@ A record the bridge refuses parks the worker; the next image-engine use hangs.
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Cameras:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
+**Build:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Cameras:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
 
 Read the bridge checks (capacity, frame counts) for every change made to a job record before submitting it.
 
@@ -25,4 +25,4 @@ Read the bridge checks (capacity, frame counts) for every change made to a job r
 
 - [E-M5 III image engine](../sources/em5n.image-engine.md)
 
-[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Last reviewed 23 Dec 2026.
