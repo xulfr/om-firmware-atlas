@@ -67,7 +67,7 @@
 .map-mid { fill: color-mix(in srgb, var(--land) 55%, var(--peak)); }
 .map-high { fill: color-mix(in srgb, var(--land) 28%, var(--peak)); }
 .map-peak { fill: var(--peak); }
-.map-route { fill: none; stroke: var(--route); stroke-width: 7; stroke-linecap: round; stroke-dasharray: 100; }
+.map-route { fill: none; stroke: var(--route); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 100; }
 .map-route.is-planned { stroke-dasharray: 1.2 2.6; }
 .is-drawing .map-route:not(.is-planned) { animation: draw 2.6s ease-in-out; }
 @keyframes draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
@@ -143,9 +143,10 @@
 .symbol-key { display: flex; flex-wrap: wrap; gap: 8px 26px; font-weight: 600; }
 .prose .symbol-key li { display: flex; align-items: center; gap: 9px; margin: 0; }
 .prose .finding-list li { display: grid; grid-template-columns: 24px minmax(0, 1fr) minmax(0, 27rem); gap: 2px 16px; margin: 0; padding: 16px 0; border-top: 1px solid var(--sand-line); }
-.finding-list .sym { margin-top: 5px; }
+.finding-list .mark { margin-top: 5px; }
+.finding-list .mark, .symbol-key .mark { flex: none; width: 21px; height: 21px; }
 .finding-list a { font-size: 1.2rem; font-weight: 600; line-height: 1.3; }
-.finding-list span { color: var(--sand-muted); }
+.finding-list span:not(.mark) { color: var(--sand-muted); }
 .prose .home-research .btn-ghost { color: inherit; border-color: currentColor; }
 .prose .home-counts { margin: 0; font-weight: 600; }
 
@@ -172,7 +173,7 @@
   .prose .install-route h3 { margin-top: 0; }
   .install-route li:not(:last-child)::after { top: 64px; bottom: -20px; left: 38px; right: auto; border-top: 0; border-left: 5px dashed currentColor; }
   .prose .finding-list li { grid-template-columns: 24px minmax(0, 1fr); }
-  .finding-list span { grid-column: 2; }
+  .finding-list span:not(.mark) { grid-column: 2; }
 }
 @media (prefers-reduced-motion: reduce) {
   .cam-slide, .is-swinging li, .pin-ring, .map-route { animation: none !important; }

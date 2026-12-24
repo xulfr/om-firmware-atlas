@@ -21,6 +21,11 @@ Profile lever without the list, JPEG-only COLOR/MONO profiles and a free dial fo
 **Type:** mod · **Cameras:** [PEN E-P7](#for-ep7) · **Maintained by** [phocean](https://github.com/phocean)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Profile lever applies the last profile</li><li>JPEG only on COLOR and MONO profiles</li><li>Free dial for lenses without contacts in mode M</li><li>Longer button-function lists, LCD tint fix and version label</li><li>Hash-pinned local build and restore file</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 firmware-ep7 is the stock E-P7 1.1 firmware plus a few dozen byte-level edits, by Jean-Christophe Baptiste (phocean). It aims at ergonomics rather than looks. No firmware is distributed; a Go tool downloads the official update, checks its SHA-256, applies the edit lists and builds a matching restore file.

@@ -14,6 +14,11 @@ How to install official OM SYSTEM firmware from an SD card.
 **Type:** reference · **Cameras:** [OM-5](#for-om5), [OM-3](#for-om3) · **Maintained by** [iKenndac](https://github.com/iKenndac)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>SD card firmware update</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 iKenndac's guide explains how to download an official update for the OM-1, OM-1 Mark II, OM-3 or OM-5 from OM SYSTEM's server and install it from an SD card, without OM Workspace or the mobile app.

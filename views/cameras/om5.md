@@ -92,19 +92,19 @@ Each result belongs to the project and build in its row. An emulator run does no
 | Finding | Tested | Project and build | Available as |
 |---|---|---|---|
 | [db firmware OM-5 aperture-ring claim](../capabilities/om5-db-aperture.md) | No test recorded | [db firmware / om-c-firmware](../projects/db-firmware.md#for-om5), dbv0.4.1 | Published release |
-| [Restoration after pre-alpha 1](../capabilities/om5-prealpha1-recovery.md) | [Camera test · reported working](../evidence/om5-prealpha1-restore.md), partial report | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5), original-om5-prealpha1 | Candidate |
-| [Original OM-5 pre-alpha 1 startup](../capabilities/om5-prealpha1-start.md) | [Camera test · reported failure](../evidence/om5-prealpha1-boot.md), partial report | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5), original-om5-prealpha1 | Candidate |
-| [Original OM-5 patched startup, tadejs ladder C5](../capabilities/om5-tadejs-ladder-start.md) | [Camera test · reported working](../evidence/om5-tadejs-c5.md), partial report | [Caduceus port for the original OM-5 (tadejs)](../projects/caduceus-om5-tadejs.md#for-om5), om5-ladder-c5 | Experimental branch |
+| [Restoration after pre-alpha 1](../capabilities/om5-prealpha1-recovery.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/om5-prealpha1-restore.md), partial report | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5), original-om5-prealpha1 | Candidate |
+| [Original OM-5 pre-alpha 1 startup](../capabilities/om5-prealpha1-start.md) | <span class="mark mark-fail"></span> [Camera test · reported failure](../evidence/om5-prealpha1-boot.md), partial report | [Caduceus for OM-5](../projects/caduceus-om5.md#for-om5), original-om5-prealpha1 | Candidate |
+| [Original OM-5 patched startup, tadejs ladder C5](../capabilities/om5-tadejs-ladder-start.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/om5-tadejs-c5.md), partial report | [Caduceus port for the original OM-5 (tadejs)](../projects/caduceus-om5-tadejs.md#for-om5), om5-ladder-c5 | Experimental branch |
 
 </div>
 
 ### Other observations
 
-- **Emulator test · reported working** · [Original OM-5 COLOR 1–3 back end: emulator runs](../evidence/om5-tadejs-color-core-emu.md)
-- **Camera test · reported working** · [Original OM-5 C4: half-press no-op hook](../evidence/om5-tadejs-c4.md)
-- **Camera test · reported working** · [Original OM-5 C3: firmware-screen label](../evidence/om5-tadejs-c3.md)
-- **Camera test · reported working** · [Original OM-5 C2: re-encoded LZ4 parts](../evidence/om5-tadejs-c2.md)
-- **Camera test · reported working** · [Original OM-5 C1: official 1.2 file through the SD updater](../evidence/om5-tadejs-c1.md)
+- <span class="mark mark-emulator"></span> **Emulator test · reported working** · [Original OM-5 COLOR 1–3 back end: emulator runs](../evidence/om5-tadejs-color-core-emu.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [Original OM-5 C4: half-press no-op hook](../evidence/om5-tadejs-c4.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [Original OM-5 C3: firmware-screen label](../evidence/om5-tadejs-c3.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [Original OM-5 C2: re-encoded LZ4 parts](../evidence/om5-tadejs-c2.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [Original OM-5 C1: official 1.2 file through the SD updater](../evidence/om5-tadejs-c1.md)
 
 ## Firmware and platform { #platform }
 

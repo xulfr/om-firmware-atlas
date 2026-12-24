@@ -18,6 +18,11 @@ Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
 **Type:** mod · **Cameras:** [OM-1](#for-om1), [OM-1 Mark II](#for-om1-ii) · **Maintained by** [kingoflolz](https://github.com/kingoflolz)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Star tracking</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 The camera finds stars, an Android phone works out where it points, and the stabiliser then moves the sensor to follow the sky during the exposure.

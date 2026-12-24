@@ -19,6 +19,11 @@ Ten everyday improvements for the OM-D E-M1 Mark II.
 **Type:** mod · **Cameras:** [OM-D E-M1 Mark II](#for-em1-ii) · **Latest release:** [v2.0](https://github.com/Rezurmas/em1ii-final-mod/releases/tag/v2.0), 20 Dec 2026 · **Maintained by** [Rezurmas](https://github.com/Rezurmas)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Wider ISO-Auto range</li><li>9 hour movie limit</li><li>More button functions</li><li>Range select in playback</li><li>Shorter sleep times</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 Version 2 raises the ISO-Auto limit to 25600, allows a lower ISO-Auto default, adds shorter sleep times, selects up to 1000 pictures in playback and raises the movie limit to 9 hours.

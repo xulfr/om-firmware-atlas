@@ -19,6 +19,11 @@ Body and lens stabilisation together with Panasonic lenses on the original OM-D 
 **Type:** mod · **Cameras:** [OM-D E-M1](#for-em1) · **Latest release:** [v1.3](https://github.com/elenhinan/em1-mft-dual-is/releases/tag/v1.3), 17 Dec 2026 · **Maintained by** [elenhinan](https://github.com/elenhinan)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Dual I.S. 1</li><li>Dual I.S. 2</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 Stock firmware makes you choose between the body stabiliser and the lens stabiliser. This patch runs both: the lens handles tilt and pan while the body handles roll and shift.

@@ -15,6 +15,11 @@ Control the original E-M1 from your computer, with no firmware change.
 **Type:** tool · **Cameras:** [OM-D E-M1](#for-em1), [PEN-F](#for-pen-f) · **Latest release:** [v0.11.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.11.0), 16 Dec 2026 · **Maintained by** [HolmHaensel](https://github.com/HolmHaensel)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Remote control with live view</li><li>Shoot without a card</li><li>Star focus aid</li><li>Webcam output</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 The app shows live view in your browser, with tap to focus, exposure settings, playback and saving pictures to the computer. Over USB it can shoot without a card.

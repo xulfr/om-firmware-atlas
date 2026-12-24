@@ -71,16 +71,16 @@ Each result belongs to the project and build in its row. An emulator run does no
 
 | Finding | Tested | Project and build | Available as |
 |---|---|---|---|
-| [E-PM2 card-loaded film simulations, films-look-exif](../capabilities/epm2-films-look-exif.md) | [Camera test · reported working](../evidence/epm2-films-look-exif.md), complete report | [EPM2Mod](../projects/epm2mod.md#for-epm2), films-look-exif | Candidate |
+| [E-PM2 card-loaded film simulations, films-look-exif](../capabilities/epm2-films-look-exif.md) | <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/epm2-films-look-exif.md), complete report | [EPM2Mod](../projects/epm2mod.md#for-epm2), films-look-exif | Candidate |
 
 </div>
 
 ### Other observations
 
-- **Camera test · reported working** · [E-PM2 film-tables-fix owner camera test](../evidence/epm2-film-tables-fix.md)
-- **Camera test · reported working** · [E-PM2 cold-start-fix owner camera test](../evidence/epm2-cold-start-fix.md)
-- **Camera test · reported working** · [E-PM2 peaking-mf owner camera test](../evidence/epm2-peaking-mf.md)
-- **Camera test · reported working** · [E-PM2 films-twelve-off: owner camera test](../evidence/epm2-films-twelve-off.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [E-PM2 film-tables-fix owner camera test](../evidence/epm2-film-tables-fix.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [E-PM2 cold-start-fix owner camera test](../evidence/epm2-cold-start-fix.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [E-PM2 peaking-mf owner camera test](../evidence/epm2-peaking-mf.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [E-PM2 films-twelve-off: owner camera test](../evidence/epm2-films-twelve-off.md)
 
 ## Firmware and platform { #platform }
 

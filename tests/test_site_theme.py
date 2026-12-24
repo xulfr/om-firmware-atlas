@@ -63,7 +63,9 @@ class SiteTheme(unittest.TestCase):
         generations = atlas_map.generations((ROOT / "docs/truepic-generations.md").read_text(encoding="utf-8"))
         more = dict(generations, **{"new-a": "TruePic VII", "new-b": "TruePic VI", "new-c": "TruePic VIII"})
         for group in (generations, more):
-            places = list(atlas_map.layout(group).items())
+            pins, names, height = atlas_map.layout(group)
+            places = list(pins.items())
+            self.assertTrue(all(0 < y < height for _, y in [*pins.values(), *names.values()]))
             for i, (name, place) in enumerate(places):
                 for other, spot in places[i + 1:]:
                     self.assertFalse(atlas_map.clashes(place, spot), (name, other))

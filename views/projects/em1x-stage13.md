@@ -19,6 +19,11 @@ Six looks, longer video and wider focus stacking for the OM-D E-M1X.
 **Type:** mod · **Cameras:** [OM-D E-M1X](#for-em1x) · **Latest release:** [v2.3.0](https://github.com/bk2gf59w5d-ui/em1x-mod/releases/tag/v2.3.0), 13 Dec 2026 · **Maintained by** [bk2gf59w5d-ui](https://github.com/bk2gf59w5d-ui)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Switchable looks</li><li>Six built-in looks</li><li>Longer video</li><li>Focus stacking with more lenses</li></ul></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 The Stage13 build adds Astia, Portra 400, Classic Neg, Eterna, Polaroid and Cross Process looks, lifts the 29:59 video limit and removes the lens check for focus stacking.

@@ -74,9 +74,6 @@ Choose your exact model to see what you can install, and what is known about its
 
 [OM-1](om1.md){ .card-title }
 
-
-{ .model-code }
-
 The original OM-1, with an experimental star tracker for firmware 1.9 that its author ran on their own camera.
 
 1 mod or port, none released yet

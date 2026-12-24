@@ -22,6 +22,11 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 **Type:** mod · **Cameras:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M1 Mark III](#for-em1-iii), [OM-D E-M1X](#for-em1x), [OM-D E-M5 Mark III](#for-em5-iii), [OM-D E-M10 Mark IV](#for-em10-iv), [OM-D E-M10 Mark II](#for-em10-ii), [OM-D E-M10 (Mark I)](#for-em10), [OM-1](#for-om1), [OM-1 Mark II](#for-om1-ii), [OM-D E-M1 Mark II](#for-em1-ii), [OM-D E-M1](#for-em1), [OM-D E-M5 Mark II](#for-em5-ii), [OM-D E-M5](#for-em5), [PEN E-PL8](#for-epl8) · **Latest release:** [dbv0.5.0.a](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a), 15 Dec 2026 · **Maintained by** [azqeurio](https://github.com/azqeurio)
 { .facts }
 
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Subject tracking change</li><li>OM-5 Mark II interface port</li><li>Back to Film</li><li>Infrared red-blue swap</li><li>Panasonic aperture rings</li><li>Korean menus</li></ul><p>and 14 more</p></div></div>
+
+Drawn by the Atlas from the project's feature list. Not a screenshot.
+{ .image-caption }
+
 ## About
 
 From v0.5.0 the app no longer downloads firmware. The owner supplies the official file, and the app checks its hash, patches it on the PC and writes the card folder. By 2026-12-23 every release before v0.5.0 had been removed from GitHub, so the older versions below are kept as history only.
