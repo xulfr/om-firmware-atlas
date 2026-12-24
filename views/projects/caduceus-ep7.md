@@ -305,7 +305,7 @@ Natural corners per look. The firmware setting is confirmed; its effect on photo
 **Caduceus Control Panel** <span class="pill pill-released">Available</span>
 { .feature-head #feature-caduceus-control-panel }
 
-Make, preview and share looks in your browser, and export them for the camera or as RapidRAW presets.
+Make, preview and share looks in your browser, and export them for the camera or as RapidRAW presets. It also exports for the E-M10 Mark IV port. An E-M10 IV file with split toning loads on an E-P7 without the newer look fields.
 
 [PEN E-P7](../cameras/ep7.md)
 { .card-meta }

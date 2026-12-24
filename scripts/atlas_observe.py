@@ -157,9 +157,11 @@ def new_and_gone(project, repo, now):
         candidates = [dict(tag=tag["name"], date=tag["date"], prerelease=None) for tag in now["tags"] if not tag.get("gone_since")]
     else:
         candidates = []
+    # GitHub lists the newest first, so a release of the same day below a recorded one was already passed over.
+    latest = next((n for n, row in enumerate(candidates) if row["tag"] in known and row["date"] == newest), len(candidates))
     fresh = [dict(tag=row["tag"], date=row["date"], prerelease=row["prerelease"], confirmed=bool(now.get("releases_read")),
                   url=f"https://github.com/{repo['full_name']}/releases/tag/{row['tag']}")
-             for row in candidates if row["tag"] not in known and row["date"] >= newest]
+             for n, row in enumerate(candidates) if row["tag"] not in known and (row["date"] > newest or row["date"] == newest and n < latest)]
     gone = [row["tag"] for row in recorded if row["tag"] not in live and not row.get("removed_upstream")]
     return fresh, gone
 

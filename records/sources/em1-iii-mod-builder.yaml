@@ -3,13 +3,13 @@ records:
 - type: source
   id: source.em1m3.readme
   title: E-M1 III repository status note
-  summary: The README of 2026-12-23 says the project is on hold again. The author reports that PEN-F colour profiles work
-    on the camera without a menu, and calls the HSL profile very buggy and not usable.
+  summary: The README of 2026-12-23 says the project is on hold again. The author reports that the PEN-F colour profiles
+    work on the camera, but the wheel graphic does not, so there is no view of which colour is being changed.
   source_kind: github-file
   repo_id: repo.dfeldt91-blip-e-m1-miii
   path: README.md
-  commit: 01cfa048d7cae0e748669e55293f48ccf0eed9d4
-  last_reviewed: '2026-12-23'
+  commit: 7dbc7d6c67827a67fe28e86ff48fc2bb8b529fe6
+  last_reviewed: '2026-12-24'
   reuse_note: Linked and summarised; upstream material retains its own terms.
 - type: source
   id: source.em1m3.builder

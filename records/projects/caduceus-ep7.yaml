@@ -219,8 +219,8 @@ records:
     since: v0.25
     source_ref: source.ep7.readme
   - name: Caduceus Control Panel
-    summary: Make, preview and share looks in your browser, and export them for the camera or as RapidRAW
-      presets.
+    summary: Make, preview and share looks in your browser, and export them for the camera or as RapidRAW presets. It also
+      exports for the E-M10 Mark IV port. An E-M10 IV file with split toning loads on an E-P7 without the newer look fields.
     camera_ids: *id001
     status: released
     themes: [own-looks]

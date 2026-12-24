@@ -28,13 +28,13 @@ On this page: [EM12 Firmware](#em12-firmware) · [em1II-final-mod](#em1-ii-final
 **Includes camera firmware files.** This project's repository or downloads contain Olympus or OM SYSTEM firmware. The Atlas links to it for the work it documents and doesn't endorse sharing firmware.
 { .install-note }
 
-**v1.5.2**, 18 Dec 2026 · For official firmware 3.7
+**v1.6.0**, 22 Dec 2026 · For official firmware 3.7
 { .release-scope }
 
-Unofficial, and only for the E-M1 Mark II. The newer 1.6.0 alpha is marked unstable and untested on a camera.
+Unofficial, and only for the E-M1 Mark II. The publisher did only a first camera test and says going back may not be possible after a fault. The debug log is on by default and can be turned off in the menu.
 { .release-warning }
 
-[Install guide](https://github.com/jinl1874/em12-firmware/blob/main/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/jinl1874/em12-firmware/releases/tag/v1.5.2)
+[Install guide](https://github.com/jinl1874/em12-firmware/blob/main/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.0)
 
 **What you get**
 

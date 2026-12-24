@@ -26,9 +26,9 @@ records:
   source_kind: github-file
   repo_id: repo.cakelesscoder-caduceus-ep7
   path: docs/BODIES.md
-  commit: 6ca5b4a8ea33475082374ccedc86dfb7e334f06e
-  last_reviewed: '2026-12-02'
-  last_checked: '2026-12-13'
+  commit: 7303b18868addb3405e26ce94d7e45cc64306b5a
+  last_reviewed: '2026-12-24'
+  last_checked: '2026-12-24'
 - type: source
   id: source.ep7.rea
   title: E-P7 Ghidra/REA profile
@@ -61,12 +61,12 @@ records:
 - type: source
   id: source.ep7.look-v4
   title: E-P7 look-format additions
-  summary: Curve/matrix fields and older-consumer behaviour.
+  summary: Curve/matrix fields, older-consumer behaviour, and the two extension bytes the E-M10 IV port uses for split toning.
   source_kind: github-file
   repo_id: repo.cakelesscoder-caduceus-ep7
   path: docs/LOOK_FORMAT_V4.md
-  commit: 6b421a4a06c47f635bf84d4940e2cdb660dabb06
-  last_reviewed: '2026-11-24'
+  commit: 7303b18868addb3405e26ce94d7e45cc64306b5a
+  last_reviewed: '2026-12-24'
 - type: source
   id: source.ep7.releases
   title: Caduceus E-P7 releases

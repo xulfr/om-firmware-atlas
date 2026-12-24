@@ -110,6 +110,22 @@ Latest: v1.2.0-alpha.3 (pre-release), 23 Dec 2026
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="OM-D E-M1 Mark II" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>XPan 65:24</li><li>12-colour wheel</li><li>Looks on a button</li><li>Shutter sounds</li><li>Digital crop and AF-ON</li><li>Movie tools</li></ul><p>and 1 more</p></div></div>
+
+[EM12 Firmware](../projects/em12-firmware.md){ .card-title }
+
+The widest set of extras for the OM-D E-M1 Mark II.
+
+For: OM-D E-M1 Mark II
+{ .card-cameras }
+
+Latest: v1.6.0, 22 Dec 2026
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="OM-D E-M10 Mark IV" markdown="1">
 
 <div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li><li>Shared LOOKS.BIN, loaded at boot</li></ul><p>and 10 more</p></div></div>
@@ -202,22 +218,6 @@ For: PEN E-PL2
 { .card-cameras }
 
 Latest: v0.1.0-beta.3 (pre-release), 19 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" data-filter-item data-camera="OM-D E-M1 Mark II" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>XPan 65:24</li><li>12-colour wheel</li><li>Looks on a button</li><li>Shutter sounds</li><li>Digital crop and AF-ON</li><li>Movie tools</li></ul></div></div>
-
-[EM12 Firmware](../projects/em12-firmware.md){ .card-title }
-
-The widest set of extras for the OM-D E-M1 Mark II.
-
-For: OM-D E-M1 Mark II
-{ .card-cameras }
-
-Latest: v1.5.2, 18 Dec 2026
 { .card-meta }
 
 </div>

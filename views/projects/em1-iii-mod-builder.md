@@ -417,7 +417,7 @@ Replaces i-Finish with a separate monochrome profile. The author reports the pro
 **PEN-F colour profiles** <span class="pill pill-in-development">In development</span>
 { .feature-head #feature-pen-f-colour-profiles }
 
-The author reports the PEN-F's colour profiles working on the camera with saturation for 12 colours, but without a menu. Not in any packaged builder. On hold since 2026-12-23.
+The author reports the PEN-F's colour profiles working on the camera with saturation for 12 colours. The wheel graphic does not work yet, so the screen does not show which colour is being changed. Not in any packaged builder. On hold since 2026-12-23.
 
 [OM-D E-M1 Mark III](../cameras/em1-iii.md)
 { .card-meta }
@@ -448,7 +448,7 @@ OM-D E-M1 Mark III: [Report your result](https://github.com/xulfr/om-firmware-at
 
 ## Status and open questions { #research-notes }
 
-On hold since 2026-12-23: the README says the author no longer has access to the AI model used for the work and cannot pay for more. The latest packaged builder is mod-builder-1.38 (2026-12-20) for stock firmware 1.6. It has Highlight and Shadow per picture mode, which the author reports camera-tested, and Custom Modes C1 to C4 in video; the 2:1 aspect was dropped. The README calls the HSL colour profile very buggy and not usable.
+On hold since 2026-12-23: the README says the author no longer has access to the AI model used for the work and cannot pay for more. The latest packaged builder is mod-builder-1.38 (2026-12-20) for stock firmware 1.6. It has Highlight and Shadow per picture mode, which the author reports camera-tested, and Custom Modes C1 to C4 in video; the 2:1 aspect was dropped. The README says the HSL colour profile, not in any packaged builder, now works on the camera without its wheel graphic. If the camera restarts on Diorama in the picture mode list, the README says to turn Diorama I and II off in the Picture Mode Settings.
 
 - [Multiple Exposure showed no preview between frames 2–3 and 3–4, with a fix in test 1.746. The author removed the mod from the main branch on 2026-11-24 without recording a camera result for that test.](https://github.com/dfeldt91-blip/E-M1-Miii/blob/ae16f3d2836e7273164c7cd3497237117c8b9ff9/docs/FINDINGS.md) (paused)
 
@@ -483,4 +483,4 @@ On hold since 2026-12-23: the README says the author no longer has access to the
 - [E-M1 III mod list at 1.38](../sources/em1m3.mods138.md)
 - [E-M1 III README, 2026-12-21](../sources/em1m3.readme-1221.md)
 
-[Canonical record](../../records/projects/em1-iii-mod-builder.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/em1-iii-mod-builder.yaml) · Last reviewed 24 Dec 2026.

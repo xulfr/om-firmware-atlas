@@ -2,16 +2,16 @@
 
 # E-P7 look-format additions
 
-Curve/matrix fields and older-consumer behaviour.
+Curve/matrix fields, older-consumer behaviour, and the two extension bytes the E-M10 IV port uses for split toning.
 
-**[Open original source](https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/LOOK_FORMAT_V4.md)**
+**[Open original source](https://github.com/cakelesscoder/caduceus-ep7/blob/7303b18868addb3405e26ce94d7e45cc64306b5a/docs/LOOK_FORMAT_V4.md)**
 
 **Kind:** github file. **Locator:** docs/LOOK_FORMAT_V4.md.
 
-**Revision / release:** `6b421a4a06c47f635bf84d4940e2cdb660dabb06`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `7303b18868addb3405e26ce94d7e45cc64306b5a`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/ep7.yaml) · Last reviewed 24 Nov 2026.
+[Canonical record](../../records/sources/ep7.yaml) · Last reviewed 24 Dec 2026.

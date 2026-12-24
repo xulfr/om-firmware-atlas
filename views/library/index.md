@@ -210,14 +210,14 @@ Everything the Atlas cites, at the version it read.
 | [OM-1 colour profiles overview and build](../sources/om1-color-profiles.readme.md) | BlueRibbonBeer/om1-color-profiles | 23 Dec 2026 |
 | [OM-1 colour wheel notes](../sources/om1-color-profiles.ccwheel.md) | BlueRibbonBeer/om1-color-profiles | 23 Dec 2026 |
 | [OM-1 photo shapes notes](../sources/om1-color-profiles.crop.md) | BlueRibbonBeer/om1-color-profiles | 23 Dec 2026 |
-| [Caduceus body survey](../sources/ep7.bodies.md) | cakelesscoder/caduceus-ep7 | 13 Dec 2026 |
+| [Caduceus body survey](../sources/ep7.bodies.md) | cakelesscoder/caduceus-ep7 | 24 Dec 2026 |
 | [Caduceus E-P7 changelog at v0.36.1](../sources/ep7.changelog.md) | cakelesscoder/caduceus-ep7 | 13 Dec 2026 |
 | [Caduceus E-P7 overview](../sources/ep7.readme.md) | cakelesscoder/caduceus-ep7 | 13 Dec 2026 |
 | [Caduceus E-P7 releases](../sources/ep7.releases.md) | cakelesscoder/caduceus-ep7 | 13 Dec 2026 |
 | [Caduceus v0.35 (beta)](../sources/ep7.v035.md) | cakelesscoder/caduceus-ep7 | 24 Nov 2026 |
 | [E-P7 firmware guide](../sources/ep7.guide.md) | cakelesscoder/caduceus-ep7 | 24 Nov 2026 |
 | [E-P7 Ghidra/REA profile](../sources/ep7.rea.md) | cakelesscoder/caduceus-ep7 | 24 Nov 2026 |
-| [E-P7 look-format additions](../sources/ep7.look-v4.md) | cakelesscoder/caduceus-ep7 | 24 Nov 2026 |
+| [E-P7 look-format additions](../sources/ep7.look-v4.md) | cakelesscoder/caduceus-ep7 | 24 Dec 2026 |
 | [E-P7 looks kept in the camera's own memory](../sources/ep7.internal-storage.md) | cakelesscoder/caduceus-ep7 | 24 Nov 2026 |
 | [Shared Control Panel direction](../sources/ep7.panel.md) | cakelesscoder/caduceus-ep7 | 13 Dec 2026 |
 | [E-PM2 1/8000 s shutter camera log](../sources/epm2.camera-log-ss8000.md) | cfu288/EPM2Mod | 5 Dec 2026 |
@@ -281,7 +281,7 @@ Everything the Atlas cites, at the version it read.
 | [E-M1 III mod pack at builder 1.25](../sources/em1m3.mods125.md) | dfeldt91-blip/E-M1-Miii | 5 Dec 2026 |
 | [E-M1 III mod pack at builder 1.26](../sources/em1m3.mods126.md) | dfeldt91-blip/E-M1-Miii | 5 Dec 2026 |
 | [E-M1 III README, 2026-12-21](../sources/em1m3.readme-1221.md) | dfeldt91-blip/E-M1-Miii | 23 Dec 2026 |
-| [E-M1 III repository status note](../sources/em1m3.readme.md) | dfeldt91-blip/E-M1-Miii | 23 Dec 2026 |
+| [E-M1 III repository status note](../sources/em1m3.readme.md) | dfeldt91-blip/E-M1-Miii | 24 Dec 2026 |
 | [E-M1 Dual I.S. build guide](../sources/em1dualis.guide.md) | elenhinan/em1-mft-dual-is | 23 Dec 2026 |
 | [E-M1 Dual I.S. overview](../sources/em1dualis.readme.md) | elenhinan/em1-mft-dual-is | 23 Dec 2026 |
 | [OM-3 downstream experiment](../sources/fork.readme.md) | fernandezk26/camera-stuff | 17 Nov 2026 |
@@ -304,8 +304,8 @@ Everything the Atlas cites, at the version it read.
 | [OM-Emu firmware file digests](../sources/emu.blobs.md) | flatpanda/om-emu | 23 Dec 2026 |
 | [OM-Emu MCP server](../sources/emu.mcp.md) | flatpanda/om-emu | 23 Dec 2026 |
 | [OM-Emu model check on 19 November](../sources/emu.modelcheck-nov19.md) | flatpanda/om-emu | 20 Nov 2026 |
-| [OM-Emu overview (current)](../sources/emu.readme-current.md) | flatpanda/om-emu | 23 Dec 2026 |
-| [OM-Emu scope](../sources/emu.readme.md) | flatpanda/om-emu | 23 Dec 2026 |
+| [OM-Emu overview (current)](../sources/emu.readme-current.md) | flatpanda/om-emu | 24 Dec 2026 |
+| [OM-Emu scope](../sources/emu.readme.md) | flatpanda/om-emu | 24 Dec 2026 |
 | [OM-Emu study of Caduceus OM-3](../sources/emu.caduceus-om3.md) | flatpanda/om-emu | 23 Dec 2026 |
 | [Caduceus for E-M10 Mark IV address map, E140 1.1](../sources/cem10iv.address-map.md) | hessius/Caduceus-EM10IV | 23 Dec 2026 |
 | [Caduceus for E-M10 Mark IV hardware test log](../sources/cem10iv.hardware.md) | hessius/Caduceus-EM10IV | 23 Dec 2026 |
@@ -340,7 +340,7 @@ Everything the Atlas cites, at the version it read.
 | [Caduceus for PEN-F install guide](../sources/cpenf.install.md) | Jezzman12/caduceus-penf | 23 Dec 2026 |
 | [Caduceus for PEN-F overview and install](../sources/cpenf.readme.md) | Jezzman12/caduceus-penf | 23 Dec 2026 |
 | [EM12 Firmware 1.5.2 notes](../sources/em12-firmware.v152.md) | jinl1874/em12-firmware | 23 Dec 2026 |
-| [EM12 Firmware 1.6.0 alpha notes](../sources/em12-firmware.v160.md) | jinl1874/em12-firmware | 23 Dec 2026 |
+| [EM12 Firmware 1.6.0 notes](../sources/em12-firmware.v160.md) | jinl1874/em12-firmware | 24 Dec 2026 |
 | [EM12 Firmware overview and install](../sources/em12-firmware.readme.md) | jinl1874/em12-firmware | 23 Dec 2026 |
 | [OM Startrack overview](../sources/startrack.readme.md) | kingoflolz/om-startrack | 23 Dec 2026 |
 | [OM Startrack supported firmware](../sources/startrack.targets.md) | kingoflolz/om-startrack | 23 Dec 2026 |

@@ -498,6 +498,18 @@ Change a look on the camera: saturation, grain, glow, white balance shift, tones
 
 <div class="release-item" markdown="1">
 
+**OM-D E-M1 Mark II**
+{ .release-model }
+
+[EM12 Firmware](../projects/em12-firmware.md) · [v1.6.0](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.0) · 22 Dec 2026
+{ .release-head }
+
+160 Mbps option for 4K UHD at 24, 25 and 30p
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **OM-5 Mark II**
 { .release-model }
 
@@ -529,18 +541,6 @@ More button choices: the Delete and Super Control Panel buttons can be assigned,
 { .release-head }
 
 Film grain on the colour looks, in saved JPEGs only.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-D E-M1 Mark II**
-{ .release-model }
-
-[em1II-final-mod](../projects/em1-ii-final-mod.md) · [v2.0](https://github.com/Rezurmas/em1ii-final-mod/releases/tag/v2.0) · 20 Dec 2026
-{ .release-head }
-
-9 hour movie limit
 
 </div>
 

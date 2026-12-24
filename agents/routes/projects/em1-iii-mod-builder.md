@@ -4,12 +4,12 @@
 
 Mac and Windows app that builds a modified firmware file for the E-M1 Mark III from 24 mods, on stock firmware 1.6.
 
-[Contribution home](https://github.com/dfeldt91-blip/E-M1-Miii). On hold since 2026-12-23: the README says the author no longer has access to the AI model used for the work and cannot pay for more. The latest packaged builder is mod-builder-1.38 (2026-12-20) for stock firmware 1.6. It has Highlight and Shadow per picture mode, which the author reports camera-tested, and Custom Modes C1 to C4 in video; the 2:1 aspect was dropped. The README calls the HSL colour profile very buggy and not usable.
+[Contribution home](https://github.com/dfeldt91-blip/E-M1-Miii). On hold since 2026-12-23: the README says the author no longer has access to the AI model used for the work and cannot pay for more. The latest packaged builder is mod-builder-1.38 (2026-12-20) for stock firmware 1.6. It has Highlight and Shadow per picture mode, which the author reports camera-tested, and Custom Modes C1 to C4 in video; the 2:1 aspect was dropped. The README says the HSL colour profile, not in any packaged builder, now works on the camera without its wheel graphic. If the camera restarts on Diorama in the picture mode list, the README says to turn Diorama I and II off in the Picture Mode Settings.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1-iii-mod-builder.yaml](../../../records/projects/em1-iii-mod-builder.yaml) | Project scope, related work and contribution destination | 15,559 | ~3,890 |
+| [em1-iii-mod-builder.yaml](../../../records/projects/em1-iii-mod-builder.yaml) | Project scope, related work and contribution destination | 15,837 | ~3,960 |
 | [em1-iii-mod-builder.yaml](../../../records/releases/em1-iii-mod-builder.yaml) | Releases, newest first, with install details and warnings | 7,936 | ~1,984 |
-| [em1-iii-mod-builder.yaml](../../../records/sources/em1-iii-mod-builder.yaml) | Find the relevant source/observation ID; use bounded reads | 10,503 | ~2,626 |
+| [em1-iii-mod-builder.yaml](../../../records/sources/em1-iii-mod-builder.yaml) | Find the relevant source/observation ID; use bounded reads | 10,525 | ~2,632 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

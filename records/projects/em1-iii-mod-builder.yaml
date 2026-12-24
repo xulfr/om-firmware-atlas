@@ -30,7 +30,7 @@ records:
   - colour
   - tooling
   - interfaces
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-24'
   url: https://github.com/dfeldt91-blip/E-M1-Miii
   kind: mod
   camera_ids:
@@ -39,7 +39,9 @@ records:
   status_summary: 'On hold since 2026-12-23: the README says the author no longer has access to the AI model used for the
     work and cannot pay for more. The latest packaged builder is mod-builder-1.38 (2026-12-20) for stock firmware 1.6. It
     has Highlight and Shadow per picture mode, which the author reports camera-tested, and Custom Modes C1 to C4 in video;
-    the 2:1 aspect was dropped. The README calls the HSL colour profile very buggy and not usable.'
+    the 2:1 aspect was dropped. The README says the HSL colour profile, not in any packaged builder, now works on the camera
+    without its wheel graphic. If the camera restarts on Diorama in the picture mode list, the README says to turn Diorama
+    I and II off in the Picture Mode Settings.'
   related_projects:
   - project.caduceus-ep7
   - project.oly-fw-analysis
@@ -326,8 +328,9 @@ records:
     source_ref: source.em1m3.mods119
   - name: PEN-F colour profiles
     status: in-development
-    summary: The author reports the PEN-F's colour profiles working on the camera with saturation for 12 colours, but without
-      a menu. Not in any packaged builder. On hold since 2026-12-23.
+    summary: The author reports the PEN-F's colour profiles working on the camera with saturation for 12 colours. The wheel
+      graphic does not work yet, so the screen does not show which colour is being changed. Not in any packaged builder.
+      On hold since 2026-12-23.
     camera_ids:
     - camera.em1-iii
     source_ref: source.em1m3.readme

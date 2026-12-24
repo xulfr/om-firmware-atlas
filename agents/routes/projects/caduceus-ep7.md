@@ -8,8 +8,8 @@ E-P7 modifications and shared-panel/port research.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-ep7.yaml](../../../records/projects/caduceus-ep7.yaml) | Project scope, related work and contribution destination | 9,646 | ~2,412 |
+| [caduceus-ep7.yaml](../../../records/projects/caduceus-ep7.yaml) | Project scope, related work and contribution destination | 9,773 | ~2,444 |
 | [caduceus-ep7.yaml](../../../records/releases/caduceus-ep7.yaml) | Releases, newest first, with install details and warnings | 9,405 | ~2,352 |
-| [ep7.yaml](../../../records/sources/ep7.yaml) | Find the relevant source/observation ID; use bounded reads | 4,189 | ~1,048 |
+| [ep7.yaml](../../../records/sources/ep7.yaml) | Find the relevant source/observation ID; use bounded reads | 4,255 | ~1,064 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

@@ -14,7 +14,7 @@ records:
   - capture
   - display
   - patching
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-24'
   url: https://github.com/jinl1874/em12-firmware
   kind: mod
   camera_ids:
@@ -25,8 +25,9 @@ records:
   - project.em1-iii-mod-builder
   - project.db-firmware
   - project.em1-ii-firmware-hack
-  status_summary: Version 1.5.2 (2026-12-18) is the newest that the README reports as tested on a camera. Version 1.6.0
-    alpha (2026-12-21) was checked on a computer only, and its own notes call it unstable.
+  status_summary: Version 1.6.0 (2026-12-22) is the newest. Its notes say the publisher did a first test on a camera and
+    that it needs more testing with other bodies, lenses and cards. Version 1.5.2 (2026-12-18) is the one the README reports
+    as fully tested on a camera.
   install_guides:
   - camera_id: camera.em1-ii
     firmware_id: firmware.em1-ii-3700
@@ -42,6 +43,8 @@ records:
   - 'Version 1.5.2 brings the project''s earlier work together: a 12-colour wheel, a 65:24 XPan format, eight looks from
     the SD card switched with one button, nine shutter sounds for the electronic shutter and digital crop from 1.2x to 2x.'
   - It also raises the ISO limit to 25600, removes the movie time limit and adds an AF-ON button function.
+  - Version 1.6.0 adds a 160 Mbps setting for 4K UHD, ten looks in Custom instead of six, and more picture formats. It turns
+    off four functions from its alpha that did not work on the camera, including the de-squeezed view for anamorphic lenses.
   - The menus and documents are in Chinese. The camera keeps showing 3.7.0 as its version.
   maintainers:
   - label: jinl1874
@@ -78,8 +81,18 @@ records:
     status: released
     source_ref: source.em12-firmware.v152
   - name: Movie tools
-    summary: Shutter angle, OM-Cinema profiles and de-squeezed view for anamorphic lenses, in the untested 1.6.0 alpha.
+    summary: Shutter angle, OM-Cinema profiles and 160 Mbps for 4K UHD at 24, 25 and 30p. The real bit rate and long recordings
+      still need testing, and the camera returns to 100 Mbps each time it is switched on.
     camera_ids:
     - camera.em1-ii
-    status: in-development
+    status: testing
+    source_ref: source.em12-firmware.v160
+    since: v1.6.0
+  - name: Ten looks in Custom
+    summary: The Custom picture mode offers ten built-in looks instead of six. Velvia, Kodachrome64, Soft Portrait and Cool
+      Chrome are new.
+    camera_ids:
+    - camera.em1-ii
+    status: testing
+    since: v1.6.0
     source_ref: source.em12-firmware.v160

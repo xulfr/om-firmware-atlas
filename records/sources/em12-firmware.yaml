@@ -20,10 +20,11 @@ records:
   last_reviewed: '2026-12-23'
 - type: source
   id: source.em12-firmware.v160
-  title: EM12 Firmware 1.6.0 alpha notes
-  summary: New functions and the warning that it was not tested on a camera.
+  title: EM12 Firmware 1.6.0 notes
+  summary: What 1.6.0 adds and turns off compared with the alpha, known limits and file hash.
   source_kind: github-file
   repo_id: repo.jinl1874-em12-firmware
-  path: docs/E125_v1.6.0-alpha_D09_README.md
-  commit: 7dd9f8c79ce75b2fe1d4142200687861df1ec5e0
-  last_reviewed: '2026-12-23'
+  path: docs/E125_v1.6.0_D13_README.md
+  commit: eec0e3267b9c1fa490a57a0e7b8d7f1bfa2d295f
+  last_reviewed: '2026-12-24'
+  tracked_ref: v1.6.0

@@ -531,8 +531,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/caduceus-ep7.yaml": {
-      "approx_tokens": 2412,
-      "bytes": 9646,
+      "approx_tokens": 2444,
+      "bytes": 9773,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/caduceus-om3.yaml": {
@@ -586,8 +586,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/em1-iii-mod-builder.yaml": {
-      "approx_tokens": 3890,
-      "bytes": 15559,
+      "approx_tokens": 3960,
+      "bytes": 15837,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/em10-fw.yaml": {
@@ -611,8 +611,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/em12-firmware.yaml": {
-      "approx_tokens": 841,
-      "bytes": 3363,
+      "approx_tokens": 1021,
+      "bytes": 4082,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/em1x-stage13.yaml": {
@@ -826,8 +826,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/releases/em12-firmware.yaml": {
-      "approx_tokens": 131,
-      "bytes": 524,
+      "approx_tokens": 274,
+      "bytes": 1095,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/releases/em1x-stage13.yaml": {
@@ -956,8 +956,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/em1-iii-mod-builder.yaml": {
-      "approx_tokens": 2626,
-      "bytes": 10503,
+      "approx_tokens": 2632,
+      "bytes": 10525,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/em10-fw.yaml": {
@@ -981,8 +981,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/em12-firmware.yaml": {
-      "approx_tokens": 263,
-      "bytes": 1049,
+      "approx_tokens": 269,
+      "bytes": 1076,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/em1x-stage13.yaml": {
@@ -1021,8 +1021,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/ep7.yaml": {
-      "approx_tokens": 1048,
-      "bytes": 4189,
+      "approx_tokens": 1064,
+      "bytes": 4255,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/ep7hsl.yaml": {

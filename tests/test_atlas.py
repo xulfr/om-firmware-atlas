@@ -493,6 +493,9 @@ class AtlasTests(unittest.TestCase):
         fresh, gone = new_and_gone(project, repo, now)
         self.assertEqual([r["tag"] for r in fresh], ["v9.9"])
         self.assertEqual(gone, [recorded[0]["tag"]])
+        newest = max(recorded, key=lambda r: r["date"])
+        same_day = dict(now, releases=[dict(newest, tag="later"), newest, dict(newest, tag="earlier")])
+        self.assertEqual([r["tag"] for r in new_and_gone(project, repo, same_day)[0]], ["later"], "releases of one day, newest first")
         tagged = dict(tags=[dict(name=r["tag"], date=r["date"]) for r in recorded], releases_read=True, releases=[])
         self.assertEqual(new_and_gone(project, repo, tagged), ([], []), "a project that only tags its versions")
         project["releases"][0]["removed_upstream"] = "2099-01-01"

@@ -1,6 +1,22 @@
 schema_version: 1
 records:
 - type: release
+  id: release.em12-firmware.v1.6.0
+  project_id: project.em12-firmware
+  tag: v1.6.0
+  title: v1.6.0
+  date: '2026-12-22'
+  prerelease: false
+  camera_ids:
+  - camera.em1-ii
+  highlights:
+  - 160 Mbps option for 4K UHD at 24, 25 and 30p
+  - Ten looks in Custom instead of six
+  - Half-press focusing works again with 2x digital crop and the electronic shutter
+  warning: Unofficial, and only for the E-M1 Mark II. The publisher did only a first camera test and says going back may
+    not be possible after a fault. The debug log is on by default and can be turned off in the menu.
+  source_ref: source.em12-firmware.v160
+- type: release
   id: release.em12-firmware.v1.5.2
   project_id: project.em12-firmware
   tag: v1.5.2
@@ -13,5 +29,5 @@ records:
   - Digital crop from 1.2x to 2x on a button
   - AF-ON button function
   - Nine shutter sounds joined with the colour wheel version
-  warning: Unofficial, and only for the E-M1 Mark II. The newer 1.6.0 alpha is marked unstable and untested on a camera.
+  warning: Unofficial, and only for the E-M1 Mark II.
   source_ref: source.em12-firmware.v152

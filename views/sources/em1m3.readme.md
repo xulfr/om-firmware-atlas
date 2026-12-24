@@ -2,16 +2,16 @@
 
 # E-M1 III repository status note
 
-The README of 2026-12-23 says the project is on hold again. The author reports that PEN-F colour profiles work on the camera without a menu, and calls the HSL profile very buggy and not usable.
+The README of 2026-12-23 says the project is on hold again. The author reports that the PEN-F colour profiles work on the camera, but the wheel graphic does not, so there is no view of which colour is being changed.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/01cfa048d7cae0e748669e55293f48ccf0eed9d4/README.md)**
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/7dbc7d6c67827a67fe28e86ff48fc2bb8b529fe6/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `01cfa048d7cae0e748669e55293f48ccf0eed9d4`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `7dbc7d6c67827a67fe28e86ff48fc2bb8b529fe6`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
 
 **Publication:** public. Linked and summarised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Last reviewed 24 Dec 2026.

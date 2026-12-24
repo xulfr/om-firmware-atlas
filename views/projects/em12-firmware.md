@@ -19,10 +19,10 @@ The widest set of extras for the OM-D E-M1 Mark II.
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-D E-M1 Mark II](#for-em1-ii) · **Latest release:** [v1.5.2](https://github.com/jinl1874/em12-firmware/releases/tag/v1.5.2), 18 Dec 2026 · **Maintained by** [jinl1874](https://github.com/jinl1874)
+**Type:** mod · **Cameras:** [OM-D E-M1 Mark II](#for-em1-ii) · **Latest release:** [v1.6.0](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.0), 22 Dec 2026 · **Maintained by** [jinl1874](https://github.com/jinl1874)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>XPan 65:24</li><li>12-colour wheel</li><li>Looks on a button</li><li>Shutter sounds</li><li>Digital crop and AF-ON</li><li>Movie tools</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>XPan 65:24</li><li>12-colour wheel</li><li>Looks on a button</li><li>Shutter sounds</li><li>Digital crop and AF-ON</li><li>Movie tools</li></ul><p>and 1 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -32,6 +32,8 @@ Drawn by the Atlas from the project's feature list. Not a screenshot.
 Version 1.5.2 brings the project's earlier work together: a 12-colour wheel, a 65:24 XPan format, eight looks from the SD card switched with one button, nine shutter sounds for the electronic shutter and digital crop from 1.2x to 2x.
 
 It also raises the ISO limit to 25600, removes the movie time limit and adds an AF-ON button function.
+
+Version 1.6.0 adds a 160 Mbps setting for 4K UHD, ten looks in Custom instead of six, and more picture formats. It turns off four functions from its alpha that did not work on the camera, including the de-squeezed view for anamorphic lenses.
 
 The menus and documents are in Chinese. The camera keeps showing 3.7.0 as its version.
 
@@ -43,10 +45,10 @@ The menus and documents are in Chinese. The camera keeps showing 3.7.0 as its ve
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 6 features, including XPan 65:24, 12-colour wheel and Looks on a button.
+**For this camera:** 7 features, including XPan 65:24, 12-colour wheel and Looks on a button.
 { .card-for }
 
-**Get it:** [v1.5.2](https://github.com/jinl1874/em12-firmware/releases/tag/v1.5.2), 18 Dec 2026 · [Install guide](https://github.com/jinl1874/em12-firmware/blob/main/README.md)
+**Get it:** [v1.6.0](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.0), 22 Dec 2026 · [Install guide](https://github.com/jinl1874/em12-firmware/blob/main/README.md)
 { .card-get }
 
 [Install a mod on this camera](../cameras/em1-ii.md) · [Research and tests](../cameras/em1-ii.md#research)
@@ -122,12 +124,24 @@ Crop from 1.2x to 2x on a button, and a separate button for focusing.
 
 <div class="feature-card" markdown="1">
 
-**Movie tools** <span class="pill pill-in-development">In development</span>
+**Movie tools** <span class="pill pill-testing">Testing</span>
 { .feature-head #feature-movie-tools }
 
-Shutter angle, OM-Cinema profiles and de-squeezed view for anamorphic lenses, in the untested 1.6.0 alpha.
+Shutter angle, OM-Cinema profiles and 160 Mbps for 4K UHD at 24, 25 and 30p. The real bit rate and long recordings still need testing, and the camera returns to 100 Mbps each time it is switched on.
 
-[OM-D E-M1 Mark II](../cameras/em1-ii.md)
+[OM-D E-M1 Mark II](../cameras/em1-ii.md) · since v1.6.0
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Ten looks in Custom** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-ten-looks-in-custom }
+
+The Custom picture mode offers ten built-in looks instead of six. Velvia, Kodachrome64, Soft Portrait and Cool Chrome are new.
+
+[OM-D E-M1 Mark II](../cameras/em1-ii.md) · since v1.6.0
 { .card-meta }
 
 </div>
@@ -138,25 +152,26 @@ Shutter angle, OM-Cinema profiles and de-squeezed view for anamorphic lenses, in
 
 <div class="release-item" markdown="1">
 
-**[v1.5.2](https://github.com/jinl1874/em12-firmware/releases/tag/v1.5.2)** · 18 Dec 2026
+**[v1.6.0](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.0)** · 22 Dec 2026
 { .release-head }
 
-- Digital crop from 1.2x to 2x on a button
-- AF-ON button function
-- Nine shutter sounds joined with the colour wheel version
+- 160 Mbps option for 4K UHD at 24, 25 and 30p
+- Ten looks in Custom instead of six
+- Half-press focusing works again with 2x digital crop and the electronic shutter
 
-Unofficial, and only for the E-M1 Mark II. The newer 1.6.0 alpha is marked unstable and untested on a camera.
+Unofficial, and only for the E-M1 Mark II. The publisher did only a first camera test and says going back may not be possible after a fault. The debug log is on by default and can be turned off in the menu.
 { .release-warning }
 
-OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=EM12+Firmware+%C2%B7+v1.5.2)
+OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=EM12+Firmware+%C2%B7+v1.6.0)
 { .release-scope }
 
 </div>
 
+[All 2 releases](../releases/em12-firmware.md)
 
 ## Status and open questions { #research-notes }
 
-Version 1.5.2 (2026-12-18) is the newest that the README reports as tested on a camera. Version 1.6.0 alpha (2026-12-21) was checked on a computer only, and its own notes call it unstable.
+Version 1.6.0 (2026-12-22) is the newest. Its notes say the publisher did a first test on a camera and that it needs more testing with other bodies, lenses and cards. Version 1.5.2 (2026-12-18) is the one the README reports as fully tested on a camera.
 
 ## Talk and report { #where-to-talk }
 
@@ -171,6 +186,6 @@ Version 1.5.2 (2026-12-18) is the newest that the README reports as tested on a 
 
 - [EM12 Firmware overview and install](../sources/em12-firmware.readme.md)
 - [EM12 Firmware 1.5.2 notes](../sources/em12-firmware.v152.md)
-- [EM12 Firmware 1.6.0 alpha notes](../sources/em12-firmware.v160.md)
+- [EM12 Firmware 1.6.0 notes](../sources/em12-firmware.v160.md)
 
-[Canonical record](../../records/projects/em12-firmware.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/em12-firmware.yaml) · Last reviewed 24 Dec 2026.
