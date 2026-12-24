@@ -1,0 +1,20 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [
+  "builds/em1ii-v2-tally-fixed-20261222/E1259999.BIN",
+  "builds/em1ii-v2-tally-v11-20261222/E1259999.BIN"
+ ],
+ "full_name": "muen-labs/em1-2-firmware-hack",
+ "head": "5b75803ecaacb563c5bac3a38a52c134f1d27099",
+ "head_date": "2026-12-22",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.muen-labs-em1-2-firmware-hack",
+ "schema_version": 1,
+ "tags": []
+}

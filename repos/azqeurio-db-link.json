@@ -1,0 +1,253 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "azqeurio/db_link",
+ "head": "33b1f7e3d311967ed17a675a8561748977623fe3",
+ "head_date": "2026-07-16",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-07-29",
+   "files": [
+    {
+     "digest": "sha256:4f504910da1d00af045165b6933ce89fb33ace2c9a1ae79f7b53f8696f2f96d6",
+     "name": "Payload.ipa",
+     "size": 35882523
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.2.0i"
+  },
+  {
+   "date": "2026-07-11",
+   "files": [
+    {
+     "digest": "sha256:c2e6a2fee01d11cd6458a0c6deaacb469cceb4b9e1a186bd10cea679e7fa2503",
+     "name": "app-release.apk",
+     "size": 351856552
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0.5"
+  },
+  {
+   "date": "2026-07-10",
+   "files": [
+    {
+     "digest": "sha256:5099de1a2add613aac1dd80f6029c0c1443ee769cb7d13188eb1fde3e2911e79",
+     "name": "dblink.v1.0.2.apk",
+     "size": 233133699
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0.2"
+  },
+  {
+   "date": "2026-07-10",
+   "files": [
+    {
+     "digest": "sha256:feebc8cdf825fe16475d5b2ce08f525eda5b4cf2e756e4d3b34318bf055fbaa4",
+     "name": "dblink.v1.0.1.apk",
+     "size": 233083767
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0.1"
+  },
+  {
+   "date": "2026-07-05",
+   "files": [
+    {
+     "digest": "sha256:bbb13723d6c97c1fa387fdd67b3773a8aee20cfb5357ff8f47ea4d6ae9521e9a",
+     "name": "dblink.apk",
+     "size": 232962171
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0.0"
+  },
+  {
+   "date": "2026-05-10",
+   "files": [
+    {
+     "digest": "sha256:de753f3d8d369d3a4cf4f810ee9929b86e697047f9d13370f963a187aa71f0a5",
+     "name": "app-release.apk",
+     "size": 30839716
+    }
+   ],
+   "prerelease": true,
+   "tag": "0.2.6b"
+  },
+  {
+   "date": "2026-04-30",
+   "files": [
+    {
+     "digest": "sha256:b55c22bb78a1274a1743b081ffbaa620680d81ea13e0db1601de2f7120a9fc56",
+     "name": "app-release.apk",
+     "size": 30832028
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.2.5"
+  },
+  {
+   "date": "2026-04-30",
+   "files": [
+    {
+     "digest": "sha256:6f0836ed3fe686db8287994d207bacc153122a331227cbc6ccd5b06999c7fd90",
+     "name": "app-release.apk",
+     "size": 30815644
+    }
+   ],
+   "prerelease": true,
+   "tag": "0.2.5b2"
+  },
+  {
+   "date": "2026-04-28",
+   "files": [
+    {
+     "digest": "sha256:5bdfafa0e9f2b9cad0ab9488e8e9c753128822de668fda1251c6e91262434260",
+     "name": "app-release.apk",
+     "size": 30797080
+    }
+   ],
+   "prerelease": true,
+   "tag": "0.2.5b"
+  },
+  {
+   "date": "2026-04-25",
+   "files": [
+    {
+     "digest": "sha256:120d790385e30c729a020302619a415e8ac918868f6c18e173f9360c1dcf9e1d",
+     "name": "app-release.apk",
+     "size": 30770620
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.2.3"
+  },
+  {
+   "date": "2026-04-15",
+   "files": [
+    {
+     "digest": "sha256:bdaac1f5427daa11d0de822fb504981e69746c5a911f70308141a6a8561450c8",
+     "name": "app-release.apk",
+     "size": 30754236
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.2.2"
+  },
+  {
+   "date": "2026-04-14",
+   "files": [
+    {
+     "digest": "sha256:7c63455edaaa6957e07d42ba107f5842afe6fb7804bf6b7da5fc169642a7d04e",
+     "name": "app-release.apk",
+     "size": 30752860
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.2.1"
+  },
+  {
+   "date": "2026-04-13",
+   "files": [
+    {
+     "digest": "sha256:02988fb404a7564025a31e91febcae59436e2f333f8ee52e2731b83cfc82250c",
+     "name": "app-debug.apk",
+     "size": 57245698
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.2"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.azqeurio-db-link",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "33b1f7e3d311967ed17a675a8561748977623fe3",
+   "date": "2026-07-16",
+   "first_seen": "2026-12-24",
+   "name": "v1.2.0i"
+  },
+  {
+   "commit": "d907fb2e3a21a53bdc1dcf5b69a877aac107e136",
+   "date": "2026-04-30",
+   "first_seen": "2026-12-24",
+   "name": "v1.0.5"
+  },
+  {
+   "commit": "d907fb2e3a21a53bdc1dcf5b69a877aac107e136",
+   "date": "2026-04-30",
+   "first_seen": "2026-12-24",
+   "name": "v1.0.2"
+  },
+  {
+   "commit": "d907fb2e3a21a53bdc1dcf5b69a877aac107e136",
+   "date": "2026-04-30",
+   "first_seen": "2026-12-24",
+   "name": "v1.0.1"
+  },
+  {
+   "commit": "d907fb2e3a21a53bdc1dcf5b69a877aac107e136",
+   "date": "2026-04-30",
+   "first_seen": "2026-12-24",
+   "name": "v1.0.0"
+  },
+  {
+   "commit": "d907fb2e3a21a53bdc1dcf5b69a877aac107e136",
+   "date": "2026-04-30",
+   "first_seen": "2026-12-24",
+   "name": "v0.2.5"
+  },
+  {
+   "commit": "d907fb2e3a21a53bdc1dcf5b69a877aac107e136",
+   "date": "2026-04-30",
+   "first_seen": "2026-12-24",
+   "name": "0.2.6b"
+  },
+  {
+   "commit": "f09a82e147779b9a923a22237cf186751864a4cb",
+   "date": "2026-04-25",
+   "first_seen": "2026-12-24",
+   "name": "0.2.5b2"
+  },
+  {
+   "commit": "f09a82e147779b9a923a22237cf186751864a4cb",
+   "date": "2026-04-25",
+   "first_seen": "2026-12-24",
+   "name": "0.2.5b"
+  },
+  {
+   "commit": "dddd10989fb4fca41b015f5abcc9ebfa22c428bf",
+   "date": "2026-04-15",
+   "first_seen": "2026-12-24",
+   "name": "v0.2.3"
+  },
+  {
+   "commit": "1370239d7015ca964cf33d6e9a44742f5e4e182f",
+   "date": "2026-04-15",
+   "first_seen": "2026-12-24",
+   "name": "v0.2.2"
+  },
+  {
+   "commit": "a660ea4e1547e2e98e6505b140fdce8cd99a3a58",
+   "date": "2026-04-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.2.1"
+  },
+  {
+   "commit": "b73a72d439c45d89a7e57e24c371d10709f1d493",
+   "date": "2026-04-12",
+   "first_seen": "2026-12-24",
+   "name": "v0.2"
+  }
+ ]
+}

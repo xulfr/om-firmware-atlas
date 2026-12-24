@@ -1,0 +1,19 @@
+{
+ "branches": [
+  "epl8",
+  "feat-dsp",
+  "master"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "rafaelfrancisco-dev/fenykl",
+ "head": "dd8dde0ead63bfc2a722f65a7b86e19577ad9778",
+ "head_date": "2026-11-20",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.rafaelfrancisco-dev-fenykl",
+ "schema_version": 1,
+ "tags": []
+}

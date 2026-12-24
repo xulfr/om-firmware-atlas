@@ -1,0 +1,37 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "avold1/om-tether",
+ "head": "c2434bda15f9a72cb68798cc7d37a5c0e781d8f1",
+ "head_date": "2026-12-09",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-09",
+   "files": [
+    {
+     "digest": "sha256:81676f8b6746f79177554b553180a13e39ab10ac424c7991090a287fe8b08d22",
+     "name": "OM-Tether.zip",
+     "size": 109890
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.avold1-om-tether",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "6c624b881cad9030732b7d05a54794ddb94132ca",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-24",
+   "name": "v1.0"
+  }
+ ]
+}

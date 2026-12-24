@@ -1,0 +1,17 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "hexonMD/om5-usb-tether",
+ "head": "689208b8febd56a03beca29bf12d90fed45e244d",
+ "head_date": "2026-11-20",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.hexonmd-om5-usb-tether",
+ "schema_version": 1,
+ "tags": []
+}

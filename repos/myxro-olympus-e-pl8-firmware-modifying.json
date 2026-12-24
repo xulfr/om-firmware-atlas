@@ -1,0 +1,17 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "myxro/Olympus-E-PL8-firmware-modifying",
+ "head": "de2e3b2ccfc09306ed71852e7e8fd93b265b1b9e",
+ "head_date": "2026-12-13",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.myxro-olympus-e-pl8-firmware-modifying",
+ "schema_version": 1,
+ "tags": []
+}

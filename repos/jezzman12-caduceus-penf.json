@@ -1,0 +1,175 @@
+{
+ "branches": [
+  "gh-pages",
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "Jezzman12/caduceus-penf",
+ "head": "45f711aafdf13d996f4afaa34d7de3277caf4647",
+ "head_date": "2026-12-18",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-16",
+   "files": [
+    {
+     "digest": "sha256:b552cfd6369240412ea99adfdabd95411b2d7cd50edf8a2cb28bbf30f8ad5b60",
+     "name": "LOOKS.BIN",
+     "size": 4432
+    },
+    {
+     "digest": "sha256:e73bc3328c4f2edaf1108665ff955e4ae660548c60058d5b62d108d3364d203c",
+     "name": "penf-standard-1.0.caduceus.json",
+     "size": 37068
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.6.1-dof"
+  },
+  {
+   "date": "2026-12-08",
+   "files": [
+    {
+     "digest": "sha256:0f1cb75f0539dd1d5060a6df09c3fd69ae7587fdbba87ab62ec4006d6f925930",
+     "name": "build.json",
+     "size": 4459
+    },
+    {
+     "digest": "sha256:61aba7492fd315169ba6d300cb44002917df8074c9828f6b377305b1abd2e71a",
+     "name": "caduceus-penf-v0.3.1-alpha-patcher.zip",
+     "size": 16264
+    },
+    {
+     "digest": "sha256:c0d562749227075d0a00500cc285d1f805202ef65e2403f078bad24f1a377f6f",
+     "name": "caduceus-penf-v0.3.1-alpha-patcher.zip.sha256",
+     "size": 105
+    },
+    {
+     "digest": "sha256:310fd5aa3e6dbe8a1683861b8475773a08e8c28f5a9b91590bbbed09e830ff61",
+     "name": "LOOKS.BIN",
+     "size": 304
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.3.1-alpha"
+  },
+  {
+   "date": "2026-12-08",
+   "files": [
+    {
+     "digest": "sha256:5cfeacd760af1299dbed9b09189458a3768c718c31ec7b64d909f39412de2fb2",
+     "name": "build.json",
+     "size": 4028
+    },
+    {
+     "digest": "sha256:94d0d5e7f4c91bb1555ea8a7a07657997d299cacb4aba28c1559ed98de0b5f8e",
+     "name": "caduceus-penf-v0.3-alpha-patcher.zip",
+     "size": 15956
+    },
+    {
+     "digest": "sha256:d7b594fdc85fe323f75b1df0556cf51e41c56db29141c4d164c69250aa74d176",
+     "name": "caduceus-penf-v0.3-alpha-patcher.zip.sha256",
+     "size": 103
+    },
+    {
+     "digest": "sha256:310fd5aa3e6dbe8a1683861b8475773a08e8c28f5a9b91590bbbed09e830ff61",
+     "name": "LOOKS.BIN",
+     "size": 304
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.3-alpha"
+  },
+  {
+   "date": "2026-12-08",
+   "files": [
+    {
+     "digest": "sha256:0ae2bb9288e73902a4657e4c0b94fd6bbc1d20f1bc0be768a799371b684d94b2",
+     "name": "build.json",
+     "size": 2047
+    },
+    {
+     "digest": "sha256:56273d1c13bd41c9b4f9bb0fe213c676545266673bf4a29cb166b299e0b90165",
+     "name": "caduceus-penf-v0.2-alpha-patcher.zip",
+     "size": 13007
+    },
+    {
+     "digest": "sha256:095bb7eee181d004ab4f8e1cc57cc164a1423cb16fb23be7dbd2dd611ede56bb",
+     "name": "caduceus-penf-v0.2-alpha-patcher.zip.sha256",
+     "size": 103
+    },
+    {
+     "digest": "sha256:9e5c94d551e9a66b3a7cfb37ea0b7c988246094e7e132396220aa3167c5511a4",
+     "name": "LOOKS.BIN",
+     "size": 304
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.2-alpha"
+  },
+  {
+   "date": "2026-12-07",
+   "files": [
+    {
+     "digest": "sha256:6a6eea2d84dc9359e7d89c96d0d00276280d9e0aa87539a80d3d97bfa719579f",
+     "name": "build.json",
+     "size": 2261
+    },
+    {
+     "digest": "sha256:99b8cda96150b98a7aadd2c2448c61299407a556a78129af9f61e163f37c3a81",
+     "name": "caduceus-penf-v0.1-alpha-patcher.zip",
+     "size": 12618
+    },
+    {
+     "digest": "sha256:778a47c3eedfed5def8012c06f479cdb46569401ebdbf94f4343a727e574c4f0",
+     "name": "caduceus-penf-v0.1-alpha-patcher.zip.sha256",
+     "size": 103
+    },
+    {
+     "digest": "sha256:9e5c94d551e9a66b3a7cfb37ea0b7c988246094e7e132396220aa3167c5511a4",
+     "name": "LOOKS.BIN",
+     "size": 304
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.1-alpha"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.jezzman12-caduceus-penf",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "08690f69f366c9c5388fd0d24df0333a2367d5a4",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-24",
+   "name": "v0.6.1-dof"
+  },
+  {
+   "commit": "fee3ebd49e201f4b66662da3983c1c6d7027d975",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-24",
+   "name": "v0.3.1-alpha"
+  },
+  {
+   "commit": "1dafa64eb865d673e05e4c6878c3b083bcd5cbcc",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-24",
+   "name": "v0.3-alpha"
+  },
+  {
+   "commit": "51ea68ddbb59f24d36ec88cdde51732e3a532392",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-24",
+   "name": "v0.2-alpha"
+  },
+  {
+   "commit": "13c96869dcf87af512a3e49a25d979ecdb9adbe2",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-24",
+   "name": "v0.1-alpha"
+  }
+ ]
+}

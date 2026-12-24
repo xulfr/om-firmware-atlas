@@ -1,0 +1,69 @@
+{
+ "branches": [
+  "board/113",
+  "board/127",
+  "board/129",
+  "board/138",
+  "board/140",
+  "board/174",
+  "board/175",
+  "board/176",
+  "board/177",
+  "board/42",
+  "board/49",
+  "board/e-p2-v26",
+  "docs/per-camera-roadmaps",
+  "main",
+  "park/117-ringprobe5"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "Ilia/pen-ep-mods",
+ "head": "3add2f36403f260405cb98a8dfdec47cfe79816a",
+ "head_date": "2026-12-12",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-08",
+   "files": [],
+   "prerelease": false,
+   "tag": "e-p1-v2.6"
+  },
+  {
+   "date": "2026-12-07",
+   "files": [],
+   "prerelease": false,
+   "tag": "e-p1-v2.5"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.ilia-pen-ep-mods",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "99ad3ece720740e80948a3dbb7a316dbf2d1880e",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-24",
+   "name": "e-p1-v2.6"
+  },
+  {
+   "commit": "506716babbfde835870ba075944cca8738f3c2f0",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-24",
+   "name": "e-p1-v2.5"
+  },
+  {
+   "commit": "c2afc2048b90b776f6658b88b991614e0de8c8b3",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-24",
+   "name": "e-p1-v2.4"
+  },
+  {
+   "commit": "77e921d12fb5fe14aef8152e4c15de73d4490395",
+   "date": "2026-12-05",
+   "first_seen": "2026-12-24",
+   "name": "e-p1-v2.3"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "branches": [
+  "codex/grain-recording-fix",
+  "codex/rgb-tone-curve",
+  "codex/subtle-shading",
+  "codex/tone-curve",
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "kterui9019/oly_fw_analysis",
+ "head": "8f99f49b235b12ff585f733ae50675df280a3252",
+ "head_date": "2026-11-03",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.kterui9019-oly-fw-analysis",
+ "schema_version": 1,
+ "tags": []
+}

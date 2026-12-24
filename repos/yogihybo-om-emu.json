@@ -1,0 +1,22 @@
+{
+ "branches": [
+  "archive/e118-nvram",
+  "archive/mcp-basics",
+  "main",
+  "mcp-debugger",
+  "mcp-server",
+  "mcp-settings"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "yogihybo/om-emu",
+ "head": "8a593eec6ca569452e34166f550a6db4f16f8ad5",
+ "head_date": "2026-12-19",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.yogihybo-om-emu",
+ "schema_version": 1,
+ "tags": []
+}

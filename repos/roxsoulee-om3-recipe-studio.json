@@ -1,0 +1,132 @@
+{
+ "branches": [
+  "master"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "roxsoulee/OM3-Recipe-Studio",
+ "head": "46258efb4c6002dc5b4427417b1f6466b13da747",
+ "head_date": "2026-12-02",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-02",
+   "files": [
+    {
+     "digest": "sha256:865b68a721a79854b6bf11246ea0ef2a9c11e3589c7b90badbfca29ae9e71890",
+     "name": "OM3_Recipe_Studio_v0_9_5_Public_Beta_Windows.zip",
+     "size": 31509179
+    },
+    {
+     "digest": "sha256:015d42c4f9f050c18fd081e024deaa6dd2c6449bc92826b5ed3401f601e06b6a",
+     "name": "OM3_Recipe_Studio_v0_9_User_Guide_zh-TW_v1_11_3l.pdf",
+     "size": 549679
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.9.5-public-beta"
+  },
+  {
+   "date": "2026-12-02",
+   "files": [
+    {
+     "digest": "sha256:015d42c4f9f050c18fd081e024deaa6dd2c6449bc92826b5ed3401f601e06b6a",
+     "name": "OM3_Recipe_Studio_v0_9_User_Guide_zh-TW_v1_11_3l.pdf",
+     "size": 549679
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.9.4-public-beta"
+  },
+  {
+   "date": "2026-12-02",
+   "files": [
+    {
+     "digest": "sha256:015d42c4f9f050c18fd081e024deaa6dd2c6449bc92826b5ed3401f601e06b6a",
+     "name": "OM3_Recipe_Studio_v0_9_User_Guide_zh-TW_v1_11_3l.pdf",
+     "size": 549679
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.9.3-public-beta"
+  },
+  {
+   "date": "2026-12-02",
+   "files": [
+    {
+     "digest": "sha256:015d42c4f9f050c18fd081e024deaa6dd2c6449bc92826b5ed3401f601e06b6a",
+     "name": "OM3_Recipe_Studio_v0_9_User_Guide_zh-TW_v1_11_3l.pdf",
+     "size": 549679
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.9.2-public-beta"
+  },
+  {
+   "date": "2026-12-02",
+   "files": [
+    {
+     "digest": "sha256:015d42c4f9f050c18fd081e024deaa6dd2c6449bc92826b5ed3401f601e06b6a",
+     "name": "OM3_Recipe_Studio_v0_9_User_Guide_zh-TW_v1_11_3l.pdf",
+     "size": 549679
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.9.1-public-beta"
+  },
+  {
+   "date": "2026-06-27",
+   "files": [
+    {
+     "digest": "sha256:015d42c4f9f050c18fd081e024deaa6dd2c6449bc92826b5ed3401f601e06b6a",
+     "name": "OM3_Recipe_Studio_v0_9_User_Guide_zh-TW_v1_11_3l.pdf",
+     "size": 549679
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.9-public-beta"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.roxsoulee-om3-recipe-studio",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "46258efb4c6002dc5b4427417b1f6466b13da747",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-24",
+   "name": "v0.9.5-public-beta"
+  },
+  {
+   "commit": "884dc0be3612a60cd685f981166876d866918ec4",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-24",
+   "name": "v0.9.4-public-beta"
+  },
+  {
+   "commit": "dbe14d8fe4d6c460c4cac1bccf735225b5ab92a6",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-24",
+   "name": "v0.9.3-public-beta"
+  },
+  {
+   "commit": "6e97375eeb921334c5c0357f11d09b40d769fa2c",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-24",
+   "name": "v0.9.2-public-beta"
+  },
+  {
+   "commit": "fd69fa6263bfbc8008af3fd4b575156999b3d4ce",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-24",
+   "name": "v0.9.1-public-beta"
+  },
+  {
+   "commit": "a4df680da3469d4a0d1f6d718295de8bc2d8b1cc",
+   "date": "2026-06-26",
+   "first_seen": "2026-12-24",
+   "name": "v0.9-public-beta"
+  }
+ ]
+}

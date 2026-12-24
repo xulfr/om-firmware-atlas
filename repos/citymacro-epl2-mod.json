@@ -1,0 +1,78 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "citymacro/epl2-mod",
+ "head": "dd8a2c6e93c58f9e960e64d7ea9452dc58367c17",
+ "head_date": "2026-12-20",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-19",
+   "files": [
+    {
+     "digest": "sha256:5f616f5abb1c911f388591b0f91d5e1790682b3835625115ddf5b0d043d0ae7f",
+     "name": "epl2-mod-v0.1.0-beta.3-A-peaking-ibis-off-OFFLINE-ONLY.zip",
+     "size": 33103
+    },
+    {
+     "digest": "sha256:64149a2f48f7eefa95b522e6e22ffb67072240590432e7403aab8ba77a760ffe",
+     "name": "epl2-mod-v0.1.0-beta.3-B-peaking-stock-ibis.zip",
+     "size": 32938
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.1.0-beta.3"
+  },
+  {
+   "date": "2026-12-12",
+   "files": [
+    {
+     "digest": "sha256:abd062c640959d9c440785e7e5879e2851bc98571c760621ff6ffa01ea6daade",
+     "name": "epl2-mod-v0.1.0-beta.2.zip",
+     "size": 2225032
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.1.0-beta.2"
+  },
+  {
+   "date": "2026-12-12",
+   "files": [
+    {
+     "digest": "sha256:3a08bbbdc07f8ad0cc66b3e094d3d2b962d2dded9afe91589f5a9360056353d8",
+     "name": "epl2-mod-v0.1.0-beta.1.zip",
+     "size": 2206086
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.1.0-beta.1"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.citymacro-epl2-mod",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "078f05b00186a1ad1274d76651c4258bd9f7ca1c",
+   "date": "2026-12-19",
+   "first_seen": "2026-12-24",
+   "name": "v0.1.0-beta.3"
+  },
+  {
+   "commit": "02e85d6c7472c7c1efb00381ac9c5063afb27faa",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-24",
+   "name": "v0.1.0-beta.2"
+  },
+  {
+   "commit": "ff7a1b44c4f468c552e0043fddaed119e9a99d4c",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-24",
+   "name": "v0.1.0-beta.1"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "branches": [
+  "em10ii-14-functional-analysis",
+  "em1ii-37-feature-patches",
+  "feat/em1ii-pro-capture-l",
+  "main",
+  "om3-usb-stacking-analysis"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "kylemsguy/oly_fw_analysis",
+ "head": "9bd3872e934b1a87c71f5432e1a7bde081d52522",
+ "head_date": "2026-10-20",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.kylemsguy-oly-fw-analysis",
+ "schema_version": 1,
+ "tags": []
+}

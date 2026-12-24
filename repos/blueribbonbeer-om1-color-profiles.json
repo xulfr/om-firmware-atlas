@@ -1,0 +1,18 @@
+{
+ "branches": [
+  "fix/crop-modes-eye-gated-af-spec",
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "BlueRibbonBeer/om1-color-profiles",
+ "head": "3c73db51076369b66593e5668e110f7d24c43a65",
+ "head_date": "2026-12-20",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.blueribbonbeer-om1-color-profiles",
+ "schema_version": 1,
+ "tags": []
+}

@@ -1,0 +1,131 @@
+{
+ "branches": [
+  "figma/capture-interface-redesign",
+  "fix-ci-python39",
+  "main",
+  "mk2-windows-usb",
+  "release-0.3",
+  "ui-om1"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "bobczan/omcap",
+ "head": "311887c41d9f6f5fb5f598f35b1f4330ef58307c",
+ "head_date": "2026-11-24",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.bobczan-omcap",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "f1df38793b5882f6110003ce5fc7d0205bc28df9",
+   "date": "2026-11-24",
+   "first_seen": "2026-12-24",
+   "name": "v0.8.0"
+  },
+  {
+   "commit": "4e028598aef09f1d3763fbf1a549be23b86cb3bf",
+   "date": "2026-11-22",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.9"
+  },
+  {
+   "commit": "82305737970e0d24580edcad146abf7538648d7e",
+   "date": "2026-11-21",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.8"
+  },
+  {
+   "commit": "bf35ebae2dc3d61d1b71b094fd9ef4251bfe91f3",
+   "date": "2026-11-15",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.7"
+  },
+  {
+   "commit": "4b38b3d000cc6a8ab044411e5938ea1962a4f232",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.6"
+  },
+  {
+   "commit": "4b073574664bf1d403287ae48d3dffcfe8143ba8",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.5"
+  },
+  {
+   "commit": "863628b86fec5d983917c8f5857ac01d2b0c0e82",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.4"
+  },
+  {
+   "commit": "91ef344cea4f2f00d4306fdb78ccc67a21e3171c",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.3"
+  },
+  {
+   "commit": "560ab92c630042e84437b721fc22de99df1baae1",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.2"
+  },
+  {
+   "commit": "5d373813cbec39cd4a3ed8793b73cb1c0e3000d1",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.1"
+  },
+  {
+   "commit": "1e53e863b282440d0345cd7309ed63a226791035",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.0"
+  },
+  {
+   "commit": "1a24ff782bec8ae7a28e93f2b877447099008674",
+   "date": "2026-11-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.6.0"
+  },
+  {
+   "commit": "a36ca0124b19ed53a1579a4a6885bdc7a1de75f2",
+   "date": "2026-11-12",
+   "first_seen": "2026-12-24",
+   "name": "v0.5.0"
+  },
+  {
+   "commit": "a51314680a69bc2f8ded97d4f8e1a2969527d6f6",
+   "date": "2026-11-11",
+   "first_seen": "2026-12-24",
+   "name": "v0.4.0"
+  },
+  {
+   "commit": "d92080f3298e2ae3c23ca7fb76e410e5dcc78b23",
+   "date": "2026-11-11",
+   "first_seen": "2026-12-24",
+   "name": "v0.3.0"
+  },
+  {
+   "commit": "4b08b2650799d948d633ab8a5a875539d977095d",
+   "date": "2026-11-10",
+   "first_seen": "2026-12-24",
+   "name": "v0.2.1"
+  },
+  {
+   "commit": "2d07cfce30cf4aeded20923bff36bd4f2d45834e",
+   "date": "2026-11-09",
+   "first_seen": "2026-12-24",
+   "name": "v0.2.0"
+  },
+  {
+   "commit": "6316ab56b472978940eeb77ea4a1d836d685a557",
+   "date": "2026-11-08",
+   "first_seen": "2026-12-24",
+   "name": "v0.1.0"
+  }
+ ]
+}

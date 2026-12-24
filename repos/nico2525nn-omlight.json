@@ -1,0 +1,470 @@
+{
+ "branches": [
+  "main",
+  "refactor/rewrite"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "nico2525nn/omlight",
+ "head": "93e2ca6a3ce7c5f9d077b3a720d3e3767e6bc21d",
+ "head_date": "2026-12-22",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-22",
+   "files": [
+    {
+     "digest": "sha256:493c6c1acfd9b8faffc15a4eaee9ea8c43917b81dda8d9376fa453217e8d4d29",
+     "name": "omlight-v1.0.2.apk",
+     "size": 3860596
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0.2"
+  },
+  {
+   "date": "2026-12-12",
+   "files": [
+    {
+     "digest": "sha256:e763da2b87c2920c45dbb0fe243d4a75d0723904115cd7073f65808c9400b24c",
+     "name": "omlight-v1.0.1.apk",
+     "size": 2189524
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0.1"
+  },
+  {
+   "date": "2026-12-12",
+   "files": [
+    {
+     "digest": "sha256:40b056ae0b470692855c9e827ecf1f80d172bedcf38a19e4f95507719118c068",
+     "name": "omlight-v1.0.0.apk",
+     "size": 2189460
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0.0"
+  },
+  {
+   "date": "2026-12-11",
+   "files": [
+    {
+     "digest": "sha256:4b36625c176e1ff7be6c4d0817081917a15bd77b63d9746ba06fdd4f8763c2d1",
+     "name": "omlight-v1.0.0-beta.1.apk",
+     "size": 2189068
+    }
+   ],
+   "prerelease": true,
+   "tag": "v1.0.0-beta.1"
+  },
+  {
+   "date": "2026-10-14",
+   "files": [
+    {
+     "digest": "sha256:55b31c5c67396e623296c0f0f408dac55e084357168ca6d86a7f95d9dd208e01",
+     "name": "omlight-v0.13.1.apk",
+     "size": 2067464
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.13.1"
+  },
+  {
+   "date": "2026-10-14",
+   "files": [
+    {
+     "digest": "sha256:3018606ddaf192ff99625ee78e7732b346f80cfbe1651f63c18686ca381634d1",
+     "name": "omlight-v0.13.0.apk",
+     "size": 2067464
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.13.0"
+  },
+  {
+   "date": "2026-10-14",
+   "files": [
+    {
+     "digest": "sha256:24d99f3ddfdaa3125a7703200dd4e3e8d3356e680f51c250f8ac88ab343d95ee",
+     "name": "omlight-v0.12.1.apk",
+     "size": 2067460
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.12.1"
+  },
+  {
+   "date": "2026-10-14",
+   "files": [
+    {
+     "digest": "sha256:d6a996b229502f1fed765a7e3dc5bd1718442825589bd3b2687558690c5a0f4d",
+     "name": "omlight-v0.12.0.apk",
+     "size": 2067464
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.12.0"
+  },
+  {
+   "date": "2026-10-14",
+   "files": [
+    {
+     "digest": "sha256:66c20e8201b180638c216787893cccc840739dd50c9dfb4d382a24b18734607b",
+     "name": "omlight-v0.11.0.apk",
+     "size": 2083848
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.11.0"
+  },
+  {
+   "date": "2026-10-13",
+   "files": [
+    {
+     "digest": "sha256:f369737d197db4b937992d66cb998ae3ee6e721626d3a4aa73e224fc210cdcfa",
+     "name": "omlight-v0.10.1.apk",
+     "size": 2067460
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.10.1"
+  },
+  {
+   "date": "2026-10-13",
+   "files": [
+    {
+     "digest": "sha256:650aa79bb0439db352505541413c4dd829c202723a3bbabc01d9c5d0cb77d001",
+     "name": "omlight-v0.10.0.apk",
+     "size": 2067460
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.10.0"
+  },
+  {
+   "date": "2026-10-13",
+   "files": [
+    {
+     "digest": "sha256:c0048ca21dac60c9e8952ae9f6f6b3e1e1754e81d2502066364d07cae4de0181",
+     "name": "omlight-v0.9.0.apk",
+     "size": 2067436
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.9.0"
+  },
+  {
+   "date": "2026-10-13",
+   "files": [
+    {
+     "digest": "sha256:93650777edeaacddf6c1d92810c5c7d6eabea69d195d6a16e328133f4477f5f9",
+     "name": "omlight-v0.8.0.apk",
+     "size": 2051052
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.8.0"
+  },
+  {
+   "date": "2026-10-13",
+   "files": [
+    {
+     "digest": "sha256:4a4317e4dbfc9519e9de112ca08eb206e4d76ad9b499c67ac224886961d0f8dc",
+     "name": "omlight-v0.7.5.apk",
+     "size": 2051052
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.7.5"
+  },
+  {
+   "date": "2026-10-13",
+   "files": [
+    {
+     "digest": "sha256:b9e39bd5f42277c6d21c4b7ffdc6ae97aa029862b8eb5f13af6e4c7f6a97175f",
+     "name": "omlight-v0.7.4.apk",
+     "size": 2051052
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.7.4"
+  },
+  {
+   "date": "2026-10-13",
+   "files": [
+    {
+     "digest": "sha256:4bb09f7884cea07b9e83b592548133f1c103ffa652095f12220394d0ed594f09",
+     "name": "omlight-v0.7.3.apk",
+     "size": 2051056
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.7.3"
+  },
+  {
+   "date": "2026-10-13",
+   "files": [
+    {
+     "digest": "sha256:37cd31a97b1ad279ab6ff51a0a3fd2b44435a15033df14bfda44c7e2d35b31e6",
+     "name": "omlight-v0.7.2.apk",
+     "size": 2051052
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.7.2"
+  },
+  {
+   "date": "2026-10-13",
+   "files": [
+    {
+     "digest": "sha256:484e8f93ecb0c21d07a0a82c93cb7d849c8fbd40ffefc3f8b1eec8ebeb780964",
+     "name": "omlight-v0.7.1.apk",
+     "size": 2051052
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.7.1"
+  },
+  {
+   "date": "2026-10-13",
+   "files": [
+    {
+     "digest": "sha256:d3b2d0cbec7e318919d262a0d4f6c1b75e424c9570fc74b16b050df7aeef2ace",
+     "name": "omlight-v0.7.0.apk",
+     "size": 2034668
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.7.0"
+  },
+  {
+   "date": "2026-10-13",
+   "files": [
+    {
+     "digest": "sha256:66fa09339bf7b62dc69abd33d59dbd61e89d23321cc78c31a7aaf7fa2de346e2",
+     "name": "omlight-v0.6.0.apk",
+     "size": 2034668
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.6.0"
+  },
+  {
+   "date": "2026-10-13",
+   "files": [
+    {
+     "digest": "sha256:915d696efbadbfef984c2b850159e4e2bc194652139bf561b1f19db78aa3e242",
+     "name": "omlight-v0.5.0.apk",
+     "size": 2034668
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.5.0"
+  },
+  {
+   "date": "2026-10-13",
+   "files": [
+    {
+     "digest": "sha256:9df2ec5fef436f87b36ad9c1699876a743205fea9cf76dc9ef91a6b7f76cb113",
+     "name": "omlight-v0.4.0.apk",
+     "size": 2034672
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.4.0"
+  },
+  {
+   "date": "2026-10-12",
+   "files": [
+    {
+     "digest": "sha256:ff8715a1d9b40efac92dfd8daccbcd11d32a1188d1b775713a03098eb4740cf5",
+     "name": "omlight-v0.3.0.apk",
+     "size": 2018288
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.3.0"
+  },
+  {
+   "date": "2026-10-12",
+   "files": [
+    {
+     "digest": "sha256:b392b3c831764108727eed66cc67e4f454cc000fcc202ca81ac39b05b9561b3d",
+     "name": "omlight-v0.2.0.apk",
+     "size": 2001900
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.2.0"
+  },
+  {
+   "date": "2026-10-12",
+   "files": [
+    {
+     "digest": "sha256:05f2a37f3ae27481ff9bee5615ca2cea03c6b29ff25e16aa3d45ed6b9f842884",
+     "name": "omlight-v0.1.0.apk",
+     "size": 1678311
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.nico2525nn-omlight",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "93e2ca6a3ce7c5f9d077b3a720d3e3767e6bc21d",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-24",
+   "name": "v1.0.2"
+  },
+  {
+   "commit": "c27b568e44fb2a2799f9779c49eeec96268c7272",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-24",
+   "name": "v1.0.1"
+  },
+  {
+   "commit": "025281a440aa5da2288960ca47169a7c9185e188",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-24",
+   "name": "v1.0.0"
+  },
+  {
+   "commit": "a74087ba2e9bf9ee00c5899fbafce07e0fc016b8",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-24",
+   "name": "v1.0.0-beta.1"
+  },
+  {
+   "commit": "8754219066169d903516400d818ef60bf5ddabf8",
+   "date": "2026-10-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.13.1"
+  },
+  {
+   "commit": "388c3c52b14b008e3ddf2e35ba83f3288b91a4fb",
+   "date": "2026-10-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.13.0"
+  },
+  {
+   "commit": "39ed6ef47edfe07217b78e9a144a458408acdab3",
+   "date": "2026-10-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.12.1"
+  },
+  {
+   "commit": "bb6f94d1ff2a9683772d036a5f89dec616f0e2ca",
+   "date": "2026-10-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.12.0"
+  },
+  {
+   "commit": "afcbfe0f55f4e2d1ce50adbbf1d84224fef92fd8",
+   "date": "2026-10-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.11.0"
+  },
+  {
+   "commit": "c3d40d68f918c7c21565a519fb065de21eda34a8",
+   "date": "2026-10-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.9.0"
+  },
+  {
+   "commit": "de542d2532bba9d6005be8a1b35ba41d298d33ed",
+   "date": "2026-10-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.8.0"
+  },
+  {
+   "commit": "3d90f41599214db2f8b35d9bee6b675d149aa6b0",
+   "date": "2026-10-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.5"
+  },
+  {
+   "commit": "cdb29e4ae3893eb9a43bef9b7a7141c8135ff73f",
+   "date": "2026-10-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.4"
+  },
+  {
+   "commit": "0fd18d9ca45217b0a2eceb8847848a8429345174",
+   "date": "2026-10-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.3"
+  },
+  {
+   "commit": "857f3e5e18d6ed2d02bb7bbc3f6b7a399a4c01f6",
+   "date": "2026-10-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.2"
+  },
+  {
+   "commit": "091536ef29dd11c8ed40cf6de6a4333cd9c8ea43",
+   "date": "2026-10-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.1"
+  },
+  {
+   "commit": "b2601db52bc334765e30c53a215b9a4cf7b5759f",
+   "date": "2026-10-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.0"
+  },
+  {
+   "commit": "0699bf5cefd31f557d9043503aec177206c64fb1",
+   "date": "2026-10-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.6.0"
+  },
+  {
+   "commit": "bf165d9d00f756bd01f9c79ec73ea919ad425dee",
+   "date": "2026-10-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.5.0"
+  },
+  {
+   "commit": "1a9efd4aa0545afe6a1bb964fe93e9e39de1812c",
+   "date": "2026-10-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.4.0"
+  },
+  {
+   "commit": "bfa79e55d40ab5d553541e482f73cd452f69570c",
+   "date": "2026-10-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.10.1"
+  },
+  {
+   "commit": "eb35c286538641bbdad4d7dbc917d92116f3ccd4",
+   "date": "2026-10-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.10.0"
+  },
+  {
+   "commit": "99d3aa8d41bf0fb684a067ca6db448192acd585e",
+   "date": "2026-10-12",
+   "first_seen": "2026-12-24",
+   "name": "v0.3.0"
+  },
+  {
+   "commit": "5f7519b4b924b50ff9b6945fceeddc6fa5d5706c",
+   "date": "2026-10-12",
+   "first_seen": "2026-12-24",
+   "name": "v0.2.0"
+  },
+  {
+   "commit": "2bd9097c7cb2d3a376e0fd861af738a17b3da5ff",
+   "date": "2026-10-12",
+   "first_seen": "2026-12-24",
+   "name": "v0.1.0"
+  }
+ ]
+}

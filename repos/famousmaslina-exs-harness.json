@@ -1,0 +1,17 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "FamousMaslina/EXS-Harness",
+ "head": "2ea7777cd611c22d8b772109a522c12e48fd09c2",
+ "head_date": "2026-12-22",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.famousmaslina-exs-harness",
+ "schema_version": 1,
+ "tags": []
+}

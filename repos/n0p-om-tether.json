@@ -1,0 +1,65 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "n0p/om-tether",
+ "head": "d157993f938508634273b45ab5524fc49f45602f",
+ "head_date": "2026-11-09",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-11-08",
+   "files": [
+    {
+     "digest": "sha256:b6336306a766e7abe042b6bf328fbda3c11f905c74071eb585b6b0848052b050",
+     "name": "omtether-0.5.0-beta2-src.tar.gz",
+     "size": 141156
+    },
+    {
+     "digest": "sha256:9da235fb460a16225038dbd8bffee5b7c61e2c3b9ca25273fb5fac53c77bc3d4",
+     "name": "omtether_0.5.0.beta2-1_all.deb",
+     "size": 115344
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.5.0-beta2"
+  },
+  {
+   "date": "2026-11-08",
+   "files": [
+    {
+     "digest": "sha256:adf37db1e1b57bf4e4ef5ce73a18ea69f974ac7b7d116cd036e98c08a9835690",
+     "name": "omtether-0.5.0-beta1.tar.gz",
+     "size": 118893
+    },
+    {
+     "digest": "sha256:f4b4a04fd98ee90f6438a808bd5578e67a3e891f81283b953c9f1affa44f48cb",
+     "name": "omtether_0.5.0.beta1-1_all.deb",
+     "size": 94462
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.5.0-beta1"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.n0p-om-tether",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "d157993f938508634273b45ab5524fc49f45602f",
+   "date": "2026-11-09",
+   "first_seen": "2026-12-24",
+   "name": "v0.5.0-beta2"
+  },
+  {
+   "commit": "57a760f78d198f6306d8e4cd40c4a6511427cef7",
+   "date": "2026-11-08",
+   "first_seen": "2026-12-24",
+   "name": "v0.5.0-beta1"
+  }
+ ]
+}

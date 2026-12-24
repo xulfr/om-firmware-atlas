@@ -1,0 +1,118 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "aglotero/NINA.Plugin.OMCamera",
+ "head": "abd94ba53919309be1a420e4e132b431d1a8865f",
+ "head_date": "2026-11-04",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-11-04",
+   "files": [
+    {
+     "digest": "sha256:87c722e491aff9c00de837b4826a457805bfdbde0d20899d57e7cbd8cdcc3fee",
+     "name": "manifest.json",
+     "size": 1683
+    },
+    {
+     "digest": "sha256:9313822ff1a121e1532865e84c56853004bb92aaa82a476d0596b83571d87cb8",
+     "name": "NINA.Plugin.OMCamera.dll",
+     "size": 100864
+    },
+    {
+     "digest": "sha256:0b8a21a5eb64ae0738b48989f44adad49340e2af7d089d7f3011e3c5e991df3a",
+     "name": "NINA.Plugin.OMCamera.zip",
+     "size": 41227
+    },
+    {
+     "digest": "sha256:bede6b19804a5237e4a54f3f36bf968dc7516ba52ce37e0132a4fa85edc71287",
+     "name": "SHA256SUMS.txt",
+     "size": 184
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.3.0"
+  },
+  {
+   "date": "2026-10-22",
+   "files": [
+    {
+     "digest": "sha256:649eefc531c2859e73201d94c91062eef492bdf19a070d01f8b7f512ae484a3a",
+     "name": "manifest.json",
+     "size": 1585
+    },
+    {
+     "digest": "sha256:95c8319deadc1f100cbae465185b24e80aca339bfdc2c9be6b2dd5b179cdb3f7",
+     "name": "NINA.Plugin.OMCamera.dll",
+     "size": 85504
+    },
+    {
+     "digest": "sha256:685cf5451ee6563cead05c9e8324cf53533eb850e0ca0251c09df7be68f3b677",
+     "name": "NINA.Plugin.OMCamera.zip",
+     "size": 35289
+    },
+    {
+     "digest": "sha256:f22c39508110429c4e78083a9970f8f96dbe6dd74c2cf8cb5d68cd9849c57de0",
+     "name": "SHA256SUMS.txt",
+     "size": 184
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.2.0"
+  },
+  {
+   "date": "2026-10-21",
+   "files": [
+    {
+     "digest": "sha256:3d02c227c7af75bd3614274576c6c0e969ac8fd665e2fa7e174b0c5d42278af3",
+     "name": "manifest.json",
+     "size": 1585
+    },
+    {
+     "digest": "sha256:4324c063d04161c49a04d5a81e8a38f7e15642bab85ff79eca1904f189a2d9da",
+     "name": "NINA.Plugin.OMCamera.dll",
+     "size": 79872
+    },
+    {
+     "digest": "sha256:033e4e2352ca158e48c7dcc3c6e78a68a583921403fac59accf6be94def8deed",
+     "name": "NINA.Plugin.OMCamera.zip",
+     "size": 33054
+    },
+    {
+     "digest": "sha256:9a9c38d5d43c78421e59f2b145850bf430d5ede54da52a83619e5fc04d3b69a8",
+     "name": "SHA256SUMS.txt",
+     "size": 184
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.aglotero-nina-plugin-omcamera",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "abd94ba53919309be1a420e4e132b431d1a8865f",
+   "date": "2026-11-04",
+   "first_seen": "2026-12-24",
+   "name": "v1.3.0"
+  },
+  {
+   "commit": "1e590fe2605dd8be75d72fdcbdee35dc3fdcd668",
+   "date": "2026-10-22",
+   "first_seen": "2026-12-24",
+   "name": "v1.2.0"
+  },
+  {
+   "commit": "50e5b70b531a2bdb7a1b415e3c2524e4abb7f33a",
+   "date": "2026-10-21",
+   "first_seen": "2026-12-24",
+   "name": "v1.1.0"
+  }
+ ]
+}

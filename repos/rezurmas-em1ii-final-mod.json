@@ -1,0 +1,95 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "Rezurmas/em1ii-final-mod",
+ "head": "f1c5d98bcfb7c97fa1160f1a0b405adab531534a",
+ "head_date": "2026-12-20",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-20",
+   "files": [
+    {
+     "digest": "sha256:db2da2dea79f0910a8cf328210029ba0b4782e4797e5b69b4cd77c77d46b0814",
+     "name": "apply_patch.ps1",
+     "size": 2643
+    },
+    {
+     "digest": "sha256:b41e3b16c54df1942e0b3274fb467cd8743505bc23a847c85c07bbb71175030e",
+     "name": "apply_patch.py",
+     "size": 2401
+    },
+    {
+     "digest": "sha256:f8bae21237f9377ba87a45a2924bd8b7cff20b5546902ac794badd6c12cee56c",
+     "name": "em1II-final-mod-v2.patch.json",
+     "size": 26411
+    },
+    {
+     "digest": "sha256:71fb8fd3187710b34389fa6e37d06987d479132467f7100678b6340672299ee5",
+     "name": "em1II-final-mod-v2.zip",
+     "size": 47523
+    },
+    {
+     "digest": "sha256:1b9ff4cf7efa75368fc7f9ba89b6b5bbb428f92f035f692f946d8f6671d1b728",
+     "name": "get_stock_firmware.ps1",
+     "size": 2369
+    },
+    {
+     "digest": "sha256:5ed682c9ef2f6eb157c8209364063fa229cf7af7e047937769cce2f2d9c03a37",
+     "name": "get_stock_firmware.py",
+     "size": 2863
+    }
+   ],
+   "prerelease": false,
+   "tag": "v2.0"
+  },
+  {
+   "date": "2026-12-07",
+   "files": [
+    {
+     "digest": "sha256:db2da2dea79f0910a8cf328210029ba0b4782e4797e5b69b4cd77c77d46b0814",
+     "name": "apply_patch.ps1",
+     "size": 2643
+    },
+    {
+     "digest": "sha256:b41e3b16c54df1942e0b3274fb467cd8743505bc23a847c85c07bbb71175030e",
+     "name": "apply_patch.py",
+     "size": 2401
+    },
+    {
+     "digest": "sha256:0292e62ec6d63c1cd010e45852ac6f331f3a4e454dc8e9a4b88db8403ad7c580",
+     "name": "em1II-final-mod.patch.json",
+     "size": 10395
+    },
+    {
+     "digest": "sha256:e98dfc47f853d56341fe478da3400516acf095ffe18887a673f02da8c2db2c30",
+     "name": "em1II-final-mod.zip",
+     "size": 28300
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.rezurmas-em1ii-final-mod",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "f1c5d98bcfb7c97fa1160f1a0b405adab531534a",
+   "date": "2026-12-20",
+   "first_seen": "2026-12-24",
+   "name": "v2.0"
+  },
+  {
+   "commit": "9e96269e4b2fcc9550da169df8c5706b4e8afc8e",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-24",
+   "name": "v1.0"
+  }
+ ]
+}

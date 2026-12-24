@@ -1,0 +1,17 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "nsud-dev/preflash-mn103",
+ "head": "a28fd98a293eee122d0eccc7557adc330bdb5828",
+ "head_date": "2026-12-14",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.nsud-dev-preflash-mn103",
+ "schema_version": 1,
+ "tags": []
+}

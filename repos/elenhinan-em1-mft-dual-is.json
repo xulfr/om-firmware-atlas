@@ -1,0 +1,25 @@
+{
+ "branches": [
+  "main",
+  "switched-ois-lens"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "elenhinan/em1-mft-dual-is",
+ "head": "67bc232339ab7cc6862b4b0cc8895b6007d921b4",
+ "head_date": "2026-12-18",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.elenhinan-em1-mft-dual-is",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "9d8ca7c5d449e0e6494da830c87c4101407bc4eb",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-24",
+   "name": "v1.3"
+  }
+ ]
+}

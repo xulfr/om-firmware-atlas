@@ -1,0 +1,19 @@
+{
+ "branches": [
+  "e113-port",
+  "general-fixes",
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "matozoid/om-emu",
+ "head": "4e4ec4ef084542a7e30eecce56970c7e09c123c9",
+ "head_date": "2026-11-14",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.matozoid-om-emu",
+ "schema_version": 1,
+ "tags": []
+}

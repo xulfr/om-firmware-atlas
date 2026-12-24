@@ -1,0 +1,17 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "jbierling/Caduceus-EM10II",
+ "head": "f7089896cb1034bf0151d6e23a44f07a073dab6e",
+ "head_date": "2026-12-23",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.jbierling-caduceus-em10ii",
+ "schema_version": 1,
+ "tags": []
+}

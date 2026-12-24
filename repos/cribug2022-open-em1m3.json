@@ -1,0 +1,62 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "Cribug2022/open-em1m3",
+ "head": "d83ffa917f75cd175befe830167e37aab96bf747",
+ "head_date": "2026-12-13",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-13",
+   "files": [
+    {
+     "digest": "sha256:e119717b635558ded016975c83187b6f0d6981034e6c5bfebb49d82af1feadad",
+     "name": "E1399999_EXP_FASTNAME.BIN",
+     "size": 109838336
+    },
+    {
+     "digest": "sha256:3b54ff0717d653775dae8db6821de17f7ef5e062780c878db69c7f385957949a",
+     "name": "E139_LUT_Simulator.exe",
+     "size": 33710221
+    },
+    {
+     "digest": "sha256:2982fa1e6f6b8c49683ab023a15b8b5a6b66391c2b69f738f1faac087108188c",
+     "name": "E139_LUT_Tool_v5.exe",
+     "size": 26064684
+    },
+    {
+     "digest": "sha256:c8abfc1bde3c5630657e1925dc41ffe4f28ce9235c3497fcab475358e85a478b",
+     "name": "QLU40.BIN",
+     "size": 41808
+    },
+    {
+     "digest": "sha256:c8abfc1bde3c5630657e1925dc41ffe4f28ce9235c3497fcab475358e85a478b",
+     "name": "QLU41.BIN",
+     "size": 41808
+    },
+    {
+     "digest": "sha256:da3e7819aae9500ee3769db46f0bba7a2d887e2f79cf4f9c0bf5ad81688fc8d8",
+     "name": "SHA256SUMS.txt",
+     "size": 425
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.6.1-lut"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.cribug2022-open-em1m3",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "ad11cbbceef63a67b8c3fb199ecdc20d7e5418c2",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-24",
+   "name": "v1.6.1-lut"
+  }
+ ]
+}

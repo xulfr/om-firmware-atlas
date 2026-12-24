@@ -1,0 +1,20 @@
+{
+ "branches": [
+  "main",
+  "thrains0220-byte/ep5-architecture-research",
+  "thrains0220-byte/ep5-w13-ui-hooks",
+  "work/ep5-film"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "thrains0220-byte/ep5-fw-reverse",
+ "head": "70021316a860df608ce4e19b1805e9c4a13690ee",
+ "head_date": "2026-12-13",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.thrains0220-byte-ep5-fw-reverse",
+ "schema_version": 1,
+ "tags": []
+}

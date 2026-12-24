@@ -1,0 +1,21 @@
+{
+ "branches": [
+  "caduceus-strict-pins",
+  "contributor-guide",
+  "lens-models-pr",
+  "lens-zoom-control",
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "lomagnin/om-emu",
+ "head": "5832fe73f4eb82101c2ca8d78af1f3117d9c487d",
+ "head_date": "2026-12-22",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.lomagnin-om-emu",
+ "schema_version": 1,
+ "tags": []
+}

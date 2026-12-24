@@ -1,0 +1,18 @@
+{
+ "branches": [
+  "feature/live-gnd",
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "sgirard84/omkit",
+ "head": "cb0eab7816129550527b00922dd56081f63ce170",
+ "head_date": "2026-12-15",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.sgirard84-omkit",
+ "schema_version": 1,
+ "tags": []
+}

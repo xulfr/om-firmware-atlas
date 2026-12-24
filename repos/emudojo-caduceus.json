@@ -1,0 +1,18 @@
+{
+ "branches": [
+  "main",
+  "omdem12-implement-colors-more"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "emudojo/caduceus",
+ "head": "a7a49a94595fcb15ebb89f46b346e02d9846450f",
+ "head_date": "2026-11-10",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.emudojo-caduceus",
+ "schema_version": 1,
+ "tags": []
+}

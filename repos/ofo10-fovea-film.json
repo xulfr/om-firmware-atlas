@@ -1,0 +1,70 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "ofo10/Fovea-Film",
+ "head": "30a5b9c13257aea7155fea685eaf8646eaa442ed",
+ "head_date": "2026-12-20",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-21",
+   "files": [
+    {
+     "digest": "sha256:bc86bdd29c954ac637f25c3dbd2d3c736a14d8803045a4d0b6bdb7420a82cf3a",
+     "name": "fovea-film-1.1-sd-card.zip",
+     "size": 42043175
+    },
+    {
+     "digest": "sha256:776733009f5da2bef12787afe5fe1d1156fe617a31b26cefa50121399b65f217",
+     "name": "Source.Code.zip",
+     "size": 5489085
+    },
+    {
+     "digest": "sha256:f4b981c034c92a5947281e457b520d9ffa2f274fd41b25b36b19356e35e049f1",
+     "name": "Xpan.Source.zip",
+     "size": 5988
+    }
+   ],
+   "prerelease": false,
+   "tag": "V1.1"
+  },
+  {
+   "date": "2026-12-18",
+   "files": [
+    {
+     "digest": "sha256:e6f6779affe5359f8f662ab88fd76961aadb6ecb00cf046c6be36f04998e1699",
+     "name": "fovea-Film.1.0-sd-card.zip",
+     "size": 42041643
+    },
+    {
+     "digest": "sha256:0af370aefddacfb310092c0b53eb987b2feeda2fd2a9494172040bb03439ca38",
+     "name": "fovea.Film.1.0-source.zip",
+     "size": 5484063
+    }
+   ],
+   "prerelease": true,
+   "tag": "V1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.ofo10-fovea-film",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "0d28b6b8132685e906c1240ad1a33539e6978e59",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-24",
+   "name": "V1.1"
+  },
+  {
+   "commit": "0d28b6b8132685e906c1240ad1a33539e6978e59",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-24",
+   "name": "V1.0"
+  }
+ ]
+}

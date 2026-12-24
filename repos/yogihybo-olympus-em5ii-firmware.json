@@ -1,0 +1,154 @@
+{
+ "branches": [
+  "archive/custom-menu",
+  "archive/hud-dof-bar",
+  "archive/hud-focus-dof",
+  "archive/legacy-plugin-master",
+  "archive/look-info",
+  "archive/plugin-structure",
+  "archive/sd-patch-loader",
+  "archive/wb-colorcreator-unlock",
+  "main",
+  "release-1.2"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "yogihybo/Olympus-EM5ii-Firmware",
+ "head": "92db794e880e0315063d75520632d71485cefedd",
+ "head_date": "2026-12-23",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-23",
+   "files": [],
+   "prerelease": true,
+   "tag": "v1.2.0-alpha.3"
+  },
+  {
+   "date": "2026-12-23",
+   "files": [],
+   "prerelease": true,
+   "tag": "v1.2.0-alpha.2"
+  },
+  {
+   "date": "2026-12-22",
+   "files": [],
+   "prerelease": true,
+   "tag": "v1.2.0-alpha.1"
+  },
+  {
+   "date": "2026-12-22",
+   "files": [],
+   "prerelease": false,
+   "tag": "v1.1.2"
+  },
+  {
+   "date": "2026-12-22",
+   "files": [],
+   "prerelease": true,
+   "tag": "v1.1.2-alpha.3"
+  },
+  {
+   "date": "2026-12-20",
+   "files": [],
+   "prerelease": true,
+   "tag": "v1.1.2-alpha.2"
+  },
+  {
+   "date": "2026-12-19",
+   "files": [],
+   "prerelease": true,
+   "tag": "v1.1.2-alpha.1"
+  },
+  {
+   "date": "2026-12-19",
+   "files": [],
+   "prerelease": false,
+   "tag": "v1.1.1"
+  },
+  {
+   "date": "2026-12-19",
+   "files": [],
+   "prerelease": false,
+   "tag": "v1.1"
+  },
+  {
+   "date": "2026-12-19",
+   "files": [],
+   "prerelease": false,
+   "tag": "v1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.yogihybo-olympus-em5ii-firmware",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "0d2a2ccb62c1456c8c1ec704d7d6001553354550",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "name": "v1.2.0-alpha.3"
+  },
+  {
+   "commit": "a92e6bf54165a6073cb644a4ffea4eeb78679311",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "name": "v1.2.0-alpha.2"
+  },
+  {
+   "commit": "7dae98d74f61e909bd7b62c6661ce31221e87084",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-24",
+   "name": "v1.2.0-alpha.1"
+  },
+  {
+   "commit": "a838e25d103423df4f6104fca6c4bc59959aaf2e",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-24",
+   "name": "v1.1.2-alpha.3"
+  },
+  {
+   "commit": "61e87dcacac4ea458c393123a121b7ff83936002",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-24",
+   "name": "v1.1.2"
+  },
+  {
+   "commit": "23abd72ad6c142550646135e0a465aaf80af5a80",
+   "date": "2026-12-20",
+   "first_seen": "2026-12-24",
+   "name": "v1.1.2-alpha.2"
+  },
+  {
+   "commit": "fc3802347bfe559d74f157727ed88928ffff5ab6",
+   "date": "2026-12-20",
+   "first_seen": "2026-12-24",
+   "name": "v1.1.2-alpha.1"
+  },
+  {
+   "commit": "1a86a1db374e520536a80c709f94c2accf89f8c8",
+   "date": "2026-12-19",
+   "first_seen": "2026-12-24",
+   "name": "v1.1.1"
+  },
+  {
+   "commit": "87f67f1fad8430bf799c766072b75f2d4f74ed78",
+   "date": "2026-12-19",
+   "first_seen": "2026-12-24",
+   "name": "v1.1"
+  },
+  {
+   "commit": "140d99af0f923145dbd85eca6017b83e1ab090d1",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-24",
+   "name": "v1.0"
+  },
+  {
+   "commit": "58c6cbdcd8bf9f68fc144b7c8308b0735f42a722",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-24",
+   "name": "hud-text-build8"
+  }
+ ]
+}

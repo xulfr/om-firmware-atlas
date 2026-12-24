@@ -1,0 +1,212 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "SengokuCola/Nostalgia-OM",
+ "head": "8ca4f8fd5d1c4d9b8bf6ff8217676509b5bc8083",
+ "head_date": "2026-12-14",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-14",
+   "files": [
+    {
+     "digest": "sha256:a421d2c708e8ba95c81b635c4c6d198c4601c7bd2dec2de9f548fe3a6e0d4121",
+     "name": "LookLab-v0.8.0-Windows-x64.exe",
+     "size": 14370304
+    },
+    {
+     "digest": "sha256:cb3e7bc4f54bb6f6a441357c1f9f6c59106bcac06c4151a2f2b72d55553eda60",
+     "name": "Nostalgia-EP1-v0.8.0-Alpha.zip",
+     "size": 60364
+    },
+    {
+     "digest": "sha256:0b0096387ca1d455e4e64f374b2c0e8087441347e97b401d397881b597fc9003",
+     "name": "Nostalgia-OM3-v0.8.0.zip",
+     "size": 3764446
+    },
+    {
+     "digest": "sha256:94e466c916aa93d458b198c067e369e6417d673bdb3d87054f35c508559af2a0",
+     "name": "SHA256SUMS",
+     "size": 285
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.8.0"
+  },
+  {
+   "date": "2026-12-05",
+   "files": [
+    {
+     "digest": "sha256:913893e87eeb59c8e1fe67ba4dbea1a6b745237971e763c32639f94497e07c81",
+     "name": "LookLab-windows-x64.exe",
+     "size": 14310912
+    },
+    {
+     "digest": "sha256:4f1f83f60ba40fcf0c03b6b63dfbe04581bc198ef00dd651500b0db72b6653ec",
+     "name": "nostalgia-v0.7.1.zip",
+     "size": 3757792
+    },
+    {
+     "digest": "sha256:75f1dc49ee5c09a918f2f8750e95bed3441d4f3c033fd72225274f74dffe56e2",
+     "name": "SHA256SUMS",
+     "size": 87
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.7.1"
+  },
+  {
+   "date": "2026-12-04",
+   "files": [
+    {
+     "digest": "sha256:6eb35db86be92d84466f0815379423ae167fa0c8e5fc864d216933ae451e153a",
+     "name": "LookLab-windows-x64.exe",
+     "size": 14310912
+    },
+    {
+     "digest": "sha256:36ffe6c50455713534feabe3ce7dfc55da7b1ebbc3704da1d39c0b7718972421",
+     "name": "nostalgia-v0.7.0.zip",
+     "size": 3757482
+    },
+    {
+     "digest": "sha256:5182b49667f67f50fb43e1408f4cd6446baa35ecc766db42f4d1cec9c96e5bfb",
+     "name": "SHA256SUMS",
+     "size": 87
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.7.0"
+  },
+  {
+   "date": "2026-12-02",
+   "files": [
+    {
+     "digest": "sha256:a7a30b004a4050efd3c93ecf4f2fa858e3d18c9ef0aa29c0954806cf7f8cd74c",
+     "name": "LookLab-windows-x64.exe",
+     "size": 14902272
+    },
+    {
+     "digest": "sha256:cb780dac912fb6bfa8e1ab732f8243e26710890138fb79126fbbf0e4b7147a05",
+     "name": "LookLab_0.6.1_x64-setup.exe",
+     "size": 8219199
+    },
+    {
+     "digest": "sha256:016976debbcdd1401bfa84e2959180f32ef26573567323d836dd8acd53e364ff",
+     "name": "Nostalgia-Installer-windows-x64.exe",
+     "size": 7865856
+    },
+    {
+     "digest": "sha256:46d203abd896808aaa8eb28c9858962a2c6dee5751296bd8b0e96d3b01d88e1a",
+     "name": "nostalgia-v0.6.1.zip",
+     "size": 444029
+    },
+    {
+     "digest": "sha256:3dc9909d41529459e99133c9ae9b17b22679ec38e5403e17fb962b3885ab3e63",
+     "name": "SHA256SUMS",
+     "size": 87
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.6.1"
+  },
+  {
+   "date": "2026-11-30",
+   "files": [
+    {
+     "digest": "sha256:6791d48deb7932ac893297aa98200082eb21383c82ec72f3aeccd37fffdb28af",
+     "name": "LookLab-windows-x64.exe",
+     "size": 14893568
+    },
+    {
+     "digest": "sha256:8a5b374335e4168872b1a25b41d6594304f6adb8d34e9fd06f7dbc99480dd56c",
+     "name": "LookLab_0.6.0_x64-setup.exe",
+     "size": 8208041
+    },
+    {
+     "digest": "sha256:fb172ef78b07cf57c80c02705cb99a6beafacb7f73daeb6e1b37d800d3112fee",
+     "name": "nostalgia-v0.6.0.zip",
+     "size": 434772
+    },
+    {
+     "digest": "sha256:3eaa9279e6f7ac85bca7328c415a4f6910617b806380c99cc140b13226de1bfd",
+     "name": "SHA256SUMS",
+     "size": 87
+    }
+   ],
+   "prerelease": true,
+   "tag": "fork-v0.6.0"
+  },
+  {
+   "date": "2026-11-24",
+   "files": [
+    {
+     "digest": "sha256:9c38beece08dda62b7401ea84b1870a2ba6ba15f82c51d47a2215e4d7a1ec44c",
+     "name": "LookLab-windows-x64.exe",
+     "size": 14021120
+    },
+    {
+     "digest": "sha256:30f84bc96a6a610089095db1bd3b3c224f1c56d64a8e0df0405219df6ace65b4",
+     "name": "LookLab_0.2.0_x64-setup.exe",
+     "size": 7323464
+    },
+    {
+     "digest": "sha256:4d8cf8c4ae91f7da908122da81df57c81cf30bfb73c62650bde9764a8bb74675",
+     "name": "nostalgia-v0.2.0.zip",
+     "size": 311642
+    },
+    {
+     "digest": "sha256:62020f807c3fbdfd01ed12d4d83486b2e97d9fdf14db3f0a8bcb8bb97a7cd211",
+     "name": "SHA256SUMS",
+     "size": 87
+    }
+   ],
+   "prerelease": true,
+   "tag": "fork-v0.2.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.sengokucola-nostalgia-om",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "f11368ccab19086572b019701da4db9d14cbae21",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.8.0"
+  },
+  {
+   "commit": "deee537088b3f089dfd45997c7faf2fe6dd9c559",
+   "date": "2026-12-05",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.1"
+  },
+  {
+   "commit": "9f44dd79a99a3ffed4da5fd1dab3e4a735493a5e",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.0"
+  },
+  {
+   "commit": "1c3aa4d2933bf6bb8c1a9661278f82e33f06f8bf",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-24",
+   "name": "v0.6.1"
+  },
+  {
+   "commit": "6c53e9b07139196ab00ff34d82b22015949d6357",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-24",
+   "name": "fork-v0.6.0"
+  },
+  {
+   "commit": "21c15336457a3545b48f728ec5d9e5277f615bce",
+   "date": "2026-11-24",
+   "first_seen": "2026-12-24",
+   "name": "fork-v0.2.0"
+  }
+ ]
+}

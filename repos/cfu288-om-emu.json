@@ -1,0 +1,19 @@
+{
+ "branches": [
+  "dcache-model",
+  "e101",
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "cfu288/om-emu",
+ "head": "0819080133f6ca7edd455dfdfa209bd9eed291cc",
+ "head_date": "2026-11-14",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.cfu288-om-emu",
+ "schema_version": 1,
+ "tags": []
+}

@@ -1,0 +1,143 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "bk2gf59w5d-ui/em1x-mod",
+ "head": "e8a4dfa0d0b217bbe4f19c3b448e62b775ee0de4",
+ "head_date": "2026-12-13",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-13",
+   "files": [
+    {
+     "digest": "sha256:46bebe0a3982f3578c89e7f8e8457f56fa6f70b11dab365c4fae309d13944a6d",
+     "name": "EM1X-QLUT048-3to2-XPan-Patch-v2.3.0.zip",
+     "size": 75304
+    },
+    {
+     "digest": "sha256:2204df0cc452d1b19d5cb672133dc1918ad5dc672ae660b2c888fe45729b268f",
+     "name": "QLU40.BIN",
+     "size": 41808
+    },
+    {
+     "digest": "sha256:2204df0cc452d1b19d5cb672133dc1918ad5dc672ae660b2c888fe45729b268f",
+     "name": "QLU41.BIN",
+     "size": 41808
+    },
+    {
+     "digest": "sha256:d1ec5dc9999428bf97e628cb1f0456dd897157a592fc8cd541887812342abff1",
+     "name": "qlut048_3to2_xpan_from_stage13.json",
+     "size": 92095
+    },
+    {
+     "digest": "sha256:39d67487588d265a4459bf9f0606a696da9ff09d65029e28dbbbddcb5a801441",
+     "name": "SHA256SUMS.txt",
+     "size": 364
+    }
+   ],
+   "prerelease": false,
+   "tag": "v2.3.0"
+  },
+  {
+   "date": "2026-12-04",
+   "files": [
+    {
+     "digest": "sha256:3ff6d55bc3459c091b3f1ea5410bd178c670694952f37b867f5e1a35ea96fa11",
+     "name": "EM1X-XPan-LVSize240-Patch-v2.2.0.zip",
+     "size": 6618
+    },
+    {
+     "digest": "sha256:044dca76a5744181139d9248826d01d2b9d0764ae89913110f19bc518fd3eb15",
+     "name": "lvsize240_from_stage13.json",
+     "size": 13100
+    },
+    {
+     "digest": "sha256:26c97f1af7d1d75ee46cd8400d6c7457b348411d8cbb0dcc9c9d542852f970c0",
+     "name": "SHA256SUMS.txt",
+     "size": 197
+    }
+   ],
+   "prerelease": false,
+   "tag": "v2.2.0"
+  },
+  {
+   "date": "2026-12-02",
+   "files": [
+    {
+     "digest": "sha256:4d01556b7bbaadab494ea1967752e394311305c3696791c5c0267db412327164",
+     "name": "EM1X-Stage13-Builder-v2.1.0.zip",
+     "size": 23686
+    },
+    {
+     "digest": "sha256:5dcdef19d3129445a82a4755450cdccd31bfaf1b0ab8c0c884604b4f21d66490",
+     "name": "EM1X-Stage13-Builder.exe",
+     "size": 9522015
+    }
+   ],
+   "prerelease": false,
+   "tag": "v2.1.0"
+  },
+  {
+   "date": "2026-12-02",
+   "files": [],
+   "prerelease": false,
+   "tag": "v2.0.0"
+  },
+  {
+   "date": "2026-11-21",
+   "files": [
+    {
+     "digest": "sha256:12b6509d1af158b9a4dcf42320217487de35c2628f839577916db515a74b2bd3",
+     "name": "em1x-mod-v1.0.0-source.zip",
+     "size": 14775
+    },
+    {
+     "digest": "sha256:002efff1e28c592bac93434b2fdb2eda0967dc0fa92ff18e0802dc704a9694bd",
+     "name": "em1x_v2400_patch.json",
+     "size": 775
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.bk2gf59w5d-ui-em1x-mod",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "e8a4dfa0d0b217bbe4f19c3b448e62b775ee0de4",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-24",
+   "name": "v2.3.0"
+  },
+  {
+   "commit": "5f67ad831c0687ec13f8db6192bcc811f1b532b8",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-24",
+   "name": "v2.2.0"
+  },
+  {
+   "commit": "2dc9fc505fba4ffc33b2a64faf11be15693e7871",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-24",
+   "name": "v2.1.0"
+  },
+  {
+   "commit": "0fa3cd74c4b8988f8cb556c1d4fd1a9b89570faa",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-24",
+   "name": "v2.0.0"
+  },
+  {
+   "commit": "c4a08833de00082a88fe6272374b9e52218d9556",
+   "date": "2026-11-21",
+   "first_seen": "2026-12-24",
+   "name": "v1.0.0"
+  }
+ ]
+}

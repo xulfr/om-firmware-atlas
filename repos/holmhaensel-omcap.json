@@ -1,0 +1,367 @@
+{
+ "branches": [
+  "ci/main",
+  "claude/project-thread-0fowuw",
+  "claude/project-thread-4qwzve",
+  "claude/project-thread-6lb5le",
+  "claude/project-thread-78cyae",
+  "claude/project-thread-b0perw",
+  "claude/project-thread-byxuv7",
+  "claude/project-thread-e3uraj",
+  "claude/project-thread-hkd7ov",
+  "claude/project-thread-np26zm",
+  "claude/project-thread-x2l4xk",
+  "figma/capture-interface-redesign",
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "HolmHaensel/omcap",
+ "head": "998f929ca70155c77b6773f68e927ced15ea9712",
+ "head_date": "2026-12-21",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-16",
+   "files": [
+    {
+     "digest": "sha256:98ec012f464c378ff683bd89880da2600cdb5b10665b798df450491ad1792ac0",
+     "name": "omcap-0.11.0.zip",
+     "size": 1204798
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.11.0"
+  },
+  {
+   "date": "2026-12-11",
+   "files": [
+    {
+     "digest": "sha256:5e40d820a41674b886426e8d9b26b19f36171f11e6893d0caa7644f062d39df3",
+     "name": "film-looks-bw.jpg",
+     "size": 52389
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.10.0"
+  },
+  {
+   "date": "2026-12-06",
+   "files": [
+    {
+     "digest": "sha256:68f37b18946d8b1ea9af0e1ef6f18ac0544176d841f07c27bfdc4e9aa11949ec",
+     "name": "ai-denoise.jpg",
+     "size": 42089
+    },
+    {
+     "digest": "sha256:2974e83214c994a5313bb349f015f1c90170751ff317218c9769bb578f7e0185",
+     "name": "color-creator-wheel.jpg",
+     "size": 54108
+    },
+    {
+     "digest": "sha256:a877c5c7abf280925f362c42080a84af4c583fafe6ebff9cf58c93b12d558342",
+     "name": "hsl-color-wheel.jpg",
+     "size": 51991
+    },
+    {
+     "digest": "sha256:408a6ff3a5950ba34d6938da125465c775ecc39e233a068355b6ce61d76035de",
+     "name": "hsl-wheel-only.png",
+     "size": 284465
+    },
+    {
+     "digest": "sha256:f6ae01c12b153ab2640beb835c6f26d356421c4e52fa97958bc555bd2b39306f",
+     "name": "live-view-art-filter.jpg",
+     "size": 57337
+    },
+    {
+     "digest": "sha256:6b7471e1375c1cccda7f8ed95146d287e9e3373bc97b9fdd5b2dc09ba7e5edd5",
+     "name": "looks-and-hsl.jpg",
+     "size": 49150
+    },
+    {
+     "digest": "sha256:50b63122c576a066028c63375b943e5340b5796311ad3289dea13446f64d1e88",
+     "name": "partial-color-wheel.jpg",
+     "size": 52959
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.9.0"
+  },
+  {
+   "date": "2026-12-06",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.8.2"
+  },
+  {
+   "date": "2026-11-25",
+   "files": [
+    {
+     "digest": "sha256:29f27faccfa1641ae569f7ffd51c19bc2796eb14b25a102cf93ea1df13151df6",
+     "name": "em1-capture-0.8.1.zip",
+     "size": 706993
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.8.1"
+  },
+  {
+   "date": "2026-11-23",
+   "files": [
+    {
+     "digest": "sha256:db26d7b24b2083a1c0b07ed0b052b3bdb4a1c2ab36eb383b3d5d7794eea3fe73",
+     "name": "em1-capture-0.8.0.zip",
+     "size": 601460
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.8.0"
+  },
+  {
+   "date": "2026-11-22",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.7.9"
+  },
+  {
+   "date": "2026-11-21",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.7.8"
+  },
+  {
+   "date": "2026-11-15",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.7.7"
+  },
+  {
+   "date": "2026-11-14",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.7.6"
+  },
+  {
+   "date": "2026-11-14",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.7.5"
+  },
+  {
+   "date": "2026-11-14",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.7.4"
+  },
+  {
+   "date": "2026-11-14",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.7.3"
+  },
+  {
+   "date": "2026-11-14",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.7.2"
+  },
+  {
+   "date": "2026-11-14",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.7.1"
+  },
+  {
+   "date": "2026-11-13",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.7.0"
+  },
+  {
+   "date": "2026-11-13",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.6.0"
+  },
+  {
+   "date": "2026-11-12",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.5.0"
+  },
+  {
+   "date": "2026-11-11",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.4.0"
+  },
+  {
+   "date": "2026-11-11",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.3.0"
+  },
+  {
+   "date": "2026-11-10",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.2.1"
+  },
+  {
+   "date": "2026-11-09",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.2.0"
+  },
+  {
+   "date": "2026-11-08",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.holmhaensel-omcap",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "9604293544bb03e16e66e6417a3202660d0e759d",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-24",
+   "name": "v0.11.0"
+  },
+  {
+   "commit": "b72860d20c4a2efcd2e9838790cdcb188ca6d9bd",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-24",
+   "name": "v0.10.0"
+  },
+  {
+   "commit": "a4e2b536985f0f2316656badc1720cae918a4e8a",
+   "date": "2026-12-06",
+   "first_seen": "2026-12-24",
+   "name": "v0.9.0"
+  },
+  {
+   "commit": "1f5b2393a010c63f3f8b61c2b77bc28bec436b55",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-24",
+   "name": "v0.8.2"
+  },
+  {
+   "commit": "9be94bc56c26b5cb6b62ef761eaa89f87fe44bdb",
+   "date": "2026-11-26",
+   "first_seen": "2026-12-24",
+   "name": "v0.8.1"
+  },
+  {
+   "commit": "f1df38793b5882f6110003ce5fc7d0205bc28df9",
+   "date": "2026-11-24",
+   "first_seen": "2026-12-24",
+   "name": "v0.8.0"
+  },
+  {
+   "commit": "4e028598aef09f1d3763fbf1a549be23b86cb3bf",
+   "date": "2026-11-22",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.9"
+  },
+  {
+   "commit": "82305737970e0d24580edcad146abf7538648d7e",
+   "date": "2026-11-21",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.8"
+  },
+  {
+   "commit": "bf35ebae2dc3d61d1b71b094fd9ef4251bfe91f3",
+   "date": "2026-11-15",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.7"
+  },
+  {
+   "commit": "4b38b3d000cc6a8ab044411e5938ea1962a4f232",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.6"
+  },
+  {
+   "commit": "4b073574664bf1d403287ae48d3dffcfe8143ba8",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.5"
+  },
+  {
+   "commit": "863628b86fec5d983917c8f5857ac01d2b0c0e82",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.4"
+  },
+  {
+   "commit": "91ef344cea4f2f00d4306fdb78ccc67a21e3171c",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.3"
+  },
+  {
+   "commit": "560ab92c630042e84437b721fc22de99df1baae1",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.2"
+  },
+  {
+   "commit": "5d373813cbec39cd4a3ed8793b73cb1c0e3000d1",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.1"
+  },
+  {
+   "commit": "1e53e863b282440d0345cd7309ed63a226791035",
+   "date": "2026-11-14",
+   "first_seen": "2026-12-24",
+   "name": "v0.7.0"
+  },
+  {
+   "commit": "1a24ff782bec8ae7a28e93f2b877447099008674",
+   "date": "2026-11-13",
+   "first_seen": "2026-12-24",
+   "name": "v0.6.0"
+  },
+  {
+   "commit": "a36ca0124b19ed53a1579a4a6885bdc7a1de75f2",
+   "date": "2026-11-12",
+   "first_seen": "2026-12-24",
+   "name": "v0.5.0"
+  },
+  {
+   "commit": "a51314680a69bc2f8ded97d4f8e1a2969527d6f6",
+   "date": "2026-11-11",
+   "first_seen": "2026-12-24",
+   "name": "v0.4.0"
+  },
+  {
+   "commit": "d92080f3298e2ae3c23ca7fb76e410e5dcc78b23",
+   "date": "2026-11-11",
+   "first_seen": "2026-12-24",
+   "name": "v0.3.0"
+  },
+  {
+   "commit": "4b08b2650799d948d633ab8a5a875539d977095d",
+   "date": "2026-11-10",
+   "first_seen": "2026-12-24",
+   "name": "v0.2.1"
+  },
+  {
+   "commit": "2d07cfce30cf4aeded20923bff36bd4f2d45834e",
+   "date": "2026-11-09",
+   "first_seen": "2026-12-24",
+   "name": "v0.2.0"
+  },
+  {
+   "commit": "6316ab56b472978940eeb77ea4a1d836d685a557",
+   "date": "2026-11-08",
+   "first_seen": "2026-12-24",
+   "name": "v0.1.0"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "joergmlpts/olympus-wifi",
+ "head": "ba80d0fd246cf39aa6a154fb31d269bb008f7214",
+ "head_date": "2026-11-10",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.joergmlpts-olympus-wifi",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "ba80d0fd246cf39aa6a154fb31d269bb008f7214",
+   "date": "2026-11-10",
+   "first_seen": "2026-12-24",
+   "name": "v1.0.2"
+  },
+  {
+   "commit": "364dfcd1d8b12ead9d27dd9837463976e2a068fe",
+   "date": "2026-02-26",
+   "first_seen": "2026-12-24",
+   "name": "v1.0.1"
+  },
+  {
+   "commit": "89b47f7a44382dfb1dacc64411471c3743decd6f",
+   "date": "2025-10-26",
+   "first_seen": "2026-12-24",
+   "name": "v1.0.0"
+  },
+  {
+   "commit": "980ccd501559bc43f48198b572b1aeb8366b973b",
+   "date": "2024-12-31",
+   "first_seen": "2026-12-24",
+   "name": "v0.9.3"
+  },
+  {
+   "commit": "e393483eb3b46a77b897e4393da285bdf7dbfb9a",
+   "date": "2023-11-27",
+   "first_seen": "2026-12-24",
+   "name": "v0.9.1"
+  },
+  {
+   "commit": "cf36334c69fbecdbcd5b63e5da50f41397ed1abc",
+   "date": "2023-09-24",
+   "first_seen": "2026-12-24",
+   "name": "v0.9.0"
+  },
+  {
+   "commit": "1feb93302da740aa30f9710f7c40a5110560c424",
+   "date": "2023-09-24",
+   "first_seen": "2026-12-24",
+   "name": "pre-PyPI"
+  }
+ ]
+}

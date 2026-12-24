@@ -1,0 +1,19 @@
+{
+ "branches": [
+  "archive/om3-af-research",
+  "main",
+  "research/om3-af-profiles"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "tsmkirby/oly_fw_analysis",
+ "head": "d565cb664d3bc37f883f844a3a0c9620efe018e4",
+ "head_date": "2026-11-14",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.tsmkirby-oly-fw-analysis",
+ "schema_version": 1,
+ "tags": []
+}

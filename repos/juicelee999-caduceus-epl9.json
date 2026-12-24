@@ -1,0 +1,138 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "JuiceLee999/caduceus-epl9",
+ "head": "9556da69d440940735dc11ff91838ebaf94f99d2",
+ "head_date": "2026-11-08",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.juicelee999-caduceus-epl9",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "cde9ee54f91d874a2d0eaca5189665d24dc7677f",
+   "date": "2026-11-08",
+   "first_seen": "2026-12-24",
+   "name": "v0.29a"
+  },
+  {
+   "commit": "d5ff5a5830b25c04b94aef0433e5a833b85b48a9",
+   "date": "2026-11-07",
+   "first_seen": "2026-12-24",
+   "name": "v0.29"
+  },
+  {
+   "commit": "4ed84fdac3f44b11507cb1ddc996fcc9fb0eac3f",
+   "date": "2026-11-07",
+   "first_seen": "2026-12-24",
+   "name": "v0.28"
+  },
+  {
+   "commit": "13657058ebbde8fd9c547ba9b675fc93f4d8bbf1",
+   "date": "2026-11-07",
+   "first_seen": "2026-12-24",
+   "name": "v0.27"
+  },
+  {
+   "commit": "998cfe7a9a799cf80fda4d982fb3cf7e683ed3c5",
+   "date": "2026-11-07",
+   "first_seen": "2026-12-24",
+   "name": "v0.26"
+  },
+  {
+   "commit": "7b4276000c200caa3fa67a1d8120f28f67630570",
+   "date": "2026-11-06",
+   "first_seen": "2026-12-24",
+   "name": "v0.25"
+  },
+  {
+   "commit": "10f6e69dbb5e2a15154588350a982cbe3f5f4941",
+   "date": "2026-11-05",
+   "first_seen": "2026-12-24",
+   "name": "v0.24"
+  },
+  {
+   "commit": "faf3375b7203150ca04f434de5b76e9f5790d2ae",
+   "date": "2026-11-05",
+   "first_seen": "2026-12-24",
+   "name": "v0.23"
+  },
+  {
+   "commit": "bafe9dd3de65944f2ed340cf56e1f068bf55e04f",
+   "date": "2026-11-03",
+   "first_seen": "2026-12-24",
+   "name": "v0.22"
+  },
+  {
+   "commit": "e8b84ada76e3f3f162ad494d1e60adda3b8815b9",
+   "date": "2026-11-03",
+   "first_seen": "2026-12-24",
+   "name": "v0.21"
+  },
+  {
+   "commit": "7d42c1f258737b7196c6b17cec5d643b5080ece6",
+   "date": "2026-11-02",
+   "first_seen": "2026-12-24",
+   "name": "v0.20"
+  },
+  {
+   "commit": "d104f568562920a740c0f258095b4f152e3dc127",
+   "date": "2026-11-02",
+   "first_seen": "2026-12-24",
+   "name": "v0.19"
+  },
+  {
+   "commit": "1c4b5a753945199bbcba82e0d77d13a3477f328a",
+   "date": "2026-11-02",
+   "first_seen": "2026-12-24",
+   "name": "v0.18"
+  },
+  {
+   "commit": "9c7d01ab7cfbdf2c29d455db050f166a8fd78a88",
+   "date": "2026-11-02",
+   "first_seen": "2026-12-24",
+   "name": "v0.16"
+  },
+  {
+   "commit": "25d88b544fb951322c9db86c2e821cb63c19a0fd",
+   "date": "2026-11-02",
+   "first_seen": "2026-12-24",
+   "name": "v0.15"
+  },
+  {
+   "commit": "a2fc9b27804a0199ddb2f1179addaab77e6b93d1",
+   "date": "2026-11-01",
+   "first_seen": "2026-12-24",
+   "name": "v0.6"
+  },
+  {
+   "commit": "b91a101273555d07b3d204caed7051f789b70e7e",
+   "date": "2026-11-01",
+   "first_seen": "2026-12-24",
+   "name": "v0.5"
+  },
+  {
+   "commit": "61e3358af83d3877b3cddbd4d36a8d6058169eff",
+   "date": "2026-11-01",
+   "first_seen": "2026-12-24",
+   "name": "v0.4"
+  },
+  {
+   "commit": "e7fafe054f549685f1620e67c238d462a79f3eda",
+   "date": "2026-11-01",
+   "first_seen": "2026-12-24",
+   "name": "v0.3"
+  },
+  {
+   "commit": "f9dc5d99fb1ecfad51dc26a37f4c0907d3f5f4e1",
+   "date": "2026-11-01",
+   "first_seen": "2026-12-24",
+   "name": "v0.1"
+  }
+ ]
+}

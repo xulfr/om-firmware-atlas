@@ -1,0 +1,226 @@
+{
+ "branches": [
+  "EP7",
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "JDui/oly_fw_analysis_ep7",
+ "head": "3cac38c576f45b35c4f907548c4618d45d8d63a7",
+ "head_date": "2026-12-12",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-12",
+   "files": [
+    {
+     "digest": "sha256:a3cda16626b098fba40b96bca2c433067d91f66f08adbb7204cbb43e2568d9bf",
+     "name": "delivery-check.json",
+     "size": 350
+    },
+    {
+     "digest": "sha256:8f7ce3523001f1118466af973cebcd3143d9f865c642adc18e1ca2d75ad1607b",
+     "name": "EP7HSL-052-EXPERIMENTAL-SD.zip",
+     "size": 82784195
+    }
+   ],
+   "prerelease": false,
+   "tag": "ep7hsl-052"
+  },
+  {
+   "date": "2026-12-08",
+   "files": [
+    {
+     "digest": "sha256:c74a2c02133bd48800d7f4769ab742891ce6d55957b1bdd67e38371a3cfb6e99",
+     "name": "delivery-check.json",
+     "size": 392
+    },
+    {
+     "digest": "sha256:6ee8f37a9974fb62d41f82539cfbe1bd5f69735882a2cbb1e082af121552a8e4",
+     "name": "EP7HSL-049-EXPERIMENTAL-SD.zip",
+     "size": 82783556
+    }
+   ],
+   "prerelease": false,
+   "tag": "ep7hsl-049"
+  },
+  {
+   "date": "2026-12-07",
+   "files": [
+    {
+     "digest": "sha256:ff1178e5495b5bce67c83807a08cb8e815244a5410de6084bf7504248c1fe14f",
+     "name": "delivery-check.json",
+     "size": 392
+    },
+    {
+     "digest": "sha256:1ad236cd7aa99a83ba39e4eea0ef6fd8db526d4306f1af8a14d225611930327e",
+     "name": "EP7HSL-046-EXPERIMENTAL-SD.zip",
+     "size": 82767485
+    }
+   ],
+   "prerelease": false,
+   "tag": "ep7hsl-046"
+  },
+  {
+   "date": "2026-11-28",
+   "files": [
+    {
+     "digest": "sha256:2e9fff967cb2941ff363c3c07fd8cd0ba3fb958795a7051b4913e105cb25686d",
+     "name": "delivery-check.json",
+     "size": 392
+    },
+    {
+     "digest": "sha256:73431d6ee3a9e7b6fbc57979373d38875cd30dfcd6ed783db67d0ec725226afd",
+     "name": "EP7HSL-033-EXPERIMENTAL-SD.zip",
+     "size": 82753336
+    }
+   ],
+   "prerelease": false,
+   "tag": "ep7hsl-033"
+  },
+  {
+   "date": "2026-11-08",
+   "files": [
+    {
+     "digest": "sha256:67edb894f29414e644e4861d5569b8f0fecf47c4ee833c3683e65ec44ad2e3c1",
+     "name": "delivery-check.json",
+     "size": 444
+    },
+    {
+     "digest": "sha256:1b9b17cc30505c1848c84ecb1895ac720f4443d979dc05fdda7a717bfc8093d0",
+     "name": "EP7HSL-032-EXPERIMENTAL-SD.zip",
+     "size": 82751656
+    }
+   ],
+   "prerelease": false,
+   "tag": "ep7hsl-032"
+  },
+  {
+   "date": "2026-11-08",
+   "files": [
+    {
+     "digest": "sha256:c1c931f06d7215b1b3f59793d61b22be7c30094f190aa285c7b612d947fddb26",
+     "name": "delivery-check.json",
+     "size": 393
+    },
+    {
+     "digest": "sha256:e50fa3f1ca6dfc90eb84b346a406df220d4872e022d2e6368abe1bb3538bea4e",
+     "name": "EP7HSL-023-EXPERIMENTAL-SD.zip",
+     "size": 82752118
+    },
+    {
+     "digest": "sha256:c66e81314de8204467da2fcf5778d36152dc63e9492f2421645f3c76b6c55679",
+     "name": "README.md",
+     "size": 14937
+    }
+   ],
+   "prerelease": true,
+   "tag": "ep7hsl-023"
+  },
+  {
+   "date": "2026-11-07",
+   "files": [
+    {
+     "digest": "sha256:b41a295bf7fa2d1a2a6c00831b1fb797e6ed8c367acb002e0616921f85681f06",
+     "name": "delivery-check.json",
+     "size": 495
+    },
+    {
+     "digest": "sha256:8ab706f147f0f3887a4809def7aa79b0efec8f48260a629bd4a6e0f41b79c5e8",
+     "name": "EP7HSL-015-EXPERIMENTAL-SD.zip",
+     "size": 82747524
+    }
+   ],
+   "prerelease": true,
+   "tag": "ep7hsl-015"
+  },
+  {
+   "date": "2026-11-02",
+   "files": [
+    {
+     "digest": "sha256:00e3d0ef1ca7fceb4a293364b39eeebb0966329256f74b53411f88f99081738c",
+     "name": "delivery-check.json",
+     "size": 680
+    },
+    {
+     "digest": "sha256:caf5f48e5eb06f49f7322a8f5a78ab38342bf3b544ff18ab4cf7ff202750b6c0",
+     "name": "EP7HSL-014-EXPERIMENTAL-SD.zip",
+     "size": 79082111
+    },
+    {
+     "digest": "sha256:bb653612a6c0f06c8306d1d2b67facd0e57ccf091e95e1ee0291de8c8e8cb9f8",
+     "name": "README.md",
+     "size": 9959
+    }
+   ],
+   "prerelease": true,
+   "tag": "ep7hsl-014"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.jdui-oly-fw-analysis-ep7",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "3cac38c576f45b35c4f907548c4618d45d8d63a7",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-24",
+   "name": "ep7hsl-052"
+  },
+  {
+   "commit": "46e3059efc4bb317c108c52aa4c98a9a0242ca58",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-24",
+   "name": "ep7hsl-049"
+  },
+  {
+   "commit": "cf94df4dade354395a7c609e8900c91451b81a2e",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-24",
+   "name": "ep7hsl-046"
+  },
+  {
+   "commit": "3e6ed11e8205c396c70005a82af02baaf93e06cd",
+   "date": "2026-11-28",
+   "first_seen": "2026-12-24",
+   "name": "ep7hsl-033"
+  },
+  {
+   "commit": "fa4e8a417588e6f518feacecbe7d516d08f75b6e",
+   "date": "2026-11-08",
+   "first_seen": "2026-12-24",
+   "name": "ep7hsl-032"
+  },
+  {
+   "commit": "97132c985036d35fc331d1e1e6842155f2c14324",
+   "date": "2026-11-08",
+   "first_seen": "2026-12-24",
+   "name": "ep7hsl-023"
+  },
+  {
+   "commit": "370e2e7befcf05b577f90bcf4213a370c8a0bc95",
+   "date": "2026-11-07",
+   "first_seen": "2026-12-24",
+   "name": "ep7hsl-015"
+  },
+  {
+   "commit": "85bed65506e7654e8f81f4d63e79337e285fd3d2",
+   "date": "2026-11-02",
+   "first_seen": "2026-12-24",
+   "name": "ep7hsl-014"
+  },
+  {
+   "commit": "5ebe1cb0f5139399237675220486f3c78822661f",
+   "date": "2026-10-18",
+   "first_seen": "2026-12-24",
+   "name": "alpha-20261017"
+  },
+  {
+   "commit": "f34f8cb64b0be4d4b54a5098fea608fc71203d79",
+   "date": "2026-10-18",
+   "first_seen": "2026-12-24",
+   "name": "alpha-20261013"
+  }
+ ]
+}

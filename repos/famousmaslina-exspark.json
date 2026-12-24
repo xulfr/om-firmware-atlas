@@ -1,0 +1,415 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "FamousMaslina/EXSpark",
+ "head": "4aa66d58577358882a8cef855ef90301dca77667",
+ "head_date": "2026-12-23",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-23",
+   "files": [
+    {
+     "digest": "sha256:6ccefcb699031dce392429eb6f9e948ae81fe8e38db0859fc4640de675fea47e",
+     "name": "CORE.BIN",
+     "size": 50784
+    },
+    {
+     "digest": "sha256:8ab3617aefe0255f821388f38ce9f28186081884d223213e0e53489d52694606",
+     "name": "firmware.bin",
+     "size": 950156
+    }
+   ],
+   "prerelease": true,
+   "tag": "fw-v3.2-rc2-core-v1.2-rc2-b3"
+  },
+  {
+   "date": "2026-12-21",
+   "files": [
+    {
+     "digest": "sha256:717e37d60110ee2c826f79d691d553b5cbcf2ef051d917e7380d7a00eef5568d",
+     "name": "C2-2.5s.JPG",
+     "size": 297646
+    },
+    {
+     "digest": "sha256:e98987ddedf16cb65811eb49f4544d7396dcf45dc96163e2b9b05afdd97f2e19",
+     "name": "C2-2s.JPG",
+     "size": 278096
+    },
+    {
+     "digest": "sha256:628d68c40b90216992fcb0582e955e2b9e3560e9d4da40c6d0f09d59d8c48e3c",
+     "name": "C2-3.2s.JPG",
+     "size": 327139
+    },
+    {
+     "digest": "sha256:be2eded8154e879357c6537b519143a0296c1cd64df6fd7e5e727349f8759377",
+     "name": "C2-4s.JPG",
+     "size": 355247
+    },
+    {
+     "digest": "sha256:f4aa490a4482e5a95fbb0e25332fdd7e15728a2dc661ad4b285486103ce1d345",
+     "name": "CORE.BIN",
+     "size": 42960
+    },
+    {
+     "digest": "sha256:d40ca995facaceadb7b01aab3c2cf18bfb9b7f1d2b336cd32167ee794d2fa4d0",
+     "name": "firmware.bin",
+     "size": 950156
+    }
+   ],
+   "prerelease": true,
+   "tag": "fw-v3.2-rc1-core-v1.2-rc1"
+  },
+  {
+   "date": "2026-12-20",
+   "files": [
+    {
+     "digest": "sha256:bb9af76454da753e3ede9570188961c73d7e3d8bb9dd343e681bebe21746043a",
+     "name": "CORE.BIN",
+     "size": 39588
+    },
+    {
+     "digest": "sha256:9957b062175d8c4671c94ef0834c18f51d148faa4977ba3f14f094ae908e9442",
+     "name": "firmware.bin",
+     "size": 950156
+    }
+   ],
+   "prerelease": false,
+   "tag": "fw-v3.1-core-v1.1"
+  },
+  {
+   "date": "2026-12-19",
+   "files": [
+    {
+     "digest": "sha256:c26010cd3fade03beeaa85b4b935a0775a3d42c28662ad847733954f01de6725",
+     "name": "CORE.BIN",
+     "size": 7580
+    },
+    {
+     "digest": "sha256:77ce9839bc0e428dc728da8611a647361735abbf21a9b8032430ac6d73bfaf46",
+     "name": "firmware.bin",
+     "size": 950156
+    }
+   ],
+   "prerelease": false,
+   "tag": "fw-v3.0.1-core-v1.0.1"
+  },
+  {
+   "date": "2026-12-19",
+   "files": [
+    {
+     "digest": "sha256:e95913bd807d7d42c98cd166957107fce4764e76ebb4be069cf78a1e99b8e97c",
+     "name": "BOOT.INI",
+     "size": 21
+    },
+    {
+     "digest": "sha256:7ea8c468836ee62713f3078a80b779dc7188796098650e7db6cc7c9737df36e9",
+     "name": "CORE.BIN",
+     "size": 7416
+    },
+    {
+     "digest": "sha256:7746a1b36bf7248382afcf4a916643de2139a76a3477cc374752aeda5b60f92f",
+     "name": "EXSpark-Firmware-V3.0-Core-V1.0.zip",
+     "size": 909928
+    },
+    {
+     "digest": "sha256:f34c2b8a117a173ef0f7259e090377cb1000353a078173c61561f5381ecf1223",
+     "name": "firmware.bin",
+     "size": 950156
+    },
+    {
+     "digest": "sha256:77268909d2a5283734b392180dcc5979be458c05926b3b9e6e4c132ff9b2580d",
+     "name": "SHA256SUMS.txt",
+     "size": 331
+    }
+   ],
+   "prerelease": false,
+   "tag": "fw-v3.0-core-v1.0"
+  },
+  {
+   "date": "2026-12-16",
+   "files": [
+    {
+     "digest": "sha256:e95913bd807d7d42c98cd166957107fce4764e76ebb4be069cf78a1e99b8e97c",
+     "name": "BOOT.INI",
+     "size": 21
+    },
+    {
+     "digest": "sha256:d01e4b7beb62dbc4a7d681c990b46edf4616ff00f69fec41cacdc69ba44044e4",
+     "name": "CORE.BIN",
+     "size": 15108
+    },
+    {
+     "digest": "sha256:0069201ed65e6ba85516197eec917f6be80b0a15defba82221c2880dc33e00fc",
+     "name": "EXSpark-Firmware-V2.4-Core-V0.11.zip",
+     "size": 962233
+    },
+    {
+     "digest": "sha256:ae81dfd30106fbbfa2503ebb6a45fc7461cb43d8ad7462b41f8abf4cfd15000d",
+     "name": "firmware.bin",
+     "size": 950156
+    },
+    {
+     "digest": "sha256:25a0fbd8a5f5ae109fe9eb64e368b9b142b36ae8f3c4f848470f896dfb48b843",
+     "name": "SHA256SUMS.txt",
+     "size": 332
+    }
+   ],
+   "prerelease": false,
+   "tag": "fw-v2.4-core-v0.11"
+  },
+  {
+   "date": "2026-12-15",
+   "files": [
+    {
+     "digest": "sha256:e95913bd807d7d42c98cd166957107fce4764e76ebb4be069cf78a1e99b8e97c",
+     "name": "BOOT.INI",
+     "size": 21
+    },
+    {
+     "digest": "sha256:1bff7529fc05b9026ce1400dd004db828f0d9cda12955078895134408a55fe3a",
+     "name": "CORE.BIN",
+     "size": 14868
+    },
+    {
+     "digest": "sha256:ec582699076c9c31916722d852997fc120dc00b67ccc2ecf01a696c7045c521a",
+     "name": "EXSpark-Firmware-V2.3-Build3-Core-V0.10.zip",
+     "size": 3003001
+    },
+    {
+     "digest": "sha256:95156a8011110310663c668923d7d369f7e8f8a40d8043e5c287cb9774e81e5a",
+     "name": "firmware.bin",
+     "size": 950156
+    },
+    {
+     "digest": "sha256:cf7a7998b7b2e5980394b5aee6f57b10ca88e8c1690127eb5ac362d0cdffb9ea",
+     "name": "SHA256SUMS.txt",
+     "size": 339
+    }
+   ],
+   "prerelease": false,
+   "tag": "fw-v2.3-build3-core-v0.10"
+  },
+  {
+   "date": "2026-12-14",
+   "files": [
+    {
+     "digest": "sha256:e95913bd807d7d42c98cd166957107fce4764e76ebb4be069cf78a1e99b8e97c",
+     "name": "BOOT.INI",
+     "size": 21
+    },
+    {
+     "digest": "sha256:73642f708ccc02b1ff1634e620cb29110a533843bea1262259c14c3e98ae0cd1",
+     "name": "CORE.BIN",
+     "size": 11528
+    },
+    {
+     "digest": "sha256:442635e374e934234f73d00cc8cbccc85613bc864004d5889bbb56f428af66f5",
+     "name": "EXSpark-Firmware-V2.2-Build1-Core-V0.8.zip",
+     "size": 856544
+    },
+    {
+     "digest": "sha256:c91a58cca18035b014dafd5fc1286c7283e453cfdf1e1c9ae9b00a7b09298326",
+     "name": "firmware.bin",
+     "size": 950156
+    },
+    {
+     "digest": "sha256:386920fc0154ce0140f72d8504b773117f6d15e588026f2f830a0f3a812a7ed8",
+     "name": "SHA256SUMS.txt",
+     "size": 338
+    }
+   ],
+   "prerelease": false,
+   "tag": "fw-v2.2-build1-core-v0.8"
+  },
+  {
+   "date": "2026-12-11",
+   "files": [
+    {
+     "digest": "sha256:796618c3092f5d23f864e5d5463fcd096a4b873fd9b9dc150ee70b1a846e4a2d",
+     "name": "CORE.BIN",
+     "size": 9168
+    },
+    {
+     "digest": "sha256:9ad5bc15a9844ac72f166c720c9a31412f926df20d372370c87fd6bd11830c91",
+     "name": "EXSPARK-CORE-V0.2.2.zip",
+     "size": 156336
+    },
+    {
+     "digest": "sha256:1ebc946c6befa1081b2034dbbf889e3e07976756b75c42a5c7def872aaeb96b8",
+     "name": "EXSpark-Firmware-V1.4.2-Core-V0.2.2.zip",
+     "size": 1227352
+    },
+    {
+     "digest": "sha256:0420b910b34e5e4fd807c2eac7ac5f73d958cca29e203fea34c3a656a6056070",
+     "name": "firmware.bin",
+     "size": 950156
+    },
+    {
+     "digest": "sha256:f63e594584d5327bd8c2ddf24d901fea4486071201d5f08edaa865d733c1c85b",
+     "name": "P7100009.JPG",
+     "size": 372037
+    },
+    {
+     "digest": "sha256:a4c0a9f93c6264b81ae6e39e00b874ad2139e8bcb2ba08855cc7c2d5cb55f29b",
+     "name": "SHA256SUMS.txt",
+     "size": 434
+    }
+   ],
+   "prerelease": false,
+   "tag": "fw-v1.4.2-core-v0.2.2"
+  },
+  {
+   "date": "2026-12-10",
+   "files": [
+    {
+     "digest": "sha256:eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29",
+     "name": "CORE.BIN",
+     "size": 3808
+    },
+    {
+     "digest": "sha256:99bd9fb27d5722d2430d652be59771c2c026261dd83bc015a243cbeaec056d9b",
+     "name": "EXSpark-Firmware-V1.3-Core-V0.1.1.zip",
+     "size": 1343425
+    },
+    {
+     "digest": "sha256:ffaf10770b2a4f6d784de3ab6b42c3acf1c50dda22c717f158f7f1155c063974",
+     "name": "firmware.bin",
+     "size": 950156
+    },
+    {
+     "digest": "sha256:f63e594584d5327bd8c2ddf24d901fea4486071201d5f08edaa865d733c1c85b",
+     "name": "P7100009.JPG",
+     "size": 372037
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.1.1"
+  },
+  {
+   "date": "2026-12-10",
+   "files": [
+    {
+     "digest": "sha256:eca9d547b90842d7c1841b29e486cfd2c6cf8226abcd16839b1b1f048a16bf29",
+     "name": "CORE.BIN",
+     "size": 3808
+    },
+    {
+     "digest": "sha256:fbdb8c6f3b0034f308e328ef8ad253e1796c779831a05488c7e6d99160c1646d",
+     "name": "EXSpark-Firmware-V1.3.1-Core-V0.1.1.zip",
+     "size": 1260930
+    },
+    {
+     "digest": "sha256:c43604364ed73779f7e7a4f0d00491ef797e554652930e34798b0010afa280bb",
+     "name": "firmware.bin",
+     "size": 950156
+    },
+    {
+     "digest": "sha256:f63e594584d5327bd8c2ddf24d901fea4486071201d5f08edaa865d733c1c85b",
+     "name": "P7100009.JPG",
+     "size": 372037
+    },
+    {
+     "digest": "sha256:e1f8701686748fbaba42bbb191d8eebdb0d07ee46eeac8248c058cbb10399e23",
+     "name": "SHA256SUMS.txt",
+     "size": 339
+    }
+   ],
+   "prerelease": false,
+   "tag": "fw-v1.3.1"
+  },
+  {
+   "date": "2026-12-09",
+   "files": [
+    {
+     "digest": "sha256:ca2aa5c5aa229677a07bc58a28ae5e932a79be9ea7a1dd2a7177cc71f03cdd0e",
+     "name": "EXSpark-V0.1.zip",
+     "size": 1693223
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.1"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.famousmaslina-exspark",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "74209aea87343c3069c061680e35bfe45b00d467",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "name": "fw-v3.2-rc2-core-v1.2-rc2-b3"
+  },
+  {
+   "commit": "ff68db84fb3796cde2f66d7d7ce71027a6354641",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-24",
+   "name": "fw-v3.2-rc1-core-v1.2-rc1"
+  },
+  {
+   "commit": "df0d0169971fdd6ab9621b3f23dc84aee516f115",
+   "date": "2026-12-20",
+   "first_seen": "2026-12-24",
+   "name": "fw-v3.1-core-v1.1"
+  },
+  {
+   "commit": "f894f48b02fbb1510ef9464dab70b78896085aa4",
+   "date": "2026-12-19",
+   "first_seen": "2026-12-24",
+   "name": "fw-v3.0.1-core-v1.0.1"
+  },
+  {
+   "commit": "b2ac216a82795de7133dd1872d3c3bf023d17d82",
+   "date": "2026-12-19",
+   "first_seen": "2026-12-24",
+   "name": "fw-v3.0-core-v1.0"
+  },
+  {
+   "commit": "e3f7fb9a9dbaecd748c758799388c73b49994f61",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-24",
+   "name": "fw-v2.4-core-v0.11"
+  },
+  {
+   "commit": "4618d34b30a80de531f07bb9b8fe1a3995566f49",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-24",
+   "name": "fw-v2.3-build3-core-v0.10"
+  },
+  {
+   "commit": "0a4eae7e3ae1e2f71a5f8ef2ac500b1ebfbda644",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-24",
+   "name": "fw-v2.2-build1-core-v0.8"
+  },
+  {
+   "commit": "8a4bfdfc40e8ead4d86a0d23cabc5ee0ff2a5ffc",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-24",
+   "name": "fw-v1.4.2-core-v0.2.2"
+  },
+  {
+   "commit": "a5c82548d717bd0807aebb599bb8faaea6abd3e6",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-24",
+   "name": "v0.1.1"
+  },
+  {
+   "commit": "cfa758064f814c4340e78f3d473b81f345be110e",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-24",
+   "name": "fw-v1.3.1"
+  },
+  {
+   "commit": "b76d4afc214a7e1cce4d4c27376f8b083c7c26ec",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-24",
+   "name": "v0.1"
+  }
+ ]
+}

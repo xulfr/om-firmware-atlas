@@ -1,0 +1,666 @@
+{
+ "branches": [
+  "__test_should_fail__",
+  "agent/update-progress-test",
+  "chore/flutter-3.47-android-toolchain",
+  "ci/skip-app-builds-for-website",
+  "design/android-camera-shell",
+  "design/flutter-camera-shell",
+  "design/unslop-landing",
+  "feat/preview-queue-progress-sound",
+  "feature/media-filter",
+  "fix/about-changelog-thumbnail-quality",
+  "fix/android-raw-mediastore",
+  "fix/preview-download-queue",
+  "fix/raw-video-previews",
+  "fix/resume-camera-wifi-cache",
+  "fix/show-video-files",
+  "fix/v1.3.10-grid-1024",
+  "master",
+  "perf/cache-1000-images",
+  "perf/image-cache-1000",
+  "prepare/google-play",
+  "prepare/new-app-icon",
+  "prepare/notification-cancel",
+  "prepare/offline-qr",
+  "prepare/v1.4.4-zh",
+  "prepare/v1.4.5-feedback",
+  "prepare/v1.4.6-help",
+  "release-v1.3.13",
+  "release/1.3.14-docs",
+  "release/v1.3.11",
+  "release/v1.3.12",
+  "release/v1.3.8",
+  "release/v1.3.9",
+  "site/build-from-source",
+  "site/changelog-archive",
+  "site/compact-mobile-header",
+  "site/interactive-particles",
+  "site/seo-optimization",
+  "site/v1.3.9",
+  "tmp-noop"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "dpolarov/olympus-view-and-delete",
+ "head": "400aff5f61490fdcfa80cf5b2c14cd1e29b5c1f1",
+ "head_date": "2026-12-17",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-02",
+   "files": [
+    {
+     "digest": "sha256:bd8a8090c5a695677c53aa7ce489518a8af9b7358c6c81d65d3f4968d4d01730",
+     "name": "OlympusView-Android.aab",
+     "size": 56819716
+    },
+    {
+     "digest": "sha256:e522950ac517086141072c8f6379a5be700f4fdc75b6a926fe89493f1918ce29",
+     "name": "OlympusView-Android.apk",
+     "size": 58197812
+    },
+    {
+     "digest": "sha256:8cc98fa82ccde6b65779a08424263dfe3a9315593bf95257d2bb63b27d758af8",
+     "name": "OlympusView-macOS.zip",
+     "size": 19643565
+    },
+    {
+     "digest": "sha256:31ab2e653d907ba583c21191c28ff487e334d9dcd24ae12d872c880b5ea4dfec",
+     "name": "OlympusView-Web.zip",
+     "size": 14231092
+    },
+    {
+     "digest": "sha256:45dfaae7cf0046b0fed74329afdeb7fac3ba6983f7a3e9f9f941cf22c0c19874",
+     "name": "OlympusView-Windows.zip",
+     "size": 13040817
+    },
+    {
+     "digest": "sha256:52f3511d8b7c9339b6249c0f8ca443b32f84709896700a7bb32f3b7aeeb157de",
+     "name": "SHA256SUMS.txt",
+     "size": 444
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.4.3"
+  },
+  {
+   "date": "2026-12-02",
+   "files": [
+    {
+     "digest": "sha256:706415248b13f34badd278c5f85cc7ad7cbda2d875153cc392d7fc26590e63b3",
+     "name": "OlympusView-Android.aab",
+     "size": 56815702
+    },
+    {
+     "digest": "sha256:60e0498002b43f8b49164d7c0d2bb36e424547629bc8531c353597a586d90c2a",
+     "name": "OlympusView-Android.apk",
+     "size": 58196956
+    },
+    {
+     "digest": "sha256:926b47023cd435afa0ee2cdd63d12d96b79edbfbf994696b9a0e530f6d1df868",
+     "name": "OlympusView-macOS.zip",
+     "size": 19642454
+    },
+    {
+     "digest": "sha256:4aa403c168aa7af285e19532b667c6668a808a841354777b2e8a74c9ef53ac07",
+     "name": "OlympusView-Web.zip",
+     "size": 14230845
+    },
+    {
+     "digest": "sha256:aada5500be094a5fa179ec4d8d6860ca5c19ccdae088014309fbe2d5cc0fdce7",
+     "name": "OlympusView-Windows.zip",
+     "size": 13040083
+    },
+    {
+     "digest": "sha256:cb45942ca43412eca1c7eaf27a567f8a49503b52c9fc8b2591e6920968d0cdde",
+     "name": "SHA256SUMS.txt",
+     "size": 444
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.4.2"
+  },
+  {
+   "date": "2026-12-02",
+   "files": [
+    {
+     "digest": "sha256:3aa5444f93bb2085d3a374beece27fe687b81bf2b41a1300ee1f2f361f1afdc6",
+     "name": "OlympusView-Android.aab",
+     "size": 56813439
+    },
+    {
+     "digest": "sha256:165ba7130c80d81b09af4d749dcb5dd66bf8a2b0da57cb196bfef4350811e063",
+     "name": "OlympusView-Android.apk",
+     "size": 58195820
+    },
+    {
+     "digest": "sha256:ee277027aed95a94b555eabee4082217751dac719a5e6f10e27ba3e6e4a36be0",
+     "name": "OlympusView-macOS.zip",
+     "size": 19641985
+    },
+    {
+     "digest": "sha256:2a7d0dfec18f037556cc1d0282eb731cb33aac0022f56df9987ba11fd1d3f5e2",
+     "name": "OlympusView-Web.zip",
+     "size": 14226927
+    },
+    {
+     "digest": "sha256:b2085a90afeee88056e48af6713285905dc2e03f737403f61a10eca46c822e50",
+     "name": "OlympusView-Windows.zip",
+     "size": 13039754
+    },
+    {
+     "digest": "sha256:a7c23e083496038f995bb06d6a9b7a89a64f05f9fbf2d7af495b7106f68b743b",
+     "name": "SHA256SUMS.txt",
+     "size": 444
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.4.1"
+  },
+  {
+   "date": "2026-12-01",
+   "files": [
+    {
+     "digest": "sha256:87a123570a85e18de0e4a59e9cce086757815f506f5e58ff5bda25a3d16a163e",
+     "name": "OlympusView-Android.aab",
+     "size": 65983379
+    },
+    {
+     "digest": "sha256:759b19be18b26df12123f50572290e6a9922ed0352cf00f0186133bdda679d76",
+     "name": "OlympusView-Android.apk",
+     "size": 74478499
+    },
+    {
+     "digest": "sha256:f5531b755a4cd108e1957b726e5f3a8e65cc43dc433171303c5c4101ba66a7fa",
+     "name": "OlympusView-macOS.zip",
+     "size": 19793970
+    },
+    {
+     "digest": "sha256:e44cae395fbd2b0ebc72119349b178e123923f79c93ea9fb32272f1de3ff2c58",
+     "name": "OlympusView-Web.zip",
+     "size": 14229016
+    },
+    {
+     "digest": "sha256:325eb77e06f0d1dbe482735a91e471454c766ff7e7a2bf59a8c879697ca2a653",
+     "name": "OlympusView-Windows.zip",
+     "size": 13044382
+    },
+    {
+     "digest": "sha256:3b03841e7bdd9b961df1ec4d7f14b7189e159b369fee19d4f036aa4e58adda67",
+     "name": "SHA256SUMS.txt",
+     "size": 444
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.4.0"
+  },
+  {
+   "date": "2026-11-04",
+   "files": [
+    {
+     "digest": "sha256:2038d274bc7cc02614afa03bd256fc39af9c58d2bbf77a6a42dbd86391eb7da2",
+     "name": "OlympusView-Android.aab",
+     "size": 65096967
+    },
+    {
+     "digest": "sha256:0c70a26768bb15f9a0157b0c96117bc2c41683b5a104e923c932da1c6613f5aa",
+     "name": "OlympusView-Android.apk",
+     "size": 73446943
+    },
+    {
+     "digest": "sha256:80fd5b228124b5e97b4e28954d5c7665c5222957dd93da914dd05d29649a3df6",
+     "name": "OlympusView-macOS.zip",
+     "size": 19496742
+    },
+    {
+     "digest": "sha256:c99820d74b7459278a83915bc738743a54fa077198ba17b606542b3edf5bb64e",
+     "name": "OlympusView-Web.zip",
+     "size": 14187304
+    },
+    {
+     "digest": "sha256:a7a5472a2443d54c2af61c51b3880e4edcb5fbf57c398b22d1d83149cc769e2a",
+     "name": "OlympusView-Windows.zip",
+     "size": 12896482
+    },
+    {
+     "digest": "sha256:1ab32deba814eb92489a84db685a6f7e67c2cac4ee47680baef303698880f61e",
+     "name": "SHA256SUMS.txt",
+     "size": 444
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.3.14"
+  },
+  {
+   "date": "2026-09-28",
+   "files": [
+    {
+     "digest": "sha256:21db12cd5784fa7273d99662228f699353a92112f6bd061a3511fd425c225e5e",
+     "name": "OlympusView-Android.aab",
+     "size": 65046015
+    },
+    {
+     "digest": "sha256:9f0aa2093e1116e6a92cd06dfc532295f76c1a4e997f9718de6702c8a235a054",
+     "name": "OlympusView-Android.apk",
+     "size": 73430783
+    },
+    {
+     "digest": "sha256:703d5a512ef73639200972245db1622eb6075d97bf8307d82b4c73cc97423e6b",
+     "name": "OlympusView-Web.zip",
+     "size": 14184764
+    },
+    {
+     "digest": "sha256:bf9330325df4abd19680f1b516c78efb9c3bcc7fde6447bf30b908507cefaf5a",
+     "name": "OlympusView-Windows.zip",
+     "size": 12881228
+    },
+    {
+     "digest": "sha256:2e6cb36bfaa739012b7af27d4b8ea71f2f39ef17ab6991506abbef1662d4226c",
+     "name": "SHA256SUMS.txt",
+     "size": 356
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.3.13"
+  },
+  {
+   "date": "2026-09-20",
+   "files": [
+    {
+     "digest": "sha256:817514cb66fd0adaa07c9da079e31ee1f1da7f8b16cd4885e830a3c360fa1c58",
+     "name": "OlympusView-Android.aab",
+     "size": 64175573
+    },
+    {
+     "digest": "sha256:16ccbec25c5ef7dbc4fa6e12e522600c6f039a4b4a87dfe7d897e4be4386ecb5",
+     "name": "OlympusView-Android.apk",
+     "size": 72595945
+    },
+    {
+     "digest": "sha256:b9e8e1670935ac16741db7362173d61ee58837ad05ba4662985763770a986e36",
+     "name": "OlympusView-Web.zip",
+     "size": 14418235
+    },
+    {
+     "digest": "sha256:a96efef303748711c0670cf41d6d52bbd73afa3fb9d1ea558ede1a9f75074142",
+     "name": "OlympusView-Windows.zip",
+     "size": 13464874
+    },
+    {
+     "digest": "sha256:501774d84f61f4f363f9570905faac045cce466b755d6372054237270122fb63",
+     "name": "SHA256SUMS.txt",
+     "size": 356
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.3.11"
+  },
+  {
+   "date": "2026-09-20",
+   "files": [
+    {
+     "digest": "sha256:c815121ec172a3d8cb2b86f9e514cffa089c66e6c1e3b523a5df706118d86b96",
+     "name": "OlympusView-Android.aab",
+     "size": 64172153
+    },
+    {
+     "digest": "sha256:c42d17769c290a54b1ee66efe95f4d8648e15fd00a017bf96052d824f567c9e6",
+     "name": "OlympusView-Android.apk",
+     "size": 72595945
+    },
+    {
+     "digest": "sha256:d439ca6e643518d8b57ae3cb58e37bab28283cfe789525e381d25d3d678f3c26",
+     "name": "OlympusView-Web.zip",
+     "size": 14417710
+    },
+    {
+     "digest": "sha256:1886e776fe2fc996abab2bbcf327428edacc1895f020275434e7960c553e70a8",
+     "name": "OlympusView-Windows.zip",
+     "size": 13464335
+    },
+    {
+     "digest": "sha256:e164838d2da4f27dde7ed98eb7f6cb765584958bfceac893bf9ad14162f217b9",
+     "name": "SHA256SUMS.txt",
+     "size": 356
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.3.10"
+  },
+  {
+   "date": "2026-09-19",
+   "files": [
+    {
+     "digest": "sha256:949e8a0e1c9db19742d405eef1e3b1fb30543347231650158da6aa59ab3d330d",
+     "name": "OlympusView-Android.aab",
+     "size": 64168690
+    },
+    {
+     "digest": "sha256:2b528c235e75993ecfa90746ab21852fcf97cca9a6638d07a9c99b2c22fb36ae",
+     "name": "OlympusView-Android.apk",
+     "size": 72595945
+    },
+    {
+     "digest": "sha256:ee5142b603184b793297d92dfd9ba96b1507436239f1b4fe1c49b1318a6532fd",
+     "name": "OlympusView-Web.zip",
+     "size": 14417488
+    },
+    {
+     "digest": "sha256:fc363480aaf6773bad7f6de5ab8aebb322578da117b63696ff6ff85b14f4c9a1",
+     "name": "OlympusView-Windows.zip",
+     "size": 13463655
+    },
+    {
+     "digest": "sha256:22e776b984d287abc89d97ada88c073f884f03adbb989d6894a5556510ca847c",
+     "name": "SHA256SUMS.txt",
+     "size": 356
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.3.9"
+  },
+  {
+   "date": "2026-09-19",
+   "files": [
+    {
+     "digest": "sha256:151de31ba744fad1377a887006215e70eeaf1c1db98519ead06646f407526b71",
+     "name": "OlympusView-Android.aab",
+     "size": 64151941
+    },
+    {
+     "digest": "sha256:6df20f18ecf148559b6921bb338ea0a1714b565eeb4ee0d7236bd0a0f63656d1",
+     "name": "OlympusView-Android.apk",
+     "size": 72595861
+    },
+    {
+     "digest": "sha256:bbeca5d6bd273fe0d038971b208265a56af407f47e0d9017d1d9e38a812d8e3b",
+     "name": "OlympusView-Web.zip",
+     "size": 14416938
+    },
+    {
+     "digest": "sha256:cd6ec4de502da466ccdb1adfe128eb24aa0d9dd1561d95b1e353742c2cdc86e1",
+     "name": "OlympusView-Windows.zip",
+     "size": 13467458
+    },
+    {
+     "digest": "sha256:0565f9a404f7f3f64904933585a96dabd87ca9544975d4a045838612e4c8da14",
+     "name": "SHA256SUMS.txt",
+     "size": 356
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.3.8"
+  },
+  {
+   "date": "2026-08-27",
+   "files": [
+    {
+     "digest": "sha256:94325973dfb204d943949bf7d9640a36812033a30534e3608a962d5450869ad5",
+     "name": "OlympusView-Android.aab",
+     "size": 64151545
+    },
+    {
+     "digest": "sha256:612d51a0abe501495f4137c60f3dcff567326ccef645a2a9fcc0b2d49852d804",
+     "name": "OlympusView-Android.apk",
+     "size": 72595861
+    },
+    {
+     "digest": "sha256:d49fc30467770c69294a2fab85efcd7c62767207c12973d5b3baad7af01aaa72",
+     "name": "OlympusView-Web.zip",
+     "size": 14416938
+    },
+    {
+     "digest": "sha256:03500202cb2119d3dcd9e5df294d23839f77ed58b54377d1523769e4ae243d9c",
+     "name": "OlympusView-Windows.zip",
+     "size": 13467417
+    },
+    {
+     "digest": "sha256:181697611d59b79f7896bfaa279bf9b46c367e0484a22f16a55ed0a6557bca09",
+     "name": "SHA256SUMS.txt",
+     "size": 356
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.3.7"
+  },
+  {
+   "date": "2026-08-16",
+   "files": [
+    {
+     "digest": "sha256:d37e18172092470c47ff005d85920f683744f6e91c439650b10f1b2a7852c179",
+     "name": "OlympusView-Android.aab",
+     "size": 64146705
+    },
+    {
+     "digest": "sha256:36c77b90d722373679d8fedd9ca3a68a7e674553f3343ad5d663db4263f57ef0",
+     "name": "OlympusView-Android.apk",
+     "size": 72595705
+    },
+    {
+     "digest": "sha256:e7a6ae1a6c7d6e0bc6d884e2d1a7a73dd2aeaa9efcae3bd4e4f2c52269539cbe",
+     "name": "OlympusView-Web.zip",
+     "size": 14416632
+    },
+    {
+     "digest": "sha256:dd100eae64ed17597feeb520a57fe6b6cdb61bdbfceeda449bef674313bd6107",
+     "name": "OlympusView-Windows.zip",
+     "size": 13466639
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.3.6"
+  },
+  {
+   "date": "2026-08-16",
+   "files": [
+    {
+     "digest": "sha256:1cf18c67d45a97da7fce8cd3f453709bcf071badadfc8d730a70e29c7d199b4e",
+     "name": "OlympusView-Android.aab",
+     "size": 64083818
+    },
+    {
+     "digest": "sha256:f04d2783ca2fd2b896709005bb5ab616bb138184b03a487065ffe113803fc250",
+     "name": "OlympusView-Android.apk",
+     "size": 72562649
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.3.5"
+  },
+  {
+   "date": "2026-08-16",
+   "files": [
+    {
+     "digest": "sha256:38b854214bf8e4f19fe0621a57fbc0482575aea54e9aa60a1fccfcf3d24677ea",
+     "name": "OlympusView-Android.aab",
+     "size": 64083972
+    },
+    {
+     "digest": "sha256:da74602baff52e3e2f2b6686af61c71ac85b622e81c55e1299a9631ee8c857d3",
+     "name": "OlympusView-Android.apk",
+     "size": 72562649
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.3.4"
+  },
+  {
+   "date": "2026-08-15",
+   "files": [
+    {
+     "digest": "sha256:2b3d6915b1ed46727012adb1024809a24e7cdec02068b400890b9372fce07aa2",
+     "name": "OlympusView-Android.aab",
+     "size": 63356097
+    },
+    {
+     "digest": "sha256:f36504eb278e8d442ed92eea69e02f5d82ee208f34c976769871187ddc0b81b0",
+     "name": "OlympusView-Android.apk",
+     "size": 71709189
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.3.2"
+  },
+  {
+   "date": "2026-05-29",
+   "files": [
+    {
+     "digest": "sha256:956c43f161ad0d58bc7b2de564b410bee2f055719ae8ca8acca4bf8ba2f0a31c",
+     "name": "OlympusView-web.zip",
+     "size": 14404301
+    },
+    {
+     "digest": "sha256:22febe3d0043697ee55674b16a4154fa5353127875cdb7bd08df5b70850b7b93",
+     "name": "OlympusView-windows.zip",
+     "size": 13050208
+    },
+    {
+     "digest": "sha256:54acd180065496be8c592e294307ac8bb1afb6a0c120655307cd84a771eeadba",
+     "name": "OlympusView.apk",
+     "size": 73664163
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.3.1"
+  },
+  {
+   "date": "2026-04-17",
+   "files": [],
+   "prerelease": false,
+   "tag": "v1.2.0"
+  },
+  {
+   "date": "2026-04-07",
+   "files": [
+    {
+     "digest": "sha256:a9a19542d5318156d34ed051414dfaf40edc3942d2eebeb549bf9a0acad7d8aa",
+     "name": "OlympusView.apk",
+     "size": 69444568
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.dpolarov-olympus-view-and-delete",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "a105b19d3c6895d7d9331e2a43bcdc43c23a38e7",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-24",
+   "name": "v1.4.3"
+  },
+  {
+   "commit": "13ce6abc5e37f59ffada28722ae069a54dac7473",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-24",
+   "name": "v1.4.2"
+  },
+  {
+   "commit": "68e651d1efc21381fdfda2e4cedb1d84f8e4e0cd",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-24",
+   "name": "v1.4.1"
+  },
+  {
+   "commit": "98446d76b98b378886c9623061b043279573cff5",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-24",
+   "name": "v1.4.0"
+  },
+  {
+   "commit": "eab0f16e3da4801d0f89dcbb1773cc8c6031cc4d",
+   "date": "2026-11-05",
+   "first_seen": "2026-12-24",
+   "name": "v1.3.14"
+  },
+  {
+   "commit": "3fbfa1784cea16392aa68af460e1b44ce7f23371",
+   "date": "2026-09-28",
+   "first_seen": "2026-12-24",
+   "name": "v1.3.13"
+  },
+  {
+   "commit": "d95b104bdd3eb5f9e95f6070b03edd407d27e244",
+   "date": "2026-09-20",
+   "first_seen": "2026-12-24",
+   "name": "v1.3.11"
+  },
+  {
+   "commit": "467d928809ae739789b417430332e2508692acdf",
+   "date": "2026-09-20",
+   "first_seen": "2026-12-24",
+   "name": "v1.3.10"
+  },
+  {
+   "commit": "a4cf5d64194ff65501b58fb1f5828a5ab353cf79",
+   "date": "2026-09-19",
+   "first_seen": "2026-12-24",
+   "name": "v1.3.9"
+  },
+  {
+   "commit": "18ee989636de3b985de4ab619565efdf73dd7d6e",
+   "date": "2026-09-19",
+   "first_seen": "2026-12-24",
+   "name": "v1.3.8"
+  },
+  {
+   "commit": "42e153f2f7deb2d66e495e3dd4c79d3690d2ec65",
+   "date": "2026-08-27",
+   "first_seen": "2026-12-24",
+   "name": "v1.3.7"
+  },
+  {
+   "commit": "e7b7d52c1f197c694c59090e58bcbc28cb53ec43",
+   "date": "2026-08-16",
+   "first_seen": "2026-12-24",
+   "name": "v1.3.6"
+  },
+  {
+   "commit": "b7ff0f818ef2765868c089a9d831ddd23067dba1",
+   "date": "2026-08-16",
+   "first_seen": "2026-12-24",
+   "name": "v1.3.5"
+  },
+  {
+   "commit": "ee34a61882845a8f6d7f7d5d01e2b106b25581f1",
+   "date": "2026-08-16",
+   "first_seen": "2026-12-24",
+   "name": "v1.3.4"
+  },
+  {
+   "commit": "980dc7fd4c746378adc725640d6bd93527b3cc98",
+   "date": "2026-08-15",
+   "first_seen": "2026-12-24",
+   "name": "v1.3.2"
+  },
+  {
+   "commit": "138e40e222725ee6ee460be231c794e660f6482e",
+   "date": "2026-05-29",
+   "first_seen": "2026-12-24",
+   "name": "v1.3.1"
+  },
+  {
+   "commit": "118930134a0b80bc0976a3cadbbe4879222e5819",
+   "date": "2026-05-29",
+   "first_seen": "2026-12-24",
+   "name": "v1.3.0"
+  },
+  {
+   "commit": "f4a732512835940fd3df1f709844c68ef610462c",
+   "date": "2026-04-17",
+   "first_seen": "2026-12-24",
+   "name": "v1.2.0"
+  },
+  {
+   "commit": "2e59dd4687a1e5260ee08e8cf73d5bd95c050592",
+   "date": "2026-04-07",
+   "first_seen": "2026-12-24",
+   "name": "v1.1.0"
+  }
+ ]
+}

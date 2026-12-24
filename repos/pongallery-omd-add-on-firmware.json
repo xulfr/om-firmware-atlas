@@ -1,0 +1,18 @@
+{
+ "branches": [
+  "main",
+  "verify-e130-images"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "pongallery/OMD-Add-on-Firmware",
+ "head": "00fa3e1a8971587f0028b733e952996325414350",
+ "head_date": "2026-12-12",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.pongallery-omd-add-on-firmware",
+ "schema_version": 1,
+ "tags": []
+}

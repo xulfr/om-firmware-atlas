@@ -1,0 +1,37 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "kingoflolz/om-startrack",
+ "head": "6d6293cb79e205a3bafd4f1a29a2dca923b620b2",
+ "head_date": "2026-11-18",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-11-19",
+   "files": [
+    {
+     "digest": "sha256:5d9062d95e16283034b7908ff47173188d510e97ebdd74be4318ecdc890cc391",
+     "name": "om-startrack.apk",
+     "size": 114861412
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.kingoflolz-om-startrack",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "4548b2fca9a0290f98117e63598c9f5a3cd3b610",
+   "date": "2026-11-18",
+   "first_seen": "2026-12-24",
+   "name": "v0.1.0"
+  }
+ ]
+}

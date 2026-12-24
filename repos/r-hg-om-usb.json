@@ -1,0 +1,31 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "r-hg/om-usb",
+ "head": "b185b99dd31b6efb9396448a5641e4ca5f674a72",
+ "head_date": "2026-12-20",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-19",
+   "files": [],
+   "prerelease": false,
+   "tag": "v1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.r-hg-om-usb",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "08bc24919d9f93799fcd5b87715de8cd18cba9cc",
+   "date": "2026-12-19",
+   "first_seen": "2026-12-24",
+   "name": "v1.0"
+  }
+ ]
+}

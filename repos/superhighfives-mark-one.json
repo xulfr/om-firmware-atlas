@@ -1,0 +1,255 @@
+{
+ "branches": [
+  "heads/1.0.1",
+  "1.0.10",
+  "heads/1.0.2",
+  "heads/1.0.3",
+  "heads/1.0.4",
+  "heads/1.0.5",
+  "heads/1.0.6",
+  "heads/1.0.7",
+  "heads/1.0.8",
+  "main",
+  "reopen-lost-camera",
+  "usb-presence-log"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "superhighfives/mark-one",
+ "head": "877e926fd0e6af4a1aab8e30b907f2dadf949831",
+ "head_date": "2026-11-23",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-11-23",
+   "files": [
+    {
+     "digest": "sha256:fdac91340f126e7e4644ef975552d0b0ad9326d36e0ae6fcdbe23d1998ca349c",
+     "name": "Mark-One-1.0.9.dmg",
+     "size": 6895671
+    },
+    {
+     "digest": "sha256:1a9d8a41893ef9b6cc8e84679c7dea5736166e061a5baabac4890d4262767833",
+     "name": "Mark-One11-10.delta",
+     "size": 230454
+    }
+   ],
+   "prerelease": false,
+   "tag": "1.0.9"
+  },
+  {
+   "date": "2026-11-20",
+   "files": [
+    {
+     "digest": "sha256:6bf2611116d64f29035b8d9fea4ee3b133cc2b770f96e3a63dacadfc7c4f0f5a",
+     "name": "Mark-One-1.0.8.dmg",
+     "size": 6845693
+    },
+    {
+     "digest": "sha256:4800fbf46b46abb879db0fae6d1dbc58b07a2e47b63ce8cf0144cc2315164100",
+     "name": "Mark-One10-9.delta",
+     "size": 155486
+    }
+   ],
+   "prerelease": false,
+   "tag": "1.0.8"
+  },
+  {
+   "date": "2026-11-19",
+   "files": [
+    {
+     "digest": "sha256:32e86534ff26fa6721bb86d9c98f1adf720cbe9fbcb54234aca38980ad071803",
+     "name": "Mark-One-1.0.7.dmg",
+     "size": 6850347
+    },
+    {
+     "digest": "sha256:1e0bdc901fb1abdd89db9acf8ac93d3d11072d993a747a1709892a6ba28ab6eb",
+     "name": "Mark-One9-8.delta",
+     "size": 114866
+    }
+   ],
+   "prerelease": false,
+   "tag": "1.0.7"
+  },
+  {
+   "date": "2026-11-19",
+   "files": [
+    {
+     "digest": "sha256:6dc442c98db2add5d194bc810102415f247f9e8b5824cc199fe70b5e77659054",
+     "name": "Mark-One-1.0.6.dmg",
+     "size": 6847782
+    },
+    {
+     "digest": "sha256:b6e0759b7f290da4bae01cdbf7d46188f0a7b8a55738265d71874bd483520277",
+     "name": "Mark-One8-7.delta",
+     "size": 195218
+    }
+   ],
+   "prerelease": false,
+   "tag": "1.0.6"
+  },
+  {
+   "date": "2026-11-19",
+   "files": [
+    {
+     "digest": "sha256:d62eaeb90b2fc20ed963a0a5d457ef8cd0ad4acc6cfacb5882ee0e8654250bfa",
+     "name": "Mark-One-1.0.5.dmg",
+     "size": 6852083
+    },
+    {
+     "digest": "sha256:211287d1d834b7f36ceea798b0c2d0de221b5e9457484b71e445ee1504adbea6",
+     "name": "Mark-One7-6.delta",
+     "size": 178610
+    }
+   ],
+   "prerelease": false,
+   "tag": "1.0.5"
+  },
+  {
+   "date": "2026-11-18",
+   "files": [
+    {
+     "digest": "sha256:b7f61265161bc4f7c78418c0b702be87bf97f0d52d3687ea554eabaa8fabbc04",
+     "name": "Mark-One-1.0.4.dmg",
+     "size": 6852609
+    },
+    {
+     "digest": "sha256:e4e564e4edc2a45fbaf65472c0738f534b413c5234206b7cfd2d4b0cb9e51a1c",
+     "name": "Mark-One6-5.delta",
+     "size": 168254
+    }
+   ],
+   "prerelease": false,
+   "tag": "1.0.4"
+  },
+  {
+   "date": "2026-11-18",
+   "files": [
+    {
+     "digest": "sha256:a826891993b53269d3e1dc421867cd6f85cf1bc945303741cc95cb456b4e2052",
+     "name": "Mark-One-1.0.3.dmg",
+     "size": 6853531
+    },
+    {
+     "digest": "sha256:fc452771a89c1b145de705ff2cd71995ea1539d062bd7036070aa335eb441b85",
+     "name": "Mark-One5-4.delta",
+     "size": 248438
+    }
+   ],
+   "prerelease": false,
+   "tag": "1.0.3"
+  },
+  {
+   "date": "2026-11-18",
+   "files": [
+    {
+     "digest": "sha256:8fe0fb066e5e6c2606ae408ca6e35904bb5752916e383dfb079a930d634de2be",
+     "name": "Mark-One-1.0.2.dmg",
+     "size": 6825243
+    },
+    {
+     "digest": "sha256:26ff9d3edf47f9e01a5d4310675454d84a3a1a8b81bbc66c759dc9fb0690719a",
+     "name": "Mark-One4-3.delta",
+     "size": 279710
+    }
+   ],
+   "prerelease": false,
+   "tag": "1.0.2"
+  },
+  {
+   "date": "2026-11-17",
+   "files": [
+    {
+     "digest": "sha256:4c4d3dfa08d850292cfb3e4b2b3fcad3cc5921cb74f40da287803fcdd371258d",
+     "name": "Mark-One-1.0.1.dmg",
+     "size": 6787887
+    },
+    {
+     "digest": "sha256:d98ccfe6cec4fec2068fcad07b0c6fbed44e3805a64184b689fa0fe17c323487",
+     "name": "Mark-One3-2.delta",
+     "size": 427202
+    }
+   ],
+   "prerelease": false,
+   "tag": "1.0.1"
+  },
+  {
+   "date": "2026-11-16",
+   "files": [
+    {
+     "digest": "sha256:22806644710d116cce49a9ddd3105ec9c65be0b7b7ea2524c95a7f9fabe9bc23",
+     "name": "Mark-One-1.0.0.dmg",
+     "size": 6551211
+    }
+   ],
+   "prerelease": false,
+   "tag": "1.0.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.superhighfives-mark-one",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "28cda9cbb8368583a2841b71814065cbf3f5f45b",
+   "date": "2026-11-22",
+   "first_seen": "2026-12-24",
+   "name": "1.0.9"
+  },
+  {
+   "commit": "dfe571ff61419891034daf466a9511cb083a4105",
+   "date": "2026-11-19",
+   "first_seen": "2026-12-24",
+   "name": "tags/1.0.8"
+  },
+  {
+   "commit": "e89493a2a3a09a09d9d635a22dc4bc53b4e0f854",
+   "date": "2026-11-19",
+   "first_seen": "2026-12-24",
+   "name": "tags/1.0.7"
+  },
+  {
+   "commit": "e840a17cf531b54aa8a24c654c7ac009234630c8",
+   "date": "2026-11-18",
+   "first_seen": "2026-12-24",
+   "name": "tags/1.0.6"
+  },
+  {
+   "commit": "2e8e6ac2690bc6c35b92605c6368cc4ce45fddde",
+   "date": "2026-11-18",
+   "first_seen": "2026-12-24",
+   "name": "tags/1.0.5"
+  },
+  {
+   "commit": "9db8f9ca27b3fda01109ca3951557e2351629454",
+   "date": "2026-11-18",
+   "first_seen": "2026-12-24",
+   "name": "tags/1.0.4"
+  },
+  {
+   "commit": "2083b97d2106df67897017ac27b4d7db5f2669f9",
+   "date": "2026-11-17",
+   "first_seen": "2026-12-24",
+   "name": "tags/1.0.3"
+  },
+  {
+   "commit": "4793e9c344b70940b12728810a13cca7dc201888",
+   "date": "2026-11-17",
+   "first_seen": "2026-12-24",
+   "name": "tags/1.0.2"
+  },
+  {
+   "commit": "e6bb9a68b1745bba2dabf4a8616b20c62cbe3250",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-24",
+   "name": "tags/1.0.1"
+  },
+  {
+   "commit": "1960f4b0e1fd3c9eb937553e8bf55d3147796004",
+   "date": "2026-11-15",
+   "first_seen": "2026-12-24",
+   "name": "1.0.0"
+  }
+ ]
+}

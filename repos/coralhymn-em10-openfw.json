@@ -1,0 +1,92 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "CoralHymn/EM10-OpenFW",
+ "head": "9c70ac5bdd0cdabfef3d2359d3c98897ee938e54",
+ "head_date": "2026-12-23",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-20",
+   "files": [
+    {
+     "digest": "sha256:770a0054221dcb439eb7f0e26f3dacfa698b16d58700eabde594aeb170def771",
+     "name": "audit.json",
+     "size": 62
+    },
+    {
+     "digest": "sha256:6399419a1d308e91ad16c18018d1aa5409c5fea7ea84d03428e2cfc2a4136569",
+     "name": "em10-openfw-0.0.1-dev-source.zip",
+     "size": 52034
+    },
+    {
+     "digest": "sha256:e9732a088393661f7a6270f7104a668aa336881a4600e9b216a6572c7cd09440",
+     "name": "firmware.efw",
+     "size": 548
+    },
+    {
+     "digest": "sha256:1ffeeb490522fb63afd74847a441d0796e48b96b069c9a6ed2a06153e36c7406",
+     "name": "firmware.elf",
+     "size": 9452
+    },
+    {
+     "digest": "sha256:013f6210127f1eee5769aa4dc08977b1ccff927d06f135f1ff489af4407549a8",
+     "name": "firmware.map",
+     "size": 2612
+    },
+    {
+     "digest": "sha256:5c9817c129b98e7bb966bca028c43c19107102ef8e03fe799bffb4354f4ef015",
+     "name": "LICENSE",
+     "size": 11356
+    },
+    {
+     "digest": "sha256:a03464b34f112b931d8dce1a542265081be3756a60e4de2cb990c15c62a85133",
+     "name": "manifest.json",
+     "size": 387
+    },
+    {
+     "digest": "sha256:4c0ffa85b7a305ac15378da610c6d8e4cd0d2bf54330252151ec05d697f0c560",
+     "name": "NOTICE",
+     "size": 270
+    },
+    {
+     "digest": "sha256:5209c9a48c985b2c478a8b4ee105a9079114f8e24d70e47f5b860984af835750",
+     "name": "release-manifest.json",
+     "size": 815
+    },
+    {
+     "digest": "sha256:5154383d1ed2b782e0d72f9045bf05713102fa7db8bf9416117901294995822b",
+     "name": "RELEASE_NOTES.md",
+     "size": 452
+    },
+    {
+     "digest": "sha256:8e9f80f96c887815c486918c5b1a45d9b7591f894cda470289dd2b551fd1d50c",
+     "name": "SHA256SUMS",
+     "size": 895
+    },
+    {
+     "digest": "sha256:f811c5139183e3324f03b5f9511a1f9401bff13e90cda8de8c6947e816f4c457",
+     "name": "verification.json",
+     "size": 232
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.0.1-dev"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.coralhymn-em10-openfw",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "eacafa9ded9d60da7297df6cd3e011bef86dcb07",
+   "date": "2026-12-20",
+   "first_seen": "2026-12-24",
+   "name": "v0.0.1-dev"
+  }
+ ]
+}

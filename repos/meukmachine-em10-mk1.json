@@ -1,0 +1,17 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "meukmachine/em10_mk1",
+ "head": "4978baa4b74e765a0f2a3ede4f99a095e75b554b",
+ "head_date": "2026-11-18",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.meukmachine-em10-mk1",
+ "schema_version": 1,
+ "tags": []
+}

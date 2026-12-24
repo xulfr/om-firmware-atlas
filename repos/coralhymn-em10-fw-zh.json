@@ -1,0 +1,42 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "CoralHymn/em10-fw-zh",
+ "head": "e37db8d1358f887b66f698de2d95ea0d19922374",
+ "head_date": "2026-12-20",
+ "observed_on": "2026-12-24",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-20",
+   "files": [
+    {
+     "digest": "sha256:deac1ac78212c523f4313ad54dd8ada44dfd3f9845ab19e9b49510814fc6e6cd",
+     "name": "em10-fw-plugins-v1.0.0.zip",
+     "size": 102014
+    },
+    {
+     "digest": "sha256:1cce6801515a98fba9ffc01dfa2080635611cfa518174be058926ecb6a3c2850",
+     "name": "em10-fw-plugins-v1.0.0.zip.sha256",
+     "size": 93
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.coralhymn-em10-fw-zh",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "d155efe47672c2d1c8892fad7dee22af89db7a1e",
+   "date": "2026-12-20",
+   "first_seen": "2026-12-24",
+   "name": "v1.0.0"
+  }
+ ]
+}
