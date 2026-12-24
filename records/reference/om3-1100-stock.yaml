@@ -1,0 +1,398 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.om3-1100.draw-text
+  title: Draw text
+  summary: Draws a UTF-16 string in the camera font inside a box.
+  topics:
+  - interfaces
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x610e7818'
+  note: a0 graphics context, d0 24-byte style (colour, alignment, margins, edge), d1 string, a1 box x1, y1, x2, y2.
+  observations:
+  - method: physical-camera
+    source_ref: source.om3.note-stock-reuse
+    project_id: project.caduceus-om3
+    summary: Used for the titles of the row pages; the notes mark it camera-tested.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-stock-reuse
+    section: text-and-fonts
+- type: reference
+  id: reference.om3-1100.string-getter
+  title: Interface string by id
+  summary: Returns the UTF-16 text for a string id in the current language.
+  topics:
+  - interfaces
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x610f56a6'
+  note: d0 string id, returns a0. The port hooks it to answer with its own strings.
+  observations:
+  - method: physical-camera
+    source_ref: source.om3.note-stock-reuse
+    project_id: project.caduceus-om3
+    summary: Camera-tested through the firmware version screen.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-stock-reuse
+    section: text-and-fonts
+- type: reference
+  id: reference.om3-1100.font-table
+  title: Font table
+  summary: Font lookup per language; one font is filled.
+  topics:
+  - interfaces
+  last_reviewed: '2026-12-23'
+  category: table
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x603794ec'
+  note: Indexed by language, plus 74 x font id. Only id 1 is filled. GcSetFontById is at 0x610f459d.
+  observations:
+  - method: physical-camera
+    source_ref: source.om3.note-font
+    project_id: project.caduceus-om3
+    summary: Read from the camera over USB on 2026-12-14.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-font
+- type: reference
+  id: reference.om3-1100.picture-lookup
+  title: Interface picture by id
+  summary: Returns the descriptor of a picture id.
+  topics:
+  - interfaces
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x610f5611'
+  note: d0 picture id. The table pointer is at 0x60379740, four bytes per id.
+  observations:
+  - method: physical-camera
+    source_ref: source.om3.note-stock-reuse
+    project_id: project.caduceus-om3
+    summary: The port hooks this lookup to supply its own pictures; the table use is marked camera-tested.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-stock-reuse
+    section: pictures-and-icons
+- type: reference
+  id: reference.om3-1100.fseek
+  title: fseek
+  summary: Moves the position in an open card file.
+  topics:
+  - interfaces
+  - patching
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x608d4fb1'
+  note: Origin 2 is the start, 0 the current position and 1 the end. This is not the C order.
+  observations:
+  - method: physical-camera
+    source_ref: source.om3.note-stock-reuse
+    project_id: project.caduceus-om3
+    summary: Listed under file routines proven on the camera.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-stock-reuse
+    section: files-and-card
+- type: reference
+  id: reference.om3-1100.ftell
+  title: ftell
+  summary: Returns the position in an open card file.
+  topics:
+  - interfaces
+  - patching
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x608d4f47'
+  note: Same family as fopen, fread and fseek.
+  observations:
+  - method: physical-camera
+    source_ref: source.om3.note-stock-reuse
+    project_id: project.caduceus-om3
+    summary: Listed under file routines proven on the camera.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-stock-reuse
+    section: files-and-card
+- type: reference
+  id: reference.om3-1100.fwrite
+  title: fwrite
+  summary: Writes to an open card file.
+  topics:
+  - interfaces
+  - patching
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x608d4da9'
+  note: fopen with 'w' does not truncate an existing file on this camera.
+  observations:
+  - method: physical-camera
+    source_ref: source.om3.note-stock-reuse
+    project_id: project.caduceus-om3
+    summary: Listed under file routines proven on the camera.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-stock-reuse
+    section: files-and-card
+- type: reference
+  id: reference.om3-1100.setting-setter
+  title: Facade setting setter
+  summary: Sets a camera setting through the interface layer.
+  topics:
+  - interfaces
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x61085d05'
+  note: The port uses it for the Fn lever and for Image Aspect (setting 269).
+  observations:
+  - method: physical-camera
+    source_ref: source.om3.note-stock-reuse
+    project_id: project.caduceus-om3
+    summary: Camera-tested with the Fn lever keeping drive and subject detection.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-stock-reuse
+    section: settings-storage
+- type: reference
+  id: reference.om3-1100.setting-validators
+  title: Setting validator table
+  summary: One record per setting that says which values are allowed.
+  topics:
+  - interfaces
+  last_reviewed: '2026-12-23'
+  category: table
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x6061912c'
+  note: 1,712 records of 20 bytes.
+  observations:
+  - method: static-analysis
+    source_ref: source.om3.note-stock-reuse
+    project_id: project.caduceus-om3
+    summary: Read while adding the arrow keys to Button Function.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-stock-reuse
+    section: settings-storage
+- type: reference
+  id: reference.om3-1100.clock
+  title: Time since power-on
+  summary: Returns microseconds since power-on.
+  topics:
+  - tooling
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x60023c0d'
+  note: Computed as 0x7fffffff minus the down-counter at 0x98900284.
+  observations:
+  - method: physical-camera
+    source_ref: source.om3.note-stock-reuse
+    project_id: project.caduceus-om3
+    summary: Used to time the start-up; marked camera-tested.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-stock-reuse
+    section: other
+- type: reference
+  id: reference.om3-1100.colour-areas
+  title: The 12 colour areas
+  summary: Table of the hue range, saturation and lightness fields for each of the 12 colours.
+  topics:
+  - colour
+  last_reviewed: '2026-12-23'
+  category: table
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x606ba608'
+  note: 12 records of 28 bytes in two rings of six, so every hue lies in two areas. Stock hue and lightness amounts are
+    0. Full circle is 32768.
+  observations:
+  - method: physical-camera
+    source_ref: source.om3.note-colour-areas
+    project_id: project.caduceus-om3
+    summary: 'One colour changed at a time in RAW Data Edit: 144 of 144 patch and colour pairs matched the table.'
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-colour-areas
+- type: reference
+  id: reference.om3-1100.gamma-copier
+  title: RGB gamma curve copier
+  summary: Copies the red, green and blue tone curves into the output block.
+  topics:
+  - colour
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x605169a4'
+  note: a0 output block (tables at +1252, 640 bytes apart); a1, d0 and d1 are curve objects with 256 entries at +144. Called
+    from 0x60516c89.
+  observations:
+  - method: emulator
+    source_ref: source.om3.note-stock-reuse
+    project_id: project.caduceus-om3
+    summary: Traced in the emulator while keeping live view on its tone tables.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-stock-reuse
+    section: other
+- type: reference
+  id: reference.om3-1100.set-palette
+  title: Set palette entries
+  summary: Loads ARGB colours into the palette of a screen layer.
+  topics:
+  - interfaces
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x610f717b'
+  note: d0 first entry, d1 count, a0 layer object, a1 colours.
+  observations:
+  - method: emulator
+    source_ref: source.om3.note-stock-reuse
+    project_id: project.caduceus-om3
+    summary: Traced in the emulator.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-stock-reuse
+    section: other
+- type: reference
+  id: reference.om3-1100.gui-message
+  title: Build and send an interface message
+  summary: Builds an interface event; a second routine at 0x610f48ef sends it.
+  topics:
+  - interfaces
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x610f48c3'
+  note: d0 event, d1 parameter; the 7-word message is built at the address passed at (4,sp).
+  observations:
+  - method: emulator
+    source_ref: source.om3.note-stock-reuse
+    project_id: project.caduceus-om3
+    summary: Traced in the emulator while following a half-press restart.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-stock-reuse
+    section: other
+- type: reference
+  id: reference.om3-1100.gui-state-dispatch
+  title: Interface state dispatcher
+  summary: Frees the old screen and makes the next one.
+  topics:
+  - interfaces
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x610f5f88'
+  note: 'The next state is in d0 at 0x610f6016: 0x0403 is the control panel, 0x0418 Picture Mode.'
+  observations:
+  - method: emulator
+    source_ref: source.om3.note-stock-reuse
+    project_id: project.caduceus-om3
+    summary: Traced in the emulator.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-stock-reuse
+    section: other
+- type: reference
+  id: reference.om3-1100.cache-write-back
+  title: Write back the data cache
+  summary: Writes back and empties the data cache of the calling core.
+  topics:
+  - patching
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x60070e69'
+  note: No arguments. It leaves the instruction cache alone, and the notes found no stock routine that empties that after
+    start-up.
+  observations:
+  - method: emulator
+    source_ref: source.om3.note-stock-reuse
+    project_id: project.caduceus-om3
+    summary: Traced in the emulator.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-stock-reuse
+    section: other
+- type: reference
+  id: reference.om3-1100.image-aspect-setting
+  title: Image Aspect setting and its hidden values
+  summary: Setting 269 holds the aspect; two stock values are hidden from the menus.
+  topics:
+  - capture
+  last_reviewed: '2026-12-23'
+  category: data
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x6061b670'
+  note: The address is the setting's validator. 1 is 4:3, 2 3:2, 3 16:9, 4 1:1, 5 5:4. Values 6 and 7 are a hidden 7:6 and
+    6:5, which the port reuses for XPan and 21:9.
+  observations:
+  - method: physical-camera
+    source_ref: source.om3.note-stock-reuse
+    project_id: project.caduceus-om3
+    summary: The crop builds that change these cases were camera-tested in December 2026.
+  conflicts: []
+  detail:
+    source_ref: source.om3.note-stock-reuse
+    section: crop-modes-image-aspect-54-xpan-219

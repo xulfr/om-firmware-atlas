@@ -2,16 +2,16 @@
 
 # om10mi-mods install guide
 
-Install and restore instructions for the original E-M10 on 1.4, plus the recommended User Hue reset.
+Install and restore instructions for the original E-M10 on 1.4, with the version 94 and 132 downloads and the User Hue reset.
 
-**[Open original source](https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/INSTALL.md)**
+**[Open original source](https://github.com/Meghnus/om10mi-mods/blob/a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb/INSTALL.md)**
 
 **Kind:** github file. **Locator:** INSTALL.md.
 
-**Revision / release:** `c8d72448b8a2981cc995b70230e1619f1a89d39f`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Last reviewed 24 Nov 2026.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Last reviewed 23 Dec 2026.

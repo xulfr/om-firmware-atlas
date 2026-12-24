@@ -8,60 +8,64 @@ Exact-build facts only: never apply an address to another build or body. Status:
 
 | Rule | Status | Detail |
 |---|---|---|
-| Take section bounds from the loader, not from 0xFF runs | camera-confirmed | [d1] |
-| Gate on section initialisation, not on the load request | disputed | [d2] |
-| Keep patch state out of the loaded firmware image | camera-confirmed | [d3] |
+| Avoid the bare data-cache invalidate | single-source | [d1] |
+| Take section bounds from the loader, not from 0xFF runs | camera-confirmed | [d2] |
+| Gate on section initialisation, not on the load request | disputed | [d3] |
+| Keep patch state out of the loaded firmware image | camera-confirmed | [d4] |
 | Never write into the unprotected bootloader region | draft | — |
-| Leave the compressed section holding the card updater stock | single-source | [d4] |
+| Leave the compressed section holding the card updater stock | single-source | [d5] |
 
 ## firmware.om5-ii-1100: platform and built-in features
 
 | Fact | Value | Status | Detail |
 |---|---|---|---|
-| Image processor generation | TruePic IX | single-source | [d5] |
-| Main CPU | MN103/AM33-2, cores CPU0 to CPU2 | single-source | [d5] |
-| ARM co-processor | Cortex-A9, Linux 5.10 | single-source | [d5] |
-| Image memory class | 1 GB (same layout as the OM-5) | single-source | [d5] |
-| Update file magic | OE 14 80 | single-source | [d5] |
-| Firmware blocks | 5 | single-source | [d5] |
-| Main program compression | Two LZ4 sections | single-source | [d5] |
-| Wi-Fi chip | CYW43439 | single-source | [d5] |
-| Live ND | Native: ND2 to ND16; ND32 to ND128 strings are shared UI only | single-source | [d6] |
-| USB webcam (UVC) | Native | single-source | [d5] |
-| Live GND | Partial: Settings and UI only; the shooting API methods are empty stubs | single-source | [d7] |
-| Handheld High Res Shot | Native: Jobs 14 and 15 changed from the OM-5 | single-source | [d5] |
-| Starry Sky AF | Native: Adds start triggers | single-source | [d5] |
-| AI subject detection AF | Dormant code: Code and menu present, not reachable | single-source | [d8] |
+| Image processor generation | TruePic IX | single-source | [d6] |
+| Main CPU | MN103/AM33-2, cores CPU0 to CPU2 | single-source | [d6] |
+| ARM co-processor | Cortex-A9, Linux 5.10 | single-source | [d6] |
+| Image memory class | 1 GB (same layout as the OM-5) | single-source | [d6] |
+| Update file magic | OE 14 80 | single-source | [d6] |
+| Firmware blocks | 5 | single-source | [d6] |
+| Main program compression | Two LZ4 sections | single-source | [d6] |
+| Wi-Fi chip | CYW43439 | single-source | [d6] |
+| Live ND | Native: ND2 to ND16; ND32 to ND128 strings are shared UI only | single-source | [d7] |
+| USB webcam (UVC) | Native | single-source | [d6] |
+| Live GND | Partial: Settings and UI only; the shooting API methods are empty stubs | single-source | [d8] |
+| Handheld High Res Shot | Native: Jobs 14 and 15 changed from the OM-5 | single-source | [d6] |
+| Starry Sky AF | Native: Adds start triggers | single-source | [d6] |
+| AI subject detection AF | Dormant code: Code and menu present, not reachable | single-source | [d9] |
 
 ## firmware.om5-ii-1100
 
 | Name | Space | Address | Kind | Status | Detail |
 |---|---|---|---|---|---|
-| Section descriptor table | runtime-cached | `0x600284fc` | table | single-source | [d2] |
+| Section descriptor table | runtime-cached | `0x600284fc` | table | single-source | [d3] |
 | Debug shell damage command handler | runtime-cached | `0x60174685` | function | draft | — |
-| FastEndCb hook site | runtime-cached | `0x601b1362` | hook-site | camera-confirmed | [d9] |
-| White balance commit | runtime-cached | `0x602d19b6` | hook-site | single-source | [d10] |
-| Section 2 tail filler | runtime-cached | `0x605af4c0..0x605af800` | free-space | camera-confirmed | [d9] |
-| Section 5 loaded range | runtime-cached | `0x60843000..0x60846000` | layout | single-source | [d2] |
-| Picture editor setting read | runtime-cached | `0x6091c66d` | hook-site | single-source | [d10] |
-| Section 7 loaded range | runtime-cached | `0x60cbe800..0x61343800` | layout | single-source | [d4] |
-| Update component kind dispatch | runtime-cached | `0x60ce6aa5` | function | single-source | [d11] |
-| Section 9 flag word | runtime-cached | `0x615ee7c0` | data | camera-confirmed | [d9] |
-| Section ready bits | runtime-uncached | `0xa26e2694` | data | single-source | [d2] |
-| Section requested bits | runtime-uncached | `0xa26e2698` | data | disputed | [d2] |
-| Free DRAM gap | runtime-uncached | `0xa3456d74..0xa3791000` | free-space | camera-confirmed | [d12] |
+| FastEndCb hook site | runtime-cached | `0x601b1362` | hook-site | camera-confirmed | [d10] |
+| White balance commit | runtime-cached | `0x602d19b6` | hook-site | single-source | [d11] |
+| Section 2 tail filler | runtime-cached | `0x605af4c0..0x605af800` | free-space | camera-confirmed | [d10] |
+| Section 5 loaded range | runtime-cached | `0x60843000..0x60846000` | layout | single-source | [d3] |
+| Picture editor setting read | runtime-cached | `0x6091c66d` | hook-site | single-source | [d11] |
+| Japan-only language check | runtime-cached | `0x6091fa32` | function | single-source | [d12] |
+| Section 7 loaded range | runtime-cached | `0x60cbe800..0x61343800` | layout | single-source | [d5] |
+| Update component kind dispatch | runtime-cached | `0x60ce6aa5` | function | single-source | [d13] |
+| Section 9 flag word | runtime-cached | `0x615ee7c0` | data | camera-confirmed | [d10] |
+| Section ready bits | runtime-uncached | `0xa26e2694` | data | single-source | [d3] |
+| Section requested bits | runtime-uncached | `0xa26e2698` | data | disputed | [d3] |
+| Free DRAM gap | runtime-uncached | `0xa3456d74..0xa3791000` | free-space | camera-confirmed | [d14] |
 
-[d1]: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/safety/CODE_SPACE.md#om-3-v22-precedent
-[d2]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-STARTUP-FIX-2026-11-06.md
-[d3]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-IMAGE-STORE-FAULT-2026-11-11.md
-[d4]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-STOCK-SECTION7.md#build-boundary
-[d5]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/bodies/comparison.md
-[d6]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-nd.md#other-cameras
-[d7]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-gnd.md#live-gnd-by-body
-[d8]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/af-detect.md
-[d9]: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/patch.md#2-where-it-hooks
-[d10]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-BRICK-RISK.md#hook-and-edit-map
-[d11]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-BRICK-RISK.md#risk-register
-[d12]: https://github.com/necrostaz/omkit/blob/37633e39c7a3c647111ba63f62dec944af2f1c07/docs/platform/om5m2/fw1100/system.md#13-the-omkit-area
+[d1]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/reference/gotchas.md
+[d2]: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/safety/CODE_SPACE.md#om-3-v22-precedent
+[d3]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-STARTUP-FIX-2026-11-06.md
+[d4]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-IMAGE-STORE-FAULT-2026-11-11.md
+[d5]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-STOCK-SECTION7.md#build-boundary
+[d6]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/bodies/comparison.md
+[d7]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/live-nd.md#other-cameras
+[d8]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-gnd.md#live-gnd-by-body
+[d9]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/af-detect.md
+[d10]: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/patch.md#2-where-it-hooks
+[d11]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-BRICK-RISK.md#hook-and-edit-map
+[d12]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/maintenance.md#destination-sales-region-code
+[d13]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-BRICK-RISK.md#risk-register
+[d14]: https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/platform/om5m2/fw1100/system.md#13-the-omkit-area
 
 Records: [hazards-sections.yaml](../../../records/reference/hazards-sections.yaml), [hazards.yaml](../../../records/reference/hazards.yaml), [om5-ii-1100-loader.yaml](../../../records/reference/om5-ii-1100-loader.yaml), [om5-ii-1100-platform.yaml](../../../records/reference/om5-ii-1100-platform.yaml), [om5-ii-1100.yaml](../../../records/reference/om5-ii-1100.yaml).

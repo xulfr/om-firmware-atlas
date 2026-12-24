@@ -3,25 +3,23 @@ records:
 - type: source
   id: source.epm2.readme
   title: EPM2Mod overview
-  summary: One table of every added feature (film simulations, interval shooting, level gauge, focus peaking, Lowest S/S,
-    spot metering at the AF point, Light Box, ART BKT in RAW Data Edit, Disable IBIS, Mysets on Fn and the top menu, snap
-    focus), the landscape of other Olympus firmware projects, and installer and CLI install steps. Snap focus works with
-    the five Olympus M.Zuiko lenses tested so far and not with Panasonic Lumix lenses.
+  summary: Every added feature with its guide, how releases are tested, and install steps. Since December it lists the webcam
+    and tethered shooting for a Mac.
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: README.md
-  commit: a3c0e9b1687c026a4fa110c884bd408225e9048c
-  last_reviewed: '2026-12-13'
+  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.epm2.feasibility
   title: E-PM2 feasibility and real limits
-  summary: Measured limits, resources, recovery record and what is feasible, each labelled verified, inferred or unknown;
-    from 2026-12-04 the 1/4000 s shutter limit is measured on two bodies.
+  summary: Measured limits, resources, recovery record and what is feasible, each labelled verified, inferred or unknown,
+    with the state of every feature including the webcam and tethered shooting.
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/dev/feasibility.md
-  commit: 6e5ade9e45dcccefc7f4c80b666a591192142b98
-  last_reviewed: '2026-12-05'
+  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.epm2.install
   title: EPM2Mod pinned build
@@ -31,6 +29,7 @@ records:
   repo_id: repo.cfu288-epm2mod
   path: docs/user/install.md
   commit: 1a491e2a341a667bee605d041252389e422f36c3
+  tracked_ref: 1a491e2a341a667bee605d041252389e422f36c3
   last_reviewed: '2026-12-02'
 - type: source
   id: source.epm2.camera-log
@@ -49,8 +48,8 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/reference/firmware-format.md
-  commit: f8f173d8b53d4370f85505cdec7be2b52d1ec830
-  last_reviewed: '2026-11-20'
+  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
+  last_reviewed: '2026-12-23'
   last_checked: '2026-11-21'
   retrieved_on: '2026-11-21'
 - type: source
@@ -62,18 +61,17 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/reference/model-matrix.md
-  commit: 6e5ade9e45dcccefc7f4c80b666a591192142b98
-  last_reviewed: '2026-12-05'
+  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.epm2.landscape
   title: Olympus custom firmware landscape
-  summary: Known projects by camera on 2026-12-04, including ports of EPM2Mod to the E-P1, E-P2 and E-P3, and why EPM2Mod
-    is not a fork of the newer-body mods.
+  summary: Known Olympus firmware projects by camera on 2026-12-21, with this Atlas among its sources.
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/reference/landscape.md
-  commit: 6e5ade9e45dcccefc7f4c80b666a591192142b98
-  last_reviewed: '2026-12-05'
+  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.epm2.releases
   title: EPM2Mod releases
@@ -164,6 +162,7 @@ records:
   repo_id: repo.cfu288-epm2mod
   path: docs/user/install.md
   commit: 475486f4d581d090162ea9f733fb31e05bc6e08a
+  tracked_ref: 475486f4d581d090162ea9f733fb31e05bc6e08a
   last_reviewed: '2026-11-22'
 - type: source
   id: source.epm2.camera-log-peaking-mf
@@ -242,13 +241,13 @@ records:
 - type: source
   id: source.epm2.load-order
   title: E-PM2 load order, space and open risks
-  summary: How the E-PM2 1.6 firmware is copied to RAM in segments, the rule for patch code that follows, free space per
-    region and the transfers from early- to late-loaded code still accepted, as of film-tables-fix.
+  summary: How the E-PM2 1.6 firmware is copied to RAM in segments, the rule for patch code that follows and free space
+    per region.
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/dev/load-order.md
-  commit: 1a491e2a341a667bee605d041252389e422f36c3
-  last_reviewed: '2026-12-02'
+  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
+  last_reviewed: '2026-12-23'
   reuse_note: Linked and synthesised; labels V, I and U are the project's own.
 - type: source
   id: source.epm2.install-v20261130
@@ -286,14 +285,13 @@ records:
 - type: source
   id: source.epm2.camera-log-iso-low
   title: E-PM2 ISO LOW candidate camera log
-  summary: Emulator checks of the candidate build iso-low on 2026-12-04 and the owner's first two camera frames on 2026-12-05,
-    with what the two frames cannot separate and what is not yet tested. On the branch exp/iso-low (pull request 43), not
-    on main.
+  summary: Camera log of the ISO LOW candidates to 2026-12-10. The first design worked with one stop more exposure; a second
+    one hung the camera; the setting was taken out of the release build.
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/camera-log/2026-12-04-iso-low.md
-  commit: 7d23afed0b6f9a70420ea572851bd6b4fbf17c84
-  last_reviewed: '2026-12-05'
+  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.epm2.v20261211
   title: EPM2Mod 2026.12.11 release notes
@@ -304,3 +302,21 @@ records:
   tag: v2026.12.11
   published_on: '2026-12-11'
   last_reviewed: '2026-12-13'
+- type: source
+  id: source.epm2.guide-webcam
+  title: EPM2Mod webcam guide
+  summary: How to use the E-PM2 as a webcam on a Mac over USB, from a menu bar app.
+  source_kind: github-file
+  repo_id: repo.cfu288-epm2mod
+  path: docs/guide/webcam.md
+  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.epm2.guide-tethered
+  title: EPM2Mod tethered shooting guide
+  summary: How to send each photo to a folder on a Mac over the USB cable.
+  source_kind: github-file
+  repo_id: repo.cfu288-epm2mod
+  path: docs/guide/tethered-shooting.md
+  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
+  last_reviewed: '2026-12-23'

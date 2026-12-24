@@ -2,16 +2,16 @@
 
 # FILMLOOK module
 
-Film look in one picture mode slot, .ISP presets on the card, the column order tone curve, lens, Bloom, Halation and grain (FILMLOOK 1.14, core API 21), settings, store and limits.
+Film look in one picture mode slot, .ISP presets on the card, the column of settings with the colour filter and favourites of 0.4.0, store and limits (FILMLOOK 1.15).
 
-**[Open original source](https://github.com/necrostaz/omkit/blob/37633e39c7a3c647111ba63f62dec944af2f1c07/docs/modules/filmlook/README.md)**
+**[Open original source](https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/modules/filmlook/README.md)**
 
 **Kind:** github file. **Locator:** docs/modules/filmlook/README.md.
 
-**Revision / release:** `37633e39c7a3c647111ba63f62dec944af2f1c07`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `46af8e351810993ffecbe7e736ecc3cae64e859b`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omkit.yaml) · Last reviewed 13 Dec 2026.
+[Canonical record](../../records/sources/omkit.yaml) · Last reviewed 23 Dec 2026.

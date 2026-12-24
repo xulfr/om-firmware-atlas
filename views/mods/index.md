@@ -80,7 +80,7 @@ Latest: v0.37, 11 Dec 2026
 
 <div class="project-card" data-filter-item data-camera="OM-5 Mark II" markdown="1">
 
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Live ND32 and ND64 (LIVEND)</li><li>Filters and favourites for film looks</li><li>Lenses on stills</li><li>Card-loaded core and modules</li><li>Creative profiles (CREATPRF)</li><li>Film look (FILMLOOK)</li></ul><p>and 3 more</p></div></div>
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Live ND32 and ND64 (LIVEND)</li><li>Filters and favourites for film looks</li><li>Lenses on stills</li><li>Card-loaded core and modules</li><li>Creative profiles (CREATPRF)</li><li>Film look (FILMLOOK)</li></ul><p>and 5 more</p></div></div>
 
 [OMKit](../projects/omkit.md){ .card-title }
 
@@ -112,7 +112,7 @@ Latest: v1.1.2, 22 Dec 2026
 
 <div class="project-card" data-filter-item data-camera="OM-D E-M10 Mark IV" markdown="1">
 
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li><li>Shared LOOKS.BIN, loaded at boot</li></ul><p>and 4 more</p></div></div>
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li><li>Shared LOOKS.BIN, loaded at boot</li></ul><p>and 10 more</p></div></div>
 
 [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md){ .card-title }
 
@@ -121,7 +121,7 @@ Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color 
 For: OM-D E-M10 Mark IV
 { .card-cameras }
 
-Latest: v0.5.1, 21 Dec 2026
+Latest: v0.5.2-rc1 (pre-release), 22 Dec 2026
 { .card-meta }
 
 </div>
@@ -160,7 +160,7 @@ Latest: v2.0, 20 Dec 2026
 
 <div class="project-card" data-filter-item data-camera="OM-D E-M1 Mark III" markdown="1">
 
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Highlight and Shadow per picture mode</li><li>2:1 aspect</li><li>Digital Teleconverter 1x, 2x and 3x</li><li>Menu highlight colour and overlay transparency</li><li>Panorama 65:24</li><li>Focus stacking with any lens</li></ul><p>and 23 more</p></div></div>
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Highlight and Shadow per picture mode</li><li>2:1 aspect</li><li>Digital Teleconverter 1x, 2x and 3x</li><li>Menu highlight colour and overlay transparency</li><li>Panorama 65:24</li><li>Focus stacking with any lens</li></ul><p>and 24 more</p></div></div>
 
 [E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md){ .card-title }
 
@@ -238,15 +238,15 @@ Latest: v0.6.1-dof, 16 Dec 2026
 
 </div>
 
-<div class="project-card" data-filter-item data-camera="OM-5|OM-5 Mark II|OM-3|PEN E-P7|PEN-F|OM-D E-M1 Mark III|OM-D E-M1X|OM-D E-M5 Mark III|OM-D E-M10 Mark IV|OM-D E-M10 Mark II|OM-D E-M10 (Mark I)" markdown="1">
+<div class="project-card" data-filter-item data-camera="OM-5|OM-5 Mark II|OM-3|PEN E-P7|PEN-F|OM-D E-M1 Mark III|OM-D E-M1X|OM-D E-M5 Mark III|OM-D E-M10 Mark IV|OM-D E-M10 Mark II|OM-D E-M10 (Mark I)|OM-1|OM-1 Mark II|OM-D E-M1 Mark II|OM-D E-M1|OM-D E-M5 Mark II|OM-D E-M5|PEN E-PL8" markdown="1">
 
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Subject tracking change</li><li>OM-5 Mark II interface port</li><li>Back to Film</li><li>Infrared red-blue swap</li><li>Panasonic aperture rings</li><li>Korean menus</li></ul><p>and 9 more</p></div></div>
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Subject tracking change</li><li>OM-5 Mark II interface port</li><li>Back to Film</li><li>Infrared red-blue swap</li><li>Panasonic aperture rings</li><li>Korean menus</li></ul><p>and 14 more</p></div></div>
 
 [db firmware / om-c-firmware](../projects/db-firmware.md){ .card-title }
 
 Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to new burst rates.
 
-For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III, OM-D E-M1X, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, OM-D E-M10 Mark II, OM-D E-M10 (Mark I)
+For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III, OM-D E-M1X, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, OM-D E-M10 Mark II, OM-D E-M10 (Mark I), OM-1, OM-1 Mark II, OM-D E-M1 Mark II, OM-D E-M1, OM-D E-M5 Mark II, OM-D E-M5, PEN E-PL8
 { .card-cameras }
 
 Latest: dbv0.5.0.a, 15 Dec 2026
@@ -272,7 +272,7 @@ Latest: v2.3.0, 13 Dec 2026
 
 <div class="project-card" data-filter-item data-camera="PEN E-PM2" markdown="1">
 
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Mysets on Fn and the top menu</li><li>Film simulations</li><li>Interval shooting</li><li>Level gauge</li><li>Focus peaking</li><li>Lowest S/S Setting for ISO Auto</li></ul><p>and 6 more</p></div></div>
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Mysets on Fn and the top menu</li><li>Film simulations</li><li>Interval shooting</li><li>Level gauge</li><li>Focus peaking</li><li>Lowest S/S Setting for ISO Auto</li></ul><p>and 8 more</p></div></div>
 
 [EPM2Mod](../projects/epm2mod.md){ .card-title }
 

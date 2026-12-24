@@ -3,23 +3,23 @@ records:
 - type: source
   id: source.cem10iv.readme
   title: Caduceus for E-M10 Mark IV overview
-  summary: Release status through v0.4.0, what ships, camera-tested and emulator-only labels per feature, build, flash and
+  summary: Release status through v0.5.1, what ships, camera-tested and emulator-only labels per feature, build, flash and
     restore steps, known issues and the roadmap.
   source_kind: github-file
   repo_id: repo.hessius-caduceus-em10iv
   path: README.md
-  commit: f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8
-  last_reviewed: '2026-12-13'
+  commit: 4ace620a7808d4f1477a1aab36685cdac4dd07de
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.cem10iv.install
   title: Caduceus for E-M10 Mark IV install guide
-  summary: Checks, stock file identity, the turnkey installer and CLI builds, flashing, restore and default features; from
-    v0.4.0 the --gate-b flag is accepted and ignored.
+  summary: Checks, stock file identity, the installer and command-line builds, flashing, restore and the default features
+    of v0.5.1.
   source_kind: github-file
   repo_id: repo.hessius-caduceus-em10iv
   path: docs/INSTALL.md
-  commit: f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8
-  last_reviewed: '2026-12-13'
+  commit: 4ace620a7808d4f1477a1aab36685cdac4dd07de
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.cem10iv.v010
   title: Caduceus for E-M10 Mark IV v0.1.0 release notes
@@ -35,13 +35,13 @@ records:
 - type: source
   id: source.cem10iv.hardware
   title: Caduceus for E-M10 Mark IV hardware test log
-  summary: 'Phase 4 camera log: steps 1 to 6 and the v0.1.0 gates, then the user-reported camera passes for v0.2.0, the
-    v0.3.0 split tone, section gate and Glow builds, and the v0.4.0 smoke test, with the Color Creator crash evidence.'
+  summary: Camera log from the first ladder steps to December 2026, with the maintainer's results per build. It traces the
+    Color Creator freezes (#115) to the grain effect on Color Creator photos and records one freeze with a Bloom look.
   source_kind: github-file
   repo_id: repo.hessius-caduceus-em10iv
   path: port/docs/test_logs/phase4_hardware.md
-  commit: f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8
-  last_reviewed: '2026-12-13'
+  commit: 4ace620a7808d4f1477a1aab36685cdac4dd07de
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.cem10iv.address-map
   title: Caduceus for E-M10 Mark IV address map, E140 1.1
@@ -49,8 +49,8 @@ records:
   source_kind: github-file
   repo_id: repo.hessius-caduceus-em10iv
   path: port/docs/address_map.md
-  commit: f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8
-  last_reviewed: '2026-12-13'
+  commit: 4ace620a7808d4f1477a1aab36685cdac4dd07de
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.cem10iv.v020
   title: Caduceus for E-M10 Mark IV v0.2.0 release notes
@@ -120,6 +120,20 @@ records:
   commit: 4ace620a7808d4f1477a1aab36685cdac4dd07de
   tracked_ref: v0.5.1
   published_on: '2026-12-21'
+  last_reviewed: '2026-12-23'
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
+    in this review.
+- type: source
+  id: source.cem10iv.v052rc1
+  title: Caduceus for E-M10 Mark IV v0.5.2-rc1 release notes
+  summary: Main and experimental test builds with button actions, look recipes in EXIF and, in the experimental build, saving
+    custom modes. Neither exact image had been flashed when the notes were written.
+  source_kind: github-file
+  repo_id: repo.hessius-caduceus-em10iv
+  path: port/docs/v0.5.2_rc1_release_notes.md
+  commit: 634c597835060f225c1f31e34ef3134dfab35fd4
+  tracked_ref: v0.5.2-rc1
+  published_on: '2026-12-22'
   last_reviewed: '2026-12-23'
   reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
     in this review.

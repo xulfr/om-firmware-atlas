@@ -23,7 +23,7 @@ Pick firmware mods for the E-M1 Mark III and build your own update file.
 
 ## About
 
-The author paused the project on 2026-11-20 and resumed it the next day. From 2026-11-30 the README said they would rather not continue and would work on it sporadically, when inspired, describing the firmware as fully functional, and that Microsoft flags the app as a virus, which the author called a false positive. That notice was gone from the README by 2026-12-04, which again lists what the author is working on.
+The author paused the project on 2026-11-20 and resumed it the next day. From 2026-11-30 the README said they would rather not continue and would work on it sporadically, when inspired, describing the firmware as fully functional, and that Microsoft flags the app as a virus, which the author called a false positive. That notice was gone from the README by 2026-12-04, which again lists what the author is working on. On 2026-12-23 the README put the project on hold again.
 
 The E-M1 III Mod Builder is a small Mac and Windows app. It downloads the official E-M1 Mark III firmware 1.6 from OM Digital Solutions' update server, checks its SHA-256, lets you tick the mods you want and writes an E1399999.BIN for the camera's card updater. The mods are stored as edit lists, so no OM firmware is kept in the app.
 
@@ -31,9 +31,8 @@ The mods cover a 65:24 XPAN aspect, focus stacking with any lens, High Res with 
 
 ### What it's working towards
 
+- PEN-F colour profiles on the E-M1 Mark III. On 2026-12-23 the author puts the port at 90 percent: the profiles work on the camera with saturation for 12 colours, but have no menu yet. Hue and brightness were planned next.
 - The author's list of unfinished ideas (100 % JPEG quality, 240 fps slow motion, loading looks from the card) is in the repository.
-- A colour (HSL) profile, which the README of 2026-12-21 calls very buggy and not usable yet. The author plans to finish the project after it.
-- The README of 2026-12-04 listed six Custom Picture Profiles replacing the stock ones, per-profile shadow, midtone and highlight settings, proper names and icons for the new tone curves, and full-sensor highlight and shadow metering as work in progress.
 
 ## Cameras
 
@@ -43,7 +42,7 @@ The mods cover a 65:24 XPAN aspect, focus stacking with any lens, High Res with 
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 29 features, including Highlight and Shadow per picture mode, 2:1 aspect and Digital Teleconverter 1x, 2x and 3x.
+**For this camera:** 30 features, including Highlight and Shadow per picture mode, 2:1 aspect and Digital Teleconverter 1x, 2x and 3x.
 { .card-for }
 
 **Get it:** [mod-builder-1.38](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38), 20 Dec 2026 · [Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md)
@@ -408,6 +407,18 @@ Replaces i-Finish with a separate monochrome profile. The author reports the pro
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**PEN-F colour profiles** <span class="pill pill-in-development">In development</span>
+{ .feature-head #feature-pen-f-colour-profiles }
+
+The author reports the PEN-F's colour profiles working on the camera with saturation for 12 colours, but without a menu. Not in any packaged builder. On hold since 2026-12-23.
+
+[OM-D E-M1 Mark III](../cameras/em1-iii.md)
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
@@ -432,7 +443,7 @@ OM-D E-M1 Mark III: [Report your result](https://github.com/xulfr/om-firmware-at
 
 ## Status and open questions { #research-notes }
 
-The latest packaged builder is mod-builder-1.38 (2026-12-20) for stock firmware 1.6. Since 1.32 it gained Highlight and Shadow per picture mode, which the author reports camera-tested, brought back Custom Modes C1 to C4 in video and dropped the 2:1 aspect. The README of 2026-12-21 still offers 2:1, and says an HSL colour profile is very buggy and not usable; the author plans to stop after it.
+On hold since 2026-12-23: the README says the author no longer has access to the AI model used for the work and cannot pay for more. The latest packaged builder is mod-builder-1.38 (2026-12-20) for stock firmware 1.6. It has Highlight and Shadow per picture mode, which the author reports camera-tested, and Custom Modes C1 to C4 in video; the 2:1 aspect was dropped. The README calls the HSL colour profile very buggy and not usable.
 
 - [Multiple Exposure showed no preview between frames 2–3 and 3–4, with a fix in test 1.746. The author removed the mod from the main branch on 2026-11-24 without recording a camera result for that test.](https://github.com/dfeldt91-blip/E-M1-Miii/blob/ae16f3d2836e7273164c7cd3497237117c8b9ff9/docs/FINDINGS.md) (paused)
 

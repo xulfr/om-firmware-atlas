@@ -4,14 +4,14 @@
 
 How to draw boxes, curves, pictures, camera-font text, see-through palettes and animation on the GUI layers with the camera's own calls; emulator-verified.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/guides/drawing-your-own.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/guides/drawing-your-own.md)**
 
 **Kind:** github file. **Locator:** docs/guides/drawing-your-own.md.
 
-**Revision / release:** `0a5472fbd546ac69480eff6fd57a3f2babc8eed7`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `eece56a34d817cc688fc03363ba4c4b93edd5f05`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Written by the notes' author; docs CC BY 4.0, tools MIT per the repo licences.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-drawing.yaml) · Last reviewed 13 Dec 2026.
+[Canonical record](../../records/sources/em5-iii-notes-drawing.yaml) · Last reviewed 23 Dec 2026.

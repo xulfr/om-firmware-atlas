@@ -1,0 +1,257 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.em1-iii-1600.main-code-base
+  title: Main program address range
+  summary: Block 0 of firmware 1.6 runs from 0x60021020 to 0x61a20fe0.
+  topics:
+  - platform
+  last_reviewed: '2026-12-23'
+  category: layout
+  firmware_ids:
+  - firmware.em1-iii-1600
+  address:
+    space: runtime-cached
+    value: '0x60021020'
+  note: 27,262,912 bytes. Two compressed regions unpack to 0x60803000 and 0x60c6c000 at start-up, so read the unpacked image.
+  observations:
+  - method: static-analysis
+    source_ref: source.em1m3.findings
+    project_id: project.em1-iii-mod-builder
+    summary: Read from the disassembly on 2026-12-06; not run.
+  conflicts: []
+  detail:
+    source_ref: source.em1m3.findings
+    section: firmware-block-inventory-2026-12-06-consolidated-from-unpack-manifest--probes
+- type: reference
+  id: reference.em1-iii-1600.debug-printf
+  title: Debug printf
+  summary: The debug print routine most dump code calls.
+  topics:
+  - tooling
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.em1-iii-1600
+  address:
+    space: runtime-cached
+    value: '0x6002372a'
+  note: 4,073 callers.
+  observations:
+  - method: static-analysis
+    source_ref: source.em1m3.findings
+    project_id: project.em1-iii-mod-builder
+    summary: Read from the disassembly on 2026-12-06; not run.
+  conflicts: []
+  detail:
+    source_ref: source.em1m3.findings
+    section: block-0-function-map--consolidated-2026-12-06
+- type: reference
+  id: reference.em1-iii-1600.trace-logger
+  title: Trace logger
+  summary: Writes trace log entries.
+  topics:
+  - tooling
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.em1-iii-1600
+  address:
+    space: runtime-cached
+    value: '0x614a4fd9'
+  note: Named by the project; arguments are not given.
+  observations:
+  - method: static-analysis
+    source_ref: source.em1m3.findings
+    project_id: project.em1-iii-mod-builder
+    summary: Read from the disassembly on 2026-12-06; not run.
+  conflicts: []
+  detail:
+    source_ref: source.em1m3.findings
+    section: block-0-function-map--consolidated-2026-12-06
+- type: reference
+  id: reference.em1-iii-1600.strcmp
+  title: strcmp
+  summary: Compares two strings.
+  topics:
+  - tooling
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.em1-iii-1600
+  address:
+    space: runtime-cached
+    value: '0x600ee604'
+  note: Useful to find command and name lookups.
+  observations:
+  - method: static-analysis
+    source_ref: source.em1m3.findings
+    project_id: project.em1-iii-mod-builder
+    summary: Read from the disassembly on 2026-12-06; not run.
+  conflicts: []
+  detail:
+    source_ref: source.em1m3.findings
+    section: block-0-function-map--consolidated-2026-12-06
+- type: reference
+  id: reference.em1-iii-1600.flash-reader
+  title: Flash reader
+  summary: Reads from flash memory.
+  topics:
+  - platform
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.em1-iii-1600
+  address:
+    space: runtime-cached
+    value: '0x60022454'
+  note: Named by the project; arguments are not given.
+  observations:
+  - method: static-analysis
+    source_ref: source.em1m3.findings
+    project_id: project.em1-iii-mod-builder
+    summary: Read from the disassembly on 2026-12-06; not run.
+  conflicts: []
+  detail:
+    source_ref: source.em1m3.findings
+    section: block-0-function-map--consolidated-2026-12-06
+- type: reference
+  id: reference.em1-iii-1600.task-dispatcher
+  title: Task dispatcher
+  summary: Switches between tasks.
+  topics:
+  - platform
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.em1-iii-1600
+  address:
+    space: runtime-cached
+    value: '0x60038885'
+  note: Named by the project from the disassembly.
+  observations:
+  - method: static-analysis
+    source_ref: source.em1m3.findings
+    project_id: project.em1-iii-mod-builder
+    summary: Read from the disassembly on 2026-12-06; not run.
+  conflicts: []
+  detail:
+    source_ref: source.em1m3.findings
+    section: block-0-function-map--consolidated-2026-12-06
+- type: reference
+  id: reference.em1-iii-1600.debug-shell
+  title: Debug shell code
+  summary: Address range of the built-in debug shell.
+  topics:
+  - tooling
+  last_reviewed: '2026-12-23'
+  category: layout
+  firmware_ids:
+  - firmware.em1-iii-1600
+  address:
+    space: runtime-cached
+    value: '0x615cfc00'
+  note: Runs to 0x615d2fff.
+  observations:
+  - method: static-analysis
+    source_ref: source.em1m3.findings
+    project_id: project.em1-iii-mod-builder
+    summary: Read from the disassembly on 2026-12-06; not run.
+  conflicts: []
+  detail:
+    source_ref: source.em1m3.findings
+    section: block-0-function-map--consolidated-2026-12-06
+- type: reference
+  id: reference.em1-iii-1600.property-getter
+  title: Property getter
+  summary: Reads a stored property.
+  topics:
+  - interfaces
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.em1-iii-1600
+  address:
+    space: runtime-cached
+    value: '0x6005fa9c'
+  note: A 19-byte wrapper that calls 0x6005ea50.
+  observations:
+  - method: static-analysis
+    source_ref: source.em1m3.findings
+    project_id: project.em1-iii-mod-builder
+    summary: Read from the disassembly on 2026-12-06; not run.
+  conflicts: []
+  detail:
+    source_ref: source.em1m3.findings
+    section: normal-path-writerreader-of-snapshot-26087-resolved-via-0x65e7--2026-12-06
+- type: reference
+  id: reference.em1-iii-1600.image-parameter-dump
+  title: Image parameter dump
+  summary: Debug code that prints the image-processing parameters by name.
+  topics:
+  - colour
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.em1-iii-1600
+  address:
+    space: runtime-cached
+    value: '0x615e078a'
+  note: 'Its strings name the fields: Color Creator hue at +5536 and saturation at +5537, 12 colour saturations from +5538,
+    and the monochrome creator from +5550.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em1m3.findings
+    project_id: project.em1-iii-mod-builder
+    summary: Read from the disassembly on 2026-12-06; not run.
+  conflicts: []
+  detail:
+    source_ref: source.em1m3.findings
+    section: adjustable-picture-mode-parameter-tables-probed-2026-12-06
+- type: reference
+  id: reference.em1-iii-1600.image-effect-applier
+  title: Image effect applier
+  summary: Copies the parameters of an image effect into place.
+  topics:
+  - colour
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.em1-iii-1600
+  address:
+    space: runtime-cached
+    value: '0x6039d792'
+  note: Reached through 0x602a23fb and a short jump at 0x6039d6a6.
+  observations:
+  - method: static-analysis
+    source_ref: source.em1m3.findings
+    project_id: project.em1-iii-mod-builder
+    summary: Read from the disassembly on 2026-12-06; not run.
+  conflicts: []
+  detail:
+    source_ref: source.em1m3.findings
+    section: imgpro-system-block-0-parameter-builder-dump-code-image-applier-2026-12-06
+- type: reference
+  id: reference.hazard.em1-iii-boot-pools
+  title: Blank 0xff areas that the E-M1 III uses as memory at start-up
+  summary: Four blank areas and the one at 0x600e0800 are memory pools, not free space.
+  topics:
+  - patching
+  last_reviewed: '2026-12-23'
+  category: hazard
+  firmware_ids:
+  - firmware.em1-iii-1600
+  note: Pools start at 0x602859a0, 0x6028f0c4, 0x60292804, 0x6029952c and 0x600e0800. The project uses the padding from
+    0x600d24f0 to 0x600dffff instead.
+  consequence: The camera overwrites the added code or data and restarts at every start-up.
+  symptoms:
+  - symptom.start-failure
+  observations:
+  - method: physical-camera
+    source_ref: source.em1m3.findings
+    project_id: project.em1-iii-mod-builder
+    summary: Test build 1.715 kept data at 0x600e1000 and boot-looped.
+  conflicts: []
+  detail:
+    source_ref: source.em1m3.findings
+    section: base-section-0xff-ranges-that-are-not-free-boot-ram-pools

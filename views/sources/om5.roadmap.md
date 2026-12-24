@@ -4,14 +4,14 @@
 
 The one roadmap from 2026-12-06 (owner): Caduceus Studio on OMKit, full screen from SCP → Picture Mode, as OMKit modules with Caduceus's patch queue. Work rows labelled host, emu, static or camera; owner camera results and restarts, the R4 design rounds, a boot-priority plan, and Live GND and subject detection as later items.
 
-**[Open original source](https://github.com/xulfr/caduceus-om5/blob/c3b741522e78fdd0c3ab3821f033c5873dc71668/ROADMAP.md)**
+**[Open original source](https://github.com/xulfr/caduceus-om5/blob/e1c6904d320be1418fcc07aa96caf2d1bffe972e/ROADMAP.md)**
 
 **Kind:** github file. **Locator:** ROADMAP.md: Where it stands; Stabilise; Studio's design.
 
-**Revision / release:** `c3b741522e78fdd0c3ab3821f033c5873dc71668`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `e1c6904d320be1418fcc07aa96caf2d1bffe972e`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Attributed summary; statuses are the owner's own.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Last reviewed 13 Dec 2026.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 23 Dec 2026.
