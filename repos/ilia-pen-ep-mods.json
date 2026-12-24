@@ -5,11 +5,16 @@
   "board/129",
   "board/138",
   "board/140",
+  "board/164-flash",
+  "board/164-mutation",
+  "board/164-shots",
   "board/174",
   "board/175",
   "board/176",
   "board/177",
+  "board/178-wip",
   "board/42",
+  "board/42-icon",
   "board/49",
   "board/e-p2-v26",
   "docs/per-camera-roadmaps",
@@ -19,11 +24,17 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "Ilia/pen-ep-mods",
- "head": "3add2f36403f260405cb98a8dfdec47cfe79816a",
- "head_date": "2026-12-12",
+ "head": "572ef1ec2df7d66fdfcd158025050b0454c1fe04",
+ "head_date": "2026-12-24",
  "observed_on": "2026-12-24",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-24",
+   "files": [],
+   "prerelease": true,
+   "tag": "e-p1-v2.7-beta1"
+  },
   {
    "date": "2026-12-08",
    "files": [],
@@ -41,6 +52,12 @@
  "repo_id": "repo.ilia-pen-ep-mods",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "3a094e03a33f792db6f49fc38936274cda3867f1",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-24",
+   "name": "e-p1-v2.7-beta1"
+  },
   {
    "commit": "99ad3ece720740e80948a3dbb7a316dbf2d1880e",
    "date": "2026-12-08",

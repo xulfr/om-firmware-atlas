@@ -5,11 +5,17 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "cakelesscoder/caduceus-ep7",
- "head": "7303b18868addb3405e26ce94d7e45cc64306b5a",
+ "head": "50d4fb6734dd763e01d2a904699f3be0c14c4b3a",
  "head_date": "2026-12-24",
  "observed_on": "2026-12-24",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-24",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.38.1"
+  },
   {
    "date": "2026-12-11",
    "files": [],
@@ -207,6 +213,12 @@
  "repo_id": "repo.cakelesscoder-caduceus-ep7",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "50d4fb6734dd763e01d2a904699f3be0c14c4b3a",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-24",
+   "name": "v0.38.1"
+  },
   {
    "commit": "6ca5b4a8ea33475082374ccedc86dfb7e334f06e",
    "date": "2026-12-11",

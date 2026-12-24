@@ -1,20 +1,51 @@
 {
- "facts": {},
+ "facts": {
+  "reference.ep7-1100.container-magic": "the page changed and the entry has no address to compare",
+  "reference.ep7-1100.firmware-blocks": "the page changed and the entry has no address to compare",
+  "reference.ep7-1100.main-cpu": "the page changed and the entry has no address to compare",
+  "reference.hazard.logical-flash-writes": "the page changed and the entry has no address to compare",
+  "reference.hazard.raw-image-buffer-read": "the page changed and the entry has no address to compare",
+  "reference.hazard.section-load-order": "the page changed and the entry has no address to compare"
+ },
  "observed_on": "2026-12-24",
  "projects": {
+  "project.caduceus-em1-ii": {
+   "gone_releases": [],
+   "new_releases": []
+  },
   "project.caduceus-em10-ii": {
    "gone_releases": [],
    "new_releases": []
   },
   "project.caduceus-em10-iv": {
    "gone_releases": [],
-   "new_releases": []
+   "new_releases": [
+    {
+     "confirmed": true,
+     "date": "2026-12-24",
+     "prerelease": true,
+     "tag": "v0.5.2-rc2",
+     "url": "https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc2"
+    }
+   ]
   },
   "project.caduceus-em5-ii": {
    "gone_releases": [],
    "new_releases": []
   },
   "project.caduceus-ep7": {
+   "gone_releases": [],
+   "new_releases": [
+    {
+     "confirmed": true,
+     "date": "2026-12-24",
+     "prerelease": false,
+     "tag": "v0.38.1",
+     "url": "https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.38.1"
+    }
+   ]
+  },
+  "project.caduceus-epl9": {
    "gone_releases": [],
    "new_releases": []
   },
@@ -38,7 +69,19 @@
    "gone_releases": [],
    "new_releases": []
   },
+  "project.camera-wifi-manager": {
+   "gone_releases": [],
+   "new_releases": []
+  },
   "project.db-firmware": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.db-link": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.e500-firmware-mods": {
    "gone_releases": [],
    "new_releases": []
   },
@@ -47,6 +90,10 @@
    "new_releases": []
   },
   "project.em1-fwmod": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.em1-ii-feature-ports": {
    "gone_releases": [],
    "new_releases": []
   },
@@ -90,6 +137,26 @@
    "gone_releases": [],
    "new_releases": []
   },
+  "project.em5-shutter-fix": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.em5ii-fw": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.ep1-film-mod": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.ep1-no-ibis-mod": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.ep5-fw-reverse": {
+   "gone_releases": [],
+   "new_releases": []
+  },
   "project.ep7hsl": {
    "gone_releases": [],
    "new_releases": []
@@ -106,7 +173,15 @@
    "gone_releases": [],
    "new_releases": []
   },
+  "project.epl9-lab": {
+   "gone_releases": [],
+   "new_releases": []
+  },
   "project.epm2mod": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.exspark": {
    "gone_releases": [],
    "new_releases": []
   },
@@ -122,6 +197,18 @@
    "gone_releases": [],
    "new_releases": []
   },
+  "project.fovea-film": {
+   "gone_releases": [],
+   "new_releases": [
+    {
+     "confirmed": true,
+     "date": "2026-12-18",
+     "prerelease": true,
+     "tag": "V1.0",
+     "url": "https://github.com/ofo10/Fovea-Film/releases/tag/V1.0"
+    }
+   ]
+  },
   "project.ghidra-mn103": {
    "gone_releases": [],
    "new_releases": []
@@ -134,11 +221,27 @@
    "gone_releases": [],
    "new_releases": []
   },
+  "project.nina-omcamera": {
+   "gone_releases": [],
+   "new_releases": []
+  },
   "project.nostalgia-om": {
    "gone_releases": [],
    "new_releases": []
   },
   "project.oly-fw-analysis": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.oly-remote": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.olympus-wifi": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.olyom-isp-bench": {
    "gone_releases": [],
    "new_releases": []
   },
@@ -150,7 +253,23 @@
    "gone_releases": [],
    "new_releases": []
   },
+  "project.om-firmware-index": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.om-recipe-viewer": {
+   "gone_releases": [],
+   "new_releases": []
+  },
   "project.om-startrack": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.om-tether-browser": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.om-tether-linux": {
    "gone_releases": [],
    "new_releases": []
   },
@@ -166,7 +285,15 @@
    "gone_releases": [],
    "new_releases": []
   },
+  "project.om3-af-profiles": {
+   "gone_releases": [],
+   "new_releases": []
+  },
   "project.om3-minigame": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.om3-recipe-studio": {
    "gone_releases": [],
    "new_releases": []
   },
@@ -174,7 +301,19 @@
    "gone_releases": [],
    "new_releases": []
   },
+  "project.om5-research-notes": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.om5-usb-tether": {
+   "gone_releases": [],
+   "new_releases": []
+  },
   "project.omcap": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.omd-add-on-firmware": {
    "gone_releases": [],
    "new_releases": []
   },
@@ -182,11 +321,31 @@
    "gone_releases": [],
    "new_releases": []
   },
+  "project.omlight": {
+   "gone_releases": [],
+   "new_releases": []
+  },
   "project.open-em1m3": {
    "gone_releases": [],
    "new_releases": []
   },
+  "project.orf-cleanroom": {
+   "gone_releases": [],
+   "new_releases": []
+  },
   "project.pen-ep-mods": {
+   "gone_releases": [],
+   "new_releases": [
+    {
+     "confirmed": true,
+     "date": "2026-12-24",
+     "prerelease": true,
+     "tag": "e-p1-v2.7-beta1",
+     "url": "https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.7-beta1"
+    }
+   ]
+  },
+  "project.pen-f-tone-grain": {
    "gone_releases": [],
    "new_releases": []
   },
@@ -198,7 +357,15 @@
    "gone_releases": [],
    "new_releases": []
   },
+  "project.sp550uz-re": {
+   "gone_releases": [],
+   "new_releases": []
+  },
   "project.tg7-unlocked": {
+   "gone_releases": [],
+   "new_releases": []
+  },
+  "project.xz1-childlock": {
    "gone_releases": [],
    "new_releases": []
   }
@@ -218,7 +385,7 @@
    "firmware_files": 0,
    "head": "053c643f49c353e92ebf4a959da1e2917417688f",
    "head_date": "2026-12-04",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -236,7 +403,7 @@
    "firmware_files": 0,
    "head": "abd94ba53919309be1a420e4e132b431d1a8865f",
    "head_date": "2026-11-04",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -252,8 +419,8 @@
   "repo.androidfanman-caduceus-om3": {
    "firmware_downloads": 0,
    "firmware_files": 0,
-   "head": "02f1feabcf6caede04fdabf682178aec236c6d78",
-   "head_date": "2026-12-23",
+   "head": "2720de82699c03bfb675084b6518c7c782a7d74d",
+   "head_date": "2026-12-24",
    "listing": "listed",
    "reachable": true,
    "releases_read": true
@@ -272,7 +439,7 @@
    "firmware_files": 0,
    "head": "c2434bda15f9a72cb68798cc7d37a5c0e781d8f1",
    "head_date": "2026-12-09",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -281,7 +448,7 @@
    "firmware_files": 0,
    "head": "33b1f7e3d311967ed17a675a8561748977623fe3",
    "head_date": "2026-07-16",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -317,7 +484,7 @@
    "firmware_files": 0,
    "head": "311887c41d9f6f5fb5f598f35b1f4330ef58307c",
    "head_date": "2026-11-24",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -326,14 +493,14 @@
    "firmware_files": 0,
    "head": "6a337aded4a0d345d41e171bfb37633f561d3867",
    "head_date": "2026-11-26",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
   "repo.cakelesscoder-caduceus-ep7": {
    "firmware_downloads": 0,
    "firmware_files": 0,
-   "head": "7303b18868addb3405e26ce94d7e45cc64306b5a",
+   "head": "50d4fb6734dd763e01d2a904699f3be0c14c4b3a",
    "head_date": "2026-12-24",
    "listing": "listed",
    "reachable": true,
@@ -342,8 +509,8 @@
   "repo.cfu288-epm2mod": {
    "firmware_downloads": 0,
    "firmware_files": 0,
-   "head": "3e519f19fc02129d877cd02f4be1353f6099b01b",
-   "head_date": "2026-12-23",
+   "head": "f4346a85954322bddb871603a7ef229c0e9142ca",
+   "head_date": "2026-12-24",
    "listing": "listed",
    "reachable": true,
    "releases_read": true
@@ -353,7 +520,7 @@
    "firmware_files": 0,
    "head": "0819080133f6ca7edd455dfdfa209bd9eed291cc",
    "head_date": "2026-11-14",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -380,7 +547,7 @@
    "firmware_files": 0,
    "head": "e37db8d1358f887b66f698de2d95ea0d19922374",
    "head_date": "2026-12-20",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -399,15 +566,6 @@
    "head": "d83ffa917f75cd175befe830167e37aab96bf747",
    "head_date": "2026-12-13",
    "listing": "listed",
-   "reachable": true,
-   "releases_read": true
-  },
-  "repo.crombach-caduceus-om3": {
-   "firmware_downloads": 0,
-   "firmware_files": 0,
-   "head": "99318351a22f04761a7a1e4862608f4a6ad25e81",
-   "head_date": "2026-12-22",
-   "listing": "candidate",
    "reachable": true,
    "releases_read": true
   },
@@ -434,7 +592,7 @@
    "firmware_files": 0,
    "head": "400aff5f61490fdcfa80cf5b2c14cd1e29b5c1f1",
    "head_date": "2026-12-17",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -452,7 +610,7 @@
    "firmware_files": 0,
    "head": "a7a49a94595fcb15ebb89f46b346e02d9846450f",
    "head_date": "2026-11-10",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -461,7 +619,7 @@
    "firmware_files": 0,
    "head": "2ea7777cd611c22d8b772109a522c12e48fd09c2",
    "head_date": "2026-12-22",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -470,7 +628,7 @@
    "firmware_files": 0,
    "head": "4aa66d58577358882a8cef855ef90301dca77667",
    "head_date": "2026-12-23",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -495,8 +653,8 @@
   "repo.flatpanda-om-emu": {
    "firmware_downloads": 0,
    "firmware_files": 0,
-   "head": "23d35f9939ff1b87a31721d43e4209b103503dfc",
-   "head_date": "2026-12-23",
+   "head": "22b0dc90fa13874eadb8ade576924030c77472f6",
+   "head_date": "2026-12-24",
    "listing": "listed",
    "reachable": true,
    "releases_read": true
@@ -506,7 +664,7 @@
    "firmware_files": 0,
    "head": "6deb982ffdb2426f4009888e74b0af4d431381c5",
    "head_date": "2026-11-18",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -524,7 +682,7 @@
    "firmware_files": 0,
    "head": "689208b8febd56a03beca29bf12d90fed45e244d",
    "head_date": "2026-11-20",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -558,8 +716,8 @@
   "repo.ilia-pen-ep-mods": {
    "firmware_downloads": 0,
    "firmware_files": 0,
-   "head": "3add2f36403f260405cb98a8dfdec47cfe79816a",
-   "head_date": "2026-12-12",
+   "head": "572ef1ec2df7d66fdfcd158025050b0454c1fe04",
+   "head_date": "2026-12-24",
    "listing": "listed",
    "reachable": true,
    "releases_read": true
@@ -576,7 +734,7 @@
   "repo.jbierling-caduceus-em10ii": {
    "firmware_downloads": 0,
    "firmware_files": 0,
-   "head": "f7089896cb1034bf0151d6e23a44f07a073dab6e",
+   "head": "974760832571394b1d4bf8435922b7295e7d7478",
    "head_date": "2026-12-23",
    "listing": "listed",
    "reachable": true,
@@ -603,8 +761,8 @@
   "repo.jinl1874-em12-firmware": {
    "firmware_downloads": 0,
    "firmware_files": 0,
-   "head": "7dd9f8c79ce75b2fe1d4142200687861df1ec5e0",
-   "head_date": "2026-12-22",
+   "head": "e0477dae7985faa4dd91e48459f852f1866e7900",
+   "head_date": "2026-12-24",
    "listing": "listed",
    "reachable": true,
    "releases_read": true
@@ -614,7 +772,7 @@
    "firmware_files": 0,
    "head": "ba80d0fd246cf39aa6a154fb31d269bb008f7214",
    "head_date": "2026-11-10",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -623,7 +781,7 @@
    "firmware_files": 0,
    "head": "9556da69d440940735dc11ff91838ebaf94f99d2",
    "head_date": "2026-11-08",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -632,7 +790,7 @@
    "firmware_files": 0,
    "head": "ceb5e7e6b404608a4fc73b0eb76473937bc42972",
    "head_date": "2026-11-19",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -650,7 +808,7 @@
    "firmware_files": 0,
    "head": "670f2d35b0b0d107b056957ee84cafaecfd1acc4",
    "head_date": "2026-12-24",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -659,7 +817,7 @@
    "firmware_files": 0,
    "head": "8f99f49b235b12ff585f733ae50675df280a3252",
    "head_date": "2026-11-03",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -668,7 +826,7 @@
    "firmware_files": 0,
    "head": "9bd3872e934b1a87c71f5432e1a7bde081d52522",
    "head_date": "2026-10-20",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -681,21 +839,12 @@
    "reachable": true,
    "releases_read": true
   },
-  "repo.lomagnin-om-emu": {
-   "firmware_downloads": 0,
-   "firmware_files": 0,
-   "head": "5832fe73f4eb82101c2ca8d78af1f3117d9c487d",
-   "head_date": "2026-12-22",
-   "listing": "candidate",
-   "reachable": true,
-   "releases_read": true
-  },
   "repo.matozoid-om-emu": {
    "firmware_downloads": 0,
    "firmware_files": 0,
    "head": "4e4ec4ef084542a7e30eecce56970c7e09c123c9",
    "head_date": "2026-11-14",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -731,7 +880,7 @@
    "firmware_files": 0,
    "head": "d61aa4b2a302f6c5d7293abd5354eada2e9e2dd6",
    "head_date": "2026-12-08",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -740,7 +889,7 @@
    "firmware_files": 0,
    "head": "3d163eb689fbd2145bbf03a12b136611a91cf2aa",
    "head_date": "2026-12-04",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -767,7 +916,7 @@
    "firmware_files": 0,
    "head": "d157993f938508634273b45ab5524fc49f45602f",
    "head_date": "2026-11-09",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -785,16 +934,7 @@
    "firmware_files": 0,
    "head": "93e2ca6a3ce7c5f9d077b3a720d3e3767e6bc21d",
    "head_date": "2026-12-22",
-   "listing": "candidate",
-   "reachable": true,
-   "releases_read": true
-  },
-  "repo.nivag8899-olympus-em1m3-research": {
-   "firmware_downloads": 0,
-   "firmware_files": 0,
-   "head": "010240a74cce13b59c9494a86ef1330902d6b1fe",
-   "head_date": "2026-10-09",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -839,7 +979,7 @@
    "firmware_files": 0,
    "head": "30a5b9c13257aea7155fea685eaf8646eaa442ed",
    "head_date": "2026-12-20",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -852,21 +992,12 @@
    "reachable": true,
    "releases_read": true
   },
-  "repo.piratenpanda-caduceus-ep7": {
-   "firmware_downloads": 0,
-   "firmware_files": 0,
-   "head": "6ca5b4a8ea33475082374ccedc86dfb7e334f06e",
-   "head_date": "2026-12-11",
-   "listing": "candidate",
-   "reachable": true,
-   "releases_read": true
-  },
   "repo.pixel-meister-olympus-sp550uz-re": {
    "firmware_downloads": 0,
    "firmware_files": 0,
    "head": "6302a955a3fe7879d9e6c7d6a30705c6921faf23",
    "head_date": "2026-12-07",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -875,7 +1006,7 @@
    "firmware_files": 0,
    "head": "00fa3e1a8971587f0028b733e952996325414350",
    "head_date": "2026-12-12",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -884,7 +1015,7 @@
    "firmware_files": 0,
    "head": "5a9e1d896b4c7a2b624c25d1e8f2d10ec8f57121",
    "head_date": "2026-11-13",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -900,9 +1031,9 @@
   "repo.radialmonster-orf-cleanroom": {
    "firmware_downloads": 0,
    "firmware_files": 0,
-   "head": "d89477b58a65d42b3e7ac693c4f828ae8664e931",
-   "head_date": "2026-12-23",
-   "listing": "candidate",
+   "head": "d3e07e580ba80b52a520c9ac3d351dfdf27e744d",
+   "head_date": "2026-12-24",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -911,7 +1042,7 @@
    "firmware_files": 0,
    "head": "dd8dde0ead63bfc2a722f65a7b86e19577ad9778",
    "head_date": "2026-11-20",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -920,7 +1051,7 @@
    "firmware_files": 0,
    "head": "cfac45eb2d2b660169b6a955524d1913cf3b2c5a",
    "head_date": "2026-11-12",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -938,7 +1069,7 @@
    "firmware_files": 0,
    "head": "5fd2ddb070bbde09ce61c79c70eb757305eb8ce3",
    "head_date": "2026-12-20",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -947,7 +1078,7 @@
    "firmware_files": 0,
    "head": "46258efb4c6002dc5b4427417b1f6466b13da747",
    "head_date": "2026-12-02",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -965,7 +1096,7 @@
    "firmware_files": 0,
    "head": "cb0eab7816129550527b00922dd56081f63ce170",
    "head_date": "2026-12-15",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -974,7 +1105,7 @@
    "firmware_files": 0,
    "head": "dd0069fea30a6002c102bed21093be1661539eee",
    "head_date": "2026-12-17",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -983,7 +1114,7 @@
    "firmware_files": 0,
    "head": "fb1d2bb4daefd771b98da08d23569dd69a5e28d1",
    "head_date": "2026-11-15",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -1019,7 +1150,7 @@
    "firmware_files": 0,
    "head": "70021316a860df608ce4e19b1805e9c4a13690ee",
    "head_date": "2026-12-13",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -1028,7 +1159,7 @@
    "firmware_files": 0,
    "head": "d565cb664d3bc37f883f844a3a0c9620efe018e4",
    "head_date": "2026-11-14",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -1055,7 +1186,7 @@
    "firmware_files": 0,
    "head": "616199d019abf79fe205532a51b409e0498397df",
    "head_date": "2026-12-20",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   },
@@ -1073,27 +1204,62 @@
    "firmware_files": 0,
    "head": "8a593eec6ca569452e34166f550a6db4f16f8ad5",
    "head_date": "2026-12-19",
-   "listing": "candidate",
+   "listing": "listed",
    "reachable": true,
    "releases_read": true
   }
  },
  "schema_version": 1,
  "sources": {
+  "source.caduceus-em1-ii.changelog": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "a7a49a94595fcb15ebb89f46b346e02d9846450f",
+   "state": "file-missing"
+  },
+  "source.caduceus-em1-ii.memory": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "a7a49a94595fcb15ebb89f46b346e02d9846450f",
+   "state": "file-missing"
+  },
+  "source.caduceus-em1-ii.port": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "a7a49a94595fcb15ebb89f46b346e02d9846450f",
+   "state": "file-missing"
+  },
+  "source.caduceus-epl9.hook": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "9556da69d440940735dc11ff91838ebaf94f99d2",
+   "state": "file-unchanged"
+  },
+  "source.caduceus-epl9.recovery": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "9556da69d440940735dc11ff91838ebaf94f99d2",
+   "state": "file-unchanged"
+  },
+  "source.caduceus-epl9.summary": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "9556da69d440940735dc11ff91838ebaf94f99d2",
+   "state": "file-unchanged"
+  },
+  "source.camera-wifi-manager.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "400aff5f61490fdcfa80cf5b2c14cd1e29b5c1f1",
+   "state": "file-unchanged"
+  },
   "source.cem10ii.install": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "f7089896cb1034bf0151d6e23a44f07a073dab6e",
-   "state": "file-unchanged"
+   "observed_revision": "974760832571394b1d4bf8435922b7295e7d7478",
+   "state": "file-changed"
   },
   "source.cem10ii.notes": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "f7089896cb1034bf0151d6e23a44f07a073dab6e",
-   "state": "file-unchanged"
+   "observed_revision": "974760832571394b1d4bf8435922b7295e7d7478",
+   "state": "file-changed"
   },
   "source.cem10ii.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "f7089896cb1034bf0151d6e23a44f07a073dab6e",
-   "state": "file-unchanged"
+   "observed_revision": "974760832571394b1d4bf8435922b7295e7d7478",
+   "state": "file-changed"
   },
   "source.cem10iv.address-map": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
@@ -1160,6 +1326,11 @@
    "observed_revision": "45f711aafdf13d996f4afaa34d7de3277caf4647",
    "state": "file-unchanged"
   },
+  "source.db-link.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "33b1f7e3d311967ed17a675a8561748977623fe3",
+   "state": "file-unchanged"
+  },
   "source.db.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "036763267140bb418286d88b6dccb6246d91d7f7",
@@ -1169,6 +1340,31 @@
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "a1d7bb820fd40c474e184d02873b366c11738afa",
    "state": "file-unchanged"
+  },
+  "source.e500-firmware-mods.build": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "ceb5e7e6b404608a4fc73b0eb76473937bc42972",
+   "state": "file-unchanged"
+  },
+  "source.e500-firmware-mods.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "ceb5e7e6b404608a4fc73b0eb76473937bc42972",
+   "state": "file-unchanged"
+  },
+  "source.e500-firmware-mods.safety": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "ceb5e7e6b404608a4fc73b0eb76473937bc42972",
+   "state": "file-unchanged"
+  },
+  "source.em1-ii-feature-ports.em10-ii": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "9bd3872e934b1a87c71f5432e1a7bde081d52522",
+   "state": "file-unchanged"
+  },
+  "source.em1-ii-feature-ports.report": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "9bd3872e934b1a87c71f5432e1a7bde081d52522",
+   "state": "file-changed"
   },
   "source.em1-ii-firmware-hack.notes": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
@@ -1203,6 +1399,11 @@
   "source.em10-fw.system": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1",
+   "state": "file-unchanged"
+  },
+  "source.em10-fw.zh": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "e37db8d1358f887b66f698de2d95ea0d19922374",
    "state": "file-unchanged"
   },
   "source.em10-iii-battery-icon.readme": {
@@ -1242,12 +1443,12 @@
   },
   "source.em12-firmware.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "7dd9f8c79ce75b2fe1d4142200687861df1ec5e0",
-   "state": "file-unchanged"
+   "observed_revision": "e0477dae7985faa4dd91e48459f852f1866e7900",
+   "state": "file-changed"
   },
   "source.em12-firmware.v152": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "7dd9f8c79ce75b2fe1d4142200687861df1ec5e0",
+   "observed_revision": "e0477dae7985faa4dd91e48459f852f1866e7900",
    "state": "file-unchanged"
   },
   "source.em12-firmware.v160": {
@@ -1363,6 +1564,26 @@
   "source.em1xmod.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "e8a4dfa0d0b217bbe4f19c3b448e62b775ee0de4",
+   "state": "file-unchanged"
+  },
+  "source.em5-shutter-fix.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "dd0069fea30a6002c102bed21093be1661539eee",
+   "state": "file-unchanged"
+  },
+  "source.em5-shutter-fix.report": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "dd0069fea30a6002c102bed21093be1661539eee",
+   "state": "file-unchanged"
+  },
+  "source.em5ii-fw.findings": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "6deb982ffdb2426f4009888e74b0af4d431381c5",
+   "state": "file-unchanged"
+  },
+  "source.em5ii-fw.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "6deb982ffdb2426f4009888e74b0af4d431381c5",
    "state": "file-unchanged"
   },
   "source.em5n.af-detect": {
@@ -1837,32 +2058,47 @@
   },
   "source.emu.architecture": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "23d35f9939ff1b87a31721d43e4209b103503dfc",
-   "state": "file-unchanged"
+   "observed_revision": "22b0dc90fa13874eadb8ade576924030c77472f6",
+   "state": "file-changed"
   },
   "source.emu.blobs": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "23d35f9939ff1b87a31721d43e4209b103503dfc",
+   "observed_revision": "22b0dc90fa13874eadb8ade576924030c77472f6",
    "state": "file-unchanged"
   },
   "source.emu.caduceus-om3": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "23d35f9939ff1b87a31721d43e4209b103503dfc",
-   "state": "file-unchanged"
+   "observed_revision": "22b0dc90fa13874eadb8ade576924030c77472f6",
+   "state": "file-changed"
   },
   "source.emu.container": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "23d35f9939ff1b87a31721d43e4209b103503dfc",
-   "state": "file-unchanged"
+   "observed_revision": "22b0dc90fa13874eadb8ade576924030c77472f6",
+   "state": "file-changed"
   },
   "source.emu.cores": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "23d35f9939ff1b87a31721d43e4209b103503dfc",
-   "state": "file-unchanged"
+   "observed_revision": "22b0dc90fa13874eadb8ade576924030c77472f6",
+   "state": "file-changed"
+  },
+  "source.emu.fork-e101": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "0819080133f6ca7edd455dfdfa209bd9eed291cc",
+   "state": "file-missing"
+  },
+  "source.emu.fork-e113": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "4e4ec4ef084542a7e30eecce56970c7e09c123c9",
+   "state": "file-changed"
+  },
+  "source.emu.fork-mcp": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "8a593eec6ca569452e34166f550a6db4f16f8ad5",
+   "state": "file-missing"
   },
   "source.emu.mcp": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "23d35f9939ff1b87a31721d43e4209b103503dfc",
+   "observed_revision": "22b0dc90fa13874eadb8ade576924030c77472f6",
    "state": "file-unchanged"
   },
   "source.emu.modelcheck-nov19": {
@@ -1872,58 +2108,98 @@
   },
   "source.emu.models": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "23d35f9939ff1b87a31721d43e4209b103503dfc",
-   "state": "file-unchanged"
+   "observed_revision": "22b0dc90fa13874eadb8ade576924030c77472f6",
+   "state": "file-changed"
   },
   "source.emu.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "23d35f9939ff1b87a31721d43e4209b103503dfc",
-   "state": "file-unchanged"
+   "observed_revision": "22b0dc90fa13874eadb8ade576924030c77472f6",
+   "state": "file-changed"
   },
   "source.emu.readme-current": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "23d35f9939ff1b87a31721d43e4209b103503dfc",
+   "observed_revision": "22b0dc90fa13874eadb8ade576924030c77472f6",
+   "state": "file-changed"
+  },
+  "source.ep1-film-mod.platform": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "d61aa4b2a302f6c5d7293abd5354eada2e9e2dd6",
+   "state": "file-unchanged"
+  },
+  "source.ep1-film-mod.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "d61aa4b2a302f6c5d7293abd5354eada2e9e2dd6",
+   "state": "file-unchanged"
+  },
+  "source.ep1-no-ibis-mod.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "3d163eb689fbd2145bbf03a12b136611a91cf2aa",
+   "state": "file-unchanged"
+  },
+  "source.ep5-fw-reverse.colour": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "70021316a860df608ce4e19b1805e9c4a13690ee",
+   "state": "file-unchanged"
+  },
+  "source.ep5-fw-reverse.inspect": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "70021316a860df608ce4e19b1805e9c4a13690ee",
+   "state": "file-unchanged"
+  },
+  "source.ep5-fw-reverse.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "70021316a860df608ce4e19b1805e9c4a13690ee",
+   "state": "file-unchanged"
+  },
+  "source.ep5-fw-reverse.recovery": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "70021316a860df608ce4e19b1805e9c4a13690ee",
+   "state": "file-unchanged"
+  },
+  "source.ep5-fw-reverse.trial": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "70021316a860df608ce4e19b1805e9c4a13690ee",
    "state": "file-unchanged"
   },
   "source.ep7.bodies": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "7303b18868addb3405e26ce94d7e45cc64306b5a",
+   "observed_revision": "50d4fb6734dd763e01d2a904699f3be0c14c4b3a",
    "state": "file-unchanged"
   },
   "source.ep7.changelog": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "7303b18868addb3405e26ce94d7e45cc64306b5a",
-   "state": "file-unchanged"
+   "observed_revision": "50d4fb6734dd763e01d2a904699f3be0c14c4b3a",
+   "state": "file-changed"
   },
   "source.ep7.guide": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "7303b18868addb3405e26ce94d7e45cc64306b5a",
-   "state": "file-unchanged"
+   "observed_revision": "50d4fb6734dd763e01d2a904699f3be0c14c4b3a",
+   "state": "file-changed"
   },
   "source.ep7.internal-storage": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "7303b18868addb3405e26ce94d7e45cc64306b5a",
+   "observed_revision": "50d4fb6734dd763e01d2a904699f3be0c14c4b3a",
    "state": "file-unchanged"
   },
   "source.ep7.look-v4": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "7303b18868addb3405e26ce94d7e45cc64306b5a",
+   "observed_revision": "50d4fb6734dd763e01d2a904699f3be0c14c4b3a",
    "state": "file-unchanged"
   },
   "source.ep7.panel": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "7303b18868addb3405e26ce94d7e45cc64306b5a",
+   "observed_revision": "50d4fb6734dd763e01d2a904699f3be0c14c4b3a",
    "state": "file-unchanged"
   },
   "source.ep7.rea": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "7303b18868addb3405e26ce94d7e45cc64306b5a",
+   "observed_revision": "50d4fb6734dd763e01d2a904699f3be0c14c4b3a",
    "state": "file-unchanged"
   },
   "source.ep7.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "7303b18868addb3405e26ce94d7e45cc64306b5a",
-   "state": "file-unchanged"
+   "observed_revision": "50d4fb6734dd763e01d2a904699f3be0c14c4b3a",
+   "state": "file-changed"
   },
   "source.ep7hsl.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
@@ -1975,64 +2251,79 @@
    "observed_revision": "de2e3b2ccfc09306ed71852e7e8fd93b265b1b9e",
    "state": "file-unchanged"
   },
+  "source.epl9-lab.findings": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "cfac45eb2d2b660169b6a955524d1913cf3b2c5a",
+   "state": "file-unchanged"
+  },
+  "source.epl9-lab.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "cfac45eb2d2b660169b6a955524d1913cf3b2c5a",
+   "state": "file-unchanged"
+  },
+  "source.epl9-lab.status": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "cfac45eb2d2b660169b6a955524d1913cf3b2c5a",
+   "state": "file-unchanged"
+  },
   "source.epm2.camera-log": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.camera-log-cold-start-fix": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.camera-log-film-tables-fix": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.camera-log-iso-low": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.camera-log-peaking-mf": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.camera-log-snap-focus": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.camera-log-ss8000": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.camera-log-twelve-off": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.feasibility": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.format": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.guide-tethered": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.guide-webcam": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.install": {
@@ -2052,27 +2343,47 @@
   },
   "source.epm2.landscape": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.load-order": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.model-matrix": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
    "state": "file-unchanged"
   },
   "source.epm2.slow-boot": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3e519f19fc02129d877cd02f4be1353f6099b01b",
+   "observed_revision": "f4346a85954322bddb871603a7ef229c0e9142ca",
+   "state": "file-unchanged"
+  },
+  "source.exspark.changelog": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "4aa66d58577358882a8cef855ef90301dca77667",
+   "state": "file-unchanged"
+  },
+  "source.exspark.harness": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "2ea7777cd611c22d8b772109a522c12e48fd09c2",
+   "state": "file-unchanged"
+  },
+  "source.exspark.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "4aa66d58577358882a8cef855ef90301dca77667",
+   "state": "file-unchanged"
+  },
+  "source.exspark.recovery": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "4aa66d58577358882a8cef855ef90301dca77667",
    "state": "file-unchanged"
   },
   "source.fenykl-film-recipes.readme": {
@@ -2109,6 +2420,16 @@
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "e599654bb5e0b93fa0cdbe1a356670d4d58a6c03",
    "state": "file-unchanged"
+  },
+  "source.fenykl.epl8": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "dd8dde0ead63bfc2a722f65a7b86e19577ad9778",
+   "state": "file-missing"
+  },
+  "source.fenykl.epl8-readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "dd8dde0ead63bfc2a722f65a7b86e19577ad9778",
+   "state": "file-changed"
   },
   "source.fenykl.firmware": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
@@ -2218,6 +2539,11 @@
   "source.fork.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "47903fddb08731d8bb662093138de92d15f66743",
+   "state": "file-unchanged"
+  },
+  "source.fovea-film.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "30a5b9c13257aea7155fea685eaf8646eaa442ed",
    "state": "file-unchanged"
   },
   "source.fovea.container-tests": {
@@ -2335,6 +2661,11 @@
    "observed_revision": "877e926fd0e6af4a1aab8e30b907f2dadf949831",
    "state": "file-unchanged"
   },
+  "source.nina-omcamera.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "abd94ba53919309be1a420e4e132b431d1a8865f",
+   "state": "file-unchanged"
+  },
   "source.nostalgia-om.ep1": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "8ca4f8fd5d1c4d9b8bf6ff8217676509b5bc8083",
@@ -2343,6 +2674,61 @@
   "source.nostalgia-om.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "8ca4f8fd5d1c4d9b8bf6ff8217676509b5bc8083",
+   "state": "file-unchanged"
+  },
+  "source.oly-remote.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "5fd2ddb070bbde09ce61c79c70eb757305eb8ce3",
+   "state": "file-unchanged"
+  },
+  "source.olympus-wifi.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "ba80d0fd246cf39aa6a154fb31d269bb008f7214",
+   "state": "file-unchanged"
+  },
+  "source.olympus-wifi.usage": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "ba80d0fd246cf39aa6a154fb31d269bb008f7214",
+   "state": "file-unchanged"
+  },
+  "source.olyom-isp-bench.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "fb1d2bb4daefd771b98da08d23569dd69a5e28d1",
+   "state": "file-unchanged"
+  },
+  "source.om-firmware-index.delivery": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "670f2d35b0b0d107b056957ee84cafaecfd1acc4",
+   "state": "file-unchanged"
+  },
+  "source.om-firmware-index.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "670f2d35b0b0d107b056957ee84cafaecfd1acc4",
+   "state": "file-unchanged"
+  },
+  "source.om-recipe-viewer.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "053c643f49c353e92ebf4a959da1e2917417688f",
+   "state": "file-unchanged"
+  },
+  "source.om-tether-browser.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "c2434bda15f9a72cb68798cc7d37a5c0e781d8f1",
+   "state": "file-unchanged"
+  },
+  "source.om-tether-linux.protocol": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "d157993f938508634273b45ab5524fc49f45602f",
+   "state": "file-unchanged"
+  },
+  "source.om-tether-linux.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "d157993f938508634273b45ab5524fc49f45602f",
+   "state": "file-unchanged"
+  },
+  "source.om-tether-linux.status": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "d157993f938508634273b45ab5524fc49f45602f",
    "state": "file-unchanged"
   },
   "source.om-usb.acceptance": {
@@ -2440,6 +2826,16 @@
    "observed_revision": "a5f05c1d9defc26f6d9f676f4b0f3d8a43da380d",
    "state": "file-unchanged"
   },
+  "source.om3-af-profiles.af": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "d565cb664d3bc37f883f844a3a0c9620efe018e4",
+   "state": "file-missing"
+  },
+  "source.om3-af-profiles.subject": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "d565cb664d3bc37f883f844a3a0c9620efe018e4",
+   "state": "file-missing"
+  },
   "source.om3-minigame.enhance": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "0b035bb1ddeba1fbaad7fc50a53d295e2ce05ad1",
@@ -2455,9 +2851,19 @@
    "observed_revision": "0b035bb1ddeba1fbaad7fc50a53d295e2ce05ad1",
    "state": "file-unchanged"
   },
+  "source.om3-recipe-studio.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "46258efb4c6002dc5b4427417b1f6466b13da747",
+   "state": "file-unchanged"
+  },
+  "source.om3.buburun-fork": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "6a337aded4a0d345d41e171bfb37633f561d3867",
+   "state": "file-unchanged"
+  },
   "source.om3.devnotes": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "02f1feabcf6caede04fdabf682178aec236c6d78",
+   "observed_revision": "2720de82699c03bfb675084b6518c7c782a7d74d",
    "state": "file-unchanged"
   },
   "source.om3.film-iso": {
@@ -2477,57 +2883,57 @@
   },
   "source.om3.formats": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "02f1feabcf6caede04fdabf682178aec236c6d78",
+   "observed_revision": "2720de82699c03bfb675084b6518c7c782a7d74d",
    "state": "file-unchanged"
   },
   "source.om3.looklab": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "02f1feabcf6caede04fdabf682178aec236c6d78",
+   "observed_revision": "2720de82699c03bfb675084b6518c7c782a7d74d",
    "state": "file-unchanged"
   },
   "source.om3.looklab-current": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "02f1feabcf6caede04fdabf682178aec236c6d78",
+   "observed_revision": "2720de82699c03bfb675084b6518c7c782a7d74d",
    "state": "file-unchanged"
   },
   "source.om3.note-colour-areas": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "02f1feabcf6caede04fdabf682178aec236c6d78",
+   "observed_revision": "2720de82699c03bfb675084b6518c7c782a7d74d",
    "state": "file-unchanged"
   },
   "source.om3.note-dial-label": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "02f1feabcf6caede04fdabf682178aec236c6d78",
+   "observed_revision": "2720de82699c03bfb675084b6518c7c782a7d74d",
    "state": "file-unchanged"
   },
   "source.om3.note-font": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "02f1feabcf6caede04fdabf682178aec236c6d78",
+   "observed_revision": "2720de82699c03bfb675084b6518c7c782a7d74d",
    "state": "file-unchanged"
   },
   "source.om3.note-palette": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "02f1feabcf6caede04fdabf682178aec236c6d78",
+   "observed_revision": "2720de82699c03bfb675084b6518c7c782a7d74d",
    "state": "file-unchanged"
   },
   "source.om3.note-rgb-curves": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "02f1feabcf6caede04fdabf682178aec236c6d78",
+   "observed_revision": "2720de82699c03bfb675084b6518c7c782a7d74d",
    "state": "file-unchanged"
   },
   "source.om3.note-stock-reuse": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "02f1feabcf6caede04fdabf682178aec236c6d78",
-   "state": "file-unchanged"
+   "observed_revision": "2720de82699c03bfb675084b6518c7c782a7d74d",
+   "state": "file-changed"
   },
   "source.om3.note-timers": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "02f1feabcf6caede04fdabf682178aec236c6d78",
+   "observed_revision": "2720de82699c03bfb675084b6518c7c782a7d74d",
    "state": "file-unchanged"
   },
   "source.om3.note-tone-colour": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "02f1feabcf6caede04fdabf682178aec236c6d78",
+   "observed_revision": "2720de82699c03bfb675084b6518c7c782a7d74d",
    "state": "file-unchanged"
   },
   "source.om3.notes": {
@@ -2537,17 +2943,17 @@
   },
   "source.om3.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "02f1feabcf6caede04fdabf682178aec236c6d78",
+   "observed_revision": "2720de82699c03bfb675084b6518c7c782a7d74d",
    "state": "file-unchanged"
   },
   "source.om3.research": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "02f1feabcf6caede04fdabf682178aec236c6d78",
-   "state": "file-unchanged"
+   "observed_revision": "2720de82699c03bfb675084b6518c7c782a7d74d",
+   "state": "file-changed"
   },
   "source.om3.roadmap": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "02f1feabcf6caede04fdabf682178aec236c6d78",
+   "observed_revision": "2720de82699c03bfb675084b6518c7c782a7d74d",
    "state": "file-unchanged"
   },
   "source.om3.v040": {
@@ -2628,6 +3034,41 @@
   "source.om3.v042-beta": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "06335ddcf93953fd11f117d64c0cb84f8f334d4e",
+   "state": "file-unchanged"
+  },
+  "source.om5-research-notes.index": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "5a9e1d896b4c7a2b624c25d1e8f2d10ec8f57121",
+   "state": "file-unchanged"
+  },
+  "source.om5-research-notes.lens": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "5a9e1d896b4c7a2b624c25d1e8f2d10ec8f57121",
+   "state": "file-unchanged"
+  },
+  "source.om5-research-notes.ring": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "5a9e1d896b4c7a2b624c25d1e8f2d10ec8f57121",
+   "state": "file-unchanged"
+  },
+  "source.om5-research-notes.stabilisation": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "5a9e1d896b4c7a2b624c25d1e8f2d10ec8f57121",
+   "state": "file-unchanged"
+  },
+  "source.om5-research-notes.stacking": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "5a9e1d896b4c7a2b624c25d1e8f2d10ec8f57121",
+   "state": "file-unchanged"
+  },
+  "source.om5-usb-tether.enable": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "689208b8febd56a03beca29bf12d90fed45e244d",
+   "state": "file-unchanged"
+  },
+  "source.om5-usb-tether.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "689208b8febd56a03beca29bf12d90fed45e244d",
    "state": "file-unchanged"
   },
   "source.om5.alpha12": {
@@ -2735,6 +3176,16 @@
    "observed_revision": "998f929ca70155c77b6773f68e927ced15ea9712",
    "state": "file-unchanged"
   },
+  "source.omcap.mk2": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "311887c41d9f6f5fb5f598f35b1f4330ef58307c",
+   "state": "file-unchanged"
+  },
+  "source.omcap.mk2-readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "311887c41d9f6f5fb5f598f35b1f4330ef58307c",
+   "state": "file-unchanged"
+  },
   "source.omcap.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "998f929ca70155c77b6773f68e927ced15ea9712",
@@ -2743,6 +3194,16 @@
   "source.omcap.setup": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "998f929ca70155c77b6773f68e927ced15ea9712",
+   "state": "file-unchanged"
+  },
+  "source.omd-add-on-firmware.development": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "00fa3e1a8971587f0028b733e952996325414350",
+   "state": "file-unchanged"
+  },
+  "source.omd-add-on-firmware.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "00fa3e1a8971587f0028b733e952996325414350",
    "state": "file-unchanged"
   },
   "source.omkit.apps": {
@@ -2790,6 +3251,11 @@
    "observed_revision": "46af8e351810993ffecbe7e736ecc3cae64e859b",
    "state": "file-unchanged"
   },
+  "source.omkit.livegnd": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "cb0eab7816129550527b00922dd56081f63ce170",
+   "state": "file-missing"
+  },
   "source.omkit.patch": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "46af8e351810993ffecbe7e736ecc3cae64e859b",
@@ -2810,6 +3276,11 @@
    "observed_revision": "46af8e351810993ffecbe7e736ecc3cae64e859b",
    "state": "file-unchanged"
   },
+  "source.omlight.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "93e2ca6a3ce7c5f9d077b3a720d3e3767e6bc21d",
+   "state": "file-unchanged"
+  },
   "source.open-em1m3.changelog": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "d83ffa917f75cd175befe830167e37aab96bf747",
@@ -2825,20 +3296,45 @@
    "observed_revision": "d83ffa917f75cd175befe830167e37aab96bf747",
    "state": "file-unchanged"
   },
+  "source.orf-cleanroom.provenance": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "d3e07e580ba80b52a520c9ac3d351dfdf27e744d",
+   "state": "file-unchanged"
+  },
+  "source.orf-cleanroom.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "d3e07e580ba80b52a520c9ac3d351dfdf27e744d",
+   "state": "file-unchanged"
+  },
+  "source.pen-f-tone-grain.grain": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "8f99f49b235b12ff585f733ae50675df280a3252",
+   "state": "file-unchanged"
+  },
+  "source.pen-f-tone-grain.shading": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "8f99f49b235b12ff585f733ae50675df280a3252",
+   "state": "file-unchanged"
+  },
+  "source.pen-f-tone-grain.tone": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "8f99f49b235b12ff585f733ae50675df280a3252",
+   "state": "file-unchanged"
+  },
   "source.penep.hashes": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3add2f36403f260405cb98a8dfdec47cfe79816a",
+   "observed_revision": "572ef1ec2df7d66fdfcd158025050b0454c1fe04",
    "state": "file-unchanged"
   },
   "source.penep.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3add2f36403f260405cb98a8dfdec47cfe79816a",
-   "state": "file-unchanged"
+   "observed_revision": "572ef1ec2df7d66fdfcd158025050b0454c1fe04",
+   "state": "file-changed"
   },
   "source.penep.v26": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
-   "observed_revision": "3add2f36403f260405cb98a8dfdec47cfe79816a",
-   "state": "file-unchanged"
+   "observed_revision": "572ef1ec2df7d66fdfcd158025050b0454c1fe04",
+   "state": "file-changed"
   },
   "source.phocean-ep7.dial-iso": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
@@ -2885,6 +3381,21 @@
    "observed_revision": "a28fd98a293eee122d0eccc7557adc330bdb5828",
    "state": "file-unchanged"
   },
+  "source.sp550uz-re.manual": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "6302a955a3fe7879d9e6c7d6a30705c6921faf23",
+   "state": "file-unchanged"
+  },
+  "source.sp550uz-re.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "6302a955a3fe7879d9e6c7d6a30705c6921faf23",
+   "state": "file-unchanged"
+  },
+  "source.sp550uz-re.teardown": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "6302a955a3fe7879d9e6c7d6a30705c6921faf23",
+   "state": "file-unchanged"
+  },
   "source.startrack.readme": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "6d6293cb79e205a3bafd4f1a29a2dca923b620b2",
@@ -2918,6 +3429,21 @@
   "source.tooling.ghidra-rare": {
    "note": "Compared the cited file with the same path at the tracked head, using Git.",
    "observed_revision": "32d7ce4d79dfd4c16c064e48858b2f087f165c4e",
+   "state": "file-unchanged"
+  },
+  "source.xz1-childlock.guide": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "616199d019abf79fe205532a51b409e0498397df",
+   "state": "file-unchanged"
+  },
+  "source.xz1-childlock.readme": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "616199d019abf79fe205532a51b409e0498397df",
+   "state": "file-unchanged"
+  },
+  "source.xz1-childlock.update": {
+   "note": "Compared the cited file with the same path at the tracked head, using Git.",
+   "observed_revision": "616199d019abf79fe205532a51b409e0498397df",
    "state": "file-unchanged"
   }
  }
