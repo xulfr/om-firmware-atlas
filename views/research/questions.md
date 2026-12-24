@@ -24,10 +24,6 @@ Problems that projects have asked about or that need a test on a real camera. Re
 - **[OM-5 Mark II flash space near capacity](https://discord.gg/fKpcKGsNPY).** Stock firmware space reported almost completely full, motivating SD-card payload loading. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
 - **[Unverified cross-body OM-5 Mark II firmware report](https://discord.gg/fKpcKGsNPY).** Second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
 
-## [EPM2Mod](../projects/epm2mod.md#research-notes) { #epm2mod }
-
-- **[ISO LOW candidate (about ISO 100, as on the E-PL6) needs more camera tests](https://github.com/cfu288/EPM2Mod/pull/43).**
-
 ## [om10mi-mods](../projects/om10mi-mods.md#research-notes) { #om10mi-mods }
 
 - **[The reporter confirmed immediate freeze and automatic restart during single-shot JPEG + RAW while trying looks, with no reset of User Hue](https://github.com/Meghnus/om10mi-mods/issues/4).**

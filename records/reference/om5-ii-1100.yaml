@@ -221,3 +221,27 @@ records:
     message_date: '2026-11-18'
     summary: '[observed] Debug shell damage command at 0x60174685 prints damage counts, possibly flash health.'
   conflicts: []
+- type: reference
+  id: reference.om5-ii-1100.japan-only-check
+  title: Japan-only language check
+  summary: Answers yes only on bodies with the Japan sales region code and greys out the Language row.
+  topics:
+  - interfaces
+  last_reviewed: '2026-12-23'
+  category: function
+  firmware_ids:
+  - firmware.om5-ii-1100
+  address:
+    space: runtime-cached
+    value: '0x6091fa32'
+  note: The region code (33) sits with the calibration data, so a normal update is not expected to change it. That Japanese
+    bodies carry code 33 is inferred.
+  observations:
+  - method: emulator
+    source_ref: source.em5n.maintenance
+    project_id: project.em5-iii-notes
+    summary: Forcing the check to answer yes greyed out the Language row in the emulator on 2026-12-15.
+  conflicts: []
+  detail:
+    source_ref: source.em5n.maintenance
+    section: destination-sales-region-code

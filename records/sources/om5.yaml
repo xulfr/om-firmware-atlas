@@ -9,6 +9,7 @@ records:
   repo_id: repo.xulfr-caduceus-om5
   path: README.md
   commit: 39d1c6fc17b34b350ff7a09599a99dfb95efe5e6
+  tracked_ref: 39d1c6fc17b34b350ff7a09599a99dfb95efe5e6
   last_reviewed: '2026-12-13'
 - type: source
   id: source.om5.formats
@@ -18,8 +19,8 @@ records:
   source_kind: github-file
   repo_id: repo.xulfr-caduceus-om5
   path: docs/FORMATS.md
-  commit: c3b741522e78fdd0c3ab3821f033c5873dc71668
-  last_reviewed: '2026-12-13'
+  commit: e1c6904d320be1418fcc07aa96caf2d1bffe972e
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.om5.alpha12
   title: Mark II alpha12 report
@@ -71,10 +72,10 @@ records:
   source_kind: github-file
   repo_id: repo.xulfr-caduceus-om5
   path: ROADMAP.md
-  commit: c3b741522e78fdd0c3ab3821f033c5873dc71668
+  commit: e1c6904d320be1418fcc07aa96caf2d1bffe972e
   locator: 'ROADMAP.md: Where it stands; Stabilise; Studio''s design'
   published_on: null
-  last_reviewed: '2026-12-13'
+  last_reviewed: '2026-12-23'
   reuse_note: Attributed summary; statuses are the owner's own.
 - type: source
   id: source.om5.startup-fix
@@ -172,6 +173,7 @@ records:
   repo_id: repo.xulfr-caduceus-om5
   path: HANDOVER.md
   commit: c3b741522e78fdd0c3ab3821f033c5873dc71668
+  tracked_ref: c3b741522e78fdd0c3ab3821f033c5873dc71668
   locator: 'HANDOVER.md: current task; 2026-12-08 and 2026-12-07 notes; Camera baseline; Frozen card-only loader work'
   published_on: null
   last_reviewed: '2026-12-13'
@@ -218,13 +220,13 @@ records:
 - type: source
   id: source.om5.install-omkit
   title: Install Caduceus on OMKit (OM-5 Mark II)
-  summary: 'Experimental, unreleased install guide: OMKit''s loader flashed once with OMKit''s own tool, then an OMKIT card
-    folder; legacy flashed Caduceus builds must be replaced first.'
+  summary: 'Install guide for v0.3.0-alpha1: flash OMKit''s loader once, then copy the OMKIT folder to the card. Older flashed
+    Caduceus builds must be replaced first.'
   source_kind: github-file
   repo_id: repo.xulfr-caduceus-om5
   path: docs/INSTALL-OMKIT.md
-  commit: c3b741522e78fdd0c3ab3821f033c5873dc71668
-  last_reviewed: '2026-12-13'
+  commit: e1c6904d320be1418fcc07aa96caf2d1bffe972e
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.om5.release-notes-draft
   title: Draft notes for the first OMKit-based alpha (OM-5 Mark II)
@@ -234,6 +236,7 @@ records:
   repo_id: repo.xulfr-caduceus-om5
   path: docs/RELEASE-NOTES-DRAFT.md
   commit: c3b741522e78fdd0c3ab3821f033c5873dc71668
+  tracked_ref: c3b741522e78fdd0c3ab3821f033c5873dc71668
   last_reviewed: '2026-12-13'
 - type: source
   id: source.om5.v030-alpha1

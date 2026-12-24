@@ -4,14 +4,14 @@
 
 Three colour and three monochrome profiles shown and applied from memory, their editors and OM Workspace import.
 
-**[Open original source](https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/modules/creatprf/README.md)**
+**[Open original source](https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/modules/creatprf/README.md)**
 
 **Kind:** github file. **Locator:** docs/modules/creatprf/README.md.
 
-**Revision / release:** `cc55893a23cefe05b9b0203cc52c7625a0e51114`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `46af8e351810993ffecbe7e736ecc3cae64e859b`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omkit.yaml) · Last reviewed 2 Dec 2026.
+[Canonical record](../../records/sources/omkit.yaml) · Last reviewed 23 Dec 2026.

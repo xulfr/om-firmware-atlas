@@ -3,26 +3,23 @@ records:
 - type: source
   id: source.em1m3.readme
   title: E-M1 III repository status note
-  summary: 'The README of 2026-12-11 opens with a notice that the author is done working on the project until the PEN firmware
-    is released, then will port its new features to the E-M1 Mark III. It lists 1.32 as the latest version and its mods,
-    and work in progress: an HSL editor port, a Red Night Mode, and per-profile shadow, midtone and highlight settings that
-    work in an emulator but do not boot on the camera.'
+  summary: The README of 2026-12-23 says the project is on hold again. The author reports that PEN-F colour profiles work
+    on the camera without a menu, and calls the HSL profile very buggy and not usable.
   source_kind: github-file
   repo_id: repo.dfeldt91-blip-e-m1-miii
   path: README.md
-  commit: fdcc088a0fdc87b0cded9e8eb8cc75011b1d12c8
-  last_reviewed: '2026-12-13'
+  commit: 01cfa048d7cae0e748669e55293f48ccf0eed9d4
+  last_reviewed: '2026-12-23'
   reuse_note: Linked and summarised; upstream material retains its own terms.
 - type: source
   id: source.em1m3.builder
   title: E-M1 III mod builder guide
-  summary: What the builder does, the mod list with the owner's camera status per mod, and install steps. On 2026-12-04
-    the Art Filter stage editor was taken out of it with the return to 1.24.
+  summary: What the builder does, the mod list with the owner's camera status per mod, and install steps.
   source_kind: github-file
   repo_id: repo.dfeldt91-blip-e-m1-miii
   path: builder/README.md
-  commit: fdcc088a0fdc87b0cded9e8eb8cc75011b1d12c8
-  last_reviewed: '2026-12-05'
+  commit: 01cfa048d7cae0e748669e55293f48ccf0eed9d4
+  last_reviewed: '2026-12-23'
   last_checked: '2026-12-13'
 - type: source
   id: source.em1m3.mods
@@ -34,21 +31,21 @@ records:
   repo_id: repo.dfeldt91-blip-e-m1-miii
   path: builder/mods.json
   commit: cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f
+  tracked_ref: cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f
   locator: 'builder/mods.json: firmware and each mod''s title, description and camera fields'
   last_reviewed: '2026-12-05'
   reuse_note: Summarised metadata only; no edit lists, code or firmware imported.
 - type: source
   id: source.em1m3.findings
   title: E-M1 III firmware findings
-  summary: Research notes behind the mods. The Multiple Exposure section was removed with that mod on 2026-11-24. The research
-    notes added in docs/ on 2026-11-29 left the main branch with the return to 1.24 on 2026-12-04 and remain on the branch
-    backup-before-revert-1.24.
+  summary: 'Research notes behind the mods: compressed regions, menus, icons, art filters and, since 2026-12-06, a static
+    map of block 0 on firmware 1.6. Several of its listings point at files that are not in the repository.'
   source_kind: github-file
   repo_id: repo.dfeldt91-blip-e-m1-miii
   path: docs/FINDINGS.md
-  commit: cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f
+  commit: 01cfa048d7cae0e748669e55293f48ccf0eed9d4
   locator: 'docs/FINDINGS.md: Multiple Exposure frames'
-  last_reviewed: '2026-12-05'
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.em1m3.releases
   title: E-M1 III Mod Builder releases
@@ -231,4 +228,5 @@ records:
   repo_id: repo.dfeldt91-blip-e-m1-miii
   path: README.md
   commit: 93f39dcd74cc836d614153a524b71cf9905d1fab
+  tracked_ref: 93f39dcd74cc836d614153a524b71cf9905d1fab
   last_reviewed: '2026-12-23'

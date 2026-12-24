@@ -117,6 +117,7 @@ records:
     buttons, both marked not camera-tested. Its line was moved to a side branch the same day.
   warning: Unofficial firmware builder; the apps are unsigned.
   source_ref: source.em1m3.mods125
+  removed_upstream: '2026-12-23'
 - type: release
   id: release.em1-iii-mod-builder.mod-builder-1.24
   project_id: project.em1-iii-mod-builder
@@ -180,3 +181,4 @@ records:
   - The release notes are the same for 1.12 to 1.17 and list no per-version changes.
   warning: Unofficial; flashing modified firmware is at your own risk. The apps are unsigned.
   source_ref: source.em1m3.releases
+  removed_upstream: '2026-12-23'

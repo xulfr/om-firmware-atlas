@@ -6,7 +6,7 @@ records:
   summary: 'Image processor generation for OM-5 Mark II 1.1: TruePic IX.'
   topics:
   - platform
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
@@ -27,7 +27,7 @@ records:
   summary: 'Main CPU for OM-5 Mark II 1.1: MN103/AM33-2, cores CPU0 to CPU2.'
   topics:
   - platform
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
@@ -48,7 +48,7 @@ records:
   summary: 'ARM co-processor for OM-5 Mark II 1.1: Cortex-A9, Linux 5.10.'
   topics:
   - platform
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
@@ -69,7 +69,7 @@ records:
   summary: 'Image memory class for OM-5 Mark II 1.1: 1 GB (same layout as the OM-5).'
   topics:
   - platform
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
@@ -90,7 +90,7 @@ records:
   summary: 'Update file magic for OM-5 Mark II 1.1: OE 14 80.'
   topics:
   - platform
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
@@ -111,7 +111,7 @@ records:
   summary: 'Firmware blocks for OM-5 Mark II 1.1: 5.'
   topics:
   - platform
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
@@ -132,7 +132,7 @@ records:
   summary: 'Main program compression for OM-5 Mark II 1.1: Two LZ4 sections.'
   topics:
   - platform
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
@@ -153,7 +153,7 @@ records:
   summary: 'Wi-Fi chip for OM-5 Mark II 1.1: CYW43439.'
   topics:
   - platform
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
@@ -177,7 +177,7 @@ records:
   - source.em5n.live-nd
   topics:
   - capture
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: native-feature
   firmware_ids:
   - firmware.om5-ii-1100
@@ -235,7 +235,7 @@ records:
   summary: Handheld High Res Shot is built in in stock OM-5 Mark II 1.1. Jobs 14 and 15 changed from the OM-5.
   topics:
   - capture
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: native-feature
   firmware_ids:
   - firmware.om5-ii-1100
@@ -257,7 +257,7 @@ records:
   summary: Starry Sky AF is built in in stock OM-5 Mark II 1.1. Adds start triggers.
   topics:
   - capture
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: native-feature
   firmware_ids:
   - firmware.om5-ii-1100
@@ -279,7 +279,7 @@ records:
   summary: AI subject detection AF is present as dormant code in stock OM-5 Mark II 1.1. Code and menu present, not reachable.
   topics:
   - capture
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: native-feature
   firmware_ids:
   - firmware.om5-ii-1100
@@ -305,7 +305,7 @@ records:
   summary: USB webcam (UVC) is built in in stock OM-5 Mark II 1.1.
   topics:
   - capture
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: native-feature
   firmware_ids:
   - firmware.om5-ii-1100

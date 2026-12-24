@@ -2,16 +2,16 @@
 
 # OM-Emu architecture
 
-Harness-driven startup, model translation and verification, including structured comparison results, and the fidelity defect table; from 2026-12-02 and 2026-12-03 machine-owned time and, on E143, E146 and E147, a natively scheduled DISPLAY task are defaults, while native interrupt delivery remains open.
+Startup, model translation and verification, the comparison results and the fidelity defect table, with machine-owned time and a natively scheduled start on E143, E146 and E147. The look model (F03) was removed on 2026-12-14.
 
-**[Open original source](https://github.com/flatpanda/om-emu/blob/ffb0edce1ebdd7a13db32245d03edd6ead2459e9/emu/ARCHITECTURE.md)**
+**[Open original source](https://github.com/flatpanda/om-emu/blob/75333b9eb9158986d0d8054c1b997501914cb361/emu/ARCHITECTURE.md)**
 
 **Kind:** github file. **Locator:** emu/ARCHITECTURE.md.
 
-**Revision / release:** `ffb0edce1ebdd7a13db32245d03edd6ead2459e9`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
+**Revision / release:** `75333b9eb9158986d0d8054c1b997501914cb361`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Last reviewed 5 Dec 2026.
+[Canonical record](../../records/sources/emu.yaml) · Last reviewed 23 Dec 2026.

@@ -232,11 +232,29 @@ The upstream model check covers mounting and formatting the card, remaining-shot
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Lens models** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-lens-models }
+
+Mount one of 76 lenses in the lab, by brand, with its own apertures; the player pages list them in a menu.
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**MCP server for AI tools** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-mcp-server-for-ai-tools }
+
+Lets an AI coding tool drive an emulated camera one step at a time: start it, press a key, look at the display and read settings or memory. Added on 2026-12-23.
+
+</div>
+
 </div>
 
 ## Status and open questions { #research-notes }
 
-These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. Since 2026-12-04 the shutter and record buttons run through the firmware's own shooting tasks, with AF, per-frame exposure work and the capture still stood in, and from 2026-12-06 the image engine is emulated with a port of atx's fenykl (MIT).
+These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. Since 2026-12-04 the shutter and record buttons run through the firmware's own shooting tasks, with AF, per-frame exposure work and the capture still stood in, and from 2026-12-06 the image engine is emulated with a port of atx's fenykl (MIT). On 2026-12-23 the project added 76 lens models and a server that lets AI tools drive a camera.
 
 ## Related work
 
@@ -248,5 +266,6 @@ These cameras are only the Atlas subset. Named stand-ins and harness-driven star
 - [OM-Emu architecture](../sources/emu.architecture.md)
 - [OM-Emu overview (current)](../sources/emu.readme-current.md)
 - [OM-Emu model check on 19 November](../sources/emu.modelcheck-nov19.md)
+- [OM-Emu MCP server](../sources/emu.mcp.md)
 
-[Canonical record](../../records/projects/om-emu.yaml) · Last reviewed 13 Dec 2026.
+[Canonical record](../../records/projects/om-emu.yaml) · Last reviewed 23 Dec 2026.

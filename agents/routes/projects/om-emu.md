@@ -4,11 +4,11 @@
 
 Firmware lab, model ports, traces and patch overlays.
 
-[Contribution home](https://github.com/flatpanda/om-emu/issues). These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. Since 2026-12-04 the shutter and record buttons run through the firmware's own shooting tasks, with AF, per-frame exposure work and the capture still stood in, and from 2026-12-06 the image engine is emulated with a port of atx's fenykl (MIT).
+[Contribution home](https://github.com/flatpanda/om-emu/issues). These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. Since 2026-12-04 the shutter and record buttons run through the firmware's own shooting tasks, with AF, per-frame exposure work and the capture still stood in, and from 2026-12-06 the image engine is emulated with a port of atx's fenykl (MIT). On 2026-12-23 the project added 76 lens models and a server that lets AI tools drive a camera.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om-emu.yaml](../../../records/projects/om-emu.yaml) | Project scope, related work and contribution destination | 3,623 | ~906 |
-| [emu.yaml](../../../records/sources/emu.yaml) | Find the relevant source/observation ID; use bounded reads | 3,484 | ~871 |
+| [om-emu.yaml](../../../records/projects/om-emu.yaml) | Project scope, related work and contribution destination | 4,248 | ~1,062 |
+| [emu.yaml](../../../records/sources/emu.yaml) | Find the relevant source/observation ID; use bounded reads | 3,838 | ~960 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

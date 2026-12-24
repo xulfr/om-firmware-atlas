@@ -72,7 +72,7 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 - **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
 - **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
 - **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
-- [2 more features](../projects/db-firmware.md#features)
+- [6 more features](../projects/db-firmware.md#features)
 
 **How it was tested.** No camera test recorded for this release.
 
@@ -151,6 +151,7 @@ Stock update file OLY_E_139_1600_0000_0000.BIN, the input the E-M1 III mod build
 
 ## Known trouble spots { #trouble-spots }
 
+- [Blank 0xff areas that the E-M1 III uses as memory at start-up](../reference/hazard.em1-iii-boot-pools.md) (camera-confirmed)
 - [A hook must work on every path through the routine it patches](../reference/hazard.hook-early-out-paths.md) (camera-confirmed)
 
 ## Projects and repositories
@@ -159,6 +160,29 @@ Stock update file OLY_E_139_1600_0000_0000.BIN, the input the E-M1 III mod build
 - [db firmware / om-c-firmware](../projects/db-firmware.md#for-em1-iii) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
 - [OM-Emu](../projects/om-emu.md#for-em1-iii) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [open-em1m3](../projects/open-em1m3.md#for-em1-iii) · [Repository or project home](https://github.com/Cribug2022/open-em1m3)
+
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### OM-D E-M1 Mark III firmware 1.6: 10 addresses
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [Main program address range](../reference/em1-iii-1600.main-code-base.md) | `0x60021020` | Layout | Single source |
+| [Flash reader](../reference/em1-iii-1600.flash-reader.md) | `0x60022454` | Function | Single source |
+| [Debug printf](../reference/em1-iii-1600.debug-printf.md) | `0x6002372a` | Function | Single source |
+| [Task dispatcher](../reference/em1-iii-1600.task-dispatcher.md) | `0x60038885` | Function | Single source |
+| [Property getter](../reference/em1-iii-1600.property-getter.md) | `0x6005fa9c` | Function | Single source |
+| [strcmp](../reference/em1-iii-1600.strcmp.md) | `0x600ee604` | Function | Single source |
+| [Image effect applier](../reference/em1-iii-1600.image-effect-applier.md) | `0x6039d792` | Function | Single source |
+| [Trace logger](../reference/em1-iii-1600.trace-logger.md) | `0x614a4fd9` | Function | Single source |
+| [Debug shell code](../reference/em1-iii-1600.debug-shell.md) | `0x615cfc00` | Layout | Single source |
+| [Image parameter dump](../reference/em1-iii-1600.image-parameter-dump.md) | `0x615e078a` | Function | Single source |
+
+</div>
 
 ## Sources and record
 

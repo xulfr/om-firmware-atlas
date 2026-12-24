@@ -151,7 +151,7 @@ records:
   topics:
   - patching
   - platform
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   category: function
   firmware_ids:
   - firmware.om3-1100
@@ -162,7 +162,7 @@ records:
     that window short.
   observations:
   - method: static-analysis
-    source_ref: source.om3.notes
+    source_ref: source.om3.note-rgb-curves
     project_id: project.caduceus-om3
     summary: LOCK with d0 = 0 sets the PSW interrupt mask to 0.
   - method: emulator
@@ -171,8 +171,7 @@ records:
     summary: Runs as stock in the lab; only its interrupt-mask half takes effect there.
   conflicts: []
   detail:
-    source_ref: source.om3.notes
-    section: per-film-r--g--b-tone-curves-build-2026-11-15-featurergb-curves-emulator-only
+    source_ref: source.om3.note-rgb-curves
 - type: reference
   id: reference.om3-1100.section-6-gap
   title: Section 6 post-end gap and remaining code space

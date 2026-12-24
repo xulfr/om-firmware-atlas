@@ -4,14 +4,14 @@
 
 The in-body stabiliser, its own processor and the messages the main program sends it.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/stabiliser.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/stabiliser.md)**
 
 **Kind:** github file. **Locator:** docs/hardware/stabiliser.md.
 
-**Revision / release:** `0a5472fbd546ac69480eff6fd57a3f2babc8eed7`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `eece56a34d817cc688fc03363ba4c4b93edd5f05`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Written by the notes' author; CC BY 4.0 per the repo licence.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Last reviewed 13 Dec 2026.
+[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Last reviewed 23 Dec 2026.
