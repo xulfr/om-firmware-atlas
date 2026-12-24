@@ -37,6 +37,7 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 - **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
 - **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
 - **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+- [4 more features](../projects/db-firmware.md#features)
 
 **How it was tested.** No camera test recorded for this release.
 
@@ -151,6 +152,7 @@ Stock update file OLY_E_137_1700_0000_0000.BIN; the notes' addresses refer to it
 ## Known trouble spots { #trouble-spots }
 
 - [Start or stop the ARM co-processor only between shots](../reference/hazard.arm-power-mid-shot.md) (camera-confirmed)
+- [Avoid the bare data-cache invalidate](../reference/hazard.bare-cache-invalidate.md) (single source)
 - [Write card files with 8.3 names from cached heap buffers](../reference/hazard.card-file-names.md) (camera-confirmed)
 - [Keep CPU reads of image memory below 0xc0000000](../reference/hazard.cpu-read-high-ram.md) (camera-confirmed)
 - [Check image-engine records against the bridge's limits](../reference/hazard.engine-record-refused.md) (camera-confirmed)

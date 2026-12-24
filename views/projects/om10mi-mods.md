@@ -35,7 +35,7 @@ om10mi-mods adds firmware features to the Olympus OM-D E-M10 Mark I (E113) on fi
 
 The repository holds no firmware. A builder downloads the official 1.4 file from OM Digital Solutions after the user accepts its licence, applies a list of edits, and refuses to write anything unless the result matches the published SHA-1. It also writes a copy of the stock file for going back through the card update.
 
-The look data is numbers fitted to Fujifilm film-simulation, spektrafilm, HaldCLUT and Spectral Film LUT references; no LUT files are shipped. Caduceus for the E-P7 is credited as the design reference for the look editor and the colour-wheel idea, and the oly_fw_analysis notes for the image-processing map. Everything was made and tested on the author's one camera body.
+The look data is numbers fitted to Fujifilm film-simulation, spektrafilm, HaldCLUT and Spectral Film LUT references. No LUT files are inside the firmware build; the look pack builder comes with a separate library of look tables under CC BY-SA 4.0. Caduceus for the E-P7 is credited as the design reference for the look editor and the colour-wheel idea, and the oly_fw_analysis notes for the image-processing map. Everything was made and tested on the author's one camera body.
 
 DEVELOPMENT.md describes how changes are checked before a camera trial: a byte comparison against the last passing image, censuses of references and runtime-written memory, emulation of the camera's own key and paint routes with negative controls, deliberately broken images, and two independent audits. The MN10300 emulator and pre-flash test harness are published separately as oly-truepic-harness.
 

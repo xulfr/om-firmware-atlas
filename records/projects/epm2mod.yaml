@@ -32,32 +32,34 @@ records:
   - source.epm2.camera-log-ss8000
   - source.epm2.camera-log-iso-low
   - source.epm2.v20261211
+  - source.epm2.guide-webcam
+  - source.epm2.guide-tethered
   topics:
   - colour
   - capture
   - patching
   - emulation
   - tooling
-  last_reviewed: '2026-12-13'
+  last_reviewed: '2026-12-23'
   url: https://github.com/cfu288/EPM2Mod
   kind: mod
   camera_ids:
   - camera.epm2
   contribution_home: https://github.com/cfu288/EPM2Mod/issues
-  status_summary: The latest final release is v2026.12.11, which its notes call the camera-tested build. It adds
-    Mysets on Fn and the top menu, snap focus (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix
-    lenses), three more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge,
-    focus peaking, Lowest S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured
-    as not usable on 2026-12-04. The v2026.11.20 release is no longer published. The project calls the firmware
-    unofficial and at the user's own risk.
+  status_summary: The latest final release is v2026.12.11, which its notes call the camera-tested build. It adds Mysets
+    on Fn and the top menu, snap focus (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix lenses), three
+    more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge, focus peaking, Lowest
+    S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured as not usable on 2026-12-04.
+    The v2026.11.20 release is no longer published. The project calls the firmware unofficial and at the user's own risk.
+    Work since then adds a webcam and tethered shooting for a Mac, which are not in a final release yet.
   related_projects:
   - project.om-emu
   - project.caduceus-ep7
   work_items:
-  - summary: ISO LOW candidate (about ISO 100, as on the E-PL6) needs more camera tests. Two frames on 2026-12-05 gave
-      one stop more exposure with EXIF ISO 100, but cannot rule out a higher sensor gain; M, highlights, ISO Auto,
-      playback information and movie are untested.
-    state: open
+  - summary: ISO LOW (about ISO 100, as on the E-PL6) was taken out of the release build on 2026-12-10. The E-P5 design
+      worked on the camera but costs highlights in the RAW; a design using the ISO 200 gain hung the camera on bursts, and
+      a third gives JPEGs 0.2 to 0.7 stop too dark.
+    state: paused
     url: https://github.com/cfu288/EPM2Mod/pull/43
     owner: null
   install_guides:
@@ -93,8 +95,7 @@ records:
     third of a stop short.
   goals:
   - Add Effects on film simulations, and a higher movie bit rate without the 29-minute limit.
-  - The other E-PL6 additions, such as a small AF target and ISO LOW (a candidate since 2026-12-04), and a simple
-    on-camera editor.
+  - The other E-PL6 additions, such as a small AF target, and a simple on-camera editor.
   maintainers:
   - label: cfu288
     url: https://github.com/cfu288
@@ -205,3 +206,20 @@ records:
     status: beta
     since: null
     source_ref: source.epm2.install
+  - name: Webcam for Mac
+    status: in-development
+    summary: Streams 1920 x 1080 live view at 30 frames a second to video apps on a Mac over USB, with its own menu bar
+      app. The build passed its camera test on 2026-12-15 but is not in a final release yet.
+    camera_ids:
+    - camera.epm2
+    source_ref: source.epm2.guide-webcam
+    themes:
+    - computer
+  - name: Tethered shooting for Mac
+    status: in-development
+    summary: Sends each photo over the USB cable to a folder on a Mac as you shoot. Newer than the v2026.12.11 release.
+    camera_ids:
+    - camera.epm2
+    source_ref: source.epm2.guide-tethered
+    themes:
+    - computer

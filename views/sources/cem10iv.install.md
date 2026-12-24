@@ -2,16 +2,16 @@
 
 # Caduceus for E-M10 Mark IV install guide
 
-Checks, stock file identity, the turnkey installer and CLI builds, flashing, restore and default features; from v0.4.0 the --gate-b flag is accepted and ignored.
+Checks, stock file identity, the installer and command-line builds, flashing, restore and the default features of v0.5.1.
 
-**[Open original source](https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/docs/INSTALL.md)**
+**[Open original source](https://github.com/hessius/Caduceus-EM10IV/blob/4ace620a7808d4f1477a1aab36685cdac4dd07de/docs/INSTALL.md)**
 
 **Kind:** github file. **Locator:** docs/INSTALL.md.
 
-**Revision / release:** `f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `4ace620a7808d4f1477a1aab36685cdac4dd07de`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Last reviewed 13 Dec 2026.
+[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Last reviewed 23 Dec 2026.

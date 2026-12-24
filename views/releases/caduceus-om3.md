@@ -296,7 +296,7 @@ OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new
 
 <div class="release-item" markdown="1">
 
-**[Caduceus for OM-3 v0.40.3-beta2 (test version)](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40.3-beta2)** <span class="pill pill-alpha">Pre-release</span> · 20 Nov 2026
+**Caduceus for OM-3 v0.40.3-beta2 (test version)** <span class="pill pill-alpha">Pre-release</span> · 20 Nov 2026
 { .release-head }
 
 - No shut-down with Film Grain, Sequential drive and JPEG only when Low ISO Processing is Drive Priority (#91): grain photos now take the Detail processing.
@@ -304,11 +304,11 @@ OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new
 - The camera's own picture modes keep their own WB compensation again, per WB mode and custom mode (#99).
 - The maintainer reports the build camera-tested on an OM-3 on 2026-11-20 as fixes2.
 
+No longer on GitHub (checked 23 Dec 2026). Kept here as history.
+{ .release-scope }
+
 Withdrawn: the maintainer reports that some start-ups could get stuck restarting (a boot loop) and that a film change after the Creative Dial's centre could restart the camera. Its GitHub release is unpublished; use v0.40.3-beta3 instead.
 { .release-warning }
-
-OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-3+%C2%B7+v0.40.3-beta2)
-{ .release-scope }
 
 </div>
 

@@ -123,6 +123,7 @@ records:
   repo_id: repo.azqeurio-om-c-firmware
   path: README.md
   commit: 036763267140bb418286d88b6dccb6246d91d7f7
+  tracked_ref: 036763267140bb418286d88b6dccb6246d91d7f7
   locator: README.md (Read before using, Features, Supported Cameras)
   last_reviewed: '2026-11-24'
 - type: source

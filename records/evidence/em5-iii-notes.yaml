@@ -106,7 +106,7 @@ records:
   - source.em5n.wifi-shell
   topics:
   - tooling
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-23'
   camera_id: camera.em5-iii
   firmware_id: firmware.em5-iii-1700
   project_id: project.oly-fw-analysis
@@ -129,7 +129,8 @@ records:
   limitations:
   - LF-only line endings get no answer.
   - A second connection after closing the first gets no answer until a power cycle.
-  - The undo check (file removed, network gone) was not reported yet.
+  - The undo check was never reported by the notes. A stock E-M5 III user says the setting stayed after the file was removed
+    and the camera restarted.
   assumptions: []
 - type: evidence
   id: evidence.em5-iii-uvc-enumerate-stream

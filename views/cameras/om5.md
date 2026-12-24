@@ -40,7 +40,7 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 - **Back to Film.** A film-camera mode in the wrench menu: ISO, frame count, look and shooting mode are chosen first, and the rear dial must be wound before each shot. The OM-5 needs the project's Mark II port, which it marks as a test.
 - **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
 - **Korean menus.** Korean language support on several bodies.
-- [4 more features](../projects/db-firmware.md#features)
+- [9 more features](../projects/db-firmware.md#features)
 
 **How it was tested.** No camera test recorded for this release.
 

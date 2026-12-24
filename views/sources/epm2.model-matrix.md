@@ -4,14 +4,14 @@
 
 Generations, firmware codes, layouts and processors across 32 surveyed update files, with labelled certainty; from 2026-12-05 also feature rows read in the makers' manuals (interval shooting, level gauge, ART BKT in RAW Data Edit, ISO LOW, spot metering at the AF point, 1/8000 s, snap focus, Light Box).
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/docs/reference/model-matrix.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/3e519f19fc02129d877cd02f4be1353f6099b01b/docs/reference/model-matrix.md)**
 
 **Kind:** github file. **Locator:** docs/reference/model-matrix.md.
 
-**Revision / release:** `6e5ade9e45dcccefc7f4c80b666a591192142b98`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
+**Revision / release:** `3e519f19fc02129d877cd02f4be1353f6099b01b`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 5 Dec 2026.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 23 Dec 2026.

@@ -24,6 +24,8 @@ Ready-made looks inspired by film stocks, chosen on the camera.
 | [Film looks in the ART Filter menu](../projects/caduceus-em10-iv.md#feature-film-looks-in-the-art-filter-menu) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-released">Available</span> |
 | [Film looks in video](../projects/caduceus-em10-iv.md#feature-film-looks-in-video) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-released">Available</span> |
 | [Film looks on the Color Creator wheel](../projects/caduceus-em10-iv.md#feature-film-looks-on-the-color-creator-wheel) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-released">Available</span> |
+| [Look recipe in every photo](../projects/caduceus-em10-iv.md#feature-look-recipe-in-every-photo) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-released">Available</span> |
+| [Noise Filter per look](../projects/caduceus-em10-iv.md#feature-noise-filter-per-look) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-released">Available</span> |
 | [Film looks on Color Creator](../projects/caduceus-em5-ii.md#feature-film-looks-on-color-creator) | Caduceus for E-M5 Mark II | OM-D E-M5 Mark II | <span class="pill pill-released">Available</span> |
 | [29 film simulations](../projects/caduceus-ep7.md#feature-29-film-simulations) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
 | [Mono film presets](../projects/caduceus-ep7.md#feature-mono-film-presets) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
@@ -41,15 +43,15 @@ Ready-made looks inspired by film stocks, chosen on the camera.
 | [ART BKT in RAW Data Edit](../projects/epm2mod.md#feature-art-bkt-in-raw-data-edit) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
 | [Film simulations](../projects/epm2mod.md#feature-film-simulations) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
 | [Back to Film](../projects/db-firmware.md#feature-back-to-film) | db firmware / om-c-firmware | OM-5 Mark II, OM-5 | <span class="pill pill-beta">Beta</span> |
-| [Quasi-LUT and DBLink](../projects/db-firmware.md#feature-quasi-lut-and-dblink) | db firmware / om-c-firmware | OM-3, OM-5, OM-5 Mark II, OM-D E-M1 Mark III, PEN E-P7 | <span class="pill pill-beta">Beta</span> |
+| [Quasi-LUT and DBLink](../projects/db-firmware.md#feature-quasi-lut-and-dblink) | db firmware / om-c-firmware | OM-3, OM-5, OM-5 Mark II, OM-D E-M1 Mark III, OM-D E-M1X, OM-D E-M1 Mark II, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, PEN E-P7, OM-1, OM-1 Mark II | <span class="pill pill-beta">Beta</span> |
 | [Custom looks](../projects/caduceus-om5.md#feature-custom-looks) | Caduceus for OM-5 | OM-5 Mark II | <span class="pill pill-alpha">Alpha</span> |
 | [Film looks](../projects/caduceus-em10-ii.md#feature-film-looks) | Caduceus for E-M10 Mark II | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Custom looks](../projects/fenykl.md#feature-custom-looks) | fenykl | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Pixel-art Picture Modes](../projects/fenykl.md#feature-pixel-art-picture-modes) | fenykl | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Film looks](../projects/fovea.md#feature-film-looks) | fovea | PEN E-PL3 | <span class="pill pill-testing">Testing</span> |
 | [Portra 400 look](../projects/pen-ep-mods.md#feature-portra-400-look) | pen-ep-mods | PEN E-P3 | <span class="pill pill-testing">Testing</span> |
-| [Film Rolls](../projects/caduceus-om3.md#feature-film-rolls) | Caduceus for OM-3 | OM-3 | <span class="pill pill-in-development">In development</span> |
 | [Looks fitted to Lightroom presets](../projects/fovea.md#feature-looks-fitted-to-lightroom-presets) | fovea | PEN E-PL3 | <span class="pill pill-in-development">In development</span> |
+| [Film Rolls](../projects/caduceus-om3.md#feature-film-rolls) | Caduceus for OM-3 | OM-3 | <span class="pill pill-research">Research</span> |
 
 </div>
 
@@ -68,7 +70,7 @@ Browser and desktop editors, LUTs and Lightroom presets.
 | [LookPenF editor](../projects/caduceus-pen-f.md#feature-lookpenf-editor) | Caduceus for PEN-F | PEN-F | <span class="pill pill-released">Available</span> |
 | [Preset programs](../projects/omkit.md#feature-preset-programs) | OMKit | OM-5 Mark II | <span class="pill pill-released">Available</span> |
 | [Look pack builder](../projects/om10mi-mods.md#feature-look-pack-builder) | om10mi-mods | OM-D E-M10 (Mark I) | <span class="pill pill-released">Available</span> |
-| [Quasi-LUT and DBLink](../projects/db-firmware.md#feature-quasi-lut-and-dblink) | db firmware / om-c-firmware | OM-3, OM-5, OM-5 Mark II, OM-D E-M1 Mark III, PEN E-P7 | <span class="pill pill-beta">Beta</span> |
+| [Quasi-LUT and DBLink](../projects/db-firmware.md#feature-quasi-lut-and-dblink) | db firmware / om-c-firmware | OM-3, OM-5, OM-5 Mark II, OM-D E-M1 Mark III, OM-D E-M1X, OM-D E-M1 Mark II, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, PEN E-P7, OM-1, OM-1 Mark II | <span class="pill pill-beta">Beta</span> |
 | [Custom looks](../projects/caduceus-om5.md#feature-custom-looks) | Caduceus for OM-5 | OM-5 Mark II | <span class="pill pill-alpha">Alpha</span> |
 | [Custom looks](../projects/fenykl.md#feature-custom-looks) | fenykl | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Looks fitted to Lightroom presets](../projects/fovea.md#feature-looks-fitted-to-lightroom-presets) | fovea | PEN E-PL3 | <span class="pill pill-in-development">In development</span> |
@@ -102,6 +104,7 @@ Hue, saturation and lightness per colour, colour wheels, tone curves and split t
 | [PEN-F HSL](../projects/oly-fw-analysis.md#feature-pen-f-hsl) | Olympus firmware research | PEN-F | <span class="pill pill-alpha">Alpha</span> |
 | [More Gradation tone curves](../projects/em1-iii-mod-builder.md#feature-more-gradation-tone-curves) | E-M1 Mark III Mod Builder | OM-D E-M1 Mark III | <span class="pill pill-testing">Testing</span> |
 | [COLOR 1–3 back end](../projects/caduceus-om5-tadejs.md#feature-color-1-3-back-end) | Caduceus port for the original OM-5 (tadejs) | OM-5 | <span class="pill pill-in-development">In development</span> |
+| [PEN-F colour profiles](../projects/em1-iii-mod-builder.md#feature-pen-f-colour-profiles) | E-M1 Mark III Mod Builder | OM-D E-M1 Mark III | <span class="pill pill-in-development">In development</span> |
 | [Color / Monochrome Profile editor](../projects/em5-iii-notes.md#feature-color-monochrome-profile-editor) | Oly Firmware Notes and Mods (E-M5 Mark III) | OM-D E-M5 Mark III | <span class="pill pill-research">Research</span> |
 
 </div>
@@ -184,7 +187,7 @@ In-camera stacking beyond the lenses Olympus approved.
 | [Focus stacking with more lenses](../projects/caduceus-om3.md#feature-focus-stacking-with-more-lenses) | Caduceus for OM-3 | OM-3 | <span class="pill pill-released">Available</span> |
 | [Focus stacking with any lens](../projects/em1-iii-mod-builder.md#feature-focus-stacking-with-any-lens) | E-M1 Mark III Mod Builder | OM-D E-M1 Mark III | <span class="pill pill-released">Available</span> |
 | [Focus stacking with any lens](../projects/em1-fwmod.md#feature-focus-stacking-with-any-lens) | em1-fwmod | OM-D E-M1 | <span class="pill pill-released">Available</span> |
-| [Focus stacking with any lens](../projects/db-firmware.md#feature-focus-stacking-with-any-lens) | db firmware / om-c-firmware | Not stated | <span class="pill pill-beta">Beta</span> |
+| [Focus stacking with any lens](../projects/db-firmware.md#feature-focus-stacking-with-any-lens) | db firmware / om-c-firmware | OM-1, OM-1 Mark II, OM-3, OM-5, OM-5 Mark II, OM-D E-M1X, OM-D E-M1 Mark III, OM-D E-M1 Mark II, OM-D E-M1, OM-D E-M5 Mark III, OM-D E-M5 Mark II | <span class="pill pill-beta">Beta</span> |
 | [Custom Features menu](../projects/caduceus-em5-ii.md#feature-custom-features-menu) | Caduceus for E-M5 Mark II | OM-D E-M5 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Focus stacking with more lenses](../projects/em1x-stage13.md#feature-focus-stacking-with-more-lenses) | E-M1X Stage13 | OM-D E-M1X | <span class="pill pill-testing">Testing</span> |
 | [Focus stacking with any lens](../projects/em5-iii-notes.md#feature-focus-stacking-with-any-lens) | Oly Firmware Notes and Mods (E-M5 Mark III) | OM-D E-M5 Mark III | <span class="pill pill-research">Research</span> |
@@ -255,7 +258,7 @@ Shoot faster, shoot earlier or shoot on a timer.
 | Feature | Project | Camera | Status |
 |---|---|---|---|
 | [Interval shooting](../projects/epm2mod.md#feature-interval-shooting) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
-| [12.5 and 16.7 fps bursts](../projects/db-firmware.md#feature-12-5-and-16-7-fps-bursts) | db firmware / om-c-firmware | Not stated | <span class="pill pill-beta">Beta</span> |
+| [12.5 and 16.7 fps bursts](../projects/db-firmware.md#feature-12-5-and-16-7-fps-bursts) | db firmware / om-c-firmware | OM-1 | <span class="pill pill-beta">Beta</span> |
 | [Pre-capture](../projects/fenykl.md#feature-pre-capture) | fenykl | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Pre-capture](../projects/fovea.md#feature-pre-capture) | fovea | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
 
@@ -270,6 +273,7 @@ Recording limits, looks, log and bitrate.
 | Feature | Project | Camera | Status |
 |---|---|---|---|
 | [Film looks in video](../projects/caduceus-em10-iv.md#feature-film-looks-in-video) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-released">Available</span> |
+| [Log-style video](../projects/caduceus-em10-iv.md#feature-log-style-video) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-released">Available</span> |
 | [Longer video recording](../projects/caduceus-ep7.md#feature-longer-video-recording) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
 | [Selectable 4K bitrate](../projects/caduceus-ep7.md#feature-selectable-4k-bitrate) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
 | [True log video](../projects/caduceus-ep7.md#feature-true-log-video) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
@@ -301,7 +305,8 @@ Auto ISO limits, spot metering and shutter behaviour.
 | [Focus peaking and zebra](../projects/pen-ep-mods.md#feature-focus-peaking-and-zebra) | pen-ep-mods | PEN E-P1 | <span class="pill pill-released">Available</span> |
 | [Lowest S/S Setting for ISO Auto](../projects/epm2mod.md#feature-lowest-s-s-setting-for-iso-auto) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
 | [Spot metering at the AF point](../projects/epm2mod.md#feature-spot-metering-at-the-af-point) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
-| [Hybrid Shutter](../projects/db-firmware.md#feature-hybrid-shutter) | db firmware / om-c-firmware | OM-3, OM-5 Mark II, OM-5, PEN E-P7 | <span class="pill pill-beta">Beta</span> |
+| [Hybrid Shutter](../projects/db-firmware.md#feature-hybrid-shutter) | db firmware / om-c-firmware | OM-1, OM-1 Mark II, OM-3, OM-5, OM-5 Mark II, OM-D E-M1X, OM-D E-M1 Mark III, PEN E-P7 | <span class="pill pill-beta">Beta</span> |
+| [Slowest shutter speed for ISO-Auto](../projects/db-firmware.md#feature-slowest-shutter-speed-for-iso-auto) | db firmware / om-c-firmware | OM-D E-M5 Mark II, OM-D E-M5, OM-D E-M10 Mark IV, OM-D E-M10 Mark II, OM-D E-M10 (Mark I) | <span class="pill pill-beta">Beta</span> |
 | [ISO-Auto down to ISO 64](../projects/em1-iii-mod-builder.md#feature-iso-auto-down-to-iso-64) | E-M1 Mark III Mod Builder | OM-D E-M1 Mark III | <span class="pill pill-testing">Testing</span> |
 
 </div>
@@ -324,9 +329,11 @@ More functions on more buttons.
 | [Snap focus (Preset MF)](../projects/epm2mod.md#feature-snap-focus-preset-mf) | EPM2Mod | PEN E-PM2 | <span class="pill pill-released">Available</span> |
 | [Assignable arrow buttons](../projects/em1-fwmod.md#feature-assignable-arrow-buttons) | em1-fwmod | OM-D E-M1 | <span class="pill pill-released">Available</span> |
 | [More button functions](../projects/em1-ii-final-mod.md#feature-more-button-functions) | em1II-final-mod | OM-D E-M1 Mark II | <span class="pill pill-released">Available</span> |
+| [Any function on any button](../projects/db-firmware.md#feature-any-function-on-any-button) | db firmware / om-c-firmware | OM-1, OM-1 Mark II, OM-3, OM-5, OM-5 Mark II, OM-D E-M1X, OM-D E-M1 Mark III, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, PEN E-P7 | <span class="pill pill-beta">Beta</span> |
 | [Flash/drive and AF/metering buttons on the dials](../projects/db-firmware.md#feature-flash-drive-and-af-metering-buttons-on-the-dials) | db firmware / om-c-firmware | OM-5 Mark II, OM-5 | <span class="pill pill-beta">Beta</span> |
 | [Lens correction button](../projects/caduceus-em10-ii.md#feature-lens-correction-button) | Caduceus for E-M10 Mark II | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Screenshot button](../projects/caduceus-em10-ii.md#feature-screenshot-button) | Caduceus for E-M10 Mark II | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
+| [Buttons for Delete and Super Control Panel](../projects/caduceus-em10-iv.md#feature-buttons-for-delete-and-super-control-panel) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-testing">Testing</span> |
 | [More arrow-key functions](../projects/em1-iii-mod-builder.md#feature-more-arrow-key-functions) | E-M1 Mark III Mod Builder | OM-D E-M1 Mark III | <span class="pill pill-testing">Testing</span> |
 | [Picture Mode on a custom button](../projects/em1-iii-mod-builder.md#feature-picture-mode-on-a-custom-button) | E-M1 Mark III Mod Builder | OM-D E-M1 Mark III | <span class="pill pill-testing">Testing</span> |
 | [Screenshot button](../projects/fenykl.md#feature-screenshot-button) | fenykl | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
@@ -345,11 +352,13 @@ Aperture rings and lenses without electronic contacts.
 | Feature | Project | Camera | Status |
 |---|---|---|---|
 | [M-mode dial for manual lenses](../projects/caduceus-ep7.md#feature-m-mode-dial-for-manual-lenses) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
-| [Panasonic aperture rings](../projects/db-firmware.md#feature-panasonic-aperture-rings) | db firmware / om-c-firmware | OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III, OM-D E-M1X, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, OM-D E-M10 Mark II, OM-D E-M10 (Mark I) | <span class="pill pill-beta">Beta</span> |
+| [Panasonic aperture rings](../projects/db-firmware.md#feature-panasonic-aperture-rings) | db firmware / om-c-firmware | OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III, OM-D E-M1X, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, OM-D E-M10 Mark II, OM-D E-M10 (Mark I), OM-1, OM-1 Mark II, OM-D E-M1 Mark II, OM-D E-M1, OM-D E-M5 Mark II, PEN E-PL8 | <span class="pill pill-beta">Beta</span> |
 | [Lens correction button](../projects/caduceus-em10-ii.md#feature-lens-correction-button) | Caduceus for E-M10 Mark II | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Manual lens list](../projects/caduceus-em10-ii.md#feature-manual-lens-list) | Caduceus for E-M10 Mark II | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
+| [Panasonic aperture ring](../projects/caduceus-em10-iv.md#feature-panasonic-aperture-ring) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-testing">Testing</span> |
 | [Dual I.S. 1](../projects/em1-dual-is.md#feature-dual-i-s-1) | E-M1 Panasonic Dual I.S. | OM-D E-M1 | <span class="pill pill-testing">Testing</span> |
 | [Dual I.S. 2](../projects/em1-dual-is.md#feature-dual-i-s-2) | E-M1 Panasonic Dual I.S. | OM-D E-M1 | <span class="pill pill-testing">Testing</span> |
+| [Panasonic Sync IS test](../projects/db-firmware.md#feature-panasonic-sync-is-test) | db firmware / om-c-firmware | OM-1, OM-1 Mark II, OM-3, OM-5, OM-5 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Free dial for lenses without contacts in mode M](../projects/phocean-ep7.md#feature-free-dial-for-lenses-without-contacts-in-mode-m) | firmware-ep7 (phocean) | PEN E-P7 | <span class="pill pill-testing">Testing</span> |
 
 </div>
@@ -362,7 +371,7 @@ Red and blue swapped in the camera, for converted bodies.
 
 | Feature | Project | Camera | Status |
 |---|---|---|---|
-| [Infrared red-blue swap](../projects/db-firmware.md#feature-infrared-red-blue-swap) | db firmware / om-c-firmware | OM-D E-M5 Mark III, OM-D E-M10 Mark IV, OM-D E-M10 Mark II, OM-D E-M10 (Mark I), PEN-F | <span class="pill pill-beta">Beta</span> |
+| [Infrared red-blue swap](../projects/db-firmware.md#feature-infrared-red-blue-swap) | db firmware / om-c-firmware | OM-D E-M5 Mark III, OM-D E-M10 Mark IV, OM-D E-M10 Mark II, OM-D E-M10 (Mark I), PEN-F, OM-D E-M1 Mark II, OM-D E-M1, OM-D E-M5 Mark II, OM-D E-M5, PEN E-PL8 | <span class="pill pill-beta">Beta</span> |
 | [Infrared R/B swap](../projects/caduceus-em10-iv.md#feature-infrared-r-b-swap) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-testing">Testing</span> |
 | [R/B swap](../projects/fenykl.md#feature-r-b-swap) | fenykl | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
 
@@ -379,6 +388,7 @@ Changes to how the sensor and lens hold the picture still.
 | [Stabiliser off](../projects/pen-ep-mods.md#feature-stabiliser-off) | pen-ep-mods | PEN E-P1, PEN E-P2, PEN E-P3 | <span class="pill pill-released">Available</span> |
 | [Dual I.S. 1](../projects/em1-dual-is.md#feature-dual-i-s-1) | E-M1 Panasonic Dual I.S. | OM-D E-M1 | <span class="pill pill-testing">Testing</span> |
 | [Dual I.S. 2](../projects/em1-dual-is.md#feature-dual-i-s-2) | E-M1 Panasonic Dual I.S. | OM-D E-M1 | <span class="pill pill-testing">Testing</span> |
+| [Panasonic Sync IS test](../projects/db-firmware.md#feature-panasonic-sync-is-test) | db firmware / om-c-firmware | OM-1, OM-1 Mark II, OM-3, OM-5, OM-5 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Star tracking](../projects/om-startrack.md#feature-star-tracking) | OM Startrack | OM-1, OM-1 Mark II | <span class="pill pill-research">Research</span> |
 
 </div>
@@ -403,6 +413,8 @@ Use the camera from a computer, over USB or Wi-Fi.
 | [Live view, screens and focus boxes on the PC](../projects/om-usb.md#feature-live-view-screens-and-focus-boxes-on-the-pc) | om-usb | PEN E-P7 | <span class="pill pill-released">Available</span> |
 | [Photos, aperture, shutter speed and ISO](../projects/om-usb.md#feature-photos-aperture-shutter-speed-and-iso) | om-usb | PEN E-P7 | <span class="pill pill-released">Available</span> |
 | [Scripts, command line and local web interface](../projects/om-usb.md#feature-scripts-command-line-and-local-web-interface) | om-usb | PEN E-P7 | <span class="pill pill-released">Available</span> |
+| [Tethered shooting for Mac](../projects/epm2mod.md#feature-tethered-shooting-for-mac) | EPM2Mod | PEN E-PM2 | <span class="pill pill-in-development">In development</span> |
+| [Webcam for Mac](../projects/epm2mod.md#feature-webcam-for-mac) | EPM2Mod | PEN E-PM2 | <span class="pill pill-in-development">In development</span> |
 | [Shooting mode from the PC and an SD card loader](../projects/om-usb.md#feature-shooting-mode-from-the-pc-and-an-sd-card-loader) | om-usb | PEN E-P7 | <span class="pill pill-planned">Planned</span> |
 
 </div>
@@ -415,7 +427,7 @@ Autofocus that recognises or follows a subject.
 
 | Feature | Project | Camera | Status |
 |---|---|---|---|
-| [Subject tracking change](../projects/db-firmware.md#feature-subject-tracking-change) | db firmware / om-c-firmware | OM-3 | <span class="pill pill-testing">Testing</span> |
+| [Subject tracking change](../projects/db-firmware.md#feature-subject-tracking-change) | db firmware / om-c-firmware | OM-3, OM-1, OM-1 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Own subject detection on the image engine](../projects/em5-iii-notes.md#feature-own-subject-detection-on-the-image-engine) | Oly Firmware Notes and Mods (E-M5 Mark III) | OM-D E-M5 Mark III | <span class="pill pill-research">Research</span> |
 
 </div>
@@ -436,8 +448,10 @@ What the display shows and how the menus look.
 | [Range select in playback](../projects/em1-ii-final-mod.md#feature-range-select-in-playback) | em1II-final-mod | OM-D E-M1 Mark II | <span class="pill pill-released">Available</span> |
 | [Level gauge](../projects/epm2mod.md#feature-level-gauge) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
 | [Light Box](../projects/epm2mod.md#feature-light-box) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
+| [Battery percentage](../projects/db-firmware.md#feature-battery-percentage) | db firmware / om-c-firmware | OM-5, OM-5 Mark II, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, PEN E-P7 | <span class="pill pill-beta">Beta</span> |
+| [Film camera viewfinder](../projects/db-firmware.md#feature-film-camera-viewfinder) | db firmware / om-c-firmware | OM-1, OM-1 Mark II, OM-3, OM-5, OM-5 Mark II | <span class="pill pill-beta">Beta</span> |
 | [New user interface on the E-M1 Mark III](../projects/db-firmware.md#feature-new-user-interface-on-the-e-m1-mark-iii) | db firmware / om-c-firmware | OM-D E-M1 Mark III | <span class="pill pill-beta">Beta</span> |
-| [OM-5 Mark II interface port](../projects/db-firmware.md#feature-om-5-mark-ii-interface-port) | db firmware / om-c-firmware | OM-D E-M1X, OM-D E-M1 Mark III, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, PEN E-P7 | <span class="pill pill-beta">Beta</span> |
+| [OM-5 Mark II interface port](../projects/db-firmware.md#feature-om-5-mark-ii-interface-port) | db firmware / om-c-firmware | OM-D E-M1X, OM-D E-M1 Mark III, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, PEN E-P7, OM-D E-M1 Mark II, OM-D E-M5 Mark II | <span class="pill pill-beta">Beta</span> |
 | [Custom Features menu](../projects/caduceus-em5-ii.md#feature-custom-features-menu) | Caduceus for E-M5 Mark II | OM-D E-M5 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Menu highlight colour and overlay transparency](../projects/em1-iii-mod-builder.md#feature-menu-highlight-colour-and-overlay-transparency) | E-M1 Mark III Mod Builder | OM-D E-M1 Mark III | <span class="pill pill-testing">Testing</span> |
 | [Battery percentage](../projects/fenykl.md#feature-battery-percentage) | fenykl | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
@@ -456,7 +470,7 @@ Menus in languages the camera did not ship with.
 | Feature | Project | Camera | Status |
 |---|---|---|---|
 | [Japanese and Chinese labels](../projects/caduceus-ep7.md#feature-japanese-and-chinese-labels) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
-| [Korean menus](../projects/db-firmware.md#feature-korean-menus) | db firmware / om-c-firmware | OM-3, OM-5, OM-5 Mark II | <span class="pill pill-beta">Beta</span> |
+| [Korean menus](../projects/db-firmware.md#feature-korean-menus) | db firmware / om-c-firmware | OM-3, OM-5, OM-5 Mark II, OM-1, OM-1 Mark II | <span class="pill pill-beta">Beta</span> |
 | [English menus in the Japanese slot](../projects/om5-ii-jp-english.md#feature-english-menus-in-the-japanese-slot) | OM-5 Mark II JP English research | OM-5 Mark II | <span class="pill pill-research">Research</span> |
 
 </div>
@@ -471,6 +485,8 @@ A small loader is installed once. Features then live on the card.
 |---|---|---|---|
 | [SD card build](../projects/caduceus-om3.md#feature-sd-card-build) | Caduceus for OM-3 | OM-3 | <span class="pill pill-released">Available</span> |
 | [Card-loaded core and modules](../projects/omkit.md#feature-card-loaded-core-and-modules) | OMKit | OM-5 Mark II | <span class="pill pill-released">Available</span> |
+| [Extensions and shared hooks](../projects/omkit.md#feature-extensions-and-shared-hooks) | OMKit | OM-5 Mark II | <span class="pill pill-released">Available</span> |
+| [Safe mode](../projects/omkit.md#feature-safe-mode) | OMKit | OM-5 Mark II | <span class="pill pill-released">Available</span> |
 | [Card-loaded plugins](../projects/fenykl.md#feature-card-loaded-plugins) | fenykl | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Card-loaded plugins](../projects/fovea.md#feature-card-loaded-plugins) | fovea | PEN E-PL3 | <span class="pill pill-testing">Testing</span> |
 | [Card mods](../projects/em5-iii-notes.md#feature-card-mods) | Oly Firmware Notes and Mods (E-M5 Mark III) | OM-D E-M5 Mark III | <span class="pill pill-research">Research</span> |

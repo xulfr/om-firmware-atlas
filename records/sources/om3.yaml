@@ -8,8 +8,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: README.md
-  commit: 1cd88a1e075923f17bc54a4a40a19871300c6263
-  last_reviewed: '2026-12-13'
+  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.om3.formats
   title: OM-3 card formats
@@ -18,8 +18,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: docs/FORMATS.md
-  commit: e08b9f6c4d7ddd8eab2d53c70287648dcd20db62
-  last_reviewed: '2026-12-05'
+  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.om3.looklab
   title: OM-3 LookLab
@@ -27,29 +27,29 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: webapp/README.md
-  commit: e08b9f6c4d7ddd8eab2d53c70287648dcd20db62
-  last_reviewed: '2026-12-05'
+  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.om3.research
   title: OM-3 research index
-  summary: Research entry points, release tests and the shooting-screen investigation.
+  summary: 'How the research notes are organised: one dated entry per finding, an index and a summary per area.'
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: research/README.md
-  commit: d14f4e3dcc77a22385b3c7d36d65189c000dd175
-  last_reviewed: '2026-11-24'
+  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.om3.roadmap
   title: Caduceus OM-3 roadmap
-  summary: Planned, done and not-planned work as the owner describes it, including the 2026-11-25 decision that the OM-3
-    port stays photo-only.
+  summary: 'Planned, done and not-planned work as the owner describes it: a photo-only port, level gauge, black and white
+    films and Channel Swap done, and Film Rolls taken out.'
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: ROADMAP.md
-  commit: 5f5d972cc326873ebee7c3011651140319a5e474
+  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
   locator: 'ROADMAP.md: colour profiles, lenses, buttons and "Video: not planned"'
   published_on: null
-  last_reviewed: '2026-12-02'
+  last_reviewed: '2026-12-23'
   reuse_note: Attributed summary; statuses are the owner's own.
 - type: source
   id: source.om3.releases
@@ -71,10 +71,10 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: docs/DEVELOPER_NOTES.md
-  commit: 5f5d972cc326873ebee7c3011651140319a5e474
+  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
   locator: 'docs/DEVELOPER_NOTES.md: Proven on the camera'
   published_on: null
-  last_reviewed: '2026-12-02'
+  last_reviewed: '2026-12-23'
   reuse_note: Named addresses and short attributed notes only; derivations and code stay upstream.
 - type: source
   id: source.om3.notes
@@ -84,6 +84,7 @@ records:
   repo_id: repo.androidfanman-caduceus-om3
   path: research/NOTES.md
   commit: e08b9f6c4d7ddd8eab2d53c70287648dcd20db62
+  tracked_ref: e08b9f6c4d7ddd8eab2d53c70287648dcd20db62
   last_reviewed: '2026-12-05'
 - type: source
   id: source.om3.v040
@@ -228,13 +229,13 @@ records:
 - type: source
   id: source.om3.looklab-current
   title: LookLab import and preview updates
-  summary: Upstream changelog for LookLab's multi-photo previews, card curves and recipe JSON, saved film sims, kept photos,
-    photo code om3.2 and the Film Rolls export of 2026-11-26.
+  summary: Upstream changelog, with LookLab's multi-photo previews, card curves, recipe JSON, saved film sims and kept photos.
+    The Film Rolls export was removed on 2026-12-21.
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: CHANGELOG.md
-  commit: b189b954e70ed0f8c26be6db03c8841f247b7f51
-  last_reviewed: '2026-11-26'
+  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
+  last_reviewed: '2026-12-23'
 - type: source
   id: source.om3.v0403
   title: Caduceus for OM-3 v0.40.3
@@ -388,7 +389,7 @@ records:
   repo_id: repo.androidfanman-caduceus-om3
   path: research/NOTES.md
   commit: dec057f56f751aa69a2a6e752c4f5b3e4e97ed01
-  tracked_ref: try/v0.41-beta7
+  tracked_ref: dec057f56f751aa69a2a6e752c4f5b3e4e97ed01
   locator: 'research/NOTES.md: Film ISO: a film sim can carry its own ISO (2026-12-04); ROADMAP.md Film ISO row'
   last_reviewed: '2026-12-05'
 - type: source
@@ -465,3 +466,77 @@ records:
   last_reviewed: '2026-12-23'
   reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
     in this review.
+- type: source
+  id: source.om3.note-timers
+  title: 'OM-3 note: Picture Mode idle timer'
+  summary: The software timer table and the Picture Mode timeout fix, camera-tested on 2026-11-17.
+  source_kind: github-file
+  repo_id: repo.androidfanman-caduceus-om3
+  path: research/notes/2026-11-17-75-picture-mode-closes-after-30-s-idle-not-8.md
+  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.om3.note-rgb-curves
+  title: 'OM-3 note: per-film RGB curves'
+  summary: How the RGB curves were built, with the interrupt lock and the cost of saving under it; emulator results.
+  source_kind: github-file
+  repo_id: repo.androidfanman-caduceus-om3
+  path: research/notes/2026-11-15-per-film-r-g-b-tone-curves-build.md
+  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.om3.note-dial-label
+  title: 'OM-3 note: dial label per page'
+  summary: Picture descriptors on the wheel screen, camera-tested on 2026-11-16.
+  source_kind: github-file
+  repo_id: repo.androidfanman-caduceus-om3
+  path: research/notes/2026-11-16-issue-64-the-wheel-s-dial-label-names-the.md
+  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.om3.note-stock-reuse
+  title: OM-3 stock routines that can be reused
+  summary: Index of stock text, picture, file, settings, clock and cache routines on 1.1 and every place the port patches,
+    each with its test status.
+  source_kind: github-file
+  repo_id: repo.androidfanman-caduceus-om3
+  path: research/notes/areas/stock-reuse.md
+  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.om3.note-tone-colour
+  title: OM-3 tone and colour summary
+  summary: What the project knows about the colour stages, films and curves on 1.1, with dead ends.
+  source_kind: github-file
+  repo_id: repo.androidfanman-caduceus-om3
+  path: research/notes/areas/tone-colour.md
+  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.om3.note-colour-areas
+  title: 'OM-3 note: the 12 colour areas'
+  summary: The stock table that says which hues each of the 12 colours covers, checked on the camera against 144 patch and
+    colour pairs.
+  source_kind: github-file
+  repo_id: repo.androidfanman-caduceus-om3
+  path: research/notes/2026-12-17-stock-colour-areas-found.md
+  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.om3.note-font
+  title: 'OM-3 note: camera font table'
+  summary: The font lookup and the one filled entry, read from the camera over USB.
+  source_kind: github-file
+  repo_id: repo.androidfanman-caduceus-om3
+  path: research/notes/2026-12-14-camera-font-table-read-over-usb.md
+  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
+  last_reviewed: '2026-12-23'
+- type: source
+  id: source.om3.note-palette
+  title: 'OM-3 note: guide palette limit'
+  summary: A camera test showing that the guide layer uses palette entries 0 to 127 only.
+  source_kind: github-file
+  repo_id: repo.androidfanman-caduceus-om3
+  path: research/notes/2026-12-14-guide-palette-128-and-up-not-shown.md
+  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
+  last_reviewed: '2026-12-23'

@@ -8,8 +8,30 @@ Exact-build facts only: never apply an address to another build or body. Status:
 
 | Rule | Status | Detail |
 |---|---|---|
-| A hook must work on every path through the routine it patches | camera-confirmed | [d1] |
+| Blank 0xff areas that the E-M1 III uses as memory at start-up | camera-confirmed | [d1] |
+| A hook must work on every path through the routine it patches | camera-confirmed | [d2] |
 
-[d1]: https://github.com/dfeldt91-blip/E-M1-Miii/blob/64ebb28d23e4d5aa11d3350774aa9c76a137fea0/tools/patch_sharp_off.py
+## firmware.em1-iii-1600
 
-Records: [hazards.yaml](../../../records/reference/hazards.yaml).
+| Name | Space | Address | Kind | Status | Detail |
+|---|---|---|---|---|---|
+| Main program address range | runtime-cached | `0x60021020` | layout | single-source | [d3] |
+| Flash reader | runtime-cached | `0x60022454` | function | single-source | [d4] |
+| Debug printf | runtime-cached | `0x6002372a` | function | single-source | [d4] |
+| Task dispatcher | runtime-cached | `0x60038885` | function | single-source | [d4] |
+| Property getter | runtime-cached | `0x6005fa9c` | function | single-source | [d5] |
+| strcmp | runtime-cached | `0x600ee604` | function | single-source | [d4] |
+| Image effect applier | runtime-cached | `0x6039d792` | function | single-source | [d6] |
+| Trace logger | runtime-cached | `0x614a4fd9` | function | single-source | [d4] |
+| Debug shell code | runtime-cached | `0x615cfc00` | layout | single-source | [d4] |
+| Image parameter dump | runtime-cached | `0x615e078a` | function | single-source | [d7] |
+
+[d1]: https://github.com/dfeldt91-blip/E-M1-Miii/blob/01cfa048d7cae0e748669e55293f48ccf0eed9d4/docs/FINDINGS.md#base-section-0xff-ranges-that-are-not-free-boot-ram-pools
+[d2]: https://github.com/dfeldt91-blip/E-M1-Miii/blob/64ebb28d23e4d5aa11d3350774aa9c76a137fea0/tools/patch_sharp_off.py
+[d3]: https://github.com/dfeldt91-blip/E-M1-Miii/blob/01cfa048d7cae0e748669e55293f48ccf0eed9d4/docs/FINDINGS.md#firmware-block-inventory-2026-12-06-consolidated-from-unpack-manifest--probes
+[d4]: https://github.com/dfeldt91-blip/E-M1-Miii/blob/01cfa048d7cae0e748669e55293f48ccf0eed9d4/docs/FINDINGS.md#block-0-function-map--consolidated-2026-12-06
+[d5]: https://github.com/dfeldt91-blip/E-M1-Miii/blob/01cfa048d7cae0e748669e55293f48ccf0eed9d4/docs/FINDINGS.md#normal-path-writerreader-of-snapshot-26087-resolved-via-0x65e7--2026-12-06
+[d6]: https://github.com/dfeldt91-blip/E-M1-Miii/blob/01cfa048d7cae0e748669e55293f48ccf0eed9d4/docs/FINDINGS.md#imgpro-system-block-0-parameter-builder-dump-code-image-applier-2026-12-06
+[d7]: https://github.com/dfeldt91-blip/E-M1-Miii/blob/01cfa048d7cae0e748669e55293f48ccf0eed9d4/docs/FINDINGS.md#adjustable-picture-mode-parameter-tables-probed-2026-12-06
+
+Records: [em1-iii-1600.yaml](../../../records/reference/em1-iii-1600.yaml), [hazards.yaml](../../../records/reference/hazards.yaml).

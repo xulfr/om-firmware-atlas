@@ -4,14 +4,14 @@
 
 OE container fields, scrambling, checksum and the v1.6 blocks with their runtime base.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/f8f173d8b53d4370f85505cdec7be2b52d1ec830/docs/reference/firmware-format.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/3e519f19fc02129d877cd02f4be1353f6099b01b/docs/reference/firmware-format.md)**
 
 **Kind:** github file. **Locator:** docs/reference/firmware-format.md.
 
-**Revision / release:** `f8f173d8b53d4370f85505cdec7be2b52d1ec830`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `3e519f19fc02129d877cd02f4be1353f6099b01b`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 20 Nov 2026.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 23 Dec 2026.

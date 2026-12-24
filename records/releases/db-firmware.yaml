@@ -19,6 +19,13 @@ records:
   - camera.em10-iv
   - camera.em10-ii
   - camera.em10
+  - camera.om1
+  - camera.om1-ii
+  - camera.em1-ii
+  - camera.em1
+  - camera.em5-ii
+  - camera.em5
+  - camera.epl8
   highlights:
   - A Windows and Apple silicon Mac app for 24 bodies. It opens the stock firmware file you supply, checks its hash and
     writes the card folder; it no longer downloads firmware.

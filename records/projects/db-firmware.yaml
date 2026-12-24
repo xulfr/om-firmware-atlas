@@ -39,6 +39,13 @@ records:
   - camera.em10-iv
   - camera.em10-ii
   - camera.em10
+  - camera.om1
+  - camera.om1-ii
+  - camera.em1-ii
+  - camera.em1
+  - camera.em5-ii
+  - camera.em5
+  - camera.epl8
   contribution_home: https://github.com/azqeurio/om-c-firmware/issues
   status_summary: The current release is v0.5.0 (tag dbv0.5.0.a, 2026-12-15) for 24 bodies. The README says the maintainer
     tests on real OM-1, OM-5 Mark II and E-M10 series bodies only; other models are checked in offline simulation, and the
@@ -138,32 +145,55 @@ records:
     rates.
   camera_notes:
   - camera_id: camera.om5
-    note: "Beta patches include Panasonic aperture rings, Korean menus and Hybrid Shutter. The Mark II-based port’s boot fix has only simulator and emulator results in the release notes."
+    note: Beta patches include Panasonic aperture rings, Korean menus and Hybrid Shutter. The Mark II-based port’s boot
+      fix has only simulator and emulator results in the release notes.
   - camera_id: camera.om5-ii
-    note: "Korean menus, Hybrid Shutter and, since v0.4.6, Quasi LUT looks converted from .cube, .xmp or Lightroom
-      files on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and
-      AF/metering buttons. All beta; the 0.4.7 changes are emulator-tested only."
+    note: Korean menus, Hybrid Shutter and, since v0.4.6, Quasi LUT looks converted from .cube, .xmp or Lightroom files
+      on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and AF/metering
+      buttons. All beta; the 0.4.7 changes are emulator-tested only.
   - camera_id: camera.pen-f
-    note: "v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a lower infrared white-balance range
-      for this body, checked by offline simulation only."
+    note: v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a lower infrared white-balance range
+      for this body, checked by offline simulation only.
   - camera_id: camera.em1-iii
-    note: "v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter, the aperture ring and a 5 GHz hotspot
-      for this body, checked by offline simulation only."
+    note: v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter, the aperture ring and a 5 GHz hotspot
+      for this body, checked by offline simulation only.
   - camera_id: camera.em1x
-    note: "v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter and ISO-Auto up to 25600 for this body,
-      checked by offline simulation only."
+    note: v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, Hybrid Shutter and ISO-Auto up to 25600 for this body,
+      checked by offline simulation only.
   - camera_id: camera.em5-iii
-    note: "v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, the infrared red-blue swap and a battery percentage for
-      this body, checked by offline simulation only."
+    note: v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, the infrared red-blue swap and a battery percentage for
+      this body, checked by offline simulation only.
   - camera_id: camera.em10-iv
-    note: "v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port and a battery percentage for this body. The maintainer says
-      the E-M10 series can be tested on a camera before release; no result per feature is given."
+    note: v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port and a battery percentage for this body. The maintainer
+      says the E-M10 series can be tested on a camera before release; no result per feature is given.
   - camera_id: camera.em10-ii
-    note: "v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a minimum shutter speed for ISO-Auto. The
-      maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given."
+    note: v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a minimum shutter speed for ISO-Auto.
+      The maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given.
   - camera_id: camera.em10
-    note: "v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a minimum shutter speed for ISO-Auto. The
-      maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given."
+    note: v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and a minimum shutter speed for ISO-Auto.
+      The maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given.
+  - camera_id: camera.om1
+    note: v0.5.0 lists Korean menus, the Panasonic aperture ring, Hybrid Shutter, Quasi LUT, extra burst rates and a changed
+      subject tracker, plus a separate port of OM-1 Mark II firmware. The maintainer can test this body on a camera; no
+      result per feature is given.
+  - camera_id: camera.om1-ii
+    note: v0.5.0 lists Korean menus, the Panasonic aperture ring, Hybrid Shutter, Quasi LUT, a 5 GHz hotspot and a changed
+      subject tracker for this body. Checked by offline simulation only.
+  - camera_id: camera.em1-ii
+    note: v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port, the Panasonic aperture ring and the infrared red-blue
+      swap for this body. Checked by offline simulation only.
+  - camera_id: camera.em1
+    note: v0.5.0 lists the Panasonic aperture ring, the infrared red-blue swap and focus stacking with any lens for this
+      body. Checked by offline simulation only.
+  - camera_id: camera.em5-ii
+    note: v0.5.0 lists the OM-5 Mark II interface port, the Panasonic aperture ring, the infrared red-blue swap and a slowest
+      shutter speed for ISO-Auto for this body. Checked by offline simulation only.
+  - camera_id: camera.em5
+    note: v0.5.0 lists the infrared red-blue swap and a slowest shutter speed for ISO-Auto for this body. Checked by offline
+      simulation only.
+  - camera_id: camera.epl8
+    note: v0.5.0 lists the Panasonic aperture ring and the infrared red-blue swap for this body. Checked by offline simulation
+      only.
   description:
   - From v0.5.0 the app no longer downloads firmware. The owner supplies the official file, and the app checks its hash,
     patches it on the PC and writes the card folder. By 2026-12-23 every release before v0.5.0 had been removed from
@@ -203,6 +233,8 @@ records:
       detector finds the subject. The project says holding on through a short detection drop is not yet checked on a camera.
     camera_ids:
     - camera.om3
+    - camera.om1
+    - camera.om1-ii
     status: testing
     themes: [subject-detection]
     since: dbv0.5.0.a
@@ -216,6 +248,8 @@ records:
     - camera.em5-iii
     - camera.em10-iv
     - camera.ep7
+    - camera.em1-ii
+    - camera.em5-ii
     status: beta
     themes: [screens]
     since: dbv0.5.0.a
@@ -239,6 +273,11 @@ records:
     - camera.em10-ii
     - camera.em10
     - camera.pen-f
+    - camera.em1-ii
+    - camera.em1
+    - camera.em5-ii
+    - camera.em5
+    - camera.epl8
     status: beta
     themes: [infrared]
     since: dbv0.5.0.a
@@ -258,6 +297,12 @@ records:
     - camera.em10-iv
     - camera.em10-ii
     - camera.em10
+    - camera.om1
+    - camera.om1-ii
+    - camera.em1-ii
+    - camera.em1
+    - camera.em5-ii
+    - camera.epl8
     status: beta
     themes: [lenses]
     since: null
@@ -269,6 +314,8 @@ records:
     - camera.om3
     - camera.om5
     - camera.om5-ii
+    - camera.om1
+    - camera.om1-ii
     status: beta
     themes: [languages]
     since: null
@@ -284,11 +331,17 @@ records:
     - camera.om5
     - camera.om5-ii
     - camera.em1-iii
+    - camera.em1x
+    - camera.em1-ii
+    - camera.em5-iii
+    - camera.em10-iv
     - camera.ep7
+    - camera.om1
+    - camera.om1-ii
     status: beta
     themes: [own-looks, film-looks]
     since: dbv0.4.1
-    source_ref: source.db.catalog047
+    source_ref: source.db.readme050
   - name: Film grain in Quasi LUT
     summary: Quasi LUT gains film grain (G1 to G3) with a live-view indicator on the OM-3, OM-5 Mark II (and its port to
       the OM-5), OM-5, E-M1 Mark III, E-M1X and E-P7, in db firmware 0.4.8, which on 2026-12-05 was on the support
@@ -314,13 +367,24 @@ records:
     since: dbv0.4.7
     source_ref: source.db.catalog047
   - name: Focus stacking with any lens
-    summary: v0.4.6 removes the lens restriction on in-camera focus stacking on the bodies that support it. The notes do
-      not list those bodies.
-    camera_ids: []
+    summary: Removes the lens restriction on in-camera focus stacking. v0.5.0 lists it for 13 profiles, checked by offline
+      simulation except on the bodies the maintainer tests.
+    camera_ids:
+    - camera.om1
+    - camera.om1-ii
+    - camera.om3
+    - camera.om5
+    - camera.om5-ii
+    - camera.em1x
+    - camera.em1-iii
+    - camera.em1-ii
+    - camera.em1
+    - camera.em5-iii
+    - camera.em5-ii
     status: beta
     themes: [focus-stacking]
     since: dbv0.4.6
-    source_ref: source.db.release046
+    source_ref: source.db.readme050
   - name: New user interface on the E-M1 Mark III
     summary: The Korean notes say most of a new user interface is ported to the E-M1 Mark III; the English
       notes call it a new UI port. No list of screens is given.
@@ -332,32 +396,118 @@ records:
     source_ref: source.db.release046
   - name: OM-1 Mark II features on the OM-1
     summary: A port of OM-1 Mark II firmware to the OM-1, without ND128 or the larger buffer.
-    camera_ids: []
+    camera_ids:
+    - camera.om1
     status: beta
     since: null
     source_ref: source.db.release041
   - name: 12.5 and 16.7 fps bursts
     summary: Extra burst rates on the OM-1 with the SH2 shutter mode.
-    camera_ids: []
+    camera_ids:
+    - camera.om1
     status: beta
     themes: [bursts]
     since: null
     source_ref: source.db.releases
   - name: 5 GHz hotspot and shutter sound
-    summary: A 5 GHz Wi-Fi hotspot, and the electronic shutter sound through the speaker.
-    camera_ids: []
+    summary: A 5 GHz Wi-Fi hotspot on the OM-1, OM-1 Mark II, OM-5, E-M1X and E-M1 Mark III, and the electronic shutter
+      sound through the speaker on the OM-1, OM-1 Mark II and OM-3.
+    camera_ids:
+    - camera.om1
+    - camera.om1-ii
+    - camera.om3
+    - camera.om5
+    - camera.em1x
+    - camera.em1-iii
     status: beta
     since: null
-    source_ref: source.db.releases
+    source_ref: source.db.readme050
   - name: Hybrid Shutter
     summary: Switches to the electronic shutter on overexposure in P or A mode and, since v0.4.3, below the
       slowest mechanical speed in S or M mode. In v0.4.3b the project adds retention of the selected mode across power cycles.
     camera_ids:
+    - camera.om1
+    - camera.om1-ii
     - camera.om3
-    - camera.om5-ii
     - camera.om5
+    - camera.om5-ii
+    - camera.em1x
+    - camera.em1-iii
     - camera.ep7
     status: beta
     themes: [exposure]
     since: dbv0.4.2
-    source_ref: source.db.release043b
+    source_ref: source.db.readme050
+  - name: Film camera viewfinder
+    status: beta
+    since: dbv0.5.0.a
+    summary: The film-camera look in the electronic viewfinder without the shooting limits of Back to Film. On the OM-5
+      it needs the project's Mark II port.
+    camera_ids:
+    - camera.om1
+    - camera.om1-ii
+    - camera.om3
+    - camera.om5
+    - camera.om5-ii
+    source_ref: source.db.readme050
+    themes:
+    - screens
+  - name: Panasonic Sync IS test
+    status: testing
+    since: dbv0.5.0.a
+    summary: Links the stabilisation of Panasonic O.I.S. lenses with the body's own. The project calls it a test, not verified
+      on a camera.
+    camera_ids:
+    - camera.om1
+    - camera.om1-ii
+    - camera.om3
+    - camera.om5
+    - camera.om5-ii
+    source_ref: source.db.readme050
+    themes:
+    - stabilisation
+    - lenses
+  - name: Any function on any button
+    status: beta
+    since: dbv0.5.0.a
+    summary: Lifts the limits on which function each button can take, on 11 profiles.
+    camera_ids:
+    - camera.om1
+    - camera.om1-ii
+    - camera.om3
+    - camera.om5
+    - camera.om5-ii
+    - camera.em1x
+    - camera.em1-iii
+    - camera.em5-iii
+    - camera.em10-iv
+    - camera.ep7
+    source_ref: source.db.readme050
+    themes:
+    - controls
+  - name: Battery percentage
+    status: beta
+    since: dbv0.5.0.a
+    summary: Shows the remaining charge as a percentage, on six profiles.
+    camera_ids:
+    - camera.om5
+    - camera.om5-ii
+    - camera.em5-iii
+    - camera.em10-iv
+    - camera.ep7
+    source_ref: source.db.readme050
+    themes:
+    - screens
+  - name: Slowest shutter speed for ISO-Auto
+    status: beta
+    since: dbv0.5.0.a
+    summary: Sets the shutter speed at which ISO-Auto starts to raise ISO, on six older bodies.
+    camera_ids:
+    - camera.em5-ii
+    - camera.em5
+    - camera.em10-iv
+    - camera.em10-ii
+    - camera.em10
+    source_ref: source.db.readme050
+    themes:
+    - exposure

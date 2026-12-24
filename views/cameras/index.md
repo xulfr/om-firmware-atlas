@@ -462,10 +462,10 @@ Preset MF works with the Panasonic 12-32mm
 **OM-D E-M10 Mark IV**
 { .release-model }
 
-[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md) · [v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1) · 21 Dec 2026
+[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md) · [v0.5.2-rc1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc1) · 22 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
 { .release-head }
 
-Video recording limit raised to nine hours, an underscore in file names and a Noise Filter setting per look.
+More button choices: the Delete and Super Control Panel buttons can be assigned, with new button actions and a shutter-button option in video.
 
 </div>
 

@@ -10,7 +10,7 @@ Model E140
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [Caduceus for E-M10 Mark IV](#caduceus-em10-iv) · [db firmware / om-c-firmware](#db-firmware) · [In development](#in-development)
+On this page: [db firmware / om-c-firmware](#db-firmware) · [Caduceus for E-M10 Mark IV](#caduceus-em10-iv) · [In development](#in-development)
 { .page-jumps }
 
 
@@ -20,38 +20,6 @@ On this page: [Caduceus for E-M10 Mark IV](#caduceus-em10-iv) · [db firmware / 
 - **Check the model.** These mods are for the OM-D E-M10 Mark IV only. The [OM-D E-M10 (Mark I)](em10.md) and [OM-D E-M10 Mark II](em10-ii.md) are different cameras.
 - **Check the firmware.** The mods below start from official firmware 1.1. Your camera's settings show its version.
 
-
-<section class="model-panel" markdown="1">
-
-## Caduceus for E-M10 Mark IV { #caduceus-em10-iv }
-
-**v0.5.1**, 21 Dec 2026 · For official firmware 1.1
-{ .release-scope }
-
-Build it yourself from the official 1.1 file. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Recording past 30 minutes is not tested, and time-lapse movies get no looks (#161).
-{ .release-warning }
-
-[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1)
-
-**What you get**
-
-- **Film looks in video.** Looks apply to video at the full frame rate since v0.5.0; grain, glow and the other effects are for photos only. Time-lapse movies get no looks (#161).
-- **XPan 65:24 and 21:9.** Two wide aspect ratios for stills. The grid lines are missing in XPan.
-- **Film looks in the ART Filter menu.** Looks from LOOKS.BIN fill ART1 to ART16 with their I/II/III variations, 31 slots, showing each look's name; unassigned slots keep the stock effect.
-- [4 more features](../projects/caduceus-em10-iv.md#features)
-
-**How it was tested.** No camera test recorded for this release. See the camera report for [mvp_film_sims (Phase 4 step 6)](../evidence/em10-iv-caduceus-ladder.md).
-
-<div class="install-facts" markdown="1">
-
-- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You first fetch the official firmware with a command from the project README, then double-click a launcher.
-- **Going back to stock.** The launcher also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md#6-restore-to-stock--uninstall)
-
-</div>
-
-[Full project details](../projects/caduceus-em10-iv.md#for-em10-iv)
-
-</section>
 
 <section class="model-panel" markdown="1">
 
@@ -72,6 +40,7 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 - **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
 - **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
 - **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+- [4 more features](../projects/db-firmware.md#features)
 
 **How it was tested.** No camera test recorded for this release.
 
@@ -83,6 +52,38 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 </div>
 
 [Full project details](../projects/db-firmware.md#for-em10-iv)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
+## Caduceus for E-M10 Mark IV { #caduceus-em10-iv }
+
+**v0.5.2-rc1 (pre-release)**, 22 Dec 2026 · For official firmware 1.1
+{ .release-scope }
+
+A test version: the notes say neither exact image had been flashed, and "For everyday use, stay on v0.5.1". The installer at this tag still builds v0.5.1.
+{ .release-warning }
+
+[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc1)
+
+**What you get**
+
+- **Film looks in video.** Looks apply to video at the full frame rate since v0.5.0; grain, glow and the other effects are for photos only. Time-lapse movies get no looks (#161).
+- **XPan 65:24 and 21:9.** Two wide aspect ratios for stills. The grid lines are missing in XPan.
+- **Film looks in the ART Filter menu.** Looks from LOOKS.BIN fill ART1 to ART16 with their I/II/III variations, 31 slots, showing each look's name; unassigned slots keep the stock effect.
+- [8 more features](../projects/caduceus-em10-iv.md#features)
+
+**How it was tested.** No camera test recorded for this release. See the camera report for [mvp_film_sims (Phase 4 step 6)](../evidence/em10-iv-caduceus-ladder.md).
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You first fetch the official firmware with a command from the project README, then double-click a launcher.
+- **Going back to stock.** The launcher also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md#6-restore-to-stock--uninstall)
+
+</div>
+
+[Full project details](../projects/caduceus-em10-iv.md#for-em10-iv)
 
 </section>
 

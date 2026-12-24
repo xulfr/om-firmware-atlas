@@ -28,10 +28,10 @@ Card file PARAMDT/CP000001.CSV with one line setting 0xF971 to 1; laptop joined 
 
 - LF-only line endings get no answer.
 - A second connection after closing the first gets no answer until a power cycle.
-- The undo check (file removed, network gone) was not reported yet.
+- The undo check was never reported by the notes. A stock E-M5 III user says the setting stayed after the file was removed and the camera restarted.
 
 ## Sources and record
 
 - [Stock Wi-Fi debug shell](../sources/em5n.wifi-shell.md)
 
-[Canonical record](../../records/evidence/em5-iii-notes.yaml) · Last reviewed 18 Nov 2026.
+[Canonical record](../../records/evidence/em5-iii-notes.yaml) · Last reviewed 23 Dec 2026.

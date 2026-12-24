@@ -15,7 +15,7 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 **Type:** emulator · **Cameras:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M10 Mark IV](#for-em10-iv), [OM-D E-M10 Mark II](#for-em10-ii), [OM-D E-M1 Mark III](#for-em1-iii), [OM-D E-M5 Mark III](#for-em5-iii) · **Maintained by** [flatpanda](https://github.com/flatpanda)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Browser player</li><li>Patch overlays</li><li>Caduceus release checks</li><li>Scripted sessions and debug API</li><li>Native card file system</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Browser player</li><li>Patch overlays</li><li>Caduceus release checks</li><li>Scripted sessions and debug API</li><li>Native card file system</li><li>Lens models</li></ul><p>and 1 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -237,11 +237,29 @@ The upstream model check covers mounting and formatting the card, remaining-shot
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Lens models** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-lens-models }
+
+Mount one of 76 lenses in the lab, by brand, with its own apertures; the player pages list them in a menu.
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**MCP server for AI tools** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-mcp-server-for-ai-tools }
+
+Lets an AI coding tool drive an emulated camera one step at a time: start it, press a key, look at the display and read settings or memory. Added on 2026-12-23.
+
+</div>
+
 </div>
 
 ## Status and open questions { #research-notes }
 
-These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. Since 2026-12-04 the shutter and record buttons run through the firmware's own shooting tasks, with AF, per-frame exposure work and the capture still stood in, and from 2026-12-06 the image engine is emulated with a port of atx's fenykl (MIT).
+These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. Since 2026-12-04 the shutter and record buttons run through the firmware's own shooting tasks, with AF, per-frame exposure work and the capture still stood in, and from 2026-12-06 the image engine is emulated with a port of atx's fenykl (MIT). On 2026-12-23 the project added 76 lens models and a server that lets AI tools drive a camera.
 
 ## Related work
 
@@ -253,5 +271,6 @@ These cameras are only the Atlas subset. Named stand-ins and harness-driven star
 - [OM-Emu architecture](../sources/emu.architecture.md)
 - [OM-Emu overview (current)](../sources/emu.readme-current.md)
 - [OM-Emu model check on 19 November](../sources/emu.modelcheck-nov19.md)
+- [OM-Emu MCP server](../sources/emu.mcp.md)
 
-[Canonical record](../../records/projects/om-emu.yaml) · Last reviewed 13 Dec 2026.
+[Canonical record](../../records/projects/om-emu.yaml) · Last reviewed 23 Dec 2026.

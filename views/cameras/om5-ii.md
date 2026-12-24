@@ -38,7 +38,7 @@ Unofficial; only for the OM-5 Mark II on firmware 1.1. Update CORE.BIN, the MODU
 - **Filters and favourites for film looks.** A Color filter and its Level for black and white looks, and favourite presets, set in the camera's own column.
 - **Lenses on stills.** A lens item per film-look preset with six types (two monocles, soft focus, pinhole, zone plate and a sieve stop) in four variants, made from the RAW like Bloom and Halation. Off by default; the release notes make no camera-test claim.
 - **Card-loaded core and modules.** A one-time loader patch starts OMKIT\CORE.BIN from the card on every power-on. Updates are file copies; no card, or OK held at power-on, gives a stock camera.
-- [5 more features](../projects/omkit.md#features)
+- [7 more features](../projects/omkit.md#features)
 
 **How it was tested.** No camera test recorded for this release. See the camera report for [loader fw1100 (OMKit 0.1.0)](../evidence/om5-ii-omkit-loader.md).
 
@@ -72,7 +72,7 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 - **Back to Film.** A film-camera mode in the wrench menu: ISO, frame count, look and shooting mode are chosen first, and the rear dial must be wound before each shot. The OM-5 needs the project's Mark II port, which it marks as a test.
 - **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
 - **Korean menus.** Korean language support on several bodies.
-- [4 more features](../projects/db-firmware.md#features)
+- [8 more features](../projects/db-firmware.md#features)
 
 **How it was tested.** No camera test recorded for this release.
 
@@ -212,6 +212,7 @@ Stock update file OLY_E_148_1100_0000_0000.BIN, 90,832,896 bytes, with its SHA-2
 
 ## Known trouble spots { #trouble-spots }
 
+- [Avoid the bare data-cache invalidate](../reference/hazard.bare-cache-invalidate.md) (single source)
 - [Take section bounds from the loader, not from 0xFF runs](../reference/hazard.ff-is-not-free.md) (camera-confirmed)
 - [Gate on section initialisation, not on the load request](../reference/hazard.ready-not-requested.md) (disputed)
 - [Keep patch state out of the loaded firmware image](../reference/hazard.state-in-loaded-image.md) (camera-confirmed)
@@ -239,7 +240,7 @@ Each address belongs to one exact build and never transfers to another.
 
 <div id="addresses" class="stack-table" markdown="1">
 
-### OM-5 Mark II firmware 1.1: 13 addresses
+### OM-5 Mark II firmware 1.1: 14 addresses
 
 | Name | Address | Kind | Status |
 |---|---|---|---|
@@ -250,6 +251,7 @@ Each address belongs to one exact build and never transfers to another.
 | [Section 2 tail filler](../reference/om5-ii-1100.section-2-tail.md) | `0x605af4c0` | Free space | Camera-confirmed |
 | [Section 5 loaded range](../reference/om5-ii-1100.section-5.md) | `0x60843000` | Layout | Single source |
 | [Picture editor setting read](../reference/om5-ii-1100.editor-read.md) | `0x6091c66d` | Hook site | Single source |
+| [Japan-only language check](../reference/om5-ii-1100.japan-only-check.md) | `0x6091fa32` | Function | Single source |
 | [Section 7 loaded range](../reference/om5-ii-1100.section-7.md) | `0x60cbe800` | Layout | Single source |
 | [Update component kind dispatch](../reference/om5-ii-1100.update-dispatch.md) | `0x60ce6aa5` | Function | Single source |
 | [Section 9 flag word](../reference/om5-ii-1100.section-9-flag.md) | `0x615ee7c0` | Data | Camera-confirmed |

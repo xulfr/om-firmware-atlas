@@ -18,6 +18,6 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Main code component 0x100 base, E-M10 Mark IV 1.1 | runtime-cached | `0x60020020` | layout | camera-confirmed | [d1] |
 | Half-press event hook site, E-M10 Mark IV 1.1 | runtime-cached | `0x602d70a1` | hook-site | camera-confirmed | [d1] |
 
-[d1]: https://github.com/hessius/Caduceus-EM10IV/blob/f73ac245ad4f11802f0d3c9b4397ce5a9a62f0b8/port/docs/address_map.md
+[d1]: https://github.com/hessius/Caduceus-EM10IV/blob/4ace620a7808d4f1477a1aab36685cdac4dd07de/port/docs/address_map.md
 
 Records: [em10-iv-1100.yaml](../../../records/reference/em10-iv-1100.yaml).

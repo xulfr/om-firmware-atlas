@@ -339,6 +339,7 @@ records:
     change after the Creative Dial''s centre could restart the camera. Its GitHub release is unpublished; use v0.40.3-beta3
     instead.'
   source_ref: source.om3.v0403-beta2
+  removed_upstream: '2026-12-23'
 - type: release
   id: release.caduceus-om3.v0.40.3-beta
   project_id: project.caduceus-om3
