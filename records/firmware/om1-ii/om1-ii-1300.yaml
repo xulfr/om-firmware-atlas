@@ -7,12 +7,13 @@ records:
   source_refs:
   - source.em5n.comparison
   - source.harness.compatibility
+  - source.emu.blobs
   - source.startrack.targets
   topics:
   - platform
-  last_reviewed: '2026-12-06'
+  last_reviewed: '2026-12-23'
   camera_id: camera.om1-ii
   version: '1.3'
   internal_build: '1300'
   container_sha256: f60b5bbd305e67caf5d1b5e80eb426f6d911de244abb3aaa68f420ef61e05449
-  identity_note: SHA-256 of the stock file as published by the cited project. Not hashed by the Atlas.
+  identity_note: Advertised version 1.3 (E_146 1300) from upstream comparison notes; SHA-256 of OLY_E_146_1300_0000_0000.BIN as published independently by two of the cited projects. Not hashed by the Atlas.

@@ -22,8 +22,15 @@ TOOLS = {
     'wb_equivalents': ('Candidate equivalents of a function in other bodies/firmware (Function ID hashes, '
                        'string anchors). Candidates, not proof.',
                        {'fw': FW, 'what': WHAT}, lambda ws, a: query.equivalents(ws, a['fw'], a['what'])),
+    'wb_map': ('The same routine or variable in every other body, from public cross-model address tables. Works '
+               'for an address without any analysis. Candidates, not proof.',
+               {'fw': FW, 'what': WHAT}, lambda ws, a: query.address_map(ws, a['fw'], a['what'])),
+    'wb_refs': ('Functions that use the data (variable, table or string) at an address; span widens it to a table.',
+                {'fw': FW, 'what': {'type': 'string', 'description': 'data address (0x...)'},
+                 'span': {'type': 'integer', 'description': 'bytes from the address on, default 1'}},
+                lambda ws, a: query.data_users(ws, a['fw'], a['what'], int(a.get('span', 1)))),
     'wb_path': ('Shortest direct-call path between two functions in Ghidra\'s call graph.',
-                {'fw': FW, 'what': WHAT, 'to': WHAT},
+                {'fw': FW, 'what': WHAT, 'to': WHAT, 'depth': {'type': 'integer', 'description': 'most calls, default 6'}},
                 lambda ws, a: query.callpath(ws, a['fw'], a['what'], a['to'], int(a.get('depth', 6)))),
     'wb_research': ('Public research files that mention addresses inside a function, for that camera.',
                     {'fw': FW, 'what': WHAT},
@@ -41,7 +48,7 @@ TOOLS = {
                   lambda ws, a: commands.cmd_status(ws, commands._Args(remote=False))),
 }
 REQUIRED = {'wb_function': ['fw', 'what'], 'wb_code': ['fw', 'what'], 'wb_equivalents': ['fw', 'what'],
-            'wb_path': ['fw', 'what', 'to'], 'wb_research': ['fw', 'what'], 'wb_patches': ['fw', 'what'],
+            'wb_map': ['fw', 'what'], 'wb_refs': ['fw', 'what'], 'wb_path': ['fw', 'what', 'to'], 'wb_research': ['fw', 'what'], 'wb_patches': ['fw', 'what'],
             'wb_search': ['text'], 'wb_status': []}
 
 

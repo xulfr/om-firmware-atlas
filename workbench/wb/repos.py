@@ -4,13 +4,14 @@ Repositories are cloned shallow at their default branch into public/repos and tr
 them is executed, built or installed (Atlas AGENTS.md). Git LFS objects are not fetched. The Atlas-reviewed
 revisions are kept alongside, so an agent can tell "what the Atlas read" from "what upstream says now".
 """
+import hashlib
 import os
 from pathlib import Path
 import re
 import subprocess
 
-from . import catalog
-from .common import ATLAS, WorkbenchError, now
+from . import addressmap, catalog
+from .common import ATLAS, WorkbenchError, log, now
 from . import store
 
 TEXT = {'.md', '.txt', '.rst', '.py', '.c', '.h', '.s', '.S', '.asm', '.inc', '.js', '.mjs', '.ts', '.json',
@@ -160,6 +161,13 @@ def mentions(text, relative, cameras, names):
                    '' if key else ','.join(sorted(where)), 'reference' if key else scope)
 
 
+def _key(entry, revision, cameras):
+    """What the rows of a repository depend on: its files, the cameras it covers and the code that reads them."""
+    parts = [revision, cameras] + [Path(__file__).with_name(n).read_text(encoding='utf-8')
+                                   for n in ('repos.py', 'addressmap.py')] + addressmap.for_repo(entry['repo'])
+    return hashlib.sha256(repr(parts).encode()).hexdigest()
+
+
 def index(ws, entry):
     """Rebuild this repository's rows in the public index. Firmware-free by construction: only files from a
     public repository go in."""
@@ -167,6 +175,11 @@ def index(ws, entry):
     revision = head(path)
     cameras, names = cameras_of(entry), catalog._model_names()
     db = store.public_db(ws, create=True)
+    key = _key(entry, revision, cameras) if path != ATLAS else None  # this checkout may hold uncommitted edits
+    done = db.execute('SELECT files FROM repositories WHERE repo=? AND key=?', (entry['repo'], key)).fetchone()
+    if done:
+        db.close()
+        return done[0]
     count = 0
     with db:
         db.execute('DELETE FROM documents_fts WHERE repo=?', (entry['repo'],))
@@ -186,8 +199,12 @@ def index(ws, entry):
                            'VALUES (?,?,?,?,?,?,?,?)', ((entry['repo'], revision, relative) + row for row in
                                                         mentions(text, relative, cameras, names)))
             count += 1
-        db.execute('INSERT OR REPLACE INTO repositories VALUES (?,?,?,?,?)',
-                   (entry['repo'], revision, now(), count, licence(path)))
+        try:
+            addressmap.index(db, entry['repo'], revision, path)
+        except WorkbenchError as exc:
+            log(str(exc))
+        db.execute('INSERT OR REPLACE INTO repositories(repo, revision, indexed_at, files, licence, key) '
+                   'VALUES (?,?,?,?,?,?)', (entry['repo'], revision, now(), count, licence(path), key))
     db.close()
     return count
 

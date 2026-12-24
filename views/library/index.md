@@ -283,6 +283,7 @@ Everything the Atlas cites, at the version it read.
 | [Acquisition and containers](../sources/emu.container.md) | flatpanda/om-emu | 25 Nov 2026 |
 | [OM-1 processor roles](../sources/emu.cores.md) | flatpanda/om-emu | 2 Dec 2026 |
 | [OM-Emu architecture](../sources/emu.architecture.md) | flatpanda/om-emu | 23 Dec 2026 |
+| [OM-Emu firmware file digests](../sources/emu.blobs.md) | flatpanda/om-emu | 23 Dec 2026 |
 | [OM-Emu MCP server](../sources/emu.mcp.md) | flatpanda/om-emu | 23 Dec 2026 |
 | [OM-Emu model check on 19 November](../sources/emu.modelcheck-nov19.md) | flatpanda/om-emu | 20 Nov 2026 |
 | [OM-Emu overview (current)](../sources/emu.readme-current.md) | flatpanda/om-emu | 23 Dec 2026 |

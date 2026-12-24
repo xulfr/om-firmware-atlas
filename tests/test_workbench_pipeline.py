@@ -78,6 +78,10 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(len(query.search(self.ws, 'buffer too small', 'strings')['hits']), 2)
         self.assertEqual(query.search(self.ws, 'atlas_shared', fw='om3-1100')['hits'][0]['firmware'], 'om3-1100')
 
+    def test_users_of_a_string(self):
+        found = query.data_users(self.ws, 'om3-1100', at(fake.STRING))
+        self.assertEqual([u['function'] for u in found['users']], [at(fake.SHARED)])
+
     def test_same_routine_is_found_in_the_other_body(self):
         found = query.equivalents(self.ws, 'om3-1100', 'atlas_shared')['candidates']
         self.assertEqual([(c['firmware'], c['addr']) for c in found], [('om5-1200', at(fake.SHARED))])
@@ -93,6 +97,8 @@ class PipelineTests(unittest.TestCase):
         for name, target in self.targets.items():
             cache.save(self.ws, name)  # saved after indexing: its state says "indexed"
             self.assertEqual(cache.restore(second, target), 0)
+        found = cache.snapshots(remote, 'om3-1100')[0]
+        self.assertEqual(cache._manifest(second, remote, found)['firmware'], 'om3-1100')
         self.index(second)
         self.assertEqual(query.coverage(second), query.coverage(self.ws))
         self.assertEqual(set(query.coverage(second)), set(BODIES))

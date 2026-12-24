@@ -1,0 +1,7 @@
+{
+  "schema": "om-workbench-address-maps/1",
+  "note": "Public cross-model address tables the workbench can read as candidates. Addresses at load_address are the main program where the update container loads it; adding the model's image_base minus load_address gives the runtime address the Atlas uses. Each model's row holds for exactly one firmware file.",
+  "maps": [
+    {"repo": "flatpanda/om-emu", "table": "emu/src/fw/ports.mjs", "models": "emu/src/fw/models.mjs", "reference": "E143", "load_address": "0x50000000"}
+  ]
+}

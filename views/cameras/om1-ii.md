@@ -45,7 +45,7 @@ Stock OM-1 Mark II 1.3 firmware referenced in cross-body comparisons and Discord
 
 - **Internal build:** 1300
 - **Container SHA-256:** `f60b5bbd305e67caf5d1b5e80eb426f6d911de244abb3aaa68f420ef61e05449`
-- **Identity:** SHA-256 of the stock file as published by the cited project. Not hashed by the Atlas.
+- **Identity:** Advertised version 1.3 (E_146 1300) from upstream comparison notes; SHA-256 of OLY_E_146_1300_0000_0000.BIN as published independently by two of the cited projects. Not hashed by the Atlas.
 
 #### Platform
 

@@ -401,8 +401,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/firmware/em1x/em1x-2400.yaml": {
-      "approx_tokens": 157,
-      "bytes": 626,
+      "approx_tokens": 190,
+      "bytes": 758,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/firmware/em5-ii/em5-ii-4100.yaml": {
@@ -456,8 +456,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/firmware/om1-ii/om1-ii-1300.yaml": {
-      "approx_tokens": 158,
-      "bytes": 631,
+      "approx_tokens": 189,
+      "bytes": 756,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/firmware/om3/om3-1100.yaml": {
@@ -836,8 +836,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/emu.yaml": {
-      "approx_tokens": 799,
-      "bytes": 3196,
+      "approx_tokens": 898,
+      "bytes": 3589,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/ep7.yaml": {

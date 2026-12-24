@@ -19,6 +19,7 @@ import re
 import shutil
 import subprocess
 import tarfile
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -251,6 +252,17 @@ def _download(ws, url, snapshot):
     return work, manifest
 
 
+def _manifest(ws, url, snapshot):
+    """A snapshot's manifest without its parts (hundreds of MB), or None when it is incomplete."""
+    with tempfile.TemporaryDirectory(dir=str(ws.root)) as work:
+        git('init', '-q', work)
+        git('-C', work, 'remote', 'add', 'origin', url)
+        git('-C', work, 'fetch', '-q', '--depth', '1', '--filter=blob:none', 'origin', snapshot['ref'],
+            stderr=subprocess.DEVNULL)  # a server without partial clone sends everything, with a warning
+        shown = git('-C', work, 'show', 'FETCH_HEAD:manifest.json', check=False, capture_output=True, text=True)
+        return json.loads(shown.stdout) if shown.returncode == 0 else None
+
+
 def _extract(work, manifest, branch, staging):
     """Check every part and the whole archive, then unpack into STAGING (replaced)."""
     total = hashlib.sha256()
@@ -405,8 +417,7 @@ def bundle_requires(ws, kind):
     url = remote(ws)
     fields, key = bundle_compat(kind)
     for snapshot in [s for s in snapshots(url, '_' + kind) if s['compat_key'] == key] if url else []:
-        work, manifest = _download(ws, url, snapshot)
-        shutil.rmtree(work)
+        manifest = _manifest(ws, url, snapshot)
         if manifest:
             return manifest.get('firmware', [])
     return []

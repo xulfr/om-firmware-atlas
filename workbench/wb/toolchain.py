@@ -5,6 +5,7 @@ automatic; elsewhere point GHIDRA_HOME / JAVA_HOME / GORTEX at an equivalent ins
 module is added to it."""
 import json
 import os
+import platform
 from pathlib import Path
 import shutil
 import subprocess
@@ -24,6 +25,25 @@ def _download(url, path, expected):
     if actual != expected:
         path.unlink()
         raise WorkbenchError('checksum mismatch for %s: %s' % (url, actual))
+
+
+def _unpack(command, archive, target, option, ws):
+    """Unpack ARCHIVE so that TARGET appears only when complete: an interrupted run leaves nothing to trust."""
+    if target.is_dir():
+        return
+    part = ws.runtime / (target.name + '.part')
+    if part.exists():
+        shutil.rmtree(part)
+    part.mkdir()
+    run([*command, archive, option, part])
+    (part / target.name).rename(target)
+    part.rmdir()
+    archive.unlink()  # hundreds of MB, and pinned: it can be fetched again
+
+
+def automatic():
+    """Whether the pinned downloads run here: they are built for Linux on x86-64."""
+    return sys.platform == 'linux' and platform.machine().lower() in ('x86_64', 'amd64')
 
 
 def ghidra_home(ws):
@@ -69,15 +89,18 @@ def ensure_ghidra(ws):
         _marker(ws).write_text(legacy.read_text(), encoding='utf-8')
         return info(ws)
     ws.runtime.mkdir(parents=True, exist_ok=True)
-    if sys.platform == 'linux':
+    if sys.platform == 'win32':
+        raise WorkbenchError('analysis does not run on Windows itself: use WSL2 (Ubuntu), where everything installs '
+                             'automatically. `setup --research-only` works without it')
+    if automatic():
         jdk = ws.runtime / PINS['jdk_url'].rsplit('/', 1)[1]
         archive = ws.runtime / PINS['ghidra_url'].rsplit('/', 1)[1]
-        _download(PINS['jdk_url'], jdk, PINS['jdk_sha256'])
-        _download(PINS['ghidra_url'], archive, PINS['ghidra_sha256'])
         if not (ws.runtime / PINS['jdk_dir']).is_dir():
-            run(['tar', '-xf', jdk, '-C', ws.runtime])
+            _download(PINS['jdk_url'], jdk, PINS['jdk_sha256'])
+            _unpack(['tar', '-xf'], jdk, ws.runtime / PINS['jdk_dir'], '-C', ws)
         if not home.is_dir():
-            run(['unzip', '-q', archive, '-d', ws.runtime])  # unzip keeps the support scripts executable
+            _download(PINS['ghidra_url'], archive, PINS['ghidra_sha256'])
+            _unpack(['unzip', '-q'], archive, home, '-d', ws)  # unzip keeps the support scripts executable
         marker = {'source': 'pinned', 'ghidra_sha256': PINS['ghidra_sha256'], 'jdk_sha256': PINS['jdk_sha256']}
     else:
         # Ghidra and the JDK are installed by hand here; the MN103 module is platform-independent.
@@ -141,7 +164,7 @@ def ensure_gortex(ws):
     path = gortex(ws)
     if path.is_file():
         return path
-    if sys.platform != 'linux':
+    if not automatic():
         raise WorkbenchError('install Gortex %s yourself (docs/installation.md upstream) and set GORTEX' %
                              PINS['gortex_version'])
     path.parent.mkdir(parents=True, exist_ok=True)

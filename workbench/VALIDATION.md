@@ -1,5 +1,16 @@
 # Workbench validation
 
+A dated record, not the guide: [README.md](README.md) says how the workbench behaves now.
+
+## Address tables, 2026-12-23
+
+om-emu `75333b9` (`emu/src/fw/ports.mjs`), checked against public ground truth without firmware. Every body's table names
+the same firmware file as the Atlas record. Of 30 directed pairs of known equal routines (Atlas records and linker
+scripts), 28 are not in the tables and 2 are, both right. They cover 37 of the 133 E-M5 III addresses the Atlas records,
+and at most 3 for any other body. The tables are therefore a complement to Function ID and strings, not a replacement.
+
+## First validation, November 2026
+
 Measured 2026-11-28/29 in a Linux cloud container (4 cores, 15 GB RAM), Ghidra 11.4.2, MN103 module
 `01fc392`, Gortex v0.64.11. Tokens are ceil(UTF-8 bytes / 4) of an answer, the Atlas's convention, not
 measured model usage. Results hold addresses, names and metrics only.
