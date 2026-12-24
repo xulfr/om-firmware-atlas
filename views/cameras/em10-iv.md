@@ -5,31 +5,42 @@
 Model E140
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/em10-iv.md)
+<section class="camera-view" id="install" data-view markdown="1">
 
-<span id="features"></span><span id="projects"></span>
+On this page: [Caduceus for E-M10 Mark IV](#caduceus-em10-iv) · [db firmware / om-c-firmware](#db-firmware) · [In development](#in-development)
+{ .page-jumps }
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
+- **Check the model.** These mods are for the OM-D E-M10 Mark IV only. The [OM-D E-M10 (Mark I)](em10.md) and [OM-D E-M10 Mark II](em10-ii.md) are different cameras.
+- **Check the firmware.** The mods below start from official firmware 1.1. Your camera's settings show its version.
+
+
 <section class="model-panel" markdown="1">
 
 ## Caduceus for E-M10 Mark IV { #caduceus-em10-iv }
 
-Film looks in video, XPan 65:24 and 21:9, Film looks in the ART Filter menu.
-
-**v0.5.1** · Stock firmware 1.1
+**v0.5.1**, 21 Dec 2026 · For official firmware 1.1
 { .release-scope }
-
-No camera test recorded for this release. See the camera report for [mvp_film_sims (Phase 4 step 6)](../evidence/em10-iv-caduceus-ladder.md).
 
 Build it yourself from the official 1.1 file. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Recording past 30 minutes is not tested, and time-lapse movies get no looks (#161).
 { .release-warning }
 
 [Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1)
+
+**What you get**
+
+- **Film looks in video.** Looks apply to video at the full frame rate since v0.5.0; grain, glow and the other effects are for photos only. Time-lapse movies get no looks (#161).
+- **XPan 65:24 and 21:9.** Two wide aspect ratios for stills. The grid lines are missing in XPan.
+- **Film looks in the ART Filter menu.** Looks from LOOKS.BIN fill ART1 to ART16 with their I/II/III variations, 31 slots, showing each look's name; unassigned slots keep the stock effect.
+- [4 more features](../projects/caduceus-em10-iv.md#features)
+
+**How it was tested.** No camera test recorded for this release. See the camera report for [mvp_film_sims (Phase 4 step 6)](../evidence/em10-iv-caduceus-ladder.md).
 
 <div class="install-facts" markdown="1">
 
@@ -37,14 +48,6 @@ Build it yourself from the official 1.1 file. Unofficial and experimental: flash
 - **Going back to stock.** The launcher also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md#6-restore-to-stock--uninstall)
 
 </div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Film looks in video.** Looks apply to video at the full frame rate since v0.5.0; grain, glow and the other effects are for photos only. Time-lapse movies get no looks (#161).
-- **XPan 65:24 and 21:9.** Two wide aspect ratios for stills. The grid lines are missing in XPan.
-- **Film looks in the ART Filter menu.** Looks from LOOKS.BIN fill ART1 to ART16 with their I/II/III variations, 31 slots, showing each look's name; unassigned slots keep the stock effect.
-
-</details>
 
 [Full project details](../projects/caduceus-em10-iv.md#for-em10-iv)
 
@@ -56,15 +59,21 @@ Build it yourself from the official 1.1 file. Unofficial and experimental: flash
 
 v0.5.0 lists Quasi LUT, the OM-5 Mark II interface port and a battery percentage for this body. The maintainer says the E-M10 series can be tested on a camera before release; no result per feature is given.
 
-**dbv0.5.0.a** · Stock firmware 1.1
+**dbv0.5.0.a**, 15 Dec 2026 · For official firmware 1.1
 { .release-scope }
-
-No camera test recorded for this release.
 
 The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera; every other body is checked by offline simulation. Keep your stock firmware file. Unofficial, at your own risk.
 { .release-warning }
 
 [Install guide](https://github.com/azqeurio/om-c-firmware/blob/main/README.md#how-to-use){ .btn .btn-primary } · [Release notes & files](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.5.0.a)
+
+**What you get**
+
+- **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
+- **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
+- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -72,14 +81,6 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 - **Going back to stock.** Keep your original firmware file: you need it to go back. The guide does not give steps for going back.
 
 </div>
-
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **OM-5 Mark II interface port.** Switches the menus, live view and Super Control Panel to the OM-5 Mark II style. Checked by offline simulation only, apart from the E-M10 series.
-- **Infrared red-blue swap.** Swaps the red and blue channels of JPEGs for infrared-converted cameras; the ORF raw is untouched. A separate option lowers custom white balance to 1000 K on every supported body.
-- **Panasonic aperture rings.** The aperture ring on Panasonic lenses that have one controls the aperture in A and M modes. v0.5.0 lists it for 24 profiles; the E-PL6 is on hold after boot-loop reports.
-
-</details>
 
 [Full project details](../projects/db-firmware.md#for-em10-iv)
 
@@ -94,4 +95,83 @@ No build for this camera in this repository. Caduceus's body survey includes the
 [Full project details](../projects/caduceus-ep7.md#for-em10-iv) · [View the testing request](https://github.com/cakelesscoder/caduceus-ep7/issues/21)
 
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+Each result belongs to the project and build in its row. An emulator run does not show how a real camera behaves.
+
+<div class="stack-table" markdown="1">
+
+| Finding | Tested | Project and build | Available as |
+|---|---|---|---|
+| [E-M10 Mark IV film looks in ART Filter, Caduceus v0.1.0](../capabilities/em10-iv-caduceus-art-v010.md) | [Camera test · reported working](../evidence/em10-iv-caduceus-v010-art.md), partial report | [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv), v0.1.0 | Published release |
+| [E-M10 Mark IV film looks on the Color Creator wheel, Caduceus v0.1.0 source build](../capabilities/em10-iv-caduceus-color-creator.md) | [Camera test · reported working](../evidence/em10-iv-caduceus-color-creator-gates.md), partial report | [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv), v0.1.0 Color Creator (--ux color_creator) | Experimental branch |
+
+</div>
+
+### Other observations
+
+- **Camera test · reported working** · [E-M10 Mark IV Caduceus safety ladder, steps 1 to 6](../evidence/em10-iv-caduceus-ladder.md)
+- **Camera test · reported working** · [E-M10 Mark IV Caduceus combined build with base curve and LCD tint](../evidence/em10-iv-caduceus-both-base-curve.md)
+
+## Firmware and platform { #platform }
+
+### OM-D E-M10 Mark IV firmware 1.1 { #firmware-em10-iv-1100 }
+
+Stock update file OLY_E_140_1100_0000_0000.BIN, 111,017,984 bytes; the only input Caduceus for E-M10 Mark IV builds from.
+
+- **Internal build:** 1100
+- **Container SHA-256:** `73b42ea52db8d7cd59b4450e93175529438b0bce6baa793ce009d5bc73d212cd`
+- **Identity:** SHA-256 of the official file as published by the port, whose builder refuses any other file; its address map says the digest matches om-emu's blob list. Not hashed by the Atlas.
+
+#### Platform
+
+| | Value | Status |
+|---|---|---|
+| [Image processor generation](../reference/em10-iv-1100.image-processor.md) | TruePic VIII | Single source |
+| [Main CPU](../reference/em10-iv-1100.main-cpu.md) | MN103/AM33-2 | Single source |
+
+
+## Projects and repositories
+
+- [Caduceus for E-P7](../projects/caduceus-ep7.md#for-em10-iv) · [Repository or project home](https://github.com/cakelesscoder/caduceus-ep7)
+- [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv) · [Repository or project home](https://github.com/hessius/Caduceus-EM10IV)
+- [OM-Emu](../projects/om-emu.md#for-em10-iv) · [Repository or project home](https://github.com/flatpanda/om-emu)
+- [db firmware / om-c-firmware](../projects/db-firmware.md#for-em10-iv) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
+
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### OM-D E-M10 Mark IV firmware 1.1: 2 addresses
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [Main code component 0x100 base, E-M10 Mark IV 1.1](../reference/em10-iv-1100.main-code-base.md) | `0x60020020` | Layout | Camera-confirmed |
+| [Half-press event hook site, E-M10 Mark IV 1.1](../reference/em10-iv-1100.appevent-s1-hook.md) | `0x602d70a1` | Hook site | Camera-confirmed |
+
+</div>
+
+## Sources and record
+
+- [Caduceus body survey](../sources/ep7.bodies.md)
+- [OM-Emu scope](../sources/emu.readme.md)
+- [Caduceus for E-M10 Mark IV overview](../sources/cem10iv.readme.md)
+
+[Canonical record](../../records/cameras/em10-iv.yaml) · Last reviewed 6 Dec 2026.
+
+</section>

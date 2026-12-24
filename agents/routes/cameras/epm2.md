@@ -9,7 +9,7 @@ Exact ID: `camera.epm2`. Codes: E101. [Human status view](../../../views/cameras
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [epm2.yaml](../../../records/cameras/epm2.yaml) | Identity and aliases | 461 | ~116 |
-| [epm2-1600.yaml](../../../records/firmware/epm2/epm2-1600.yaml) | E-PM2 firmware 1.6, build 1600 | 641 | ~161 |
+| [epm2-1600.yaml](../../../records/firmware/epm2/epm2-1600.yaml) | PEN E-PM2 firmware 1.6 | 633 | ~159 |
 
 ## Existing project homes
 

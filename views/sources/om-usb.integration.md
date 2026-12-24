@@ -14,4 +14,4 @@ Merge tool, the code, memory, task and USB command numbers om-usb uses, and how 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om-usb.yaml) · Substantively reviewed: 2026-12-19.
+[Canonical record](../../records/sources/om-usb.yaml) · Last reviewed 19 Dec 2026.

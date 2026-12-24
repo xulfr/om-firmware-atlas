@@ -14,4 +14,4 @@ Free dial sets ISO in mode M with a lens without contacts; emulator checks and w
 
 ## Sources and record
 
-[Canonical record](../../records/sources/phocean-ep7.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/phocean-ep7.yaml) · Last reviewed 13 Dec 2026.

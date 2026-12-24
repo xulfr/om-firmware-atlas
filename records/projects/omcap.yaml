@@ -46,6 +46,7 @@ records:
     - camera.em1
     - camera.pen-f
     status: released
+    themes: [computer]
     source_ref: source.omcap.readme
   - name: Shoot without a card
     summary: Pictures go straight to the computer over USB.
@@ -53,6 +54,7 @@ records:
     - camera.em1
     - camera.pen-f
     status: released
+    themes: [computer]
     source_ref: source.omcap.readme
   - name: Star focus aid
     summary: Measures star size; over USB it can focus by itself and lock.
@@ -60,6 +62,7 @@ records:
     - camera.em1
     - camera.pen-f
     status: released
+    themes: [focus-aids, computer]
     source_ref: source.omcap.readme
   - name: Webcam output
     summary: A picture for OBS, Zoom and Teams.
@@ -67,4 +70,5 @@ records:
     - camera.em1
     - camera.pen-f
     status: released
+    themes: [computer]
     source_ref: source.omcap.readme

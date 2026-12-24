@@ -14,4 +14,4 @@ The two PEN-F HSL alpha releases and their stated limits.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fishcu.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/sources/fishcu.yaml) · Last reviewed 17 Nov 2026.

@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import atlas_home  # noqa: E402
 import atlas_map  # noqa: E402
 from atlas_core import Catalogue, slug  # noqa: E402
-from atlas_generate import camera_research_path, view_path  # noqa: E402
+from atlas_markup import view_path  # noqa: E402
 
 # Text colour, ground.
 PAIRS = [("sky-ink", "sky"), ("sky-muted", "sky"), ("ink", "bg"), ("ink-2", "bg"), ("muted", "bg"), ("muted", "panel"),
@@ -70,7 +70,6 @@ class SiteTheme(unittest.TestCase):
 
     def test_home_links_and_pictures_exist(self):
         pages = {view_path(row) for row in self.catalogue.records.values()}
-        pages |= {camera_research_path(row) for row in self.catalogue.of_type("camera")}
         html = "".join(render(self.catalogue, "docs/index.md") for render in atlas_home.BLOCKS.values())
         for href in re.findall(r'href="(views/[^"#]+)', html):
             self.assertIn(href.rstrip("/") + ".md", pages)

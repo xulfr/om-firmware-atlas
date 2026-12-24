@@ -15,8 +15,14 @@ A downstream OM-3 fork for trying fixes before sending them upstream.
 
 </div>
 
-**Type:** experimental fork · **Camera details:** [OM-3](#for-om3) · **Maintained by** [fernandezk26](https://github.com/fernandezk26)
+**Type:** experimental fork · **Cameras:** [OM-3](#for-om3) · **Maintained by** [fernandezk26](https://github.com/fernandezk26)
 { .facts }
+
+## About
+
+fernandezk26's fork of Caduceus for OM-3 is where changes are tried on an OM-3 before being offered back as pull requests. Its v0.25.1 branch added a white-balance grid restart fix and automatic SD loading.
+
+Caduceus for OM-3 credits this fork for its fix for bad bytes in EDITS.BIN, and for loading the films at power-on in v0.26.2 to v0.27. The fork publishes no releases of its own.
 
 ## Cameras
 
@@ -30,29 +36,26 @@ A downstream OM-3 fork for trying fixes before sending them upstream.
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/om3.md) · [Test results](../research/om3.md#evidence)
+[Install a mod on this camera](../cameras/om3.md) · [Research and tests](../cameras/om3.md#research)
 
 </div>
 
 
-## About
+## Status and open questions { #research-notes }
 
-fernandezk26's fork of Caduceus for OM-3 is where changes are tried on an OM-3 before being offered back as pull requests. Its v0.25.1 branch added a white-balance grid restart fix and automatic SD loading.
+The fork note distinguishes its experimental branch from upstream main; it is not a replacement implementation home.
 
-Caduceus for OM-3 credits this fork for its fix for bad bytes in EDITS.BIN, and for loading the films at power-on in v0.26.2 to v0.27. The fork publishes no releases of its own.
+## Talk and report { #where-to-talk }
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[Caduceus for OM-3](caduceus-om3.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-The fork note distinguishes its experimental branch from upstream main; it is not a replacement implementation home.
+[Caduceus for OM-3](caduceus-om3.md)
 
 ## Sources and record
 
 - [OM-3 downstream experiment](../sources/fork.readme.md)
 
-[Canonical record](../../records/projects/camera-stuff.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/projects/camera-stuff.yaml) · Last reviewed 17 Nov 2026.

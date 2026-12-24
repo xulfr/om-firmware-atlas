@@ -14,4 +14,4 @@ PEN-F 3101 post-import parameter callback queue, diagnostic RAM capture paramete
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fishcu.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/fishcu.yaml) · Last reviewed 6 Dec 2026.

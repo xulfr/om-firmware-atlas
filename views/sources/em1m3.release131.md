@@ -14,4 +14,4 @@ Menu and Super Control Panel highlight colour from an RGB picker, and live-view 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Last reviewed 13 Dec 2026.

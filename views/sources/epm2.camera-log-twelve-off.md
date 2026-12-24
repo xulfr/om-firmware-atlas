@@ -14,4 +14,4 @@ Owner camera result for the films-twelve-off build on 2026-11-21, the checks not
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 21 Nov 2026.

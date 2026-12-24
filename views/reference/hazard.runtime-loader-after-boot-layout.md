@@ -7,7 +7,7 @@ Card-loaded hooks start after section lengths, buffer pools and IBIS MCU startup
 **Category:** hazard · <span class="pill pill-draft">Draft, unverified (Discord)</span>
 { .facts }
 
-**Build:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md), [E-M10 Mark II firmware 1.4, build 1400](../firmware/em10-ii-1400.md) · **Cameras:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md), [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md)
+**Build:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700), [OM-D E-M10 Mark II firmware 1.4](../cameras/em10-ii.md#firmware-em10-ii-1400) · **Cameras:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md), [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md)
 
 [inference] Make section-length, memory-map and capture-pool changes in the flashed base image rather than a card payload; IBIS has also already started before the card loader runs, and reloading IBIS firmware later is unproven.
 
@@ -26,4 +26,4 @@ Card-loaded hooks start after section lengths, buffer pools and IBIS MCU startup
 
 - [Caduceus Discord — #dev-general](../sources/caduceus-discord.dev-general.md)
 
-[Canonical record](../../records/reference/hazards-sections.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/reference/hazards-sections.yaml) · Last reviewed 6 Dec 2026.

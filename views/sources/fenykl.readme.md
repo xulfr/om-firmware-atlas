@@ -14,4 +14,4 @@ Features of the E-M10 Mark II 1.4 plugin, including custom looks from FENYKL.LKS
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fenykl.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/fenykl.yaml) · Last reviewed 13 Dec 2026.

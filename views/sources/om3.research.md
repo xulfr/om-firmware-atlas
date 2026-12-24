@@ -14,4 +14,4 @@ Research entry points, release tests and the shooting-screen investigation.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 24 Nov 2026.

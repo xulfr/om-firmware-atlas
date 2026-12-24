@@ -14,4 +14,4 @@ The build light-box-dial that the installer wrote at the v2026.11.30 tag, its ca
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 2 Dec 2026.

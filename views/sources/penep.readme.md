@@ -14,4 +14,4 @@ Builds and test status for each camera, roadmap, flashing steps and safety notes
 
 ## Sources and record
 
-[Canonical record](../../records/sources/pen-ep-mods.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/pen-ep-mods.yaml) · Last reviewed 23 Dec 2026.

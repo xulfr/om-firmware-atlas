@@ -6,7 +6,7 @@ The project describes ND32 and ND64 additions.
 
 **Camera:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md) · **Project:** [Caduceus for OM-5](../projects/caduceus-om5.md)
 
-**Firmware:** [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md) · **Mod build:** v0.1.0-alpha12
+**Firmware:** [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) · **Mod build:** v0.1.0-alpha12
 
 The project describes ND32 and ND64 additions.
 
@@ -26,4 +26,4 @@ No separate test observation is catalogued. The assertion is attributed to its s
 - [Caduceus OM-5 overview](../sources/om5.readme.md)
 - [Live ND on the E-M5 III](../sources/em5n.live-nd.md)
 
-[Canonical record](../../records/capabilities/om5-ii/om5-ii-alpha12-nd.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/capabilities/om5-ii/om5-ii-alpha12-nd.yaml) · Last reviewed 13 Dec 2026.

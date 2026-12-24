@@ -8,7 +8,7 @@ Test builds before 1.0 are reported to hold a shared session, long live view, vi
 
 **Camera:** [Olympus PEN E-P7](../cameras/ep7.md) · **Project:** [om-usb](../projects/om-usb.md)
 
-**Firmware:** [ep7 firmware 1.1, build 1100](../firmware/ep7-1100.md) · **Mod build:** U5a to U5e (test builds before v1.0)
+**Firmware:** [PEN E-P7 firmware 1.1](../cameras/ep7.md#firmware-ep7-1100) · **Mod build:** U5a to U5e (test builds before v1.0)
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=om-usb+%C2%B7+U5a+to+U5e+%28test+builds+before+v1.0%29)
 
@@ -38,4 +38,4 @@ No step-by-step procedure was supplied.
 
 - [om-usb camera test record](../sources/om-usb.acceptance.md)
 
-[Canonical record](../../records/evidence/om-usb.yaml) · Substantively reviewed: 2026-12-19.
+[Canonical record](../../records/evidence/om-usb.yaml) · Last reviewed 19 Dec 2026.

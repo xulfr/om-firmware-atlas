@@ -8,7 +8,7 @@ The tester reports a Color Creator build with a 12-look pack passing Gate B and 
 
 **Camera:** [Olympus OM-D E-M10 Mark IV](../cameras/em10-iv.md) · **Project:** [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md)
 
-**Firmware:** [E-M10 Mark IV firmware 1.1, build 1100](../firmware/em10-iv-1100.md) · **Mod build:** v0.1.0 Color Creator (--ux color_creator)
+**Firmware:** [OM-D E-M10 Mark IV firmware 1.1](../cameras/em10-iv.md#firmware-em10-iv-1100) · **Mod build:** v0.1.0 Color Creator (--ux color_creator)
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.1.0+Color+Creator+%28--ux+color_creator%29)
 
@@ -32,4 +32,4 @@ No step-by-step procedure was supplied.
 
 - [Caduceus for E-M10 Mark IV hardware test log](../sources/cem10iv.hardware.md)
 
-[Canonical record](../../records/evidence/caduceus-em10-iv.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/evidence/caduceus-em10-iv.yaml) · Last reviewed 6 Dec 2026.

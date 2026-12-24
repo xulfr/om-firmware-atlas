@@ -14,4 +14,4 @@ What the app does, its current state, firmware changes and building from source.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/mark-one.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/mark-one.yaml) · Last reviewed 23 Dec 2026.

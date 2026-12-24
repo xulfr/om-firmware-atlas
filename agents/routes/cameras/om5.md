@@ -9,7 +9,7 @@ Exact ID: `camera.om5`. Codes: E144. [Human status view](../../../views/cameras/
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [om5.yaml](../../../records/cameras/om5.yaml) | Identity and aliases | 602 | ~151 |
-| [om5-1200.yaml](../../../records/firmware/om5/om5-1200.yaml) | om5 firmware 1.2, build 1200 | 459 | ~115 |
+| [om5-1200.yaml](../../../records/firmware/om5/om5-1200.yaml) | OM-5 firmware 1.2 | 448 | ~112 |
 
 ## Existing project homes
 

@@ -16,8 +16,16 @@
 
 </div>
 
-**Type:** mod · **Camera details:** [PEN-F](#for-pen-f) · **Latest release:** [v0.6.1-dof](https://github.com/Jezzman12/caduceus-penf/releases/tag/v0.6.1-dof), 16 Dec 2026 · **Maintained by** [Jezzman12](https://github.com/Jezzman12)
+**Type:** mod · **Cameras:** [PEN-F](#for-pen-f) · **Latest release:** [v0.6.1-dof](https://github.com/Jezzman12/caduceus-penf/releases/tag/v0.6.1-dof), 16 Dec 2026 · **Maintained by** [Jezzman12](https://github.com/Jezzman12)
 { .facts }
+
+## About
+
+This port of Caduceus puts 29 colour and 10 black and white looks on the Color Creator position of the PEN-F's front dial. They are read from a LOOKS.BIN file on the SD card.
+
+A browser editor called LookPenF makes and previews looks and exports the card file, so changing looks needs no new flash.
+
+The builder downloads the official 3.1 firmware from OM's server, checks it and applies the patch on your computer. It also prepares the stock file for going back.
 
 ## Cameras
 
@@ -33,22 +41,14 @@
 **Get it:** [v0.6.1-dof](https://github.com/Jezzman12/caduceus-penf/releases/tag/v0.6.1-dof), 16 Dec 2026 · [Install guide](https://github.com/Jezzman12/caduceus-penf/blob/main/docs/INSTALL.md)
 { .card-get }
 
-[Mods and installation](../cameras/pen-f.md) · [Test results](../research/pen-f.md#evidence)
+[Install a mod on this camera](../cameras/pen-f.md) · [Research and tests](../cameras/pen-f.md#research)
 
 </div>
 
 
-## About
-
-This port of Caduceus puts 29 colour and 10 black and white looks on the Color Creator position of the PEN-F's front dial. They are read from a LOOKS.BIN file on the SD card.
-
-A browser editor called LookPenF makes and previews looks and exports the card file, so changing looks needs no new flash.
-
-The builder downloads the official 3.1 firmware from OM's server, checks it and applies the patch on your computer. It also prepares the stock file for going back.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -102,7 +102,7 @@ A browser editor that previews looks on your own photos and exports LOOKS.BIN.
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -112,24 +112,28 @@ A browser editor that previews looks on your own photos and exports LOOKS.BIN.
 - 39 looks on the Color Creator dial
 - Focus distance and depth of field display
 
-PEN-F · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=Caduceus+for+PEN-F+%C2%B7+v0.6.1-dof)
+PEN-F: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=Caduceus+for+PEN-F+%C2%B7+v0.6.1-dof)
+{ .release-scope }
 
 </div>
 
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+v0.6.1-dof (2026-12-16) is the current release. Its README marks every listed feature as camera-tested on a PEN-F with build 3101.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[Caduceus for E-P7](caduceus-ep7.md), [Caduceus for OM-3](caduceus-om3.md), [Olympus firmware research](oly-fw-analysis.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-v0.6.1-dof (2026-12-16) is the current release. Its README marks every listed feature as camera-tested on a PEN-F with build 3101.
+[Caduceus for E-P7](caduceus-ep7.md), [Caduceus for OM-3](caduceus-om3.md), [Olympus firmware research](oly-fw-analysis.md)
 
 ## Sources and record
 
 - [Caduceus for PEN-F overview and install](../sources/cpenf.readme.md)
 - [Caduceus for PEN-F install guide](../sources/cpenf.install.md)
 
-[Canonical record](../../records/projects/caduceus-pen-f.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/caduceus-pen-f.yaml) · Last reviewed 23 Dec 2026.

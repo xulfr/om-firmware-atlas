@@ -8,7 +8,7 @@ The owner reports the pinned build working, with film output matching the fitted
 
 **Camera:** [Olympus PEN E-PM2](../cameras/epm2.md) · **Project:** [EPM2Mod](../projects/epm2mod.md)
 
-**Firmware:** [E-PM2 firmware 1.6, build 1600](../firmware/epm2-1600.md) · **Mod build:** films-look-exif
+**Firmware:** [PEN E-PM2 firmware 1.6](../cameras/epm2.md#firmware-epm2-1600) · **Mod build:** films-look-exif
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+films-look-exif)
 
@@ -37,4 +37,4 @@ Flashed the logged build; developed a test RAW with Portra 400 and compared it w
 - [films-look-exif camera log](../sources/epm2.camera-log.md)
 - [EPM2Mod pinned build](../sources/epm2.install.md)
 
-[Canonical record](../../records/evidence/epm2mod.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/evidence/epm2mod.yaml) · Last reviewed 20 Nov 2026.

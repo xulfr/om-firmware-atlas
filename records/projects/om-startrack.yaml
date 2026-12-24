@@ -40,4 +40,5 @@ records:
     - camera.om1
     - camera.om1-ii
     status: research
+    themes: [stabilisation]
     source_ref: source.startrack.readme

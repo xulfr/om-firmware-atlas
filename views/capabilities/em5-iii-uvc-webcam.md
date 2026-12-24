@@ -6,7 +6,7 @@ Test builds enumerate as a UVC webcam and stream a picture; live view over USB d
 
 **Camera:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md) · **Project:** [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)
 
-**Firmware:** [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Mod build:** unpublished webcam test builds
+**Firmware:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Mod build:** unpublished webcam test builds
 
 Test builds make the camera enumerate as a UVC webcam and stream a camera-generated picture over bulk transfers; streaming real live view failed, so the work is parked.
 
@@ -26,4 +26,4 @@ Test builds make the camera enumerate as a UVC webcam and stream a camera-genera
 
 - [USB webcam](../sources/em5n.webcam.md)
 
-[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Last reviewed 18 Nov 2026.

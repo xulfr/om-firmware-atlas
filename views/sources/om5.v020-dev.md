@@ -14,4 +14,4 @@ Archived development handover (alpha8 to v0.3.0-dev14): owner camera reports for
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 5 Dec 2026.

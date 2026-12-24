@@ -65,6 +65,7 @@ records:
     camera_ids:
     - camera.ep7
     status: testing
+    themes: [controls]
     source_ref: source.phocean-ep7.readme
   - name: JPEG only on COLOR and MONO profiles
     summary: A COLOR or MONO profile never writes a RAW file, whatever the quality menu says, and saves the first JPEG
@@ -81,6 +82,7 @@ records:
     camera_ids:
     - camera.ep7
     status: testing
+    themes: [controls, lenses]
     source_ref: source.phocean-ep7.dial-iso
   - name: Longer button-function lists, LCD tint fix and version label
     summary: Longer lists for the Fn, REC, right and bottom buttons, a corrected rear-screen tint and a phocean 1.1
@@ -88,6 +90,7 @@ records:
     camera_ids:
     - camera.ep7
     status: testing
+    themes: [controls]
     source_ref: source.phocean-ep7.notice
   - name: Hash-pinned local build and restore file
     summary: The Go build tool downloads OM's 1.1 update, refuses edits outside declared ranges and writes the update and

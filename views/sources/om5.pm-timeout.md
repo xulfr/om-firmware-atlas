@@ -14,4 +14,4 @@ The Picture Mode screen's inactivity timer on E148 1.1: the timer start, event 5
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 5 Dec 2026.

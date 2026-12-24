@@ -14,4 +14,4 @@ Official file name, size and SHA-256, and the fingerprint and per-hook checks co
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omkit.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/omkit.yaml) · Last reviewed 21 Nov 2026.

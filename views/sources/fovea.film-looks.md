@@ -14,4 +14,4 @@ The film looks of the main plugin, with their menu names.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fovea.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/fovea.yaml) · Last reviewed 6 Dec 2026.

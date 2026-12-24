@@ -16,8 +16,16 @@ Film looks and film-style effects in place of the PEN E-PL8's Art Filters.
 
 </div>
 
-**Type:** mod · **Camera details:** [PEN E-PL8](#for-epl8) · **Maintained by** [myxro](https://github.com/myxro)
+**Type:** mod · **Cameras:** [PEN E-PL8](#for-epl8) · **Maintained by** [myxro](https://github.com/myxro)
 { .facts }
+
+## About
+
+Each Art Filter slot becomes a plain film look with its own name and icon, based on Fujifilm film simulations and Kodak Gold. Many have ISO 200, 400 or 800 versions, and the faster ones add grain.
+
+New effects include instant-film frames, film-edge borders, light leaks, expired film, halation and an orange date stamp.
+
+The patch file holds only the project's own bytes and is applied to your copy of the official 1.1 file. The repository also has a gallery, research notes and the tools.
 
 ## Cameras
 
@@ -31,22 +39,14 @@ Film looks and film-style effects in place of the PEN E-PL8's Art Filters.
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/epl8.md) · [Test results](../research/epl8.md#evidence)
+[Install a mod on this camera](../cameras/epl8.md) · [Research and tests](../cameras/epl8.md#research)
 
 </div>
 
 
-## About
-
-Each Art Filter slot becomes a plain film look with its own name and icon, based on Fujifilm film simulations and Kodak Gold. Many have ISO 200, 400 or 800 versions, and the faster ones add grain.
-
-New effects include instant-film frames, film-edge borders, light leaks, expired film, halation and an orange date stamp.
-
-The patch file holds only the project's own bytes and is applied to your copy of the official 1.1 file. The repository also has a gallery, research notes and the tools.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -76,19 +76,22 @@ Instant-film frames, film edges, light leaks, expired film, halation and a date 
 
 </div>
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+Build p140 is the current patch. The author tuned the looks over twelve rounds of test shots. The repository has no tags or releases.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[Caduceus for E-P7](caduceus-ep7.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-Build p140 is the current patch. The author tuned the looks over twelve rounds of test shots. The repository has no tags or releases.
+[Caduceus for E-P7](caduceus-ep7.md)
 
 ## Sources and record
 
 - [E-PL8 film simulations overview and install](../sources/epl8film.readme.md)
 - [E-PL8 film simulations gallery](../sources/epl8film.gallery.md)
 
-[Canonical record](../../records/projects/epl8-film-simulations.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/epl8-film-simulations.yaml) · Last reviewed 23 Dec 2026.

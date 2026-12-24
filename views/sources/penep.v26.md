@@ -14,4 +14,4 @@ Changes, limits and test plan of the E-P1 2.6 build.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/pen-ep-mods.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/pen-ep-mods.yaml) · Last reviewed 23 Dec 2026.

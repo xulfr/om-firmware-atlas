@@ -18,27 +18,8 @@ Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color 
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1), 21 Dec 2026 · **Maintained by** [hessius](https://github.com/hessius)
+**Type:** mod · **Cameras:** [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1), 21 Dec 2026 · **Maintained by** [hessius](https://github.com/hessius)
 { .facts }
-
-## Cameras
-
-<div class="model-panel" markdown="1">
-
-### OM-D E-M10 Mark IV { #for-em10-iv }
-
-[Before you install: risks and recovery](../../docs/before-you-install.md)
-
-**For this camera:** 10 features, including Film looks in video, XPan 65:24 and 21:9 and Nine-hour video limit.
-{ .card-for }
-
-**Get it:** [v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1), 21 Dec 2026 · [Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md)
-{ .card-get }
-
-[Mods and installation](../cameras/em10-iv.md) · [Test results](../research/em10-iv.md#evidence)
-
-</div>
-
 
 ## About
 
@@ -54,9 +35,28 @@ The release changes only the main 0x100 component and ships a stock restore file
 - Extended look effects such as split toning, grain, bloom, clarity and halation.
 - Features inherited from other Caduceus ports, video unlocks such as Clean HDMI, and a public-beta installer.
 
+## Cameras
+
+<div class="model-panel" markdown="1">
+
+### OM-D E-M10 Mark IV { #for-em10-iv }
+
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** 10 features, including Film looks in video, XPan 65:24 and 21:9 and Nine-hour video limit.
+{ .card-for }
+
+**Get it:** [v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1), 21 Dec 2026 · [Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md)
+{ .card-get }
+
+[Install a mod on this camera](../cameras/em10-iv.md) · [Research and tests](../cameras/em10-iv.md#research)
+
+</div>
+
+
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -182,7 +182,7 @@ With DEBUG.TXT on the card the firmware writes CADLOG.TXT; without it nothing is
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -194,121 +194,28 @@ With DEBUG.TXT on the card the firmware writes CADLOG.TXT; without it nothing is
 - Fixes for sound in Diorama-slot video and the monochrome starter looks; copy the new LOOKS.BIN to get them.
 - The notes report a short camera test passed on 2026-12-21. The installer needs Python 3.9 or later and no other packages.
 
-OM-D E-M10 Mark IV · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.5.1)
-
 Build it yourself from the official 1.1 file. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Recording past 30 minutes is not tested, and time-lapse movies get no looks (#161).
 { .release-warning }
 
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus for OM-D E-M10 Mark IV v0.5.0](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.0)** · 17 Dec 2026
-{ .release-head }
-
-- Film looks in video at the full frame rate, photo borders, and XPan 65:24 and 21:9 aspects.
-- The full ART sidebar, look tiles on the live-view Super Control Panel, log video through Muted and the look's name in EXIF.
-- Fixes for start-up loops in early 0.5 tests and a crash in Diorama video; camera-tested on 2026-12-17 per the notes.
-
-OM-D E-M10 Mark IV · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.5.0)
-
-Build it yourself from the official 1.1 file. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. 4K at 150 Mbit/s stutters in camera playback, video with a Diorama-slot look has no sound (fixed in v0.5.1), and XPan shows no grid lines.
-{ .release-warning }
+OM-D E-M10 Mark IV: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.5.1)
+{ .release-scope }
 
 </div>
 
-<div class="release-item" markdown="1">
+[All 7 releases](../releases/caduceus-em10-iv.md)
 
-**[Caduceus for OM-D E-M10 Mark IV v0.4.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.4.1)** · 14 Dec 2026
-{ .release-head }
+## Status and open questions { #research-notes }
 
-- Color Creator looks return after the freezes in earlier versions were fixed (#115, #117); they apply colour only.
-- Vertical video plays upright, and the installer asks about each option. 4K at 150 Mbit/s and the infrared swap are opt-in.
-- Camera-tested on 2026-12-14 per the notes.
+v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 file. Its notes report a short camera test on 2026-12-21; the longer video limit past 30 minutes is untested, and the hidden settings and Panasonic aperture ring were checked in an emulator only. v0.4.1 brought the Color Creator looks back after the freezes of earlier versions (#115, #117), and v0.5.0 added looks in video, borders and wide aspects. A v0.5.2-rc1 tag of 2026-12-22 is marked unreleased in its own notes.
 
-OM-D E-M10 Mark IV · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.4.1)
-
-Build it yourself from the official 1.1 file. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. ART slot 1.1 can show the stock Art Effect frame at start-up (#137).
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus for OM-D E-M10 Mark IV v0.4.0](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.4.0)** · 13 Dec 2026
-{ .release-head }
-
-- Lowest S/S as a Custom Menu D1 row under ISO-Auto Set (#101), Sharpness Off for stills (#38) and a Sharpness row in the ART submenu (#119).
-- Six starter-pack looks replace six existing slots in place.
-- The notes report camera passes on 2026-12-13 for the release candidate and the release image (boot, ART looks, burst, Lowest S/S, the Sharpness row and the stock Color Creator); the tester is not named.
-- IR swap, 4K at 150 Mbit/s and vertical-video rotation are build options, off in v0.4.0, listed as in camera testing for v0.4.1.
-
-OM-D E-M10 Mark IV · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.4.0)
-
-Build it yourself from the official 1.1 file; no binaries are attached. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Color Creator film sims stay disabled (#115); a look in Color Creator with RAW recording hangs the capture (#117); a freeze after Bloom-look bursts was seen once (#7).
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus for OM-D E-M10 Mark IV v0.3.0](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.3.0)** · 13 Dec 2026
-{ .release-head }
-
-- Split toning from LOOKS.BIN v4 with four on-camera sliders, camera-passed on 2026-12-09.
-- A Glow row (Look, Off, Bloom, Bloom+, Clarity) with a live-view Bloom preview and a Picture Mode tile on the Super Control Panel, camera-passed on 2026-12-13.
-- Fix for a boot loop in P mode (#114): hooks now wait for the firmware's section loader, camera-passed on 2026-12-12.
-- A 32-look starter pack; the notes call the pack and the base-curve selector emulator-only as a whole.
-
-OM-D E-M10 Mark IV · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.3.0)
-
-Build it yourself from the official 1.1 file; no binaries are attached. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Color Creator film sims are disabled (#115); a freeze after rapid shots with a Bloom look was seen once and not reproduced (#7).
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus for OM-D E-M10 Mark IV v0.2.0](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.2.0)** · 8 Dec 2026
-{ .release-head }
-
-- Film looks in ART Filter and Color Creator with the full on-camera UX: Grain, Halation and Halo Color sliders, runtime look thumbnails and dynamic OSD badges.
-- Halation, bloom and clarity; base curve and LCD tint on by default; LOOKS.BIN v3 and v4.
-- The notes report a user-reported camera pass on 2026-12-08 (no crashes, freezes or corruption) on four test tracks.
-
-OM-D E-M10 Mark IV · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.2.0)
-
-Build it yourself from the official 1.1 file; no binaries are attached. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Colour and matrix calibration is still in progress (#16).
-{ .release-warning }
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**[Caduceus for OM-D E-M10 Mark IV v0.1.0](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.1.0)** · 4 Dec 2026
-{ .release-head }
-
-- Film looks from LOOKS.BIN in the 31 ART Filter slots with their names, loaded at boot with silent stock fallback.
-- Color Creator looks as a separate source build; a stock restore file for the one modified component.
-- The release log reports Gates A, B and C passing on one camera on 2026-12-04.
-
-OM-D E-M10 Mark IV · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.1.0)
-
-Build it yourself from the official 1.1 file; never flash it on another body. Monochrome looks and grain, halation and other overlays are not applied, and the release's diagnostic sample LOOKS.BIN is not a film pack.
-{ .release-warning }
-
-</div>
+## Talk and report { #where-to-talk }
 
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[Caduceus for E-P7](caduceus-ep7.md), [OM-Emu](om-emu.md), [Caduceus for OM-3](caduceus-om3.md), [Caduceus port for the original OM-5 (tadejs)](caduceus-om5-tadejs.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 file. Its notes report a short camera test on 2026-12-21; the longer video limit past 30 minutes is untested, and the hidden settings and Panasonic aperture ring were checked in an emulator only. v0.4.1 brought the Color Creator looks back after the freezes of earlier versions (#115, #117), and v0.5.0 added looks in video, borders and wide aspects. A v0.5.2-rc1 tag of 2026-12-22 is marked unreleased in its own notes.
+[Caduceus for E-P7](caduceus-ep7.md), [OM-Emu](om-emu.md), [Caduceus for OM-3](caduceus-om3.md), [Caduceus port for the original OM-5 (tadejs)](caduceus-om5-tadejs.md)
 
 ## Sources and record
 
@@ -324,4 +231,4 @@ v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 
 - [Caduceus for E-M10 Mark IV v0.5.0 release notes](../sources/cem10iv.v050.md)
 - [Caduceus for E-M10 Mark IV v0.5.1 release notes](../sources/cem10iv.v051.md)
 
-[Canonical record](../../records/projects/caduceus-em10-iv.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/caduceus-em10-iv.yaml) · Last reviewed 23 Dec 2026.

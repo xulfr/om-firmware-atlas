@@ -14,4 +14,4 @@ E148 1.1 compressed sections 6 and 7 and where the card updater lives.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/sources/om5.yaml) · Last reviewed 18 Nov 2026.

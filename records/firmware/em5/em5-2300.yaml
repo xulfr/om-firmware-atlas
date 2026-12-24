@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.em5-2300
-  title: E-M5 firmware 2.3, build 2300
+  title: OM-D E-M5 firmware 2.3
   summary: Stock update file OLY_E_097_2300_0000_0000.BIN.
   source_refs:
   - source.markone.build

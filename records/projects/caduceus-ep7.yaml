@@ -89,6 +89,7 @@ records:
     camera_ids: &id001
     - camera.ep7
     status: released
+    themes: [colour-editing]
     since: null
     source_ref: source.ep7.readme
     capability_id: capability.ep7-hsl
@@ -97,6 +98,7 @@ records:
       and more, one per Colour Profile slot.
     camera_ids: *id001
     status: released
+    themes: [film-looks]
     since: null
     source_ref: source.ep7.readme
   - name: Colour mix and base curve
@@ -104,18 +106,21 @@ records:
       camera's base tone curves.
     camera_ids: *id001
     status: released
+    themes: [colour-editing]
     since: v0.34
     source_ref: source.ep7.readme
   - name: Split toning
     summary: Tint shadows and highlights separately in 12 colours, in live view and photos.
     camera_ids: *id001
     status: released
+    themes: [colour-editing]
     since: v0.32
     source_ref: source.ep7.readme
   - name: Film grain
     summary: Film-like grain on colour photos, Off to High per profile.
     camera_ids: *id001
     status: released
+    themes: [grain-and-glow]
     since: v0.27
     source_ref: source.ep7.readme
   - name: Tinted halation
@@ -123,12 +128,14 @@ records:
       (yellow on the left, red on the right); v0.36 makes the red glow red-orange and lets dimmer lights glow.
     camera_ids: *id001
     status: released
+    themes: [grain-and-glow]
     since: v0.31
     source_ref: source.ep7.readme
   - name: Tone per look
     summary: Each look carries its own tone curve, with new Blacks and Whites controls.
     camera_ids: *id001
     status: released
+    themes: [colour-editing]
     since: v0.20
     source_ref: source.ep7.readme
   - name: Mono film presets
@@ -136,30 +143,35 @@ records:
       Profiles.
     camera_ids: *id001
     status: released
+    themes: [monochrome, film-looks]
     since: null
     source_ref: source.ep7.readme
   - name: True log video
     summary: A log curve hidden in the firmware, switched on with the Muted movie picture mode.
     camera_ids: *id001
     status: released
+    themes: [video]
     since: null
     source_ref: source.ep7.readme
   - name: XPan 65:24 and 21:9 stills
     summary: Panorama and Wide aspect ratios with matching live view, playback and frame lines.
     camera_ids: *id001
     status: released
+    themes: [aspect-ratios]
     since: null
     source_ref: source.ep7.readme
   - name: Live ND
     summary: 'ND3 and ND4 in Multiple Exposure: frames averaged at normal brightness.'
     camera_ids: *id001
     status: alpha
+    themes: [live-nd]
     since: null
     source_ref: source.ep7.readme
   - name: More button functions
     summary: More choices for REC and Fn, and the right and down arrow keys in Button Function.
     camera_ids: *id001
     status: released
+    themes: [controls]
     since: v0.29
     source_ref: source.ep7.readme
   - name: More dial functions
@@ -167,6 +179,7 @@ records:
       rear dial keeps its job.
     camera_ids: *id001
     status: released
+    themes: [controls]
     since: v0.35
     source_ref: source.ep7.v035
   - name: M-mode dial for manual lenses
@@ -174,24 +187,28 @@ records:
       omsystem-ep7.
     camera_ids: *id001
     status: released
+    themes: [controls, lenses]
     since: v0.35
     source_ref: source.ep7.v035
   - name: Longer video recording
     summary: The 29-minute and 2-hour caps raised to 9 hours; file and heat limits still apply.
     camera_ids: *id001
     status: released
+    themes: [video]
     since: null
     source_ref: source.ep7.readme
   - name: Selectable 4K bitrate
     summary: 150, 100 or 60 Mbit/s for 4K movie slots.
     camera_ids: *id001
     status: released
+    themes: [video]
     since: v0.34
     source_ref: source.ep7.readme
   - name: Japanese and Chinese labels
     summary: Caduceus's own labels in Japanese or Simplified Chinese when the camera uses that language.
     camera_ids: *id001
     status: released
+    themes: [languages]
     since: v0.32
     source_ref: source.ep7.readme
   - name: Lens vignette correction off per look
@@ -206,6 +223,7 @@ records:
       presets.
     camera_ids: *id001
     status: released
+    themes: [own-looks]
     since: null
     source_ref: source.ep7.readme
   images:

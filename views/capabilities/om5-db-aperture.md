@@ -24,4 +24,4 @@ No separate test observation is catalogued. The assertion is attributed to its s
 
 - [db firmware v0.4.1 release](../sources/db.release041.md)
 
-[Canonical record](../../records/capabilities/om5/om5-db-aperture.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/capabilities/om5/om5-db-aperture.yaml) · Last reviewed 17 Nov 2026.

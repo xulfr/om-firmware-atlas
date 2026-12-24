@@ -46,24 +46,28 @@ records:
     camera_ids:
     - camera.em1-ii
     status: released
+    themes: [exposure]
     source_ref: source.em1iifinal.readme
   - name: 9 hour movie limit
     summary: Replaces the 29 minute or 2 hour limit. Files are still split at 4 GB.
     camera_ids:
     - camera.em1-ii
     status: released
+    themes: [video]
     source_ref: source.em1iifinal.readme
   - name: More button functions
     summary: The right and down arrows take the full list, and the trash key acts as B-Fn1 while shooting.
     camera_ids:
     - camera.em1-ii
     status: released
+    themes: [controls]
     source_ref: source.em1iifinal.readme
   - name: Range select in playback
     summary: Mark a first and last picture to select everything between, up to 1000 pictures.
     camera_ids:
     - camera.em1-ii
     status: released
+    themes: [screens]
     source_ref: source.em1iifinal.readme
   - name: Shorter sleep times
     summary: Sleep after 15 or 30 seconds and automatic power off after 1 minute.

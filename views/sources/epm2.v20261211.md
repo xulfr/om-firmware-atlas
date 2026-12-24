@@ -14,4 +14,4 @@ Mysets on Fn and on the top menu, snap focus, three more film simulations and yo
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 13 Dec 2026.

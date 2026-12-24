@@ -14,4 +14,4 @@ Features, build from the official 1.1 download with hash-pinned output, install 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/phocean-ep7.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/phocean-ep7.yaml) · Last reviewed 13 Dec 2026.

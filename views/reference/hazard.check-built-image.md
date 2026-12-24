@@ -7,7 +7,7 @@ When two patches write the same site, a per-patch check reads the wrong bytes an
 **Category:** hazard · <span class="pill pill-planned">Single source</span>
 { .facts }
 
-**Build:** [E-PM2 firmware 1.6, build 1600](../firmware/epm2-1600.md) · **Cameras:** [Olympus PEN E-PM2](../cameras/epm2.md)
+**Build:** [PEN E-PM2 firmware 1.6](../cameras/epm2.md#firmware-epm2-1600) · **Cameras:** [Olympus PEN E-PM2](../cameras/epm2.md)
 
 EPM2Mod's hook check decoded each patch on its own, so a later patch's jump from early-loaded code into segment 2 was reported as the earlier patch's jump. The check now decodes the built bytes of every change in early-loaded space, with overlapping changes as one run, and lists stock pointers that a change rewrites.
 
@@ -25,4 +25,4 @@ EPM2Mod's hook check decoded each patch on its own, so a later patch's jump from
 
 - [EPM2Mod slow cold start investigation](../sources/epm2.slow-boot.md)
 
-[Canonical record](../../records/reference/hazards-sections.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/reference/hazards-sections.yaml) · Last reviewed 25 Nov 2026.

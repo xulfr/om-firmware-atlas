@@ -14,4 +14,4 @@ Feature list, supported bodies and base firmware, and the maintainer's statement
 
 ## Sources and record
 
-[Canonical record](../../records/sources/db.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/db.yaml) · Last reviewed 24 Nov 2026.

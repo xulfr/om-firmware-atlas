@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.ep1-1402
-  title: E-P1 firmware 1.4, build 1402
+  title: PEN E-P1 firmware 1.4
   summary: Stock update file OLY_E_068_1402_0000_0000.BIN.
   source_refs:
   - source.penep.hashes

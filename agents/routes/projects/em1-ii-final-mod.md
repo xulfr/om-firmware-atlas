@@ -8,7 +8,7 @@ Ten menu, button and movie changes for the E-M1 Mark II on 3.7, applied to your 
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1-ii-final-mod.yaml](../../../records/projects/em1-ii-final-mod.yaml) | Project scope, related work and contribution destination | 3,253 | ~814 |
+| [em1-ii-final-mod.yaml](../../../records/projects/em1-ii-final-mod.yaml) | Project scope, related work and contribution destination | 3,341 | ~836 |
 | [em1-ii-final-mod.yaml](../../../records/releases/em1-ii-final-mod.yaml) | Releases, newest first, with install details and warnings | 569 | ~143 |
 | [em1-ii-final-mod.yaml](../../../records/sources/em1-ii-final-mod.yaml) | Find the relevant source/observation ID; use bounded reads | 386 | ~97 |
 

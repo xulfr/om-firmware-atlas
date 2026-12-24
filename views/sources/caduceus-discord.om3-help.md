@@ -16,4 +16,4 @@ Public #om3-help user reports and troubleshooting channel on the Caduceus Discor
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-discord.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/caduceus-discord.yaml) · Last reviewed 6 Dec 2026.

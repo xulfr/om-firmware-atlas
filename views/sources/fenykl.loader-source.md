@@ -14,4 +14,4 @@ Why the hook ends Usr3, which boots run a payload, the section wait before the p
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fenykl.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/fenykl.yaml) · Last reviewed 21 Nov 2026.

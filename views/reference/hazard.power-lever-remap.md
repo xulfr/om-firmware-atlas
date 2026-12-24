@@ -7,7 +7,7 @@ When the OM-3 power lever is remapped to Fn, the firmware still registers power 
 **Category:** hazard · <span class="pill pill-draft">Draft, unverified (Discord)</span>
 { .facts }
 
-**Build:** [om3 firmware 1.1, build 1100](../firmware/om3-1100.md) · **Cameras:** [OM SYSTEM OM-3](../cameras/om3.md)
+**Build:** [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100) · **Cameras:** [OM SYSTEM OM-3](../cameras/om3.md)
 
 [observed] Altering power-lever handling risks leaving the camera unable to power off or power back on; the Caduceus OM-3 maintainer avoids patching it.
 
@@ -25,4 +25,4 @@ When the OM-3 power lever is remapped to Fn, the firmware still registers power 
 
 - [Caduceus Discord — #dev-general](../sources/caduceus-discord.dev-general.md)
 
-[Canonical record](../../records/reference/hazards-om3.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/reference/hazards-om3.yaml) · Last reviewed 6 Dec 2026.

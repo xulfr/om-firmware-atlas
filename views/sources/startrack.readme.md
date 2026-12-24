@@ -14,4 +14,4 @@ Warnings, supported firmware, building the update and the app, and checks.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om-startrack.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/om-startrack.yaml) · Last reviewed 23 Dec 2026.

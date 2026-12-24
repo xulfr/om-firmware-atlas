@@ -7,7 +7,7 @@ An 0xFF run in the file can lie outside the section load, so code placed there i
 **Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [om3 firmware 1.1, build 1100](../firmware/om3-1100.md), [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md), [pen-f firmware 3.1, build 3101](../firmware/pen-f-3101.md) · **Cameras:** [OM SYSTEM OM-3](../cameras/om3.md), [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md), [Olympus PEN-F](../cameras/pen-f.md)
+**Build:** [OM-3 firmware 1.1](../cameras/om3.md#firmware-om3-1100), [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100), [PEN-F firmware 3.1](../cameras/pen-f.md#firmware-pen-f-3101) · **Cameras:** [OM SYSTEM OM-3](../cameras/om3.md), [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md), [Olympus PEN-F](../cameras/pen-f.md)
 
 Use the descriptor table and end selector, then check references, initialiser counts and runtime ownership. Emulators that map the whole file can hide the error.
 
@@ -31,4 +31,4 @@ Use the descriptor table and end selector, then check references, initialiser co
 - [OM-Emu study of Caduceus OM-3](../sources/emu.caduceus-om3.md)
 - [Caduceus Discord — #general](../sources/caduceus-discord.general.md)
 
-[Canonical record](../../records/reference/hazards-sections.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/reference/hazards-sections.yaml) · Last reviewed 6 Dec 2026.

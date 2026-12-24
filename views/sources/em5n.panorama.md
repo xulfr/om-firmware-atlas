@@ -14,4 +14,4 @@ The E-P7 sweep panorama and what of it is left in the E-M5 III 1.7 and OM-5 II 1
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Last reviewed 13 Dec 2026.

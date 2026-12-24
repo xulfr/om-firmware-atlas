@@ -8,7 +8,7 @@ A Caduceus port for the E-M5 Mark II on 4.1 with film looks, a focus distance ba
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-em5-ii.yaml](../../../records/projects/caduceus-em5-ii.yaml) | Project scope, related work and contribution destination | 3,556 | ~889 |
+| [caduceus-em5-ii.yaml](../../../records/projects/caduceus-em5-ii.yaml) | Project scope, related work and contribution destination | 3,711 | ~928 |
 | [caduceus-em5-ii.yaml](../../../records/releases/caduceus-em5-ii.yaml) | Releases, newest first, with install details and warnings | 584 | ~146 |
 | [caduceus-em5-ii.yaml](../../../records/sources/caduceus-em5-ii.yaml) | Find the relevant source/observation ID; use bounded reads | 745 | ~187 |
 

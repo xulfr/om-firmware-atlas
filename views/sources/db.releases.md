@@ -14,4 +14,4 @@ Beta release notes through v0.4.8a, in Korean and English.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/db.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/db.yaml) · Last reviewed 13 Dec 2026.

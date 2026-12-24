@@ -17,8 +17,9 @@ SPOTLIGHT_MAX_DAYS = 31
 KINDS = {"camera": "cameras", "firmware": "firmware", "project": "projects",
          "capability": "capabilities", "evidence": "evidence", "source": "sources",
          "community": "community", "reference": "reference", "repo": "repos", "release": "releases"}
-# Repositories and releases appear on project pages and the repository list, not on pages of their own.
-PAGE_KINDS = {kind: directory for kind, directory in KINDS.items() if kind not in ("repo", "release")}
+# These appear on another page: repositories in their list, releases with their project, stock firmware with its
+# camera and venues on the Community page.
+PAGE_KINDS = {kind: directory for kind, directory in KINDS.items() if kind not in ("repo", "release", "firmware", "community")}
 DEFAULT_REUSE = "Linked and synthesised; upstream material retains its own terms."
 FIRMWARE_FILE_LINK = re.compile(r"https?://\S+\.bin\b", re.I)
 TECHNICAL_TOPICS = ("platform", "patching", "tooling", "emulation", "colour", "capture", "interfaces")
@@ -285,6 +286,9 @@ class Catalogue:
                             check_ref(node_id, f"{label} capability_id", feature["capability_id"], "capability")
                         elif capability["project_id"] != node_id:
                             errors.append(f"{node_id}: {label} links {capability['id']}, which belongs to another project.")
+                    for theme in feature.get("themes", []):
+                        if theme not in self.taxonomy["themes"]:
+                            errors.append(f"{node_id}: {label} has the unknown theme {theme}; choose one from taxonomy/topics.yaml themes.")
                     if feature.get("spotlight_until"):
                         try:
                             until = dt.date.fromisoformat(feature["spotlight_until"])

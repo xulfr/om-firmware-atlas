@@ -11,8 +11,14 @@ How to install official OM SYSTEM firmware from an SD card.
 
 </div>
 
-**Type:** reference · **Camera details:** [OM-5](#for-om5), [OM-3](#for-om3) · **Maintained by** [iKenndac](https://github.com/iKenndac)
+**Type:** reference · **Cameras:** [OM-5](#for-om5), [OM-3](#for-om3) · **Maintained by** [iKenndac](https://github.com/iKenndac)
 { .facts }
+
+## About
+
+iKenndac's guide explains how to download an official update for the OM-1, OM-1 Mark II, OM-3 or OM-5 from OM SYSTEM's server and install it from an SD card, without OM Workspace or the mobile app.
+
+It is unofficial: the author offers no support beyond the instructions, and settings are not backed up for you. The same hold-OK card update is how several Caduceus projects install, and how they go back to OM's firmware.
 
 ## Cameras
 
@@ -26,7 +32,7 @@ How to install official OM SYSTEM firmware from an SD card.
 **Get it:** [Project home](https://github.com/iKenndac/om-1-manual-firmware-install)
 { .card-get }
 
-[Mods and installation](../cameras/om5.md) · [Test results](../research/om5.md#evidence)
+[Install a mod on this camera](../cameras/om5.md) · [Research and tests](../cameras/om5.md#research)
 
 </div>
 
@@ -40,7 +46,7 @@ How to install official OM SYSTEM firmware from an SD card.
 **Get it:** [Project home](https://github.com/iKenndac/om-1-manual-firmware-install)
 { .card-get }
 
-[Mods and installation](../cameras/om3.md) · [Test results](../research/om3.md#evidence)
+[Install a mod on this camera](../cameras/om3.md) · [Research and tests](../cameras/om3.md#research)
 
 </div>
 
@@ -50,20 +56,14 @@ How to install official OM SYSTEM firmware from an SD card.
 
 The camera page links this project as a research reference.
 
-[Mods and installation](../cameras/om1-ii.md) · [Test results](../research/om1-ii.md#evidence)
+[Install a mod on this camera](../cameras/om1-ii.md) · [Research and tests](../cameras/om1-ii.md#research)
 
 </div>
 
 
-## About
-
-iKenndac's guide explains how to download an official update for the OM-1, OM-1 Mark II, OM-3 or OM-5 from OM SYSTEM's server and install it from an SD card, without OM Workspace or the mobile app.
-
-It is unofficial: the author offers no support beyond the instructions, and settings are not backed up for you. The same hold-OK card update is how several Caduceus projects install, and how they go back to OM's firmware.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -81,11 +81,7 @@ File names and steps for installing an official update with the camera's hold-OK
 
 </div>
 
-## Related work
-
-None catalogued. These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 The source says static firmware links stopped working in late 2025. Use current acquisition references.
 
@@ -93,4 +89,4 @@ The source says static firmware links stopped working in late 2025. Use current 
 
 - [Historical manual updates](../sources/manual.readme.md)
 
-[Canonical record](../../records/projects/manual-update.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/projects/manual-update.yaml) · Last reviewed 17 Nov 2026.

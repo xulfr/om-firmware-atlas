@@ -14,4 +14,4 @@ The 20 mods offered by mod-builder-1.24 (2026-11-28), with the owner's camera no
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Last reviewed 2 Dec 2026.

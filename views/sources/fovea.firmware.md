@@ -14,4 +14,4 @@ File names, sizes and SHA-256 of the stock E-PL3 1.6 and E-M10 Mark II 1.4 updat
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fovea.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/sources/fovea.yaml) · Last reviewed 6 Dec 2026.

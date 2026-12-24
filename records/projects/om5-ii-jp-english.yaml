@@ -60,6 +60,7 @@ records:
     camera_ids:
     - camera.om5-ii
     status: research
+    themes: [languages]
     since: null
     source_ref: source.jpen.design
     capability_id: capability.om5-ii-jp-english-r01

@@ -14,4 +14,4 @@ Test version adding Halation Radius, faster Halation, a burst pause cap and the 
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 21 Nov 2026.

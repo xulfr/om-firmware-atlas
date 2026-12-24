@@ -16,8 +16,16 @@ Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
 
 </div>
 
-**Type:** mod · **Camera details:** [PEN E-P1](#for-ep1), [PEN E-P2](#for-ep2), [PEN E-P3](#for-ep3) · **Latest release:** [e-p1-v2.6](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6), 8 Dec 2026 · **Maintained by** [Ilia](https://github.com/Ilia)
+**Type:** mod · **Cameras:** [PEN E-P1](#for-ep1), [PEN E-P2](#for-ep2), [PEN E-P3](#for-ep3) · **Latest release:** [e-p1-v2.6](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6), 8 Dec 2026 · **Maintained by** [Ilia](https://github.com/Ilia)
 { .facts }
+
+## About
+
+The main use is a body whose stabiliser has failed: these builds do not start it, which removes the blinking icon and gives sharp photos. The E-P2 and E-P3 builds switch stabilisation off for good, so they are only for a broken one. On the E-P1, versions 2.5 and later follow the camera's own stabiliser setting.
+
+The E-P1 has the most work. Version 2.6 adds film looks from the SD card, focus peaking, zebra stripes and 5:4, 21:9 and XPan formats.
+
+You build each file from the official firmware, which the tools download and check. The project asks you to flash the unmodified stock file first, to test the card update on your body.
 
 ## Cameras
 
@@ -33,7 +41,7 @@ Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
 **Get it:** [e-p1-v2.6](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6), 8 Dec 2026 · [Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start)
 { .card-get }
 
-[Mods and installation](../cameras/ep1.md) · [Test results](../research/ep1.md#evidence)
+[Install a mod on this camera](../cameras/ep1.md) · [Research and tests](../cameras/ep1.md#research)
 
 </div>
 
@@ -47,7 +55,7 @@ Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/ep2.md) · [Test results](../research/ep2.md#evidence)
+[Install a mod on this camera](../cameras/ep2.md) · [Research and tests](../cameras/ep2.md#research)
 
 </div>
 
@@ -61,22 +69,14 @@ Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/ep3.md) · [Test results](../research/ep3.md#evidence)
+[Install a mod on this camera](../cameras/ep3.md) · [Research and tests](../cameras/ep3.md#research)
 
 </div>
 
 
-## About
-
-The main use is a body whose stabiliser has failed: these builds do not start it, which removes the blinking icon and gives sharp photos. The E-P2 and E-P3 builds switch stabilisation off for good, so they are only for a broken one. On the E-P1, versions 2.5 and later follow the camera's own stabiliser setting.
-
-The E-P1 has the most work. Version 2.6 adds film looks from the SD card, focus peaking, zebra stripes and 5:4, 21:9 and XPan formats.
-
-You build each file from the official firmware, which the tools download and check. The project asks you to flash the unmodified stock file first, to test the card update on your body.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -142,7 +142,7 @@ Replaces the Cross Process filter; the author was still judging the look.
 
 </div>
 
-## Releases
+## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
@@ -153,20 +153,24 @@ Replaces the Cross Process filter; the author was still judging the look.
 - Peaking level and zebra
 - 5:4, 21:9 and XPan formats
 
-PEN E-P1 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P1+%C2%B7+stock+firmware%3A+&package=pen-ep-mods+%C2%B7+e-p1-v2.6)
+PEN E-P1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P1+%C2%B7+stock+firmware%3A+&package=pen-ep-mods+%C2%B7+e-p1-v2.6)
+{ .release-scope }
 
 </div>
 
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 1.4 and E-P3 1.8. E-P3 1.9 and 1.10 are marked untested. The README says going back to stock is not yet tested on a camera for any of these bodies.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[EPM2Mod](epm2mod.md), [fovea](fovea.md), [fenykl](fenykl.md), [OM-Emu](om-emu.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 1.4 and E-P3 1.8. E-P3 1.9 and 1.10 are marked untested. The README says going back to stock is not yet tested on a camera for any of these bodies.
+[EPM2Mod](epm2mod.md), [fovea](fovea.md), [fenykl](fenykl.md), [OM-Emu](om-emu.md)
 
 ## Sources and record
 
@@ -174,4 +178,4 @@ E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 
 - [pen-ep-mods stock file hashes](../sources/penep.hashes.md)
 - [pen-ep-mods E-P1 2.6 release notes](../sources/penep.v26.md)
 
-[Canonical record](../../records/projects/pen-ep-mods.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/projects/pen-ep-mods.yaml) · Last reviewed 23 Dec 2026.

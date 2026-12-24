@@ -8,7 +8,7 @@ The owner reports the new pinned build booting, loading the default film file an
 
 **Camera:** [Olympus PEN E-PM2](../cameras/epm2.md) · **Project:** [EPM2Mod](../projects/epm2mod.md)
 
-**Firmware:** [E-PM2 firmware 1.6, build 1600](../firmware/epm2-1600.md) · **Mod build:** films-twelve-off
+**Firmware:** [PEN E-PM2 firmware 1.6](../cameras/epm2.md#firmware-epm2-1600) · **Mod build:** films-twelve-off
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+films-twelve-off)
 
@@ -40,4 +40,4 @@ Flashed the logged build; loaded the default film file with Load Looks; took a p
 - [EPM2Mod pinned build](../sources/epm2.install.md)
 - [E-PM2 feasibility and real limits](../sources/epm2.feasibility.md)
 
-[Canonical record](../../records/evidence/epm2mod.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/evidence/epm2mod.yaml) · Last reviewed 21 Nov 2026.

@@ -14,4 +14,4 @@ Features of version 94, the colour wheel, the optional look pack builder and its
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Last reviewed 25 Nov 2026.

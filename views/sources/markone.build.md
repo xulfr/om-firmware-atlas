@@ -14,4 +14,4 @@ Expected SHA-256 of the stock 2.3 file and the edits applied to it.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/mark-one.yaml) · Substantively reviewed: 2026-12-23.
+[Canonical record](../../records/sources/mark-one.yaml) · Last reviewed 23 Dec 2026.

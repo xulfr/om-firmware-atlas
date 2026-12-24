@@ -9,7 +9,7 @@ Exact ID: `camera.epl8`. Codes: E126. [Human status view](../../../views/cameras
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [epl8.yaml](../../../records/cameras/epl8.yaml) | Identity and aliases | 425 | ~107 |
-| [epl8-1100.yaml](../../../records/firmware/epl8/epl8-1100.yaml) | E-PL8 firmware 1.1, build 1100 | 549 | ~138 |
+| [epl8-1100.yaml](../../../records/firmware/epl8/epl8-1100.yaml) | PEN E-PL8 firmware 1.1 | 541 | ~136 |
 
 ## Existing project homes
 

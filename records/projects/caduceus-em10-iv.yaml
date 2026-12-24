@@ -80,18 +80,21 @@ records:
     camera_ids: &cem10iv
     - camera.em10-iv
     status: released
+    themes: [film-looks, video]
     since: v0.5.0
     source_ref: source.cem10iv.v050
   - name: XPan 65:24 and 21:9
     summary: Two wide aspect ratios for stills. The grid lines are missing in XPan.
     camera_ids: *cem10iv
     status: released
+    themes: [aspect-ratios]
     since: v0.5.0
     source_ref: source.cem10iv.v050
   - name: Nine-hour video limit
     summary: Raises the 30-minute recording limit to nine hours. The notes say recording past 30 minutes is not yet tested.
     camera_ids: *cem10iv
     status: testing
+    themes: [video]
     since: v0.5.1
     source_ref: source.cem10iv.v051
   - name: Film looks in the ART Filter menu
@@ -99,6 +102,7 @@ records:
       name; unassigned slots keep the stock effect.
     camera_ids: *cem10iv
     status: released
+    themes: [film-looks]
     since: v0.1.0
     source_ref: source.cem10iv.v010
     capability_id: capability.em10-iv-caduceus-art-v010
@@ -107,6 +111,7 @@ records:
       v0.1.0, turned off in v0.3.0 and v0.4.0 because of freezes, and back since v0.4.1 with the looks' colour only.
     camera_ids: *cem10iv
     status: released
+    themes: [film-looks]
     since: v0.4.1
     source_ref: source.cem10iv.v041
     capability_id: capability.em10-iv-caduceus-color-creator
@@ -115,6 +120,7 @@ records:
       once copied to EM10MOD. An E140 export target is offered upstream.
     camera_ids: *cem10iv
     status: released
+    themes: [own-looks]
     since: v0.1.0
     source_ref: source.cem10iv.readme
   - name: ART Filter and Color Creator together
@@ -122,6 +128,7 @@ records:
       halation.
     camera_ids: *cem10iv
     status: released
+    themes: [film-looks]
     since: v0.4.1
     source_ref: source.cem10iv.v041
   - name: Per-look base curve and LCD tint trim
@@ -134,6 +141,7 @@ records:
     summary: An opt-in swap of red and blue for infrared-converted bodies, offered by the installer; not for a normal camera.
     camera_ids: *cem10iv
     status: testing
+    themes: [infrared]
     since: v0.4.1
     source_ref: source.cem10iv.v041
   - name: Diagnostic log

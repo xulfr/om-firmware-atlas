@@ -6,7 +6,7 @@ Replacing only component 0101 points the Japanese slot at English text; one owne
 
 **Camera:** [OM SYSTEM OM-5 Mark II](../cameras/om5-ii.md) · **Project:** [OM-5 Mark II JP English research](../projects/om5-ii-jp-english.md)
 
-**Firmware:** [om5-ii firmware 1.1, build 1100](../firmware/om5-ii-1100.md) · **Mod build:** r01 resource-only (82aebb31…)
+**Firmware:** [OM-5 Mark II firmware 1.1](../cameras/om5-ii.md#firmware-om5-ii-1100) · **Mod build:** r01 resource-only (82aebb31…)
 
 On a native OM-5 Mark II on official 1.1, a component-0101-only update whose Japanese string descriptor selects an English-based table gives English menus in the Japanese language slot, with no code or region change.
 
@@ -29,4 +29,4 @@ On a native OM-5 Mark II on official 1.1, a component-0101-only update whose Jap
 - [OM-5 Mark II JP English validation and limits](../sources/jpen.validation.md)
 - [OM-5 Mark II JP English one-camera report](../sources/jpen.hardware.md)
 
-[Canonical record](../../records/capabilities/om5-ii/om5-ii-jp-english-r01.yaml) · Substantively reviewed: 2026-11-26.
+[Canonical record](../../records/capabilities/om5-ii/om5-ii-jp-english-r01.yaml) · Last reviewed 26 Nov 2026.

@@ -14,4 +14,4 @@ The author asked on 2026-11-20 that the Atlas record the project as inactive but
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Last reviewed 20 Nov 2026.

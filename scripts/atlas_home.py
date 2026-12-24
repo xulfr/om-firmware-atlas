@@ -7,11 +7,11 @@ from html import escape
 
 import atlas_map
 from atlas_core import KINDS, slug
-from atlas_generate import (MOD_KINDS, camera_finder, installs, latest_release, nice_date,
-                            observation_heading, plural, release_limit, short_name, showcase_items, showcase_scope)
+from atlas_markup import (MOD_KINDS, camera_finder, installs, latest_release, menu_screen, nice_date,
+                          observation_heading, plural, release_limit, short_name)
+from atlas_pages import showcase_items, showcase_scope
 
 SCREEN_LIMIT = 8
-MENU_ROWS = 6
 FINDING_LIMIT = 4
 # The E-P7 project's agreed comparison sheet, cropped to one scene. Names and wording are the sheet's own.
 FILM_PROJECT = "project.caduceus-ep7"
@@ -56,13 +56,6 @@ def drawn_items(catalogue):
                 items.append((project, features, camera_id, release))
                 break
     return sorted(items, key=lambda item: (item[3]["date"], item[0]["title"]), reverse=True)
-
-
-def menu_screen(features):
-    rows = "".join(f'<li{" class=is-picked" if i == 0 else ""}>{text(f["name"])}</li>'
-                   for i, f in enumerate(features[:MENU_ROWS]))
-    more = f'<p>and {len(features) - MENU_ROWS} more</p>' if len(features) > MENU_ROWS else ""
-    return f'<div class="menu-screen"><ul>{rows}</ul>{more}</div>'
 
 
 def screens(catalogue):

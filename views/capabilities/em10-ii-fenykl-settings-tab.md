@@ -6,7 +6,7 @@ A twelfth Custom menu tab, L. Fenykl, drawn and edited by the stock menu code; v
 
 **Camera:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md) · **Project:** [fenykl](../projects/fenykl.md)
 
-**Firmware:** [E-M10 Mark II firmware 1.4, build 1400](../firmware/em10-ii-1400.md) · **Mod build:** main plugin (2026-11-20 builds)
+**Firmware:** [OM-D E-M10 Mark II firmware 1.4](../cameras/em10-ii.md#firmware-em10-ii-1400) · **Mod build:** main plugin (2026-11-20 builds)
 
 The main plugin adds Custom menu tab L by data writes into the menu's tables, with one native row per setting and borrowed stock pickers; a value set there is saved to the card and read back after a reboot.
 
@@ -27,4 +27,4 @@ The main plugin adds Custom menu tab L by data writes into the menu's tables, wi
 - [fenykl settings tab library](../sources/fenykl.ui.md)
 - [fenykl overview and install](../sources/fenykl.readme.md)
 
-[Canonical record](../../records/capabilities/em10-ii/em10-ii-fenykl.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/capabilities/em10-ii/em10-ii-fenykl.yaml) · Last reviewed 21 Nov 2026.

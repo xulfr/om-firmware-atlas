@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.em1-ii-3700
-  title: E-M1 II firmware 3.7, build 3700
+  title: OM-D E-M1 Mark II firmware 3.7
   summary: Stock update file OLY_E_125_3700_0000_0000.BIN.
   source_refs:
   - source.em1iifinal.readme

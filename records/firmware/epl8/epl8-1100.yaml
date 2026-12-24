@@ -2,7 +2,7 @@ schema_version: 1
 records:
 - type: firmware
   id: firmware.epl8-1100
-  title: E-PL8 firmware 1.1, build 1100
+  title: PEN E-PL8 firmware 1.1
   summary: Stock update file OLY_E_126_1100_0000_0000.BIN.
   source_refs:
   - source.epl8film.readme

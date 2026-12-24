@@ -20,8 +20,23 @@ A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [atx](https://github.com/atx)
+**Type:** mod · **Cameras:** [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [atx](https://github.com/atx)
 { .facts }
+
+![The E-M10 Mark II live-view INFO screen with labelled additions, battery 86 %, focus meter bar, PRE tag, focus distance 27.0 cm and depth of field 6 mm, on a photo with red and blue swapped](../../docs/assets/projects/fenykl/main-info-screen.jpg)
+{ .hero-image }
+
+The main plugin's additions on the live-view INFO screen. *fenykl README.*
+{ .image-caption }
+
+
+## About
+
+fenykl is a firmware mod infrastructure for the Olympus OM-D E-M10 Mark II on body firmware 1.4. The camera is flashed once with a small loader patch; from then on the loader runs FENYKL.BIN from the SD card at boot, and without the file the camera behaves as stock.
+
+Plugins are written in C against an SDK that calls and hooks firmware functions. The main plugin adds focus distance, depth of field, a focus meter and a battery percentage to the live-view INFO screens, an R/B swap, pre-capture and a screenshot button, with its settings in a native Custom menu tab.
+
+fenykl once also targeted the PEN E-PL3. The README says that support ended, with its last state on the epl3 branch; fovea, a fork, continues the E-PL3 work.
 
 ## Cameras
 
@@ -35,28 +50,14 @@ A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II
 **Get it:** No release for this camera yet.
 { .card-get }
 
-[Mods and installation](../cameras/em10-ii.md) · [Test results](../research/em10-ii.md#evidence)
+[Install a mod on this camera](../cameras/em10-ii.md) · [Research and tests](../cameras/em10-ii.md#research)
 
 </div>
 
 
-![The E-M10 Mark II live-view INFO screen with labelled additions, battery 86 %, focus meter bar, PRE tag, focus distance 27.0 cm and depth of field 6 mm, on a photo with red and blue swapped](../../docs/assets/projects/fenykl/main-info-screen.jpg)
-{ .hero-image }
-
-The main plugin's additions on the live-view INFO screen. *fenykl README.*
-{ .image-caption }
-
-## About
-
-fenykl is a firmware mod infrastructure for the Olympus OM-D E-M10 Mark II on body firmware 1.4. The camera is flashed once with a small loader patch; from then on the loader runs FENYKL.BIN from the SD card at boot, and without the file the camera behaves as stock.
-
-Plugins are written in C against an SDK that calls and hooks firmware functions. The main plugin adds focus distance, depth of field, a focus meter and a battery percentage to the live-view INFO screens, an R/B swap, pre-capture and a screenshot button, with its settings in a native Custom menu tab.
-
-fenykl once also targeted the PEN E-PL3. The README says that support ended, with its last state on the epl3 branch; fovea, a fork, continues the E-PL3 work.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -221,15 +222,18 @@ Settings tab L in the Custom menu, drawn by the camera's own menu code. *fenykl 
 
 </div>
 
-[Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
+## Status and open questions { #research-notes }
+
+No release; the README calls it an early-stage experimental project, not ready for care-free users. The maintainer runs the loader and the main plugin on one E-M10 Mark II on firmware 1.4; the SDK's status table dates each camera run and names the parts that ran only in its simulator.
+
+## Talk and report { #where-to-talk }
+
+
+[Report a camera result](../../docs/report.md), whether it worked or not.
 
 ## Related work
 
-[fovea](fovea.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
-
-No release; the README calls it an early-stage experimental project, not ready for care-free users. The maintainer runs the loader and the main plugin on one E-M10 Mark II on firmware 1.4; the SDK's status table dates each camera run and names the parts that ran only in its simulator.
+[fovea](fovea.md)
 
 ## Sources and record
 
@@ -248,4 +252,4 @@ No release; the README calls it an early-stage experimental project, not ready f
 - [E-M10 II DSP core explainer](../sources/fenykl.dsp-explainer.md)
 - [Caduceus Discord — #other-firmware](../sources/caduceus-discord.other-firmware.md)
 
-[Canonical record](../../records/projects/fenykl.yaml) · Substantively reviewed: 2026-12-06.
+[Canonical record](../../records/projects/fenykl.yaml) · Last reviewed 6 Dec 2026.

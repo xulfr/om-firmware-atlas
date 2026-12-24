@@ -14,4 +14,4 @@ Generations, firmware codes, layouts and processors across 32 surveyed update fi
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 5 Dec 2026.

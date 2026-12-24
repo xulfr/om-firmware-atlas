@@ -8,7 +8,7 @@ The owner reports step C3 passed with normal camera behaviour afterwards.
 
 **Camera:** [OM SYSTEM OM-5](../cameras/om5.md) · **Project:** [Caduceus port for the original OM-5 (tadejs)](../projects/caduceus-om5-tadejs.md)
 
-**Firmware:** [om5 firmware 1.2, build 1200](../firmware/om5-1200.md) · **Mod build:** om5-ladder-c3
+**Firmware:** [OM-5 firmware 1.2](../cameras/om5.md#firmware-om5-1200) · **Mod build:** om5-ladder-c3
 
 [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-5+%C2%B7+stock+firmware%3A+&package=Caduceus+port+for+the+original+OM-5+%28tadejs%29+%C2%B7+om5-ladder-c3)
 
@@ -35,4 +35,4 @@ Label package changing code and a descriptor inside a compressed part, installed
 - [Original OM-5 port notes (tadejs)](../sources/tom5.port.md)
 - [OM-5 camera ladder log (tadejs)](../sources/tom5.worklog.md)
 
-[Canonical record](../../records/evidence/caduceus-om5-tadejs.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/evidence/caduceus-om5-tadejs.yaml) · Last reviewed 20 Nov 2026.

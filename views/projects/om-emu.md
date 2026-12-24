@@ -12,8 +12,16 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 
 </div>
 
-**Type:** emulator · **Camera details:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M10 Mark IV](#for-em10-iv), [OM-D E-M10 Mark II](#for-em10-ii), [OM-D E-M1 Mark III](#for-em1-iii), [OM-D E-M5 Mark III](#for-em5-iii) · **Maintained by** [flatpanda](https://github.com/flatpanda)
+**Type:** emulator · **Cameras:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M10 Mark IV](#for-em10-iv), [OM-D E-M10 Mark II](#for-em10-ii), [OM-D E-M1 Mark III](#for-em1-iii), [OM-D E-M5 Mark III](#for-em5-iii) · **Maintained by** [flatpanda](https://github.com/flatpanda)
 { .facts }
+
+## About
+
+OM-Emu is a lab that runs Olympus and OM SYSTEM camera firmware outside the camera. It emulates the camera's processor and the devices its screens depend on, then runs the firmware's own menus and camera application. You can try it in your browser: you supply the official firmware file, and nothing is uploaded.
+
+Upstream reports passing model checks and native card file-system paths across 18 ports as of 19 November 2026. Menus and playback work on the rear screen of the OM-3. The OM-3’s EVF uses a plane level the emulator does not draw yet.
+
+It is not a whole camera: the image sensor, autofocus and recording hardware are replaced by named stand-ins, so a result in the lab is not a result on a real camera.
 
 ## Cameras
 
@@ -27,7 +35,7 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 **Get it:** [Try it in your browser](https://flatpanda.github.io/om-emu/)
 { .card-get }
 
-[Mods and installation](../cameras/om5.md) · [Test results](../research/om5.md#evidence)
+[Install a mod on this camera](../cameras/om5.md) · [Research and tests](../cameras/om5.md#research)
 
 </div>
 
@@ -41,7 +49,7 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 **Get it:** [Try it in your browser](https://flatpanda.github.io/om-emu/)
 { .card-get }
 
-[Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)
+[Install a mod on this camera](../cameras/om5-ii.md) · [Research and tests](../cameras/om5-ii.md#research)
 
 </div>
 
@@ -55,7 +63,7 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 **Get it:** [Try it in your browser](https://flatpanda.github.io/om-emu/)
 { .card-get }
 
-[Mods and installation](../cameras/om3.md) · [Test results](../research/om3.md#evidence)
+[Install a mod on this camera](../cameras/om3.md) · [Research and tests](../cameras/om3.md#research)
 
 </div>
 
@@ -69,7 +77,7 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 **Get it:** [Try it in your browser](https://flatpanda.github.io/om-emu/)
 { .card-get }
 
-[Mods and installation](../cameras/ep7.md) · [Test results](../research/ep7.md#evidence)
+[Install a mod on this camera](../cameras/ep7.md) · [Research and tests](../cameras/ep7.md#research)
 
 </div>
 
@@ -83,7 +91,7 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 **Get it:** [Try it in your browser](https://flatpanda.github.io/om-emu/)
 { .card-get }
 
-[Mods and installation](../cameras/pen-f.md) · [Test results](../research/pen-f.md#evidence)
+[Install a mod on this camera](../cameras/pen-f.md) · [Research and tests](../cameras/pen-f.md#research)
 
 </div>
 
@@ -97,7 +105,7 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 **Get it:** [Try it in your browser](https://flatpanda.github.io/om-emu/)
 { .card-get }
 
-[Mods and installation](../cameras/em10-iv.md) · [Test results](../research/em10-iv.md#evidence)
+[Install a mod on this camera](../cameras/em10-iv.md) · [Research and tests](../cameras/em10-iv.md#research)
 
 </div>
 
@@ -111,7 +119,7 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 **Get it:** [Try it in your browser](https://flatpanda.github.io/om-emu/)
 { .card-get }
 
-[Mods and installation](../cameras/em10-ii.md) · [Test results](../research/em10-ii.md#evidence)
+[Install a mod on this camera](../cameras/em10-ii.md) · [Research and tests](../cameras/em10-ii.md#research)
 
 </div>
 
@@ -125,7 +133,7 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 **Get it:** [Try it in your browser](https://flatpanda.github.io/om-emu/)
 { .card-get }
 
-[Mods and installation](../cameras/em1-iii.md) · [Test results](../research/em1-iii.md#evidence)
+[Install a mod on this camera](../cameras/em1-iii.md) · [Research and tests](../cameras/em1-iii.md#research)
 
 </div>
 
@@ -139,7 +147,7 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 **Get it:** [Try it in your browser](https://flatpanda.github.io/om-emu/)
 { .card-get }
 
-[Mods and installation](../cameras/em5-iii.md) · [Test results](../research/em5-iii.md#evidence)
+[Install a mod on this camera](../cameras/em5-iii.md) · [Research and tests](../cameras/em5-iii.md#research)
 
 </div>
 
@@ -149,7 +157,7 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 
 The camera page links this project as a research reference.
 
-[Mods and installation](../cameras/em1x.md) · [Test results](../research/em1x.md#evidence)
+[Install a mod on this camera](../cameras/em1x.md) · [Research and tests](../cameras/em1x.md#research)
 
 </div>
 
@@ -159,22 +167,14 @@ The camera page links this project as a research reference.
 
 The camera page links this project as a research reference.
 
-[Mods and installation](../cameras/om1-ii.md) · [Test results](../research/om1-ii.md#evidence)
+[Install a mod on this camera](../cameras/om1-ii.md) · [Research and tests](../cameras/om1-ii.md#research)
 
 </div>
 
 
-## About
-
-OM-Emu is a lab that runs Olympus and OM SYSTEM camera firmware outside the camera. It emulates the camera's processor and the devices its screens depend on, then runs the firmware's own menus and camera application. You can try it in your browser: you supply the official firmware file, and nothing is uploaded.
-
-Upstream reports passing model checks and native card file-system paths across 18 ports as of 19 November 2026. Menus and playback work on the rear screen of the OM-3. The OM-3’s EVF uses a plane level the emulator does not draw yet.
-
-It is not a whole camera: the image sensor, autofocus and recording hardware are replaced by named stand-ins, so a result in the lab is not a result on a real camera.
-
 ## Features
 
-As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
+As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
 
@@ -234,13 +234,13 @@ The upstream model check covers mounting and formatting the card, remaining-shot
 
 </div>
 
-## Related work
-
-[Olympus firmware research](oly-fw-analysis.md), [fenykl](fenykl.md). These links do not assign ownership or imply identical implementations.
-
-## Research notes
+## Status and open questions { #research-notes }
 
 These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. Since 2026-12-04 the shutter and record buttons run through the firmware's own shooting tasks, with AF, per-frame exposure work and the capture still stood in, and from 2026-12-06 the image engine is emulated with a port of atx's fenykl (MIT).
+
+## Related work
+
+[Olympus firmware research](oly-fw-analysis.md), [fenykl](fenykl.md)
 
 ## Sources and record
 
@@ -249,4 +249,4 @@ These cameras are only the Atlas subset. Named stand-ins and harness-driven star
 - [OM-Emu overview (current)](../sources/emu.readme-current.md)
 - [OM-Emu model check on 19 November](../sources/emu.modelcheck-nov19.md)
 
-[Canonical record](../../records/projects/om-emu.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/projects/om-emu.yaml) · Last reviewed 13 Dec 2026.

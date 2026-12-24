@@ -5,28 +5,36 @@
 Model E118
 { .camera-id }
 
-<span id="research"></span><span id="platform"></span><span id="firmware"></span><span id="evidence"></span><span id="talk"></span>
+[Install a mod](#install) [Research](#research)
+{ .view-switch }
 
-[Developer research for this camera](../research/em5-ii.md)
-
-<span id="features"></span><span id="projects"></span>
+<section class="camera-view" id="install" data-view markdown="1">
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
 
+- **Check the model.** These mods are for the OM-D E-M5 Mark II only. The [OM-D E-M5](em5.md) and [OM-D E-M5 Mark III](em5-iii.md) are different cameras.
+- **Check the firmware.** The mods below start from official firmware 4.1. Your camera's settings show its version.
+
+
 <section class="model-panel" markdown="1">
 
 ## Caduceus for E-M5 Mark II { #caduceus-em5-ii }
 
-Film looks on Color Creator, Preset MF, Focus distance bar.
-
-**v1.1.2** · Stock firmware 4.1
+**v1.1.2**, 22 Dec 2026 · For official firmware 4.1
 { .release-scope }
 
-No camera test recorded for this release.
-
 [Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.1.2)
+
+**What you get**
+
+- **Film looks on Color Creator.** 29 colour looks and 10 black and white film stocks from LOOKS.BIN, with grain, bloom, halation and split toning in the JPEG.
+- **Preset MF.** An extra AF mode that keeps the lens at a distance you saved, for shooting without waiting for autofocus.
+- **Focus distance bar.** A distance scale in live view with the depth of field marked.
+- [1 more feature](../projects/caduceus-em5-ii.md#features)
+
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
@@ -35,16 +43,46 @@ No camera test recorded for this release.
 
 </div>
 
-<details class="mod-details" markdown="1"><summary>Features and examples</summary>
-
-- **Film looks on Color Creator.** 29 colour looks and 10 black and white film stocks from LOOKS.BIN, with grain, bloom, halation and split toning in the JPEG.
-- **Preset MF.** An extra AF mode that keeps the lens at a distance you saved, for shooting without waiting for autofocus.
-- **Focus distance bar.** A distance scale in live view with the depth of field marked.
-
-</details>
-
 [Full project details](../projects/caduceus-em5-ii.md#for-em5-ii)
 
 </section>
 
-[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+)
+## Going back, and getting help { #help }
+
+- [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
+- [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+), whether it worked or not.
+
+</section>
+
+<section class="camera-view" id="research" data-view markdown="1">
+
+[Findings and tests](#evidence) · [Firmware and platform](#platform) · [Projects](#projects-and-repositories)
+{ .page-jumps }
+
+## Findings and tests { #evidence }
+
+No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothing is possible.
+
+## Firmware and platform { #platform }
+
+### OM-D E-M5 Mark II firmware 4.1 { #firmware-em5-ii-4100 }
+
+Stock update file OLY_E_118_4100_0000_0000.BIN.
+
+- **Internal build:** 4100
+- **Container SHA-256:** `c03050db130b051e446fa08dec1ad6f29afc890308888383428f4938a57edef0`
+- **Identity:** SHA-256 of the stock file as published by the project, which does not include the file. Not hashed by the Atlas.
+
+
+## Projects and repositories
+
+- [Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md#for-em5-ii) · [Repository or project home](https://github.com/yogihybo/Olympus-EM5ii-Firmware)
+
+## Sources and record
+
+- [Caduceus for E-M5 Mark II overview and install](../sources/cem5ii.readme.md)
+
+[Canonical record](../../records/cameras/em5-ii.yaml) · Last reviewed 23 Dec 2026.
+
+</section>

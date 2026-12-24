@@ -14,4 +14,4 @@ Emulator checks of the candidate build iso-low on 2026-12-04 and the owner's fir
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 5 Dec 2026.

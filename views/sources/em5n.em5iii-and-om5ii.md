@@ -14,4 +14,4 @@ The hardware differences between the E-M5 III and OM-5 II, found while running t
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Substantively reviewed: 2026-12-13.
+[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Last reviewed 13 Dec 2026.
