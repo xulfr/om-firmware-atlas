@@ -11,5 +11,12 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Main CPU | Dual TruePic VIII SoCs (second chip adds 3 MN103 cores) | draft | — |
 | Subject-detection / AI block | Second TruePic VIII DSP detection job (results over serial) | draft | — |
 
+## firmware.em1x-2400
+
+| Name | Space | Address | Kind | Status | Detail |
+|---|---|---|---|---|---|
+| Section loaded mask | runtime-uncached | `0xa28bd8f8` | data | single-source | [d1] |
+
+[d1]: https://github.com/r-hg/om-usb/blob/b185b99dd31b6efb9396448a5641e4ca5f674a72/docs/PORTING.md#check-the-loading-order
 
 Records: [em1x-2400-platform.yaml](../../../records/reference/em1x-2400-platform.yaml).

@@ -17,4 +17,6 @@ Exact ID: `camera.em1-ii`. Codes: E125. [Human status view](../../../views/camer
 - [EM12 Firmware](../projects/em12-firmware.md): Colour wheel, XPan format, eight switchable looks, shutter sounds and digital crop for the E-M1 Mark II on 3.7. In Chinese.
 - [E-M1 Mark II firmware hack](../projects/em1-ii-firmware-hack.md): em1II-final-mod with a red frame while recording, for the E-M1 Mark II on 3.7, plus two experiments based on EM12 Firmware.
 
+Compact technical reference for this camera: [reference shard](../reference/em1-ii.md).
+
 Then choose the [task topic](../topics/index.md). Read exact upstream sections only as needed. Do not transfer test results between models or packages.

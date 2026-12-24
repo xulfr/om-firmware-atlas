@@ -108,7 +108,7 @@ Build it yourself from the official 1.1 file. It changes the camera's firmware, 
 - **Buttons, dials and menus from the PC.** The PC presses the camera's own buttons and walks its menus. Format, reset, erase, pairing and firmware update are refused.
 - **Live view, screens and focus boxes on the PC.** Live view runs on the rear screen and the PC together, with the camera's menus and the focus boxes it picks. Face and movie tracking boxes are not shown.
 - **Photos, aperture, shutter speed and ISO.** The PC takes photos, copies and checks them, and sets aperture, shutter speed and ISO for the session.
-- [2 more features](../projects/om-usb.md#features)
+- [3 more features](../projects/om-usb.md#features)
 
 **How it was tested.** <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/ep7-om-usb-u5f.md) (partial report)
 
@@ -249,7 +249,7 @@ Each address belongs to one exact build and never transfers to another.
 | [USB (PTP) command switch](../reference/ep7-1100.ptp-dispatch.md) | `0x60c45d43` | Hook site | Camera-confirmed |
 | [Card updater task](../reference/ep7-1100.firmup-cli.md) | `0x60c95bab` | Function | Camera-confirmed |
 | [Update file validator](../reference/ep7-1100.update-validator.md) | `0x60c964c1` | Function | Single source |
-| [Section loaded mask](../reference/ep7-1100.loaded-mask.md) | `0xa272e420` | Data | Single source |
+| [Section loaded mask](../reference/ep7-1100.loaded-mask.md) | `0xa272e420` | Data | Corroborated |
 
 </div>
 

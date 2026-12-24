@@ -114,3 +114,27 @@ records:
   detail:
     source_ref: source.tom5.port
     section: boot-section-table-bcs
+- type: reference
+  id: reference.om5-1200.loaded-mask
+  title: Section loaded mask
+  summary: One bit per section, set once that section is in memory (OM-5 1.2).
+  topics:
+  - patching
+  last_reviewed: '2026-12-24'
+  category: data
+  firmware_ids:
+  - firmware.om5-1200
+  address:
+    space: runtime-uncached
+    value: '0xa2693fa0'
+  note: The program has 10 sections, loaded in number order. The lowest bit is section 1. Sections 6 and 7 are compressed,
+    so a simple edit cannot change code there.
+  observations:
+  - method: static-analysis
+    source_ref: source.om-usb.porting
+    project_id: project.om-usb
+    summary: Read from the official firmware file with the loading-order script; not used on this camera.
+  conflicts: []
+  detail:
+    source_ref: source.om-usb.porting
+    section: check-the-loading-order

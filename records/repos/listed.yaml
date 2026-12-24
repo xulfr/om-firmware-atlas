@@ -11,9 +11,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. The repository has no releases.
 - type: repo
   id: repo.adrian3-olympus-e-m10-mark-iii-battery-icon-fix
   full_name: adrian3/olympus-e-m10-mark-iii-battery-icon-fix
@@ -21,9 +21,9 @@ records:
   licences: []
   screening:
     files: true
-    releases: null
-    checked_on: '2026-12-23'
-    basis: DCOLYMP/E1309999.BIN is tracked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: DCOLYMP/E1309999.BIN is tracked. The repository has no releases.
   project_ids:
   - project.em10-iii-battery-icon
 - type: repo
@@ -37,9 +37,10 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
+      judged by name, not opened.
 - type: repo
   id: repo.androidfanman-caduceus-om3
   full_name: androidfanman/caduceus-om3
@@ -51,9 +52,10 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
+      judged by name, not opened.
 - type: repo
   id: repo.atx-fenykl
   full_name: atx/fenykl
@@ -65,9 +67,9 @@ records:
     spdx: MIT
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. The repository has no releases.
 - type: repo
   id: repo.azqeurio-om-c-firmware
   full_name: azqeurio/om-c-firmware
@@ -77,9 +79,10 @@ records:
   licences: []
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
+      judged by name, not opened.
 - type: repo
   id: repo.bk2gf59w5d-ui-em1x-mod
   full_name: bk2gf59w5d-ui/em1x-mod
@@ -91,9 +94,10 @@ records:
     spdx: MIT
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says release attachments hold no firmware BIN, only a builder and patches; release attachments not opened
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says release attachments hold no firmware BIN, only a builder and patches. No release attachment is named
+      like camera firmware; judged by name, not opened.
   watch:
     branches:
     - main
@@ -112,9 +116,9 @@ records:
     spdx: MIT
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says the repository holds no Olympus/OM firmware
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says the repository holds no Olympus/OM firmware. The repository has no releases.
   project_ids:
   - project.om1-color-profiles
 - type: repo
@@ -128,10 +132,10 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
+    releases: false
+    checked_on: '2026-12-24'
     basis: No file with an update-file name in the default branch; release attachments not opened. It keeps a zip of db
-      firmware v0.3.0, which was not opened.
+      firmware v0.3.0, which was not opened. No release attachment is named like camera firmware; judged by name, not opened.
 - type: repo
   id: repo.cfu288-epm2mod
   full_name: cfu288/EPM2Mod
@@ -143,9 +147,10 @@ records:
     spdx: MIT
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
+      judged by name, not opened.
 - type: repo
   id: repo.citymacro-epl2-mod
   full_name: citymacro/epl2-mod
@@ -155,9 +160,10 @@ records:
     spdx: MIT
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says you supply your own stock 1.4 file
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says you supply your own stock 1.4 file. No release attachment is named like camera firmware; judged by
+      name, not opened.
   project_ids:
   - project.epl2-mod
 - type: repo
@@ -169,9 +175,9 @@ records:
     spdx: GPL-3.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: Setup script downloads the official file; no update image among tracked file names
+    releases: false
+    checked_on: '2026-12-24'
+    basis: Setup script downloads the official file; no update image among tracked file names. The repository has no releases.
   project_ids:
   - project.em10-fw
 - type: repo
@@ -183,9 +189,10 @@ records:
     spdx: Apache-2.0
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
   project_ids:
   - project.em10-openfw
 - type: repo
@@ -211,9 +218,10 @@ records:
   licences: []
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
+      judged by name, not opened.
 - type: repo
   id: repo.elenhinan-em1-mft-dual-is
   full_name: elenhinan/em1-mft-dual-is
@@ -223,9 +231,9 @@ records:
   licences: []
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says no vendor firmware binaries are distributed; release attachments not opened
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says no vendor firmware binaries are distributed. The repository has no releases.
   watch:
     branches:
     - main
@@ -244,9 +252,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. The repository has no releases.
 - type: repo
   id: repo.fishcu-oly-fw-analysis
   full_name: fishcu/oly_fw_analysis
@@ -258,9 +266,10 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: true
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. The release notes say the PEN-F ZIP files include patched
+      firmware and a stock restore.
 - type: repo
   id: repo.flatpanda-om-emu
   full_name: flatpanda/om-emu
@@ -272,9 +281,9 @@ records:
     spdx: MIT
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. The repository has no releases.
 - type: repo
   id: repo.hessius-caduceus-em10iv
   full_name: hessius/Caduceus-EM10IV
@@ -286,9 +295,10 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
+      judged by name, not opened.
 - type: repo
   id: repo.holmhaensel-em1-fwmod
   full_name: HolmHaensel/em1-fwmod
@@ -303,9 +313,10 @@ records:
     note: Excluded from the licence; see NOTICE.
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says the repository contains no firmware, only offsets, bytes and a script; release attachments not opened
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says the repository contains no firmware, only offsets, bytes and a script. No release attachment is named
+      like camera firmware; judged by name, not opened.
   watch:
     branches:
     - main
@@ -326,10 +337,10 @@ records:
     spdx: GPL-3.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among tracked file names; README says the app never writes firmware; release attachments not
-      opened
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among tracked file names; README says the app never writes firmware. No release attachment is
+      named like camera firmware; judged by name, not opened.
   watch:
     branches:
     - main
@@ -348,9 +359,9 @@ records:
   licences: []
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. The repository has no releases.
 - type: repo
   id: repo.ilia-pen-ep-mods
   full_name: Ilia/pen-ep-mods
@@ -362,10 +373,10 @@ records:
     spdx: MIT
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: NOTICE.md says no firmware image or built file is in the repo or its history; README says none is published;
-      release attachments not opened
+    releases: false
+    checked_on: '2026-12-24'
+    basis: NOTICE.md says no firmware image or built file is in the repo or its history; README says none is published.
+      No release attachment is named like camera firmware; judged by name, not opened.
   watch:
     branches:
     - main
@@ -384,9 +395,9 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   fork_of:
     full_name: atx/fenykl
     branch: film-recipes
@@ -439,10 +450,10 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says no firmware binaries are distributed; the release script packs an XOR patch; release attachments
-      not opened
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says no firmware binaries are distributed; the release script packs an XOR patch. No release attachment
+      is named like camera firmware; judged by name, not opened.
   watch:
     branches:
     - main
@@ -458,9 +469,10 @@ records:
   licences: []
   screening:
     files: true
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README offers firmware files in Releases, and the tree tracks extracted/E125_v3.7.0_body.bin
+    releases: true
+    checked_on: '2026-12-24'
+    basis: README offers firmware files in Releases, and the tree tracks extracted/E125_v3.7.0_body.bin. Release attachments
+      include full E-M1 Mark II update images such as E125_v3.7.0_FACTORY.BIN.
   project_ids:
   - project.em12-firmware
 - type: repo
@@ -474,10 +486,10 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: Tracked binaries are the author's compiled patches and helpers per README, about 0.6 MB in all; release attachments
-      not opened
+    releases: false
+    checked_on: '2026-12-24'
+    basis: Tracked binaries are the author's compiled patches and helpers per README, about 0.6 MB in all. No release attachment
+      is named like camera firmware; judged by name, not opened.
   watch:
     branches:
     - main
@@ -496,9 +508,9 @@ records:
     spdx: MIT
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. The repository has no releases.
 - type: repo
   id: repo.meghnus-oly-truepic-harness
   full_name: Meghnus/oly-truepic-harness
@@ -510,9 +522,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. The repository has no releases.
 - type: repo
   id: repo.meghnus-om10mi-mods
   full_name: Meghnus/om10mi-mods
@@ -526,9 +538,10 @@ records:
     spdx: CC-BY-NC-SA-4.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
+      judged by name, not opened.
 - type: repo
   id: repo.meukmachine-em10-mk1
   full_name: meukmachine/em10_mk1
@@ -536,9 +549,9 @@ records:
   licences: []
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   project_ids:
   - project.em10-mk1-docs
 - type: repo
@@ -548,9 +561,9 @@ records:
   licences: []
   screening:
     files: true
-    releases: null
-    checked_on: '2026-12-23'
-    basis: Full E1259999.BIN files are tracked under builds/
+    releases: false
+    checked_on: '2026-12-24'
+    basis: Full E1259999.BIN files are tracked under builds/. The repository has no releases.
   project_ids:
   - project.em1-ii-firmware-hack
 - type: repo
@@ -588,9 +601,10 @@ records:
     spdx: CC-BY-4.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
+      judged by name, not opened.
 - type: repo
   id: repo.norcms-tg7-unlocked
   full_name: norcms/tg7-unlocked
@@ -598,9 +612,9 @@ records:
   licences: []
   screening:
     files: true
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README install steps use a tracked ZIP holding E1459999.BIN
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README install steps use a tracked ZIP holding E1459999.BIN. The repository has no releases.
   project_ids:
   - project.tg7-unlocked
 - type: repo
@@ -614,9 +628,10 @@ records:
     spdx: GPL-3.0-or-later
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
+      judged by name, not opened.
 - type: repo
   id: repo.nsud-dev-olympus-firmware-notes
   full_name: nsud-dev/olympus-firmware-notes
@@ -631,9 +646,9 @@ records:
     spdx: MIT
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. The repository has no releases.
 - type: repo
   id: repo.nsud-dev-preflash-mn103
   full_name: nsud-dev/preflash-mn103
@@ -643,9 +658,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says the repository holds no Olympus/OM firmware
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says the repository holds no Olympus/OM firmware. The repository has no releases.
   project_ids:
   - project.preflash-mn103
 - type: repo
@@ -659,9 +674,9 @@ records:
     spdx: GPL-3.0-or-later
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. The repository has no releases.
 - type: repo
   id: repo.r-hg-om-usb
   full_name: r-hg/om-usb
@@ -673,10 +688,10 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says there is no Olympus firmware here; the release workflow packs the PC program; release attachments
-      not opened
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says there is no Olympus firmware here; the release workflow packs the PC program. No release attachment
+      is named like camera firmware; judged by name, not opened.
   watch:
     branches:
     - main
@@ -696,10 +711,10 @@ records:
     spdx: MIT
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says the repo holds byte patches only and lists the release as patch, scripts and ZIP; release attachments
-      not opened
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says the repo holds byte patches only and lists the release as patch, scripts and ZIP. No release attachment
+      is named like camera firmware; judged by name, not opened.
   watch:
     branches:
     - main
@@ -716,9 +731,10 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says the repository holds no Olympus/OM firmware
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says the repository holds no Olympus/OM firmware. No release attachment is named like camera firmware;
+      judged by name, not opened.
   fork_of:
     full_name: androidfanman/caduceus-om3
   project_ids:
@@ -734,10 +750,10 @@ records:
     spdx: MIT
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says nothing from Olympus is in the repo or app; the release guide attaches only the Mac app; release
-      attachments not opened
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says nothing from Olympus is in the repo or app; the release guide attaches only the Mac app. No release
+      attachment is named like camera firmware; judged by name, not opened.
   watch:
     branches:
     - main
@@ -755,9 +771,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README describes research without redistributing Olympus firmware
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README describes research without redistributing Olympus firmware. The repository has no releases.
   project_ids:
   - project.epl3-research
 - type: repo
@@ -771,10 +787,10 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
+    releases: false
+    checked_on: '2026-12-24'
     basis: No file with an update-file name in the default branch; release attachments not opened. It keeps a zip of db
-      firmware v0.3.0, which was not opened.
+      firmware v0.3.0, which was not opened. The repository has no releases.
 - type: repo
   id: repo.waltnara-om3-minigame
   full_name: WaltNara/om3-minigame
@@ -784,9 +800,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says installers are generated locally; no explicit no-firmware statement, release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says installers are generated locally; no explicit no-firmware statement. The repository has no releases.
   project_ids:
   - project.om3-minigame
 - type: repo
@@ -800,9 +816,10 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No file with an update-file name in the default branch; release attachments not opened.
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
+      judged by name, not opened.
 - type: repo
   id: repo.yogihybo-olympus-em5ii-firmware
   full_name: yogihybo/Olympus-EM5ii-Firmware
@@ -814,10 +831,10 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: NOTICE and README say no Olympus firmware is included; the README install downloads only the source ZIP; release
-      attachments not opened
+    releases: false
+    checked_on: '2026-12-24'
+    basis: NOTICE and README say no Olympus firmware is included; the README install downloads only the source ZIP. No release
+      attachment is named like camera firmware; judged by name, not opened.
   watch:
     branches:
     - main

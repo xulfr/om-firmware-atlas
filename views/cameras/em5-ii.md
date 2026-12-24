@@ -22,10 +22,13 @@ Model E118
 
 ## Caduceus for E-M5 Mark II { #caduceus-em5-ii }
 
-**v1.1.2**, 22 Dec 2026 · For official firmware 4.1
+**v1.2.0-alpha.3 (pre-release)**, 23 Dec 2026 · For official firmware 4.1
 { .release-scope }
 
-[Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.1.2)
+A test version. The changelog says every version was flashed and tested on a real E-M5 Mark II, but changing a look while recording a movie was not checked.
+{ .release-warning }
+
+[Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0-alpha.3)
 
 **What you get**
 

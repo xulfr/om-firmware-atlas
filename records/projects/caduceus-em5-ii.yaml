@@ -13,7 +13,7 @@ records:
   - capture
   - display
   - patching
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-24'
   url: https://github.com/yogihybo/Olympus-EM5ii-Firmware
   kind: mod
   camera_ids:
@@ -85,3 +85,14 @@ records:
     status: testing
     themes: [screens, focus-stacking, video]
     source_ref: source.cem5ii.readme
+  - name: Edit a look on the camera
+    status: testing
+    since: v1.2.0-alpha.3
+    summary: Change saturation, grain, glow, white balance shift, tones and tints of a look from its info panel. Changes
+      last until the camera is switched off.
+    camera_ids:
+    - camera.em5-ii
+    themes:
+    - colour-editing
+    - film-looks
+    source_ref: source.cem5ii.changelog

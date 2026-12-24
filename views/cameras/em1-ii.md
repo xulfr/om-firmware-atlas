@@ -144,6 +144,20 @@ Stock update file OLY_E_125_3700_0000_0000.BIN.
 - [EM12 Firmware](../projects/em12-firmware.md#for-em1-ii) · [Repository or project home](https://github.com/jinl1874/em12-firmware)
 - [E-M1 Mark II firmware hack](../projects/em1-ii-firmware-hack.md#for-em1-ii) · [Repository or project home](https://github.com/muen-labs/em1-2-firmware-hack)
 
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### OM-D E-M1 Mark II firmware 3.7: 1 address
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [Section loaded mask](../reference/em1-ii-3700.loaded-mask.md) | `0xa2767afc` | Data | Single source |
+
+</div>
+
 ## Sources and record
 
 - [em1II-final-mod overview and install](../sources/em1iifinal.readme.md)

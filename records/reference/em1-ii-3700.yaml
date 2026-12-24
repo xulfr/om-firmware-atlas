@@ -1,0 +1,25 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.em1-ii-3700.loaded-mask
+  title: Section loaded mask
+  summary: One bit per section, set once that section is in memory (E-M1 II 3.7).
+  topics:
+  - patching
+  last_reviewed: '2026-12-24'
+  category: data
+  firmware_ids:
+  - firmware.em1-ii-3700
+  address:
+    space: runtime-uncached
+    value: '0xa2767afc'
+  note: The program has 9 sections, loaded in number order. The lowest bit is section 1. Section 8 is empty.
+  observations:
+  - method: static-analysis
+    source_ref: source.om-usb.porting
+    project_id: project.om-usb
+    summary: Read from the official firmware file with the loading-order script; not used on this camera.
+  conflicts: []
+  detail:
+    source_ref: source.om-usb.porting
+    section: check-the-loading-order

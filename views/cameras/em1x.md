@@ -124,6 +124,20 @@ Stock E-M1X 2.4 firmware referenced in subject-detection benchmarks and dual-SoC
 - [db firmware / om-c-firmware](../projects/db-firmware.md#for-em1x) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
 - [E-M1X Stage13](../projects/em1x-stage13.md#for-em1x) · [Repository or project home](https://github.com/bk2gf59w5d-ui/em1x-mod)
 
+## Named addresses { #address-list }
+
+Each address belongs to one exact build and never transfers to another.
+
+<div id="addresses" class="stack-table" markdown="1">
+
+### OM-D E-M1X firmware 2.4: 1 address
+
+| Name | Address | Kind | Status |
+|---|---|---|---|
+| [Section loaded mask](../reference/em1x-2400.loaded-mask.md) | `0xa28bd8f8` | Data | Single source |
+
+</div>
+
 ## Sources and record
 
 - [Subject detection research](../sources/em5n.subject-detection.md)

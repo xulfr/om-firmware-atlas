@@ -23,6 +23,7 @@ Releases, test results and research notes, by the date each was published or, fo
 | 23 Dec | [3 pages read from sympho-ru/olympus-e-pl3-research](https://github.com/sympho-ru/olympus-e-pl3-research)<br>E-PL3 firmware map; E-PL3 open research questions; E-PL3 firmware research overview | Research notes |  |
 | 23 Dec | [3 pages read from superhighfives/mark-one](https://github.com/superhighfives/mark-one)<br>Mark One firmware builder; Mark One technical notes; Mark One overview | Research notes |  |
 | 23 Dec | [OMKit v0.4.0](https://github.com/necrostaz/omkit/releases/tag/v0.4.0)<br>A Color filter and its Level for black and white film looks, and favourite presets. | Release | OM-5 Mark II |
+| 23 Dec | [Caduceus for E-M5 Mark II v1.2.0-alpha.3](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0-alpha.3)<br>Change a look on the camera: saturation, grain, glow, white balance shift, tones and tints. Changes last until the camera is switched off. | Release | OM-D E-M5 Mark II |
 | 23 Dec | [3 pages read from nsud-dev/preflash-mn103](https://github.com/nsud-dev/preflash-mn103)<br>preflash-mn103 checks; Choosing a hook site; preflash-mn103 overview | Research notes |  |
 | 23 Dec | [33 pages read from nsud-dev/olympus-firmware-notes](https://github.com/nsud-dev/olympus-firmware-notes)<br>AF subject, face and eye detection; ARM co-processor; Autofocus and tracking AF; and 30 more | Research notes |  |
 | 23 Dec | [8 pages read from necrostaz/omkit](https://github.com/necrostaz/omkit)<br>OMKit architecture; OMKit changelog; CREATPRF module; and 5 more | Research notes |  |
@@ -54,7 +55,7 @@ Releases, test results and research notes, by the date each was published or, fo
 | 20 Dec | [em1II-final-mod v2.0](https://github.com/Rezurmas/em1ii-final-mod/releases/tag/v2.0)<br>9 hour movie limit | Release | OM-D E-M1 Mark II |
 | 19 Dec | [om-usb v1.0](https://github.com/r-hg/om-usb/releases/tag/v1.0)<br>First release, firmware build U5f, for the PEN E-P7 on firmware 1.1. | Release | PEN E-P7 |
 | 19 Dec | [EPL2 Mod v0.1.0-beta.3](https://github.com/citymacro/epl2-mod/releases/tag/v0.1.0-beta.3)<br>Edition B is the same file as beta 2 | Release | PEN E-PL2 |
-| 19 Dec | [7 pages read from r-hg/om-usb](https://github.com/r-hg/om-usb)<br>om-usb camera test record; om-usb automation guide; om-usb user guide; and 4 more | Research notes |  |
+| 19 Dec | [5 pages read from r-hg/om-usb](https://github.com/r-hg/om-usb)<br>om-usb camera test record; om-usb automation guide; om-usb user guide; and 2 more | Research notes |  |
 | 19 Dec | [E-P7 om-usb 1.0 (U5f): camera and automation tests](evidence/ep7-om-usb-u5f.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-P7 |
 | 19 Dec | [E-P7 om-usb test builds U5a to U5e: session, live view and recovery](evidence/ep7-om-usb-u5-test-builds.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-P7 |
 | 18 Dec | [EM12 Firmware v1.5.2](https://github.com/jinl1874/em12-firmware/releases/tag/v1.5.2)<br>Digital crop from 1.2x to 2x on a button | Release | OM-D E-M1 Mark II |
@@ -181,6 +182,7 @@ Releases, test results and research notes, by the date each was published or, fo
 | 20 Nov | [E-M10 om10mi-mods: RAW white balance in Lightroom Classic (user report)](evidence/em10-raw-wb-lightroom.md)<br><span class="mark mark-other"></span> Camera test · inconclusive | Test result | OM-D E-M10 (Mark I) |
 | 20 Nov | [E-M10 Mark II fenykl settings tab: maintainer's camera](evidence/em10-ii-fenykl-settings-tab.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M10 Mark II |
 | 20 Nov | [E-M10 Mark II fenykl loader: maintainer's camera](evidence/em10-ii-fenykl-loader-current.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-D E-M10 Mark II |
+| 19 Nov | [OM Startrack v0.1.0](https://github.com/kingoflolz/om-startrack/releases/tag/v0.1.0)<br>The Android app that works out the star positions. The camera firmware is built separately, from the official file, with a script in the repository. | Release | OM-1, OM-1 Mark II |
 | 19 Nov | [EPM2Mod v2026.11.19-rc.3](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.19-rc.3)<br>Shooting information kept on the level gauge screen. | Release | PEN E-PM2 |
 | 19 Nov | [Caduceus for OM-3 v0.40.1](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40.1)<br>Medium and Coarse grain use rounder clumps with fewer repeated patterns. | Release | OM-3 |
 | 19 Nov | [Caduceus for OM-3 v0.40-beta3](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.40-beta3)<br>Fixes missed quick single shots with debug logging, speeds up Halation and fixes new film sets in custom modes. | Release | OM-3 |

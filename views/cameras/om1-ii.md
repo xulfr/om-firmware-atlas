@@ -10,21 +10,36 @@ Model E146
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
-## In development { #in-development }
+**[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
+{ .install-note }
 
-### OM Startrack { #om-startrack }
+- **Check the model.** These mods are for the OM-1 Mark II only. The [OM-1](om1.md) is a different camera.
 
-Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
+
+<section class="model-panel" markdown="1">
+
+## OM Startrack { #om-startrack }
+
+**v0.1.0**, 19 Nov 2026
+{ .release-scope }
+
+The project calls this a snapshot of a side project with no support, and warns that the firmware could permanently damage the camera.
+{ .release-warning }
+
+[Read release notes](https://github.com/kingoflolz/om-startrack/releases/tag/v0.1.0) · No separate install guide is recorded. Look for instructions in the release notes.
+
+**How it was tested.** No camera test recorded for this release.
 
 [Full project details](../projects/om-startrack.md#for-om1-ii)
 
+</section>
 
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
 - [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-1+Mark+II+%C2%B7+stock+firmware%3A+), whether it worked or not.
 
 </section>
 

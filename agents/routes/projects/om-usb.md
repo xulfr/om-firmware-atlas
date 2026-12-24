@@ -8,9 +8,9 @@ Controls a PEN E-P7 from a Windows PC over USB while the camera keeps working, w
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om-usb.yaml](../../../records/projects/om-usb.yaml) | Project scope, related work and contribution destination | 4,957 | ~1,240 |
+| [om-usb.yaml](../../../records/projects/om-usb.yaml) | Project scope, related work and contribution destination | 5,320 | ~1,330 |
 | [om-usb.yaml](../../../records/releases/om-usb.yaml) | Releases, newest first, with install details and warnings | 1,022 | ~256 |
-| [om-usb.yaml](../../../records/sources/om-usb.yaml) | Find the relevant source/observation ID; use bounded reads | 2,820 | ~705 |
+| [om-usb.yaml](../../../records/sources/om-usb.yaml) | Find the relevant source/observation ID; use bounded reads | 2,951 | ~738 |
 | [om-usb.yaml](../../../records/evidence/om-usb.yaml) | Find the relevant source/observation ID; use bounded reads | 3,954 | ~989 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

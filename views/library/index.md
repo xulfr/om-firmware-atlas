@@ -505,10 +505,10 @@ Everything the Atlas cites, at the version it read.
 | [om-usb automation guide](../sources/om-usb.automation.md) | r-hg/om-usb | 19 Dec 2026 |
 | [om-usb camera test record](../sources/om-usb.acceptance.md) | r-hg/om-usb | 19 Dec 2026 |
 | [om-usb overview](../sources/om-usb.readme.md) | r-hg/om-usb | 19 Dec 2026 |
-| [om-usb porting guide](../sources/om-usb.porting.md) | r-hg/om-usb | 19 Dec 2026 |
+| [om-usb porting guide](../sources/om-usb.porting.md) | r-hg/om-usb | 24 Dec 2026 |
 | [om-usb USB protocol 2](../sources/om-usb.protocol.md) | r-hg/om-usb | 19 Dec 2026 |
 | [om-usb user guide](../sources/om-usb.guide.md) | r-hg/om-usb | 19 Dec 2026 |
-| [om-usb with other E-P7 mods](../sources/om-usb.integration.md) | r-hg/om-usb | 19 Dec 2026 |
+| [om-usb with other E-P7 mods](../sources/om-usb.integration.md) | r-hg/om-usb | 24 Dec 2026 |
 | [em1II-final-mod overview and install](../sources/em1iifinal.readme.md) | Rezurmas/em1ii-final-mod | 23 Dec 2026 |
 | [Nostalgia-OM on the PEN E-P1](../sources/nostalgia-om.ep1.md) | SengokuCola/Nostalgia-OM | 23 Dec 2026 |
 | [Nostalgia-OM overview and install](../sources/nostalgia-om.readme.md) | SengokuCola/Nostalgia-OM | 23 Dec 2026 |

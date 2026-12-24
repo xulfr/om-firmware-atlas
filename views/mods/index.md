@@ -96,7 +96,7 @@ Latest: v0.4.0, 23 Dec 2026
 
 <div class="project-card" data-filter-item data-camera="OM-D E-M5 Mark II" markdown="1">
 
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks on Color Creator</li><li>Preset MF</li><li>Focus distance bar</li><li>Screenshot button</li><li>Custom Features menu</li></ul></div></div>
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks on Color Creator</li><li>Preset MF</li><li>Focus distance bar</li><li>Screenshot button</li><li>Custom Features menu</li><li>Edit a look on the camera</li></ul></div></div>
 
 [Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md){ .card-title }
 
@@ -105,7 +105,7 @@ Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark 
 For: OM-D E-M5 Mark II
 { .card-cameras }
 
-Latest: v1.1.2, 22 Dec 2026
+Latest: v1.2.0-alpha.3 (pre-release), 23 Dec 2026
 { .card-meta }
 
 </div>
@@ -176,7 +176,7 @@ Latest: mod-builder-1.38, 20 Dec 2026
 
 <div class="project-card" data-filter-item data-camera="PEN E-P7" markdown="1">
 
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Buttons, dials and menus from the PC</li><li>Live view, screens and focus boxes on the PC</li><li>Photos, aperture, shutter speed and ISO</li><li>Scripts, command line and local web interface</li><li>Simulator</li><li>Merging with other E-P7 mods</li></ul><p>and 1 more</p></div></div>
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Buttons, dials and menus from the PC</li><li>Live view, screens and focus boxes on the PC</li><li>Photos, aperture, shutter speed and ISO</li><li>Scripts, command line and local web interface</li><li>Simulator</li><li>Merging with other E-P7 mods</li></ul><p>and 2 more</p></div></div>
 
 [om-usb](../projects/om-usb.md){ .card-title }
 
@@ -398,6 +398,22 @@ Latest: 1.0.9, 22 Nov 2026
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="OM-1|OM-1 Mark II" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Star tracking</li></ul></div></div>
+
+[OM Startrack](../projects/om-startrack.md){ .card-title }
+
+Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
+
+For: OM-1, OM-1 Mark II
+{ .card-cameras }
+
+Latest: v0.1.0, 19 Nov 2026
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="OM-D E-M10 Mark II" markdown="1">
 
 ![The E-M10 Mark II live-view INFO screen with labelled additions, battery 86 %, focus meter bar, PRE tag, focus distance 27.0 cm and depth of field 6 mm, on a photo with red and blue swapped](../../docs/assets/projects/fenykl/main-info-screen.jpg)
@@ -521,22 +537,6 @@ No release yet
 A colour wheel and wide photo shapes for the original OM-1.
 
 For: OM-1
-{ .card-cameras }
-
-No release yet
-{ .card-meta }
-
-</div>
-
-<div class="project-card" data-filter-item data-camera="OM-1|OM-1 Mark II" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Star tracking</li></ul></div></div>
-
-[OM Startrack](../projects/om-startrack.md){ .card-title }
-
-Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
-
-For: OM-1, OM-1 Mark II
 { .card-cameras }
 
 No release yet

@@ -63,7 +63,7 @@ records:
   topics:
   - platform
   - patching
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-24'
   category: data
   firmware_ids:
   - firmware.em5-iii-1700
@@ -81,6 +81,10 @@ records:
     source_ref: source.em5n.boot
     project_id: project.em5-iii-notes
     summary: Guards that test the bit before jumping into a later section boot reliably.
+  - method: static-analysis
+    source_ref: source.om-usb.porting
+    project_id: project.om-usb
+    summary: Read the loaded word 0xa26565c4 and ten sections from the firmware file with its loading-order script.
   conflicts: []
   detail:
     source_ref: source.em5n.boot

@@ -1,6 +1,22 @@
 schema_version: 1
 records:
 - type: release
+  id: release.caduceus-em5-ii.v1.2.0-alpha.3
+  project_id: project.caduceus-em5-ii
+  tag: v1.2.0-alpha.3
+  title: 1.2.0-alpha.3 (test version)
+  date: '2026-12-23'
+  prerelease: true
+  camera_ids:
+  - camera.em5-ii
+  highlights:
+  - 'Change a look on the camera: saturation, grain, glow, white balance shift, tones and tints. Changes last until the
+    camera is switched off.'
+  - An info panel for the selected look on the Color Creator wheel, and a new Custom Features tab in the menu.
+  warning: A test version. The changelog says every version was flashed and tested on a real E-M5 Mark II, but changing
+    a look while recording a movie was not checked.
+  source_ref: source.cem5ii.changelog
+- type: release
   id: release.caduceus-em5-ii.v1.1.2
   project_id: project.caduceus-em5-ii
   tag: v1.1.2

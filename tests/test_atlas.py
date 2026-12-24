@@ -493,6 +493,8 @@ class AtlasTests(unittest.TestCase):
         fresh, gone = new_and_gone(project, repo, now)
         self.assertEqual([r["tag"] for r in fresh], ["v9.9"])
         self.assertEqual(gone, [recorded[0]["tag"]])
+        tagged = dict(tags=[dict(name=r["tag"], date=r["date"]) for r in recorded], releases_read=True, releases=[])
+        self.assertEqual(new_and_gone(project, repo, tagged), ([], []), "a project that only tags its versions")
         project["releases"][0]["removed_upstream"] = "2099-01-01"
         self.assertEqual(new_and_gone(project, repo, now)[1], [])
         with tempfile.TemporaryDirectory() as directory:

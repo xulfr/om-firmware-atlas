@@ -10,9 +10,9 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -35,9 +35,10 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -61,9 +62,10 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -87,9 +89,10 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -112,9 +115,9 @@ records:
     spdx: GPL-3.0
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -141,9 +144,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -169,9 +172,9 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -198,9 +201,10 @@ records:
     spdx: GPL-3.0
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -227,9 +231,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -255,9 +259,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -281,9 +285,10 @@ records:
   licences: []
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -306,9 +311,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: Commit note says firmware images were never committed
+    releases: false
+    checked_on: '2026-12-24'
+    basis: Commit note says firmware images were never committed. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -333,9 +338,9 @@ records:
   licences: []
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -360,9 +365,10 @@ records:
     spdx: GPL-2.0
   screening:
     files: true
-    releases: null
-    checked_on: '2026-12-23'
-    basis: Tracks full firmware images, including one named stock-original
+    releases: false
+    checked_on: '2026-12-24'
+    basis: Tracks full firmware images, including one named stock-original. No release attachment is named like camera firmware;
+      judged by name, not opened.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -385,9 +391,9 @@ records:
   licences: []
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says the repository holds no Olympus/OM firmware
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says the repository holds no Olympus/OM firmware. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -411,9 +417,9 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -438,9 +444,9 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -464,9 +470,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -493,9 +499,9 @@ records:
     spdx: MIT
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -518,9 +524,9 @@ records:
   licences: []
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says no firmware files are hosted
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says no firmware files are hosted. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -542,9 +548,9 @@ records:
   licences: []
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -570,9 +576,9 @@ records:
   licences: []
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -599,9 +605,9 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -628,9 +634,9 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -657,9 +663,9 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -684,9 +690,9 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says you need your own stock file; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says you need your own stock file. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -711,9 +717,10 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -738,9 +745,10 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -761,9 +769,9 @@ records:
   licences: []
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -811,9 +819,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -841,9 +849,9 @@ records:
     spdx: CC-BY-SA-4.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says the repository holds no Olympus/OM firmware
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says the repository holds no Olympus/OM firmware. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -867,9 +875,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -891,9 +899,9 @@ records:
   licences: []
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says Markdown commentary only
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says Markdown commentary only. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -917,9 +925,9 @@ records:
     spdx: CC0-1.0
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -942,9 +950,9 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -970,9 +978,9 @@ records:
   licences: []
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -997,9 +1005,10 @@ records:
     spdx: GPL-3.0
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -1022,9 +1031,10 @@ records:
     spdx: LicenseRef-proprietary
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -1048,9 +1058,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -1075,9 +1085,10 @@ records:
   licences: []
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked; script downloads the official file
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names; release downloads not checked; script downloads the official file.
+      The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -1102,9 +1113,9 @@ records:
     spdx: GPL-3.0
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -1126,9 +1137,9 @@ records:
   licences: []
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -1152,9 +1163,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -1181,9 +1192,9 @@ records:
     spdx: Apache-2.0
   screening:
     files: false
-    releases: null
-    checked_on: '2026-12-23'
-    basis: README says the repository holds no Olympus/OM firmware
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says the repository holds no Olympus/OM firmware. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search
@@ -1208,9 +1219,9 @@ records:
     spdx: MIT
   screening:
     files: null
-    releases: null
-    checked_on: '2026-12-23'
-    basis: No update image among the tracked file names; release downloads not checked
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
   found:
     date: '2026-12-23'
     via: GitHub search

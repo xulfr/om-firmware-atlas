@@ -151,7 +151,8 @@ def new_and_gone(project, repo, now):
     newest = max((row["date"] for row in recorded), default="")
     live = {tag["name"] for tag in now["tags"] if not tag.get("gone_since")}
     if now.get("releases_read"):
-        candidates, live = now["releases"], {row["tag"] for row in now["releases"]}
+        # A project that publishes no releases at all is recorded by its tags, which stay the thing to watch.
+        candidates, live = now["releases"], {row["tag"] for row in now["releases"]} or live
     elif recorded:  # without the API a tag may be a draft or a checkpoint, so it is only a hint
         candidates = [dict(tag=tag["name"], date=tag["date"], prerelease=None) for tag in now["tags"] if not tag.get("gone_since")]
     else:

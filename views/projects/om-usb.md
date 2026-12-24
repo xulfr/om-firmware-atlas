@@ -23,7 +23,7 @@ PC control of a PEN E-P7 over USB, by hand, by script or with an AI assistant.
 **Type:** mod · **Cameras:** [PEN E-P7](#for-ep7) · **Latest release:** [v1.0](https://github.com/r-hg/om-usb/releases/tag/v1.0), 19 Dec 2026 · **Maintained by** [r-hg](https://github.com/r-hg)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Buttons, dials and menus from the PC</li><li>Live view, screens and focus boxes on the PC</li><li>Photos, aperture, shutter speed and ISO</li><li>Scripts, command line and local web interface</li><li>Simulator</li><li>Merging with other E-P7 mods</li></ul><p>and 1 more</p></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Buttons, dials and menus from the PC</li><li>Live view, screens and focus boxes on the PC</li><li>Photos, aperture, shutter speed and ISO</li><li>Scripts, command line and local web interface</li><li>Simulator</li><li>Merging with other E-P7 mods</li></ul><p>and 2 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -46,7 +46,7 @@ The README credits Caduceus for the E-P7 for four edits (15 bytes) and routine n
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 7 features, including Buttons, dials and menus from the PC, Live view, screens and focus boxes on the PC and Photos, aperture, shutter speed and ISO.
+**For this camera:** 8 features, including Buttons, dials and menus from the PC, Live view, screens and focus boxes on the PC and Photos, aperture, shutter speed and ISO.
 { .card-for }
 
 **Get it:** [v1.0](https://github.com/r-hg/om-usb/releases/tag/v1.0), 19 Dec 2026 · [Install guide](https://github.com/r-hg/om-usb/blob/418933a2fd43934cf792e99baaefdc87105eb316/docs/GUIDE.md)
@@ -147,6 +147,18 @@ Planned for 1.1. In 1.0 a person turns the mode dial, and every update needs a f
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Loading-order check** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-loading-order-check }
+
+A script that lists every jump in a changed firmware file into a section that may not be loaded yet, for six cameras. It finds the fault that restarted one of the project's own builds. A clean result is not a camera test.
+
+[PEN E-P7](../cameras/ep7.md)
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
@@ -193,4 +205,4 @@ First release, 1.0 (firmware build U5f), on 2026-12-19 for the E-P7 on firmware 
 - [om-usb automation guide](../sources/om-usb.automation.md)
 - [om-usb 1.0 release notes](../sources/om-usb.v10.md)
 
-[Canonical record](../../records/projects/om-usb.yaml) · Last reviewed 19 Dec 2026.
+[Canonical record](../../records/projects/om-usb.yaml) · Last reviewed 24 Dec 2026.

@@ -157,7 +157,7 @@ Each address belongs to one exact build and never transfers to another.
 
 <div id="addresses" class="stack-table" markdown="1">
 
-### OM-5 firmware 1.2: 4 addresses
+### OM-5 firmware 1.2: 5 addresses
 
 | Name | Address | Kind | Status |
 |---|---|---|---|
@@ -165,6 +165,7 @@ Each address belongs to one exact build and never transfers to another.
 | [Half-press (S1) event hook site, OM-5 1.2](../reference/om5-1200.s1-hook.md) | `0x602ed768` | Hook site | Camera-confirmed |
 | [Section 1 loaded tail, OM-5 1.2](../reference/om5-1200.section-1-loaded-tail.md) | `0x605a76c8` | Free space | Camera-confirmed |
 | [Section 8 loaded tail, OM-5 1.2](../reference/om5-1200.section-8-loaded-tail.md) | `0x615e9848` | Free space | Camera-confirmed |
+| [Section loaded mask](../reference/om5-1200.loaded-mask.md) | `0xa2693fa0` | Data | Single source |
 
 </div>
 

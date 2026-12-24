@@ -85,7 +85,7 @@ E143
 
 E143: the original OM-1, with a colour wheel and wide photo shapes that are partly tested, and an experimental star tracker, all for firmware 1.9.
 
-2 mods or ports, none released yet
+2 mods or ports, 1 with a release
 { .card-meta }
 
 </div>
@@ -99,7 +99,7 @@ E146
 
 E146: TruePic X platform comparisons, emulator coverage and Discord firmware research leads, and an experimental star tracker for 1.3.
 
-1 mod or port, none released yet
+1 mod or port, 1 with a release
 { .card-meta }
 
 </div>
@@ -486,6 +486,18 @@ A Color filter and its Level for black and white film looks, and favourite prese
 
 <div class="release-item" markdown="1">
 
+**OM-D E-M5 Mark II**
+{ .release-model }
+
+[Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md) · [v1.2.0-alpha.3](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0-alpha.3) · 23 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
+{ .release-head }
+
+Change a look on the camera: saturation, grain, glow, white balance shift, tones and tints. Changes last until the camera is switched off.
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **OM-5 Mark II**
 { .release-model }
 
@@ -493,18 +505,6 @@ A Color filter and its Level for black and white film looks, and favourite prese
 { .release-head }
 
 Studio, a recipe editor on the camera, on OMKit's loader and run from the SD card.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-D E-M5 Mark II**
-{ .release-model }
-
-[Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md) · [v1.1.2](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.1.2) · 22 Dec 2026
-{ .release-head }
-
-Preset MF works with the Panasonic 12-32mm
 
 </div>
 

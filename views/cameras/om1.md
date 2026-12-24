@@ -10,7 +10,7 @@ Model E143
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [In development](#in-development)
+On this page: [OM Startrack](#om-startrack) · [In development](#in-development)
 { .page-jumps }
 
 
@@ -20,7 +20,24 @@ On this page: [In development](#in-development)
 - **Check the model.** These mods are for the OM-1 only. The [OM-1 Mark II](om1-ii.md) is a different camera.
 - **Check the firmware.** The mods below start from official firmware 1.9. Your camera's settings show its version.
 
-No firmware release is published for this camera yet. [See what is being worked on](#in-development).
+
+<section class="model-panel" markdown="1">
+
+## OM Startrack { #om-startrack }
+
+**v0.1.0**, 19 Nov 2026
+{ .release-scope }
+
+The project calls this a snapshot of a side project with no support, and warns that the firmware could permanently damage the camera.
+{ .release-warning }
+
+[Read release notes](https://github.com/kingoflolz/om-startrack/releases/tag/v0.1.0) · No separate install guide is recorded. Look for instructions in the release notes.
+
+**How it was tested.** No camera test recorded for this release.
+
+[Full project details](../projects/om-startrack.md#for-om1)
+
+</section>
 
 ## In development { #in-development }
 
@@ -44,17 +61,12 @@ No release is published, so you build this yourself.
 
 [Full project details](../projects/om1-color-profiles.md#for-om1)
 
-### OM Startrack { #om-startrack }
-
-Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
-
-[Full project details](../projects/om-startrack.md#for-om1)
-
 
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
 - [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-1+%C2%B7+stock+firmware%3A+), whether it worked or not.
 
 </section>
 

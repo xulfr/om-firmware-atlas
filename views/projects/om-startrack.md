@@ -15,7 +15,7 @@ Star tracking with the camera's own stabiliser, for the OM-1 and OM-1 Mark II.
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-1](#for-om1), [OM-1 Mark II](#for-om1-ii) · **Maintained by** [kingoflolz](https://github.com/kingoflolz)
+**Type:** mod · **Cameras:** [OM-1](#for-om1), [OM-1 Mark II](#for-om1-ii) · **Latest release:** [v0.1.0](https://github.com/kingoflolz/om-startrack/releases/tag/v0.1.0), 19 Nov 2026 · **Maintained by** [kingoflolz](https://github.com/kingoflolz)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Star tracking</li></ul></div></div>
@@ -37,10 +37,12 @@ The README warns that this firmware could permanently brick the camera or damage
 
 ### OM-1 { #for-om1 }
 
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
 **For this camera:** Listed for this camera: Star tracking (research).
 { .card-for }
 
-**Get it:** No release for this camera yet.
+**Get it:** [v0.1.0](https://github.com/kingoflolz/om-startrack/releases/tag/v0.1.0), 19 Nov 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/om1.md) · [Research and tests](../cameras/om1.md#research)
@@ -51,10 +53,12 @@ The README warns that this firmware could permanently brick the camera or damage
 
 ### OM-1 Mark II { #for-om1-ii }
 
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
 **For this camera:** Listed for this camera: Star tracking (research).
 { .card-for }
 
-**Get it:** No release for this camera yet.
+**Get it:** [v0.1.0](https://github.com/kingoflolz/om-startrack/releases/tag/v0.1.0), 19 Nov 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/om1-ii.md) · [Research and tests](../cameras/om1-ii.md#research)
@@ -82,6 +86,24 @@ Moves the stabilised sensor to follow the stars, using star positions solved on 
 
 </div>
 
+## Latest release { #releases }
+
+<div class="release-item" markdown="1">
+
+**[OM Startrack v0.1.0](https://github.com/kingoflolz/om-startrack/releases/tag/v0.1.0)** · 19 Nov 2026
+{ .release-head }
+
+- The Android app that works out the star positions. The camera firmware is built separately, from the official file, with a script in the repository.
+
+The project calls this a snapshot of a side project with no support, and warns that the firmware could permanently damage the camera.
+{ .release-warning }
+
+OM-1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-1+%C2%B7+stock+firmware%3A+&package=OM+Startrack+%C2%B7+v0.1.0) · OM-1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-1+Mark+II+%C2%B7+stock+firmware%3A+&package=OM+Startrack+%C2%B7+v0.1.0)
+{ .release-scope }
+
+</div>
+
+
 ## Status and open questions { #research-notes }
 
 The author reports testing the generated firmware on their own cameras. The code is described as AI generated. v0.1.0 (2026-11-18) is the only tag.
@@ -100,4 +122,4 @@ The author reports testing the generated firmware on their own cameras. The code
 - [OM Startrack overview](../sources/startrack.readme.md)
 - [OM Startrack supported firmware](../sources/startrack.targets.md)
 
-[Canonical record](../../records/projects/om-startrack.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/om-startrack.yaml) · Last reviewed 24 Dec 2026.
