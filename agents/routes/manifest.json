@@ -151,8 +151,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/epl8.yaml": {
-      "approx_tokens": 122,
-      "bytes": 485,
+      "approx_tokens": 141,
+      "bytes": 564,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/epl9.yaml": {
@@ -338,6 +338,11 @@
     "records/community/venues.yaml": {
       "approx_tokens": 679,
       "bytes": 2714,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/evidence/asclepius.yaml": {
+      "approx_tokens": 882,
+      "bytes": 3527,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/evidence/caduceus-em10-iv.yaml": {
@@ -553,6 +558,11 @@
     "records/firmware/tg7/tg7-1103.yaml": {
       "approx_tokens": 135,
       "bytes": 540,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/projects/asclepius.yaml": {
+      "approx_tokens": 834,
+      "bytes": 3336,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/caduceus-em1-ii.yaml": {
@@ -965,6 +975,11 @@
       "bytes": 2301,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/releases/asclepius.yaml": {
+      "approx_tokens": 166,
+      "bytes": 664,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/releases/caduceus-em10-iv.yaml": {
       "approx_tokens": 2318,
       "bytes": 9271,
@@ -1158,6 +1173,11 @@
     "records/releases/pen-ep-mods.yaml": {
       "approx_tokens": 135,
       "bytes": 539,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/sources/asclepius.yaml": {
+      "approx_tokens": 313,
+      "bytes": 1249,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/caduceus-discord.yaml": {

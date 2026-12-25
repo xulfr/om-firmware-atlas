@@ -1,0 +1,75 @@
+schema_version: 1
+records:
+- type: evidence
+  id: evidence.asclepius-v01-epl8-author-test
+  title: 'Asclepius v0.1 on the PEN E-PL8: the author''s camera test passes'
+  summary: The author reports that the v0.1 build worked on one E-PL8 on 1.1, with no faults seen in what was tried.
+  source_refs:
+  - source.asclepius.testing
+  topics:
+  - colour
+  - patching
+  last_reviewed: '2026-12-25'
+  camera_id: camera.epl8
+  firmware_id: firmware.epl8-1100
+  project_id: project.asclepius
+  mod_build: v0.1
+  method: physical-camera
+  provenance: firsthand-tester-report
+  identity_level: reported-hash
+  package_sha256: d27cf9da189e5d2fe25df524bf22e1025e049dfb1025646179b11b6b02f58d52
+  expected_package_sha256: d27cf9da189e5d2fe25df524bf22e1025e049dfb1025646179b11b6b02f58d52
+  outcome: reported-pass
+  quality: partial
+  reported_on: '2026-12-25'
+  tested_on: '2026-12-24'
+  procedure: The author flashed the build and used it on the camera with the diagnostic log set to Verbose, then checked two
+    logs.
+  coverage:
+  - Photos in Natural, Monotone, an art filter and the looks Warm Chrome and Punch Mono; all 15 looks selected in turn.
+  - Contrast, tints, Blacks, Whites, Base Curve, H/S/L colours and Channel Swap used for photos.
+  - Settings kept across the mode dial and a power cycle; a Myset recall.
+  - RAW Data Edit previews and a saved file with another look.
+  limitations:
+  - One camera, tested by the author. Not an Atlas test.
+  - Grain, Pseudo-Halation, the wheel on a button, video and going back to stock were not part of this test.
+  assumptions:
+  - The test was run just before the release, on a build with the same SHA-256 as v0.1.
+- type: evidence
+  id: evidence.asclepius-dev-builds-epl8-author-tests
+  title: 'Asclepius development builds on the PEN E-PL8: the author''s feature tests'
+  summary: The author reports camera tests of features now in v0.1, run on earlier development builds as each was made.
+  source_refs:
+  - source.asclepius.testing
+  topics:
+  - colour
+  - patching
+  last_reviewed: '2026-12-25'
+  camera_id: camera.epl8
+  firmware_id: firmware.epl8-1100
+  project_id: project.asclepius
+  mod_build: development builds before v0.1 (7 to 24 December 2026)
+  method: physical-camera
+  provenance: firsthand-tester-report
+  identity_level: not-applicable
+  package_sha256: null
+  expected_package_sha256: null
+  outcome: reported-pass
+  quality: partial
+  reported_on: '2026-12-25'
+  tested_on: '2026-12-24'
+  procedure: Each feature was tried on the camera when it was built. The results are joined here with repeats removed.
+  coverage:
+  - All 15 looks, contrast, per-look settings across power-off, the mode dial and Mysets, and a changed slot.
+  - Filter and toning strength, split toning, Blacks, Whites, Base Curve and Channel Swap.
+  - The H/S/L Wheel from the look page, the Super Control Panel, Live Control and a button.
+  - Grain and Pseudo-Halation from ISO 200 to 12800, with other picture sizes and bursts.
+  - RAW Data Edit, and the look name in files and playback.
+  - The one-time reset of look settings after flashing, on a build made before the tint and H/S/L settings.
+  limitations:
+  - These builds are not the v0.1 file, and the code that applies the looks was rewritten before v0.1.
+  - One camera, tested by the author. Not an Atlas test.
+  - Going back to stock from a modified build is not recorded as tested.
+  assumptions:
+  - The features carry over to v0.1, though not all were tried again on it.
+  - The date given is that of the latest of these tests.

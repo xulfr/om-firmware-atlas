@@ -1,0 +1,37 @@
+schema_version: 1
+records:
+- type: source
+  id: source.asclepius.readme
+  title: Asclepius overview and features
+  summary: Looks, features, credits and licences.
+  source_kind: github-file
+  repo_id: repo.clockworkidiot-asclepius-e-pl8
+  path: README.md
+  commit: e9cad2ececf4e522abd6a36e17d9a1d1084b361c
+  last_reviewed: '2026-12-25'
+- type: source
+  id: source.asclepius.install
+  title: Asclepius install guide
+  summary: Requirements, stock file hash, build, flashing and going back.
+  source_kind: github-file
+  repo_id: repo.clockworkidiot-asclepius-e-pl8
+  path: docs/INSTALL.md
+  commit: e9cad2ececf4e522abd6a36e17d9a1d1084b361c
+  last_reviewed: '2026-12-25'
+- type: source
+  id: source.asclepius.release-v01
+  title: Asclepius v0.1 release
+  summary: First public release.
+  source_kind: github-release
+  repo_id: repo.clockworkidiot-asclepius-e-pl8
+  tag: v0.1
+  last_reviewed: '2026-12-25'
+- type: source
+  id: source.asclepius.testing
+  title: Asclepius camera test record
+  summary: What the author tried on the camera with the v0.1 build, and the result.
+  source_kind: github-file
+  repo_id: repo.clockworkidiot-asclepius-e-pl8
+  path: docs/TESTING.md
+  commit: a41b22cd624216a4f09e9182839d4c7565d1650e
+  last_reviewed: '2026-12-25'

@@ -19,6 +19,10 @@ Releases, test results and research notes, by the date each was published or, fo
 
 | Date | What | Kind | Camera |
 |---|---|---|---|
+| 25 Dec | [Asclepius v0.1](https://github.com/ClockworkIdiot/Asclepius_E-PL8/releases/tag/v0.1)<br>15 film looks, seven black and white and eight colour, beside the stock Picture Modes. | Release | PEN E-PL8 |
+| 25 Dec | [Asclepius v0.1 on the PEN E-PL8: the author's camera test passes](evidence/asclepius-v01-epl8-author-test.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-PL8 |
+| 25 Dec | [Asclepius development builds on the PEN E-PL8: the author's feature tests](evidence/asclepius-dev-builds-epl8-author-tests.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-PL8 |
+| 25 Dec | [3 pages read from ClockworkIdiot/Asclepius_E-PL8](https://github.com/ClockworkIdiot/Asclepius_E-PL8)<br>Asclepius install guide; Asclepius overview and features; Asclepius camera test record | Research notes |  |
 | 24 Dec | [3 pages read from xx25/xz1-childlock](https://github.com/xx25/xz1-childlock)<br>XZ-1 child lock user guide; XZ-1 child lock overview; Update Olympus firmware from Linux | Research notes |  |
 | 24 Dec | [5 pages read from thrains0220-byte/ep5-fw-reverse](https://github.com/thrains0220-byte/ep5-fw-reverse)<br>E-P5 colour settings from a card; E-P5 stock file check; E-P5 film simulation research overview; and 2 more | Research notes |  |
 | 24 Dec | [5 pages read from przestaw/OM-5-firmware-patches](https://github.com/przestaw/OM-5-firmware-patches)<br>OM-5 research notes overview; OM-5 lens and body communication; OM-5 aperture ring experiment; and 2 more | Research notes |  |

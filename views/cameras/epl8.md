@@ -10,7 +10,7 @@ Model E126
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [In development](#in-development)
+On this page: [Asclepius](#asclepius) · [In development](#in-development)
 { .page-jumps }
 
 
@@ -20,7 +20,38 @@ On this page: [In development](#in-development)
 - **Check the model.** These mods are for the PEN E-PL8 only.
 - **Check the firmware.** The mods below start from official firmware 1.1. Your camera's settings show its version.
 
-No firmware release is published for this camera yet. [See what is being worked on](#in-development).
+
+<section class="model-panel" markdown="1">
+
+## Asclepius { #asclepius }
+
+**v0.1**, 25 Dec 2026 · For official firmware 1.1
+{ .release-scope }
+
+Tested on one camera by one person. Recovery from a bad modified firmware has not been proven. Unofficial, at your own risk.
+{ .release-warning }
+
+[Install guide](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/ClockworkIdiot/Asclepius_E-PL8/releases/tag/v0.1)
+
+**What you get**
+
+- **Film looks.** 15 looks with their own names, listed after the stock Picture Modes.
+- **H/S/L Wheel.** Hue, saturation and lightness for 12 colours on each colour look, over live view. Can be put on a button.
+- **Tone settings for each look.** Split toning, Blacks, Whites, base curve and channel swap, saved per look.
+- [1 more feature](../projects/asclepius.md#features)
+
+**How it was tested.** <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/asclepius-v01-epl8-author-test.md) (partial report)
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python 3.10 or newer, a charged battery and an SD card. You must already have the official 1.1 firmware file.
+- **Going back to stock.** The builder also writes a restore copy of the official firmware. Update with that in the same way. Set any button assigned to the H/S/L Wheel to something else first. [Steps for going back](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/INSTALL.md#going-back-to-the-official-firmware)
+
+</div>
+
+[Full project details](../projects/asclepius.md#for-epl8)
+
+</section>
 
 ## In development { #in-development }
 
@@ -68,6 +99,7 @@ No release is published, so you build this yourself.
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
 - [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PL8+%C2%B7+stock+firmware%3A+), whether it worked or not.
 
 </section>
 
@@ -79,6 +111,11 @@ No release is published, so you build this yourself.
 ## Findings and tests { #evidence }
 
 No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothing is possible.
+
+### Other observations
+
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [Asclepius v0.1 on the PEN E-PL8: the author's camera test passes](../evidence/asclepius-v01-epl8-author-test.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [Asclepius development builds on the PEN E-PL8: the author's feature tests](../evidence/asclepius-dev-builds-epl8-author-tests.md)
 
 ## Firmware and platform { #platform }
 
@@ -95,11 +132,13 @@ Stock update file OLY_E_126_1100_0000_0000.BIN.
 
 - [E-PL8 film simulations](../projects/epl8-film-simulations.md#for-epl8) · [Repository or project home](https://github.com/myxro/Olympus-E-PL8-firmware-modifying)
 - [fenykl](../projects/fenykl.md#for-epl8) · [Repository or project home](https://github.com/atx/fenykl)
+- [Asclepius](../projects/asclepius.md#for-epl8) · [Repository or project home](https://github.com/ClockworkIdiot/Asclepius_E-PL8)
 
 ## Sources and record
 
 - [E-PL8 film simulations overview and install](../sources/epl8film.readme.md)
+- [Asclepius overview and features](../sources/asclepius.readme.md)
 
-[Canonical record](../../records/cameras/epl8.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/cameras/epl8.yaml) · Last reviewed 25 Dec 2026.
 
 </section>

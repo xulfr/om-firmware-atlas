@@ -3,11 +3,13 @@ records:
 - type: camera
   id: camera.epl8
   title: Olympus PEN E-PL8
-  summary: 'E126: film looks in the Art Filter slots, and focus distance and depth of field from a card-loaded port, for firmware 1.1.'
+  summary: 'E126: film looks in the Picture Mode list or the Art Filter slots, and focus distance and depth of field from a card-loaded
+    port, for firmware 1.1.'
   source_refs:
   - source.epl8film.readme
+  - source.asclepius.readme
   topics: []
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-25'
   aliases:
   - E-PL8
   - EPL8
@@ -18,4 +20,5 @@ records:
   project_ids:
   - project.epl8-film-simulations
   - project.fenykl
+  - project.asclepius
   coverage: initial-review

@@ -1,0 +1,18 @@
+schema_version: 1
+records:
+- type: release
+  id: release.asclepius.v0.1
+  project_id: project.asclepius
+  tag: v0.1
+  title: Asclepius v0.1
+  date: '2026-12-25'
+  prerelease: false
+  camera_ids:
+  - camera.epl8
+  highlights:
+  - 15 film looks, seven black and white and eight colour, beside the stock Picture Modes.
+  - H/S/L Wheel, tone settings, grain and Pseudo-Halation, saved for each look.
+  - Looks can be used in RAW Data Edit, and the look's name is saved in your photos.
+  warning: Tested on one camera by one person. Recovery from a bad modified firmware has not been proven. Unofficial, at
+    your own risk.
+  source_ref: source.asclepius.release-v01

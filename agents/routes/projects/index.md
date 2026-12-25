@@ -6,6 +6,7 @@ Open only the matching route.
 
 | Route | Scope |
 |---|---|
+| [Asclepius](asclepius.md) | Adds 15 film looks and in-camera controls for them to the E-PL8 on 1.1, built on your computer from your own firmware file. |
 | [Caduceus for E-M1 Mark II](caduceus-em1-ii.md) | Film looks from the SD card, 65:24 and 21:9 shapes, and longer movies for the E-M1 Mark II on 3.7. |
 | [Caduceus for E-M10 Mark II](caduceus-em10-ii.md) | An experimental Caduceus port for the E-M10 Mark II on 1.4 with 30 film looks and help for manual lenses. |
 | [Caduceus for E-M10 Mark IV](caduceus-em10-iv.md) | A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter or Color Creator, in photos and video. |

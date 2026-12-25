@@ -275,6 +275,22 @@ records:
   project_ids:
   - project.epl2-mod
 - type: repo
+  id: repo.clockworkidiot-asclepius-e-pl8
+  full_name: ClockworkIdiot/Asclepius_E-PL8
+  listing: listed
+  project_ids:
+  - project.asclepius
+  licences:
+  - covers: code and documentation
+    spdx: GPL-3.0-only
+  - covers: film looks
+    spdx: CC-BY-NC-SA-4.0
+  screening:
+    files: false
+    releases: false
+    checked_on: '2026-12-25'
+    basis: No update image among the tracked files. The release attaches no built firmware.
+- type: repo
   id: repo.cmdada-em10-fw
   full_name: cmdada/em10-fw
   listing: listed

@@ -2,18 +2,19 @@
 
 # Olympus PEN E-PL8
 
-E126: film looks in the Art Filter slots, and focus distance and depth of field from a card-loaded port, for firmware 1.1.
+E126: film looks in the Picture Mode list or the Art Filter slots, and focus distance and depth of field from a card-loaded port, for firmware 1.1.
 
 Exact ID: `camera.epl8`. Codes: E126. [Human status view](../../../views/cameras/epl8.md).
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [epl8.yaml](../../../records/cameras/epl8.yaml) | Identity and aliases | 485 | ~122 |
+| [epl8.yaml](../../../records/cameras/epl8.yaml) | Identity and aliases | 564 | ~141 |
 | [epl8-1100.yaml](../../../records/firmware/epl8/epl8-1100.yaml) | PEN E-PL8 firmware 1.1 | 541 | ~136 |
 
 ## Existing project homes
 
 - [E-PL8 film simulations](../projects/epl8-film-simulations.md): Turns the 14 Art Filters of the E-PL8 on 1.1 into film looks and adds instant-film, film-edge and light-leak effects.
 - [fenykl](../projects/fenykl.md): Loader flashed once, then C plugins from the SD card hook the firmware. E-M10 Mark II 1.4.
+- [Asclepius](../projects/asclepius.md): Adds 15 film looks and in-camera controls for them to the E-PL8 on 1.1, built on your computer from your own firmware file.
 
 Then choose the [task topic](../topics/index.md). Read exact upstream sections only as needed. Do not transfer test results between models or packages.

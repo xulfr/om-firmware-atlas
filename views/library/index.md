@@ -7,7 +7,7 @@ The records behind the Atlas: what was tested, what is claimed and where each fa
 <div class="filter-bar" data-filter="library" hidden>
 <label>Search<input type="search" data-filter-text placeholder="Title, project or build" autocomplete="off"></label>
 <label>Kind<select data-filter-by="kind"><option value="">All</option><option value="Test">Test</option><option value="Claim">Claim</option><option value="Source">Source</option></select></label>
-<label>Camera<select data-filter-by="camera"><option value="">All</option><option value="OM-3">OM-3</option><option value="OM-5">OM-5</option><option value="OM-5 Mark II">OM-5 Mark II</option><option value="OM-D E-M10 (Mark I)">OM-D E-M10 (Mark I)</option><option value="OM-D E-M10 Mark II">OM-D E-M10 Mark II</option><option value="OM-D E-M10 Mark IV">OM-D E-M10 Mark IV</option><option value="OM-D E-M5 Mark III">OM-D E-M5 Mark III</option><option value="PEN E-P7">PEN E-P7</option><option value="PEN E-PL3">PEN E-PL3</option><option value="PEN E-PM2">PEN E-PM2</option><option value="PEN-F">PEN-F</option></select></label>
+<label>Camera<select data-filter-by="camera"><option value="">All</option><option value="OM-3">OM-3</option><option value="OM-5">OM-5</option><option value="OM-5 Mark II">OM-5 Mark II</option><option value="OM-D E-M10 (Mark I)">OM-D E-M10 (Mark I)</option><option value="OM-D E-M10 Mark II">OM-D E-M10 Mark II</option><option value="OM-D E-M10 Mark IV">OM-D E-M10 Mark IV</option><option value="OM-D E-M5 Mark III">OM-D E-M5 Mark III</option><option value="PEN E-P7">PEN E-P7</option><option value="PEN E-PL3">PEN E-PL3</option><option value="PEN E-PL8">PEN E-PL8</option><option value="PEN E-PM2">PEN E-PM2</option><option value="PEN-F">PEN-F</option></select></label>
 <p role="status" data-filter-status></p>
 </div>
 
@@ -21,6 +21,8 @@ What one person saw on one build, on a camera, in an emulator or in the code.
 
 | Observation | Result | Camera | Date |
 |---|---|---|---|
+| [Asclepius v0.1 on the PEN E-PL8: the author's camera test passes](../evidence/asclepius-v01-epl8-author-test.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PL8 | 25 Dec 2026 |
+| [Asclepius development builds on the PEN E-PL8: the author's feature tests](../evidence/asclepius-dev-builds-epl8-author-tests.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PL8 | 25 Dec 2026 |
 | [E-P7 om-usb 1.0 (U5f): camera and automation tests](../evidence/ep7-om-usb-u5f.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-P7 | 19 Dec 2026 |
 | [E-P7 om-usb test builds U5a to U5e: session, live view and recovery](../evidence/ep7-om-usb-u5-test-builds.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-P7 | 19 Dec 2026 |
 | [Mark II v0.2.0-alpha1: owner withdraws the overall report](../evidence/om5-ii-v020-alpha1-withdrawn.md) | <span class="mark mark-fail"></span> Camera test · reported failure | OM-5 Mark II | 13 Dec 2026 |
@@ -261,6 +263,10 @@ Everything the Atlas cites, at the version it read.
 | [EPL2 Mod changelog](../sources/epl2-mod.changelog.md) | citymacro/epl2-mod | 23 Dec 2026 |
 | [EPL2 Mod menu builder](../sources/epl2-mod.menu.md) | citymacro/epl2-mod | 23 Dec 2026 |
 | [EPL2 Mod overview and install](../sources/epl2-mod.readme.md) | citymacro/epl2-mod | 23 Dec 2026 |
+| [Asclepius camera test record](../sources/asclepius.testing.md) | ClockworkIdiot/Asclepius_E-PL8 | 25 Dec 2026 |
+| [Asclepius install guide](../sources/asclepius.install.md) | ClockworkIdiot/Asclepius_E-PL8 | 25 Dec 2026 |
+| [Asclepius overview and features](../sources/asclepius.readme.md) | ClockworkIdiot/Asclepius_E-PL8 | 25 Dec 2026 |
+| [Asclepius v0.1 release](../sources/asclepius.release-v01.md) | ClockworkIdiot/Asclepius_E-PL8 | 25 Dec 2026 |
 | [em10-fw focus notes](../sources/em10-fw.focus.md) | cmdada/em10-fw | 23 Dec 2026 |
 | [em10-fw notes index](../sources/em10-fw.notes.md) | cmdada/em10-fw | 23 Dec 2026 |
 | [em10-fw overview](../sources/em10-fw.readme.md) | cmdada/em10-fw | 23 Dec 2026 |

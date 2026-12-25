@@ -20,6 +20,7 @@ Ready-made looks inspired by film stocks, chosen on the camera.
 
 | Feature | Project | Camera | Status |
 |---|---|---|---|
+| [Film looks](../projects/asclepius.md#feature-film-looks) | Asclepius | PEN E-PL8 | <span class="pill pill-released">Available</span> |
 | [ART Filter and Color Creator together](../projects/caduceus-em10-iv.md#feature-art-filter-and-color-creator-together) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-released">Available</span> |
 | [Film looks in the ART Filter menu](../projects/caduceus-em10-iv.md#feature-film-looks-in-the-art-filter-menu) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-released">Available</span> |
 | [Film looks in video](../projects/caduceus-em10-iv.md#feature-film-looks-in-video) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-released">Available</span> |
@@ -103,6 +104,8 @@ Hue, saturation and lightness per colour, colour wheels, tone curves and split t
 
 | Feature | Project | Camera | Status |
 |---|---|---|---|
+| [H/S/L Wheel](../projects/asclepius.md#feature-h-s-l-wheel) | Asclepius | PEN E-PL8 | <span class="pill pill-released">Available</span> |
+| [Tone settings for each look](../projects/asclepius.md#feature-tone-settings-for-each-look) | Asclepius | PEN E-PL8 | <span class="pill pill-released">Available</span> |
 | [Colour mix and base curve](../projects/caduceus-ep7.md#feature-colour-mix-and-base-curve) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
 | [On-camera look editor (HSLFX)](../projects/caduceus-ep7.md#feature-on-camera-look-editor-hslfx) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
 | [Split toning](../projects/caduceus-ep7.md#feature-split-toning) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
@@ -140,6 +143,7 @@ Film grain and light effects added to photos.
 
 | Feature | Project | Camera | Status |
 |---|---|---|---|
+| [Grain and halation](../projects/asclepius.md#feature-grain-and-halation) | Asclepius | PEN E-PL8 | <span class="pill pill-released">Available</span> |
 | [Film grain](../projects/caduceus-ep7.md#feature-film-grain) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
 | [Tinted halation](../projects/caduceus-ep7.md#feature-tinted-halation) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
 | [Film grain](../projects/caduceus-om3.md#feature-film-grain) | Caduceus for OM-3 | OM-3 | <span class="pill pill-released">Available</span> |

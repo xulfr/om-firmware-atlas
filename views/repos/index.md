@@ -26,6 +26,7 @@ The GitHub repositories behind the Atlas. A listing is not an endorsement or a r
 | [cfu288/EPM2Mod](https://github.com/cfu288/EPM2Mod) | [EPM2Mod](../projects/epm2mod.md) | MIT |
 | [cfu288/om-emu](https://github.com/cfu288/om-emu) | [OM-Emu](../projects/om-emu.md) | MIT |
 | [citymacro/epl2-mod](https://github.com/citymacro/epl2-mod) | [EPL2 Mod](../projects/epl2-mod.md) | MIT |
+| [ClockworkIdiot/Asclepius_E-PL8](https://github.com/ClockworkIdiot/Asclepius_E-PL8) | [Asclepius](../projects/asclepius.md) | GPL-3.0-only (code and documentation); CC-BY-NC-SA-4.0 (film looks) |
 | [cmdada/em10-fw](https://github.com/cmdada/em10-fw) | [em10-fw](../projects/em10-fw.md) | GPL-3.0 |
 | [CoralHymn/em10-fw-zh](https://github.com/CoralHymn/em10-fw-zh) | [em10-fw](../projects/em10-fw.md) | GPL-3.0 |
 | [CoralHymn/EM10-OpenFW](https://github.com/CoralHymn/EM10-OpenFW) | [EM10-OpenFW](../projects/em10-openfw.md) | Apache-2.0 |

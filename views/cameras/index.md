@@ -443,9 +443,9 @@ E086: card-loaded plugins for firmware 1.6 with focus aids and 161 film looks, w
 E126
 { .model-code }
 
-E126: film looks in the Art Filter slots, and focus distance and depth of field from a card-loaded port, for firmware 1.1.
+E126: film looks in the Picture Mode list or the Art Filter slots, and focus distance and depth of field from a card-loaded port, for firmware 1.1.
 
-2 mods or ports, none released yet
+3 mods or ports, 1 with a release
 { .card-meta }
 
 </div>
@@ -576,6 +576,18 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 
 <div class="release-item" markdown="1">
 
+**PEN E-PL8**
+{ .release-model }
+
+[Asclepius](../projects/asclepius.md) · [v0.1](https://github.com/ClockworkIdiot/Asclepius_E-PL8/releases/tag/v0.1) · 25 Dec 2026
+{ .release-head }
+
+15 film looks, seven black and white and eight colour, beside the stock Picture Modes.
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **OM-5 Mark II**
 { .release-model }
 
@@ -631,18 +643,6 @@ More reliable transfers
 { .release-head }
 
 160 Mbps option for 4K UHD at 24, 25 and 30p
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-5 Mark II**
-{ .release-model }
-
-[Caduceus for OM-5](../projects/caduceus-om5.md) · [v0.3.0-alpha1](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1) · 22 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
-{ .release-head }
-
-Studio, a recipe editor on the camera, on OMKit's loader and run from the SD card.
 
 </div>
 

@@ -26,7 +26,7 @@ Open only the matching route.
 | [Olympus PEN E-P7](ep7.md) | E142: original Caduceus project and a documented Ghidra/REA setup. |
 | [Olympus PEN E-PL2](epl2.md) | E081: focus peaking for firmware 1.4, tried on one camera by its author. |
 | [Olympus PEN E-PL3](epl3.md) | E086: card-loaded plugins for firmware 1.6 with focus aids and 161 film looks, with camera results reported by their developers; addresses do not carry over to other bodies. |
-| [Olympus PEN E-PL8](epl8.md) | E126: film looks in the Art Filter slots, and focus distance and depth of field from a card-loaded port, for firmware 1.1. |
+| [Olympus PEN E-PL8](epl8.md) | E126: film looks in the Picture Mode list or the Art Filter slots, and focus distance and depth of field from a card-loaded port, for firmware 1.1. |
 | [Olympus PEN E-PL9](epl9.md) | E133: two research projects for firmware 1.1. One of them found that its camera refuses updates from an SD card, so nothing can be installed yet. |
 | [Olympus PEN E-PM2](epm2.md) | E101, TruePic VI (2012): one camera-tested mod; its addresses and edits do not carry over to newer bodies. |
 | [OM SYSTEM OM-1](om1.md) | E143: the original OM-1, with a colour wheel and wide photo shapes that are partly tested, and an experimental star tracker, all for firmware 1.9. |

@@ -78,6 +78,22 @@ Latest: v0.37, 11 Dec 2026
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="PEN E-PL8" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks</li><li>H/S/L Wheel</li><li>Tone settings for each look</li><li>Grain and halation</li></ul></div></div>
+
+[Asclepius](../projects/asclepius.md){ .card-title }
+
+Adjustable film looks, all in camera, for the PEN E-PL8.
+
+For: PEN E-PL8
+{ .card-cameras }
+
+Latest: v0.1, 25 Dec 2026
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="OM-5 Mark II" markdown="1">
 
 <div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Live ND32 and ND64 (LIVEND)</li><li>Filters and favourites for film looks</li><li>Lenses on stills</li><li>Card-loaded core and modules</li><li>Creative profiles (CREATPRF)</li><li>Film look (FILMLOOK)</li></ul><p>and 6 more</p></div></div>

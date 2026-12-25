@@ -1,0 +1,83 @@
+schema_version: 1
+records:
+- type: project
+  id: project.asclepius
+  title: Asclepius
+  summary: Adds 15 film looks and in-camera controls for them to the E-PL8 on 1.1, built on your computer from your own
+    firmware file.
+  source_refs:
+  - source.asclepius.readme
+  - source.asclepius.install
+  topics:
+  - colour
+  - display
+  - patching
+  last_reviewed: '2026-12-25'
+  url: https://github.com/ClockworkIdiot/Asclepius_E-PL8
+  kind: mod
+  camera_ids:
+  - camera.epl8
+  contribution_home: https://github.com/ClockworkIdiot/Asclepius_E-PL8/issues
+  related_projects:
+  - project.om10mi-mods
+  - project.epl8-film-simulations
+  status_summary: Version 0.1 is the first release. The author says it has been tested on one camera by one person.
+  install_guides:
+  - camera_id: camera.epl8
+    firmware_id: firmware.epl8-1100
+    url: https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/INSTALL.md
+    effort: some-setup
+    needs: A computer with Python 3.10 or newer, a charged battery and an SD card. You must already have the official 1.1
+      firmware file.
+    going_back: The builder also writes a restore copy of the official firmware. Update with that in the same way. Set any
+      button assigned to the H/S/L Wheel to something else first.
+    going_back_url: https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/INSTALL.md#going-back-to-the-official-firmware
+    checked_on: '2026-12-25'
+  tagline: Adjustable film looks, all in camera, for the PEN E-PL8.
+  description:
+  - Adds seven black and white and eight colour looks after the stock Picture Modes. The stock modes and Art Filters stay
+    as they are.
+  - Each look keeps its own settings, including colour, tone, split toning, grain and a neutral halation glow.
+  - The builder changes your own copy of the official 1.1 file. The project does not distribute camera firmware. Custom
+    looks are planned.
+  maintainers:
+  - label: ClockworkIdiot
+    url: https://github.com/ClockworkIdiot
+  links:
+  - label: Sample photos
+    url: https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/e9cad2ececf4e522abd6a36e17d9a1d1084b361c/docs/SAMPLES.md
+  - label: Known issues
+    url: https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/KNOWN-ISSUES.md
+  features:
+  - name: Film looks
+    summary: 15 looks with their own names, listed after the stock Picture Modes.
+    camera_ids:
+    - camera.epl8
+    status: released
+    since: v0.1
+    themes: [film-looks]
+    source_ref: source.asclepius.readme
+  - name: H/S/L Wheel
+    summary: Hue, saturation and lightness for 12 colours on each colour look, over live view. Can be put on a button.
+    camera_ids:
+    - camera.epl8
+    status: released
+    since: v0.1
+    themes: [colour-editing]
+    source_ref: source.asclepius.readme
+  - name: Tone settings for each look
+    summary: Split toning, Blacks, Whites, base curve and channel swap, saved per look.
+    camera_ids:
+    - camera.epl8
+    status: released
+    since: v0.1
+    themes: [colour-editing]
+    source_ref: source.asclepius.readme
+  - name: Grain and halation
+    summary: Five grain strengths, four grain types and a neutral glow around highlights, for stills with a look.
+    camera_ids:
+    - camera.epl8
+    status: released
+    since: v0.1
+    themes: [grain-and-glow]
+    source_ref: source.asclepius.readme
