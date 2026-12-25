@@ -1,0 +1,31 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "ClockworkIdiot/Asclepius_E-PL8",
+ "head": "a41b22cd624216a4f09e9182839d4c7565d1650e",
+ "head_date": "2026-12-25",
+ "observed_on": "2026-12-25",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-25",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.1"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.clockworkidiot-asclepius-e-pl8",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "e9cad2ececf4e522abd6a36e17d9a1d1084b361c",
+   "date": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "name": "v0.1"
+  }
+ ]
+}

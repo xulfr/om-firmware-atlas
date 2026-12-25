@@ -2,9 +2,12 @@
  "branches": [
   "chore/cleanup-main-post-v050",
   "chore/v050-public-checkpoint",
+  "claude/project-thread-5pi96e",
   "claude/project-thread-96f6h6",
   "claude/project-thread-9cbfoh",
+  "claude/project-thread-fsx19j",
   "claude/project-thread-icizgn",
+  "claude/project-thread-ijn3d0",
   "claude/project-thread-lv4beh",
   "claude/project-thread-o8to25",
   "claude/project-thread-ov7cmv",
@@ -28,7 +31,7 @@
  "full_name": "hessius/Caduceus-EM10IV",
  "head": "4ace620a7808d4f1477a1aab36685cdac4dd07de",
  "head_date": "2026-12-21",
- "observed_on": "2026-12-24",
+ "observed_on": "2026-12-25",
  "reachable": true,
  "releases": [
   {

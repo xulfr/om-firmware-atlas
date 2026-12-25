@@ -1,18 +1,54 @@
 {
  "branches": [
   "em10ii",
+  "look-bank-manager",
   "main"
  ],
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "leanderkuehnel0/fovea",
- "head": "2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba",
- "head_date": "2026-12-06",
- "observed_on": "2026-12-24",
+ "head": "95b8621b0a253f4c3e7fc3d2f95fdc6d31835d9e",
+ "head_date": "2026-12-24",
+ "observed_on": "2026-12-25",
  "reachable": true,
- "releases": [],
+ "releases": [
+  {
+   "date": "2026-12-24",
+   "files": [
+    {
+     "digest": "sha256:d115ba63d622c6f128c6450efde23d5337633e28dc0a7dca1b6c1130330f1d91",
+     "name": "fovea-manager-linux-x64.tar.gz",
+     "size": 118286541
+    },
+    {
+     "digest": "sha256:c37c0dbaa1c8919f0e6e271baf9b4400ed46f5c17bffb88c253b7331d59b4eb5",
+     "name": "fovea-manager-macos-arm64.zip",
+     "size": 54146951
+    },
+    {
+     "digest": "sha256:4dd169228c6033414543df8f071654ea6438a868e50561058479f27920f6d02d",
+     "name": "fovea-manager-windows-x64.zip",
+     "size": 105674778
+    },
+    {
+     "digest": "sha256:7325944d9d54f6b09442e0b3bf87214c9a66eefe033af6903b99832fc650d878",
+     "name": "FOVEA.BIN",
+     "size": 406464
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.1.0"
+  }
+ ],
  "releases_read": true,
  "repo_id": "repo.leanderkuehnel0-fovea",
  "schema_version": 1,
- "tags": []
+ "tags": [
+  {
+   "commit": "596a22f3b1f2bc4cd89dfba1b01a399e1e084168",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "name": "v0.1.0"
+  }
+ ]
 }

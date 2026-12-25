@@ -1,8 +1,17 @@
 {
  "branches": [
+  "claude/project-thread-1vdzig",
+  "claude/project-thread-47q8zl",
+  "claude/project-thread-6c80yy",
+  "claude/project-thread-8c3edy",
   "claude/project-thread-8nunui",
+  "claude/project-thread-9zhd08",
   "claude/project-thread-bwrc20",
   "claude/project-thread-dj64af",
+  "claude/project-thread-ggng7m",
+  "claude/project-thread-h3kjbw",
+  "claude/project-thread-vqhcw4",
+  "claude/project-thread-yt621x",
   "claude/project-thread-ziwc3n",
   "docs/124-first-start-after-update",
   "docs/design-language",
@@ -91,11 +100,105 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "androidfanman/caduceus-om3",
- "head": "2720de82699c03bfb675084b6518c7c782a7d74d",
- "head_date": "2026-12-24",
- "observed_on": "2026-12-24",
+ "head": "e27bda038955e89d677119cf215bfc27d3380c2e",
+ "head_date": "2026-12-25",
+ "observed_on": "2026-12-25",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-24",
+   "files": [
+    {
+     "digest": "sha256:c061e0f766b8b4bb0e4d42fb09054fad69d2db05afdb8724b8a8ea4a0065a0ab",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 254043
+    },
+    {
+     "digest": "sha256:7bc1a34da50cbfccf2c72156aad6052f1f64444f0290465e8d1d5b5569c5eb58",
+     "name": "caduceus-om3-v0.42.1-install.zip",
+     "size": 249452
+    },
+    {
+     "digest": "sha256:545cfd9e6bc161bc3e3b37284b43d7aa2f1c16f12f1ebed9cd1a782150d4366e",
+     "name": "CODE.BIN",
+     "size": 2808
+    },
+    {
+     "digest": "sha256:f612d0b1a1aef1c06323e8dd51865e73d159e5826b4bb987db91ca4931fb59c8",
+     "name": "DEBUG.TXT",
+     "size": 609
+    },
+    {
+     "digest": "sha256:fb95ef1a075a86d0a107e14f800d45d0c95464c250ad23f94e5cbb0e99b73168",
+     "name": "FILMS.BIN",
+     "size": 2112
+    },
+    {
+     "digest": "sha256:2abcdd483b3db77bc30e90a8c61d1ecebd2050d95173798c656ad623196f4c95",
+     "name": "patch.json",
+     "size": 1118247
+    },
+    {
+     "digest": "sha256:19fec6ba17d83556b0d9c1b9c69fe4e005d35213ee6c232bfd8f8857529804e8",
+     "name": "sd.json",
+     "size": 25571
+    },
+    {
+     "digest": "sha256:377e000c4d873528b1b4f3ae0d825265c781e81fda7012608330c2cc104c1910",
+     "name": "SHA256SUMS",
+     "size": 1792
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.42.1"
+  },
+  {
+   "date": "2026-12-24",
+   "files": [
+    {
+     "digest": "sha256:c061e0f766b8b4bb0e4d42fb09054fad69d2db05afdb8724b8a8ea4a0065a0ab",
+     "name": "caduceus-om3-photo-code-kit.zip",
+     "size": 254043
+    },
+    {
+     "digest": "sha256:605956a50828f4b4644414b68c5af9f71a54d24a0bfe2eb80d8a402151915c9c",
+     "name": "caduceus-om3-v0.42-install.zip",
+     "size": 250259
+    },
+    {
+     "digest": "sha256:87f862abb9f127fe8041b75aa72013ea418fa6ba46843f73b7d2a43b9719e9d9",
+     "name": "CODE.BIN",
+     "size": 2808
+    },
+    {
+     "digest": "sha256:f612d0b1a1aef1c06323e8dd51865e73d159e5826b4bb987db91ca4931fb59c8",
+     "name": "DEBUG.TXT",
+     "size": 609
+    },
+    {
+     "digest": "sha256:fb95ef1a075a86d0a107e14f800d45d0c95464c250ad23f94e5cbb0e99b73168",
+     "name": "FILMS.BIN",
+     "size": 2112
+    },
+    {
+     "digest": "sha256:2ecb14287cf5174d0da1ba898b2904e8232de530285bd9dc56bc981802a2ba28",
+     "name": "patch.json",
+     "size": 1118460
+    },
+    {
+     "digest": "sha256:e8ad8bc7b546171af80a6c236f3913fcd3659a87038d645163eec128ff7323f2",
+     "name": "sd.json",
+     "size": 25569
+    },
+    {
+     "digest": "sha256:f586cac0fd55a4bfaa56efe99803d4cec0db49403707a9d3d08b433eaca61754",
+     "name": "SHA256SUMS",
+     "size": 1803
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.42"
+  },
   {
    "date": "2026-12-16",
    "files": [
@@ -2044,6 +2147,18 @@
  "repo_id": "repo.androidfanman-caduceus-om3",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "775bbb9454dedf4b4969f30008b589ba17b7790b",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "name": "v0.42.1"
+  },
+  {
+   "commit": "36cb446e5fb66f6cdeb2d2a947a3b06baccbef02",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "name": "v0.42"
+  },
   {
    "commit": "06335ddcf93953fd11f117d64c0cb84f8f334d4e",
    "date": "2026-12-16",

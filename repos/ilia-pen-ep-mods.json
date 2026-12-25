@@ -13,10 +13,15 @@
   "board/176",
   "board/177",
   "board/178-wip",
+  "board/179",
   "board/42",
   "board/42-icon",
   "board/49",
   "board/e-p2-v26",
+  "board/ep2-27",
+  "board/ep2-27-a",
+  "board/ep2-27-b",
+  "board/ep2-27-mut",
   "docs/per-camera-roadmaps",
   "main",
   "park/117-ringprobe5"
@@ -24,9 +29,9 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "Ilia/pen-ep-mods",
- "head": "572ef1ec2df7d66fdfcd158025050b0454c1fe04",
- "head_date": "2026-12-24",
- "observed_on": "2026-12-24",
+ "head": "a872521a0bcd33116160c441a07f9d410ec3add7",
+ "head_date": "2026-12-25",
+ "observed_on": "2026-12-25",
  "reachable": true,
  "releases": [
   {
