@@ -25,6 +25,7 @@
   "feat/app-review-fixes",
   "feat/camera-api",
   "feat/camera-extension",
+  "feat/lens-myset",
   "feat/lut-camera-check",
   "feat/lut-camera-check-mtp",
   "feat/lut-camera-mtp",
@@ -65,9 +66,9 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "cfu288/EPM2Mod",
- "head": "09f32a5a67b312de6b6220cb50d394bafa441dbd",
+ "head": "9ae81151aee34920affa320bd098d82456ebe9da",
  "head_date": "2026-12-25",
- "observed_on": "2026-12-25",
+ "observed_on": "2026-12-26",
  "reachable": true,
  "releases": [
   {

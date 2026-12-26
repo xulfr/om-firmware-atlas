@@ -8,17 +8,31 @@
   "archive/plugin-structure",
   "archive/sd-patch-loader",
   "archive/wb-colorcreator-unlock",
+  "gh-pages",
   "main",
-  "release-1.2"
+  "release-1.2",
+  "release-1.3"
  ],
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "yogihybo/Olympus-EM5ii-Firmware",
- "head": "92db794e880e0315063d75520632d71485cefedd",
- "head_date": "2026-12-23",
- "observed_on": "2026-12-25",
+ "head": "9c60159d0624034dcbe4756604345cb18afe9193",
+ "head_date": "2026-12-26",
+ "observed_on": "2026-12-26",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-26",
+   "files": [],
+   "prerelease": true,
+   "tag": "v1.3.0-alpha.2"
+  },
+  {
+   "date": "2026-12-25",
+   "files": [],
+   "prerelease": false,
+   "tag": "v1.2.0"
+  },
   {
    "date": "2026-12-23",
    "files": [],
@@ -84,6 +98,18 @@
  "repo_id": "repo.yogihybo-olympus-em5ii-firmware",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "284358ae89cfccf902a7bcf1138172643cc5e343",
+   "date": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "name": "v1.3.0-alpha.2"
+  },
+  {
+   "commit": "4f8f5677608475b38998509290686e2a0adfc7cc",
+   "date": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "name": "v1.2.0"
+  },
   {
    "commit": "0d2a2ccb62c1456c8c1ec704d7d6001553354550",
    "date": "2026-12-23",

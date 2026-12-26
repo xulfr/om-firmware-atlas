@@ -14,6 +14,7 @@
   "board/177",
   "board/178-wip",
   "board/179",
+  "board/180",
   "board/42",
   "board/42-icon",
   "board/49",
@@ -22,18 +23,26 @@
   "board/ep2-27-a",
   "board/ep2-27-b",
   "board/ep2-27-mut",
+  "board/ep2-27-notes",
   "docs/per-camera-roadmaps",
   "main",
-  "park/117-ringprobe5"
+  "park/117-ringprobe5",
+  "research/ep3-27-stock"
  ],
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "Ilia/pen-ep-mods",
- "head": "a872521a0bcd33116160c441a07f9d410ec3add7",
- "head_date": "2026-12-25",
- "observed_on": "2026-12-25",
+ "head": "535a3bc523b0373a9c9164514fc831cfa7e85bb5",
+ "head_date": "2026-12-26",
+ "observed_on": "2026-12-26",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-26",
+   "files": [],
+   "prerelease": true,
+   "tag": "e-p2-v2.7-beta1"
+  },
   {
    "date": "2026-12-24",
    "files": [],
@@ -57,6 +66,12 @@
  "repo_id": "repo.ilia-pen-ep-mods",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "eb807b7ae2b43fda403ffa74c569662c9f95abe3",
+   "date": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "name": "e-p2-v2.7-beta1"
+  },
   {
    "commit": "3a094e03a33f792db6f49fc38936274cda3867f1",
    "date": "2026-12-24",
