@@ -8,9 +8,9 @@ A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART F
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-em10-iv.yaml](../../../records/projects/caduceus-em10-iv.yaml) | Project scope, related work and contribution destination | 9,378 | ~2,345 |
+| [caduceus-em10-iv.yaml](../../../records/projects/caduceus-em10-iv.yaml) | Project scope, related work and contribution destination | 9,850 | ~2,463 |
 | [caduceus-em10-iv.yaml](../../../records/releases/caduceus-em10-iv.yaml) | Releases, newest first, with install details and warnings | 10,225 | ~2,557 |
-| [caduceus-em10-iv.yaml](../../../records/sources/caduceus-em10-iv.yaml) | Find the relevant source/observation ID; use bounded reads | 6,936 | ~1,734 |
+| [caduceus-em10-iv.yaml](../../../records/sources/caduceus-em10-iv.yaml) | Find the relevant source/observation ID; use bounded reads | 7,295 | ~1,824 |
 | [caduceus-em10-iv.yaml](../../../records/evidence/caduceus-em10-iv.yaml) | Find the relevant source/observation ID; use bounded reads | 5,929 | ~1,483 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

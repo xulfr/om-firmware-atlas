@@ -28,3 +28,13 @@ records:
   commit: eec0e3267b9c1fa490a57a0e7b8d7f1bfa2d295f
   last_reviewed: '2026-12-24'
   tracked_ref: v1.6.0
+- type: source
+  id: source.em12-firmware.english
+  title: EM12 Firmware English menu script
+  summary: Script on a fork by abalakov that translates menu text of version 1.6.0.
+  source_kind: github-file
+  repo_id: repo.abalakov-em12-firmware
+  path: scripts/patch_e125_d13_english.cjs
+  commit: efb90a2a58a394710ffe9bff5064067d14556c9d
+  tracked_ref: codex/d13-english-menu
+  last_reviewed: '2026-12-26'

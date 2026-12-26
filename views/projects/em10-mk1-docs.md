@@ -80,7 +80,7 @@ Documentation, last changed on 2026-11-18. The repository states no licence.
 
 ## Related work
 
-[em10-fw](em10-fw.md), [om10mi-mods](om10mi-mods.md), [E-M1 Capture (omcap)](omcap.md)
+[em10brew](em10-fw.md), [om10mi-mods](om10mi-mods.md), [E-M1 Capture (omcap)](omcap.md)
 
 ## Sources and record
 

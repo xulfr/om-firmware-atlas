@@ -18,6 +18,8 @@ Choose your exact model to see what you can install, and what is known about its
 
 [CAMEDIA C-720 Ultra Zoom · E003](c720uz.md){ data-names="Olympus CAMEDIA C-720 Ultra Zoom|C-720|C-720 Ultra Zoom|C-720UZ|C720UZ|CAMEDIA C-720 Ultra Zoom|E003" }
 
+[E-300 · E012](e300.md){ data-names="Olympus E-300|E-300|E300|EVOLT E-300|E012|E012" }
+
 [E-500 · E035](e500.md){ data-names="Olympus E-500|E-500|E500|EVOLT E-500|E035|E035" }
 
 [OM-D E-M1 · E109](em1.md){ data-names="Olympus OM-D E-M1|E-M1|EM1|E-M1 Mark I|E109|E109" }
@@ -81,6 +83,10 @@ Choose your exact model to see what you can install, and what is known about its
 [SP-600UZ · E432](sp600uz.md){ data-names="Olympus SP-600UZ|SP-600UZ|SP-600 Ultra Zoom|SP600UZ|E432" }
 
 [SZ-12 · E541](sz12.md){ data-names="Olympus SZ-12|SZ-12|SZ12|E541" }
+
+[Tough TG-1](tg1.md){ data-names="Olympus Tough TG-1|TG-1|TG1|Tough TG-1" }
+
+[Tough TG-6](tg6.md){ data-names="Olympus Tough TG-6|TG-6|TG6|Tough TG-6" }
 
 [Tough TG-7 · E145](tg7.md){ data-names="OM SYSTEM Tough TG-7|TG-7|TG7|Tough TG-7|E145|E145" }
 
@@ -213,7 +219,7 @@ E125
 
 E125: ten everyday menu and button changes for firmware 3.7, tested on a camera by their author.
 
-4 mods or ports, 2 with a release
+5 mods or ports, 3 with a release
 { .card-meta }
 
 </div>
@@ -241,7 +247,7 @@ E113
 
 E113 (2014): one mod built for firmware 1.4 and field-tested on one owner body; distinct from the E-M10 Mark II and Mark IV.
 
-2 mods or ports, 2 with a release
+3 mods or ports, 3 with a release
 { .card-meta }
 
 </div>
@@ -255,7 +261,7 @@ E120
 
 E120: a card-loaded plugin project for firmware 1.4, tested by its maintainer on one body, and a partial build in its fork fovea; distinct from the E-M10 Mark I and Mark IV.
 
-5 mods or ports, 1 with a release
+6 mods or ports, 1 with a release
 { .card-meta }
 
 </div>
@@ -311,7 +317,7 @@ E097
 
 E097: the original 2012 E-M5, with a Mac app and firmware change for 2.3 that turn it into a USB webcam, and a fix for bodies that switch off when the shutter fails.
 
-2 mods or ports, 1 with a release
+3 mods or ports, 2 with a release
 { .card-meta }
 
 </div>
@@ -325,7 +331,7 @@ E118
 
 E118: a Caduceus port for firmware 4.1 with film looks, preset manual focus and extra menu options, tested on a camera by its author.
 
-1 mod or port, 1 with a release
+2 mods or ports, 2 with a release
 { .card-meta }
 
 </div>
@@ -373,7 +379,7 @@ E070
 
 E070: one build for firmware 1.3 that turns off a broken stabiliser, tested on a camera by its author.
 
-1 mod or port, none released yet
+1 mod or port, 1 with a release
 { .card-meta }
 
 </div>
@@ -415,7 +421,7 @@ E142
 
 E142: original Caduceus project and a documented Ghidra/REA setup.
 
-4 mods or ports, 4 with a release
+5 mods or ports, 4 with a release
 { .card-meta }
 
 </div>
@@ -540,6 +546,20 @@ A 2002 compact with an 8x zoom, with released firmware that adds RAW photos.
 
 <div class="camera-card" markdown="1">
 
+[E-300](e300.md){ .card-title }
+
+E012
+{ .model-code }
+
+E012: a 2004 Four Thirds SLR, with a mod for firmware 1.5 that develops film looks in the camera.
+
+1 mod or port, 1 with a release
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
 [E-500](e500.md){ .card-title }
 
 E035
@@ -588,6 +608,28 @@ E541
 { .model-code }
 
 A 2012 superzoom compact. Its firmware starts in om-san-emu, with menus and live view. Nothing to install.
+
+No mods yet, research only
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[Tough TG-1](tg1.md){ .card-title }
+
+A 2012 waterproof compact, with a Linux app that replaces its discontinued GPS assistance updates.
+
+No mods yet, research only
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[Tough TG-6](tg6.md){ .card-title }
+
+A 2019 waterproof compact, with a Linux app that loads fresh GPS assistance data.
 
 No mods yet, research only
 { .card-meta }
@@ -672,6 +714,18 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 
 <div class="release-item" markdown="1">
 
+**PEN E-P2**
+{ .release-model }
+
+[pen-ep-mods](../projects/pen-ep-mods.md) · [e-p2-v2.7-beta1](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p2-v2.7-beta1) · 26 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
+{ .release-head }
+
+Six film looks and your own from the SD card, in the Art Filters and in P, A, S and M.
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **OM-D E-M5 Mark II**
 { .release-model }
 
@@ -679,6 +733,30 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 { .release-head }
 
 Up to six more look packs on the SD card besides LOOKS.BIN. The extra packs are off by default.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom**
+{ .release-model }
+
+[RAWSpark](../projects/rawspark.md) · [V0.4-b0016](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.4-b0016) · 25 Dec 2026
+{ .release-head }
+
+Converts several photos at once
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**OM-D E-M1 Mark II**
+{ .release-model }
+
+[Olymging Recipe](../projects/olymging-recipe.md) · [hv12](https://github.com/gguram/Olymging_Recipe/releases/tag/hv12) · 25 Dec 2026
+{ .release-head }
+
+Light, Heavy and Super Heavy modes, chosen for each recipe.
 
 </div>
 
@@ -696,49 +774,13 @@ A menu with four tabs in live view, and RAW on or off with the rear Flash button
 
 <div class="release-item" markdown="1">
 
-**PEN E-PL8**
+**OM-D E-M5**
 { .release-model }
 
-[Asclepius](../projects/asclepius.md) · [v0.1](https://github.com/ClockworkIdiot/Asclepius_E-PL8/releases/tag/v0.1) · 25 Dec 2026
+[CadOS](../projects/cados.md) · [v0.1.0](https://github.com/jbierling/CadOS-EM5I/releases/tag/v0.1.0) · 25 Dec 2026
 { .release-head }
 
-15 film looks, seven black and white and eight colour, beside the stock Picture Modes.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**PEN E-P1**
-{ .release-model }
-
-[pen-ep-mods](../projects/pen-ep-mods.md) · [e-p1-v2.7-beta1](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.7-beta1) · 24 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
-{ .release-head }
-
-Film name, battery percentage and a focus meter on the screen, each off by default.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**PEN E-PL3**
-{ .release-model }
-
-[fovea](../projects/fovea.md) · [v0.1.0](https://github.com/leanderkuehnel0/fovea/releases/tag/v0.1.0) · 24 Dec 2026
-{ .release-head }
-
-The first release, with a manager app for Windows, macOS and Linux that patches the official firmware, lets you pick looks and writes the SD card.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-3**
-{ .release-model }
-
-[Caduceus for OM-3](../projects/caduceus-om3.md) · [v0.42.1](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42.1) · 24 Dec 2026
-{ .release-head }
-
-The Shading Effect slider and its number follow the dial again on COLOR 1 to 4. Only the display was wrong in v0.42.
+Focus peaking in four colours and a 3x magnify step
 
 </div>
 

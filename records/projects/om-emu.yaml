@@ -13,6 +13,8 @@ records:
   - source.emu.fork-e113
   - source.emu.fork-e101
   - source.emu.fork-mcp
+  - source.emu.fork-e111
+  - source.emu.fork-e111-films
   topics:
   - emulation
   - platform
@@ -33,8 +35,8 @@ records:
   contribution_home: https://github.com/flatpanda/om-emu/issues
   status_summary: These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results
     establish. On the OM-1, OM-1 Mark II and OM-3 the shutter and record buttons run through the firmware's own shooting
-    tasks, with autofocus scanning, exposure work and the capture still stood in. High Res Shot, Live ND and focus stacking
-    stop at their merge. On 2026-12-23 the project added 76 lens models and a server that lets AI tools drive a camera, and
+    tasks, with autofocus scanning, exposure work and the capture still stood in. High Res Shot and focus stacking stop
+    at their merge, and Live ND at its first request. On 2026-12-23 the project added 76 lens models and a server that lets AI tools drive a camera, and
     the server gained breakpoints and single steps soon after.
   related_projects:
   - project.oly-fw-analysis
@@ -45,7 +47,7 @@ records:
     camera''s processor and the devices its screens depend on, then runs the firmware''s own menus and
     camera application. You can try it in your browser: you supply the official firmware file, and nothing
     is uploaded.'
-  - Upstream reports passing model checks across 18 ports as of 24 December 2026. On the OM-3 and OM-1 Mark II, menus
+  - Upstream reports passing model checks across 18 ports as of 25 December 2026. On the OM-3 and OM-1 Mark II, menus
     and playback work on the rear screen and in the viewfinder.
   - 'It is not a whole camera: the image sensor, autofocus and recording hardware are replaced by named
     stand-ins, so a result in the lab is not a result on a real camera.'
@@ -126,3 +128,9 @@ records:
     camera_ids: []
     status: in-development
     source_ref: source.emu.fork-mcp
+  - name: Stylus 1 port (fork)
+    summary: A branch by snipsengineering starts the Stylus 1 on 2.004 up to its menus, without live view or capture.
+      It also has film looks for the art filters, which the author says are not for a camera yet.
+    camera_ids: []
+    status: in-development
+    source_ref: source.emu.fork-e111

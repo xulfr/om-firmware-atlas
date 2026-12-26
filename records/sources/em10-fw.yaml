@@ -3,49 +3,120 @@ records:
 - type: source
   id: source.em10-fw.readme
   title: em10-fw overview
-  summary: Notice that the project moved to em10brew, then the old contents, build steps, what ran on the camera and how
-    one failed update was recovered.
+  summary: What the notes, tools, emulator and open kernel cover, and the sibling repositories.
   source_kind: github-file
-  repo_id: repo.cmdada-em10-fw
-  path: README.md
-  commit: aa70f141ffa6a30c9336984df6225f1c7f7dbe77
+  repo_id: repo.em10brew-em10-fw
+  path: README
+  commit: beff7074180bcbcec7b0fbcc357d124fb5024f02
   last_reviewed: '2026-12-26'
 - type: source
   id: source.em10-fw.notes
   title: em10-fw notes index
   summary: Index of the firmware notes, with the tools that go with them.
   source_kind: github-file
-  repo_id: repo.cmdada-em10-fw
+  repo_id: repo.em10brew-em10-fw
   path: notes/README.md
-  commit: 6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1
-  last_reviewed: '2026-12-23'
+  commit: beff7074180bcbcec7b0fbcc357d124fb5024f02
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.em10-fw.system
   title: em10-fw system notes
   summary: Memory map, start-up, tasks, debug shells and stored settings.
   source_kind: github-file
-  repo_id: repo.cmdada-em10-fw
+  repo_id: repo.em10brew-em10-fw
   path: notes/system.md
-  commit: 6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1
-  last_reviewed: '2026-12-23'
+  commit: beff7074180bcbcec7b0fbcc357d124fb5024f02
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.em10-fw.focus
   title: em10-fw focus notes
   summary: Why in-camera focus stacking cannot simply be copied from newer bodies.
   source_kind: github-file
-  repo_id: repo.cmdada-em10-fw
+  repo_id: repo.em10brew-em10-fw
   path: notes/focus.md
-  commit: 6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1
-  last_reviewed: '2026-12-23'
+  commit: beff7074180bcbcec7b0fbcc357d124fb5024f02
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.em10-fw.plugins
   title: em10-fw plugin loader notes
   summary: Card layout, loader, SDK and the firmware facts plugins rely on.
   source_kind: github-file
-  repo_id: repo.cmdada-em10-fw
+  repo_id: repo.em10brew-em10-fw
   path: notes/plugins.md
-  commit: 6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1
-  last_reviewed: '2026-12-23'
+  commit: beff7074180bcbcec7b0fbcc357d124fb5024f02
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.em10-fw.em10mk2
+  title: em10-fw notes on the E-M10 Mark II
+  summary: How the Mark II differs and how far its firmware starts in the emulator. Not tried on a camera.
+  source_kind: github-file
+  repo_id: repo.em10brew-em10-fw
+  path: notes/em10mk2.md
+  commit: beff7074180bcbcec7b0fbcc357d124fb5024f02
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.em10-fw.guide
+  title: em10brew install guide
+  summary: Which camera and firmware it is for, the risk and the steps.
+  source_kind: github-file
+  repo_id: repo.em10brew-em10brew-github-io
+  path: content/before-you-begin.md
+  commit: 0a60268f6153c266481fe827496dfdcb475be865
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.em10-fw.recovery
+  title: em10brew recovery page
+  summary: What the OK button update can repair and which writes cannot be undone.
+  source_kind: github-file
+  repo_id: repo.em10brew-em10brew-github-io
+  path: content/recovery.md
+  commit: 0a60268f6153c266481fe827496dfdcb475be865
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.em10-fw.plugin-list
+  title: em10brew plugin list
+  summary: The eleven plugins and whether each works on the camera.
+  source_kind: github-file
+  repo_id: repo.em10brew-em10brew-github-io
+  path: content/plugins.md
+  commit: 0a60268f6153c266481fe827496dfdcb475be865
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.em10-fw.loader
+  title: em10-loader overview
+  summary: How the loader finds plugins on the card, and its SDK.
+  source_kind: github-file
+  repo_id: repo.em10brew-em10-loader
+  path: README
+  commit: 5d96762efb2511bca031bc1846172b38b30b1b5b
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.em10-fw.plugins-readme
+  title: em10-plugins overview
+  summary: What each plugin does and how to build or start one.
+  source_kind: github-file
+  repo_id: repo.em10brew-em10-plugins
+  path: README
+  commit: e257aa7d20d4869ad2334d2a6b39a8c9e8e89694
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.em10-fw.exploit
+  title: em10-exploit overview
+  summary: Two ways to run code on the camera, the recovery path and a file checker.
+  source_kind: github-file
+  repo_id: repo.em10brew-em10-exploit
+  path: README
+  commit: 569a5098148ab033f85228686ae3f84d2aef10ed
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.em10-fw.toolchain
+  title: em10-toolchain overview
+  summary: GCC and binutils for the camera's processor, ready built for Linux.
+  source_kind: github-file
+  repo_id: repo.em10brew-em10-toolchain
+  path: README
+  commit: e4384890b49e8b6b5150d8686665dd209c18b765
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.em10-fw.zh
   title: em10-fw with Chinese plugins

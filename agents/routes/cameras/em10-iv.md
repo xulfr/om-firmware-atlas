@@ -8,7 +8,7 @@ Exact ID: `camera.em10-iv`. Codes: E140. [Human status view](../../../views/came
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em10-iv.yaml](../../../records/cameras/em10-iv.yaml) | Identity and aliases | 576 | ~144 |
+| [em10-iv.yaml](../../../records/cameras/em10-iv.yaml) | Identity and aliases | 603 | ~151 |
 | [em10-iv-1100.yaml](../../../records/firmware/em10-iv/em10-iv-1100.yaml) | OM-D E-M10 Mark IV firmware 1.1 | 725 | ~182 |
 
 ## Existing project homes
@@ -17,6 +17,7 @@ Exact ID: `camera.em10-iv`. Codes: E140. [Human status view](../../../views/came
 - [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md): A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter or Color Creator, in photos and video.
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
 - [db firmware / om-c-firmware](../projects/db-firmware.md): Release-centred controls, localisation and other modifications.
+- [Oly ImageShare](../projects/oly-imageshare.md): A small open-source Android app that browses, downloads and deletes photos on Wi-Fi Olympus and OM SYSTEM cameras.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 

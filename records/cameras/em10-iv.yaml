@@ -22,4 +22,5 @@ records:
   - project.caduceus-em10-iv
   - project.om-emu
   - project.db-firmware
+  - project.oly-imageshare
   coverage: initial-review

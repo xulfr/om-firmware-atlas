@@ -4,11 +4,11 @@
 
 OM-Emu's checks of Caduceus OM-3's E147 claims against its own image and lab, and its run of releases v0.30.4-alpha to v0.40.2.
 
-**[Open original source](https://github.com/flatpanda/om-emu/blob/1264d737dedb2dc5aec08a9f397f7e98d89808a4/analysis/caduceus-om3/README.md)**
+**[Open original source](https://github.com/flatpanda/om-emu/blob/be40c96eb5c55a5dfe91b2672ca4808f469ddc6b/analysis/caduceus-om3/README.md)**
 
 **Kind:** github file. **Locator:** analysis/caduceus-om3/README.md.
 
-**Revision / release:** `1264d737dedb2dc5aec08a9f397f7e98d89808a4`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `be40c96eb5c55a5dfe91b2672ca4808f469ddc6b`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

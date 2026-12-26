@@ -138,3 +138,306 @@ records:
   test_claim:
     level: not-stated
     basis: Status varies by branch
+- type: repo
+  id: repo.reverproo-ep7-four-films
+  full_name: ReverProo/ep7-four-films
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: Four film presets for an E-P7 that runs Caduceus, with an offline look editor and an experimental firmware change.
+    In Chinese.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.ep7
+  next_step: 'Reviewed 2026-12-26: one day old. Look again when the firmware change has a camera result.'
+  last_commit: '2026-12-26'
+  test_claim:
+    level: untested
+    basis: README says the firmware change was not tried on a camera
+- type: repo
+  id: repo.rhettus-caduceus-dtstyles
+  full_name: Rhettus/caduceus-dtstyles
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: 70 Caduceus looks for OM-3 RAW files in darktable and Immage.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.om3
+  next_step: 'Reviewed 2026-12-26: useful, but its own licence is unclear beside the Caduceus one it includes. Look again
+    when it is stated.'
+  last_commit: '2026-12-24'
+  test_claim:
+    level: camera-tested
+    basis: Compared with 13 OM-3 photos
+- type: repo
+  id: repo.ldsc2002-caduceus-looklab-community
+  full_name: Ldsc2002/Caduceus-LookLab-Community
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: A web app for sharing Caduceus looks between the OM-3 and E-P7.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.om3
+  - camera.ep7
+  next_step: 'Reviewed 2026-12-26: no public address found, only the code to run it yourself. Add it when a site is open.'
+  last_commit: '2026-12-14'
+  test_claim:
+    level: not-applicable
+    basis: Web app
+- type: repo
+  id: repo.57-techsolutions-olympus-air-a01-m5view
+  full_name: 57-TechSolutions/Olympus-Air-A01-M5View
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: A pocket live viewfinder and remote for the Air A01, on an M5StickS3.
+  audience:
+  - owners
+  likely_cameras: []
+  next_step: 'Reviewed 2026-12-26: the Atlas has no Air A01 page. Add the Air A01 projects together if the owner wants
+    that camera covered.'
+  last_commit: '2026-11-21'
+  test_claim:
+    level: not-stated
+    basis: README says heavy active development
+- type: repo
+  id: repo.57-techsolutions-olympus-air-a01-m5view-stopwatch
+  full_name: 57-TechSolutions/Olympus-Air-A01-M5View-Stopwatch
+  listing: candidate
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: A viewfinder and gesture remote for the Air A01, on an M5Stack StopWatch.
+  audience:
+  - owners
+  likely_cameras: []
+  next_step: 'Reviewed 2026-12-26: waits with the other Air A01 projects.'
+  last_commit: '2026-12-15'
+  test_claim:
+    level: not-stated
+    basis: No test statement found
+- type: repo
+  id: repo.haoling-olympus-air-home
+  full_name: haoling/olympus-air-home
+  listing: candidate
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: An Android home app for the Air A01, with Bluetooth power-on, and notes on its commands. In Japanese.
+  audience:
+  - owners
+  - developers
+  likely_cameras: []
+  next_step: 'Reviewed 2026-12-26: waits with the other Air A01 projects.'
+  last_commit: '2026-11-30'
+  test_claim:
+    level: not-stated
+    basis: No test statement read
+- type: repo
+  id: repo.andthepickles-mn10300-ida-9
+  full_name: AndThePickles/MN10300-IDA-9
+  listing: declined
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: 0BSD
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: A processor module for the base MN10300 in IDA 9.0.
+  audience:
+  - developers
+  likely_cameras: []
+  next_step: 'Reviewed 2026-12-26: it leaves out the AM33 instructions, and the Atlas already lists Ghidra modules.'
+  last_commit: '2026-09-13'
+  test_claim:
+    level: not-applicable
+    basis: Analysis tool
+- type: repo
+  id: repo.gvalkov-olympus-photosync
+  full_name: gvalkov/olympus-photosync
+  listing: declined
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: BSD-3-Clause
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: A Python command that lists, downloads and syncs photos over Wi-Fi.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.em10
+  next_step: 'Reviewed 2026-12-26: does the same as olympus-wifi, which the Atlas lists.'
+  last_commit: '2026-11-14'
+  test_claim:
+    level: camera-tested
+    basis: README names the E-M10
+- type: repo
+  id: repo.xkalin1990-om-system-wifi-plugin
+  full_name: Xkalin1990/om-system-wifi-plugin
+  listing: declined
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: A Wi-Fi photo browser for the Omarchy Linux desktop.
+  audience:
+  - owners
+  likely_cameras: []
+  next_step: 'Reviewed 2026-12-26: works on one Linux desktop only, and listed apps do the same.'
+  last_commit: '2026-12-24'
+  test_claim:
+    level: not-stated
+    basis: No camera named
+- type: repo
+  id: repo.quasiniusquaks-om1-immich-bridge
+  full_name: QuasiniusQuaks/om1-immich-bridge
+  listing: declined
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: Copies OM-1 photos to a home server for Immich. In German.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.om1
+  next_step: 'Reviewed 2026-12-26: has not run with a real camera yet.'
+  last_commit: '2026-12-20'
+  test_claim:
+    level: untested
+    basis: README offers a demo with a simulated camera
+- type: repo
+  id: repo.hongxuan111-om-system-gps-log-helper
+  full_name: hongxuan111/OM-system-GPS-LOG-helper
+  listing: declined
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: Describes a desktop viewer for camera GPS logs.
+  audience:
+  - owners
+  likely_cameras: []
+  next_step: 'Reviewed 2026-12-26: the repository holds a README and no program source, so there is nothing to review.'
+  last_commit: '2026-12-26'
+  test_claim:
+    level: not-stated
+    basis: Three files and no source code
+- type: repo
+  id: repo.abalakov-open-em1m3
+  full_name: abalakov/open-em1m3
+  listing: declined
+  project_ids: []
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: German and English text for the look converter of open-em1m3.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.em1-iii
+  next_step: 'Reviewed 2026-12-26: one small branch; the Atlas follows open-em1m3 itself.'
+  fork_of:
+    full_name: Cribug2022/open-em1m3
+  last_commit: '2026-12-13'
+  test_claim:
+    level: not-applicable
+    basis: One small branch

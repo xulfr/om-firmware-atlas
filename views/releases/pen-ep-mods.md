@@ -2,7 +2,24 @@
 
 # pen-ep-mods: releases
 
-2 releases, newest first. [Back to the project](../projects/pen-ep-mods.md).
+3 releases, newest first. [Back to the project](../projects/pen-ep-mods.md).
+
+<div class="release-item" markdown="1">
+
+**[E-P2 2.7 beta 1](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p2-v2.7-beta1)** <span class="pill pill-alpha">Pre-release</span> · 26 Dec 2026
+{ .release-head }
+
+- Six film looks and your own from the SD card, in the Art Filters and in P, A, S and M.
+- Focus peaking, zebra, a focus meter and a clean live view.
+- 5:4, 2:1, 21:9 and XPan formats, and the stabiliser follows the menu setting.
+
+Tested on one E-P2 with a broken stabiliser; nobody has tried it with a working one, or gone back to stock on an E-P2. Keep the camera language on English, because other languages can crash the camera with film looks (#178).
+{ .release-warning }
+
+PEN E-P2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P2+%C2%B7+stock+firmware%3A+&package=pen-ep-mods+%C2%B7+e-p2-v2.7-beta1)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

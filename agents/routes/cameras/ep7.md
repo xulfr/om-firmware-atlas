@@ -8,7 +8,7 @@ Exact ID: `camera.ep7`. Codes: E142. [Human status view](../../../views/cameras/
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [ep7.yaml](../../../records/cameras/ep7.yaml) | Identity and aliases | 545 | ~137 |
+| [ep7.yaml](../../../records/cameras/ep7.yaml) | Identity and aliases | 571 | ~143 |
 | [ep7-1100.yaml](../../../records/firmware/ep7/ep7-1100.yaml) | PEN E-P7 firmware 1.1 | 469 | ~118 |
 
 ## Existing project homes
@@ -20,6 +20,7 @@ Exact ID: `camera.ep7`. Codes: E142. [Human status view](../../../views/cameras/
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md): Ghidra disassembly and decompiler support for MN10300, AM33 and AM33-2.
 - [om-usb](../projects/om-usb.md): Controls a PEN E-P7 from a Windows PC over USB while the camera keeps working, with a simulator and a porting guide.
 - [EP7HSL](../projects/ep7hsl.md): Colour wheel with hue and lightness, automatic dynamic range, flash link and handheld RAW stacking for the PEN E-P7 on 1.1. Mostly in Chinese.
+- [E-P7 Film Hack](../projects/ep7-film-hack.md): Hue and lightness for the COLOR profiles of the PEN E-P7 on 1.1, with recipes sent over Wi-Fi. For developers.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 

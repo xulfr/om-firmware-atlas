@@ -24,4 +24,5 @@ records:
   - project.ghidra-mn103
   - project.om-usb
   - project.ep7hsl
+  - project.ep7-film-hack
   coverage: initial-review

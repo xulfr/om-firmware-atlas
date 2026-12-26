@@ -22,7 +22,7 @@ The widest set of extras for the OM-D E-M1 Mark II.
 **Type:** mod · **Cameras:** [OM-D E-M1 Mark II](#for-em1-ii) · **Latest release:** [v1.6.0](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.0), 22 Dec 2026 · **Maintained by** [jinl1874](https://github.com/jinl1874)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>More picture formats</li><li>XPan 65:24</li><li>12-colour wheel</li><li>Looks on a button</li><li>Shutter sounds</li><li>Digital crop and AF-ON</li></ul><p>and 2 more</p></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>More picture formats</li><li>XPan 65:24</li><li>12-colour wheel</li><li>Looks on a button</li><li>Shutter sounds</li><li>Digital crop and AF-ON</li></ul><p>and 3 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -45,7 +45,7 @@ The menus and documents are in Chinese. The camera keeps showing 3.7.0 as its ve
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 8 features, including More picture formats, XPan 65:24 and 12-colour wheel.
+**For this camera:** 9 features, including More picture formats, XPan 65:24 and 12-colour wheel.
 { .card-for }
 
 **Get it:** [v1.6.0](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.0), 22 Dec 2026 · [Install guide](https://github.com/jinl1874/em12-firmware/blob/main/README.md)
@@ -158,6 +158,18 @@ The Custom picture mode offers ten built-in looks instead of six. Velvia, Kodach
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**English menus (fork)** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-english-menus-fork }
+
+A script by abalakov turns the added menu text into English. Its author calls it tested. It is for developers: there is no guide or finished file.
+
+[OM-D E-M1 Mark II](../cameras/em1-ii.md)
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
@@ -199,5 +211,6 @@ Version 1.6.0 (2026-12-22) is the newest. The README says the publisher did a fi
 - [EM12 Firmware overview and install](../sources/em12-firmware.readme.md)
 - [EM12 Firmware 1.5.2 notes](../sources/em12-firmware.v152.md)
 - [EM12 Firmware 1.6.0 notes](../sources/em12-firmware.v160.md)
+- [EM12 Firmware English menu script](../sources/em12-firmware.english.md)
 
 [Canonical record](../../records/projects/em12-firmware.yaml) · Last reviewed 26 Dec 2026.

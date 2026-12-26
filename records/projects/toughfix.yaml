@@ -1,0 +1,42 @@
+schema_version: 1
+records:
+- type: project
+  id: project.toughfix
+  title: ToughFix
+  summary: Makes and loads fresh GPS assistance data for the Tough TG-1 and TG-6 from a Linux computer.
+  source_refs:
+  - source.toughfix.readme
+  - source.toughfix.tg6
+  topics:
+  - interfaces
+  - tooling
+  last_reviewed: '2026-12-26'
+  url: https://github.com/anderson-arlen/ToughFix
+  kind: tool
+  camera_ids:
+  - camera.tg6
+  - camera.tg1
+  contribution_home: https://github.com/anderson-arlen/ToughFix/issues
+  related_projects: []
+  status_summary: Version 0.1.3 is from 2026-11-08. A TG-6 on firmware 1.00 accepted the data. One outdoor try found a
+    position in about five seconds, but the author says a reliable improvement is not established.
+  tagline: Fresh GPS data for Tough cameras, straight from Linux.
+  description:
+  - A Tough camera finds its position faster with recent satellite data. ToughFix works that data out itself from public
+    sources and loads it when you plug the camera in.
+  - The author wrote it because the official updates for the TG-1 have stopped and the official program did not run on
+    Linux.
+  - It changes no firmware. Do not unplug the camera while the tray icon is amber.
+  maintainers:
+  - label: anderson-arlen
+    url: https://github.com/anderson-arlen
+  features:
+  - name: GPS data when you plug in
+    summary: Up to 28 days ahead on the TG-6 and 14 on the TG-1, on Linux.
+    camera_ids:
+    - camera.tg6
+    - camera.tg1
+    status: released
+    themes:
+    - computer
+    source_ref: source.toughfix.readme

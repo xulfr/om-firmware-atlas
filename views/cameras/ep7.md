@@ -10,7 +10,7 @@ Model E142
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [Caduceus for E-P7](#caduceus-ep7) · [db firmware / om-c-firmware](#db-firmware) · [om-usb](#om-usb) · [EP7HSL](#ep7hsl)
+On this page: [Caduceus for E-P7](#caduceus-ep7) · [db firmware / om-c-firmware](#db-firmware) · [om-usb](#om-usb) · [EP7HSL](#ep7hsl) · [In development](#in-development)
 { .page-jumps }
 
 
@@ -151,6 +151,15 @@ Trial version. An abnormal update can leave a camera that does not start, and go
 
 </section>
 
+## In development { #in-development }
+
+### E-P7 Film Hack { #ep7-film-hack }
+
+Research for developers, so no install guide is linked here.
+
+[Full project details](../projects/ep7-film-hack.md#for-ep7)
+
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
@@ -216,6 +225,7 @@ The guide separates container and runtime mappings; full digest is not imported.
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-ep7) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
 - [om-usb](../projects/om-usb.md#for-ep7) · [Repository or project home](https://github.com/r-hg/om-usb)
 - [EP7HSL](../projects/ep7hsl.md#for-ep7) · [Repository or project home](https://github.com/JDui/oly_fw_analysis_ep7)
+- [E-P7 Film Hack](../projects/ep7-film-hack.md#for-ep7) · [Repository or project home](https://github.com/ZakuZakuu/ep7-film-hack)
 
 ## Named addresses { #address-list }
 

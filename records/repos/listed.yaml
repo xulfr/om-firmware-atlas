@@ -1476,3 +1476,274 @@ records:
     branch: mcp-server
   project_ids:
   - project.om-emu
+- type: repo
+  id: repo.jbierling-cados-em5i
+  full_name: jbierling/CadOS-EM5I
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.cados
+- type: repo
+  id: repo.gguram-olymging-recipe
+  full_name: gguram/Olymging_Recipe
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: README says no firmware is distributed; no update image among the tracked file names. Release attachments were
+      not opened.
+  project_ids:
+  - project.olymging-recipe
+- type: repo
+  id: repo.webnovel-web-revivee300
+  full_name: webnovel-web/REVIVEE300
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: README says no Olympus firmware is in the repository or its releases; no update image among the tracked file
+      names. Release attachments were not opened.
+  project_ids:
+  - project.revive-e300
+- type: repo
+  id: repo.famousmaslina-rawspark
+  full_name: FamousMaslina/RAWSpark
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.rawspark
+- type: repo
+  id: repo.zakuzakuu-ep7-film-hack
+  full_name: ZakuZakuu/ep7-film-hack
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.ep7-film-hack
+- type: repo
+  id: repo.dferreiramarques-filmpen
+  full_name: dferreiramarques/filmpen
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.filmpen
+- type: repo
+  id: repo.anderson-arlen-toughfix
+  full_name: anderson-arlen/ToughFix
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.toughfix
+- type: repo
+  id: repo.rigacciorg-oly-imageshare
+  full_name: RigacciOrg/oly-imageshare
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.oly-imageshare
+- type: repo
+  id: repo.isaacsol211-pen-f-app
+  full_name: Isaacsol211/Pen-F-app
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.shutterlink
+- type: repo
+  id: repo.mattb-olympus-color-profiles
+  full_name: mattb/olympus-color-profiles
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.om-workspace-control
+- type: repo
+  id: repo.snipsengineering-om-emu-stylus1
+  full_name: snipsengineering/om-emu-stylus1
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Releases were not checked.
+  fork_of:
+    full_name: flatpanda/om-emu
+    branch: e111
+  project_ids:
+  - project.om-emu
+- type: repo
+  id: repo.jbierling-caduceus-em10iv
+  full_name: jbierling/Caduceus-EM10IV
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Releases were not checked.
+  fork_of:
+    full_name: hessius/Caduceus-EM10IV
+  project_ids:
+  - project.caduceus-em10-iv
+- type: repo
+  id: repo.abalakov-em12-firmware
+  full_name: abalakov/em12-firmware
+  listing: listed
+  licences: []
+  screening:
+    files: true
+    releases: null
+    checked_on: '2026-12-26'
+    basis: The fork keeps a file with the main part of the E-M1 Mark II firmware from the original repository. Releases were
+      not checked.
+  fork_of:
+    full_name: jinl1874/em12-firmware
+    branch: codex/d13-english-menu
+  project_ids:
+  - project.em12-firmware
+- type: repo
+  id: repo.em10brew-em10-fw
+  full_name: em10brew/em10-fw
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: Setup script downloads the official file; no update image among the tracked file names. Release attachments
+      were not opened.
+  project_ids:
+  - project.em10-fw
+- type: repo
+  id: repo.em10brew-em10-loader
+  full_name: em10brew/em10-loader
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.em10-fw
+- type: repo
+  id: repo.em10brew-em10-plugins
+  full_name: em10brew/em10-plugins
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.em10-fw
+- type: repo
+  id: repo.em10brew-em10-exploit
+  full_name: em10brew/em10-exploit
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.em10-fw
+- type: repo
+  id: repo.em10brew-em10-toolchain
+  full_name: em10brew/em10-toolchain
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.em10-fw
+- type: repo
+  id: repo.em10brew-em10brew-github-io
+  full_name: em10brew/em10brew.github.io
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: The install page adds changes to a stock file you supply; it links to a mirror for that file. The repository
+      holds the changes only, not an update image.
+  project_ids:
+  - project.em10-fw

@@ -4,11 +4,11 @@
 
 Firmware lab, model ports, traces and patch overlays.
 
-[Contribution home](https://github.com/flatpanda/om-emu/issues). These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. On the OM-1, OM-1 Mark II and OM-3 the shutter and record buttons run through the firmware's own shooting tasks, with autofocus scanning, exposure work and the capture still stood in. High Res Shot, Live ND and focus stacking stop at their merge. On 2026-12-23 the project added 76 lens models and a server that lets AI tools drive a camera, and the server gained breakpoints and single steps soon after.
+[Contribution home](https://github.com/flatpanda/om-emu/issues). These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. On the OM-1, OM-1 Mark II and OM-3 the shutter and record buttons run through the firmware's own shooting tasks, with autofocus scanning, exposure work and the capture still stood in. High Res Shot and focus stacking stop at their merge, and Live ND at its first request. On 2026-12-23 the project added 76 lens models and a server that lets AI tools drive a camera, and the server gained breakpoints and single steps soon after.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om-emu.yaml](../../../records/projects/om-emu.yaml) | Project scope, related work and contribution destination | 5,089 | ~1,273 |
-| [emu.yaml](../../../records/sources/emu.yaml) | Find the relevant source/observation ID; use bounded reads | 5,123 | ~1,281 |
+| [om-emu.yaml](../../../records/projects/om-emu.yaml) | Project scope, related work and contribution destination | 5,500 | ~1,375 |
+| [emu.yaml](../../../records/sources/emu.yaml) | Find the relevant source/observation ID; use bounded reads | 5,901 | ~1,476 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

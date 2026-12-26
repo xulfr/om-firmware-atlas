@@ -1,0 +1,18 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.tg1
+  title: Olympus Tough TG-1
+  summary: A 2012 waterproof compact, with a Linux app that replaces its discontinued GPS assistance updates.
+  source_refs:
+  - source.toughfix.readme
+  topics: []
+  last_reviewed: '2026-12-26'
+  aliases:
+  - TG-1
+  - TG1
+  - Tough TG-1
+  model_codes: []
+  project_ids:
+  - project.toughfix
+  coverage: initial-review

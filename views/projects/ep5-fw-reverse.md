@@ -95,7 +95,7 @@ One early build (2026-11-13) ran on a camera and was removed again. Everything s
 
 ## Related work
 
-[Caduceus for E-P7](caduceus-ep7.md), [em10-fw](em10-fw.md), [Mark One](mark-one.md)
+[Caduceus for E-P7](caduceus-ep7.md), [em10brew](em10-fw.md), [Mark One](mark-one.md)
 
 ## Sources and record
 

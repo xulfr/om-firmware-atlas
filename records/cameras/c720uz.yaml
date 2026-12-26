@@ -18,4 +18,5 @@ records:
   - E003
   project_ids:
   - project.exspark
+  - project.rawspark
   coverage: initial-review

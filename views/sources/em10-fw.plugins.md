@@ -4,14 +4,14 @@
 
 Card layout, loader, SDK and the firmware facts plugins rely on.
 
-**[Open original source](https://github.com/cmdada/em10-fw/blob/6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1/notes/plugins.md)**
+**[Open original source](https://github.com/em10brew/em10-fw/blob/beff7074180bcbcec7b0fbcc357d124fb5024f02/notes/plugins.md)**
 
 **Kind:** github file. **Locator:** notes/plugins.md.
 
-**Revision / release:** `6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `beff7074180bcbcec7b0fbcc357d124fb5024f02`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em10-fw.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/em10-fw.yaml) · Last reviewed 26 Dec 2026.

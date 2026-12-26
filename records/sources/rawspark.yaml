@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.rawspark.readme
+  title: RAWSpark overview
+  summary: Use, outputs, supported files, editor tests and warnings.
+  source_kind: github-file
+  repo_id: repo.famousmaslina-rawspark
+  path: README.md
+  commit: 89b8603b6846b936894622bb12fe6a3af7d531f6
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.rawspark.development
+  title: RAWSpark development notes
+  summary: Build steps, processing and tests.
+  source_kind: github-file
+  repo_id: repo.famousmaslina-rawspark
+  path: DEVELOPMENT.md
+  commit: 89b8603b6846b936894622bb12fe6a3af7d531f6
+  last_reviewed: '2026-12-26'

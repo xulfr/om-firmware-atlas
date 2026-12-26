@@ -1,6 +1,22 @@
 schema_version: 1
 records:
 - type: release
+  id: release.pen-ep-mods.e-p2-v2.7-beta1
+  project_id: project.pen-ep-mods
+  tag: e-p2-v2.7-beta1
+  title: E-P2 2.7 beta 1
+  date: '2026-12-26'
+  prerelease: true
+  camera_ids:
+  - camera.ep2
+  highlights:
+  - Six film looks and your own from the SD card, in the Art Filters and in P, A, S and M.
+  - Focus peaking, zebra, a focus meter and a clean live view.
+  - 5:4, 2:1, 21:9 and XPan formats, and the stabiliser follows the menu setting.
+  warning: Tested on one E-P2 with a broken stabiliser; nobody has tried it with a working one, or gone back to stock on an
+    E-P2. Keep the camera language on English, because other languages can crash the camera with film looks (#178).
+  source_ref: source.penep.ep2-v27beta1
+- type: release
   id: release.pen-ep-mods.e-p1-v2.7-beta1
   project_id: project.pen-ep-mods
   tag: e-p1-v2.7-beta1

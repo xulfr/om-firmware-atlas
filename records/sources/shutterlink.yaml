@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.shutterlink.readme
+  title: Shutterlink overview
+  summary: Supported cameras and their test state, features and price.
+  source_kind: github-file
+  repo_id: repo.isaacsol211-pen-f-app
+  path: README.md
+  commit: 2758aac42177d9d9446c940c3e24c8518a282aa8
+  last_reviewed: '2026-12-26'

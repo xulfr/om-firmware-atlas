@@ -7,7 +7,7 @@ records:
   source_kind: github-file
   repo_id: repo.ilia-pen-ep-mods
   path: README.md
-  commit: a872521a0bcd33116160c441a07f9d410ec3add7
+  commit: 535a3bc523b0373a9c9164514fc831cfa7e85bb5
   last_reviewed: '2026-12-26'
 - type: source
   id: source.penep.hashes
@@ -25,7 +25,7 @@ records:
   source_kind: github-file
   repo_id: repo.ilia-pen-ep-mods
   path: docs/releases/e-p1-v2.6.md
-  commit: a872521a0bcd33116160c441a07f9d410ec3add7
+  commit: 535a3bc523b0373a9c9164514fc831cfa7e85bb5
   last_reviewed: '2026-12-26'
 - type: source
   id: source.penep.v27beta1
@@ -37,6 +37,19 @@ records:
   commit: 3a094e03a33f792db6f49fc38936274cda3867f1
   tracked_ref: e-p1-v2.7-beta1
   published_on: '2026-12-24'
+  last_reviewed: '2026-12-26'
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
+    in this review.
+- type: source
+  id: source.penep.ep2-v27beta1
+  title: pen-ep-mods E-P2 2.7 beta 1 release notes
+  summary: New features, camera tests on one E-P2, limits and the camera language warning.
+  source_kind: github-file
+  repo_id: repo.ilia-pen-ep-mods
+  path: docs/releases/e-p2-v2.7-beta1.md
+  commit: eb807b7ae2b43fda403ffa74c569662c9f95abe3
+  tracked_ref: e-p2-v2.7-beta1
+  published_on: '2026-12-26'
   last_reviewed: '2026-12-26'
   reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
     in this review.

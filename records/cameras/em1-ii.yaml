@@ -23,4 +23,5 @@ records:
   - project.caduceus-em1-ii
   - project.em1-ii-feature-ports
   - project.omcap
+  - project.olymging-recipe
   coverage: initial-review

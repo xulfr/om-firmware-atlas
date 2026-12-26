@@ -121,6 +121,12 @@ No release is published, so you build this yourself.
 
 [Full project details](../projects/fenykl-film-recipes.md#for-em10-ii)
 
+### Olymging Recipe { #olymging-recipe }
+
+A test version. Its current build has not been checked on a camera, so no install guide is linked here.
+
+[Full project details](../projects/olymging-recipe.md#for-em10-ii)
+
 ### fovea { #fovea }
 
 Partial and without an install guide. The main plugin builds for the E-M10 Mark II 1.4 with the settings page, battery percentage, focus meter and pre-capture; the film looks are E-PL3 only. For this body the upstream fenykl is the maintained project.
@@ -197,6 +203,8 @@ Stock update file OLY_E_120_1400_0000_0000.BIN, 69,599,232 bytes; the only input
 - [Caduceus for E-M10 Mark II](../projects/caduceus-em10-ii.md#for-em10-ii) · [Repository or project home](https://github.com/jbierling/Caduceus-EM10II)
 - [fenykl film recipes](../projects/fenykl-film-recipes.md#for-em10-ii) · [Repository or project home](https://github.com/Jakob-zett/fenykl-film-recipes)
 - [E-M1 Mark II feature ports](../projects/em1-ii-feature-ports.md#for-em10-ii) · [Repository or project home](https://github.com/kylemsguy/oly_fw_analysis)
+- [Olymging Recipe](../projects/olymging-recipe.md#for-em10-ii) · [Repository or project home](https://github.com/gguram/Olymging_Recipe)
+- [Oly ImageShare](../projects/oly-imageshare.md#for-em10-ii) · [Repository or project home](https://github.com/RigacciOrg/oly-imageshare)
 
 ## Named addresses { #address-list }
 

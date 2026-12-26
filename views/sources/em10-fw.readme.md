@@ -2,13 +2,13 @@
 
 # em10-fw overview
 
-Notice that the project moved to em10brew, then the old contents, build steps, what ran on the camera and how one failed update was recovered.
+What the notes, tools, emulator and open kernel cover, and the sibling repositories.
 
-**[Open original source](https://github.com/cmdada/em10-fw/blob/aa70f141ffa6a30c9336984df6225f1c7f7dbe77/README.md)**
+**[Open original source](https://github.com/em10brew/em10-fw/blob/beff7074180bcbcec7b0fbcc357d124fb5024f02/README)**
 
-**Kind:** github file. **Locator:** README.md.
+**Kind:** github file. **Locator:** README.
 
-**Revision / release:** `aa70f141ffa6a30c9336984df6225f1c7f7dbe77`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `beff7074180bcbcec7b0fbcc357d124fb5024f02`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

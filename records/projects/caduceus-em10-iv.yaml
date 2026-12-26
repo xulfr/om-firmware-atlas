@@ -18,6 +18,7 @@ records:
   - source.cem10iv.v051
   - source.cem10iv.v052rc1
   - source.cem10iv.v052rc2
+  - source.cem10iv.jbierling-fork
   topics:
   - colour
   - interfaces
@@ -217,3 +218,14 @@ records:
     source_ref: source.cem10iv.v052rc1
     themes:
     - controls
+  - name: Small focus point, lens correction and screenshot (fork)
+    summary: Version 0.6.0 of a fork by jbierling adds a focus point about half the size, and buttons for lens corrections
+      and screenshots. It worked on one camera; the parts were not reported one by one.
+    camera_ids:
+    - camera.em10-iv
+    status: testing
+    themes:
+    - controls
+    - lenses
+    - focus-aids
+    source_ref: source.cem10iv.jbierling-fork

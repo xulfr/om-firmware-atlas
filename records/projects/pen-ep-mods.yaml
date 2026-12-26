@@ -4,12 +4,13 @@ records:
   id: project.pen-ep-mods
   title: pen-ep-mods
   summary: Builds for the E-P1, E-P2 and E-P3 that turn off a broken stabiliser, with film looks and focus aids for the
-    E-P1.
+    E-P1 and E-P2.
   source_refs:
   - source.penep.readme
   - source.penep.hashes
   - source.penep.v26
   - source.penep.v27beta1
+  - source.penep.ep2-v27beta1
   topics:
   - capture
   - colour
@@ -29,7 +30,7 @@ records:
   - project.fenykl
   - project.om-emu
   status_summary: E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 1.4 and E-P3 1.8. E-P1
-    2.7 beta 1 (2026-12-24) is a test version. With 2.6 and 2.7, keep the camera language on English while using film looks.
+    2.7 beta 1 (2026-12-24) and E-P2 2.7 beta 1 (2026-12-26) are test versions. With 2.6 and 2.7, keep the camera language on English while using film looks.
     E-P3 1.9 and 1.10 are marked untested. Going back to stock was tested on one E-P1.
   install_guides:
   - camera_id: camera.ep1
@@ -43,12 +44,13 @@ records:
     checked_on: '2026-12-26'
   - camera_id: camera.ep2
     firmware_id: firmware.ep2-1302
-    url: https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start
+    url: https://github.com/Ilia/pen-ep-mods/blob/main/docs/flashing-e-p2.md
     effort: expert
-    needs: A Mac or Linux computer with Python installed, a charged battery and an SD card. You type three commands, which
+    needs: A Mac or Linux computer with Python installed, a charged battery and an SD card. You type a few commands, which
       also download the official firmware. Flash the unmodified official file first, as the guide asks.
-    going_back: Copy the official file to the card and update the same way. The project has not yet tested this on a camera.
-    checked_on: '2026-12-23'
+    going_back: Copy the official file to the card and update the same way, after changing the settings the guide names. The
+      project has not yet tested this on an E-P2.
+    checked_on: '2026-12-26'
   - camera_id: camera.ep3
     firmware_id: firmware.ep3-1600
     url: https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start
@@ -60,8 +62,8 @@ records:
   tagline: Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
   description:
   - 'The main use is a body whose stabiliser has failed: these builds do not start it, which removes the blinking icon and
-    gives sharp photos. The E-P2 and E-P3 builds switch stabilisation off for good, so they are only for a broken one. On
-    the E-P1, versions 2.5 and later follow the camera''s own stabiliser setting.'
+    gives sharp photos. E-P2 1.4 and the E-P3 builds switch stabilisation off for good, so they are only for a broken one. E-P1
+    2.5 and later and the E-P2 beta follow the camera''s own stabiliser setting.'
   - The E-P1 has the most work. Version 2.6 adds film looks from the SD card, focus peaking, zebra stripes and 5:4, 21:9
     and XPan formats.
   - You build each file from the official firmware, which the tools download and check. The project asks you to flash the
@@ -74,8 +76,8 @@ records:
     note: Keep the camera language on English while using film looks with 2.6 or 2.7. Other languages crashed the emulator,
       and a fix is planned for 2.8.
   - camera_id: camera.ep2
-    note: One build, 1.4, which switches the stabiliser off for good. Use it only if yours is broken. Film looks and focus
-      aids are planned.
+    note: Version 1.4 switches the stabiliser off for good, so use it only if yours is broken. The newer 2.7 beta 1 adds film
+      looks, focus aids and wide formats. It was tested on one E-P2 with a broken stabiliser. Keep the camera language on English.
   - camera_id: camera.ep3
     note: Build 1.8 switches the stabiliser off for good, so use it only if yours is broken, and adds a Portra 400 look.
       Later builds are marked untested.
@@ -90,6 +92,14 @@ records:
     - focus-aids
     since: e-p1-v2.7-beta1
     source_ref: source.penep.v27beta1
+  - name: Film looks, focus aids and wide formats on the E-P2
+    summary: Brings most of the E-P1 features to the E-P2, in a test version.
+    camera_ids:
+    - camera.ep2
+    status: testing
+    themes: [film-looks, focus-aids, exposure, aspect-ratios]
+    since: e-p2-v2.7-beta1
+    source_ref: source.penep.ep2-v27beta1
   - name: Stabiliser off
     summary: Stops a broken stabiliser from being started, for sharp photos and no blinking icon.
     camera_ids:

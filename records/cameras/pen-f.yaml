@@ -23,4 +23,6 @@ records:
   - project.omcap
   - project.pen-f-tone-grain
   - project.olyom-isp-bench
+  - project.shutterlink
+  - project.om-workspace-control
   coverage: initial-review

@@ -1,0 +1,16 @@
+schema_version: 1
+records:
+- type: release
+  id: release.rawspark.v0.4-b0016
+  project_id: project.rawspark
+  tag: V0.4-b0016
+  title: RAWSpark 0.4
+  date: '2026-12-25'
+  prerelease: false
+  camera_ids:
+  - camera.c2
+  - camera.c720uz
+  highlights:
+  - Converts several photos at once
+  - Accepts files from any EXSpark version with a known layout
+  source_ref: source.rawspark.readme

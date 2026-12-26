@@ -4,11 +4,11 @@
 
 Startup, model translation and verification, the comparison results and the fidelity defect table, with machine-owned time and a natively scheduled start on E143, E146 and E147. The look model (F03) was removed on 2026-12-14.
 
-**[Open original source](https://github.com/flatpanda/om-emu/blob/1264d737dedb2dc5aec08a9f397f7e98d89808a4/emu/ARCHITECTURE.md)**
+**[Open original source](https://github.com/flatpanda/om-emu/blob/be40c96eb5c55a5dfe91b2672ca4808f469ddc6b/emu/ARCHITECTURE.md)**
 
 **Kind:** github file. **Locator:** emu/ARCHITECTURE.md.
 
-**Revision / release:** `1264d737dedb2dc5aec08a9f397f7e98d89808a4`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `be40c96eb5c55a5dfe91b2672ca4808f469ddc6b`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

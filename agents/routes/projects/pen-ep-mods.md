@@ -2,14 +2,14 @@
 
 # pen-ep-mods
 
-Builds for the E-P1, E-P2 and E-P3 that turn off a broken stabiliser, with film looks and focus aids for the E-P1.
+Builds for the E-P1, E-P2 and E-P3 that turn off a broken stabiliser, with film looks and focus aids for the E-P1 and E-P2.
 
-[Contribution home](https://github.com/Ilia/pen-ep-mods/issues). E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 1.4 and E-P3 1.8. E-P1 2.7 beta 1 (2026-12-24) is a test version. With 2.6 and 2.7, keep the camera language on English while using film looks. E-P3 1.9 and 1.10 are marked untested. Going back to stock was tested on one E-P1.
+[Contribution home](https://github.com/Ilia/pen-ep-mods/issues). E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 1.4 and E-P3 1.8. E-P1 2.7 beta 1 (2026-12-24) and E-P2 2.7 beta 1 (2026-12-26) are test versions. With 2.6 and 2.7, keep the camera language on English while using film looks. E-P3 1.9 and 1.10 are marked untested. Going back to stock was tested on one E-P1.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [pen-ep-mods.yaml](../../../records/projects/pen-ep-mods.yaml) | Project scope, related work and contribution destination | 5,605 | ~1,402 |
-| [pen-ep-mods.yaml](../../../records/releases/pen-ep-mods.yaml) | Releases, newest first, with install details and warnings | 1,569 | ~393 |
-| [pen-ep-mods.yaml](../../../records/sources/pen-ep-mods.yaml) | Find the relevant source/observation ID; use bounded reads | 1,580 | ~395 |
+| [pen-ep-mods.yaml](../../../records/projects/pen-ep-mods.yaml) | Project scope, related work and contribution destination | 6,166 | ~1,542 |
+| [pen-ep-mods.yaml](../../../records/releases/pen-ep-mods.yaml) | Releases, newest first, with install details and warnings | 2,308 | ~577 |
+| [pen-ep-mods.yaml](../../../records/sources/pen-ep-mods.yaml) | Find the relevant source/observation ID; use bounded reads | 2,154 | ~539 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

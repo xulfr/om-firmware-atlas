@@ -82,20 +82,6 @@ Tool
 
 </div>
 
-<div class="project-card" data-filter-item data-camera="OM-D E-M10 (Mark I)" markdown="1">
-
-[em10-fw](../projects/em10-fw.md){ .card-title }
-
-A deep look inside the original OM-D E-M10, with plugins that load from the SD card.
-
-For: OM-D E-M10 (Mark I)
-{ .card-cameras }
-
-Research
-{ .card-meta }
-
-</div>
-
 <div class="project-card" data-filter-item data-camera="SP-550UZ" markdown="1">
 
 [SP-550UZ knowledge base](../projects/sp550uz-re.md){ .card-title }
@@ -187,6 +173,20 @@ For: OM-3
 { .card-cameras }
 
 Research
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="PEN-F" markdown="1">
+
+[OM Workspace control](../projects/om-workspace-control.md){ .card-title }
+
+Drive the official RAW engine from a script.
+
+For: PEN-F
+{ .card-cameras }
+
+Tool
 { .card-meta }
 
 </div>

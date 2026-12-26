@@ -2,14 +2,22 @@ schema_version: 1
 records:
 - type: project
   id: project.em10-fw
-  title: em10-fw
-  summary: Notes, an emulator, an SD card plugin loader and an experimental open kernel for the original E-M10 on 1.4.
+  title: em10brew
+  summary: SD card plugins, an emulator, a compiler and firmware notes for the original E-M10 on 1.4.
   source_refs:
   - source.em10-fw.readme
   - source.em10-fw.notes
   - source.em10-fw.system
   - source.em10-fw.focus
   - source.em10-fw.plugins
+  - source.em10-fw.em10mk2
+  - source.em10-fw.guide
+  - source.em10-fw.recovery
+  - source.em10-fw.plugin-list
+  - source.em10-fw.loader
+  - source.em10-fw.plugins-readme
+  - source.em10-fw.exploit
+  - source.em10-fw.toolchain
   - source.em10-fw.zh
   topics:
   - platform
@@ -18,8 +26,8 @@ records:
   - interfaces
   - patching
   last_reviewed: '2026-12-26'
-  url: https://github.com/cmdada/em10-fw
-  kind: research
+  url: https://github.com/em10brew/em10-fw
+  kind: mod
   camera_ids:
   - camera.em10
   contribution_home: https://github.com/em10brew/em10-fw/issues
@@ -28,51 +36,78 @@ records:
   - project.om-emu
   - project.ghidra-mn103
   - project.fenykl
-  status_summary: 'The project has moved to the em10brew organisation, and this repository is archived; the author calls
-    its README out of date. That README lists what ran on the author''s camera: the loader, the capture plugins, the theme
-    and the web pages work; focus bracketing does not move the lens, and photo upload never got a network address. The Atlas
-    has not reviewed the new repositories yet.'
-  tagline: A deep look inside the original OM-D E-M10, with plugins that load from the SD card.
+  status_summary: Formerly em10-fw by cmdada, whose old repository is archived. Of the eleven plugins, seven are marked
+    as working on the camera, three have run in the emulator only, and focus bracketing does not work yet. The author brought
+    the camera back from bad updates more than once with the OK button update; overwriting its start-up region cannot be
+    undone.
+  tagline: Plugins for the original OM-D E-M10, loaded from the SD card.
   description:
-  - The notes cover memory, start-up, the operating system, USB, Wi-Fi, movies, focus, menus and what a firmware update
-    really writes.
   - A small loader is added to the firmware once. After that, plugins go on the SD card and get their own page in the Setup
-    menu. Nine come with it, for things like single-colour photos, raw monochrome and film looks.
-  - The emulator starts the real firmware as far as the menus, and an open kernel runs in that emulator only. The author
-    bought the camera to take apart, and asks you not to use this on a camera you need.
+    menu, where you switch each on or off.
+  - The plugins keep one colour and turn the rest grey, take raw monochrome photos, add film looks or a flat profile, and
+    more. The update also changes the menu colours and font.
+  - For developers there are notes on the whole system, a compiler, an emulator that takes pictures and an open kernel that
+    runs in the emulator. The notes now also cover the E-M10 Mark II, III and IV.
   maintainers:
   - label: cmdada
     url: https://github.com/cmdada
   links:
-  - label: New home and install page
+  - label: Install guide and wiki
     url: https://em10.adabit.org
-  - label: New repositories
+  - label: All repositories
     url: https://github.com/em10brew
   features:
   - name: SD card plugins
     summary: A loader and an SDK for small programs that run from the card, with a page in the Setup menu.
     camera_ids:
     - camera.em10
-    status: testing
-    source_ref: source.em10-fw.readme
-  - name: Capture plugins
-    summary: Single colour, raw monochrome and film looks. They take between 3 and 16 seconds a photo.
+    status: released
+    themes:
+    - card-loaded
+    source_ref: source.em10-fw.loader
+  - name: Colour splash and film looks
+    summary: One colour kept, in live view too; six film looks with grain; and a flat profile.
+    camera_ids:
+    - camera.em10
+    status: released
+    themes:
+    - film-looks
+    - colour-editing
+    source_ref: source.em10-fw.plugin-list
+  - name: Raw monochrome
+    summary: Black and white straight from the sensor, about 3 seconds a photo.
+    camera_ids:
+    - camera.em10
+    status: released
+    themes:
+    - monochrome
+    source_ref: source.em10-fw.plugin-list
+  - name: Keystone, film negatives and raw exposure
+    summary: Straightens buildings, turns photographed negatives into positives and draws the raw histogram. In the emulator
+      only so far.
     camera_ids:
     - camera.em10
     status: testing
-    source_ref: source.em10-fw.readme
+    source_ref: source.em10-fw.plugin-list
   - name: System emulator
-    summary: Starts the stock firmware on a computer up to its menus, without image processing.
+    summary: Starts the stock firmware on a computer, takes pictures with a stand-in for the image processor and runs the
+      plugins.
     camera_ids:
     - camera.em10
     status: released
     source_ref: source.em10-fw.readme
   - name: Open kernel
-    summary: FreeRTOS running on the camera's processor type, in the emulator only.
+    summary: FreeRTOS on the camera's processor type, in the emulator only.
     camera_ids:
     - camera.em10
     status: research
     source_ref: source.em10-fw.readme
+  - name: Compiler for the camera
+    summary: GCC 14 for the processor, ready built for Linux.
+    camera_ids:
+    - camera.em10
+    status: released
+    source_ref: source.em10-fw.toolchain
   - name: Chinese plugins and Windows builder
     summary: Plugin menus in Simplified Chinese and a file you double-click to build on Windows, in a fork by CoralHymn.
       The original plugins still work with it.
@@ -82,3 +117,14 @@ records:
     themes:
     - languages
     source_ref: source.em10-fw.zh
+  install_guides:
+  - camera_id: camera.em10
+    firmware_id: firmware.em10-1400
+    url: https://em10.adabit.org/before-you-begin
+    effort: easy
+    needs: A web browser, a charged battery and an SD card. The page builds the files on your computer from the official
+      1.4 file. Read its recovery page first.
+    going_back: The page also makes a recovery zip with the official firmware. Unzip it to the card and update the same
+      way.
+    going_back_url: https://em10.adabit.org/recovery
+    checked_on: '2026-12-26'

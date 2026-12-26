@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.ep7-film-hack.readme
+  title: E-P7 Film Hack overview
+  summary: State, tools, earlier research and rules.
+  source_kind: github-file
+  repo_id: repo.zakuzakuu-ep7-film-hack
+  path: README.md
+  commit: e011e054f519eafc85db9868010928381fd2d82a
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.ep7-film-hack.wifi
+  title: E-P7 Wi-Fi recipe protocol
+  summary: How recipes are written to the camera and what is unverified.
+  source_kind: github-file
+  repo_id: repo.zakuzakuu-ep7-film-hack
+  path: docs/wifi-recipe-protocol.md
+  commit: e011e054f519eafc85db9868010928381fd2d82a
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.ep7-film-hack.profiles
+  title: E-P7 COLOR profile change
+  summary: Hook, addresses, checks and limits of the fixed recipes. In Chinese.
+  source_kind: github-file
+  repo_id: repo.zakuzakuu-ep7-film-hack
+  path: patches/hsl-profiles/e-p7/README.md
+  commit: e011e054f519eafc85db9868010928381fd2d82a
+  last_reviewed: '2026-12-26'

@@ -65,16 +65,19 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 
 ## Older cameras { #older-cameras }
 
-An SLR and compacts from other camera lines that have a project in the Atlas.
+SLRs and compacts from other camera lines that have a project in the Atlas.
 
+- [Tough TG-6](../views/cameras/tg6.md) (2019, compact)
 - [XZ-10](../views/cameras/xz10.md) (2013, compact, TruePic VI)
 - [XZ-2](../views/cameras/xz2.md) (2012, compact, TruePic VI)
+- [Tough TG-1](../views/cameras/tg1.md) (2012, compact)
 - [SZ-12](../views/cameras/sz12.md) (2012, compact)
 - [XZ-1](../views/cameras/xz1.md) (2011, compact, TruePic V)
 - [SP-600UZ](../views/cameras/sp600uz.md) (2010, compact, TruePic III)
 - [mju 7000](../views/cameras/mju7000.md) (2009, compact, also sold as Stylus 7000)
 - [SP-550UZ](../views/cameras/sp550uz.md) (2007, compact, TruePic III according to its project)
 - [E-500](../views/cameras/e500.md) (2005, Four Thirds SLR, TruePic Turbo)
+- [E-300](../views/cameras/e300.md) (2004, Four Thirds SLR)
 - [C-720 Ultra Zoom](../views/cameras/c720uz.md) (2002, compact)
 - [C-2, also sold as D-230](../views/cameras/c2.md) (2001, compact)
 
@@ -87,5 +90,5 @@ The list and original artwork come from the [contributor’s processor overview]
 - OM SYSTEM specifications for [OM-3 ASTRO](https://explore.omsystem.com/c/en/om-3-astro) and [OM SYSTEM PEN](https://explore.omsystem.com/c/en/pen).
 - Olympus announcements for [E-M1X](https://www.olympus-global.com/news/2019/nr01113.html), [E-PL8](https://www.olympus-global.com/news/2016/nr161012epl8e.html), [PEN-F](https://www.olympus-global.com/news/2016/nr160127penfe.html) and [E-PL1s](https://www.olympus.co.jp/jp/news/2010b/nr101116epl1sj.html).
 - OM SYSTEM’s [archive of discontinued cameras](https://jp.omsystem.com/product/dslr/record/index.html).
-- Digital Photography Review on the [XZ-1](https://www.dpreview.com/articles/5993044524/olympusxz1/), [E-500](https://www.dpreview.com/reviews/olympuse500/2) and [C-2](https://www.dpreview.com/articles/5263535774/olympusc2/).
-- Announcements of the [XZ-2](https://dc.watch.impress.co.jp/docs/news/560328.html), [XZ-10](https://k43.pbase.com/equipment/image/165998735), [SP-600UZ](https://www.adorama.com/alc/?p=3338) and [C-720 Ultra Zoom](https://pc.watch.impress.co.jp/docs/2002/0513/olympus.htm). Years of the SZ-12 and mju 7000 are from [om-san-emu](../views/sources/om-san-emu.family.md).
+- Digital Photography Review on the [XZ-1](https://www.dpreview.com/articles/5993044524/olympusxz1/), [E-500](https://www.dpreview.com/reviews/olympuse500/2), [E-300](https://www.dpreview.com/articles/olympuse300/) and [C-2](https://www.dpreview.com/articles/5263535774/olympusc2/).
+- Announcements of the [TG-6](https://www.olympusamerica.com/press-release/2019-05-22/olympus-tough-tg-6r-rugged-compact-digital-camera), [TG-1](https://petapixel.com/2012/05/08/olympus-unveils-new-ultra-rugged-tg-1-ihs-tough-camera/), [XZ-2](https://dc.watch.impress.co.jp/docs/news/560328.html), [XZ-10](https://k43.pbase.com/equipment/image/165998735), [SP-600UZ](https://www.adorama.com/alc/?p=3338) and [C-720 Ultra Zoom](https://pc.watch.impress.co.jp/docs/2002/0513/olympus.htm). Years of the SZ-12 and mju 7000 are from [om-san-emu](../views/sources/om-san-emu.family.md).

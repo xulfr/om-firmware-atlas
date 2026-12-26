@@ -10,23 +10,22 @@ Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
 
 <div class="cta-row" markdown="1">
 
-[Read the PEN E-P1 install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start){ .btn .btn-primary }
-[Project home](https://github.com/Ilia/pen-ep-mods){ .btn .btn-ghost }
+[Project home](https://github.com/Ilia/pen-ep-mods){ .btn .btn-primary }
 [Ask or report issues](https://github.com/Ilia/pen-ep-mods/issues){ .btn .btn-ghost }
 
 </div>
 
-**Type:** mod · **Cameras:** [PEN E-P1](#for-ep1), [PEN E-P2](#for-ep2), [PEN E-P3](#for-ep3) · **Latest release:** [e-p1-v2.7-beta1 (pre-release)](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.7-beta1), 24 Dec 2026 · **Maintained by** [Ilia](https://github.com/Ilia)
+**Type:** mod · **Cameras:** [PEN E-P1](#for-ep1), [PEN E-P2](#for-ep2), [PEN E-P3](#for-ep3) · **Latest release:** [e-p2-v2.7-beta1 (pre-release)](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p2-v2.7-beta1), 26 Dec 2026 · **Maintained by** [Ilia](https://github.com/Ilia)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Screen information</li><li>Stabiliser off</li><li>Film looks</li><li>Focus peaking and zebra</li><li>5:4, 21:9 and XPan formats</li><li>Portra 400 look</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Screen information</li><li>Film looks, focus aids and wide formats on the E-P2</li><li>Stabiliser off</li><li>Film looks</li><li>Focus peaking and zebra</li><li>5:4, 21:9 and XPan formats</li></ul><p>and 1 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
 
 ## About
 
-The main use is a body whose stabiliser has failed: these builds do not start it, which removes the blinking icon and gives sharp photos. The E-P2 and E-P3 builds switch stabilisation off for good, so they are only for a broken one. On the E-P1, versions 2.5 and later follow the camera's own stabiliser setting.
+The main use is a body whose stabiliser has failed: these builds do not start it, which removes the blinking icon and gives sharp photos. E-P2 1.4 and the E-P3 builds switch stabilisation off for good, so they are only for a broken one. E-P1 2.5 and later and the E-P2 beta follow the camera's own stabiliser setting.
 
 The E-P1 has the most work. Version 2.6 adds film looks from the SD card, focus peaking, zebra stripes and 5:4, 21:9 and XPan formats.
 
@@ -54,10 +53,12 @@ You build each file from the official firmware, which the tools download and che
 
 ### PEN E-P2 { #for-ep2 }
 
-**For this camera:** One build, 1.4, which switches the stabiliser off for good. Use it only if yours is broken. Film looks and focus aids are planned.
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** Version 1.4 switches the stabiliser off for good, so use it only if yours is broken. The newer 2.7 beta 1 adds film looks, focus aids and wide formats. It was tested on one E-P2 with a broken stabiliser. Keep the camera language on English.
 { .card-for }
 
-**Get it:** No release for this camera yet.
+**Get it:** [e-p2-v2.7-beta1 (pre-release)](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p2-v2.7-beta1), 26 Dec 2026 · [Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/docs/flashing-e-p2.md)
 { .card-get }
 
 [Install a mod on this camera](../cameras/ep2.md) · [Research and tests](../cameras/ep2.md#research)
@@ -93,6 +94,18 @@ As the project describes them. Status is the project's own; linked evidence is w
 Film name, battery percentage and a focus meter in live view, and a clean view without them. In a test version.
 
 [PEN E-P1](../cameras/ep1.md) · since e-p1-v2.7-beta1
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Film looks, focus aids and wide formats on the E-P2** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-film-looks-focus-aids-and-wide-formats-on-the-e-p2 }
+
+Brings most of the E-P1 features to the E-P2, in a test version.
+
+[PEN E-P2](../cameras/ep2.md) · since e-p2-v2.7-beta1
 { .card-meta }
 
 </div>
@@ -163,26 +176,26 @@ Replaces the Cross Process filter; the author was still judging the look.
 
 <div class="release-item" markdown="1">
 
-**[E-P1 2.7 beta 1](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.7-beta1)** <span class="pill pill-alpha">Pre-release</span> · 24 Dec 2026
+**[E-P2 2.7 beta 1](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p2-v2.7-beta1)** <span class="pill pill-alpha">Pre-release</span> · 26 Dec 2026
 { .release-head }
 
-- Film name, battery percentage and a focus meter on the screen, each off by default.
-- A clean live view, a 2:1 format and the aspect ratio on the Fn button.
-- The notes report camera tests on one E-P1 in English, and going back to stock 1.4 on the same camera.
+- Six film looks and your own from the SD card, in the Art Filters and in P, A, S and M.
+- Focus peaking, zebra, a focus meter and a clean live view.
+- 5:4, 2:1, 21:9 and XPan formats, and the stabiliser follows the menu setting.
 
-Keep the camera language on English while using film looks. In other languages a shot with a look reads the wrong memory, which crashed the emulator (#178). The notes plan the fix for 2.8. Set Image Aspect to 4:3 before you flash any other firmware.
+Tested on one E-P2 with a broken stabiliser; nobody has tried it with a working one, or gone back to stock on an E-P2. Keep the camera language on English, because other languages can crash the camera with film looks (#178).
 { .release-warning }
 
-PEN E-P1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P1+%C2%B7+stock+firmware%3A+&package=pen-ep-mods+%C2%B7+e-p1-v2.7-beta1)
+PEN E-P2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P2+%C2%B7+stock+firmware%3A+&package=pen-ep-mods+%C2%B7+e-p2-v2.7-beta1)
 { .release-scope }
 
 </div>
 
-[All 2 releases](../releases/pen-ep-mods.md)
+[All 3 releases](../releases/pen-ep-mods.md)
 
 ## Status and open questions { #research-notes }
 
-E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 1.4 and E-P3 1.8. E-P1 2.7 beta 1 (2026-12-24) is a test version. With 2.6 and 2.7, keep the camera language on English while using film looks. E-P3 1.9 and 1.10 are marked untested. Going back to stock was tested on one E-P1.
+E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 1.4 and E-P3 1.8. E-P1 2.7 beta 1 (2026-12-24) and E-P2 2.7 beta 1 (2026-12-26) are test versions. With 2.6 and 2.7, keep the camera language on English while using film looks. E-P3 1.9 and 1.10 are marked untested. Going back to stock was tested on one E-P1.
 
 ## Talk and report { #where-to-talk }
 
@@ -199,5 +212,6 @@ E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 
 - [pen-ep-mods stock file hashes](../sources/penep.hashes.md)
 - [pen-ep-mods E-P1 2.6 release notes](../sources/penep.v26.md)
 - [pen-ep-mods E-P1 2.7 beta 1 release notes](../sources/penep.v27beta1.md)
+- [pen-ep-mods E-P2 2.7 beta 1 release notes](../sources/penep.ep2-v27beta1.md)
 
 [Canonical record](../../records/projects/pen-ep-mods.yaml) · Last reviewed 26 Dec 2026.

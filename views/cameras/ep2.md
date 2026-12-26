@@ -17,34 +17,43 @@ Model E070
 - **Check the model.** These mods are for the PEN E-P2 only.
 - **Check the firmware.** The mods below start from official firmware 1.3. Your camera's settings show its version.
 
-No firmware release is published for this camera yet. [See what is being worked on](#in-development).
 
-## In development { #in-development }
+<section class="model-panel" markdown="1">
 
-### pen-ep-mods { #pen-ep-mods }
+## pen-ep-mods { #pen-ep-mods }
 
-One build, 1.4, which switches the stabiliser off for good. Use it only if yours is broken. Film looks and focus aids are planned.
+Version 1.4 switches the stabiliser off for good, so use it only if yours is broken. The newer 2.7 beta 1 adds film looks, focus aids and wide formats. It was tested on one E-P2 with a broken stabiliser. Keep the camera language on English.
+
+**e-p2-v2.7-beta1 (pre-release)**, 26 Dec 2026 · For official firmware 1.3
+{ .release-scope }
+
+Tested on one E-P2 with a broken stabiliser; nobody has tried it with a working one, or gone back to stock on an E-P2. Keep the camera language on English, because other languages can crash the camera with film looks (#178).
+{ .release-warning }
+
+[Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/docs/flashing-e-p2.md){ .btn .btn-primary } · [Release notes & files](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p2-v2.7-beta1)
+
+**What you get**
 
 - **Stabiliser off.** Stops a broken stabiliser from being started, for sharp photos and no blinking icon.
 
-No release is published, so you build this yourself.
-
-[Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start){ .btn .btn-ghost }
+**How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
-- **For experienced users: build it yourself in a terminal.** A Mac or Linux computer with Python installed, a charged battery and an SD card. You type three commands, which also download the official firmware. Flash the unmodified official file first, as the guide asks.
-- **Going back to stock.** Copy the official file to the card and update the same way. The project has not yet tested this on a camera.
+- **For experienced users: build it yourself in a terminal.** A Mac or Linux computer with Python installed, a charged battery and an SD card. You type a few commands, which also download the official firmware. Flash the unmodified official file first, as the guide asks.
+- **Going back to stock.** Copy the official file to the card and update the same way, after changing the settings the guide names. The project has not yet tested this on an E-P2.
 
 </div>
 
 [Full project details](../projects/pen-ep-mods.md#for-ep2)
 
+</section>
 
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
 - [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P2+%C2%B7+stock+firmware%3A+), whether it worked or not.
 
 </section>
 

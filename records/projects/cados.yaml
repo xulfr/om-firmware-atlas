@@ -1,0 +1,73 @@
+schema_version: 1
+records:
+- type: project
+  id: project.cados
+  title: CadOS
+  summary: Focus peaking, warmer white balance, two more white balance slots and Panasonic aperture rings for the original
+    E-M5 on 2.3.
+  source_refs:
+  - source.cados.readme
+  - source.cados.versions
+  - source.cados.flashing
+  topics:
+  - capture
+  - display
+  - patching
+  - emulation
+  last_reviewed: '2026-12-26'
+  url: https://github.com/jbierling/CadOS-EM5I
+  kind: mod
+  camera_ids:
+  - camera.em5
+  contribution_home: https://github.com/jbierling/CadOS-EM5I/issues
+  related_projects:
+  - project.mark-one
+  - project.em5-shutter-fix
+  - project.epm2mod
+  - project.caduceus-em10-ii
+  status_summary: Version 0.1.0 (2026-12-25) was tested on one E-M5, the author's. At 3x, peaking also marks parts that
+    are not in focus. Nobody has shown that an E-M5 that will not start can be recovered.
+  install_guides:
+  - camera_id: camera.em5
+    firmware_id: firmware.em5-2300
+    url: https://github.com/jbierling/CadOS-EM5I/blob/main/docs/flashing.md
+    effort: expert
+    needs: A computer with Python installed, a charged battery and an SD card, with a second card to go back. You type
+      one command and supply the official 2.3 file.
+    going_back: Install the official 2.3 file from a second card in the same way. The guide has you try this first. No
+      recovery is known if the camera will not start.
+    checked_on: '2026-12-26'
+  tagline: Focus peaking for the original OM-D E-M5.
+  description:
+  - Peaking draws white, black, red or yellow lines on edges in manual focus. MF Assist Magnify gets a 3x step.
+  - White balance goes down to 1000 K, and there are four one-touch slots instead of two. The aperture ring of Panasonic
+    lenses works in A and M.
+  - You build the update from your own official 2.3 file with a Python program, which checks the result.
+  maintainers:
+  - label: jbierling
+    url: https://github.com/jbierling
+  features:
+  - name: Focus peaking
+    summary: Lines in four colours in manual focus, and a 3x magnify step.
+    camera_ids:
+    - camera.em5
+    status: released
+    themes:
+    - focus-aids
+    source_ref: source.cados.readme
+  - name: White balance from 1000 K
+    summary: With four one-touch slots instead of two.
+    camera_ids:
+    - camera.em5
+    status: released
+    themes:
+    - colour-editing
+    source_ref: source.cados.readme
+  - name: Panasonic aperture rings
+    summary: The ring sets the aperture in A and M.
+    camera_ids:
+    - camera.em5
+    status: released
+    themes:
+    - lenses
+    source_ref: source.cados.readme
