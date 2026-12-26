@@ -155,6 +155,12 @@ def pill(status):
     return f'<span class="pill pill-{status}">{STATUS_LABELS[status]}</span>'
 
 
+def is_app(project):
+    """A program for owners that works with the camera as it is, as opposed to a tool for firmware work."""
+    topics = set(project["topics"])
+    return project["kind"] == "tool" and bool(topics & {"interfaces", "capture", "colour"}) and not topics & {"platform", "patching", "emulation"}
+
+
 def latest_release(project, camera_id=None):
     """The newest release still published upstream. Records are validated newest first, including same-day editorial order."""
     return next((release for release in project.get("releases", [])

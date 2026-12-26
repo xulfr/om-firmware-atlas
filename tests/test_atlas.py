@@ -390,6 +390,14 @@ class AtlasTests(unittest.TestCase):
             self.assertIn(f"projects/{name}.md", home)
             self.assertNotIn(f"projects/{name}.md", other)
 
+    def test_camera_page_introduces_an_unusual_camera_and_lists_its_apps(self):
+        pages = render(self.catalogue)
+        page = pages["views/cameras/air-a01.md"].split('id="research"')[0]
+        self.assertIn("A digital camera shaped like a lens", page.split('id="install"')[0])
+        self.assertIn("[See the apps you can use](#apps)", page)
+        self.assertIn("projects/aira01-apps.md", page.split("{ #apps }")[1])
+        self.assertNotIn("{ #apps }", pages["views/cameras/sp550uz.md"])
+
     def test_camera_tested_research_is_shown_apart_from_downloads(self):
         pages = render(self.catalogue)
         self.assertIn("No firmware release is published for this camera yet", pages["views/cameras/sp550uz.md"])

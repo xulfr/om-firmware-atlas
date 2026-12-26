@@ -38,7 +38,7 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 - [E-PL8](../views/cameras/epl8.md) (2016)
 - [PEN-F](../views/cameras/pen-f.md) (2016)
 - [E-M10 Mark II](../views/cameras/em10-ii.md) (2015)
-- Air A01 (2015, lens-style)
+- [Air A01](../views/cameras/air-a01.md) (2015, lens-style)
 - [E-M5 Mark II](../views/cameras/em5-ii.md) (2015)
 - E-PL7 (2014)
 - [E-M10](../views/cameras/em10.md) (2014)

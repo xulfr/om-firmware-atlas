@@ -10,7 +10,13 @@ Model E133
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-No firmware release is published for this camera yet. [See what is known about its firmware](#research).
+No firmware release is published for this camera yet. [See the apps you can use](#apps).
+
+## Apps for this camera { #apps }
+
+These run on your phone, computer or another device. They do not replace the camera's firmware.
+
+- **[FilmPen](../projects/filmpen.md#for-epl9).** Copies new JPEGs from a PEN E-PL9 over Wi-Fi and gives them one of three film looks on your computer.
 
 ## Going back, and getting help { #help }
 

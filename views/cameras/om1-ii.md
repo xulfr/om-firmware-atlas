@@ -35,6 +35,13 @@ The project calls this a snapshot of a side project with no support, and warns t
 
 </section>
 
+## Apps for this camera { #apps }
+
+These run on your phone, computer or another device. They do not replace the camera's firmware.
+
+- **[omtether for Linux](../projects/om-tether-linux.md#for-om1-ii).** Wireless and USB tethering on Linux for the OM-1 Mark II, with darktable and astronomy software.
+- **[OM camera plug-in for N.I.N.A.](../projects/nina-omcamera.md#for-om1-ii).** Lets the free astronomy program N.I.N.A. control OM SYSTEM and Olympus OM-D cameras over USB, with RAW files and focus.
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).

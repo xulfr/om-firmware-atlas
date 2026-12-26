@@ -27,6 +27,7 @@ Releases, test results and research notes, by the date each was published or, fo
 | 26 Dec | [4 pages read from leanderkuehnel0/fovea](https://github.com/leanderkuehnel0/fovea)<br>fovea film look table; fovea image pipeline notes, E-PL3; fovea overview and install; and 1 more | Research notes |  |
 | 26 Dec | [3 pages read from jbierling/Caduceus-EM10II](https://github.com/jbierling/Caduceus-EM10II)<br>Caduceus for E-M10 Mark II install guide; Caduceus for E-M10 Mark II release notes; Caduceus for E-M10 Mark II overview and install | Research notes |  |
 | 26 Dec | [3 pages read from jbierling/CadOS-EM5I](https://github.com/jbierling/CadOS-EM5I)<br>CadOS flashing guide; CadOS overview and build; CadOS versions | Research notes |  |
+| 26 Dec | [3 pages read from haoling/olympus-air-home](https://github.com/haoling/olympus-air-home)<br>Air A01 Bluetooth power-on; Air A01 undocumented commands; olympus-air-home overview | Research notes |  |
 | 26 Dec | [8 pages read from flatpanda/om-emu](https://github.com/flatpanda/om-emu)<br>OM-Emu architecture; OM-Emu study of Caduceus OM-3; Acquisition and containers; and 5 more | Research notes |  |
 | 26 Dec | [3 pages read from em10brew/em10brew.github.io](https://github.com/em10brew/em10brew.github.io)<br>em10brew install guide; em10brew plugin list; em10brew recovery page | Research notes |  |
 | 26 Dec | [6 pages read from em10brew/em10-fw](https://github.com/em10brew/em10-fw)<br>em10-fw notes on the E-M10 Mark II; em10-fw focus notes; em10-fw notes index; and 3 more | Research notes |  |

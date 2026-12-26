@@ -1,0 +1,42 @@
+schema_version: 1
+records:
+- type: project
+  id: project.air-a01-docs
+  title: Olympus Air A01 documentation
+  summary: A settings reference for the Olympus Air A01 and a builder for PLAY OPC favourites.
+  source_refs:
+  - source.air-a01-docs.settings
+  - source.air-a01-docs.builder
+  topics:
+  - interfaces
+  - tooling
+  last_reviewed: '2026-12-26'
+  url: https://github.com/justindisney/OlympusAirA01_Docs
+  kind: tool
+  camera_ids:
+  - camera.air-a01
+  contribution_home: https://github.com/justindisney/OlympusAirA01_Docs/issues
+  related_projects:
+  - project.airview
+  - project.aira01-apps
+  status_summary: Last changed on 2026-03-03. The builder makes files for the PLAY OPC app on iPhone. The pages do not say
+    how the values were checked.
+  tagline: Every Air A01 setting in one place.
+  description:
+  - The reference lists the setting names the camera accepts over Wi-Fi, with allowed values and the settings each one depends
+    on.
+  - The builder makes a favourite for the PLAY OPC iPhone app and hides choices that your lens does not allow.
+  - Download the repository and open the pages in a browser.
+  maintainers:
+  - label: justindisney
+    url: https://github.com/justindisney
+  features:
+  - name: Favourites for PLAY OPC
+    summary: Choose a lens and settings, then save a file for the iPhone app.
+    camera_ids:
+    - camera.air-a01
+    status: released
+    themes:
+    - computer
+    - own-looks
+    source_ref: source.air-a01-docs.builder

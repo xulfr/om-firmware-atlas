@@ -124,6 +124,9 @@ Everything the Atlas cites, at the version it read.
 
 | Source | From | Last checked |
 |---|---|---|
+| [M5View for M5StickS3](../sources/air-m5view.stick.md) | 57-TechSolutions/Olympus-Air-A01-M5View | 26 Dec 2026 |
+| [M5View for M5Stack StopWatch](../sources/air-m5view.stopwatch.md) | 57-TechSolutions/Olympus-Air-A01-M5View-Stopwatch | 26 Dec 2026 |
+| [M5View StopWatch program](../sources/air-m5view.stopwatch-code.md) | 57-TechSolutions/Olympus-Air-A01-M5View-Stopwatch | 26 Dec 2026 |
 | [OM-5 Mark II JP English one-camera report](../sources/jpen.hardware.md) | aabramovsky/om5-ii-jp-english-research | 26 Nov 2026 |
 | [OM-5 Mark II JP English r01 design](../sources/jpen.design.md) | aabramovsky/om5-ii-jp-english-research | 26 Nov 2026 |
 | [OM-5 Mark II JP English research overview](../sources/jpen.readme.md) | aabramovsky/om5-ii-jp-english-research | 26 Nov 2026 |
@@ -347,6 +350,9 @@ Everything the Atlas cites, at the version it read.
 | [OM-Emu scope](../sources/emu.readme.md) | flatpanda/om-emu | 26 Dec 2026 |
 | [OM-Emu study of Caduceus OM-3](../sources/emu.caduceus-om3.md) | flatpanda/om-emu | 26 Dec 2026 |
 | [Olymging Recipe overview and install](../sources/olymging-recipe.readme.md) | gguram/Olymging_Recipe | 26 Dec 2026 |
+| [Air A01 Bluetooth power-on](../sources/olympus-air-home.ble.md) | haoling/olympus-air-home | 26 Dec 2026 |
+| [Air A01 undocumented commands](../sources/olympus-air-home.cgi.md) | haoling/olympus-air-home | 26 Dec 2026 |
+| [olympus-air-home overview](../sources/olympus-air-home.readme.md) | haoling/olympus-air-home | 26 Dec 2026 |
 | [E-M5 Mark II colour findings](../sources/em5ii-fw.findings.md) | harshmandan/em5ii-fw | 24 Dec 2026 |
 | [E-M5 Mark II colour research overview](../sources/em5ii-fw.readme.md) | harshmandan/em5ii-fw | 24 Dec 2026 |
 | [Caduceus for E-M10 Mark IV address map, E140 1.1](../sources/cem10iv.address-map.md) | hessius/Caduceus-EM10IV | 23 Dec 2026 |
@@ -399,6 +405,8 @@ Everything the Atlas cites, at the version it read.
 | [Caduceus on the E-PL9: what was found](../sources/caduceus-epl9.summary.md) | JuiceLee999/caduceus-epl9 | 24 Dec 2026 |
 | [E-PL9 look patch design](../sources/caduceus-epl9.hook.md) | JuiceLee999/caduceus-epl9 | 24 Dec 2026 |
 | [E-PL9 update and recovery tests](../sources/caduceus-epl9.recovery.md) | JuiceLee999/caduceus-epl9 | 24 Dec 2026 |
+| [Air A01 settings reference](../sources/air-a01-docs.settings.md) | justindisney/OlympusAirA01_Docs | 26 Dec 2026 |
+| [PLAY OPC favourites builder](../sources/air-a01-docs.builder.md) | justindisney/OlympusAirA01_Docs | 26 Dec 2026 |
 | [E-500 bracketing mod overview](../sources/e500-firmware-mods.readme.md) | KingArthur10/Olympus_E-500 | 24 Dec 2026 |
 | [E-500 bracketing mod: build and install](../sources/e500-firmware-mods.build.md) | KingArthur10/Olympus_E-500 | 24 Dec 2026 |
 | [E-500 flashing safety](../sources/e500-firmware-mods.safety.md) | KingArthur10/Olympus_E-500 | 24 Dec 2026 |
@@ -455,6 +463,9 @@ Everything the Atlas cites, at the version it read.
 | [E-P1 Film Simulation Mod: overview and install](../sources/ep1-film-mod.readme.md) | MrJoshMurray/ep1-film-mod | 24 Dec 2026 |
 | [E-P1 image processing notes](../sources/ep1-film-mod.platform.md) | MrJoshMurray/ep1-film-mod | 24 Dec 2026 |
 | [E-P1 no-IBIS mod: overview and install](../sources/ep1-no-ibis-mod.readme.md) | MrJoshMurray/ep1-no-ibis-mod | 24 Dec 2026 |
+| [AirA01d source](../sources/aira01-apps.code.md) | MRSa/AirA01d | 26 Dec 2026 |
+| [AirA01c guide](../sources/aira01-apps.care.md) | MRSa/GokigenOSDN_documents | 26 Dec 2026 |
+| [AirA01d guide](../sources/aira01-apps.shoot.md) | MRSa/GokigenOSDN_documents | 26 Dec 2026 |
 | [E-M1 Mark II firmware hack overview](../sources/em1-ii-firmware-hack.readme.md) | muen-labs/em1-2-firmware-hack | 23 Dec 2026 |
 | [E-M1 Mark II port notes](../sources/em1-ii-firmware-hack.notes.md) | muen-labs/em1-2-firmware-hack | 23 Dec 2026 |
 | [E-PL8 film simulations gallery](../sources/epl8film.gallery.md) | myxro/Olympus-E-PL8-firmware-modifying | 23 Dec 2026 |
@@ -624,6 +635,8 @@ Everything the Atlas cites, at the version it read.
 | [olyom ISP bench overview](../sources/olyom-isp-bench.readme.md) | SmilingChaosCloud/olyom-isp-bench | 24 Dec 2026 |
 | [Film looks for the Stylus 1, emulator only](../sources/emu.fork-e111-films.md) | snipsengineering/om-emu-stylus1 | 26 Dec 2026 |
 | [OM-Emu fork by snipsengineering: Stylus 1 start-up](../sources/emu.fork-e111.md) | snipsengineering/om-emu-stylus1 | 26 Dec 2026 |
+| [Air A01 behaviour notes](../sources/airview.notes.md) | stanelie/airview | 26 Dec 2026 |
+| [airview overview and build](../sources/airview.readme.md) | stanelie/airview | 26 Dec 2026 |
 | [Mark One firmware builder](../sources/markone.build.md) | superhighfives/mark-one | 23 Dec 2026 |
 | [Mark One overview](../sources/markone.readme.md) | superhighfives/mark-one | 23 Dec 2026 |
 | [Mark One technical notes](../sources/markone.notes.md) | superhighfives/mark-one | 23 Dec 2026 |

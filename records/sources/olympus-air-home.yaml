@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.olympus-air-home.readme
+  title: olympus-air-home overview
+  summary: Parts of the app, how it connects, install and use, in Japanese.
+  source_kind: github-file
+  repo_id: repo.haoling-olympus-air-home
+  path: README.md
+  commit: 23f1bdd017bae784c45855339c958e096c96d22f
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.olympus-air-home.ble
+  title: Air A01 Bluetooth power-on
+  summary: Packet format and power-on steps, in Japanese.
+  source_kind: github-file
+  repo_id: repo.haoling-olympus-air-home
+  path: docs/ble-poweron.md
+  commit: 23f1bdd017bae784c45855339c958e096c96d22f
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.olympus-air-home.cgi
+  title: Air A01 undocumented commands
+  summary: Commands missing from the official document, with results from a real camera, in Japanese.
+  source_kind: github-file
+  repo_id: repo.haoling-olympus-air-home
+  path: docs/hidden-cgi.md
+  commit: 23f1bdd017bae784c45855339c958e096c96d22f
+  last_reviewed: '2026-12-26'

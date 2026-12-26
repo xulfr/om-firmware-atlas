@@ -118,6 +118,13 @@ You would have to build it yourself and there are no install steps, so no guide 
 [Full project details](../projects/pen-f-tone-grain.md#for-pen-f)
 
 
+## Apps for this camera { #apps }
+
+These run on your phone, computer or another device. They do not replace the camera's firmware.
+
+- **[E-M1 Capture (omcap)](../projects/omcap.md#for-pen-f).** Controls the original E-M1 from a computer browser over Wi-Fi or USB, on stock firmware.
+- **[Shutterlink](../projects/shutterlink.md#for-pen-f).** A paid remote control for the PEN-F and other Wi-Fi cameras, for iPhone, Apple Watch and Android.
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).

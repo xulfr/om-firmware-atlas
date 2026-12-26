@@ -138,6 +138,12 @@ English menus on a Japanese-market OM-5 Mark II, by changing only its language r
 [See everything this project covers](../projects/om5-ii-jp-english.md#for-om5-ii)
 
 
+## Apps for this camera { #apps }
+
+These run on your phone, computer or another device. They do not replace the camera's firmware.
+
+- **[OM Tether (browser)](../projects/om-tether-browser.md#for-om5-ii).** Remote control and automatic photo transfer for the OM-5 Mark II over Wi-Fi, in your web browser. In eight languages.
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).

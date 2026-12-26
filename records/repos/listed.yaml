@@ -1747,3 +1747,103 @@ records:
       holds the changes only, not an update image.
   project_ids:
   - project.em10-fw
+- type: repo
+  id: repo.57-techsolutions-olympus-air-a01-m5view
+  full_name: 57-TechSolutions/Olympus-Air-A01-M5View
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.air-m5view
+- type: repo
+  id: repo.57-techsolutions-olympus-air-a01-m5view-stopwatch
+  full_name: 57-TechSolutions/Olympus-Air-A01-M5View-Stopwatch
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.air-m5view
+- type: repo
+  id: repo.haoling-olympus-air-home
+  full_name: haoling/olympus-air-home
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.olympus-air-home
+- type: repo
+  id: repo.stanelie-airview
+  full_name: stanelie/airview
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.airview
+- type: repo
+  id: repo.mrsa-aira01c
+  full_name: MRSa/AirA01c
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.aira01-apps
+- type: repo
+  id: repo.mrsa-aira01d
+  full_name: MRSa/AirA01d
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.aira01-apps
+- type: repo
+  id: repo.mrsa-gokigenosdn-documents
+  full_name: MRSa/GokigenOSDN_documents
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No camera update image among the tracked file names; some files are for M5Stack sound modules. Release attachments were not opened.
+  project_ids:
+  - project.aira01-apps
+- type: repo
+  id: repo.justindisney-olympusaira01-docs
+  full_name: justindisney/OlympusAirA01_Docs
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.air-a01-docs

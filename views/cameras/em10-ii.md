@@ -134,6 +134,12 @@ Partial and without an install guide. The main plugin builds for the E-M10 Mark 
 [Full project details](../projects/fovea.md#for-em10-ii)
 
 
+## Apps for this camera { #apps }
+
+These run on your phone, computer or another device. They do not replace the camera's firmware.
+
+- **[Oly ImageShare](../projects/oly-imageshare.md#for-em10-ii).** A small open-source Android app that browses, downloads and deletes photos on Wi-Fi Olympus and OM SYSTEM cameras.
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).

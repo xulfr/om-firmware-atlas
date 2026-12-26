@@ -148,6 +148,12 @@ There is no install guide or finished file for this camera, so none is linked. E
 [Full project details](../projects/caduceus-em1-ii.md#for-em1-ii)
 
 
+## Apps for this camera { #apps }
+
+These run on your phone, computer or another device. They do not replace the camera's firmware.
+
+- **[E-M1 Capture (omcap)](../projects/omcap.md#for-em1-ii).** Controls the original E-M1 from a computer browser over Wi-Fi or USB, on stock firmware.
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).

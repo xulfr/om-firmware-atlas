@@ -70,6 +70,12 @@ Not released: an experimental branch offered to Caduceus for OM-5 as a pull requ
 [Full project details](../projects/caduceus-om5-tadejs.md#for-om5)
 
 
+## Apps for this camera { #apps }
+
+These run on your phone, computer or another device. They do not replace the camera's firmware.
+
+- **[OM-5 USB tethering](../projects/om5-usb-tether.md#for-om5).** Turns on hidden USB remote control on the original OM-5 with official firmware 1.2, and copies photos and focus stacks to a laptop.
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).

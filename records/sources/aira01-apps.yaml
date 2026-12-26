@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.aira01-apps.shoot
+  title: AirA01d guide
+  summary: Install, shooting screen, picture download and settings, in English.
+  source_kind: github-file
+  repo_id: repo.mrsa-gokigenosdn-documents
+  path: Applications/AirA01d/ReadmeEn.md
+  commit: bc4c9c78c425b4c346138979c4773d7a1bff1451
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.aira01-apps.care
+  title: AirA01c guide
+  summary: Install and camera maintenance functions, in Japanese.
+  source_kind: github-file
+  repo_id: repo.mrsa-gokigenosdn-documents
+  path: Applications/AirA01c/Readme.md
+  commit: bc4c9c78c425b4c346138979c4773d7a1bff1451
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.aira01-apps.code
+  title: AirA01d source
+  summary: Overview of the shooting app's source code.
+  source_kind: github-file
+  repo_id: repo.mrsa-aira01d
+  path: Readme.md
+  commit: 3609e900c7d60eef961123c7fda767be2467c408
+  last_reviewed: '2026-12-26'

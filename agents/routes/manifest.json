@@ -50,6 +50,11 @@
       "bytes": 4078,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/cameras/air-a01.yaml": {
+      "approx_tokens": 238,
+      "bytes": 949,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/cameras/c2.yaml": {
       "approx_tokens": 115,
       "bytes": 457,
@@ -605,6 +610,26 @@
       "bytes": 540,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/projects/air-a01-docs.yaml": {
+      "approx_tokens": 368,
+      "bytes": 1472,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/projects/air-m5view.yaml": {
+      "approx_tokens": 585,
+      "bytes": 2337,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/projects/aira01-apps.yaml": {
+      "approx_tokens": 476,
+      "bytes": 1901,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/projects/airview.yaml": {
+      "approx_tokens": 389,
+      "bytes": 1555,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/projects/asclepius.yaml": {
       "approx_tokens": 834,
       "bytes": 3336,
@@ -888,6 +913,11 @@
     "records/projects/olymging-recipe.yaml": {
       "approx_tokens": 1043,
       "bytes": 4171,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/projects/olympus-air-home.yaml": {
+      "approx_tokens": 420,
+      "bytes": 1679,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/olympus-wifi.yaml": {
@@ -1310,6 +1340,26 @@
       "bytes": 330,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/sources/air-a01-docs.yaml": {
+      "approx_tokens": 182,
+      "bytes": 726,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/sources/air-m5view.yaml": {
+      "approx_tokens": 271,
+      "bytes": 1084,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/sources/aira01-apps.yaml": {
+      "approx_tokens": 243,
+      "bytes": 971,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/sources/airview.yaml": {
+      "approx_tokens": 160,
+      "bytes": 640,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/sources/asclepius.yaml": {
       "approx_tokens": 313,
       "bytes": 1249,
@@ -1613,6 +1663,11 @@
     "records/sources/olymging-recipe.yaml": {
       "approx_tokens": 96,
       "bytes": 384,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/sources/olympus-air-home.yaml": {
+      "approx_tokens": 261,
+      "bytes": 1043,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/olympus-wifi.yaml": {

@@ -84,6 +84,12 @@ A test version. For normal use, take 1.2.0.
 
 </section>
 
+## Apps for this camera { #apps }
+
+These run on your phone, computer or another device. They do not replace the camera's firmware.
+
+- **[OMLight](../projects/omlight.md#for-em5-ii).** A small Android app for saving photos and shooting by remote over the camera's Wi-Fi. In Japanese.
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).

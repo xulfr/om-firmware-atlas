@@ -7,7 +7,13 @@
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-No firmware release is published for this camera yet. [See what is known about its firmware](#research).
+No firmware release is published for this camera yet. [See the apps you can use](#apps).
+
+## Apps for this camera { #apps }
+
+These run on your phone, computer or another device. They do not replace the camera's firmware.
+
+- **[ToughFix](../projects/toughfix.md#for-tg6).** Makes and loads fresh GPS assistance data for the Tough TG-1 and TG-6 from a Linux computer.
 
 ## Going back, and getting help { #help }
 

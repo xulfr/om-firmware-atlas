@@ -4,7 +4,7 @@ from __future__ import annotations
 import re
 
 from atlas_core import GENERATED, link, slug
-from atlas_markup import (MOD_KINDS, camera_names, cell, draft_pill, filter_bar, label, nice_date,
+from atlas_markup import (MOD_KINDS, camera_names, cell, draft_pill, filter_bar, is_app, label, nice_date,
                           observation_heading, page_link, plural, record_link, ref_status_cell, result_mark, shares_firmware, short_name,
                           symptom_index, trait_rows, trait_title, trait_value, view_path)
 from atlas_pages import project_card
@@ -108,16 +108,10 @@ def library(catalogue):
     return text + "\n</div>\n\n</div>\n"
 
 
-def is_app(project):
-    """A program for owners that works with the camera as it is, as opposed to a tool for firmware work."""
-    topics = set(project["topics"])
-    return project["kind"] == "tool" and bool(topics & {"interfaces", "capture", "colour"}) and not topics & {"platform", "patching", "emulation"}
-
-
 def apps_index(catalogue):
     path = "views/mods/apps.md"
     rows = sorted((r for r in catalogue.of_type("project") if is_app(r)), key=lambda r: r["title"].lower())
-    text = GENERATED + ("# Apps for your camera\n\nRemote control, photo transfer and recipe programs from the community. They work with the official firmware, "
+    text = GENERATED + ("# Apps for your camera\n\nRemote control, photo transfer and recipe programs from the community. They run outside the camera and do not replace its firmware, "
                         "so there is nothing to install on the camera. The cameras named are the ones each project tested or was made for.\n\n")
     return text + '<div class="project-grid" markdown="1">\n\n' + "".join(project_card(catalogue, path, r) for r in rows) + "</div>\n"
 

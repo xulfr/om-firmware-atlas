@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.air-a01-docs.settings
+  title: Air A01 settings reference
+  summary: Every setting name, its accepted values and what it depends on.
+  source_kind: github-file
+  repo_id: repo.justindisney-olympusaira01-docs
+  path: olympus_air_a01_settings.html
+  commit: 6ed4a2054ab0fe3d7e5979f24ebc2ebd891c5204
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.air-a01-docs.builder
+  title: PLAY OPC favourites builder
+  summary: Makes a settings file for the PLAY OPC iPhone app.
+  source_kind: github-file
+  repo_id: repo.justindisney-olympusaira01-docs
+  path: play_opc_favorites_builder.html
+  commit: 6ed4a2054ab0fe3d7e5979f24ebc2ebd891c5204
+  last_reviewed: '2026-12-26'

@@ -96,6 +96,12 @@ No build for this camera in this repository. Caduceus's body survey includes the
 [Full project details](../projects/caduceus-ep7.md#for-em10-iv) · [View the testing request](https://github.com/cakelesscoder/caduceus-ep7/issues/21)
 
 
+## Apps for this camera { #apps }
+
+These run on your phone, computer or another device. They do not replace the camera's firmware.
+
+- **[Oly ImageShare](../projects/oly-imageshare.md#for-em10-iv).** A small open-source Android app that browses, downloads and deletes photos on Wi-Fi Olympus and OM SYSTEM cameras.
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
