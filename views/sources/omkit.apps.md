@@ -8,7 +8,7 @@ ISP player, ISP fitter (.cube to preset) and ISP neurofit (RAW plus film scans, 
 
 **Kind:** github file. **Locator:** docs/apps/README.md.
 
-**Revision / release:** `a29db07f4cab2f9f9688462975ffa510b4d6fd97`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `a29db07f4cab2f9f9688462975ffa510b4d6fd97`. **Retrieved:** 2026-11-21. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

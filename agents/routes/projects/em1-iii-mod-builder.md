@@ -10,6 +10,6 @@ Mac and Windows app that builds a modified firmware file for the E-M1 Mark III f
 |---|---|---:|---:|
 | [em1-iii-mod-builder.yaml](../../../records/projects/em1-iii-mod-builder.yaml) | Project scope, related work and contribution destination | 15,837 | ~3,960 |
 | [em1-iii-mod-builder.yaml](../../../records/releases/em1-iii-mod-builder.yaml) | Releases, newest first, with install details and warnings | 7,936 | ~1,984 |
-| [em1-iii-mod-builder.yaml](../../../records/sources/em1-iii-mod-builder.yaml) | Find the relevant source/observation ID; use bounded reads | 10,525 | ~2,632 |
+| [em1-iii-mod-builder.yaml](../../../records/sources/em1-iii-mod-builder.yaml) | Find the relevant source/observation ID; use bounded reads | 10,639 | ~2,660 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

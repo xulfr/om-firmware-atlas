@@ -16,10 +16,10 @@ Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
 
 </div>
 
-**Type:** mod · **Cameras:** [PEN E-P1](#for-ep1), [PEN E-P2](#for-ep2), [PEN E-P3](#for-ep3) · **Latest release:** [e-p1-v2.6](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6), 8 Dec 2026 · **Maintained by** [Ilia](https://github.com/Ilia)
+**Type:** mod · **Cameras:** [PEN E-P1](#for-ep1), [PEN E-P2](#for-ep2), [PEN E-P3](#for-ep3) · **Latest release:** [e-p1-v2.7-beta1 (pre-release)](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.7-beta1), 24 Dec 2026 · **Maintained by** [Ilia](https://github.com/Ilia)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Stabiliser off</li><li>Film looks</li><li>Focus peaking and zebra</li><li>5:4, 21:9 and XPan formats</li><li>Portra 400 look</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Screen information</li><li>Stabiliser off</li><li>Film looks</li><li>Focus peaking and zebra</li><li>5:4, 21:9 and XPan formats</li><li>Portra 400 look</li></ul></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -40,10 +40,10 @@ You build each file from the official firmware, which the tools download and che
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 4 features, including Stabiliser off, Film looks and Focus peaking and zebra.
+**For this camera:** Keep the camera language on English while using film looks with 2.6 or 2.7. Other languages crashed the emulator, and a fix is planned for 2.8.
 { .card-for }
 
-**Get it:** [e-p1-v2.6](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6), 8 Dec 2026 · [Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start)
+**Get it:** [e-p1-v2.7-beta1 (pre-release)](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.7-beta1), 24 Dec 2026 · [Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start)
 { .card-get }
 
 [Install a mod on this camera](../cameras/ep1.md) · [Research and tests](../cameras/ep1.md#research)
@@ -84,6 +84,18 @@ You build each file from the official firmware, which the tools download and che
 As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
+
+<div class="feature-card" markdown="1">
+
+**Screen information** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-screen-information }
+
+Film name, battery percentage and a focus meter in live view, and a clean view without them. In a test version.
+
+[PEN E-P1](../cameras/ep1.md) · since e-p1-v2.7-beta1
+{ .card-meta }
+
+</div>
 
 <div class="feature-card" markdown="1">
 
@@ -151,22 +163,26 @@ Replaces the Cross Process filter; the author was still judging the look.
 
 <div class="release-item" markdown="1">
 
-**[E-P1 2.6](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6)** · 8 Dec 2026
+**[E-P1 2.7 beta 1](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.7-beta1)** <span class="pill pill-alpha">Pre-release</span> · 24 Dec 2026
 { .release-head }
 
-- Look name saved in the photo
-- Peaking level and zebra
-- 5:4, 21:9 and XPan formats
+- Film name, battery percentage and a focus meter on the screen, each off by default.
+- A clean live view, a 2:1 format and the aspect ratio on the Fn button.
+- The notes report camera tests on one E-P1 in English, and going back to stock 1.4 on the same camera.
 
-PEN E-P1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P1+%C2%B7+stock+firmware%3A+&package=pen-ep-mods+%C2%B7+e-p1-v2.6)
+Keep the camera language on English while using film looks. In other languages a shot with a look reads the wrong memory, which crashed the emulator (#178). The notes plan the fix for 2.8. Set Image Aspect to 4:3 before you flash any other firmware.
+{ .release-warning }
+
+PEN E-P1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P1+%C2%B7+stock+firmware%3A+&package=pen-ep-mods+%C2%B7+e-p1-v2.7-beta1)
 { .release-scope }
 
 </div>
 
+[All 2 releases](../releases/pen-ep-mods.md)
 
 ## Status and open questions { #research-notes }
 
-E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 1.4 and E-P3 1.8. E-P3 1.9 and 1.10 are marked untested. The README says going back to stock is not yet tested on a camera for any of these bodies.
+E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 1.4 and E-P3 1.8. E-P1 2.7 beta 1 (2026-12-24) is a test version. With 2.6 and 2.7, keep the camera language on English while using film looks. E-P3 1.9 and 1.10 are marked untested. Going back to stock was tested on one E-P1.
 
 ## Talk and report { #where-to-talk }
 
@@ -182,5 +198,6 @@ E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 
 - [pen-ep-mods overview and builds](../sources/penep.readme.md)
 - [pen-ep-mods stock file hashes](../sources/penep.hashes.md)
 - [pen-ep-mods E-P1 2.6 release notes](../sources/penep.v26.md)
+- [pen-ep-mods E-P1 2.7 beta 1 release notes](../sources/penep.v27beta1.md)
 
-[Canonical record](../../records/projects/pen-ep-mods.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/pen-ep-mods.yaml) · Last reviewed 26 Dec 2026.

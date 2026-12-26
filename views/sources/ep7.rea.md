@@ -8,7 +8,7 @@ A specific locally patched setup and decompiler limitations.
 
 **Kind:** github file. **Locator:** docs/REA_SETUP.md.
 
-**Revision / release:** `6b421a4a06c47f635bf84d4940e2cdb660dabb06`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `6b421a4a06c47f635bf84d4940e2cdb660dabb06`. **Retrieved:** 2026-11-24. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

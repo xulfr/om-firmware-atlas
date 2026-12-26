@@ -20,7 +20,7 @@ Film looks and a full colour editor, built into the OM SYSTEM OM-3.
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-3](#for-om3) · **Latest release:** [v0.42-beta (pre-release)](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42-beta), 16 Dec 2026 · **Maintained by** [androidfanman](https://github.com/androidfanman)
+**Type:** mod · **Cameras:** [OM-3](#for-om3) · **Latest release:** [v0.42.1](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42.1), 24 Dec 2026 · **Maintained by** [androidfanman](https://github.com/androidfanman)
 { .facts }
 
 ![A Paris street scene at night with warm, soft colour](../../docs/assets/projects/caduceus-om3/film-portra-400.jpg)
@@ -55,10 +55,10 @@ It is open source, for the OM-3 on firmware 1.1 only, and grew out of Caduceus f
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 25 features, including Peaking from the menu, Dials and the Fn lever and SD card build.
+**For this camera:** 27 features, including Black and white films, Level line and Peaking from the menu.
 { .card-for }
 
-**Get it:** [v0.42-beta (pre-release)](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42-beta), 16 Dec 2026 · [Install guide](https://androidfanman.github.io/caduceus-om3/pages/install/)
+**Get it:** [v0.42.1](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42.1), 24 Dec 2026 · [Install guide](https://androidfanman.github.io/caduceus-om3/pages/install/)
 { .card-get }
 
 [Install a mod on this camera](../cameras/om3.md) · [Research and tests](../cameras/om3.md#research)
@@ -71,6 +71,30 @@ It is open source, for the OM-3 on firmware 1.1 only, and grew out of Caduceus f
 As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
+
+<div class="feature-card" markdown="1">
+
+**Black and white films** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-black-and-white-films }
+
+A B&W choice on the Color Channels row, with the camera's own eight colour filters, each with a level.
+
+[OM-3](../cameras/om3.md) · since v0.42
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Level line** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-level-line }
+
+A horizon line that turns and moves with the camera and goes green when it is level from side to side.
+
+[OM-3](../cameras/om3.md) · since v0.42
+{ .card-meta }
+
+</div>
 
 <div class="feature-card" markdown="1">
 
@@ -101,7 +125,7 @@ Dial Swap swaps the dials' jobs; in A a dial can set Auto ISO's slowest shutter 
 **SD card build** <span class="pill pill-released">Available</span>
 { .feature-head #feature-sd-card-build }
 
-The same release with only a small loader flashed; Caduceus is read from OM3MOD on the card at each switch-on, using a method credited to OMKit. Without the card files the camera runs stock until the next switch-on.
+The same release with only a small loader flashed; Caduceus is read from OM3MOD on the card at each switch-on, using a method credited to OMKit. Without the card files the camera runs stock until the next switch-on. Since v0.42 the launcher asks which build you want.
 
 [OM-3](../cameras/om3.md) · since v0.41.1-sd
 { .card-meta }
@@ -197,7 +221,7 @@ Colour grain made by the camera's image processor, as fast as a photo without gr
 **Glow, clarity and halation** <span class="pill pill-released">Available</span>
 { .feature-head #feature-glow-clarity-and-halation }
 
-A Glow / Clarity row, and halation: a red glow around bright lights, strength 0–5.
+A Glow / Clarity row, and halation: a red glow around bright lights, strength 0 to 5. Since v0.42 plus is Clarity and minus is Glow, and Clarity shows in live view.
 
 [OM-3](../cameras/om3.md) · since v0.28
 { .card-meta }
@@ -305,7 +329,7 @@ Extends in-camera focus stacking to more lenses, including the M.Zuiko 17mm F1.8
 **Crop modes** <span class="pill pill-released">Available</span>
 { .feature-head #feature-crop-modes }
 
-XPan, 21:9 and 5:4 for JPEGs. RAW retains the full sensor with crop metadata.
+XPan, 21:9 and 5:4 for JPEGs. RAW retains the full sensor with crop metadata. Since v0.42 they stay set after switching off and in custom modes.
 
 [OM-3](../cameras/om3.md) · since v0.40-alpha
 { .card-meta }
@@ -411,27 +435,26 @@ Halation at strength 5 on a sample photo. *Caduceus for OM-3 tour; photo by Bler
 
 <div class="release-item" markdown="1">
 
-**[Caduceus for OM-3 v0.42-beta (test version)](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42-beta)** <span class="pill pill-alpha">Pre-release</span> · 16 Dec 2026
+**[Caduceus for OM-3 v0.42.1](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42.1)** · 24 Dec 2026
 { .release-head }
 
-- Picture Mode's pages are reordered and drawn in the camera's own look, and Picture Mode can go on a button.
-- Five black and white films in Channel Swap, and hue steps that turn every colour by the same amount.
-- Each JPEG shot on COLOR 1 to 4 carries its whole look in the photo's XMP. A Level Gauge choice adds a horizon line.
-- One release holds the flashed build and the SD card build. Camera-tested on 2026-12-16 as both, per the notes.
+- The Shading Effect slider and its number follow the dial again on COLOR 1 to 4. Only the display was wrong in v0.42.
+- Dial Swap and Picture Mode come just before Off in the button lists.
+- The notes say the firmware build was tested on a camera and the SD card build in the emulator only.
 
-A test version: the notes keep v0.41.1 as the current version. Hue settings in looks you made yourself turn by a new amount. The launcher asks before replacing your own films; after flashing, delete DCOLYMP/E1479999.BIN.
+SD card build: from v0.42 you only copy the card files, from any older version flash the loader once. After flashing, delete DCOLYMP/E1479999.BIN from the card.
 { .release-warning }
 
-OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-3+%C2%B7+v0.42-beta)
+OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-3+%C2%B7+v0.42.1)
 { .release-scope }
 
 </div>
 
-[All 36 releases](../releases/caduceus-om3.md)
+[All 38 releases](../releases/caduceus-om3.md)
 
 ## Status and open questions { #research-notes }
 
-The current release is v0.41.1 (2026-12-12) for OM-3 firmware 1.1, in a flashed build and an SD card build that flashes only a small loader; the maintainer reports both camera-tested on 2026-12-12, and the SD card files were re-issued that day to fix restarts with a half-press at switch-on. v0.41 (2026-12-11) replaced v0.40.3 and brought Film ISO, peaking from the menu, Dial Swap, Channel Swap and one films file. Film Rolls was taken out of the code on 2026-12-20 and 21, and EVF Style 1 is known to be off centre. On 2026-11-25 the owner made the port photo-only. A test version, v0.42-beta (2026-12-16), is newer; its notes keep v0.41.1 as the current version.
+The current release is v0.42.1 (2026-12-24) for OM-3 firmware 1.1, a small update to v0.42 of the same day. One release now holds both builds: one written into the firmware, and one that flashes only a small loader and reads the rest from the SD card. The notes say v0.42 was tested on a camera; for v0.42.1 that covers the firmware build, while the SD card build ran in the emulator only. v0.42 brought black and white films, crop modes that stay set and faster photos. The unused Film Rolls code is gone. On 2026-11-25 the owner made the port photo-only.
 
 - [Battery drain reports (#dev-general 22–23 Nov, androidfanman & fishku; #om3-help 23 Nov, Yima): early v0.40.x observation of ~21.6% per 100 shots (~460 vs CIPA 590), alongside a v0.40.3-beta4 counter-report of 136 shots over 2 h at −2 °C with 94% left when switched off between shots.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> (needs evidence)
 - [Cold start-up speed (#om3-help 23 Nov, Yima): start-up reported about 2× slower than stock on v0.40.3-beta4.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> (needs evidence)
@@ -495,8 +518,10 @@ Talk about it at [Caduceus Discord](../../docs/community.md#caduceus-discord), [
 - [Caduceus for OM-3 v0.41.1 notes](../sources/om3.v0411.md)
 - [Caduceus for OM-3 v0.41.1-sd notes](../sources/om3.v0411-sd.md)
 - [Caduceus for OM-3 v0.42-beta notes](../sources/om3.v042-beta.md)
+- [Caduceus for OM-3 v0.42 notes](../sources/om3.v042.md)
+- [Caduceus for OM-3 v0.42.1 notes](../sources/om3.v0421.md)
 - [OM-3 stock routines that can be reused](../sources/om3.note-stock-reuse.md)
 - [OM-3 tone and colour summary](../sources/om3.note-tone-colour.md)
 - [Caduceus for OM-3, fork by buburun](../sources/om3.buburun-fork.md)
 
-[Canonical record](../../records/projects/caduceus-om3.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/caduceus-om3.yaml) · Last reviewed 26 Dec 2026.

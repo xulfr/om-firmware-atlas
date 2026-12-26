@@ -8,7 +8,7 @@ Why the hook ends Usr3, which boots run a payload, the section wait before the p
 
 **Kind:** github file. **Locator:** sdk/arch/em10ii/loader/loader.S.
 
-**Revision / release:** `dd8dde0ead63bfc2a722f65a7b86e19577ad9778`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `dd8dde0ead63bfc2a722f65a7b86e19577ad9778`. **Retrieved:** 2026-11-21. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

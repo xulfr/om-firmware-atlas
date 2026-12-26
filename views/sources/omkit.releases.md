@@ -2,13 +2,13 @@
 
 # OMKit releases
 
-Releases v0.1.0 (core 1.32, CREATPRF 1.5, FILMLOOK 1.12, 2026-11-20), v0.2.0 (core 1.46, CREATPRF 1.6, FILMLOOK 1.13, 2026-11-27) and v0.3.0 (core 1.47, FILMLOOK 1.14, 2026-12-10).
+Releases v0.1.0 (2026-11-20), v0.2.0 (2026-11-27), v0.3.0 (2026-12-10) and v0.4.0 (2026-12-23).
 
 **[Open original source](https://github.com/necrostaz/omkit/releases)**
 
-**Kind:** github release. **Locator:** Releases page through v0.3.0 (read 2026-12-13); v0.3.0 at commit 37633e39c7a3c647111ba63f62dec944af2f1c07, whose CHANGELOG.md section is the release text (source.omkit.changelog).
+**Kind:** github release. **Locator:** Release listing read from the daily check of 2026-12-26. v0.3.0 at commit 37633e39c7a3c647111ba63f62dec944af2f1c07 and v0.4.0 were read from CHANGELOG.md (source.omkit.changelog, source.omkit.v040).
 
-**Revision / release:** `v0.3.0`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `v0.4.0`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-26.
 
 **Publication:** public. Attributed summary of mutable release notes; no code, firmware or executables imported.
 

@@ -2,16 +2,16 @@
 
 # Caduceus for E-M5 Mark II changelog
 
-Changes in each version, including 1.1.2 and the 1.2.0 test versions.
+Changes in each version, including 1.2.0 and the 1.3.0 test versions.
 
-**[Open original source](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/92db794e880e0315063d75520632d71485cefedd/CHANGELOG.md)**
+**[Open original source](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/9c60159d0624034dcbe4756604345cb18afe9193/CHANGELOG.md)**
 
 **Kind:** github file. **Locator:** CHANGELOG.md.
 
-**Revision / release:** `92db794e880e0315063d75520632d71485cefedd`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `9c60159d0624034dcbe4756604345cb18afe9193`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em5-ii.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/caduceus-em5-ii.yaml) · Last reviewed 26 Dec 2026.

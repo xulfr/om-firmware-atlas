@@ -33,11 +33,11 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Section 8 loaded tail, OM-5 1.2 | runtime-cached | `0x615e9848..0x615ea000` | free-space | camera-confirmed | [d10] |
 | Section loaded mask | runtime-uncached | `0xa2693fa0` | data | single-source | [d11] |
 
-[d1]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/bodies/comparison.md
-[d2]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/live-nd.md#how-olympus-does-it-om-5-12-our-donor
-[d3]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/webcam.md
+[d1]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/bodies/comparison.md
+[d2]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/features/live-nd.md#how-olympus-does-it-om-5-12-our-donor
+[d3]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/features/webcam.md
 [d4]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-gnd.md#live-gnd-by-body
-[d5]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/hhhr.md#on-the-om-5
+[d5]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/features/hhhr.md#on-the-om-5
 [d6]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/starry-sky-af.md#feature-on-newer-bodies
 [d7]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/af-detect.md
 [d8]: https://github.com/tadejs/caduceus-om5/blob/d8fd0ccfb06557d2b63be84a46f3ab5ad6eae066/docs/PORT_OM5.md#cpu-address-base-0x60021020-not-0x60020020

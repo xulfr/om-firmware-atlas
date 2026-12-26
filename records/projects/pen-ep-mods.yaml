@@ -9,12 +9,13 @@ records:
   - source.penep.readme
   - source.penep.hashes
   - source.penep.v26
+  - source.penep.v27beta1
   topics:
   - capture
   - colour
   - display
   - patching
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   url: https://github.com/Ilia/pen-ep-mods
   kind: mod
   camera_ids:
@@ -27,9 +28,9 @@ records:
   - project.fovea
   - project.fenykl
   - project.om-emu
-  status_summary: E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 1.4 and E-P3 1.8. E-P3
-    1.9 and 1.10 are marked untested. The README says going back to stock is not yet tested on a camera for any of these
-    bodies.
+  status_summary: E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 1.4 and E-P3 1.8. E-P1
+    2.7 beta 1 (2026-12-24) is a test version. With 2.6 and 2.7, keep the camera language on English while using film looks.
+    E-P3 1.9 and 1.10 are marked untested. Going back to stock was tested on one E-P1.
   install_guides:
   - camera_id: camera.ep1
     firmware_id: firmware.ep1-1402
@@ -37,8 +38,9 @@ records:
     effort: expert
     needs: A Mac or Linux computer with Python installed, a charged battery and an SD card. You type three commands, which
       also download the official firmware. Flash the unmodified official file first, as the guide asks.
-    going_back: Copy the official file to the card and update the same way. The project has not yet tested this on a camera.
-    checked_on: '2026-12-23'
+    going_back: Copy the official file to the card and update the same way. Set Image Aspect to 4:3 first. The project tested
+      this on one E-P1.
+    checked_on: '2026-12-26'
   - camera_id: camera.ep2
     firmware_id: firmware.ep2-1302
     url: https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start
@@ -68,6 +70,9 @@ records:
   - label: Ilia
     url: https://github.com/Ilia
   camera_notes:
+  - camera_id: camera.ep1
+    note: Keep the camera language on English while using film looks with 2.6 or 2.7. Other languages crashed the emulator,
+      and a fix is planned for 2.8.
   - camera_id: camera.ep2
     note: One build, 1.4, which switches the stabiliser off for good. Use it only if yours is broken. Film looks and focus
       aids are planned.
@@ -75,6 +80,16 @@ records:
     note: Build 1.8 switches the stabiliser off for good, so use it only if yours is broken, and adds a Portra 400 look.
       Later builds are marked untested.
   features:
+  - name: Screen information
+    summary: Film name, battery percentage and a focus meter in live view, and a clean view without them. In a test version.
+    camera_ids:
+    - camera.ep1
+    status: testing
+    themes:
+    - screens
+    - focus-aids
+    since: e-p1-v2.7-beta1
+    source_ref: source.penep.v27beta1
   - name: Stabiliser off
     summary: Stops a broken stabiliser from being started, for sharp photos and no blinking icon.
     camera_ids:

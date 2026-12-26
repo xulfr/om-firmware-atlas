@@ -433,10 +433,10 @@ records:
     spdx: GPL-2.0
   screening:
     files: true
-    releases: false
-    checked_on: '2026-12-24'
-    basis: Tracks full firmware images, including one named stock-original. No release attachment is named like camera firmware;
-      judged by name, not opened.
+    releases: true
+    checked_on: '2026-12-26'
+    basis: Tracks full firmware images, including one named stock-original. The releases of 2026-12-25 link firmware.bin
+      and E0031030.bin as downloads; judged by name, not opened.
   project_ids:
   - project.exspark
 - type: repo

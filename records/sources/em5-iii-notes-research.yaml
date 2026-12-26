@@ -8,8 +8,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/bodies/lineage.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
-  last_reviewed: '2026-12-23'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.autofocus
@@ -18,8 +18,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/autofocus.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
-  last_reviewed: '2026-12-23'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.face-detect
@@ -39,8 +39,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/geotagging-and-hotshoe.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.model-training
@@ -59,8 +59,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/movie.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.nn-engine-program
@@ -69,8 +69,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/nn-engine-program.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.shell-commands
@@ -79,8 +79,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/shell-commands.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.subject-detection
@@ -100,8 +100,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/subject-tracking.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.sync-is-panasonic
@@ -130,8 +130,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/firmware/settings-and-menus.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
-  last_reviewed: '2026-12-23'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.arm-coprocessor
@@ -140,8 +140,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/arm-coprocessor.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
-  last_reviewed: '2026-12-23'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.caches
@@ -150,8 +150,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/caches.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.display
@@ -170,8 +170,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/flash.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.graphics-pipeline
@@ -200,8 +200,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/memory-and-storage.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.motion-unit
@@ -260,8 +260,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/usb.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.mods-catalogue
@@ -271,8 +271,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/mods-catalogue.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.em5iii-and-om5ii
@@ -282,8 +282,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/bodies/em5iii-and-om5ii.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.c-kit
@@ -315,8 +315,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/subject-detection-older-bodies.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
-  last_reviewed: '2026-12-23'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.panasonic-aperture-ring
@@ -326,8 +326,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/panasonic-aperture-ring.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.panorama
@@ -336,8 +336,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/panorama.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.cameras
@@ -346,6 +346,6 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/bodies/cameras.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.

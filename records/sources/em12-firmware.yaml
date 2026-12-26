@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.jinl1874-em12-firmware
   path: README.md
-  commit: 7dd9f8c79ce75b2fe1d4142200687861df1ec5e0
-  last_reviewed: '2026-12-23'
+  commit: e0477dae7985faa4dd91e48459f852f1866e7900
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.em12-firmware.v152
   title: EM12 Firmware 1.5.2 notes

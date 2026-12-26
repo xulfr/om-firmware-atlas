@@ -20,7 +20,7 @@ Streaming the native movie output over UVC failed.
 
 Test build streaming the native movie USB output at 320x240.
 
-- The host app froze and the camera showed One moment...: the USB-connected state turns the shooting pipeline off.
+- The host app opened the stream but got no frames, and the camera showed One moment... throughout. The notes infer that the camera leaves shooting mode when USB is connected.
 
 ## Limits and assumptions
 

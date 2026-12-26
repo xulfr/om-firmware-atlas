@@ -25,10 +25,15 @@ On this page: [pen-ep-mods](#pen-ep-mods) · [Nostalgia-OM](#nostalgia-om) · [I
 
 ## pen-ep-mods { #pen-ep-mods }
 
-**e-p1-v2.6**, 8 Dec 2026 · For official firmware 1.4
+Keep the camera language on English while using film looks with 2.6 or 2.7. Other languages crashed the emulator, and a fix is planned for 2.8.
+
+**e-p1-v2.7-beta1 (pre-release)**, 24 Dec 2026 · For official firmware 1.4
 { .release-scope }
 
-[Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start){ .btn .btn-primary } · [Release notes & files](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6)
+Keep the camera language on English while using film looks. In other languages a shot with a look reads the wrong memory, which crashed the emulator (#178). The notes plan the fix for 2.8. Set Image Aspect to 4:3 before you flash any other firmware.
+{ .release-warning }
+
+[Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start){ .btn .btn-primary } · [Release notes & files](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.7-beta1)
 
 **What you get**
 
@@ -42,7 +47,7 @@ On this page: [pen-ep-mods](#pen-ep-mods) · [Nostalgia-OM](#nostalgia-om) · [I
 <div class="install-facts" markdown="1">
 
 - **For experienced users: build it yourself in a terminal.** A Mac or Linux computer with Python installed, a charged battery and an SD card. You type three commands, which also download the official firmware. Flash the unmodified official file first, as the guide asks.
-- **Going back to stock.** Copy the official file to the card and update the same way. The project has not yet tested this on a camera.
+- **Going back to stock.** Copy the official file to the card and update the same way. Set Image Aspect to 4:3 first. The project tested this on one E-P1.
 
 </div>
 

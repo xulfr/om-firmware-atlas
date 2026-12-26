@@ -6,7 +6,7 @@ records:
   summary: 'Image processor generation for E-M5 III 1.7: TruePic VIII.'
   topics:
   - platform
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: platform
   firmware_ids:
   - firmware.em5-iii-1700
@@ -27,7 +27,7 @@ records:
   summary: 'Main CPU for E-M5 III 1.7: MN103/AM33-2, cores CPU0 to CPU2.'
   topics:
   - platform
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: platform
   firmware_ids:
   - firmware.em5-iii-1700
@@ -48,7 +48,7 @@ records:
   summary: 'ARM co-processor for E-M5 III 1.7: Cortex-A9, Linux 4.4.'
   topics:
   - platform
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: platform
   firmware_ids:
   - firmware.em5-iii-1700
@@ -69,7 +69,7 @@ records:
   summary: 'Image memory class for E-M5 III 1.7: 1 GB (image buffer map 924 MB).'
   topics:
   - platform
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: platform
   firmware_ids:
   - firmware.em5-iii-1700
@@ -90,7 +90,7 @@ records:
   summary: 'Update file magic for E-M5 III 1.7: OE 13 70.'
   topics:
   - platform
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: platform
   firmware_ids:
   - firmware.em5-iii-1700
@@ -111,7 +111,7 @@ records:
   summary: 'Firmware blocks for E-M5 III 1.7: 5.'
   topics:
   - platform
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: platform
   firmware_ids:
   - firmware.em5-iii-1700
@@ -132,7 +132,7 @@ records:
   summary: 'Main program compression for E-M5 III 1.7: None.'
   topics:
   - platform
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: platform
   firmware_ids:
   - firmware.em5-iii-1700
@@ -153,7 +153,7 @@ records:
   summary: 'Wi-Fi chip for E-M5 III 1.7: CYW43455.'
   topics:
   - platform
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: platform
   firmware_ids:
   - firmware.em5-iii-1700
@@ -177,7 +177,7 @@ records:
   - source.em5n.live-nd
   topics:
   - capture
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: native-feature
   firmware_ids:
   - firmware.em5-iii-1700
@@ -237,7 +237,7 @@ records:
   - source.em5n.hhhr
   topics:
   - capture
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: native-feature
   firmware_ids:
   - firmware.em5-iii-1700
@@ -257,7 +257,7 @@ records:
   conflicts: []
   detail:
     source_ref: source.em5n.hhhr
-    section: on-the-e-m5-iii
+    section: in-the-stock-e-m5-iii
 - type: reference
   id: reference.em5-iii-1700.native-starry-sky-af
   title: Starry Sky AF in stock E-M5 III 1.7
@@ -294,7 +294,7 @@ records:
   summary: AI subject detection AF is absent in stock E-M5 III 1.7.
   topics:
   - capture
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: native-feature
   firmware_ids:
   - firmware.em5-iii-1700
@@ -319,7 +319,7 @@ records:
   - source.em5n.webcam
   topics:
   - capture
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-26'
   category: native-feature
   firmware_ids:
   - firmware.em5-iii-1700

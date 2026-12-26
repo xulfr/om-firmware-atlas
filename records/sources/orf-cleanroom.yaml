@@ -16,5 +16,5 @@ records:
   source_kind: github-file
   repo_id: repo.radialmonster-orf-cleanroom
   path: PROVENANCE.md
-  commit: d3e07e580ba80b52a520c9ac3d351dfdf27e744d
-  last_reviewed: '2026-12-24'
+  commit: 96fa549268730640e3c7c5e2940b8866b5dd2b2d
+  last_reviewed: '2026-12-26'

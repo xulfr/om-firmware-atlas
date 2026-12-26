@@ -59,13 +59,13 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 ## Caduceus for E-M10 Mark IV { #caduceus-em10-iv }
 
-**v0.5.2-rc1 (pre-release)**, 22 Dec 2026 · For official firmware 1.1
+**v0.5.2-rc2 (pre-release)**, 24 Dec 2026 · For official firmware 1.1
 { .release-scope }
 
-A test version: the notes say neither exact image had been flashed, and "For everyday use, stay on v0.5.1". The installer at this tag still builds v0.5.1.
+A test version: the notes say the final images have run only in the emulator, and "For everyday use, stay on v0.5.1". Saving a custom mode in the experimental build overwrites two stored ones. With Shutter in Video set to record, a half press does not focus. The installer at this tag still builds v0.5.1.
 { .release-warning }
 
-[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc1)
+[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc2)
 
 **What you get**
 

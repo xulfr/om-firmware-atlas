@@ -4,11 +4,11 @@
 
 Colour wheel, XPan format, eight switchable looks, shutter sounds and digital crop for the E-M1 Mark II on 3.7. In Chinese.
 
-[Contribution home](https://github.com/jinl1874/em12-firmware/issues). Version 1.6.0 (2026-12-22) is the newest. Its notes say the publisher did a first test on a camera and that it needs more testing with other bodies, lenses and cards. Version 1.5.2 (2026-12-18) is the one the README reports as fully tested on a camera.
+[Contribution home](https://github.com/jinl1874/em12-firmware/issues). Version 1.6.0 (2026-12-22) is the newest. The README says the publisher did a first test on a camera and that it needs more testing with other bodies, lenses and cards. It names 1.5.2 (2026-12-18), fully tested on a camera, as the version to go back to.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em12-firmware.yaml](../../../records/projects/em12-firmware.yaml) | Project scope, related work and contribution destination | 4,082 | ~1,021 |
+| [em12-firmware.yaml](../../../records/projects/em12-firmware.yaml) | Project scope, related work and contribution destination | 4,348 | ~1,087 |
 | [em12-firmware.yaml](../../../records/releases/em12-firmware.yaml) | Releases, newest first, with install details and warnings | 1,095 | ~274 |
 | [em12-firmware.yaml](../../../records/sources/em12-firmware.yaml) | Find the relevant source/observation ID; use bounded reads | 1,076 | ~269 |
 

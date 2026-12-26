@@ -8,7 +8,7 @@ Feature list, supported bodies and base firmware, and the maintainer's statement
 
 **Kind:** github file. **Locator:** README.md (Read before using, Features, Supported Cameras).
 
-**Revision / release:** `036763267140bb418286d88b6dccb6246d91d7f7`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `036763267140bb418286d88b6dccb6246d91d7f7`. **Retrieved:** 2026-11-24. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

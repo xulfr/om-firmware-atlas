@@ -121,7 +121,7 @@ records:
   summary: 'Firmware blocks for E-P7 1.1: 5.'
   topics:
   - platform
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-26'
   category: platform
   firmware_ids:
   - firmware.ep7-1100
@@ -148,7 +148,7 @@ records:
   summary: 'Update file magic for E-P7 1.1: OE 14 20.'
   topics:
   - platform
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-26'
   category: platform
   firmware_ids:
   - firmware.ep7-1100
@@ -170,7 +170,7 @@ records:
   summary: 'Main CPU for E-P7 1.1: MN103/AM33-2, several cores.'
   topics:
   - platform
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-26'
   category: platform
   firmware_ids:
   - firmware.ep7-1100

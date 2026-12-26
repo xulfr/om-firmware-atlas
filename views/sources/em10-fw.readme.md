@@ -2,16 +2,16 @@
 
 # em10-fw overview
 
-Contents, build steps, what ran on the camera and how one failed update was recovered.
+Notice that the project moved to em10brew, then the old contents, build steps, what ran on the camera and how one failed update was recovered.
 
-**[Open original source](https://github.com/cmdada/em10-fw/blob/6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1/README.md)**
+**[Open original source](https://github.com/cmdada/em10-fw/blob/aa70f141ffa6a30c9336984df6225f1c7f7dbe77/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `aa70f141ffa6a30c9336984df6225f1c7f7dbe77`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em10-fw.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/em10-fw.yaml) · Last reviewed 26 Dec 2026.

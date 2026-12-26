@@ -8,7 +8,7 @@ Update file structure, section load order and the sections-loaded word, the card
 
 **Kind:** github file. **Locator:** docs/platform/om5m2/firmware.md.
 
-**Revision / release:** `a29db07f4cab2f9f9688462975ffa510b4d6fd97`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `a29db07f4cab2f9f9688462975ffa510b4d6fd97`. **Retrieved:** 2026-11-21. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

@@ -9,6 +9,6 @@ A design for a separate focus area on the AF-ON button of the OM-3 on 1.1, teste
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [om3-af-profiles.yaml](../../../records/projects/om3-af-profiles.yaml) | Project scope, related work and contribution destination | 1,669 | ~418 |
-| [om3-af-profiles.yaml](../../../records/sources/om3-af-profiles.yaml) | Find the relevant source/observation ID; use bounded reads | 742 | ~186 |
+| [om3-af-profiles.yaml](../../../records/sources/om3-af-profiles.yaml) | Find the relevant source/observation ID; use bounded reads | 880 | ~220 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

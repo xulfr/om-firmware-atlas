@@ -8,7 +8,7 @@ Test version adding Halation Radius, faster Halation, a burst pause cap and the 
 
 **Kind:** github file. **Locator:** releases/v0.40.3-beta/NOTES.md (tag v0.40.3-beta).
 
-**Revision / release:** `ceb6d17ea83a465c49704eb82a1ae83cbbe91b46`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `ceb6d17ea83a465c49704eb82a1ae83cbbe91b46`. **Retrieved:** 2026-11-21. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

@@ -4,14 +4,14 @@
 
 Features, supported cameras, stock file check, flashing the loader from the card on the E-PL3, installing the main plugin, moving from fenykl and going back to stock.
 
-**[Open original source](https://github.com/leanderkuehnel0/fovea/blob/2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba/README.md)**
+**[Open original source](https://github.com/leanderkuehnel0/fovea/blob/95b8621b0a253f4c3e7fc3d2f95fdc6d31835d9e/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `95b8621b0a253f4c3e7fc3d2f95fdc6d31835d9e`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/fovea.yaml) · Last reviewed 13 Dec 2026.
+[Canonical record](../../records/sources/fovea.yaml) · Last reviewed 26 Dec 2026.

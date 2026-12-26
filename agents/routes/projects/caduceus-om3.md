@@ -4,14 +4,14 @@
 
 OM-3 looks, colour editing, persistence and research.
 
-[Contribution home](https://github.com/androidfanman/caduceus-om3/issues). The current release is v0.41.1 (2026-12-12) for OM-3 firmware 1.1, in a flashed build and an SD card build that flashes only a small loader; the maintainer reports both camera-tested on 2026-12-12, and the SD card files were re-issued that day to fix restarts with a half-press at switch-on. v0.41 (2026-12-11) replaced v0.40.3 and brought Film ISO, peaking from the menu, Dial Swap, Channel Swap and one films file. Film Rolls was taken out of the code on 2026-12-20 and 21, and EVF Style 1 is known to be off centre. On 2026-11-25 the owner made the port photo-only. A test version, v0.42-beta (2026-12-16), is newer; its notes keep v0.41.1 as the current version.
+[Contribution home](https://github.com/androidfanman/caduceus-om3/issues). The current release is v0.42.1 (2026-12-24) for OM-3 firmware 1.1, a small update to v0.42 of the same day. One release now holds both builds: one written into the firmware, and one that flashes only a small loader and reads the rest from the SD card. The notes say v0.42 was tested on a camera; for v0.42.1 that covers the firmware build, while the SD card build ran in the emulator only. v0.42 brought black and white films, crop modes that stay set and faster photos. The unused Film Rolls code is gone. On 2026-11-25 the owner made the port photo-only.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-om3.yaml](../../../records/projects/caduceus-om3.yaml) | Project scope, related work and contribution destination | 18,186 | ~4,547 |
-| [caduceus-om3.yaml](../../../records/releases/caduceus-om3.yaml) | Releases, newest first, with install details and warnings | 25,684 | ~6,421 |
+| [caduceus-om3.yaml](../../../records/projects/caduceus-om3.yaml) | Project scope, related work and contribution destination | 18,988 | ~4,747 |
+| [caduceus-om3.yaml](../../../records/releases/caduceus-om3.yaml) | Releases, newest first, with install details and warnings | 27,834 | ~6,959 |
 | [caduceus-discord.yaml](../../../records/sources/caduceus-discord.yaml) | Find the relevant source/observation ID; use bounded reads | 4,094 | ~1,024 |
-| [om3.yaml](../../../records/sources/om3.yaml) | Find the relevant source/observation ID; use bounded reads | 25,040 | ~6,260 |
+| [om3.yaml](../../../records/sources/om3.yaml) | Find the relevant source/observation ID; use bounded reads | 26,420 | ~6,605 |
 | [caduceus-om3-emu.yaml](../../../records/evidence/caduceus-om3-emu.yaml) | Find the relevant source/observation ID; use bounded reads | 2,183 | ~546 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

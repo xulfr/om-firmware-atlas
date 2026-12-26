@@ -133,7 +133,7 @@ records:
   topics:
   - patching
   - colour
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: hazard
   firmware_ids:
   - firmware.om3-1100

@@ -60,10 +60,10 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 30 film looks and manual lens help for the OM-D E-M10 Mark II.
 
+- **Pre-capture.** Saves up to six photos from just before you press the shutter fully. Needs the H Silent sequence and flash off.
+- **Battery percentage and Live Info.** A battery percentage, and focus distance, depth of field and a focus meter in live view. The percentage is not calibrated for this camera.
+- **Shutter in Video.** In movie mode, half press the shutter to focus and press it fully to start or stop recording.
 - **Film looks.** 14 full looks in the Art Filter places and 30 on Color Creator as colour only.
-- **Manual lens list.** Stores ten lenses and writes the marked one into new photos.
-- **Screenshot button.** Saves the camera's screen to the card.
-- **Lens correction button.** Turns distortion and colour fringe correction off and on.
 
 No release is published, so you build this yourself.
 
@@ -72,7 +72,7 @@ No release is published, so you build this yourself.
 <div class="install-facts" markdown="1">
 
 - **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card, plus a spare card for the rescue file. You type a few commands, which also download the official firmware.
-- **Going back to stock.** Every build also makes a rescue file with the official firmware. Update from the rescue card the same way. [Steps for going back](https://github.com/jbierling/Caduceus-EM10II/blob/main/README.md#going-back-to-normal)
+- **Going back to stock.** Every build also makes a rescue file with the official firmware. First set Shutter in Video to Stock and give any Pre-capture or Live Info button another function. Then update from the rescue card the same way. [Steps for going back](https://github.com/jbierling/Caduceus-EM10II/blob/main/README.md#going-back-to-normal)
 
 </div>
 

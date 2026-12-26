@@ -10,17 +10,18 @@ Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
 
 <div class="cta-row" markdown="1">
 
-[Project home](https://github.com/leanderkuehnel0/fovea){ .btn .btn-primary }
-[Install and features](https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/README.md){ .btn .btn-ghost }
+[Read the PEN E-PL3 install guide](https://github.com/leanderkuehnel0/fovea/blob/main/README.md#the-fovea-manager-app){ .btn .btn-primary }
+[Project home](https://github.com/leanderkuehnel0/fovea){ .btn .btn-ghost }
+[Ask or report issues](https://github.com/leanderkuehnel0/fovea){ .btn .btn-ghost }
 [Plugin SDK and camera status](https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/README.md){ .btn .btn-ghost }
 [Image pipeline notes (E-PL3)](https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/docs/imgparam.md){ .btn .btn-ghost }
 
 </div>
 
-**Type:** mod · **Cameras:** [PEN E-PL3](#for-epl3), [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [leanderkuehnel0](https://github.com/leanderkuehnel0)
+**Type:** mod · **Cameras:** [PEN E-PL3](#for-epl3), [OM-D E-M10 Mark II](#for-em10-ii) · **Latest release:** [v0.1.0](https://github.com/leanderkuehnel0/fovea/releases/tag/v0.1.0), 24 Dec 2026 · **Maintained by** [leanderkuehnel0](https://github.com/leanderkuehnel0)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>MySet</li><li>Card-loaded plugins</li><li>Film looks</li><li>Looks fitted to Lightroom presets</li><li>Tone curves, grain and halation</li><li>Look name and manual lens data in EXIF</li></ul><p>and 5 more</p></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>MySet</li><li>Card-loaded plugins</li><li>Film looks</li><li>Your own looks from LUTs and presets</li><li>Tone curves, grain and halation</li><li>Look name and manual lens data in EXIF</li></ul><p>and 5 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -41,10 +42,12 @@ The README states that most of the code and the reverse engineering were written
 
 ### PEN E-PL3 { #for-epl3 }
 
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
 **For this camera:** 10 features, including MySet, Card-loaded plugins and Film looks.
 { .card-for }
 
-**Get it:** No release for this camera yet.
+**Get it:** [v0.1.0](https://github.com/leanderkuehnel0/fovea/releases/tag/v0.1.0), 24 Dec 2026 · [Install guide](https://github.com/leanderkuehnel0/fovea/blob/main/README.md#the-fovea-manager-app)
 { .card-get }
 
 [Install a mod on this camera](../cameras/epl3.md) · [Research and tests](../cameras/epl3.md#research)
@@ -101,7 +104,7 @@ A one-time loader patch runs FOVEA.BIN from the card root at every normal boot; 
 **Film looks** <span class="pill pill-testing">Testing</span>
 { .feature-head #feature-film-looks }
 
-Looks modelled on film stocks such as Portra 400, Gold 200, Ektar 100, Kodachrome, Velvia, CineStill, Tri-X, HP5 and Acros, with strength and warmth, applied through the camera's colour matrix and white-balance gains. The README counts 21; the look table at the pinned commit lists 24.
+Looks modelled on film stocks such as Portra 400, Gold 200, Ektar 100, Kodachrome, Velvia, CineStill, Tri-X, HP5 and Acros, with strength and warmth, applied through the camera's colour matrix and white-balance gains. The README counts 21; the look table lists 25 besides Off.
 
 [PEN E-PL3](../cameras/epl3.md)
 { .card-meta }
@@ -110,12 +113,12 @@ Looks modelled on film stocks such as Portra 400, Gold 200, Ektar 100, Kodachrom
 
 <div class="feature-card" markdown="1">
 
-**Looks fitted to Lightroom presets** <span class="pill pill-in-development">In development</span>
-{ .feature-head #feature-looks-fitted-to-lightroom-presets }
+**Your own looks from LUTs and presets** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-your-own-looks-from-luts-and-presets }
 
-Rose Matte, Coral Haze and Nineties, fitted from before-and-after photo pairs, add per-channel and brightness maps on stills. Built on 2026-12-05 and 2026-12-06; the notes say not yet run on the camera.
+The manager app fits a look to a .cube LUT or a Lightroom preset, and up to 10 of the 30 looks can be fitted ones. Their tone curves show in photos only. The notes say the LUT looks have not yet run on the camera.
 
-[PEN E-PL3](../cameras/epl3.md)
+[PEN E-PL3](../cameras/epl3.md) · since v0.1.0
 { .card-meta }
 
 </div>
@@ -206,9 +209,28 @@ A Fovea row on Custom menu tab J, in place of the Eye-Fi row, opens the settings
 
 </div>
 
+## Latest release { #releases }
+
+<div class="release-item" markdown="1">
+
+**[fovea 0.1.0](https://github.com/leanderkuehnel0/fovea/releases/tag/v0.1.0)** · 24 Dec 2026
+{ .release-head }
+
+- The first release, with a manager app for Windows, macOS and Linux that patches the official firmware, lets you pick looks and writes the SD card.
+- Make your own looks from LUTs or Lightroom presets, with room for 30 looks on the camera.
+
+Experimental: a failed flash can brick the camera, and the README says to use only one you can afford to lose. The apps are not signed. You need your own copy of the official firmware file.
+{ .release-warning }
+
+PEN E-PL3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PL3+%C2%B7+stock+firmware%3A+&package=fovea+%C2%B7+v0.1.0)
+{ .release-scope }
+
+</div>
+
+
 ## Status and open questions { #research-notes }
 
-No release or tag; users build the patched update file and the plugin from the repository and a stock file they supply. The README calls it experimental software that can brick the camera. The SDK reports the loader and the main plugin working on an E-PL3 on 1.6; several image-pipeline features, including the looks fitted to Lightroom presets, are marked built but not yet run on the camera.
+Version 0.1.0 (2026-12-24) is the first release. It comes with a manager app that patches a stock file you supply and writes the card. The README calls it experimental software that can brick the camera. The SDK reports the loader and the main plugin working on an E-PL3 on 1.6; several image features, including looks fitted to LUTs, are marked built but not yet run on the camera.
 
 ## Talk and report { #where-to-talk }
 
@@ -231,5 +253,6 @@ No release or tag; users build the patched update file and the plugin from the r
 - [fovea film look table](../sources/fovea.film-looks.md)
 - [fovea image pipeline notes, E-PL3](../sources/fovea.imgparam.md)
 - [fovea EXIF notes, E-PL3](../sources/fovea.exif.md)
+- [fovea README at v0.1.0](../sources/fovea.v010.md)
 
-[Canonical record](../../records/projects/fovea.yaml) · Last reviewed 6 Dec 2026.
+[Canonical record](../../records/projects/fovea.yaml) · Last reviewed 26 Dec 2026.

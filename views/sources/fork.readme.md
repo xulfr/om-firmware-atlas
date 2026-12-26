@@ -8,7 +8,7 @@ Experimental changes intended to contribute upstream.
 
 **Kind:** github file. **Locator:** FORK.md.
 
-**Revision / release:** `47903fddb08731d8bb662093138de92d15f66743`. **Retrieved:** 2026-11-17. **Last source check:** 2026-11-17.
+**Revision / release:** `47903fddb08731d8bb662093138de92d15f66743`. **Retrieved:** 2026-11-17. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

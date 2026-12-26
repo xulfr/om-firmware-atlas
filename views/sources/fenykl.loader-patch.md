@@ -8,7 +8,7 @@ The two edits of the loader patch: the end of startup stage Usr3 and the stub in
 
 **Kind:** github file. **Locator:** sdk/arch/em10ii/loader/patch.toml.
 
-**Revision / release:** `dd8dde0ead63bfc2a722f65a7b86e19577ad9778`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `dd8dde0ead63bfc2a722f65a7b86e19577ad9778`. **Retrieved:** 2026-11-21. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

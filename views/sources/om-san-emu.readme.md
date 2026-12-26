@@ -4,11 +4,11 @@
 
 Which cameras run, how to build it, and its disclaimers.
 
-**[Open original source](https://github.com/Knix6593/om-san-emu/blob/ca23a06b7adf7ed0aef792d04179bf4482cd7723/README.md)**
+**[Open original source](https://github.com/Knix6593/om-san-emu/blob/b1ed3fce1cf008efbef00b3a158e5d97cf653352/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `ca23a06b7adf7ed0aef792d04179bf4482cd7723`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `b1ed3fce1cf008efbef00b3a158e5d97cf653352`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

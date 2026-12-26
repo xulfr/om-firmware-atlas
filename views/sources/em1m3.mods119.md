@@ -8,7 +8,7 @@ Monochrome II, the author’s camera report for its profile and labels, and the 
 
 **Kind:** github file. **Locator:** builder/mods.json at mod-builder-1.19, mono_slots.
 
-**Revision / release:** `ba87b5f4358b6ee518cf133676d69698db6ef83e`. **Retrieved:** 2026-11-22. **Last source check:** 2026-11-22.
+**Revision / release:** `ba87b5f4358b6ee518cf133676d69698db6ef83e`. **Retrieved:** 2026-11-22. **Last source check:** 2026-12-26.
 
 **Publication:** public. Summarised metadata only.
 

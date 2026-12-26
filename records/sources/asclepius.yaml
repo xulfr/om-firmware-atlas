@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.clockworkidiot-asclepius-e-pl8
   path: README.md
-  commit: e9cad2ececf4e522abd6a36e17d9a1d1084b361c
-  last_reviewed: '2026-12-25'
+  commit: a41b22cd624216a4f09e9182839d4c7565d1650e
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.asclepius.install
   title: Asclepius install guide
@@ -16,8 +16,8 @@ records:
   source_kind: github-file
   repo_id: repo.clockworkidiot-asclepius-e-pl8
   path: docs/INSTALL.md
-  commit: e9cad2ececf4e522abd6a36e17d9a1d1084b361c
-  last_reviewed: '2026-12-25'
+  commit: a41b22cd624216a4f09e9182839d4c7565d1650e
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.asclepius.release-v01
   title: Asclepius v0.1 release

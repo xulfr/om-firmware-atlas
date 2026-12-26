@@ -8,7 +8,7 @@ Each version with what was tested on the camera or only in an emulator.
 
 **Kind:** github file. **Locator:** patches/omdem1mk2/CHANGELOG.md.
 
-**Revision / release:** `8bed0ae55d4e9bd4e737a23d272726b711be60c0`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
+**Revision / release:** `8bed0ae55d4e9bd4e737a23d272726b711be60c0`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

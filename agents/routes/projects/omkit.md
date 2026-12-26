@@ -10,7 +10,7 @@ Loader flashed once; core and modules then run from the SD card.
 |---|---|---:|---:|
 | [omkit.yaml](../../../records/projects/omkit.yaml) | Project scope, related work and contribution destination | 8,881 | ~2,221 |
 | [omkit.yaml](../../../records/releases/omkit.yaml) | Releases, newest first, with install details and warnings | 4,196 | ~1,049 |
-| [omkit.yaml](../../../records/sources/omkit.yaml) | Find the relevant source/observation ID; use bounded reads | 6,589 | ~1,648 |
+| [omkit.yaml](../../../records/sources/omkit.yaml) | Find the relevant source/observation ID; use bounded reads | 6,725 | ~1,682 |
 | [omkit.yaml](../../../records/evidence/omkit.yaml) | Find the relevant source/observation ID; use bounded reads | 2,273 | ~569 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

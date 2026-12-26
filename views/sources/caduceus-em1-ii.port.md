@@ -8,7 +8,7 @@ Features, code sites, free space and camera results of the port.
 
 **Kind:** github file. **Locator:** docs/PORT_EM1MK2.md.
 
-**Revision / release:** `8bed0ae55d4e9bd4e737a23d272726b711be60c0`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
+**Revision / release:** `8bed0ae55d4e9bd4e737a23d272726b711be60c0`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

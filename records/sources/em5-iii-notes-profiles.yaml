@@ -8,6 +8,6 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/pen-f-profiles.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.

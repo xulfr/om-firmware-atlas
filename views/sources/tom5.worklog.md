@@ -8,7 +8,7 @@ Dated owner results for C1–C5 on an original OM-5 and the COLOR back-end batch
 
 **Kind:** github file. **Locator:** WORKLOG.md on branch om5-port: the OM-5 C1–C5 and COLOR back end entries.
 
-**Revision / release:** `d8fd0ccfb06557d2b63be84a46f3ab5ad6eae066`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-20.
+**Revision / release:** `d8fd0ccfb06557d2b63be84a46f3ab5ad6eae066`. **Retrieved:** 2026-11-20. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

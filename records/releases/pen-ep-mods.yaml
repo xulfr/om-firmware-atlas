@@ -1,6 +1,23 @@
 schema_version: 1
 records:
 - type: release
+  id: release.pen-ep-mods.e-p1-v2.7-beta1
+  project_id: project.pen-ep-mods
+  tag: e-p1-v2.7-beta1
+  title: E-P1 2.7 beta 1
+  date: '2026-12-24'
+  prerelease: true
+  camera_ids:
+  - camera.ep1
+  highlights:
+  - Film name, battery percentage and a focus meter on the screen, each off by default.
+  - A clean live view, a 2:1 format and the aspect ratio on the Fn button.
+  - The notes report camera tests on one E-P1 in English, and going back to stock 1.4 on the same camera.
+  warning: Keep the camera language on English while using film looks. In other languages a shot with a look reads the wrong
+    memory, which crashed the emulator (#178). The notes plan the fix for 2.8. Set Image Aspect to 4:3 before you flash any
+    other firmware.
+  source_ref: source.penep.v27beta1
+- type: release
   id: release.pen-ep-mods.e-p1-v2.6
   project_id: project.pen-ep-mods
   tag: e-p1-v2.6
@@ -14,6 +31,8 @@ records:
   - Peaking level and zebra
   - 5:4, 21:9 and XPan formats
   source_ref: source.penep.v26
+  warning: Keep the camera language on English while using film looks. In other languages a shot with a look reads the wrong
+    memory, which crashed the emulator (#178). Set Image Aspect to 4:3 before you flash any other firmware.
   installation:
     camera.ep1:
       firmware_id: firmware.ep1-1402

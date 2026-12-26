@@ -15,12 +15,13 @@ records:
   - source.fovea.film-looks
   - source.fovea.imgparam
   - source.fovea.exif
+  - source.fovea.v010
   topics:
   - patching
   - colour
   - capture
   - display
-  last_reviewed: '2026-12-06'
+  last_reviewed: '2026-12-26'
   url: https://github.com/leanderkuehnel0/fovea
   kind: mod
   camera_ids:
@@ -29,19 +30,19 @@ records:
   contribution_home: https://github.com/leanderkuehnel0/fovea
   related_projects:
   - project.fenykl
-  status_summary: No release or tag; users build the patched update file and the plugin from the repository and a
-    stock file they supply. The README calls it experimental software that can brick the camera. The SDK reports the
-    loader and the main plugin working on an E-PL3 on 1.6; several image-pipeline features, including the looks
-    fitted to Lightroom presets, are marked built but not yet run on the camera.
+  status_summary: Version 0.1.0 (2026-12-24) is the first release. It comes with a manager app that patches a stock file
+    you supply and writes the card. The README calls it experimental software that can brick the camera. The SDK reports
+    the loader and the main plugin working on an E-PL3 on 1.6; several image features, including looks fitted to LUTs, are
+    marked built but not yet run on the camera.
   install_guides:
   - camera_id: camera.epl3
     firmware_id: firmware.epl3-1600
-    url: https://github.com/leanderkuehnel0/fovea/blob/main/README.md#install-on-the-e-pl3
-    effort: expert
-    needs: Linux or macOS, a terminal, your own copy of the official firmware and about 3.5 GB of build tools. The author
-      says to use only a camera you can afford to lose.
+    url: https://github.com/leanderkuehnel0/fovea/blob/main/README.md#the-fovea-manager-app
+    effort: some-setup
+    needs: A Windows, macOS or Linux computer, your own copy of the official firmware, a charged battery and an SD card. An
+      unsigned app patches the file and writes the card. The author says to use only a camera you can afford to lose.
     going_back: Remove FOVEA.BIN from the card for stock behaviour. The guide has no separate steps for removing the loader.
-    checked_on: '2026-12-23'
+    checked_on: '2026-12-26'
   tagline: Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
   camera_notes:
   - camera_id: camera.em10-ii
@@ -88,20 +89,21 @@ records:
     source_ref: source.fovea.sdk
     capability_id: capability.epl3-fovea-loader
   - name: Film looks
-    summary: Looks modelled on film stocks such as Portra 400, Gold 200, Ektar 100, Kodachrome, Velvia, CineStill,
-      Tri-X, HP5 and Acros, with strength and warmth, applied through the camera's colour matrix and white-balance
-      gains. The README counts 21; the look table at the pinned commit lists 24.
+    summary: Looks modelled on film stocks such as Portra 400, Gold 200, Ektar 100, Kodachrome, Velvia, CineStill, Tri-X,
+      HP5 and Acros, with strength and warmth, applied through the camera's colour matrix and white-balance gains. The README
+      counts 21; the look table lists 25 besides Off.
     camera_ids:
     - camera.epl3
     status: testing
     themes: [film-looks]
     source_ref: source.fovea.film-looks
-  - name: Looks fitted to Lightroom presets
-    summary: Rose Matte, Coral Haze and Nineties, fitted from before-and-after photo pairs, add per-channel and
-      brightness maps on stills. Built on 2026-12-05 and 2026-12-06; the notes say not yet run on the camera.
+  - name: Your own looks from LUTs and presets
+    summary: The manager app fits a look to a .cube LUT or a Lightroom preset, and up to 10 of the 30 looks can be fitted
+      ones. Their tone curves show in photos only. The notes say the LUT looks have not yet run on the camera.
     camera_ids:
     - camera.epl3
-    status: in-development
+    status: testing
+    since: v0.1.0
     themes: [film-looks, own-looks]
     source_ref: source.fovea.imgparam
   - name: Tone curves, grain and halation

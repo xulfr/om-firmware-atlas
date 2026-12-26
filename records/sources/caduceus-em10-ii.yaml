@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.jbierling-caduceus-em10ii
   path: README.md
-  commit: f7089896cb1034bf0151d6e23a44f07a073dab6e
-  last_reviewed: '2026-12-23'
+  commit: 187d4d001abd7fd94a4f20004cbb09441ff98055
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.cem10ii.install
   title: Caduceus for E-M10 Mark II install guide
@@ -16,8 +16,8 @@ records:
   source_kind: github-file
   repo_id: repo.jbierling-caduceus-em10ii
   path: docs/INSTALL.md
-  commit: f7089896cb1034bf0151d6e23a44f07a073dab6e
-  last_reviewed: '2026-12-23'
+  commit: 187d4d001abd7fd94a4f20004cbb09441ff98055
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.cem10ii.notes
   title: Caduceus for E-M10 Mark II release notes
@@ -25,5 +25,5 @@ records:
   source_kind: github-file
   repo_id: repo.jbierling-caduceus-em10ii
   path: docs/RELEASE_NOTES.md
-  commit: f7089896cb1034bf0151d6e23a44f07a073dab6e
-  last_reviewed: '2026-12-23'
+  commit: 187d4d001abd7fd94a4f20004cbb09441ff98055
+  last_reviewed: '2026-12-26'

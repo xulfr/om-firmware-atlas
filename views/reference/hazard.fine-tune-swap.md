@@ -19,10 +19,10 @@ Keep the shift in the film's own slot and leave the camera's settings alone.
 
 - **Physical camera** ([Caduceus for OM-3](../projects/caduceus-om3.md)): Test builds that swapped the values restarted; builds with separate shifts passed. Source: [OM-3 tone and colour summary](../sources/om3.note-tone-colour.md).
 
-**[Full detail upstream](https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/areas/tone-colour.md)**
+**[Full detail upstream](https://github.com/androidfanman/caduceus-om3/blob/7c87953dadeba226e8b44ee1d25ccb7843955295/research/notes/areas/tone-colour.md)**
 
 ## Sources and record
 
 - [OM-3 tone and colour summary](../sources/om3.note-tone-colour.md)
 
-[Canonical record](../../records/reference/hazards-om3.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/reference/hazards-om3.yaml) · Last reviewed 26 Dec 2026.

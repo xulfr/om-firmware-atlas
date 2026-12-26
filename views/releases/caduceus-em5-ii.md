@@ -2,7 +2,40 @@
 
 # Caduceus for E-M5 Mark II: releases
 
-2 releases, newest first. [Back to the project](../projects/caduceus-em5-ii.md).
+4 releases, newest first. [Back to the project](../projects/caduceus-em5-ii.md).
+
+<div class="release-item" markdown="1">
+
+**[1.3.0-alpha.2 (test version)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.2)** <span class="pill pill-alpha">Pre-release</span> · 26 Dec 2026
+{ .release-head }
+
+- Up to six more look packs on the SD card besides LOOKS.BIN. The extra packs are off by default.
+
+A test version. For normal use, take 1.2.0.
+{ .release-warning }
+
+OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M5+Mark+II+%C2%B7+v1.3.0-alpha.2)
+{ .release-scope }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[1.2.0](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0)** · 26 Dec 2026
+{ .release-head }
+
+- Change a look on the camera, from an info panel on the Color Creator wheel. Changes last until the camera is switched off.
+- A Custom Features menu tab with switches for the distance bar, focus stacking with any lens and movies past 29 minutes.
+- Build the update in your browser, without Python.
+- The changelog says every version was flashed and tested on a real E-M5 Mark II.
+
+Changing a look while recording a movie was not checked. After a tap to focus, Fn2 does nothing while the green frame shows.
+{ .release-warning }
+
+OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M5+Mark+II+%C2%B7+v1.2.0)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

@@ -8,7 +8,7 @@ E148 1.1 compressed sections 6 and 7 and where the card updater lives.
 
 **Kind:** github file. **Locator:** research/OM5II-STOCK-SECTION7.md.
 
-**Revision / release:** `1357ef68b73df6c3636795f5a21d353fb8774110`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-21.
+**Revision / release:** `1357ef68b73df6c3636795f5a21d353fb8774110`. **Retrieved:** 2026-11-20. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

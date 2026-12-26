@@ -248,7 +248,7 @@ records:
   summary: Discarding the data cache without writing it back can lose other pending writes.
   topics:
   - patching
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: hazard
   firmware_ids:
   - firmware.om5-ii-1100

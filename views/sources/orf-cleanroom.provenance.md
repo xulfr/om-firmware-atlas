@@ -4,14 +4,14 @@
 
 The outside review and what it found.
 
-**[Open original source](https://github.com/radialmonster/orf-cleanroom/blob/d3e07e580ba80b52a520c9ac3d351dfdf27e744d/PROVENANCE.md)**
+**[Open original source](https://github.com/radialmonster/orf-cleanroom/blob/96fa549268730640e3c7c5e2940b8866b5dd2b2d/PROVENANCE.md)**
 
 **Kind:** github file. **Locator:** PROVENANCE.md.
 
-**Revision / release:** `d3e07e580ba80b52a520c9ac3d351dfdf27e744d`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
+**Revision / release:** `96fa549268730640e3c7c5e2940b8866b5dd2b2d`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/orf-cleanroom.yaml) · Last reviewed 24 Dec 2026.
+[Canonical record](../../records/sources/orf-cleanroom.yaml) · Last reviewed 26 Dec 2026.

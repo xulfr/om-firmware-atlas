@@ -78,7 +78,7 @@ records:
   - patching
   - tooling
   - capture
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   url: https://github.com/nsud-dev/olympus-firmware-notes
   kind: research
   camera_ids:
@@ -228,8 +228,8 @@ records:
     since: null
     source_ref: source.em5n.is-controller
   - name: USB webcam (parked)
-    summary: Test builds enumerate as a UVC webcam and stream a generated picture; live view over USB failed, so the
-      work is parked.
+    summary: Test builds enumerate as a UVC webcam and stream a generated picture; live view over USB failed, so the work
+      is parked. On test firmware based on the OM-5 II software, that camera's own webcam mode worked on the E-M5 III.
     camera_ids:
     - camera.em5-iii
     status: research

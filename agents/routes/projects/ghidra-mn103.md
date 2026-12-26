@@ -11,7 +11,7 @@ Ghidra disassembly and decompiler support for MN10300, AM33 and AM33-2.
 | [ghidra-mn103.yaml](../../../records/projects/ghidra-mn103.yaml) | Project scope, related work and contribution destination | 4,353 | ~1,089 |
 | [ghidra-mn103.yaml](../../../records/releases/ghidra-mn103.yaml) | Releases, newest first, with install details and warnings | 770 | ~193 |
 | [em5-iii-notes.yaml](../../../records/sources/em5-iii-notes.yaml) | Find the relevant source/observation ID; use bounded reads | 15,092 | ~3,773 |
-| [ep7.yaml](../../../records/sources/ep7.yaml) | Find the relevant source/observation ID; use bounded reads | 4,255 | ~1,064 |
+| [ep7.yaml](../../../records/sources/ep7.yaml) | Find the relevant source/observation ID; use bounded reads | 4,238 | ~1,060 |
 | [external-tools.yaml](../../../records/sources/external-tools.yaml) | Find the relevant source/observation ID; use bounded reads | 2,177 | ~545 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

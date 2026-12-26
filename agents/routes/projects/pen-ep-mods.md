@@ -4,12 +4,12 @@
 
 Builds for the E-P1, E-P2 and E-P3 that turn off a broken stabiliser, with film looks and focus aids for the E-P1.
 
-[Contribution home](https://github.com/Ilia/pen-ep-mods/issues). E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 1.4 and E-P3 1.8. E-P3 1.9 and 1.10 are marked untested. The README says going back to stock is not yet tested on a camera for any of these bodies.
+[Contribution home](https://github.com/Ilia/pen-ep-mods/issues). E-P1 2.6 is the recommended build and is marked tested on a camera, as are E-P2 1.4 and E-P3 1.8. E-P1 2.7 beta 1 (2026-12-24) is a test version. With 2.6 and 2.7, keep the camera language on English while using film looks. E-P3 1.9 and 1.10 are marked untested. Going back to stock was tested on one E-P1.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [pen-ep-mods.yaml](../../../records/projects/pen-ep-mods.yaml) | Project scope, related work and contribution destination | 4,974 | ~1,244 |
-| [pen-ep-mods.yaml](../../../records/releases/pen-ep-mods.yaml) | Releases, newest first, with install details and warnings | 539 | ~135 |
-| [pen-ep-mods.yaml](../../../records/sources/pen-ep-mods.yaml) | Find the relevant source/observation ID; use bounded reads | 993 | ~249 |
+| [pen-ep-mods.yaml](../../../records/projects/pen-ep-mods.yaml) | Project scope, related work and contribution destination | 5,605 | ~1,402 |
+| [pen-ep-mods.yaml](../../../records/releases/pen-ep-mods.yaml) | Releases, newest first, with install details and warnings | 1,569 | ~393 |
+| [pen-ep-mods.yaml](../../../records/sources/pen-ep-mods.yaml) | Find the relevant source/observation ID; use bounded reads | 1,580 | ~395 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

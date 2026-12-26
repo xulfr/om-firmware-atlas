@@ -4,14 +4,14 @@
 
 Vendor API acquisition and address notation.
 
-**[Open original source](https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/docs/firmware-container.md)**
+**[Open original source](https://github.com/flatpanda/om-emu/blob/1264d737dedb2dc5aec08a9f397f7e98d89808a4/docs/firmware-container.md)**
 
 **Kind:** github file. **Locator:** docs/firmware-container.md.
 
-**Revision / release:** `cafd92d94126006b3099e360f188bc2bf5493c31`. **Retrieved:** 2026-11-25. **Last source check:** 2026-11-25.
+**Revision / release:** `1264d737dedb2dc5aec08a9f397f7e98d89808a4`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Last reviewed 25 Nov 2026.
+[Canonical record](../../records/sources/emu.yaml) · Last reviewed 26 Dec 2026.

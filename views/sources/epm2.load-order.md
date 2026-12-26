@@ -4,14 +4,14 @@
 
 How the E-PM2 1.6 firmware is copied to RAM in segments, the rule for patch code that follows and free space per region.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/3e519f19fc02129d877cd02f4be1353f6099b01b/docs/dev/load-order.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/9ae81151aee34920affa320bd098d82456ebe9da/docs/dev/load-order.md)**
 
 **Kind:** github file. **Locator:** docs/dev/load-order.md.
 
-**Revision / release:** `3e519f19fc02129d877cd02f4be1353f6099b01b`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `9ae81151aee34920affa320bd098d82456ebe9da`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; labels V, I and U are the project's own.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 26 Dec 2026.

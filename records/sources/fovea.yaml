@@ -8,8 +8,8 @@ records:
   source_kind: github-file
   repo_id: repo.leanderkuehnel0-fovea
   path: README.md
-  commit: 2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba
-  last_reviewed: '2026-12-13'
+  commit: 95b8621b0a253f4c3e7fc3d2f95fdc6d31835d9e
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.fovea.firmware
   title: fovea stock firmware identity
@@ -86,9 +86,9 @@ records:
   source_kind: github-file
   repo_id: repo.leanderkuehnel0-fovea
   path: sdk/projects/main/main_film_looks.h
-  commit: 2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba
-  last_reviewed: '2026-12-06'
-  last_checked: '2026-12-13'
+  commit: 95b8621b0a253f4c3e7fc3d2f95fdc6d31835d9e
+  last_reviewed: '2026-12-26'
+  last_checked: '2026-12-26'
 - type: source
   id: source.fovea.imgparam
   title: fovea image pipeline notes, E-PL3
@@ -97,8 +97,8 @@ records:
   source_kind: github-file
   repo_id: repo.leanderkuehnel0-fovea
   path: sdk/docs/imgparam.md
-  commit: 2d9d3b8d4fd546c3c915739330a2d9ac0860a9ba
-  last_reviewed: '2026-12-13'
+  commit: 95b8621b0a253f4c3e7fc3d2f95fdc6d31835d9e
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.fovea.exif
   title: fovea EXIF notes, E-PL3
@@ -109,3 +109,15 @@ records:
   path: sdk/docs/exif.md
   commit: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
   last_reviewed: '2026-12-06'
+- type: source
+  id: source.fovea.v010
+  title: fovea README at v0.1.0
+  summary: Features, the manager app and install steps at the first release.
+  source_kind: github-file
+  repo_id: repo.leanderkuehnel0-fovea
+  path: README.md
+  commit: 596a22f3b1f2bc4cd89dfba1b01a399e1e084168
+  tracked_ref: v0.1.0
+  published_on: '2026-12-24'
+  last_reviewed: '2026-12-26'
+  reuse_note: Attributed summary of the README at the tag commit; the GitHub release page was not read in this review.

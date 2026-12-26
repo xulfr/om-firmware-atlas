@@ -4,14 +4,14 @@
 
 Changes and checks in each version.
 
-**[Open original source](https://github.com/jbierling/Caduceus-EM10II/blob/f7089896cb1034bf0151d6e23a44f07a073dab6e/docs/RELEASE_NOTES.md)**
+**[Open original source](https://github.com/jbierling/Caduceus-EM10II/blob/187d4d001abd7fd94a4f20004cbb09441ff98055/docs/RELEASE_NOTES.md)**
 
 **Kind:** github file. **Locator:** docs/RELEASE_NOTES.md.
 
-**Revision / release:** `f7089896cb1034bf0151d6e23a44f07a073dab6e`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `187d4d001abd7fd94a4f20004cbb09441ff98055`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em10-ii.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/caduceus-em10-ii.yaml) · Last reviewed 26 Dec 2026.

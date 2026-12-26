@@ -1,0 +1,21 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.c720uz
+  title: Olympus CAMEDIA C-720 Ultra Zoom
+  summary: A 2002 compact with an 8x zoom, with released firmware that adds RAW photos.
+  source_refs:
+  - source.exspark.readme
+  topics: []
+  last_reviewed: '2026-12-26'
+  aliases:
+  - C-720
+  - C-720 Ultra Zoom
+  - C-720UZ
+  - C720UZ
+  - CAMEDIA C-720 Ultra Zoom
+  model_codes:
+  - E003
+  project_ids:
+  - project.exspark
+  coverage: initial-review

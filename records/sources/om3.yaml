@@ -3,13 +3,13 @@ records:
 - type: source
   id: source.om3.readme
   title: Caduceus OM-3 overview
-  summary: Latest v0.41.1 (2026-12-12) in two builds, firmware and SD card, with the same films and features; feature list,
-    install steps and going back.
+  summary: Latest v0.42.1 (2026-12-24), one release with a firmware build and an SD card build; feature list, install steps
+    and going back.
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: README.md
-  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
-  last_reviewed: '2026-12-23'
+  commit: 7c87953dadeba226e8b44ee1d25ccb7843955295
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.om3.formats
   title: OM-3 card formats
@@ -18,8 +18,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: docs/FORMATS.md
-  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
-  last_reviewed: '2026-12-23'
+  commit: 7c87953dadeba226e8b44ee1d25ccb7843955295
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.om3.looklab
   title: OM-3 LookLab
@@ -27,8 +27,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: webapp/README.md
-  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
-  last_reviewed: '2026-12-23'
+  commit: 7c87953dadeba226e8b44ee1d25ccb7843955295
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.om3.research
   title: OM-3 research index
@@ -36,8 +36,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: research/README.md
-  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
-  last_reviewed: '2026-12-23'
+  commit: 7c87953dadeba226e8b44ee1d25ccb7843955295
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.om3.roadmap
   title: Caduceus OM-3 roadmap
@@ -46,10 +46,10 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: ROADMAP.md
-  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
+  commit: 7c87953dadeba226e8b44ee1d25ccb7843955295
   locator: 'ROADMAP.md: colour profiles, lenses, buttons and "Video: not planned"'
   published_on: null
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   reuse_note: Attributed summary; statuses are the owner's own.
 - type: source
   id: source.om3.releases
@@ -58,11 +58,11 @@ records:
     as the current release.
   source_kind: github-release
   repo_id: repo.androidfanman-caduceus-om3
-  newest_tag: v0.41.1-sd
-  locator: Release listing through v0.41.1-sd (read 2026-12-13); v0.41-beta8 to v0.41.1-sd also reviewed from releases/<tag>/NOTES.md
-    at each tag commit
-  published_on: '2026-12-12'
-  last_reviewed: '2026-12-13'
+  newest_tag: v0.42.1
+  locator: Release listing read from the daily check of 2026-12-26. The notes of v0.42 and v0.42.1 were read from the repository
+    (source.om3.v042, source.om3.v0421)
+  published_on: '2026-12-24'
+  last_reviewed: '2026-12-26'
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
   id: source.om3.devnotes
@@ -96,6 +96,7 @@ records:
   commit: a2551d07eb540e2defdaa2e8387e3826a36229e8
   tracked_ref: v0.40-alpha
   last_reviewed: '2026-11-18'
+  last_checked: '2026-12-26'
 - type: source
   id: source.om3.v0402
   title: Caduceus for OM-3 v0.40.2
@@ -190,6 +191,7 @@ records:
   tracked_ref: v0.40.3-beta2
   locator: releases/v0.40.3-beta2/NOTES.md (tag v0.40.3-beta2)
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.om3.v0403-beta
   title: Caduceus for OM-3 v0.40.3-beta notes
@@ -202,6 +204,7 @@ records:
   tracked_ref: v0.40.3-beta
   locator: releases/v0.40.3-beta/NOTES.md (tag v0.40.3-beta)
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.om3.v0403-beta3
   title: Caduceus for OM-3 v0.40.3-beta3 notes
@@ -214,6 +217,7 @@ records:
   tracked_ref: v0.40.3-beta3
   locator: releases/v0.40.3-beta3/NOTES.md (tag v0.40.3-beta3)
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.om3.v0403-beta4
   title: Caduceus for OM-3 v0.40.3-beta4 (test version)
@@ -234,8 +238,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: CHANGELOG.md
-  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
-  last_reviewed: '2026-12-23'
+  commit: 7c87953dadeba226e8b44ee1d25ccb7843955295
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.om3.v0403
   title: Caduceus for OM-3 v0.40.3
@@ -501,8 +505,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: research/notes/areas/stock-reuse.md
-  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
-  last_reviewed: '2026-12-23'
+  commit: 7c87953dadeba226e8b44ee1d25ccb7843955295
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.om3.note-tone-colour
   title: OM-3 tone and colour summary
@@ -510,8 +514,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: research/notes/areas/tone-colour.md
-  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
-  last_reviewed: '2026-12-23'
+  commit: 7c87953dadeba226e8b44ee1d25ccb7843955295
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.om3.note-colour-areas
   title: 'OM-3 note: the 12 colour areas'
@@ -549,3 +553,31 @@ records:
   path: README.md
   commit: 6a337aded4a0d345d41e171bfb37633f561d3867
   last_reviewed: '2026-12-24'
+- type: source
+  id: source.om3.v042
+  title: Caduceus for OM-3 v0.42 notes
+  summary: Picture Mode in the camera's own look, black and white films, crop modes built in, faster photos and one release
+    for both builds; camera-tested 2026-12-24 per the notes.
+  source_kind: github-file
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.42/NOTES.md
+  commit: 36cb446e5fb66f6cdeb2d2a947a3b06baccbef02
+  tracked_ref: v0.42
+  published_on: '2026-12-24'
+  last_reviewed: '2026-12-26'
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
+    in this review.
+- type: source
+  id: source.om3.v0421
+  title: Caduceus for OM-3 v0.42.1 notes
+  summary: A display fix for the Shading Effect slider and a new order in the button lists; the firmware build is camera-tested,
+    the SD card build only in the emulator.
+  source_kind: github-file
+  repo_id: repo.androidfanman-caduceus-om3
+  path: releases/v0.42.1/NOTES.md
+  commit: 775bbb9454dedf4b4969f30008b589ba17b7790b
+  tracked_ref: v0.42.1
+  published_on: '2026-12-24'
+  last_reviewed: '2026-12-26'
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
+    in this review.

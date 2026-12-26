@@ -139,9 +139,9 @@ Everything the Atlas cites, at the version it read.
 | [Caduceus for OM-3 v0.40.1](../sources/om3.v0401.md) | androidfanman/caduceus-om3 | 20 Nov 2026 |
 | [Caduceus for OM-3 v0.40.2](../sources/om3.v0402.md) | androidfanman/caduceus-om3 | 20 Nov 2026 |
 | [Caduceus for OM-3 v0.40.3](../sources/om3.v0403.md) | androidfanman/caduceus-om3 | 24 Nov 2026 |
-| [Caduceus for OM-3 v0.40.3-beta notes](../sources/om3.v0403-beta.md) | androidfanman/caduceus-om3 | 21 Nov 2026 |
-| [Caduceus for OM-3 v0.40.3-beta2 notes](../sources/om3.v0403-beta2.md) | androidfanman/caduceus-om3 | 21 Nov 2026 |
-| [Caduceus for OM-3 v0.40.3-beta3 notes](../sources/om3.v0403-beta3.md) | androidfanman/caduceus-om3 | 21 Nov 2026 |
+| [Caduceus for OM-3 v0.40.3-beta notes](../sources/om3.v0403-beta.md) | androidfanman/caduceus-om3 | 26 Dec 2026 |
+| [Caduceus for OM-3 v0.40.3-beta2 notes](../sources/om3.v0403-beta2.md) | androidfanman/caduceus-om3 | 26 Dec 2026 |
+| [Caduceus for OM-3 v0.40.3-beta3 notes](../sources/om3.v0403-beta3.md) | androidfanman/caduceus-om3 | 26 Dec 2026 |
 | [Caduceus for OM-3 v0.40.3-beta4 (test version)](../sources/om3.v0403-beta4.md) | androidfanman/caduceus-om3 | 22 Nov 2026 |
 | [Caduceus for OM-3 v0.41 notes](../sources/om3.v041.md) | androidfanman/caduceus-om3 | 13 Dec 2026 |
 | [Caduceus for OM-3 v0.41-alpha (test version)](../sources/om3.v041-alpha.md) | androidfanman/caduceus-om3 | 24 Nov 2026 |
@@ -156,48 +156,50 @@ Everything the Atlas cites, at the version it read.
 | [Caduceus for OM-3 v0.41-beta9 notes](../sources/om3.v041-beta9.md) | androidfanman/caduceus-om3 | 13 Dec 2026 |
 | [Caduceus for OM-3 v0.41.1 notes](../sources/om3.v0411.md) | androidfanman/caduceus-om3 | 13 Dec 2026 |
 | [Caduceus for OM-3 v0.41.1-sd notes](../sources/om3.v0411-sd.md) | androidfanman/caduceus-om3 | 13 Dec 2026 |
+| [Caduceus for OM-3 v0.42 notes](../sources/om3.v042.md) | androidfanman/caduceus-om3 | 26 Dec 2026 |
 | [Caduceus for OM-3 v0.42-beta notes](../sources/om3.v042-beta.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
+| [Caduceus for OM-3 v0.42.1 notes](../sources/om3.v0421.md) | androidfanman/caduceus-om3 | 26 Dec 2026 |
 | [Caduceus OM-3 developer notes](../sources/om3.devnotes.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
 | [Caduceus OM-3 Film ISO notes](../sources/om3.film-iso.md) | androidfanman/caduceus-om3 | 5 Dec 2026 |
 | [Caduceus OM-3 Film Rolls on the SD card, roadmap and lab status](../sources/om3.film-rolls-roadmap.md) | androidfanman/caduceus-om3 | 26 Nov 2026 |
-| [Caduceus OM-3 overview](../sources/om3.readme.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
-| [Caduceus OM-3 releases](../sources/om3.releases.md) | androidfanman/caduceus-om3 | 13 Dec 2026 |
-| [Caduceus OM-3 roadmap](../sources/om3.roadmap.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
+| [Caduceus OM-3 overview](../sources/om3.readme.md) | androidfanman/caduceus-om3 | 26 Dec 2026 |
+| [Caduceus OM-3 releases](../sources/om3.releases.md) | androidfanman/caduceus-om3 | 26 Dec 2026 |
+| [Caduceus OM-3 roadmap](../sources/om3.roadmap.md) | androidfanman/caduceus-om3 | 26 Dec 2026 |
 | [Caduceus OM-3 user guide, Film Rolls](../sources/om3.film-rolls-using.md) | androidfanman/caduceus-om3 | 26 Nov 2026 |
-| [LookLab import and preview updates](../sources/om3.looklab-current.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
-| [OM-3 card formats](../sources/om3.formats.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
-| [OM-3 LookLab](../sources/om3.looklab.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
+| [LookLab import and preview updates](../sources/om3.looklab-current.md) | androidfanman/caduceus-om3 | 26 Dec 2026 |
+| [OM-3 card formats](../sources/om3.formats.md) | androidfanman/caduceus-om3 | 26 Dec 2026 |
+| [OM-3 LookLab](../sources/om3.looklab.md) | androidfanman/caduceus-om3 | 26 Dec 2026 |
 | [OM-3 note: camera font table](../sources/om3.note-font.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
 | [OM-3 note: dial label per page](../sources/om3.note-dial-label.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
 | [OM-3 note: guide palette limit](../sources/om3.note-palette.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
 | [OM-3 note: per-film RGB curves](../sources/om3.note-rgb-curves.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
 | [OM-3 note: Picture Mode idle timer](../sources/om3.note-timers.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
 | [OM-3 note: the 12 colour areas](../sources/om3.note-colour-areas.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
-| [OM-3 research index](../sources/om3.research.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
+| [OM-3 research index](../sources/om3.research.md) | androidfanman/caduceus-om3 | 26 Dec 2026 |
 | [OM-3 research notebook](../sources/om3.notes.md) | androidfanman/caduceus-om3 | 5 Dec 2026 |
-| [OM-3 stock routines that can be reused](../sources/om3.note-stock-reuse.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
-| [OM-3 tone and colour summary](../sources/om3.note-tone-colour.md) | androidfanman/caduceus-om3 | 23 Dec 2026 |
-| [OM-3 v0.40-alpha release notes](../sources/om3.v040.md) | androidfanman/caduceus-om3 | 18 Nov 2026 |
-| [fenykl Button Function entries](../sources/fenykl.fnfunc.md) | atx/fenykl | 21 Nov 2026 |
-| [fenykl contrast client](../sources/fenykl.afc.md) | atx/fenykl | 21 Nov 2026 |
+| [OM-3 stock routines that can be reused](../sources/om3.note-stock-reuse.md) | androidfanman/caduceus-om3 | 26 Dec 2026 |
+| [OM-3 tone and colour summary](../sources/om3.note-tone-colour.md) | androidfanman/caduceus-om3 | 26 Dec 2026 |
+| [OM-3 v0.40-alpha release notes](../sources/om3.v040.md) | androidfanman/caduceus-om3 | 26 Dec 2026 |
+| [fenykl Button Function entries](../sources/fenykl.fnfunc.md) | atx/fenykl | 26 Dec 2026 |
+| [fenykl contrast client](../sources/fenykl.afc.md) | atx/fenykl | 26 Dec 2026 |
 | [fenykl dev monitor](../sources/fenykl.devmon.md) | atx/fenykl | 2 Dec 2026 |
 | [fenykl E-M10 Mark II target description](../sources/fenykl.target.md) | atx/fenykl | 13 Dec 2026 |
 | [fenykl firmware symbol table for E-M10 Mark II 1.4](../sources/fenykl.fwapi.md) | atx/fenykl | 13 Dec 2026 |
-| [fenykl loader patch for E-M10 Mark II 1.4](../sources/fenykl.loader-patch.md) | atx/fenykl | 21 Nov 2026 |
-| [fenykl loader source for E-M10 Mark II 1.4](../sources/fenykl.loader-source.md) | atx/fenykl | 21 Nov 2026 |
+| [fenykl loader patch for E-M10 Mark II 1.4](../sources/fenykl.loader-patch.md) | atx/fenykl | 26 Dec 2026 |
+| [fenykl loader source for E-M10 Mark II 1.4](../sources/fenykl.loader-source.md) | atx/fenykl | 26 Dec 2026 |
 | [fenykl overview and install](../sources/fenykl.readme.md) | atx/fenykl | 13 Dec 2026 |
 | [fenykl own DSP programs](../sources/fenykl.dsp.md) | atx/fenykl | 6 Dec 2026 |
 | [fenykl plugin SDK](../sources/fenykl.sdk.md) | atx/fenykl | 13 Dec 2026 |
-| [fenykl pre-capture library](../sources/fenykl.precap.md) | atx/fenykl | 21 Nov 2026 |
-| [fenykl settings tab library](../sources/fenykl.ui.md) | atx/fenykl | 21 Nov 2026 |
-| [fenykl stock firmware identity](../sources/fenykl.firmware.md) | atx/fenykl | 21 Nov 2026 |
-| [fenykl stock-image unpack tests](../sources/fenykl.container-tests.md) | atx/fenykl | 21 Nov 2026 |
+| [fenykl pre-capture library](../sources/fenykl.precap.md) | atx/fenykl | 26 Dec 2026 |
+| [fenykl settings tab library](../sources/fenykl.ui.md) | atx/fenykl | 26 Dec 2026 |
+| [fenykl stock firmware identity](../sources/fenykl.firmware.md) | atx/fenykl | 26 Dec 2026 |
+| [fenykl stock-image unpack tests](../sources/fenykl.container-tests.md) | atx/fenykl | 26 Dec 2026 |
 | [fenykl update-file container code](../sources/fenykl.container-code.md) | atx/fenykl | 2 Dec 2026 |
 | [OM Tether overview](../sources/om-tether-browser.readme.md) | avold1/om-tether | 24 Dec 2026 |
 | [db link overview](../sources/db-link.readme.md) | azqeurio/db_link | 24 Dec 2026 |
-| [db firmware README for v0.4.5](../sources/db.readme.md) | azqeurio/om-c-firmware | 24 Nov 2026 |
+| [db firmware README for v0.4.5](../sources/db.readme.md) | azqeurio/om-c-firmware | 26 Dec 2026 |
 | [db firmware README for v0.5.0](../sources/db.readme050.md) | azqeurio/om-c-firmware | 23 Dec 2026 |
-| [db firmware releases](../sources/db.releases.md) | azqeurio/om-c-firmware | 13 Dec 2026 |
+| [db firmware releases](../sources/db.releases.md) | azqeurio/om-c-firmware | 26 Dec 2026 |
 | [db firmware support server, 0.4.8 notes](../sources/db.catalog048.md) | azqeurio/om-c-firmware | 5 Dec 2026 |
 | [db firmware support server, v0.4.7 notes and feature catalogue](../sources/db.catalog047.md) | azqeurio/om-c-firmware | 2 Dec 2026 |
 | [db firmware v0.4.1 release](../sources/db.release041.md) | azqeurio/om-c-firmware | 17 Nov 2026 |
@@ -220,23 +222,23 @@ Everything the Atlas cites, at the version it read.
 | [omcap on the E-M1 Mark II: Wi-Fi results](../sources/omcap.mk2.md) | bobczan/omcap | 24 Dec 2026 |
 | [Caduceus for OM-3, fork by buburun](../sources/om3.buburun-fork.md) | buburun/caduceus-om3 | 24 Dec 2026 |
 | [Caduceus body survey](../sources/ep7.bodies.md) | cakelesscoder/caduceus-ep7 | 24 Dec 2026 |
-| [Caduceus E-P7 changelog at v0.36.1](../sources/ep7.changelog.md) | cakelesscoder/caduceus-ep7 | 13 Dec 2026 |
-| [Caduceus E-P7 overview](../sources/ep7.readme.md) | cakelesscoder/caduceus-ep7 | 13 Dec 2026 |
-| [Caduceus E-P7 releases](../sources/ep7.releases.md) | cakelesscoder/caduceus-ep7 | 13 Dec 2026 |
+| [Caduceus E-P7 changelog at v0.38.1](../sources/ep7.changelog.md) | cakelesscoder/caduceus-ep7 | 26 Dec 2026 |
+| [Caduceus E-P7 overview](../sources/ep7.readme.md) | cakelesscoder/caduceus-ep7 | 26 Dec 2026 |
+| [Caduceus E-P7 releases](../sources/ep7.releases.md) | cakelesscoder/caduceus-ep7 | 26 Dec 2026 |
 | [Caduceus v0.35 (beta)](../sources/ep7.v035.md) | cakelesscoder/caduceus-ep7 | 24 Nov 2026 |
-| [E-P7 firmware guide](../sources/ep7.guide.md) | cakelesscoder/caduceus-ep7 | 24 Nov 2026 |
-| [E-P7 Ghidra/REA profile](../sources/ep7.rea.md) | cakelesscoder/caduceus-ep7 | 24 Nov 2026 |
+| [E-P7 firmware guide](../sources/ep7.guide.md) | cakelesscoder/caduceus-ep7 | 26 Dec 2026 |
+| [E-P7 Ghidra/REA profile](../sources/ep7.rea.md) | cakelesscoder/caduceus-ep7 | 26 Dec 2026 |
 | [E-P7 look-format additions](../sources/ep7.look-v4.md) | cakelesscoder/caduceus-ep7 | 24 Dec 2026 |
-| [E-P7 looks kept in the camera's own memory](../sources/ep7.internal-storage.md) | cakelesscoder/caduceus-ep7 | 24 Nov 2026 |
+| [E-P7 looks kept in the camera's own memory](../sources/ep7.internal-storage.md) | cakelesscoder/caduceus-ep7 | 26 Dec 2026 |
 | [Shared Control Panel direction](../sources/ep7.panel.md) | cakelesscoder/caduceus-ep7 | 13 Dec 2026 |
 | [E-PM2 1/8000 s shutter camera log](../sources/epm2.camera-log-ss8000.md) | cfu288/EPM2Mod | 5 Dec 2026 |
 | [E-PM2 cold-start-fix camera log](../sources/epm2.camera-log-cold-start-fix.md) | cfu288/EPM2Mod | 25 Nov 2026 |
-| [E-PM2 feasibility and real limits](../sources/epm2.feasibility.md) | cfu288/EPM2Mod | 23 Dec 2026 |
+| [E-PM2 feasibility and real limits](../sources/epm2.feasibility.md) | cfu288/EPM2Mod | 26 Dec 2026 |
 | [E-PM2 film-tables-fix camera log](../sources/epm2.camera-log-film-tables-fix.md) | cfu288/EPM2Mod | 26 Nov 2026 |
-| [E-PM2 firmware format](../sources/epm2.format.md) | cfu288/EPM2Mod | 21 Nov 2026 |
+| [E-PM2 firmware format](../sources/epm2.format.md) | cfu288/EPM2Mod | 26 Dec 2026 |
 | [E-PM2 ISO LOW candidate camera log](../sources/epm2.camera-log-iso-low.md) | cfu288/EPM2Mod | 23 Dec 2026 |
-| [E-PM2 load order, space and open risks](../sources/epm2.load-order.md) | cfu288/EPM2Mod | 23 Dec 2026 |
-| [E-PM2 peaking-mf camera log](../sources/epm2.camera-log-peaking-mf.md) | cfu288/EPM2Mod | 22 Nov 2026 |
+| [E-PM2 load order, space and open risks](../sources/epm2.load-order.md) | cfu288/EPM2Mod | 26 Dec 2026 |
+| [E-PM2 peaking-mf camera log](../sources/epm2.camera-log-peaking-mf.md) | cfu288/EPM2Mod | 26 Dec 2026 |
 | [E-PM2 snap-focus camera log](../sources/epm2.camera-log-snap-focus.md) | cfu288/EPM2Mod | 2 Dec 2026 |
 | [EPM2Mod 2026.11.20](../sources/epm2.v20261120.md) | cfu288/EPM2Mod | 24 Nov 2026 |
 | [EPM2Mod 2026.11.20-pana-ring-probe.1](../sources/epm2.pana-ring-probe.md) | cfu288/EPM2Mod | 22 Nov 2026 |
@@ -247,29 +249,29 @@ Everything the Atlas cites, at the version it read.
 | [EPM2Mod 2026.11.20-rc.6](../sources/epm2.rc6.md) | cfu288/EPM2Mod | 25 Nov 2026 |
 | [EPM2Mod 2026.11.25-rc.1](../sources/epm2.v20261125-rc1.md) | cfu288/EPM2Mod | 25 Nov 2026 |
 | [EPM2Mod 2026.12.11 release notes](../sources/epm2.v20261211.md) | cfu288/EPM2Mod | 13 Dec 2026 |
-| [EPM2Mod install and restore for peaking-mf](../sources/epm2.install-peaking-mf.md) | cfu288/EPM2Mod | 22 Nov 2026 |
-| [EPM2Mod overview](../sources/epm2.readme.md) | cfu288/EPM2Mod | 23 Dec 2026 |
+| [EPM2Mod install and restore for peaking-mf](../sources/epm2.install-peaking-mf.md) | cfu288/EPM2Mod | 26 Dec 2026 |
+| [EPM2Mod overview](../sources/epm2.readme.md) | cfu288/EPM2Mod | 26 Dec 2026 |
 | [EPM2Mod pinned build](../sources/epm2.install.md) | cfu288/EPM2Mod | 2 Dec 2026 |
 | [EPM2Mod pinned build at v2026.11.30](../sources/epm2.install-v20261130.md) | cfu288/EPM2Mod | 2 Dec 2026 |
 | [EPM2Mod releases](../sources/epm2.releases.md) | cfu288/EPM2Mod | 13 Dec 2026 |
 | [EPM2Mod slow cold start investigation](../sources/epm2.slow-boot.md) | cfu288/EPM2Mod | 25 Nov 2026 |
 | [EPM2Mod tethered shooting guide](../sources/epm2.guide-tethered.md) | cfu288/EPM2Mod | 23 Dec 2026 |
 | [EPM2Mod webcam guide](../sources/epm2.guide-webcam.md) | cfu288/EPM2Mod | 23 Dec 2026 |
-| [films-look-exif camera log](../sources/epm2.camera-log.md) | cfu288/EPM2Mod | 21 Nov 2026 |
-| [films-twelve-off camera log](../sources/epm2.camera-log-twelve-off.md) | cfu288/EPM2Mod | 21 Nov 2026 |
-| [Olympus custom firmware landscape](../sources/epm2.landscape.md) | cfu288/EPM2Mod | 23 Dec 2026 |
-| [Olympus generations for modding](../sources/epm2.model-matrix.md) | cfu288/EPM2Mod | 23 Dec 2026 |
-| [OM-Emu fork by cfu288: E-PM2 start-up](../sources/emu.fork-e101.md) | cfu288/om-emu | 24 Dec 2026 |
+| [films-look-exif camera log](../sources/epm2.camera-log.md) | cfu288/EPM2Mod | 26 Dec 2026 |
+| [films-twelve-off camera log](../sources/epm2.camera-log-twelve-off.md) | cfu288/EPM2Mod | 26 Dec 2026 |
+| [Olympus custom firmware landscape](../sources/epm2.landscape.md) | cfu288/EPM2Mod | 26 Dec 2026 |
+| [Olympus generations for modding](../sources/epm2.model-matrix.md) | cfu288/EPM2Mod | 26 Dec 2026 |
+| [OM-Emu fork by cfu288: E-PM2 start-up](../sources/emu.fork-e101.md) | cfu288/om-emu | 26 Dec 2026 |
 | [EPL2 Mod changelog](../sources/epl2-mod.changelog.md) | citymacro/epl2-mod | 23 Dec 2026 |
 | [EPL2 Mod menu builder](../sources/epl2-mod.menu.md) | citymacro/epl2-mod | 23 Dec 2026 |
 | [EPL2 Mod overview and install](../sources/epl2-mod.readme.md) | citymacro/epl2-mod | 23 Dec 2026 |
 | [Asclepius camera test record](../sources/asclepius.testing.md) | ClockworkIdiot/Asclepius_E-PL8 | 25 Dec 2026 |
-| [Asclepius install guide](../sources/asclepius.install.md) | ClockworkIdiot/Asclepius_E-PL8 | 25 Dec 2026 |
-| [Asclepius overview and features](../sources/asclepius.readme.md) | ClockworkIdiot/Asclepius_E-PL8 | 25 Dec 2026 |
+| [Asclepius install guide](../sources/asclepius.install.md) | ClockworkIdiot/Asclepius_E-PL8 | 26 Dec 2026 |
+| [Asclepius overview and features](../sources/asclepius.readme.md) | ClockworkIdiot/Asclepius_E-PL8 | 26 Dec 2026 |
 | [Asclepius v0.1 release](../sources/asclepius.release-v01.md) | ClockworkIdiot/Asclepius_E-PL8 | 25 Dec 2026 |
 | [em10-fw focus notes](../sources/em10-fw.focus.md) | cmdada/em10-fw | 23 Dec 2026 |
 | [em10-fw notes index](../sources/em10-fw.notes.md) | cmdada/em10-fw | 23 Dec 2026 |
-| [em10-fw overview](../sources/em10-fw.readme.md) | cmdada/em10-fw | 23 Dec 2026 |
+| [em10-fw overview](../sources/em10-fw.readme.md) | cmdada/em10-fw | 26 Dec 2026 |
 | [em10-fw plugin loader notes](../sources/em10-fw.plugins.md) | cmdada/em10-fw | 23 Dec 2026 |
 | [em10-fw system notes](../sources/em10-fw.system.md) | cmdada/em10-fw | 23 Dec 2026 |
 | [em10-fw with Chinese plugins](../sources/em10-fw.zh.md) | CoralHymn/em10-fw-zh | 24 Dec 2026 |
@@ -287,11 +289,11 @@ Everything the Atlas cites, at the version it read.
 | [E-M1 III Mod Builder 1.32 release notes](../sources/em1m3.release132.md) | dfeldt91-blip/E-M1-Miii | 13 Dec 2026 |
 | [E-M1 III mod builder guide](../sources/em1m3.builder.md) | dfeldt91-blip/E-M1-Miii | 13 Dec 2026 |
 | [E-M1 III Mod Builder mod-builder-1.19](../sources/em1m3.release119.md) | dfeldt91-blip/E-M1-Miii | 22 Nov 2026 |
-| [E-M1 III Mod Builder releases](../sources/em1m3.releases.md) | dfeldt91-blip/E-M1-Miii | 13 Dec 2026 |
+| [E-M1 III Mod Builder releases](../sources/em1m3.releases.md) | dfeldt91-blip/E-M1-Miii | 26 Dec 2026 |
 | [E-M1 III mod list at 1.35](../sources/em1m3.mods135.md) | dfeldt91-blip/E-M1-Miii | 23 Dec 2026 |
 | [E-M1 III mod list at 1.38](../sources/em1m3.mods138.md) | dfeldt91-blip/E-M1-Miii | 23 Dec 2026 |
 | [E-M1 III mod pack](../sources/em1m3.mods.md) | dfeldt91-blip/E-M1-Miii | 5 Dec 2026 |
-| [E-M1 III mod pack at builder 1.19](../sources/em1m3.mods119.md) | dfeldt91-blip/E-M1-Miii | 22 Nov 2026 |
+| [E-M1 III mod pack at builder 1.19](../sources/em1m3.mods119.md) | dfeldt91-blip/E-M1-Miii | 26 Dec 2026 |
 | [E-M1 III mod pack at builder 1.24](../sources/em1m3.mods124.md) | dfeldt91-blip/E-M1-Miii | 2 Dec 2026 |
 | [E-M1 III mod pack at builder 1.25](../sources/em1m3.mods125.md) | dfeldt91-blip/E-M1-Miii | 5 Dec 2026 |
 | [E-M1 III mod pack at builder 1.26](../sources/em1m3.mods126.md) | dfeldt91-blip/E-M1-Miii | 5 Dec 2026 |
@@ -300,36 +302,36 @@ Everything the Atlas cites, at the version it read.
 | [Camera WiFi Manager overview](../sources/camera-wifi-manager.readme.md) | dpolarov/olympus-view-and-delete | 24 Dec 2026 |
 | [E-M1 Dual I.S. build guide](../sources/em1dualis.guide.md) | elenhinan/em1-mft-dual-is | 23 Dec 2026 |
 | [E-M1 Dual I.S. overview](../sources/em1dualis.readme.md) | elenhinan/em1-mft-dual-is | 23 Dec 2026 |
-| [Caduceus for E-M1 Mark II changelog](../sources/caduceus-em1-ii.changelog.md) | emudojo/caduceus | 24 Dec 2026 |
-| [Caduceus for E-M1 Mark II: port notes](../sources/caduceus-em1-ii.port.md) | emudojo/caduceus | 24 Dec 2026 |
-| [E-M1 Mark II memory map](../sources/caduceus-em1-ii.memory.md) | emudojo/caduceus | 24 Dec 2026 |
+| [Caduceus for E-M1 Mark II changelog](../sources/caduceus-em1-ii.changelog.md) | emudojo/caduceus | 26 Dec 2026 |
+| [Caduceus for E-M1 Mark II: port notes](../sources/caduceus-em1-ii.port.md) | emudojo/caduceus | 26 Dec 2026 |
+| [E-M1 Mark II memory map](../sources/caduceus-em1-ii.memory.md) | emudojo/caduceus | 26 Dec 2026 |
 | [EXS-Harness overview](../sources/exspark.harness.md) | FamousMaslina/EXS-Harness | 24 Dec 2026 |
-| [EXSpark changelog](../sources/exspark.changelog.md) | FamousMaslina/EXSpark | 24 Dec 2026 |
-| [EXSpark overview](../sources/exspark.readme.md) | FamousMaslina/EXSpark | 24 Dec 2026 |
+| [EXSpark changelog](../sources/exspark.changelog.md) | FamousMaslina/EXSpark | 26 Dec 2026 |
+| [EXSpark overview](../sources/exspark.readme.md) | FamousMaslina/EXSpark | 26 Dec 2026 |
 | [EXSpark USB recovery research](../sources/exspark.recovery.md) | FamousMaslina/EXSpark | 24 Dec 2026 |
-| [OM-3 downstream experiment](../sources/fork.readme.md) | fernandezk26/camera-stuff | 17 Nov 2026 |
-| [Finding space for added code](../sources/fishcu.code-space.md) | fishcu/oly_fw_analysis | 18 Nov 2026 |
-| [IDA 4.9 profile](../sources/fishcu.ida.md) | fishcu/oly_fw_analysis | 17 Nov 2026 |
-| [OE container reference](../sources/fishcu.containers.md) | fishcu/oly_fw_analysis | 17 Nov 2026 |
-| [Olympus research overview](../sources/fishcu.readme.md) | fishcu/oly_fw_analysis | 17 Nov 2026 |
+| [OM-3 downstream experiment](../sources/fork.readme.md) | fernandezk26/camera-stuff | 26 Dec 2026 |
+| [Finding space for added code](../sources/fishcu.code-space.md) | fishcu/oly_fw_analysis | 26 Dec 2026 |
+| [IDA 4.9 profile](../sources/fishcu.ida.md) | fishcu/oly_fw_analysis | 26 Dec 2026 |
+| [OE container reference](../sources/fishcu.containers.md) | fishcu/oly_fw_analysis | 26 Dec 2026 |
+| [Olympus research overview](../sources/fishcu.readme.md) | fishcu/oly_fw_analysis | 26 Dec 2026 |
 | [Other debug files and execution points](../sources/fishcu.debug-files.md) | fishcu/oly_fw_analysis | 6 Dec 2026 |
-| [PEN-F address spaces and loaded sections](../sources/fishcu.pen-f-spaces.md) | fishcu/oly_fw_analysis | 18 Nov 2026 |
+| [PEN-F address spaces and loaded sections](../sources/fishcu.pen-f-spaces.md) | fishcu/oly_fw_analysis | 26 Dec 2026 |
 | [PEN-F HSL releases](../sources/fishcu.releases.md) | fishcu/oly_fw_analysis | 17 Nov 2026 |
-| [PEN-F HSL tables](../sources/fishcu.pen-f-hsl-tables.md) | fishcu/oly_fw_analysis | 18 Nov 2026 |
-| [PEN-F startup function and service map](../sources/fishcu.pen-f-functions.md) | fishcu/oly_fw_analysis | 18 Nov 2026 |
-| [Research reproduction](../sources/fishcu.reproduce.md) | fishcu/oly_fw_analysis | 17 Nov 2026 |
+| [PEN-F HSL tables](../sources/fishcu.pen-f-hsl-tables.md) | fishcu/oly_fw_analysis | 26 Dec 2026 |
+| [PEN-F startup function and service map](../sources/fishcu.pen-f-functions.md) | fishcu/oly_fw_analysis | 26 Dec 2026 |
+| [Research reproduction](../sources/fishcu.reproduce.md) | fishcu/oly_fw_analysis | 26 Dec 2026 |
 | [Stock SD parameters and Wi-Fi debug shell](../sources/fishcu.wifi-debug.md) | fishcu/oly_fw_analysis | 6 Dec 2026 |
-| [Validation reference](../sources/fishcu.validation.md) | fishcu/oly_fw_analysis | 17 Nov 2026 |
-| [Acquisition and containers](../sources/emu.container.md) | flatpanda/om-emu | 25 Nov 2026 |
-| [OM-1 processor roles](../sources/emu.cores.md) | flatpanda/om-emu | 2 Dec 2026 |
-| [OM-Emu architecture](../sources/emu.architecture.md) | flatpanda/om-emu | 23 Dec 2026 |
-| [OM-Emu camera table](../sources/emu.models.md) | flatpanda/om-emu | 23 Dec 2026 |
+| [Validation reference](../sources/fishcu.validation.md) | fishcu/oly_fw_analysis | 26 Dec 2026 |
+| [Acquisition and containers](../sources/emu.container.md) | flatpanda/om-emu | 26 Dec 2026 |
+| [OM-1 processor roles](../sources/emu.cores.md) | flatpanda/om-emu | 26 Dec 2026 |
+| [OM-Emu architecture](../sources/emu.architecture.md) | flatpanda/om-emu | 26 Dec 2026 |
+| [OM-Emu camera table](../sources/emu.models.md) | flatpanda/om-emu | 26 Dec 2026 |
 | [OM-Emu firmware file digests](../sources/emu.blobs.md) | flatpanda/om-emu | 23 Dec 2026 |
-| [OM-Emu MCP server](../sources/emu.mcp.md) | flatpanda/om-emu | 23 Dec 2026 |
-| [OM-Emu model check on 19 November](../sources/emu.modelcheck-nov19.md) | flatpanda/om-emu | 20 Nov 2026 |
-| [OM-Emu overview (current)](../sources/emu.readme-current.md) | flatpanda/om-emu | 24 Dec 2026 |
-| [OM-Emu scope](../sources/emu.readme.md) | flatpanda/om-emu | 24 Dec 2026 |
-| [OM-Emu study of Caduceus OM-3](../sources/emu.caduceus-om3.md) | flatpanda/om-emu | 23 Dec 2026 |
+| [OM-Emu MCP server](../sources/emu.mcp.md) | flatpanda/om-emu | 26 Dec 2026 |
+| [OM-Emu model check on 19 November](../sources/emu.modelcheck-nov19.md) | flatpanda/om-emu | 26 Dec 2026 |
+| [OM-Emu overview (current)](../sources/emu.readme-current.md) | flatpanda/om-emu | 26 Dec 2026 |
+| [OM-Emu scope](../sources/emu.readme.md) | flatpanda/om-emu | 26 Dec 2026 |
+| [OM-Emu study of Caduceus OM-3](../sources/emu.caduceus-om3.md) | flatpanda/om-emu | 26 Dec 2026 |
 | [E-M5 Mark II colour findings](../sources/em5ii-fw.findings.md) | harshmandan/em5ii-fw | 24 Dec 2026 |
 | [E-M5 Mark II colour research overview](../sources/em5ii-fw.readme.md) | harshmandan/em5ii-fw | 24 Dec 2026 |
 | [Caduceus for E-M10 Mark IV address map, E140 1.1](../sources/cem10iv.address-map.md) | hessius/Caduceus-EM10IV | 23 Dec 2026 |
@@ -344,6 +346,7 @@ Everything the Atlas cites, at the version it read.
 | [Caduceus for E-M10 Mark IV v0.5.0 release notes](../sources/cem10iv.v050.md) | hessius/Caduceus-EM10IV | 23 Dec 2026 |
 | [Caduceus for E-M10 Mark IV v0.5.1 release notes](../sources/cem10iv.v051.md) | hessius/Caduceus-EM10IV | 23 Dec 2026 |
 | [Caduceus for E-M10 Mark IV v0.5.2-rc1 release notes](../sources/cem10iv.v052rc1.md) | hessius/Caduceus-EM10IV | 23 Dec 2026 |
+| [Caduceus for E-M10 Mark IV v0.5.2-rc2 release notes](../sources/cem10iv.v052rc2.md) | hessius/Caduceus-EM10IV | 26 Dec 2026 |
 | [Enable USB remote on the OM-5](../sources/om5-usb-tether.enable.md) | hexonMD/om5-usb-tether | 24 Dec 2026 |
 | [OM-5 USB tethering overview](../sources/om5-usb-tether.readme.md) | hexonMD/om5-usb-tether | 24 Dec 2026 |
 | [em1-fwmod builds and hashes](../sources/em1fwmod.builds.md) | HolmHaensel/em1-fwmod | 23 Dec 2026 |
@@ -353,22 +356,23 @@ Everything the Atlas cites, at the version it read.
 | [omcap features](../sources/omcap.features.md) | HolmHaensel/omcap | 23 Dec 2026 |
 | [omcap overview](../sources/omcap.readme.md) | HolmHaensel/omcap | 23 Dec 2026 |
 | [omcap setup guide](../sources/omcap.setup.md) | HolmHaensel/omcap | 23 Dec 2026 |
-| [Historical manual updates](../sources/manual.readme.md) | iKenndac/om-1-manual-firmware-install | 17 Nov 2026 |
-| [pen-ep-mods E-P1 2.6 release notes](../sources/penep.v26.md) | Ilia/pen-ep-mods | 23 Dec 2026 |
-| [pen-ep-mods overview and builds](../sources/penep.readme.md) | Ilia/pen-ep-mods | 23 Dec 2026 |
+| [Historical manual updates](../sources/manual.readme.md) | iKenndac/om-1-manual-firmware-install | 26 Dec 2026 |
+| [pen-ep-mods E-P1 2.6 release notes](../sources/penep.v26.md) | Ilia/pen-ep-mods | 26 Dec 2026 |
+| [pen-ep-mods E-P1 2.7 beta 1 release notes](../sources/penep.v27beta1.md) | Ilia/pen-ep-mods | 26 Dec 2026 |
+| [pen-ep-mods overview and builds](../sources/penep.readme.md) | Ilia/pen-ep-mods | 26 Dec 2026 |
 | [pen-ep-mods stock file hashes](../sources/penep.hashes.md) | Ilia/pen-ep-mods | 23 Dec 2026 |
 | [fenykl film recipes overview](../sources/fenykl-film-recipes.readme.md) | Jakob-zett/fenykl-film-recipes | 23 Dec 2026 |
 | [Film recipes guide](../sources/fenykl-film-recipes.recipes.md) | Jakob-zett/fenykl-film-recipes | 23 Dec 2026 |
-| [Caduceus for E-M10 Mark II install guide](../sources/cem10ii.install.md) | jbierling/Caduceus-EM10II | 23 Dec 2026 |
-| [Caduceus for E-M10 Mark II overview and install](../sources/cem10ii.readme.md) | jbierling/Caduceus-EM10II | 23 Dec 2026 |
-| [Caduceus for E-M10 Mark II release notes](../sources/cem10ii.notes.md) | jbierling/Caduceus-EM10II | 23 Dec 2026 |
+| [Caduceus for E-M10 Mark II install guide](../sources/cem10ii.install.md) | jbierling/Caduceus-EM10II | 26 Dec 2026 |
+| [Caduceus for E-M10 Mark II overview and install](../sources/cem10ii.readme.md) | jbierling/Caduceus-EM10II | 26 Dec 2026 |
+| [Caduceus for E-M10 Mark II release notes](../sources/cem10ii.notes.md) | jbierling/Caduceus-EM10II | 26 Dec 2026 |
 | [EP7HSL 052 trial notes](../sources/ep7hsl.v052.md) | JDui/oly_fw_analysis_ep7 | 23 Dec 2026 |
 | [EP7HSL overview and install](../sources/ep7hsl.readme.md) | JDui/oly_fw_analysis_ep7 | 23 Dec 2026 |
 | [Caduceus for PEN-F install guide](../sources/cpenf.install.md) | Jezzman12/caduceus-penf | 23 Dec 2026 |
 | [Caduceus for PEN-F overview and install](../sources/cpenf.readme.md) | Jezzman12/caduceus-penf | 23 Dec 2026 |
 | [EM12 Firmware 1.5.2 notes](../sources/em12-firmware.v152.md) | jinl1874/em12-firmware | 23 Dec 2026 |
 | [EM12 Firmware 1.6.0 notes](../sources/em12-firmware.v160.md) | jinl1874/em12-firmware | 24 Dec 2026 |
-| [EM12 Firmware overview and install](../sources/em12-firmware.readme.md) | jinl1874/em12-firmware | 23 Dec 2026 |
+| [EM12 Firmware overview and install](../sources/em12-firmware.readme.md) | jinl1874/em12-firmware | 26 Dec 2026 |
 | [olympus-wifi overview](../sources/olympus-wifi.readme.md) | joergmlpts/olympus-wifi | 24 Dec 2026 |
 | [olympus-wifi usage](../sources/olympus-wifi.usage.md) | joergmlpts/olympus-wifi | 24 Dec 2026 |
 | [Caduceus on the E-PL9: what was found](../sources/caduceus-epl9.summary.md) | JuiceLee999/caduceus-epl9 | 24 Dec 2026 |
@@ -390,33 +394,34 @@ Everything the Atlas cites, at the version it read.
 | [PEN-F colour grain](../sources/pen-f-tone-grain.grain.md) | kterui9019/oly_fw_analysis | 24 Dec 2026 |
 | [PEN-F creative shading](../sources/pen-f-tone-grain.shading.md) | kterui9019/oly_fw_analysis | 24 Dec 2026 |
 | [PEN-F RGB tone curves](../sources/pen-f-tone-grain.tone.md) | kterui9019/oly_fw_analysis | 24 Dec 2026 |
-| [E-M1 Mark II feature patches](../sources/em1-ii-feature-ports.report.md) | kylemsguy/oly_fw_analysis | 24 Dec 2026 |
-| [E-M10 Mark II recording limit analysis](../sources/em1-ii-feature-ports.em10-ii.md) | kylemsguy/oly_fw_analysis | 24 Dec 2026 |
+| [E-M1 Mark II feature patches](../sources/em1-ii-feature-ports.report.md) | kylemsguy/oly_fw_analysis | 26 Dec 2026 |
+| [E-M10 Mark II recording limit analysis](../sources/em1-ii-feature-ports.em10-ii.md) | kylemsguy/oly_fw_analysis | 26 Dec 2026 |
 | [fovea E-PL3 target description](../sources/fovea.target.md) | leanderkuehnel0/fovea | 13 Dec 2026 |
 | [fovea EXIF notes, E-PL3](../sources/fovea.exif.md) | leanderkuehnel0/fovea | 6 Dec 2026 |
-| [fovea film look table](../sources/fovea.film-looks.md) | leanderkuehnel0/fovea | 13 Dec 2026 |
+| [fovea film look table](../sources/fovea.film-looks.md) | leanderkuehnel0/fovea | 26 Dec 2026 |
 | [fovea firmware symbol table for E-PL3 1.6](../sources/fovea.fwapi.md) | leanderkuehnel0/fovea | 13 Dec 2026 |
-| [fovea image pipeline notes, E-PL3](../sources/fovea.imgparam.md) | leanderkuehnel0/fovea | 13 Dec 2026 |
+| [fovea image pipeline notes, E-PL3](../sources/fovea.imgparam.md) | leanderkuehnel0/fovea | 26 Dec 2026 |
 | [fovea loader patch for E-PL3 1.6](../sources/fovea.loader-patch.md) | leanderkuehnel0/fovea | 6 Dec 2026 |
-| [fovea overview and install](../sources/fovea.readme.md) | leanderkuehnel0/fovea | 13 Dec 2026 |
+| [fovea overview and install](../sources/fovea.readme.md) | leanderkuehnel0/fovea | 26 Dec 2026 |
 | [fovea plugin list](../sources/fovea.projects.md) | leanderkuehnel0/fovea | 6 Dec 2026 |
 | [fovea plugin SDK](../sources/fovea.sdk.md) | leanderkuehnel0/fovea | 13 Dec 2026 |
+| [fovea README at v0.1.0](../sources/fovea.v010.md) | leanderkuehnel0/fovea | 26 Dec 2026 |
 | [fovea stock firmware identity](../sources/fovea.firmware.md) | leanderkuehnel0/fovea | 6 Dec 2026 |
 | [fovea stock-image unpack tests](../sources/fovea.container-tests.md) | leanderkuehnel0/fovea | 6 Dec 2026 |
-| [OM-Emu fork by matozoid: model survey](../sources/emu.fork-e113.md) | matozoid/om-emu | 24 Dec 2026 |
+| [OM-Emu fork by matozoid: model survey](../sources/emu.fork-e113.md) | matozoid/om-emu | 26 Dec 2026 |
 | [oly-truepic-harness camera compatibility survey](../sources/harness.compatibility.md) | Meghnus/oly-truepic-harness | 6 Dec 2026 |
 | [oly-truepic-harness overview](../sources/harness.readme.md) | Meghnus/oly-truepic-harness | 6 Dec 2026 |
 | [Caduceus Control Panel export offer (issue 2)](../sources/om10mi.issue-2.md) | Meghnus/om10mi-mods | 21 Nov 2026 |
 | [Freezes and reboots with filters (issue 4)](../sources/om10mi.issue-4.md) | Meghnus/om10mi-mods | 22 Nov 2026 |
-| [Looks and colour editors guide and test list (since 56)](../sources/om10mi.guide.md) | Meghnus/om10mi-mods | 24 Nov 2026 |
-| [om10mi look file, version 1 (draft)](../sources/om10mi.lookfile.md) | Meghnus/om10mi-mods | 24 Nov 2026 |
+| [Looks and colour editors guide and test list (since 56)](../sources/om10mi.guide.md) | Meghnus/om10mi-mods | 26 Dec 2026 |
+| [om10mi look file, version 1 (draft)](../sources/om10mi.lookfile.md) | Meghnus/om10mi-mods | 26 Dec 2026 |
 | [om10mi-mods changes](../sources/om10mi.changelog.md) | Meghnus/om10mi-mods | 23 Dec 2026 |
-| [om10mi-mods colour wheel guide](../sources/om10mi.color-wheel.md) | Meghnus/om10mi-mods | 24 Nov 2026 |
-| [om10mi-mods development and testing method](../sources/om10mi.development.md) | Meghnus/om10mi-mods | 24 Nov 2026 |
+| [om10mi-mods colour wheel guide](../sources/om10mi.color-wheel.md) | Meghnus/om10mi-mods | 26 Dec 2026 |
+| [om10mi-mods development and testing method](../sources/om10mi.development.md) | Meghnus/om10mi-mods | 26 Dec 2026 |
 | [om10mi-mods install guide](../sources/om10mi.install.md) | Meghnus/om10mi-mods | 23 Dec 2026 |
 | [om10mi-mods notice](../sources/om10mi.notice.md) | Meghnus/om10mi-mods | 23 Dec 2026 |
-| [om10mi-mods overview](../sources/om10mi.readme.md) | Meghnus/om10mi-mods | 23 Dec 2026 |
-| [om10mi-mods releases](../sources/om10mi.releases.md) | Meghnus/om10mi-mods | 24 Nov 2026 |
+| [om10mi-mods overview](../sources/om10mi.readme.md) | Meghnus/om10mi-mods | 26 Dec 2026 |
+| [om10mi-mods releases](../sources/om10mi.releases.md) | Meghnus/om10mi-mods | 26 Dec 2026 |
 | [om10mi-mods version 132 changes](../sources/om10mi.v132.md) | Meghnus/om10mi-mods | 23 Dec 2026 |
 | [RAW white balance in Lightroom Classic (issue 3)](../sources/om10mi.issue-3.md) | Meghnus/om10mi-mods | 22 Nov 2026 |
 | [Support for E-M10 Mark II? (issue 1)](../sources/om10mi.issue-1.md) | Meghnus/om10mi-mods | 21 Nov 2026 |
@@ -438,15 +443,15 @@ Everything the Atlas cites, at the version it read.
 | [FILMLOOK module](../sources/omkit.filmlook.md) | necrostaz/omkit | 23 Dec 2026 |
 | [Installing OMKit on the OM-5 Mark II 1.1](../sources/omkit.install.md) | necrostaz/omkit | 13 Dec 2026 |
 | [OM-5 Mark II 1.1 system catalogue](../sources/omkit.system.md) | necrostaz/omkit | 23 Dec 2026 |
-| [OM-5 Mark II firmware 1.1 identity](../sources/omkit.identity.md) | necrostaz/omkit | 21 Nov 2026 |
-| [OM-5 Mark II firmware, startup, updates and recovery](../sources/omkit.firmware.md) | necrostaz/omkit | 21 Nov 2026 |
+| [OM-5 Mark II firmware 1.1 identity](../sources/omkit.identity.md) | necrostaz/omkit | 26 Dec 2026 |
+| [OM-5 Mark II firmware, startup, updates and recovery](../sources/omkit.firmware.md) | necrostaz/omkit | 26 Dec 2026 |
 | [OMKit 0.4.0 changes](../sources/omkit.v040.md) | necrostaz/omkit | 23 Dec 2026 |
 | [OMKit architecture](../sources/omkit.architecture.md) | necrostaz/omkit | 23 Dec 2026 |
 | [OMKit changelog](../sources/omkit.changelog.md) | necrostaz/omkit | 23 Dec 2026 |
-| [OMKit loader patch for OM-5 Mark II 1.1](../sources/omkit.patch.md) | necrostaz/omkit | 21 Nov 2026 |
+| [OMKit loader patch for OM-5 Mark II 1.1](../sources/omkit.patch.md) | necrostaz/omkit | 26 Dec 2026 |
 | [OMKit overview](../sources/omkit.readme.md) | necrostaz/omkit | 23 Dec 2026 |
-| [OMKit preset programs](../sources/omkit.apps.md) | necrostaz/omkit | 21 Nov 2026 |
-| [OMKit releases](../sources/omkit.releases.md) | necrostaz/omkit | 13 Dec 2026 |
+| [OMKit preset programs](../sources/omkit.apps.md) | necrostaz/omkit | 26 Dec 2026 |
+| [OMKit releases](../sources/omkit.releases.md) | necrostaz/omkit | 26 Dec 2026 |
 | [The .isp picture profile file](../sources/omkit.isp-format.md) | necrostaz/omkit | 23 Dec 2026 |
 | [OMLight overview](../sources/omlight.readme.md) | nico2525nn/omlight | 24 Dec 2026 |
 | [TG-7 manual mode notes](../sources/tg7-unlocked.mmode.md) | norcms/tg7-unlocked | 23 Dec 2026 |
@@ -455,99 +460,99 @@ Everything the Atlas cites, at the version it read.
 | [Ghidra MN103 pointer-register compiler spec](../sources/gmn103.ptrregs.md) | nsud-dev/ghidra-mn103 | 13 Dec 2026 |
 | [Ghidra MN103 processor module v1.0.0](../sources/gmn103.v100.md) | nsud-dev/ghidra-mn103 | 13 Dec 2026 |
 | [AF subject, face and eye detection](../sources/em5n.af-detect.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [ARM co-processor](../sources/em5n.arm-coprocessor.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [Audio](../sources/em5n.audio.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Autofocus and tracking AF](../sources/em5n.autofocus.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [Body comparison](../sources/em5n.comparison.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
+| [ARM co-processor](../sources/em5n.arm-coprocessor.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Audio](../sources/em5n.audio.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Autofocus and tracking AF](../sources/em5n.autofocus.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Body comparison](../sources/em5n.comparison.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [C mod kit](../sources/em5n.c-kit.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [C++ shooting layer](../sources/em5n.cpp-shooting-layer.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [c3d_vg: own renderers for the vector GPU](../sources/em5n.tool-c3d-vg.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Caches and the access monitor](../sources/em5n.caches.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Cameras](../sources/em5n.cameras.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Card mods on the E-M5 III](../sources/em5n.card-mods.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [Color and Monochrome Profile on the E-M5 III](../sources/em5n.profiles.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [CPU1 and CPU2](../sources/em5n.cpu1-cpu2.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
+| [Caches and the access monitor](../sources/em5n.caches.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Cameras](../sources/em5n.cameras.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Card mods on the E-M5 III](../sources/em5n.card-mods.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Color and Monochrome Profile on the E-M5 III](../sources/em5n.profiles.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [CPU1 and CPU2](../sources/em5n.cpu1-cpu2.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [Display and live-view frames](../sources/em5n.display.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
 | [Doom on the E-M5 III](../sources/em5n.doom.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [E-M5 III 2D GUI drawing reference](../sources/em5n.osd-drawing.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [E-M5 III and OM-5 II: how close they are](../sources/em5n.em5iii-and-om5ii.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
+| [E-M5 III and OM-5 II: how close they are](../sources/em5n.em5iii-and-om5ii.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [E-M5 III any-lens focus stacking patch (earlier revision)](../sources/em5n.focus-patch-early.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [E-M5 III boot and section loading](../sources/em5n.boot.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
 | [E-M5 III container format](../sources/em5n.container.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [E-M5 III display controller](../sources/em5n.display-controller.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [E-M5 III drawing to the screen guide](../sources/em5n.guide-drawing.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
+| [E-M5 III drawing to the screen guide](../sources/em5n.guide-drawing.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [E-M5 III guide: drawing with the vector GPU](../sources/em5n.guide-vector-gpu.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [E-M5 III guide: drawing your own graphics](../sources/em5n.guide-own-graphics.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [E-M5 III image engine](../sources/em5n.image-engine.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [E-M5 III image engine overview](../sources/em5n.image-engine-overview.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
+| [E-M5 III image engine](../sources/em5n.image-engine.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [E-M5 III image engine overview](../sources/em5n.image-engine-overview.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [E-M5 III image-stabiliser controller](../sources/em5n.is-controller.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [E-M5 III memory map](../sources/em5n.memory-map.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
+| [E-M5 III memory map](../sources/em5n.memory-map.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [E-M5 III notes overview](../sources/em5n.readme.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [E-M5 III recovery](../sources/em5n.recovery.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [E-M5 III sensor](../sources/em5n.sensor.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
+| [E-M5 III recovery](../sources/em5n.recovery.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [E-M5 III sensor](../sources/em5n.sensor.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [E-M5 III settings and menus guide](../sources/em5n.guide-settings.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [E-M5 III shooting sequencer](../sources/em5n.sequencer.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [E-M5 III vector GPU (c3d) reference](../sources/em5n.c3d-gpu.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [E-M5 III, OM-5 and OM-5 II hardware compared](../sources/em5n.om5-family-hardware.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
+| [E-M5 III, OM-5 and OM-5 II hardware compared](../sources/em5n.om5-family-hardware.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [E-M5 Mark III firmware guides](../sources/em5n.guides.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Exposure and white balance](../sources/em5n.exposure.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
+| [Exposure and white balance](../sources/em5n.exposure.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [Face and eye detection](../sources/em5n.face-detect.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Failure patterns](../sources/em5n.failure-patterns.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Firmware source lineage](../sources/em5n.lineage.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [Flash and hot shoe](../sources/em5n.flash-strobe.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Focus stacking](../sources/em5n.focus-stacking.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
+| [Failure patterns](../sources/em5n.failure-patterns.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Firmware source lineage](../sources/em5n.lineage.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Flash and hot shoe](../sources/em5n.flash-strobe.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Focus stacking](../sources/em5n.focus-stacking.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [Focus stacking lens check patch](../sources/em5n.focus-patch.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Geotagging and the hot shoe](../sources/em5n.geotagging.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Gotchas](../sources/em5n.gotchas.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
+| [Geotagging and the hot shoe](../sources/em5n.geotagging.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Gotchas](../sources/em5n.gotchas.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [Graphics pipeline](../sources/em5n.graphics-pipeline.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [Handheld High Res Shot](../sources/em5n.hhhr.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [Histogram](../sources/em5n.histogram.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
+| [Handheld High Res Shot](../sources/em5n.hhhr.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Histogram](../sources/em5n.histogram.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [I/O expander driver swap](../sources/em5n.expander-driver-swap.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [Image stabiliser](../sources/em5n.stabiliser.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
 | [Interrupts, timers and DMA](../sources/em5n.interrupts.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
 | [Lens communication](../sources/em5n.lens-communication.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [Live GND](../sources/em5n.live-gnd.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Live ND on the E-M5 III](../sources/em5n.live-nd.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
+| [Live ND on the E-M5 III](../sources/em5n.live-nd.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [Live ND port layers](../sources/em5n.port-layers.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Maintenance layer](../sources/em5n.maintenance.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [Memory and storage controllers](../sources/em5n.memory-and-storage.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
+| [Maintenance layer](../sources/em5n.maintenance.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Memory and storage controllers](../sources/em5n.memory-and-storage.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [MN103 CPU on the E-M5 III](../sources/em5n.mn103.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [Model training](../sources/em5n.model-training.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Modifying the firmware](../sources/em5n.patching.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Mods we have built](../sources/em5n.mods-catalogue.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
+| [Modifying the firmware](../sources/em5n.patching.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Mods we have built](../sources/em5n.mods-catalogue.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [Motion search unit](../sources/em5n.motion-unit.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [Movie encoder stack](../sources/em5n.movie-stack.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Movie recording](../sources/em5n.movie.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Network engine program](../sources/em5n.nn-engine-program.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
+| [Movie recording](../sources/em5n.movie.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Network engine program](../sources/em5n.nn-engine-program.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [om-emu additions](../sources/em5n.om-emu-additions.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [om-emu c3d patches and runner](../sources/em5n.tool-omemu-c3d.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [om-emu patch set README](../sources/em5n.om-emu-patches-readme.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Open gate video](../sources/em5n.open-gate.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
+| [Open gate video](../sources/em5n.open-gate.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [Operating system and framework](../sources/em5n.serial-port.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [osdlab: drawing on the GUI layers in om-emu](../sources/em5n.tool-osdlab.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Panasonic aperture ring (design)](../sources/em5n.panasonic-aperture-ring.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
+| [Panasonic aperture ring (design)](../sources/em5n.panasonic-aperture-ring.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [Playback and in-camera editing](../sources/em5n.playback.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Power and watchdog block](../sources/em5n.power-block.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
+| [Power and watchdog block](../sources/em5n.power-block.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [Printing](../sources/em5n.printing.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [Saved mod settings and native menu rows on the E-M5 III](../sources/em5n.saved-settings.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [Sensor control link](../sources/em5n.sensor-link.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Settings and menus](../sources/em5n.settings-and-menus.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
+| [Settings and menus](../sources/em5n.settings-and-menus.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [Settings map E-M5 III and OM-5](../sources/em5n.settings-map-om5.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Shutter](../sources/em5n.shutter.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
+| [Shutter](../sources/em5n.shutter.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [Small body devices](../sources/em5n.small-devices.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [SoC overview](../sources/em5n.soc-overview.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
 | [Starry Sky AF](../sources/em5n.starry-af.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
 | [Still image back end](../sources/em5n.still-backend.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Stock Wi-Fi debug shell](../sources/em5n.wifi-shell.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [Subject detection on older bodies](../sources/em5n.subject-detection-older-bodies.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
+| [Stock Wi-Fi debug shell](../sources/em5n.wifi-shell.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Subject detection on older bodies](../sources/em5n.subject-detection-older-bodies.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [Subject detection research](../sources/em5n.subject-detection.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
-| [Subject tracking](../sources/em5n.subject-tracking.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [Sweep panorama](../sources/em5n.panorama.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
+| [Subject tracking](../sources/em5n.subject-tracking.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [Sweep panorama](../sources/em5n.panorama.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [Sync IS with Panasonic lenses](../sources/em5n.sync-is-panasonic.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [USB](../sources/em5n.usb.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [USB webcam](../sources/em5n.webcam.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [User shell commands](../sources/em5n.shell-commands.md) | nsud-dev/olympus-firmware-notes | 13 Dec 2026 |
-| [What the E-M5 III project has looked into](../sources/em5n.overview.md) | nsud-dev/olympus-firmware-notes | 23 Dec 2026 |
+| [USB](../sources/em5n.usb.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [USB webcam](../sources/em5n.webcam.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [User shell commands](../sources/em5n.shell-commands.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
+| [What the E-M5 III project has looked into](../sources/em5n.overview.md) | nsud-dev/olympus-firmware-notes | 26 Dec 2026 |
 | [Choosing a hook site](../sources/preflash-mn103.hooks.md) | nsud-dev/preflash-mn103 | 23 Dec 2026 |
 | [preflash-mn103 checks](../sources/preflash-mn103.checks.md) | nsud-dev/preflash-mn103 | 23 Dec 2026 |
 | [preflash-mn103 overview](../sources/preflash-mn103.readme.md) | nsud-dev/preflash-mn103 | 23 Dec 2026 |
@@ -577,9 +582,9 @@ Everything the Atlas cites, at the version it read.
 | [om-usb user guide](../sources/om-usb.guide.md) | r-hg/om-usb | 19 Dec 2026 |
 | [om-usb with other E-P7 mods](../sources/om-usb.integration.md) | r-hg/om-usb | 24 Dec 2026 |
 | [ORF clean-room decoder overview](../sources/orf-cleanroom.readme.md) | radialmonster/orf-cleanroom | 24 Dec 2026 |
-| [ORF clean-room provenance](../sources/orf-cleanroom.provenance.md) | radialmonster/orf-cleanroom | 24 Dec 2026 |
-| [fenykl on the PEN E-PL8: overview and install](../sources/fenykl.epl8-readme.md) | rafaelfrancisco-dev/fenykl | 24 Dec 2026 |
-| [fenykl PEN E-PL8 port notes](../sources/fenykl.epl8.md) | rafaelfrancisco-dev/fenykl | 24 Dec 2026 |
+| [ORF clean-room provenance](../sources/orf-cleanroom.provenance.md) | radialmonster/orf-cleanroom | 26 Dec 2026 |
+| [fenykl on the PEN E-PL8: overview and install](../sources/fenykl.epl8-readme.md) | rafaelfrancisco-dev/fenykl | 26 Dec 2026 |
+| [fenykl PEN E-PL8 port notes](../sources/fenykl.epl8.md) | rafaelfrancisco-dev/fenykl | 26 Dec 2026 |
 | [E-PL9 1.1 first findings](../sources/epl9-lab.findings.md) | RemeraLl1/epl9-lab | 24 Dec 2026 |
 | [E-PL9 Lab overview](../sources/epl9-lab.readme.md) | RemeraLl1/epl9-lab | 24 Dec 2026 |
 | [E-PL9 Lab status](../sources/epl9-lab.status.md) | RemeraLl1/epl9-lab | 24 Dec 2026 |
@@ -588,7 +593,7 @@ Everything the Atlas cites, at the version it read.
 | [OM-3 Recipe Studio overview](../sources/om3-recipe-studio.readme.md) | roxsoulee/OM3-Recipe-Studio | 24 Dec 2026 |
 | [Nostalgia-OM on the PEN E-P1](../sources/nostalgia-om.ep1.md) | SengokuCola/Nostalgia-OM | 23 Dec 2026 |
 | [Nostalgia-OM overview and install](../sources/nostalgia-om.readme.md) | SengokuCola/Nostalgia-OM | 23 Dec 2026 |
-| [OMKit Live GND module](../sources/omkit.livegnd.md) | sgirard84/omkit | 24 Dec 2026 |
+| [OMKit Live GND module](../sources/omkit.livegnd.md) | sgirard84/omkit | 26 Dec 2026 |
 | [E-M5 shutter fault analysis](../sources/em5-shutter-fix.report.md) | skykery/em5-shutter-fix | 24 Dec 2026 |
 | [E-M5 shutter fault fix: overview and install](../sources/em5-shutter-fix.readme.md) | skykery/em5-shutter-fix | 24 Dec 2026 |
 | [olyom ISP bench overview](../sources/olyom-isp-bench.readme.md) | SmilingChaosCloud/olyom-isp-bench | 24 Dec 2026 |
@@ -598,47 +603,47 @@ Everything the Atlas cites, at the version it read.
 | [E-PL3 firmware map](../sources/epl3-research.map.md) | sympho-ru/olympus-e-pl3-research | 23 Dec 2026 |
 | [E-PL3 firmware research overview](../sources/epl3-research.readme.md) | sympho-ru/olympus-e-pl3-research | 23 Dec 2026 |
 | [E-PL3 open research questions](../sources/epl3-research.open.md) | sympho-ru/olympus-e-pl3-research | 23 Dec 2026 |
-| [OM-5 camera ladder log (tadejs)](../sources/tom5.worklog.md) | tadejs/caduceus-om5 | 20 Nov 2026 |
+| [OM-5 camera ladder log (tadejs)](../sources/tom5.worklog.md) | tadejs/caduceus-om5 | 26 Dec 2026 |
 | [OM-5 port pull request (tadejs)](../sources/tom5.pr1.md) | tadejs/caduceus-om5 | 20 Nov 2026 |
-| [Original OM-5 port notes (tadejs)](../sources/tom5.port.md) | tadejs/caduceus-om5 | 20 Nov 2026 |
+| [Original OM-5 port notes (tadejs)](../sources/tom5.port.md) | tadejs/caduceus-om5 | 26 Dec 2026 |
 | [E-P5 colour settings from a card](../sources/ep5-fw-reverse.colour.md) | thrains0220-byte/ep5-fw-reverse | 24 Dec 2026 |
 | [E-P5 film simulation research overview](../sources/ep5-fw-reverse.readme.md) | thrains0220-byte/ep5-fw-reverse | 24 Dec 2026 |
 | [E-P5 first camera trial](../sources/ep5-fw-reverse.trial.md) | thrains0220-byte/ep5-fw-reverse | 24 Dec 2026 |
 | [E-P5 return to stock](../sources/ep5-fw-reverse.recovery.md) | thrains0220-byte/ep5-fw-reverse | 24 Dec 2026 |
 | [E-P5 stock file check](../sources/ep5-fw-reverse.inspect.md) | thrains0220-byte/ep5-fw-reverse | 24 Dec 2026 |
-| [OM-3 autofocus button profiles](../sources/om3-af-profiles.af.md) | tsmkirby/oly_fw_analysis | 24 Dec 2026 |
-| [OM-3 subject detection notes](../sources/om3-af-profiles.subject.md) | tsmkirby/oly_fw_analysis | 24 Dec 2026 |
+| [OM-3 autofocus button profiles](../sources/om3-af-profiles.af.md) | tsmkirby/oly_fw_analysis | 26 Dec 2026 |
+| [OM-3 subject detection notes](../sources/om3-af-profiles.subject.md) | tsmkirby/oly_fw_analysis | 26 Dec 2026 |
 | [OM-3 Enhance 2x install and use](../sources/om3-minigame.enhance.md) | WaltNara/om3-minigame | 23 Dec 2026 |
 | [OM-3 Minigames overview](../sources/om3-minigame.readme.md) | WaltNara/om3-minigame | 23 Dec 2026 |
 | [OM-3 Minigames test record](../sources/om3-minigame.status.md) | WaltNara/om3-minigame | 23 Dec 2026 |
 | [Caduceus OM-5 Mark II v0.3.0-alpha1 release notes](../sources/om5.v030-alpha1.md) | xulfr/caduceus-om5 | 22 Dec 2026 |
 | [Caduceus OM-5 overview](../sources/om5.readme.md) | xulfr/caduceus-om5 | 13 Dec 2026 |
-| [Caduceus OM-5 releases](../sources/om5.releases.md) | xulfr/caduceus-om5 | 20 Nov 2026 |
+| [Caduceus OM-5 releases](../sources/om5.releases.md) | xulfr/caduceus-om5 | 26 Dec 2026 |
 | [Caduceus OM-5 roadmap](../sources/om5.roadmap.md) | xulfr/caduceus-om5 | 23 Dec 2026 |
-| [Color Profile grain note](../sources/om5.cp-grain.md) | xulfr/caduceus-om5 | 21 Nov 2026 |
+| [Color Profile grain note](../sources/om5.cp-grain.md) | xulfr/caduceus-om5 | 26 Dec 2026 |
 | [Draft notes for the first OMKit-based alpha (OM-5 Mark II)](../sources/om5.release-notes-draft.md) | xulfr/caduceus-om5 | 13 Dec 2026 |
-| [Image-store fault investigation](../sources/om5.image-store.md) | xulfr/caduceus-om5 | 21 Nov 2026 |
+| [Image-store fault investigation](../sources/om5.image-store.md) | xulfr/caduceus-om5 | 26 Dec 2026 |
 | [Install Caduceus on OMKit (OM-5 Mark II)](../sources/om5.install-omkit.md) | xulfr/caduceus-om5 | 23 Dec 2026 |
-| [Mark II alpha12 report](../sources/om5.alpha12.md) | xulfr/caduceus-om5 | 21 Nov 2026 |
-| [Mark II dev package 0565540a camera report](../sources/om5.dev0565.md) | xulfr/caduceus-om5 | 21 Nov 2026 |
+| [Mark II alpha12 report](../sources/om5.alpha12.md) | xulfr/caduceus-om5 | 26 Dec 2026 |
+| [Mark II dev package 0565540a camera report](../sources/om5.dev0565.md) | xulfr/caduceus-om5 | 26 Dec 2026 |
 | [Mark II v0.2.0-alpha1 release notes](../sources/om5.v020-alpha1.md) | xulfr/caduceus-om5 | 13 Dec 2026 |
-| [OM-5 Mark II brick-risk review](../sources/om5.brick-risk.md) | xulfr/caduceus-om5 | 21 Nov 2026 |
+| [OM-5 Mark II brick-risk review](../sources/om5.brick-risk.md) | xulfr/caduceus-om5 | 26 Dec 2026 |
 | [OM-5 Mark II card format](../sources/om5.formats.md) | xulfr/caduceus-om5 | 23 Dec 2026 |
 | [OM-5 Mark II card-only loader camera diagnosis (2026-12-03)](../sources/om5.loader-lock.md) | xulfr/caduceus-om5 | 5 Dec 2026 |
 | [OM-5 Mark II development handover (Caduceus Studio on OMKit)](../sources/om5.v040-dev.md) | xulfr/caduceus-om5 | 13 Dec 2026 |
 | [OM-5 Mark II Picture Mode timeout edit (pm_timeout.py)](../sources/om5.pm-timeout.md) | xulfr/caduceus-om5 | 5 Dec 2026 |
 | [OM-5 Mark II spike, Caduceus on OMKit (2026-12-05)](../sources/om5.omkit-spike.md) | xulfr/caduceus-om5 | 13 Dec 2026 |
-| [OM-5 Mark II startup readiness correction](../sources/om5.startup-fix.md) | xulfr/caduceus-om5 | 21 Nov 2026 |
-| [OM-5 Mark II stock section 7](../sources/om5.section7.md) | xulfr/caduceus-om5 | 21 Nov 2026 |
+| [OM-5 Mark II startup readiness correction](../sources/om5.startup-fix.md) | xulfr/caduceus-om5 | 26 Dec 2026 |
+| [OM-5 Mark II stock section 7](../sources/om5.section7.md) | xulfr/caduceus-om5 | 26 Dec 2026 |
 | [OM-5 Mark II v0.2.0 development handover](../sources/om5.v020-dev.md) | xulfr/caduceus-om5 | 13 Dec 2026 |
 | [OM-5 strict builder](../sources/om5.builder.md) | xulfr/caduceus-om5 | 5 Dec 2026 |
 | [Original OM-5 tester comment](../sources/om5.prealpha1.md) | xulfr/caduceus-om5 | 17 Nov 2026 |
 | [Update Olympus firmware from Linux](../sources/xz1-childlock.update.md) | xx25/xz1-childlock | 24 Dec 2026 |
 | [XZ-1 child lock overview](../sources/xz1-childlock.readme.md) | xx25/xz1-childlock | 24 Dec 2026 |
 | [XZ-1 child lock user guide](../sources/xz1-childlock.guide.md) | xx25/xz1-childlock | 24 Dec 2026 |
-| [Caduceus for E-M5 Mark II changelog](../sources/cem5ii.changelog.md) | yogihybo/Olympus-EM5ii-Firmware | 23 Dec 2026 |
-| [Caduceus for E-M5 Mark II overview and install](../sources/cem5ii.readme.md) | yogihybo/Olympus-EM5ii-Firmware | 23 Dec 2026 |
-| [OM-Emu fork by yogihybo: debugger for AI tools](../sources/emu.fork-mcp.md) | yogihybo/om-emu | 24 Dec 2026 |
+| [Caduceus for E-M5 Mark II changelog](../sources/cem5ii.changelog.md) | yogihybo/Olympus-EM5ii-Firmware | 26 Dec 2026 |
+| [Caduceus for E-M5 Mark II overview and install](../sources/cem5ii.readme.md) | yogihybo/Olympus-EM5ii-Firmware | 26 Dec 2026 |
+| [OM-Emu fork by yogihybo: debugger for AI tools](../sources/emu.fork-mcp.md) | yogihybo/om-emu | 26 Dec 2026 |
 | [Atlas source issue 45, E148 1.1 English in the Japanese slot](../sources/jpen.atlas-issue.md) | github comment | 26 Nov 2026 |
 | [Caduceus Discord server](../sources/caduceus-discord.md) | discord | 6 Dec 2026 |
 | [Caduceus Discord — #central-repo](../sources/caduceus-discord.central-repo.md) | discord | 6 Dec 2026 |

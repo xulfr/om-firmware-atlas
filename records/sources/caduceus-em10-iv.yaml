@@ -137,3 +137,17 @@ records:
   last_reviewed: '2026-12-23'
   reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
     in this review.
+- type: source
+  id: source.cem10iv.v052rc2
+  title: Caduceus for E-M10 Mark IV v0.5.2-rc2 release notes
+  summary: Second release candidate with a lens correction button, a screenshot button and fixes; the final images ran in
+    the emulator only.
+  source_kind: github-file
+  repo_id: repo.hessius-caduceus-em10iv
+  path: port/docs/v0.5.2_rc2_release_notes.md
+  commit: 26a6f0869d79a34cb8803d7517b0d68856d2ad62
+  tracked_ref: v0.5.2-rc2
+  published_on: '2026-12-24'
+  last_reviewed: '2026-12-26'
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
+    in this review.

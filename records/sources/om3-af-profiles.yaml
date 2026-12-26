@@ -8,6 +8,8 @@ records:
   repo_id: repo.tsmkirby-oly-fw-analysis
   path: docs/features/om-3/AF_BUTTON_PROFILES.md
   commit: 3639ada26e32863e70327e35f8c9e000640aa43c
+  last_checked: '2026-12-26'
+  tracked_ref: research/om3-af-profiles
   last_reviewed: '2026-12-24'
 - type: source
   id: source.om3-af-profiles.subject
@@ -17,4 +19,6 @@ records:
   repo_id: repo.tsmkirby-oly-fw-analysis
   path: docs/features/om-3/SUBJECT_DETECTION.md
   commit: 3639ada26e32863e70327e35f8c9e000640aa43c
+  last_checked: '2026-12-26'
+  tracked_ref: research/om3-af-profiles
   last_reviewed: '2026-12-24'

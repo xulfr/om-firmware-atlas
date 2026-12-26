@@ -7,7 +7,9 @@ A deep look inside the original OM-D E-M10, with plugins that load from the SD c
 <div class="cta-row" markdown="1">
 
 [Project home](https://github.com/cmdada/em10-fw){ .btn .btn-primary }
-[Ask or report issues](https://github.com/cmdada/em10-fw/issues){ .btn .btn-ghost }
+[Ask or report issues](https://github.com/em10brew/em10-fw/issues){ .btn .btn-ghost }
+[New home and install page](https://em10.adabit.org){ .btn .btn-ghost }
+[New repositories](https://github.com/em10brew){ .btn .btn-ghost }
 
 </div>
 
@@ -114,7 +116,7 @@ Plugin menus in Simplified Chinese and a file you double-click to build on Windo
 
 ## Status and open questions { #research-notes }
 
-The README lists what ran on the author's camera: the loader, the capture plugins, the theme and the web pages work; focus bracketing does not move the lens, and photo upload never got a network address. The newest commit is from 2026-10-20.
+The project has moved to the em10brew organisation, and this repository is archived; the author calls its README out of date. That README lists what ran on the author's camera: the loader, the capture plugins, the theme and the web pages work; focus bracketing does not move the lens, and photo upload never got a network address. The Atlas has not reviewed the new repositories yet.
 
 ## Related work
 
@@ -129,4 +131,4 @@ The README lists what ran on the author's camera: the loader, the capture plugin
 - [em10-fw plugin loader notes](../sources/em10-fw.plugins.md)
 - [em10-fw with Chinese plugins](../sources/em10-fw.zh.md)
 
-[Canonical record](../../records/projects/em10-fw.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/em10-fw.yaml) · Last reviewed 26 Dec 2026.

@@ -8,8 +8,8 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: README.md
-  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
-  last_reviewed: '2026-12-23'
+  commit: 9ae81151aee34920affa320bd098d82456ebe9da
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.epm2.feasibility
   title: E-PM2 feasibility and real limits
@@ -18,8 +18,8 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/dev/feasibility.md
-  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
-  last_reviewed: '2026-12-23'
+  commit: 9ae81151aee34920affa320bd098d82456ebe9da
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.epm2.install
   title: EPM2Mod pinned build
@@ -40,7 +40,7 @@ records:
   path: docs/camera-log/2026-11-20-films-look-exif.md
   commit: 09b982771e2809e2ee73076b25c41d9c5c5ad905
   last_reviewed: '2026-11-20'
-  last_checked: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.epm2.format
   title: E-PM2 firmware format
@@ -48,9 +48,9 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/reference/firmware-format.md
-  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
-  last_reviewed: '2026-12-23'
-  last_checked: '2026-11-21'
+  commit: 9ae81151aee34920affa320bd098d82456ebe9da
+  last_reviewed: '2026-12-26'
+  last_checked: '2026-12-26'
   retrieved_on: '2026-11-21'
 - type: source
   id: source.epm2.model-matrix
@@ -61,8 +61,8 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/reference/model-matrix.md
-  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
-  last_reviewed: '2026-12-23'
+  commit: 9ae81151aee34920affa320bd098d82456ebe9da
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.epm2.landscape
   title: Olympus custom firmware landscape
@@ -70,8 +70,8 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/reference/landscape.md
-  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
-  last_reviewed: '2026-12-23'
+  commit: 9ae81151aee34920affa320bd098d82456ebe9da
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.epm2.releases
   title: EPM2Mod releases
@@ -94,6 +94,7 @@ records:
   path: docs/camera-log/2026-11-21-films-twelve-off.md
   commit: f8f173d8b53d4370f85505cdec7be2b52d1ec830
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.epm2.rc2
   title: EPM2Mod 2026.11.20-rc.2
@@ -164,6 +165,7 @@ records:
   commit: 475486f4d581d090162ea9f733fb31e05bc6e08a
   tracked_ref: 475486f4d581d090162ea9f733fb31e05bc6e08a
   last_reviewed: '2026-11-22'
+  last_checked: '2026-12-26'
 - type: source
   id: source.epm2.camera-log-peaking-mf
   title: E-PM2 peaking-mf camera log
@@ -173,6 +175,7 @@ records:
   path: docs/camera-log/2026-11-21-peaking-mf.md
   commit: 475486f4d581d090162ea9f733fb31e05bc6e08a
   last_reviewed: '2026-11-22'
+  last_checked: '2026-12-26'
 - type: source
   id: source.epm2.v20261120
   title: EPM2Mod 2026.11.20
@@ -246,8 +249,8 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/dev/load-order.md
-  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
-  last_reviewed: '2026-12-23'
+  commit: 9ae81151aee34920affa320bd098d82456ebe9da
+  last_reviewed: '2026-12-26'
   reuse_note: Linked and synthesised; labels V, I and U are the project's own.
 - type: source
   id: source.epm2.install-v20261130

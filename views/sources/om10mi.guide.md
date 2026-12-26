@@ -8,7 +8,7 @@ Look controls, the per-look colour page added in 88 and the test list, including
 
 **Kind:** github file. **Locator:** docs/GUIDE-56.md.
 
-**Revision / release:** `c8d72448b8a2981cc995b70230e1619f1a89d39f`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `c8d72448b8a2981cc995b70230e1619f1a89d39f`. **Retrieved:** 2026-11-24. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

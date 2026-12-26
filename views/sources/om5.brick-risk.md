@@ -8,7 +8,7 @@ E148 1.1 recovery route, hook map and incident record for the HSL/WB build.
 
 **Kind:** github file. **Locator:** research/OM5II-BRICK-RISK.md.
 
-**Revision / release:** `1357ef68b73df6c3636795f5a21d353fb8774110`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-21.
+**Revision / release:** `1357ef68b73df6c3636795f5a21d353fb8774110`. **Retrieved:** 2026-11-20. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

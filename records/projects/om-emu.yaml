@@ -17,7 +17,7 @@ records:
   - emulation
   - platform
   - tooling
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   url: https://github.com/flatpanda/om-emu
   kind: emulator
   camera_ids: &id001
@@ -32,9 +32,10 @@ records:
   - camera.em5-iii
   contribution_home: https://github.com/flatpanda/om-emu/issues
   status_summary: These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results
-    establish. Since 2026-12-04 the shutter and record buttons run through the firmware's own shooting tasks, with AF, per-frame
-    exposure work and the capture still stood in, and from 2026-12-06 the image engine is emulated with a port of atx's
-    fenykl (MIT). On 2026-12-23 the project added 76 lens models and a server that lets AI tools drive a camera.
+    establish. On the OM-1, OM-1 Mark II and OM-3 the shutter and record buttons run through the firmware's own shooting
+    tasks, with autofocus scanning, exposure work and the capture still stood in. High Res Shot, Live ND and focus stacking
+    stop at their merge. On 2026-12-23 the project added 76 lens models and a server that lets AI tools drive a camera, and
+    the server gained breakpoints and single steps soon after.
   related_projects:
   - project.oly-fw-analysis
   - project.fenykl
@@ -44,9 +45,8 @@ records:
     camera''s processor and the devices its screens depend on, then runs the firmware''s own menus and
     camera application. You can try it in your browser: you supply the official firmware file, and nothing
     is uploaded.'
-  - Upstream reports passing model checks and native card file-system paths across 18 ports as of 19 November
-    2026. Menus and playback work on the rear screen of the OM-3. The OM-3’s EVF uses a plane level
-    the emulator does not draw yet.
+  - Upstream reports passing model checks across 18 ports as of 24 December 2026. On the OM-3 and OM-1 Mark II, menus
+    and playback work on the rear screen and in the viewfinder.
   - 'It is not a whole camera: the image sensor, autofocus and recording hardware are replaced by named
     stand-ins, so a result in the lab is not a result on a real camera.'
   maintainers:
@@ -106,8 +106,8 @@ records:
     source_ref: source.emu.readme-current
   - name: MCP server for AI tools
     status: released
-    summary: 'Lets an AI coding tool drive an emulated camera one step at a time: start it, press a key, look at the display
-      and read settings or memory. Added on 2026-12-23.'
+    summary: 'Lets an AI coding tool drive an emulated camera one step at a time: start it, press a key, look at the display,
+      read settings or memory, and stop at breakpoints. Added on 2026-12-23.'
     camera_ids: []
     source_ref: source.emu.mcp
   - name: Original E-M10 port (fork)
@@ -121,8 +121,8 @@ records:
     status: in-development
     source_ref: source.emu.fork-e101
   - name: Debugger for AI tools (fork)
-    summary: A branch by yogihybo gives the MCP server single steps, breakpoints, watchpoints and a view of the stack
-      and tasks.
+    summary: yogihybo's version of the MCP server with single steps, breakpoints, watchpoints and a view of the stack and
+      tasks. OM-Emu's own server now has these too.
     camera_ids: []
     status: in-development
     source_ref: source.emu.fork-mcp

@@ -10,7 +10,7 @@ Open only the matching route.
 | [Caduceus for E-M1 Mark II](caduceus-em1-ii.md) | Film looks from the SD card, 65:24 and 21:9 shapes, and longer movies for the E-M1 Mark II on 3.7. |
 | [Caduceus for E-M10 Mark II](caduceus-em10-ii.md) | An experimental Caduceus port for the E-M10 Mark II on 1.4 with 30 film looks and help for manual lenses. |
 | [Caduceus for E-M10 Mark IV](caduceus-em10-iv.md) | A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter or Color Creator, in photos and video. |
-| [Caduceus for E-M5 Mark II](caduceus-em5-ii.md) | A Caduceus port for the E-M5 Mark II on 4.1 with film looks, a focus distance bar, preset manual focus and a screenshot button. |
+| [Caduceus for E-M5 Mark II](caduceus-em5-ii.md) | A Caduceus port for the E-M5 Mark II on 4.1 with film looks you can change on the camera, a focus distance bar, preset manual focus and a screenshot button. |
 | [Caduceus for E-P7](caduceus-ep7.md) | E-P7 modifications and shared-panel/port research. |
 | [Caduceus for E-PL9](caduceus-epl9.md) | Shows that the PEN E-PL9 has the colour engine Caduceus needs, and that one tested camera refused every firmware update from an SD card. |
 | [Caduceus for OM-3](caduceus-om3.md) | OM-3 looks, colour editing, persistence and research. |
@@ -46,7 +46,7 @@ Open only the matching route.
 | [E-PL8 film simulations](epl8-film-simulations.md) | Turns the 14 Art Filters of the E-PL8 on 1.1 into film looks and adds instant-film, film-edge and light-leak effects. |
 | [E-PL9 Lab](epl9-lab.md) | Film look research for the PEN E-PL9 on 1.1, run in an emulator. Nothing here is ready for a camera. |
 | [EPM2Mod](epm2mod.md) | Firmware mod for the 2012 PEN E-PM2 with film simulations, interval shooting, level gauge and focus peaking. |
-| [EXSpark](exspark.md) | RAW photos, manual exposure, manual focus, white balance and Lua scripts for the 2001 CAMEDIA C-2, also sold as D-230. |
+| [EXSpark](exspark.md) | RAW photos for the CAMEDIA C-2 (also sold as D-230) and C-720 Ultra Zoom, with manual exposure, manual focus, white balance and Lua scripts on the C-2. |
 | [fenykl](fenykl.md) | Loader flashed once, then C plugins from the SD card hook the firmware. E-M10 Mark II 1.4. |
 | [fenykl film recipes](fenykl-film-recipes.md) | Twelve film recipes on one button for the E-M10 Mark II on 1.4, as an add-on for fenykl. |
 | [fovea](fovea.md) | A fork of fenykl that keeps the E-PL3 1.6 line, with film looks, grain and shooting aids; partial E-M10 Mark II 1.4 build. |

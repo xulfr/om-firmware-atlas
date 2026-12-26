@@ -19,6 +19,7 @@ records:
   path: firmware/README.md
   commit: dd8dde0ead63bfc2a722f65a7b86e19577ad9778
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.fenykl.sdk
   title: fenykl plugin SDK
@@ -51,6 +52,7 @@ records:
   path: sdk/arch/em10ii/loader/patch.toml
   commit: dd8dde0ead63bfc2a722f65a7b86e19577ad9778
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.fenykl.fwapi
   title: fenykl firmware symbol table for E-M10 Mark II 1.4
@@ -70,6 +72,7 @@ records:
   path: sdk/docs/ui.md
   commit: dd8dde0ead63bfc2a722f65a7b86e19577ad9778
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.fenykl.precap
   title: fenykl pre-capture library
@@ -80,6 +83,7 @@ records:
   path: sdk/docs/precap.md
   commit: dd8dde0ead63bfc2a722f65a7b86e19577ad9778
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.fenykl.devmon
   title: fenykl dev monitor
@@ -99,6 +103,7 @@ records:
   path: sdk/docs/afc.md
   commit: dd8dde0ead63bfc2a722f65a7b86e19577ad9778
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.fenykl.fnfunc
   title: fenykl Button Function entries
@@ -109,6 +114,7 @@ records:
   path: sdk/docs/fnfunc.md
   commit: dd8dde0ead63bfc2a722f65a7b86e19577ad9778
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.fenykl.loader-source
   title: fenykl loader source for E-M10 Mark II 1.4
@@ -119,6 +125,7 @@ records:
   path: sdk/arch/em10ii/loader/loader.S
   commit: dd8dde0ead63bfc2a722f65a7b86e19577ad9778
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.fenykl.container-code
   title: fenykl update-file container code
@@ -137,6 +144,7 @@ records:
   path: tests/test_firmware.py
   commit: dd8dde0ead63bfc2a722f65a7b86e19577ad9778
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.fenykl.dsp
   title: fenykl own DSP programs
@@ -173,6 +181,8 @@ records:
   repo_id: repo.rafaelfrancisco-dev-fenykl
   path: README.md
   commit: d7296a235bf1c156b24e39e04980d680559fc0e8
+  last_checked: '2026-12-26'
+  tracked_ref: epl8
   last_reviewed: '2026-12-24'
 - type: source
   id: source.fenykl.epl8
@@ -182,4 +192,6 @@ records:
   repo_id: repo.rafaelfrancisco-dev-fenykl
   path: sdk/docs/epl8.md
   commit: d7296a235bf1c156b24e39e04980d680559fc0e8
+  last_checked: '2026-12-26'
+  tracked_ref: epl8
   last_reviewed: '2026-12-24'

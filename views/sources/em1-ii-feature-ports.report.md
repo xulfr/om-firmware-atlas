@@ -8,7 +8,7 @@ The three changes, how they were matched to 3.7 and what is untested.
 
 **Kind:** github file. **Locator:** docs/features/em1-ii/FEATURE_PATCHES.md.
 
-**Revision / release:** `3171720a5a033dd1f8dab64d90de416ef215a27c`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
+**Revision / release:** `3171720a5a033dd1f8dab64d90de416ef215a27c`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

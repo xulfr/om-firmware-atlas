@@ -26,6 +26,7 @@ Card file PARAMDT/CP000001.CSV with one line setting 0xF971 to 1; laptop joined 
 
 ## Limits and assumptions
 
+- The notes now say their record of this test does not name the firmware. They call it probably stock 1.7.
 - LF-only line endings get no answer.
 - A second connection after closing the first gets no answer until a power cycle.
 - The undo check was never reported by the notes. A stock E-M5 III user says the setting stayed after the file was removed and the camera restarted.

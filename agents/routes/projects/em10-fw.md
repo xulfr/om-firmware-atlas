@@ -4,11 +4,11 @@
 
 Notes, an emulator, an SD card plugin loader and an experimental open kernel for the original E-M10 on 1.4.
 
-[Contribution home](https://github.com/cmdada/em10-fw/issues). The README lists what ran on the author's camera: the loader, the capture plugins, the theme and the web pages work; focus bracketing does not move the lens, and photo upload never got a network address. The newest commit is from 2026-10-20.
+[Contribution home](https://github.com/em10brew/em10-fw/issues). The project has moved to the em10brew organisation, and this repository is archived; the author calls its README out of date. That README lists what ran on the author's camera: the loader, the capture plugins, the theme and the web pages work; focus bracketing does not move the lens, and photo upload never got a network address. The Atlas has not reviewed the new repositories yet.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em10-fw.yaml](../../../records/projects/em10-fw.yaml) | Project scope, related work and contribution destination | 2,954 | ~739 |
-| [em10-fw.yaml](../../../records/sources/em10-fw.yaml) | Find the relevant source/observation ID; use bounded reads | 1,927 | ~482 |
+| [em10-fw.yaml](../../../records/projects/em10-fw.yaml) | Project scope, related work and contribution destination | 3,246 | ~812 |
+| [em10-fw.yaml](../../../records/sources/em10-fw.yaml) | Find the relevant source/observation ID; use bounded reads | 1,987 | ~497 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

@@ -2,16 +2,16 @@
 
 # Caduceus E-P7 releases
 
-Beta release notes from v0.31b to v0.37.
+Beta release notes from v0.31b to v0.38.1.
 
 **[Open original source](https://github.com/cakelesscoder/caduceus-ep7/releases)**
 
-**Kind:** github release. **Locator:** Releases page, newest entries through v0.37 (read 2026-12-13); v0.35.1 to v0.36.1 reviewed from CHANGELOG.md (source.ep7.changelog).
+**Kind:** github release. **Locator:** Release listing read from the daily check of 2026-12-26. The notes of v0.35.1 to v0.38.1 were reviewed from CHANGELOG.md (source.ep7.changelog).
 
-**Revision / release:** `v0.37`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `v0.38.1`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Attributed summary of mutable release notes; no code, firmware or executables imported.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/ep7.yaml) · Last reviewed 13 Dec 2026.
+[Canonical record](../../records/sources/ep7.yaml) · Last reviewed 26 Dec 2026.

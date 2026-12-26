@@ -23,7 +23,7 @@ Short, sourced facts to build on: known trouble spots, what each stock firmware 
 | [Keep CPU reads of image memory below 0xc0000000](hazard.cpu-read-high-ram.md) | OM-D E-M5 Mark III | Camera-confirmed |
 | [Avoid heavy mod work on switch-on or dial turns, and keep half-press lean](hazard.defer-work-to-half-press.md) | OM-3 | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Blank 0xff areas that the E-M1 III uses as memory at start-up](hazard.em1-iii-boot-pools.md) | OM-D E-M1 Mark III | Camera-confirmed |
-| [Check image-engine records against the bridge's limits](hazard.engine-record-refused.md) | OM-D E-M5 Mark III | Camera-confirmed |
+| [Check image-engine records against the Live ND port's limits](hazard.engine-record-refused.md) | OM-D E-M5 Mark III | Camera-confirmed |
 | [Take section bounds from the loader, not from 0xFF runs](hazard.ff-is-not-free.md) | OM-3, OM-5 Mark II, PEN-F | Camera-confirmed |
 | [Do not write a film's white balance shift into the camera's own fine-tunes](hazard.fine-tune-swap.md) | OM-3 | Camera-confirmed |
 | [Guide pictures can use palette entries 0 to 127 only](hazard.guide-palette-128.md) | OM-3 | Camera-confirmed |
@@ -94,7 +94,7 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 **Freezes until the battery is pulled**
 
 - [Avoid heavy mod work on switch-on or dial turns, and keep half-press lean](hazard.defer-work-to-half-press.md): OM-3 (draft, unverified (discord))
-- [Check image-engine records against the bridge's limits](hazard.engine-record-refused.md): OM-D E-M5 Mark III (camera-confirmed)
+- [Check image-engine records against the Live ND port's limits](hazard.engine-record-refused.md): OM-D E-M5 Mark III (camera-confirmed)
 - [Keep work done with interrupts masked short](hazard.short-masked-windows.md): OM-3 (corroborated)
 - [A hung task does not trigger the watchdog](hazard.task-hang-no-reset.md): OM-D E-M5 Mark III (camera-confirmed)
 

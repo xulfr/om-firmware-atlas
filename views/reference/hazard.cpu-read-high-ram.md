@@ -19,10 +19,10 @@ CPU reads of the 0xc4000000 frame block rebooted the camera.
 
 - **Physical camera** ([Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)): An E-M5 III build that read the 0xc4000000 block with the CPU rebooted. Source: [Gotchas](../sources/em5n.gotchas.md).
 
-**[Full detail upstream](https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/reference/gotchas.md#memory-and-buffers)**
+**[Full detail upstream](https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/reference/gotchas.md#memory-and-buffers)**
 
 ## Sources and record
 
 - [Gotchas](../sources/em5n.gotchas.md)
 
-[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Last reviewed 26 Dec 2026.

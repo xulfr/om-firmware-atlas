@@ -2,7 +2,56 @@
 
 # EXSpark: releases
 
-2 releases, newest first. [Back to the project](../projects/exspark.md).
+5 releases, newest first. [Back to the project](../projects/exspark.md).
+
+<div class="release-item" markdown="1">
+
+**[C-720 Ultra Zoom firmware 0.2](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.2)** · 25 Dec 2026
+{ .release-head }
+
+- A menu with four tabs in live view, and RAW on or off with the rear Flash button.
+- 10-bit RAW files without a JPEG beside them.
+- The project says it was tested on a camera.
+
+Only for a C-720 Ultra Zoom with BOOT 1.000 and USER 1.030. The update starts without asking, and recovery on a real camera is not verified. USB no longer shows the card: it lets a computer read the camera's memory, which can hold your photos, so connect only to a computer you trust.
+{ .release-warning }
+
+CAMEDIA C-720 Ultra Zoom: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+CAMEDIA+C-720+Ultra+Zoom+%C2%B7+stock+firmware%3A+&package=EXSpark+%C2%B7+c720uz-fw-v0.2)
+{ .release-scope }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[C-2 firmware 3.2 and Core 1.3](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-core-v1.3)** · 25 Dec 2026
+{ .release-head }
+
+- Manual focus, your own white balance and an outline of the focus area move to the stable version.
+- Experimental film recipes and autofocus choices.
+- One Core file on the card now serves the C-2 and the C-720 Ultra Zoom.
+
+Movies, bursts, panorama and 2 in 1 are switched off, and existing movies do not play on the camera. Older firmware cannot load the new Core. Back up the card first.
+{ .release-warning }
+
+CAMEDIA C-2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+CAMEDIA+C-2+%C2%B7+stock+firmware%3A+&package=EXSpark+%C2%B7+fw-v3.2-core-v1.3)
+{ .release-scope }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[C-720 Ultra Zoom firmware 0.1](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.1)** <span class="pill pill-alpha">Pre-release</span> · 24 Dec 2026
+{ .release-head }
+
+- The first version for a second camera. Opening a photo of a leaf in playback makes the next shot RAW.
+
+A pre-release, replaced by 0.2.
+{ .release-warning }
+
+CAMEDIA C-720 Ultra Zoom: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+CAMEDIA+C-720+Ultra+Zoom+%C2%B7+stock+firmware%3A+&package=EXSpark+%C2%B7+c720uz-fw-v0.1)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

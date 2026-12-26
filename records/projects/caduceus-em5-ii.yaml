@@ -3,8 +3,8 @@ records:
 - type: project
   id: project.caduceus-em5-ii
   title: Caduceus for E-M5 Mark II
-  summary: A Caduceus port for the E-M5 Mark II on 4.1 with film looks, a focus distance bar, preset manual focus and a
-    screenshot button.
+  summary: A Caduceus port for the E-M5 Mark II on 4.1 with film looks you can change on the camera, a focus distance bar,
+    preset manual focus and a screenshot button.
   source_refs:
   - source.cem5ii.readme
   - source.cem5ii.changelog
@@ -13,7 +13,7 @@ records:
   - capture
   - display
   - patching
-  last_reviewed: '2026-12-24'
+  last_reviewed: '2026-12-26'
   url: https://github.com/yogihybo/Olympus-EM5ii-Firmware
   kind: mod
   camera_ids:
@@ -22,20 +22,20 @@ records:
   related_projects:
   - project.caduceus-ep7
   - project.caduceus-em10-ii
-  status_summary: Version 1.1.2 (2026-12-22) is the current release. The README says every build was flashed and tested
-    on a real E-M5 Mark II. One Preset MF correction for the Panasonic 12-32mm was still marked as untried on that lens,
-    and 1.2.0-alpha.3 is a test version.
+  status_summary: Version 1.2.0 (2026-12-26) is the current release, and 1.3.0-alpha.2 of the same day is a test version
+    with more look packs. The README says every build was flashed and tested on a real E-M5 Mark II. It also says a user
+    confirmed Preset MF with the Panasonic 12-32mm.
   install_guides:
   - camera_id: camera.em5-ii
     firmware_id: firmware.em5-ii-4100
     url: https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install
     effort: some-setup
-    needs: A computer with Python installed, a charged battery and an SD card. You download two official firmware files
-      yourself, for the E-M5 Mark II and the PEN-F, then double-click a launcher.
-    going_back: The launcher also saves the official firmware in the restore folder. Copy it to the card and update the
+    needs: A computer with an up-to-date browser, a charged battery and an SD card. You download two official firmware
+      files yourself, for the E-M5 Mark II and the PEN-F, and a web page makes the update from them.
+    going_back: The builder also saves the official firmware in the restore folder. Copy it to the card and update the
       same way.
     going_back_url: https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#back-to-stock
-    checked_on: '2026-12-23'
+    checked_on: '2026-12-26'
   tagline: Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark II.
   description:
   - This is a port of cakelesscoder's Caduceus for the PEN E-P7. Looks sit on the Color Creator dial and come from a LOOKS.BIN
@@ -47,7 +47,19 @@ records:
   maintainers:
   - label: yogihybo
     url: https://github.com/yogihybo
+  links:
+  - label: Build the update in your browser
+    url: https://yogihybo.github.io/Olympus-EM5ii-Firmware/
   features:
+  - name: More look packs
+    summary: Up to six more look files on the card besides LOOKS.BIN. In a test version, off by default.
+    camera_ids:
+    - camera.em5-ii
+    status: testing
+    themes:
+    - own-looks
+    since: v1.3.0-alpha.2
+    source_ref: source.cem5ii.changelog
   - name: Film looks on Color Creator
     summary: 29 colour looks and 10 black and white film stocks from LOOKS.BIN, with grain, bloom, halation and split toning
       in the JPEG.
@@ -78,16 +90,16 @@ records:
     themes: [controls]
     source_ref: source.cem5ii.readme
   - name: Custom Features menu
-    summary: A menu tab with a switch for the distance bar, focus stacking with more lenses and movies past 29 minutes,
-      in the 1.2.0 test versions.
+    summary: A menu tab with switches for the distance bar, focus stacking with more lenses and movies past 29 minutes.
     camera_ids:
     - camera.em5-ii
-    status: testing
+    status: released
+    since: v1.2.0
     themes: [screens, focus-stacking, video]
     source_ref: source.cem5ii.readme
   - name: Edit a look on the camera
-    status: testing
-    since: v1.2.0-alpha.3
+    status: released
+    since: v1.2.0
     summary: Change saturation, grain, glow, white balance shift, tones and tints of a look from its info panel. Changes
       last until the camera is switched off.
     camera_ids:

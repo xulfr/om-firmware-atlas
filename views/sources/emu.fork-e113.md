@@ -8,7 +8,7 @@ State of each camera in the fork, with the original E-M10.
 
 **Kind:** github file. **Locator:** docs/model-survey.md.
 
-**Revision / release:** `7d49c55441bd9e2a877cccf0f4311f34b013228f`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
+**Revision / release:** `7d49c55441bd9e2a877cccf0f4311f34b013228f`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

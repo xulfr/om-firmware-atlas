@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.famousmaslina-exspark
   path: README.md
-  commit: 4aa66d58577358882a8cef855ef90301dca77667
-  last_reviewed: '2026-12-24'
+  commit: f004910d2f72af910291096e793c4dc441b8c5a4
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.exspark.recovery
   title: EXSpark USB recovery research
@@ -25,8 +25,8 @@ records:
   source_kind: github-file
   repo_id: repo.famousmaslina-exspark
   path: CHANGELOG.md
-  commit: 4aa66d58577358882a8cef855ef90301dca77667
-  last_reviewed: '2026-12-24'
+  commit: f004910d2f72af910291096e793c4dc441b8c5a4
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.exspark.harness
   title: EXS-Harness overview

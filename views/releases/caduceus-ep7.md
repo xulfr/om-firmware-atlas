@@ -2,7 +2,25 @@
 
 # Caduceus for E-P7: releases
 
-15 releases, newest first. [Back to the project](../projects/caduceus-ep7.md).
+16 releases, newest first. [Back to the project](../projects/caduceus-ep7.md).
+
+<div class="release-item" markdown="1">
+
+**[Caduceus v0.38.1 (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.38.1)** · 24 Dec 2026
+{ .release-head }
+
+- Pro Capture H and L, Custom Modes C1 to C3, a button for exposing to the right, an autofocus limiter and more of the camera's hidden menus. Almost all of it is by piratenpanda (PRs #88 to #115).
+- Focus bracketing takes the 3 to 255 frames you set, or stops at infinity. Version 0.37 stopped at 8.
+- Fixes for High Res files: their numbering, All Erase and the crop in DxO PhotoLab. The changelog says the release was tested on a camera.
+- It replaces v0.38, which was withdrawn on the day it came out. If you flashed v0.38, flash v0.38.1 over it.
+
+Beta. Wait a few seconds after the card light goes out between High Res or ND shots: starting a second one while the first is still being saved restarts the camera, also in v0.37. Do not shoot in the High Res drive with the Super Control Panel open. The XPan and Profile lever freeze (#66) is still open; switch to 4:3 first. High Res and ND need the new EP7MOD/HIGHRES.BIN. Never flash an E-P7 build on another body.
+{ .release-warning }
+
+PEN E-P7: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.38.1)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

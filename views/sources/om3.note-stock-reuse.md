@@ -4,14 +4,14 @@
 
 Index of stock text, picture, file, settings, clock and cache routines on 1.1 and every place the port patches, each with its test status.
 
-**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/areas/stock-reuse.md)**
+**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/7c87953dadeba226e8b44ee1d25ccb7843955295/research/notes/areas/stock-reuse.md)**
 
 **Kind:** github file. **Locator:** research/notes/areas/stock-reuse.md.
 
-**Revision / release:** `02f1feabcf6caede04fdabf682178aec236c6d78`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `7c87953dadeba226e8b44ee1d25ccb7843955295`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 26 Dec 2026.

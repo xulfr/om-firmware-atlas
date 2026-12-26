@@ -25,20 +25,20 @@ On this page: [Caduceus for E-P7](#caduceus-ep7) · [db firmware / om-c-firmware
 
 ## Caduceus for E-P7 { #caduceus-ep7 }
 
-**v0.37**, 11 Dec 2026 · For official firmware 1.1
+**v0.38.1**, 24 Dec 2026 · For official firmware 1.1
 { .release-scope }
 
-Beta. Known issue #66: in XPan (65:24) or 21:9, moving the Profile lever from COLOR or MONO back to the centre can freeze the camera (battery pull needed); switch to 4:3 first. High Res needs a tripod and merged files do not show in camera playback. The author warns that flashing can brick the camera; never flash an E-P7 build on another body.
+Beta. Wait a few seconds after the card light goes out between High Res or ND shots: starting a second one while the first is still being saved restarts the camera, also in v0.37. Do not shoot in the High Res drive with the Super Control Panel open. The XPan and Profile lever freeze (#66) is still open; switch to 4:3 first. High Res and ND need the new EP7MOD/HIGHRES.BIN. Never flash an E-P7 build on another body.
 { .release-warning }
 
-[Install guide](https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37)
+[Install guide](https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.38.1)
 
 **What you get**
 
-- **On-camera look editor (HSLFX).** Film, Saturation, Hue, Light and Effects pages on the camera's own colour wheel; changed looks are marked with *.
-- **29 film simulations.** Velvia, Classic Chrome, Kodachrome, Portra, Ektar, CineStill, Vision3, Polaroid, Cross Process and more, one per Colour Profile slot.
-- **Colour mix and base curve.** A per-look 3×3 colour matrix applied by the camera's image hardware, plus a choice of the camera's base tone curves.
-- [15 more features](../projects/caduceus-ep7.md#features)
+- **Pro Capture H and L.** Two drive modes that also save the frames from just before you press the shutter fully.
+- **AE and focus bracketing.** Bracketing in P, A, S and M. Focus brackets take 3 to 255 frames or stop at infinity since v0.38.1.
+- **Autofocus limiter.** Three distance ranges to keep the autofocus in. The limits are approximate.
+- [19 more features](../projects/caduceus-ep7.md#features)
 
 ![Eight film looks shown on four sample scenes](../../docs/assets/projects/caduceus-ep7/film-looks.jpg)
 { .hero-image }

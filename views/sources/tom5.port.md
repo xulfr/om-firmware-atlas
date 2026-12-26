@@ -8,7 +8,7 @@ Static and emulator analysis of OM-5 1.2, the C1–C5 camera ladder and the emul
 
 **Kind:** github file. **Locator:** docs/PORT_OM5.md on branch om5-port.
 
-**Revision / release:** `d8fd0ccfb06557d2b63be84a46f3ab5ad6eae066`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-20.
+**Revision / release:** `d8fd0ccfb06557d2b63be84a46f3ab5ad6eae066`. **Retrieved:** 2026-11-20. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

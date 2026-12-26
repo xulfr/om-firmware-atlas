@@ -16,6 +16,8 @@ Choose your exact model to see what you can install, and what is known about its
 
 [CAMEDIA C-2 · SR973](c2.md){ data-names="Olympus CAMEDIA C-2|C-2|CAMEDIA C-2|D-230|BRIO D-230|C-2/D-230|SR973" }
 
+[CAMEDIA C-720 Ultra Zoom · E003](c720uz.md){ data-names="Olympus CAMEDIA C-720 Ultra Zoom|C-720|C-720 Ultra Zoom|C-720UZ|C720UZ|CAMEDIA C-720 Ultra Zoom|E003" }
+
 [E-500 · E035](e500.md){ data-names="Olympus E-500|E-500|E500|EVOLT E-500|E035|E035" }
 
 [OM-D E-M1 · E109](em1.md){ data-names="Olympus OM-D E-M1|E-M1|EM1|E-M1 Mark I|E109|E109" }
@@ -441,7 +443,7 @@ E086
 
 E086: card-loaded plugins for firmware 1.6 with focus aids and 161 film looks, with camera results reported by their developers; addresses do not carry over to other bodies.
 
-2 mods or ports, 1 with a release
+2 mods or ports, 2 with a release
 { .card-meta }
 
 </div>
@@ -516,6 +518,20 @@ SR973
 { .model-code }
 
 A 2001 compact, also sold as D-230, with released firmware that adds RAW and manual control.
+
+1 mod or port, 1 with a release
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[CAMEDIA C-720 Ultra Zoom](c720uz.md){ .card-title }
+
+E003
+{ .model-code }
+
+A 2002 compact with an 8x zoom, with released firmware that adds RAW photos.
 
 1 mod or port, 1 with a release
 { .card-meta }
@@ -656,6 +672,30 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 
 <div class="release-item" markdown="1">
 
+**OM-D E-M5 Mark II**
+{ .release-model }
+
+[Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md) · [v1.3.0-alpha.2](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.2) · 26 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
+{ .release-head }
+
+Up to six more look packs on the SD card besides LOOKS.BIN. The extra packs are off by default.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**CAMEDIA C-720 Ultra Zoom**
+{ .release-model }
+
+[EXSpark](../projects/exspark.md) · [c720uz-fw-v0.2](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.2) · 25 Dec 2026
+{ .release-head }
+
+A menu with four tabs in live view, and RAW on or off with the rear Flash button.
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **PEN E-PL8**
 { .release-model }
 
@@ -668,61 +708,37 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 
 <div class="release-item" markdown="1">
 
-**OM-5 Mark II**
+**PEN E-P1**
 { .release-model }
 
-[OMKit](../projects/omkit.md) · [v0.4.0](https://github.com/necrostaz/omkit/releases/tag/v0.4.0) · 23 Dec 2026
+[pen-ep-mods](../projects/pen-ep-mods.md) · [e-p1-v2.7-beta1](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.7-beta1) · 24 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
 { .release-head }
 
-A Color filter and its Level for black and white film looks, and favourite presets.
+Film name, battery percentage and a focus meter on the screen, each off by default.
 
 </div>
 
 <div class="release-item" markdown="1">
 
-**CAMEDIA C-2**
+**PEN E-PL3**
 { .release-model }
 
-[EXSpark](../projects/exspark.md) · [fw-v3.2-rc2-core-v1.2-rc2-b3](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-rc2-core-v1.2-rc2-b3) · 23 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
+[fovea](../projects/fovea.md) · [v0.1.0](https://github.com/leanderkuehnel0/fovea/releases/tag/v0.1.0) · 24 Dec 2026
 { .release-head }
 
-White balance page with presets, colour shift and a white paper reading
+The first release, with a manager app for Windows, macOS and Linux that patches the official firmware, lets you pick looks and writes the SD card.
 
 </div>
 
 <div class="release-item" markdown="1">
 
-**OM-D E-M5 Mark II**
+**OM-3**
 { .release-model }
 
-[Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md) · [v1.2.0-alpha.3](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0-alpha.3) · 23 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
+[Caduceus for OM-3](../projects/caduceus-om3.md) · [v0.42.1](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42.1) · 24 Dec 2026
 { .release-head }
 
-Change a look on the camera: saturation, grain, glow, white balance shift, tones and tints. Changes last until the camera is switched off.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-D E-M5 Mark II**
-{ .release-model }
-
-[OMLight](../projects/omlight.md) · [v1.0.2](https://github.com/nico2525nn/omlight/releases/tag/v1.0.2) · 22 Dec 2026
-{ .release-head }
-
-More reliable transfers
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-D E-M1 Mark II**
-{ .release-model }
-
-[EM12 Firmware](../projects/em12-firmware.md) · [v1.6.0](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.0) · 22 Dec 2026
-{ .release-head }
-
-160 Mbps option for 4K UHD at 24, 25 and 30p
+The Shading Effect slider and its number follow the dial again on COLOR 1 to 4. Only the display was wrong in v0.42.
 
 </div>
 
