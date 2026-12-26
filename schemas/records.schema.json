@@ -38,7 +38,8 @@
           "type": {"const": "camera"}, "id": {"pattern": "^camera\\."},
           "aliases": {"$ref": "#/$defs/ids"}, "model_codes": {"$ref": "#/$defs/ids"},
           "project_ids": {"$ref": "#/$defs/ids"},
-          "coverage": {"enum": ["initial-review", "discovery-only"]}
+          "coverage": {"enum": ["initial-review", "discovery-only"]},
+          "about": {"$ref": "#/$defs/text"}
         }}
       ], "unevaluatedProperties": false
     },

@@ -6,7 +6,7 @@ Start from what you want the camera to do. The status is the project's own, and 
 
 <div class="filter-bar" data-filter="features" hidden>
 <label>Search<input type="search" data-filter-text placeholder="Feature or project" autocomplete="off"></label>
-<label>Camera<select data-filter-by="camera"><option value="">All</option><option value="CAMEDIA C-2">CAMEDIA C-2</option><option value="CAMEDIA C-720 Ultra Zoom">CAMEDIA C-720 Ultra Zoom</option><option value="E-300">E-300</option><option value="E-500">E-500</option><option value="OM-1">OM-1</option><option value="OM-1 Mark II">OM-1 Mark II</option><option value="OM-3">OM-3</option><option value="OM-5">OM-5</option><option value="OM-5 Mark II">OM-5 Mark II</option><option value="OM-D E-M1">OM-D E-M1</option><option value="OM-D E-M1 Mark II">OM-D E-M1 Mark II</option><option value="OM-D E-M1 Mark III">OM-D E-M1 Mark III</option><option value="OM-D E-M10 (Mark I)">OM-D E-M10 (Mark I)</option><option value="OM-D E-M10 Mark II">OM-D E-M10 Mark II</option><option value="OM-D E-M10 Mark III">OM-D E-M10 Mark III</option><option value="OM-D E-M10 Mark IV">OM-D E-M10 Mark IV</option><option value="OM-D E-M1X">OM-D E-M1X</option><option value="OM-D E-M5">OM-D E-M5</option><option value="OM-D E-M5 Mark II">OM-D E-M5 Mark II</option><option value="OM-D E-M5 Mark III">OM-D E-M5 Mark III</option><option value="PEN E-P1">PEN E-P1</option><option value="PEN E-P2">PEN E-P2</option><option value="PEN E-P3">PEN E-P3</option><option value="PEN E-P5">PEN E-P5</option><option value="PEN E-P7">PEN E-P7</option><option value="PEN E-PL3">PEN E-PL3</option><option value="PEN E-PL8">PEN E-PL8</option><option value="PEN E-PL9">PEN E-PL9</option><option value="PEN E-PM2">PEN E-PM2</option><option value="PEN-F">PEN-F</option><option value="Tough TG-1">Tough TG-1</option><option value="Tough TG-6">Tough TG-6</option><option value="XZ-1">XZ-1</option></select></label>
+<label>Camera<select data-filter-by="camera"><option value="">All</option><option value="Air A01">Air A01</option><option value="CAMEDIA C-2">CAMEDIA C-2</option><option value="CAMEDIA C-720 Ultra Zoom">CAMEDIA C-720 Ultra Zoom</option><option value="E-300">E-300</option><option value="E-500">E-500</option><option value="OM-1">OM-1</option><option value="OM-1 Mark II">OM-1 Mark II</option><option value="OM-3">OM-3</option><option value="OM-5">OM-5</option><option value="OM-5 Mark II">OM-5 Mark II</option><option value="OM-D E-M1">OM-D E-M1</option><option value="OM-D E-M1 Mark II">OM-D E-M1 Mark II</option><option value="OM-D E-M1 Mark III">OM-D E-M1 Mark III</option><option value="OM-D E-M10 (Mark I)">OM-D E-M10 (Mark I)</option><option value="OM-D E-M10 Mark II">OM-D E-M10 Mark II</option><option value="OM-D E-M10 Mark III">OM-D E-M10 Mark III</option><option value="OM-D E-M10 Mark IV">OM-D E-M10 Mark IV</option><option value="OM-D E-M1X">OM-D E-M1X</option><option value="OM-D E-M5">OM-D E-M5</option><option value="OM-D E-M5 Mark II">OM-D E-M5 Mark II</option><option value="OM-D E-M5 Mark III">OM-D E-M5 Mark III</option><option value="PEN E-P1">PEN E-P1</option><option value="PEN E-P2">PEN E-P2</option><option value="PEN E-P3">PEN E-P3</option><option value="PEN E-P5">PEN E-P5</option><option value="PEN E-P7">PEN E-P7</option><option value="PEN E-PL3">PEN E-PL3</option><option value="PEN E-PL8">PEN E-PL8</option><option value="PEN E-PL9">PEN E-PL9</option><option value="PEN E-PM2">PEN E-PM2</option><option value="PEN-F">PEN-F</option><option value="Tough TG-1">Tough TG-1</option><option value="Tough TG-6">Tough TG-6</option><option value="XZ-1">XZ-1</option></select></label>
 <p role="status" data-filter-status></p>
 </div>
 
@@ -94,6 +94,7 @@ Browser and desktop editors, LUTs and Lightroom presets.
 | [Match a look](../projects/om-workspace-control.md#feature-match-a-look) | OM Workspace control | PEN-F | <span class="pill pill-released">Available</span> |
 | [Preset programs](../projects/omkit.md#feature-preset-programs) | OMKit | OM-5 Mark II | <span class="pill pill-released">Available</span> |
 | [Recipes from Nikon and Lightroom files](../projects/olymging-recipe.md#feature-recipes-from-nikon-and-lightroom-files) | Olymging Recipe | OM-D E-M1 Mark II, OM-D E-M5 Mark II | <span class="pill pill-released">Available</span> |
+| [Favourites for PLAY OPC](../projects/air-a01-docs.md#feature-favourites-for-play-opc) | Olympus Air A01 documentation | Air A01 | <span class="pill pill-released">Available</span> |
 | [Image processing bench](../projects/olyom-isp-bench.md#feature-image-processing-bench) | olyom ISP bench | PEN-F | <span class="pill pill-released">Available</span> |
 | [Look pack builder](../projects/om10mi-mods.md#feature-look-pack-builder) | om10mi-mods | OM-D E-M10 (Mark I) | <span class="pill pill-released">Available</span> |
 | [OM Workspace files](../projects/om3-recipe-studio.md#feature-om-workspace-files) | OM-3 Recipe Studio | OM-3 | <span class="pill pill-beta">Beta</span> |
@@ -273,6 +274,7 @@ Peaking, focus distance, depth of field and preset focus.
 | [Manual focus](../projects/exspark.md#feature-manual-focus) | EXSpark | CAMEDIA C-2 | <span class="pill pill-released">Available</span> |
 | [Peaking, zebra and histogram](../projects/fovea-film.md#feature-peaking-zebra-and-histogram) | Fovea-Film | PEN E-PL3 | <span class="pill pill-released">Available</span> |
 | [Lens as focuser](../projects/nina-omcamera.md#feature-lens-as-focuser) | OM camera plug-in for N.I.N.A. | OM-1 Mark II | <span class="pill pill-released">Available</span> |
+| [Focus peaking and grids](../projects/air-m5view.md#feature-focus-peaking-and-grids) | OlympusAir M5View | Air A01 | <span class="pill pill-released">Available</span> |
 | [Film grain and peaking colours](../projects/om10mi-mods.md#feature-film-grain-and-peaking-colours) | om10mi-mods | OM-D E-M10 (Mark I) | <span class="pill pill-released">Available</span> |
 | [Focus peaking and zebra](../projects/pen-ep-mods.md#feature-focus-peaking-and-zebra) | pen-ep-mods | PEN E-P1 | <span class="pill pill-released">Available</span> |
 | [Focus peaking](../projects/epm2mod.md#feature-focus-peaking) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
@@ -386,6 +388,7 @@ Auto ISO limits, spot metering and shutter behaviour.
 | [ISO-Auto up to ISO 25600](../projects/em1-iii-mod-builder.md#feature-iso-auto-up-to-iso-25600) | E-M1 Mark III Mod Builder | OM-D E-M1 Mark III | <span class="pill pill-released">Available</span> |
 | [Manual exposure](../projects/exspark.md#feature-manual-exposure) | EXSpark | CAMEDIA C-2 | <span class="pill pill-released">Available</span> |
 | [RAW photos](../projects/exspark.md#feature-raw-photos) | EXSpark | CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom | <span class="pill pill-released">Available</span> |
+| [Exposure by touch](../projects/air-m5view.md#feature-exposure-by-touch) | OlympusAir M5View | Air A01 | <span class="pill pill-released">Available</span> |
 | [Wider ISO-Auto range](../projects/em1-ii-final-mod.md#feature-wider-iso-auto-range) | em1II-final-mod | OM-D E-M1 Mark II | <span class="pill pill-released">Available</span> |
 | [Focus peaking and zebra](../projects/pen-ep-mods.md#feature-focus-peaking-and-zebra) | pen-ep-mods | PEN E-P1 | <span class="pill pill-released">Available</span> |
 | [Lowest S/S Setting for ISO Auto](../projects/epm2mod.md#feature-lowest-s-s-setting-for-iso-auto) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
@@ -408,6 +411,7 @@ More functions on more buttons.
 
 | Feature | Project | Camera | Status |
 |---|---|---|---|
+| [Shoot from an Android phone](../projects/aira01-apps.md#feature-shoot-from-an-android-phone) | AirA01c and AirA01d | Air A01 | <span class="pill pill-released">Available</span> |
 | [Screenshot button](../projects/caduceus-em5-ii.md#feature-screenshot-button) | Caduceus for E-M5 Mark II | OM-D E-M5 Mark II | <span class="pill pill-released">Available</span> |
 | [Custom Modes C1 to C3](../projects/caduceus-ep7.md#feature-custom-modes-c1-to-c3) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
 | [M-mode dial for manual lenses](../projects/caduceus-ep7.md#feature-m-mode-dial-for-manual-lenses) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
@@ -419,8 +423,11 @@ More functions on more buttons.
 | [Snap focus (Preset MF)](../projects/epm2mod.md#feature-snap-focus-preset-mf) | EPM2Mod | PEN E-PM2 | <span class="pill pill-released">Available</span> |
 | [Live view menu](../projects/exspark.md#feature-live-view-menu) | EXSpark | CAMEDIA C-720 Ultra Zoom | <span class="pill pill-released">Available</span> |
 | [Star ratings](../projects/olymging-recipe.md#feature-star-ratings) | Olymging Recipe | OM-D E-M1 Mark II, OM-D E-M5 Mark II | <span class="pill pill-released">Available</span> |
+| [Exposure by touch](../projects/air-m5view.md#feature-exposure-by-touch) | OlympusAir M5View | Air A01 | <span class="pill pill-released">Available</span> |
+| [Touch viewfinder](../projects/airview.md#feature-touch-viewfinder) | airview | Air A01 | <span class="pill pill-released">Available</span> |
 | [Assignable arrow buttons](../projects/em1-fwmod.md#feature-assignable-arrow-buttons) | em1-fwmod | OM-D E-M1 | <span class="pill pill-released">Available</span> |
 | [More button functions](../projects/em1-ii-final-mod.md#feature-more-button-functions) | em1II-final-mod | OM-D E-M1 Mark II | <span class="pill pill-released">Available</span> |
+| [Phone as a dedicated controller](../projects/olympus-air-home.md#feature-phone-as-a-dedicated-controller) | olympus-air-home | Air A01 | <span class="pill pill-released">Available</span> |
 | [Any function on any button](../projects/db-firmware.md#feature-any-function-on-any-button) | db firmware / om-c-firmware | OM-1, OM-1 Mark II, OM-3, OM-5, OM-5 Mark II, OM-D E-M1X, OM-D E-M1 Mark III, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, PEN E-P7 | <span class="pill pill-beta">Beta</span> |
 | [Flash/drive and AF/metering buttons on the dials](../projects/db-firmware.md#feature-flash-drive-and-af-metering-buttons-on-the-dials) | db firmware / om-c-firmware | OM-5 Mark II, OM-5 | <span class="pill pill-beta">Beta</span> |
 | [Lens correction button](../projects/caduceus-em10-ii.md#feature-lens-correction-button) | Caduceus for E-M10 Mark II | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
@@ -506,6 +513,8 @@ Use the camera from a computer, over USB or Wi-Fi.
 
 | Feature | Project | Camera | Status |
 |---|---|---|---|
+| [Camera upkeep without OA.Central](../projects/aira01-apps.md#feature-camera-upkeep-without-oa-central) | AirA01c and AirA01d | Air A01 | <span class="pill pill-released">Available</span> |
+| [Shoot from an Android phone](../projects/aira01-apps.md#feature-shoot-from-an-android-phone) | AirA01c and AirA01d | Air A01 | <span class="pill pill-released">Available</span> |
 | [Browse, download and delete](../projects/camera-wifi-manager.md#feature-browse-download-and-delete) | Camera WiFi Manager | OM-1 | <span class="pill pill-released">Available</span> |
 | [Connect with the QR code](../projects/camera-wifi-manager.md#feature-connect-with-the-qr-code) | Camera WiFi Manager | OM-1 | <span class="pill pill-released">Available</span> |
 | [E-M1 Mark II support](../projects/omcap.md#feature-e-m1-mark-ii-support) | E-M1 Capture (omcap) | OM-D E-M1 Mark II | <span class="pill pill-released">Available</span> |
@@ -526,6 +535,8 @@ Use the camera from a computer, over USB or Wi-Fi.
 | [Remote shooting](../projects/omlight.md#feature-remote-shooting) | OMLight | OM-D E-M5 Mark II | <span class="pill pill-released">Available</span> |
 | [Browse, download and delete](../projects/oly-imageshare.md#feature-browse-download-and-delete) | Oly ImageShare | OM-D E-M10 Mark IV, OM-D E-M10 Mark II | <span class="pill pill-released">Available</span> |
 | [Remote control with live view](../projects/oly-remote.md#feature-remote-control-with-live-view) | Oly Remote | Not stated | <span class="pill pill-released">Available</span> |
+| [Favourites for PLAY OPC](../projects/air-a01-docs.md#feature-favourites-for-play-opc) | Olympus Air A01 documentation | Air A01 | <span class="pill pill-released">Available</span> |
+| [Live view on a gadget](../projects/air-m5view.md#feature-live-view-on-a-gadget) | OlympusAir M5View | Air A01 | <span class="pill pill-released">Available</span> |
 | [DNG from EXSpark RAW](../projects/rawspark.md#feature-dng-from-exspark-raw) | RAWSpark | CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom | <span class="pill pill-released">Available</span> |
 | [Remote control with live view](../projects/shutterlink.md#feature-remote-control-with-live-view) | Shutterlink | PEN-F | <span class="pill pill-released">Available</span> |
 | [GPS data when you plug in](../projects/toughfix.md#feature-gps-data-when-you-plug-in) | ToughFix | Tough TG-6, Tough TG-1 | <span class="pill pill-released">Available</span> |
@@ -533,6 +544,7 @@ Use the camera from a computer, over USB or Wi-Fi.
 | [USB tethering](../projects/db-link.md#feature-usb-tethering) | db link | OM-1 | <span class="pill pill-released">Available</span> |
 | [Wi-Fi remote and transfer](../projects/db-link.md#feature-wi-fi-remote-and-transfer) | db link | OM-1 | <span class="pill pill-released">Available</span> |
 | [Battery voltage over USB](../projects/em1-fwmod.md#feature-battery-voltage-over-usb) | em1-fwmod | OM-D E-M1 | <span class="pill pill-released">Available</span> |
+| [Phone as a dedicated controller](../projects/olympus-air-home.md#feature-phone-as-a-dedicated-controller) | olympus-air-home | Air A01 | <span class="pill pill-released">Available</span> |
 | [Live view and control](../projects/olympus-wifi.md#feature-live-view-and-control) | olympus-wifi | Not stated | <span class="pill pill-released">Available</span> |
 | [Photo download](../projects/olympus-wifi.md#feature-photo-download) | olympus-wifi | Not stated | <span class="pill pill-released">Available</span> |
 | [Buttons, dials and menus from the PC](../projects/om-usb.md#feature-buttons-dials-and-menus-from-the-pc) | om-usb | PEN E-P7 | <span class="pill pill-released">Available</span> |
@@ -583,6 +595,9 @@ What the display shows and how the menus look.
 | [Live view menu](../projects/exspark.md#feature-live-view-menu) | EXSpark | CAMEDIA C-720 Ultra Zoom | <span class="pill pill-released">Available</span> |
 | [Lua scripts](../projects/exspark.md#feature-lua-scripts) | EXSpark | CAMEDIA C-2 | <span class="pill pill-released">Available</span> |
 | [Peaking, zebra and histogram](../projects/fovea-film.md#feature-peaking-zebra-and-histogram) | Fovea-Film | PEN E-PL3 | <span class="pill pill-released">Available</span> |
+| [Focus peaking and grids](../projects/air-m5view.md#feature-focus-peaking-and-grids) | OlympusAir M5View | Air A01 | <span class="pill pill-released">Available</span> |
+| [Live view on a gadget](../projects/air-m5view.md#feature-live-view-on-a-gadget) | OlympusAir M5View | Air A01 | <span class="pill pill-released">Available</span> |
+| [Touch viewfinder](../projects/airview.md#feature-touch-viewfinder) | airview | Air A01 | <span class="pill pill-released">Available</span> |
 | [Range select in playback](../projects/em1-ii-final-mod.md#feature-range-select-in-playback) | em1II-final-mod | OM-D E-M1 Mark II | <span class="pill pill-released">Available</span> |
 | [Level gauge](../projects/epm2mod.md#feature-level-gauge) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
 | [Light Box](../projects/epm2mod.md#feature-light-box) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |

@@ -2,9 +2,37 @@
 
 # Apps for your camera
 
-Remote control, photo transfer and recipe programs from the community. They work with the official firmware, so there is nothing to install on the camera. The cameras named are the ones each project tested or was made for.
+Remote control, photo transfer and recipe programs from the community. They run outside the camera and do not replace its firmware, so there is nothing to install on the camera. The cameras named are the ones each project tested or was made for.
 
 <div class="project-grid" markdown="1">
+
+<div class="project-card" data-filter-item data-camera="Air A01" markdown="1">
+
+[AirA01c and AirA01d](../projects/aira01-apps.md){ .card-title }
+
+Phone apps that keep the Air A01 usable.
+
+For: Air A01
+{ .card-cameras }
+
+Tool
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="Air A01" markdown="1">
+
+[airview](../projects/airview.md){ .card-title }
+
+A round touch viewfinder with full exposure control.
+
+For: Air A01
+{ .card-cameras }
+
+Tool
+{ .card-meta }
+
+</div>
 
 <div class="project-card" data-filter-item data-camera="OM-1" markdown="1">
 
@@ -87,6 +115,34 @@ Latest: v1.0-build25, 20 Dec 2026
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="Air A01" markdown="1">
+
+[Olympus Air A01 documentation](../projects/air-a01-docs.md){ .card-title }
+
+Every Air A01 setting in one place.
+
+For: Air A01
+{ .card-cameras }
+
+Tool
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="Air A01" markdown="1">
+
+[olympus-air-home](../projects/olympus-air-home.md){ .card-title }
+
+Unlock the phone and the camera wakes up.
+
+For: Air A01
+{ .card-cameras }
+
+Tool
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="" markdown="1">
 
 [olympus-wifi](../projects/olympus-wifi.md){ .card-title }
@@ -94,6 +150,20 @@ Latest: v1.0-build25, 20 Dec 2026
 Olympus Wi-Fi from the command line on Linux, Mac and Windows.
 
 Latest: v1.0.2, 10 Nov 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="Air A01" markdown="1">
+
+[OlympusAir M5View](../projects/air-m5view.md){ .card-title }
+
+A pocket viewfinder for a camera that has none.
+
+For: Air A01
+{ .card-cameras }
+
+Tool
 { .card-meta }
 
 </div>

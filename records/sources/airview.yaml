@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.airview.readme
+  title: airview overview and build
+  summary: Parts, features, build steps and Wi-Fi setup.
+  source_kind: github-file
+  repo_id: repo.stanelie-airview
+  path: README.md
+  commit: a895c0ac072dec0471d717961c634317b8b72343
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.airview.notes
+  title: Air A01 behaviour notes
+  summary: Measured timings, mode resets and property names on a real camera.
+  source_kind: github-file
+  repo_id: repo.stanelie-airview
+  path: CAMERA_NOTES.md
+  commit: a895c0ac072dec0471d717961c634317b8b72343
+  last_reviewed: '2026-12-26'

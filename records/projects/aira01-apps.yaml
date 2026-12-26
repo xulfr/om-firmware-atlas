@@ -1,0 +1,52 @@
+schema_version: 1
+records:
+- type: project
+  id: project.aira01-apps
+  title: AirA01c and AirA01d
+  summary: 'Two Android apps for the Olympus Air A01: one to shoot with, one to look after the camera.'
+  source_refs:
+  - source.aira01-apps.shoot
+  - source.aira01-apps.care
+  - source.aira01-apps.code
+  topics:
+  - interfaces
+  - capture
+  - tooling
+  last_reviewed: '2026-12-26'
+  url: https://github.com/MRSa/AirA01d
+  kind: tool
+  camera_ids:
+  - camera.air-a01
+  contribution_home: https://github.com/MRSa/AirA01d/issues
+  related_projects:
+  - project.olympus-air-home
+  - project.air-m5view
+  status_summary: Both guides link to Google Play. The shooting app was still being developed on 2026-10-25, and its guide
+    lists version 1.6.1. The author's older AirA01a and AirA01b use the Olympus software kit.
+  tagline: Phone apps that keep the Air A01 usable.
+  description:
+  - AirA01d shows live view, takes photos, changes settings and copies pictures to the phone.
+  - AirA01c takes over jobs from OA.Central, the Olympus app that is no longer offered. It turns the camera on over Bluetooth,
+    sets the clock, formats the card and runs pixel mapping. Its guide is in Japanese.
+  - Both work with the official firmware. AirA01c can erase every picture on the card, so copy your photos first.
+  maintainers:
+  - label: MRSa
+    url: https://github.com/MRSa
+  features:
+  - name: Shoot from an Android phone
+    summary: Live view, touch focus, exposure, RAW and zoom, then copy the pictures.
+    camera_ids:
+    - camera.air-a01
+    status: released
+    themes:
+    - computer
+    - controls
+    source_ref: source.aira01-apps.shoot
+  - name: Camera upkeep without OA.Central
+    summary: Bluetooth power-on, clock, card format, pixel mapping and level adjustment.
+    camera_ids:
+    - camera.air-a01
+    status: released
+    themes:
+    - computer
+    source_ref: source.aira01-apps.care

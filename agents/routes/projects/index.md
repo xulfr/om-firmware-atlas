@@ -6,6 +6,10 @@ Open only the matching route.
 
 | Route | Scope |
 |---|---|
+| [Olympus Air A01 documentation](air-a01-docs.md) | A settings reference for the Olympus Air A01 and a builder for PLAY OPC favourites. |
+| [OlympusAir M5View](air-m5view.md) | Turns a small M5Stack gadget into a live viewfinder and remote for the Olympus Air A01. |
+| [AirA01c and AirA01d](aira01-apps.md) | Two Android apps for the Olympus Air A01: one to shoot with, one to look after the camera. |
+| [airview](airview.md) | An electronic viewfinder for the Olympus Air A01, built on a Waveshare round touch display. |
 | [Asclepius](asclepius.md) | Adds 15 film looks and in-camera controls for them to the E-PL8 on 1.1, built on your computer from your own firmware file. |
 | [CadOS](cados.md) | Focus peaking, warmer white balance, two more white balance slots and Panasonic aperture rings for the original E-M5 on 2.3. |
 | [Caduceus for E-M1 Mark II](caduceus-em1-ii.md) | Film looks from the SD card, 65:24 and 21:9 shapes, and longer movies for the E-M1 Mark II on 3.7. |
@@ -63,6 +67,7 @@ Open only the matching route.
 | [Oly ImageShare](oly-imageshare.md) | A small open-source Android app that browses, downloads and deletes photos on Wi-Fi Olympus and OM SYSTEM cameras. |
 | [Oly Remote](oly-remote.md) | An open source Android remote with live view and full exposure control for cameras with Wi-Fi. No ads, no account. |
 | [Olymging Recipe](olymging-recipe.md) | Nikon recipes and Lightroom presets as in-camera looks, with film grain and star ratings, for the E-M1 Mark II, E-M5 Mark II and E-M10 Mark II. |
+| [olympus-air-home](olympus-air-home.md) | An Android home screen that turns a spare phone into a dedicated Olympus Air A01 controller. |
 | [olympus-wifi](olympus-wifi.md) | Python tools for Olympus cameras with Wi-Fi: download photos, watch live view, take pictures and set the clock. |
 | [olyom ISP bench](olyom-isp-bench.md) | A browser page that shows how the PEN-F and close relatives turn RAW data into a picture, step by step, mainly for sharpening. |
 | [OM-Emu](om-emu.md) | Firmware lab, model ports, traces and patch overlays. |

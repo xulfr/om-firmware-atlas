@@ -7,7 +7,7 @@ from html import escape
 from atlas_core import GENERATED, TRAIT_CATEGORIES, link, reference_status, slug
 from atlas_markup import (CAMERA_LINES, MOD_KINDS, REFERENCE_STATUS, asset_link, camera_finder, camera_line, camera_names,
                           camera_note, camera_picture, cell, draft_pill, feature_anchor, filter_bar, firmware_anchor,
-                          firmware_note, install_details, install_guide, installs, label, latest_release, menu_screen,
+                          firmware_note, install_details, install_guide, installs, is_app, label, latest_release, menu_screen,
                           nice_date, observation_heading, page_link, picture_markdown, pill, plural, project_group,
                           project_target, record_link, ref_status_cell, release_limit, release_line, release_name, result_mark,
                           release_notices, releases_path, report_link, risk_note, short_name, testing_requests,
@@ -155,6 +155,17 @@ def waiting_entry(origin, records, camera, project):
     return text + "\n\n"
 
 
+def camera_apps(records, camera):
+    return [records[p] for p in camera["project_ids"] if is_app(records[p])]
+
+
+def app_list(origin, camera, apps):
+    if not apps:
+        return ""
+    return ("\n## Apps for this camera { #apps }\n\nThese run on your phone, computer or another device. They do not replace the camera's firmware.\n\n"
+            + "".join(f"- **[{cell(p['title'])}]({project_target(origin, p, camera['id'])}).** {p['summary']}\n" for p in apps))
+
+
 def install_view(catalogue, origin, camera, observations):
     records, camera_id = catalogue.records, camera["id"]
     mods = camera_mods(records, camera)
@@ -162,6 +173,7 @@ def install_view(catalogue, origin, camera, observations):
     usable = [(p, r) for p, r in released if not release_limit(r, camera_id)]
     waiting = [p for p in mods if not latest_release(p, camera_id)]
     highlights = research_highlights(origin, camera, mods, records)
+    apps = camera_apps(records, camera)
     text = ""
     if len(mods) > 1:
         jumps = [f"[{cell(p['title'])}](#{slug(p['id'])})" for p, _ in released]
@@ -173,14 +185,15 @@ def install_view(catalogue, origin, camera, observations):
         text += risk_note(origin) + "\n" + camera_check(catalogue, origin, camera, builds)
     if not released:
         text += "No firmware release is published for this camera yet."
-        nearest = "#in-development" if mods else "#research-highlights" if highlights else ""
-        text += f" [See what is being worked on]({nearest}).\n" if nearest else (
+        nearest = "#in-development" if mods else "#research-highlights" if highlights else "#apps" if apps else ""
+        invitation = "See the apps you can use" if nearest == "#apps" else "See what is being worked on"
+        text += f" [{invitation}]({nearest}).\n" if nearest else (
             " [See what is known about its firmware](#research).\n")
     for project, release in released:
         text += released_panel(origin, camera, project, release, observations, records)
     if waiting:
         text += "\n## In development { #in-development }\n\n" + "".join(waiting_entry(origin, records, camera, p) for p in waiting)
-    text += highlights
+    text += highlights + app_list(origin, camera, apps)
     text += "\n## Going back, and getting help { #help }\n\n"
     text += (f"- [Go back to stock]({link(origin, 'docs/going-back.md')}), or read what to do "
              f"[if the camera will not start]({link(origin, 'docs/going-back.md')}#if-the-camera-will-not-start).\n"
@@ -296,6 +309,8 @@ def camera_page(catalogue, camera):
     text = GENERATED + f"# {camera['title']}\n\n"
     if camera["model_codes"]:
         text += f"Model {', '.join(camera['model_codes'])}\n{{ .camera-id }}\n\n"
+    if camera.get("about"):
+        text += f"{camera['about']}\n\n"
     text += "[Install a mod](#install) [Research](#research)\n{ .view-switch }\n\n"
     text += '<section class="camera-view" id="install" data-view markdown="1">\n\n'
     text += install_view(catalogue, origin, camera, observations).rstrip() + "\n\n</section>\n\n"
@@ -315,10 +330,11 @@ def camera_index(catalogue):
             continue
         text += f"## {line}\n\n" + '<div class="camera-grid" markdown="1">\n\n'
         for row in members:
-            mods = camera_mods(records, row)
+            mods, apps = camera_mods(records, row), camera_apps(records, row)
             releases = [r for p in mods if (r := latest_release(p, row["id"]))]
             meta = [plural(len(mods), "mod or port", "mods or ports")
-                    + (f", {len(releases)} with a release" if releases else ", none released yet") if mods else "No mods yet, research only"]
+                    + (f", {len(releases)} with a release" if releases else ", none released yet") if mods
+                    else f"No mods yet, {plural(len(apps), 'app', 'apps')}" if apps else "No mods yet, research only"]
             meta += [f"{release_name(r)}: {limit}" for r in releases if (limit := release_limit(r, row["id"]))]
             text += '<div class="camera-card" markdown="1">\n\n'
             text += f"[{cell(short_name(row['title']))}]({link(path, view_path(row))}){{ .card-title }}\n\n"

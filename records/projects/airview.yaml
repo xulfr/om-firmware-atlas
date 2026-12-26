@@ -1,0 +1,43 @@
+schema_version: 1
+records:
+- type: project
+  id: project.airview
+  title: airview
+  summary: An electronic viewfinder for the Olympus Air A01, built on a Waveshare round touch display.
+  source_refs:
+  - source.airview.readme
+  - source.airview.notes
+  topics:
+  - interfaces
+  - capture
+  - tooling
+  last_reviewed: '2026-12-26'
+  url: https://github.com/stanelie/airview
+  kind: tool
+  camera_ids:
+  - camera.air-a01
+  contribution_home: https://github.com/stanelie/airview/issues
+  related_projects:
+  - project.air-m5view
+  - project.aira01-apps
+  status_summary: The author built and measured it with a real Air A01. The newest commit is from 2026-08-25. There is no
+    ready-made file, so you build it yourself.
+  tagline: A round touch viewfinder with full exposure control.
+  description:
+  - It shows live view at about ten frames a second on a ready-made display board, with the shooting settings on top.
+  - Its notes record how the camera behaves beyond the official documents, for example that leaving playback puts it back
+    in iAuto. They are useful to anyone writing software for this camera.
+  - It works over the camera's own Wi-Fi and does not touch the camera's firmware.
+  maintainers:
+  - label: stanelie
+    url: https://github.com/stanelie
+  features:
+  - name: Touch viewfinder
+    summary: Tap to focus, and set mode, shutter speed, aperture, ISO, exposure compensation and white balance.
+    camera_ids:
+    - camera.air-a01
+    status: released
+    themes:
+    - screens
+    - controls
+    source_ref: source.airview.readme

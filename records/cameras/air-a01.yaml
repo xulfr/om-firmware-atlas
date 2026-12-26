@@ -1,0 +1,28 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.air-a01
+  title: Olympus Air A01
+  summary: A lens-shaped Micro Four Thirds camera from 2015 with no screen of its own. It takes normal interchangeable lenses,
+    and you see the picture on a phone over Wi-Fi. Olympus stopped selling it in 2018, and owners now write its apps.
+  source_refs:
+  - source.aira01-apps.shoot
+  - source.aira01-apps.care
+  topics: []
+  last_reviewed: '2026-12-26'
+  aliases:
+  - Air A01
+  - AIR A01
+  - Olympus Air
+  - AIR-A01
+  model_codes: []
+  project_ids:
+  - project.aira01-apps
+  - project.air-m5view
+  - project.airview
+  - project.olympus-air-home
+  - project.air-a01-docs
+  coverage: initial-review
+  about: A digital camera shaped like a lens, sold by Olympus from 2015 to 2018. It takes interchangeable Micro Four Thirds
+    lenses and has a shutter button, but no screen or viewfinder. You see the picture and change settings on a phone over
+    Wi-Fi.

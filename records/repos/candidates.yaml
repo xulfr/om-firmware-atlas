@@ -216,81 +216,6 @@ records:
     level: not-applicable
     basis: Web app
 - type: repo
-  id: repo.57-techsolutions-olympus-air-a01-m5view
-  full_name: 57-TechSolutions/Olympus-Air-A01-M5View
-  listing: candidate
-  project_ids: []
-  licences:
-  - covers: repository
-    spdx: MIT
-  screening:
-    files: null
-    releases: null
-    checked_on: '2026-12-26'
-    basis: No update image among the tracked file names. Release attachments were not opened.
-  found:
-    date: '2026-12-26'
-    via: GitHub search
-  about: A pocket live viewfinder and remote for the Air A01, on an M5StickS3.
-  audience:
-  - owners
-  likely_cameras: []
-  next_step: 'Reviewed 2026-12-26: the Atlas has no Air A01 page. Add the Air A01 projects together if the owner wants
-    that camera covered.'
-  last_commit: '2026-11-21'
-  test_claim:
-    level: not-stated
-    basis: README says heavy active development
-- type: repo
-  id: repo.57-techsolutions-olympus-air-a01-m5view-stopwatch
-  full_name: 57-TechSolutions/Olympus-Air-A01-M5View-Stopwatch
-  listing: candidate
-  project_ids: []
-  licences:
-  - covers: repository
-    spdx: MIT
-  screening:
-    files: null
-    releases: null
-    checked_on: '2026-12-26'
-    basis: No update image among the tracked file names. Release attachments were not opened.
-  found:
-    date: '2026-12-26'
-    via: GitHub search
-  about: A viewfinder and gesture remote for the Air A01, on an M5Stack StopWatch.
-  audience:
-  - owners
-  likely_cameras: []
-  next_step: 'Reviewed 2026-12-26: waits with the other Air A01 projects.'
-  last_commit: '2026-12-15'
-  test_claim:
-    level: not-stated
-    basis: No test statement found
-- type: repo
-  id: repo.haoling-olympus-air-home
-  full_name: haoling/olympus-air-home
-  listing: candidate
-  project_ids: []
-  licences: []
-  screening:
-    files: null
-    releases: null
-    checked_on: '2026-12-26'
-    basis: No update image among the tracked file names. Release attachments were not opened.
-  found:
-    date: '2026-12-26'
-    via: GitHub search
-  about: An Android home app for the Air A01, with Bluetooth power-on, and notes on its commands. In Japanese.
-  audience:
-  - owners
-  - developers
-  likely_cameras: []
-  next_step: 'Reviewed 2026-12-26: waits with the other Air A01 projects.'
-  last_commit: '2026-11-30'
-  test_claim:
-    level: not-stated
-    basis: No test statement read
-- type: repo
   id: repo.andthepickles-mn10300-ida-9
   full_name: AndThePickles/MN10300-IDA-9
   listing: declined
@@ -441,3 +366,99 @@ records:
   test_claim:
     level: not-applicable
     basis: One small branch
+- type: repo
+  id: repo.mrsa-aira01a
+  full_name: MRSa/AirA01a
+  listing: declined
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: An Android camera app for the Air A01, laid out for landscape. In Japanese.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.air-a01
+  next_step: 'Reviewed 2026-12-26: the same author''s newer AirA01d is listed instead.'
+  last_commit: '2026-08-12'
+  test_claim:
+    level: not-stated
+    basis: No test statement read
+- type: repo
+  id: repo.mrsa-aira01b
+  full_name: MRSa/AirA01b
+  listing: declined
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: An Android camera app for the Air A01, laid out for portrait. In Japanese.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.air-a01
+  next_step: 'Reviewed 2026-12-26: the same author''s newer AirA01d is listed instead.'
+  last_commit: '2026-08-12'
+  test_claim:
+    level: not-stated
+    basis: No test statement read
+- type: repo
+  id: repo.joemcmanus-a01
+  full_name: joemcmanus/a01
+  listing: declined
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: Python scripts that take, list and download Air A01 photos.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.air-a01
+  next_step: 'Reviewed 2026-12-26: unchanged since January 2017; newer projects cover the same commands.'
+  last_commit: '2017-01-10'
+  test_claim:
+    level: not-stated
+    basis: No test statement read
+- type: repo
+  id: repo.hblasins-olympusair
+  full_name: hblasins/OlympusAir
+  listing: declined
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-26'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-26'
+    via: GitHub search
+  about: A Python library for the Air A01.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.air-a01
+  next_step: 'Reviewed 2026-12-26: unchanged since September 2016; newer projects cover the same commands.'
+  last_commit: '2016-09-10'
+  test_claim:
+    level: not-stated
+    basis: No test statement read

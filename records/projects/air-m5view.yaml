@@ -1,0 +1,64 @@
+schema_version: 1
+records:
+- type: project
+  id: project.air-m5view
+  title: OlympusAir M5View
+  summary: Turns a small M5Stack gadget into a live viewfinder and remote for the Olympus Air A01.
+  source_refs:
+  - source.air-m5view.stick
+  - source.air-m5view.stopwatch
+  - source.air-m5view.stopwatch-code
+  topics:
+  - interfaces
+  - capture
+  - tooling
+  last_reviewed: '2026-12-26'
+  url: https://github.com/57-TechSolutions/Olympus-Air-A01-M5View-Stopwatch
+  kind: tool
+  camera_ids:
+  - camera.air-a01
+  contribution_home: https://github.com/57-TechSolutions/Olympus-Air-A01-M5View-Stopwatch/issues
+  related_projects:
+  - project.airview
+  - project.aira01-apps
+  status_summary: Two versions, both without numbered releases. The one for the StopWatch is from 2026-12-15. The older
+    one for the M5StickS3 is from 2026-11-21, and its author calls it heavily developed and says Bluetooth wake does not
+    work yet.
+  tagline: A pocket viewfinder for a camera that has none.
+  description:
+  - There is one version for the M5Stack StopWatch, with a round touch screen, and one for the smaller M5StickS3, with two
+    buttons. You buy the gadget and load the program with the free Arduino software.
+  - It works over the camera's own Wi-Fi and does not touch the camera's firmware.
+  - To set its clock, the StopWatch version can take one small photo when it connects and then delete it from the card.
+    You can turn Sync Shot off in its settings.
+  maintainers:
+  - label: 57-TechSolutions
+    url: https://github.com/57-TechSolutions
+  features:
+  - name: Live view on a gadget
+    summary: See the picture, focus and shoot without a phone.
+    camera_ids:
+    - camera.air-a01
+    status: released
+    themes:
+    - screens
+    - computer
+    source_ref: source.air-m5view.stopwatch
+  - name: Focus peaking and grids
+    summary: Coloured edges show what is sharp, with five framing guides.
+    camera_ids:
+    - camera.air-a01
+    status: released
+    themes:
+    - focus-aids
+    - screens
+    source_ref: source.air-m5view.stopwatch
+  - name: Exposure by touch
+    summary: Drag from a corner of the StopWatch screen to set shutter speed, aperture, ISO or exposure compensation.
+    camera_ids:
+    - camera.air-a01
+    status: released
+    themes:
+    - controls
+    - exposure
+    source_ref: source.air-m5view.stopwatch

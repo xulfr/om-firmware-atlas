@@ -14,6 +14,8 @@ Choose your exact model to see what you can install, and what is known about its
 
 <div class="finder-results" markdown="1">
 
+[Air A01](air-a01.md){ data-names="Olympus Air A01|Air A01|AIR A01|Olympus Air|AIR-A01" }
+
 [CAMEDIA C-2 · SR973](c2.md){ data-names="Olympus CAMEDIA C-2|C-2|CAMEDIA C-2|D-230|BRIO D-230|C-2/D-230|SR973" }
 
 [CAMEDIA C-720 Ultra Zoom · E003](c720uz.md){ data-names="Olympus CAMEDIA C-720 Ultra Zoom|C-720|C-720 Ultra Zoom|C-720UZ|C720UZ|CAMEDIA C-720 Ultra Zoom|E003" }
@@ -477,7 +479,7 @@ E133
 
 E133: two research projects for firmware 1.1. One of them found that its camera refuses updates from an SD card, so nothing can be installed yet.
 
-No mods yet, research only
+No mods yet, 1 app
 { .card-meta }
 
 </div>
@@ -515,6 +517,17 @@ E122: foundational HSL research; exact internal build identity matters.
 ## Other
 
 <div class="camera-grid" markdown="1">
+
+<div class="camera-card" markdown="1">
+
+[Air A01](air-a01.md){ .card-title }
+
+A lens-shaped Micro Four Thirds camera from 2015 with no screen of its own. It takes normal interchangeable lenses, and you see the picture on a phone over Wi-Fi. Olympus stopped selling it in 2018, and owners now write its apps.
+
+No mods yet, 5 apps
+{ .card-meta }
+
+</div>
 
 <div class="camera-card" markdown="1">
 
@@ -620,7 +633,7 @@ No mods yet, research only
 
 A 2012 waterproof compact, with a Linux app that replaces its discontinued GPS assistance updates.
 
-No mods yet, research only
+No mods yet, 1 app
 { .card-meta }
 
 </div>
@@ -631,7 +644,7 @@ No mods yet, research only
 
 A 2019 waterproof compact, with a Linux app that loads fresh GPS assistance data.
 
-No mods yet, research only
+No mods yet, 1 app
 { .card-meta }
 
 </div>

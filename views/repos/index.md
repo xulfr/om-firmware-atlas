@@ -8,6 +8,8 @@ The GitHub repositories behind the Atlas. A listing is not an endorsement or a r
 
 | Repository | Projects | Licence |
 |---|---|---|
+| [57-TechSolutions/Olympus-Air-A01-M5View](https://github.com/57-TechSolutions/Olympus-Air-A01-M5View) | [OlympusAir M5View](../projects/air-m5view.md) | MIT |
+| [57-TechSolutions/Olympus-Air-A01-M5View-Stopwatch](https://github.com/57-TechSolutions/Olympus-Air-A01-M5View-Stopwatch) | [OlympusAir M5View](../projects/air-m5view.md) | MIT |
 | [aabramovsky/om5-ii-jp-english-research](https://github.com/aabramovsky/om5-ii-jp-english-research) | [OM-5 Mark II JP English research](../projects/om5-ii-jp-english.md) | Apache-2.0 |
 | [abalakov/em12-firmware](https://github.com/abalakov/em12-firmware) | [EM12 Firmware](../projects/em12-firmware.md) | None stated |
 | [aceeedev/om-viewer](https://github.com/aceeedev/om-viewer) | [OM Recipe Viewer](../projects/om-recipe-viewer.md) | MIT |
@@ -51,6 +53,7 @@ The GitHub repositories behind the Atlas. A listing is not an endorsement or a r
 | [fishcu/oly_fw_analysis](https://github.com/fishcu/oly_fw_analysis) | [Olympus firmware research](../projects/oly-fw-analysis.md) | Apache-2.0 |
 | [flatpanda/om-emu](https://github.com/flatpanda/om-emu) | [OM-Emu](../projects/om-emu.md) | MIT |
 | [gguram/Olymging_Recipe](https://github.com/gguram/Olymging_Recipe) | [Olymging Recipe](../projects/olymging-recipe.md) | Apache-2.0 |
+| [haoling/olympus-air-home](https://github.com/haoling/olympus-air-home) | [olympus-air-home](../projects/olympus-air-home.md) | None stated |
 | [harshmandan/em5ii-fw](https://github.com/harshmandan/em5ii-fw) | [E-M5 Mark II colour research](../projects/em5ii-fw.md) | None stated |
 | [hessius/Caduceus-EM10IV](https://github.com/hessius/Caduceus-EM10IV) | [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md) | Apache-2.0 |
 | [hexonMD/om5-usb-tether](https://github.com/hexonMD/om5-usb-tether) | [OM-5 USB tethering](../projects/om5-usb-tether.md) | MIT |
@@ -68,6 +71,7 @@ The GitHub repositories behind the Atlas. A listing is not an endorsement or a r
 | [jinl1874/em12-firmware](https://github.com/jinl1874/em12-firmware) | [EM12 Firmware](../projects/em12-firmware.md) | None stated |
 | [joergmlpts/olympus-wifi](https://github.com/joergmlpts/olympus-wifi) | [olympus-wifi](../projects/olympus-wifi.md) | MIT |
 | [JuiceLee999/caduceus-epl9](https://github.com/JuiceLee999/caduceus-epl9) | [Caduceus for E-PL9](../projects/caduceus-epl9.md) | Apache-2.0 |
+| [justindisney/OlympusAirA01_Docs](https://github.com/justindisney/OlympusAirA01_Docs) | [Olympus Air A01 documentation](../projects/air-a01-docs.md) | None stated |
 | [KingArthur10/Olympus_E-500](https://github.com/KingArthur10/Olympus_E-500) | [E-500 bracketing mod](../projects/e500-firmware-mods.md) | MIT |
 | [kingoflolz/om-startrack](https://github.com/kingoflolz/om-startrack) | [OM Startrack](../projects/om-startrack.md) | Apache-2.0 |
 | [Knix6593/om-firmware-index](https://github.com/Knix6593/om-firmware-index) | [OM Firmware Index](../projects/om-firmware-index.md) | None stated |
@@ -82,6 +86,9 @@ The GitHub repositories behind the Atlas. A listing is not an endorsement or a r
 | [meukmachine/em10_mk1](https://github.com/meukmachine/em10_mk1) | [E-M10 Mark I documentation](../projects/em10-mk1-docs.md) | None stated |
 | [MrJoshMurray/ep1-film-mod](https://github.com/MrJoshMurray/ep1-film-mod) | [E-P1 Film Simulation Mod](../projects/ep1-film-mod.md) | MIT |
 | [MrJoshMurray/ep1-no-ibis-mod](https://github.com/MrJoshMurray/ep1-no-ibis-mod) | [E-P1 no-IBIS mod](../projects/ep1-no-ibis-mod.md) | MIT |
+| [MRSa/AirA01c](https://github.com/MRSa/AirA01c) | [AirA01c and AirA01d](../projects/aira01-apps.md) | None stated |
+| [MRSa/AirA01d](https://github.com/MRSa/AirA01d) | [AirA01c and AirA01d](../projects/aira01-apps.md) | None stated |
+| [MRSa/GokigenOSDN_documents](https://github.com/MRSa/GokigenOSDN_documents) | [AirA01c and AirA01d](../projects/aira01-apps.md) | None stated |
 | [muen-labs/em1-2-firmware-hack](https://github.com/muen-labs/em1-2-firmware-hack) | [E-M1 Mark II firmware hack](../projects/em1-ii-firmware-hack.md) | None stated |
 | [myxro/Olympus-E-PL8-firmware-modifying](https://github.com/myxro/Olympus-E-PL8-firmware-modifying) | [E-PL8 film simulations](../projects/epl8-film-simulations.md) | Apache-2.0 |
 | [n0p/om-tether](https://github.com/n0p/om-tether) | [omtether for Linux](../projects/om-tether-linux.md) | MIT |
@@ -109,6 +116,7 @@ The GitHub repositories behind the Atlas. A listing is not an endorsement or a r
 | [skykery/em5-shutter-fix](https://github.com/skykery/em5-shutter-fix) | [E-M5 shutter fault fix](../projects/em5-shutter-fix.md) | None stated |
 | [SmilingChaosCloud/olyom-isp-bench](https://github.com/SmilingChaosCloud/olyom-isp-bench) | [olyom ISP bench](../projects/olyom-isp-bench.md) | GPL-3.0 |
 | [snipsengineering/om-emu-stylus1](https://github.com/snipsengineering/om-emu-stylus1) | [OM-Emu](../projects/om-emu.md) | MIT |
+| [stanelie/airview](https://github.com/stanelie/airview) | [airview](../projects/airview.md) | None stated |
 | [superhighfives/mark-one](https://github.com/superhighfives/mark-one) | [Mark One](../projects/mark-one.md) | MIT |
 | [sympho-ru/olympus-e-pl3-research](https://github.com/sympho-ru/olympus-e-pl3-research) | [E-PL3 firmware research](../projects/epl3-research.md) | Apache-2.0 |
 | [tadejs/caduceus-om5](https://github.com/tadejs/caduceus-om5) | [Caduceus port for the original OM-5 (tadejs)](../projects/caduceus-om5-tadejs.md) | Apache-2.0 |
@@ -128,10 +136,7 @@ These were found by searching and only screened. Nobody has checked their claims
 
 | Repository | What it is | Cameras | Tested |
 |---|---|---|---|
-| [57-TechSolutions/Olympus-Air-A01-M5View](https://github.com/57-TechSolutions/Olympus-Air-A01-M5View) | A pocket live viewfinder and remote for the Air A01, on an M5StickS3. | Not specific | No test stated |
-| [57-TechSolutions/Olympus-Air-A01-M5View-Stopwatch](https://github.com/57-TechSolutions/Olympus-Air-A01-M5View-Stopwatch) | A viewfinder and gesture remote for the Air A01, on an M5Stack StopWatch. | Not specific | No test stated |
 | [Don-Tat/om-cine](https://github.com/Don-Tat/om-cine) | Video-focused OM-3 fork: colour profiles, HEVC and monitoring tools. | OM-3 | Tested in an emulator only, says the author |
-| [haoling/olympus-air-home](https://github.com/haoling/olympus-air-home) | An Android home app for the Air A01, with Bluetooth power-on, and notes on its commands. In Japanese. | Not specific | No test stated |
 | [Ldsc2002/Caduceus-LookLab-Community](https://github.com/Ldsc2002/Caduceus-LookLab-Community) | A web app for sharing Caduceus looks between the OM-3 and E-P7. | OM-3, PEN E-P7 | Notes or tools, nothing to install |
 | [ReverProo/ep7-four-films](https://github.com/ReverProo/ep7-four-films) | Four film presets for an E-P7 that runs Caduceus, with an offline look editor and an experimental firmware change. In Chinese. | PEN E-P7 | Not tested, says the author |
 | [Rhettus/caduceus-dtstyles](https://github.com/Rhettus/caduceus-dtstyles) | 70 Caduceus looks for OM-3 RAW files in darktable and Immage. | OM-3 | Tested on a camera, says the author |

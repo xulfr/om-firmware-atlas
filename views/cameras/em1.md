@@ -72,6 +72,12 @@ On this page: [E-M1 Panasonic Dual I.S.](#em1-dual-is) · [em1-fwmod](#em1-fwmod
 
 </section>
 
+## Apps for this camera { #apps }
+
+These run on your phone, computer or another device. They do not replace the camera's firmware.
+
+- **[E-M1 Capture (omcap)](../projects/omcap.md#for-em1).** Controls the original E-M1 from a computer browser over Wi-Fi or USB, on stock firmware.
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).

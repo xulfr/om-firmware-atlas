@@ -138,6 +138,12 @@ Nothing to install from here. It is a fork where fixes are tried on an OM-3 befo
 [Full project details](../projects/camera-stuff.md#for-om3)
 
 
+## Apps for this camera { #apps }
+
+These run on your phone, computer or another device. They do not replace the camera's firmware.
+
+- **[OM-3 Recipe Studio](../projects/om3-recipe-studio.md#for-om3).** A Windows program for making and sharing OM-3 colour and monochrome recipes on official firmware. Closed source.
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).

@@ -1,0 +1,45 @@
+schema_version: 1
+records:
+- type: project
+  id: project.olympus-air-home
+  title: olympus-air-home
+  summary: An Android home screen that turns a spare phone into a dedicated Olympus Air A01 controller.
+  source_refs:
+  - source.olympus-air-home.readme
+  - source.olympus-air-home.ble
+  - source.olympus-air-home.cgi
+  topics:
+  - interfaces
+  - capture
+  - tooling
+  last_reviewed: '2026-12-26'
+  url: https://github.com/haoling/olympus-air-home
+  kind: tool
+  camera_ids:
+  - camera.air-a01
+  contribution_home: https://github.com/haoling/olympus-air-home/issues
+  related_projects:
+  - project.aira01-apps
+  - project.airview
+  status_summary: In development, and only in Japanese. The author tried it with a Pixel 10a and an Air A01. The newest
+    commit is from 2026-11-30, and test versions of the app are published automatically.
+  tagline: Unlock the phone and the camera wakes up.
+  description:
+  - Unlocking the phone turns the camera on over Bluetooth and joins its Wi-Fi, so the pair behaves more like one camera.
+    You need Android 10 or newer.
+  - For developers, it includes a separate communication library and notes on the Bluetooth power-on and on commands the
+    official document leaves out. The author found that raw processing in the camera is refused.
+  - It does not change the camera's firmware.
+  maintainers:
+  - label: haoling
+    url: https://github.com/haoling
+  features:
+  - name: Phone as a dedicated controller
+    summary: Live view with touch focus, picture album and automatic connection.
+    camera_ids:
+    - camera.air-a01
+    status: released
+    themes:
+    - computer
+    - controls
+    source_ref: source.olympus-air-home.readme

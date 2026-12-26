@@ -62,6 +62,13 @@ No release is published, so you build this yourself.
 [Full project details](../projects/om1-color-profiles.md#for-om1)
 
 
+## Apps for this camera { #apps }
+
+These run on your phone, computer or another device. They do not replace the camera's firmware.
+
+- **[Camera WiFi Manager](../projects/camera-wifi-manager.md#for-om1).** Browse, download and delete photos on a camera over Wi-Fi, from Android, Windows, Mac or a browser.
+- **[db link](../projects/db-link.md#for-om1).** An Android app with remote control, transfer and location tagging over Wi-Fi, plus USB tethering and star stacking.
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).

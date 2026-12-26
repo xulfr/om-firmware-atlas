@@ -6,6 +6,7 @@ Open only the matching route.
 
 | Route | Scope |
 |---|---|
+| [Olympus Air A01](air-a01.md) | A lens-shaped Micro Four Thirds camera from 2015 with no screen of its own. It takes normal interchangeable lenses, and you see the picture on a phone over Wi-Fi. Olympus stopped selling it in 2018, and owners now write its apps. |
 | [Olympus CAMEDIA C-2](c2.md) | A 2001 compact, also sold as D-230, with released firmware that adds RAW and manual control. |
 | [Olympus CAMEDIA C-720 Ultra Zoom](c720uz.md) | A 2002 compact with an 8x zoom, with released firmware that adds RAW photos. |
 | [Olympus E-300](e300.md) | E012: a 2004 Four Thirds SLR, with a mod for firmware 1.5 that develops film looks in the camera. |
