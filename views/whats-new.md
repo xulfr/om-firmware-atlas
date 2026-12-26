@@ -19,6 +19,7 @@ Releases, test results and research notes, by the date each was published or, fo
 
 | Date | What | Kind | Camera |
 |---|---|---|---|
+| 26 Dec | [6 pages read from Knix6593/om-san-emu](https://github.com/Knix6593/om-san-emu)<br>XZ-2 architecture map; XZ-2 update file layout; Sanyo-built camera family; and 3 more | Research notes |  |
 | 25 Dec | [Asclepius v0.1](https://github.com/ClockworkIdiot/Asclepius_E-PL8/releases/tag/v0.1)<br>15 film looks, seven black and white and eight colour, beside the stock Picture Modes. | Release | PEN E-PL8 |
 | 25 Dec | [Asclepius v0.1 on the PEN E-PL8: the author's camera test passes](evidence/asclepius-v01-epl8-author-test.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-PL8 |
 | 25 Dec | [Asclepius development builds on the PEN E-PL8: the author's feature tests](evidence/asclepius-dev-builds-epl8-author-tests.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-PL8 |

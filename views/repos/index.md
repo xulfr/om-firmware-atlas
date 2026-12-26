@@ -57,6 +57,7 @@ The GitHub repositories behind the Atlas. A listing is not an endorsement or a r
 | [KingArthur10/Olympus_E-500](https://github.com/KingArthur10/Olympus_E-500) | [E-500 bracketing mod](../projects/e500-firmware-mods.md) | MIT |
 | [kingoflolz/om-startrack](https://github.com/kingoflolz/om-startrack) | [OM Startrack](../projects/om-startrack.md) | Apache-2.0 |
 | [Knix6593/om-firmware-index](https://github.com/Knix6593/om-firmware-index) | [OM Firmware Index](../projects/om-firmware-index.md) | None stated |
+| [Knix6593/om-san-emu](https://github.com/Knix6593/om-san-emu) | [om-san-emu](../projects/om-san-emu.md) | GPL-2.0-only |
 | [kterui9019/oly_fw_analysis](https://github.com/kterui9019/oly_fw_analysis) | [PEN-F tone curves and grain](../projects/pen-f-tone-grain.md) | None stated |
 | [kylemsguy/oly_fw_analysis](https://github.com/kylemsguy/oly_fw_analysis) | [E-M1 Mark II feature ports](../projects/em1-ii-feature-ports.md) | None stated |
 | [leanderkuehnel0/fovea](https://github.com/leanderkuehnel0/fovea) | [fovea](../projects/fovea.md) | MIT |

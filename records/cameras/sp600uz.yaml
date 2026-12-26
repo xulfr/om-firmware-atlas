@@ -1,0 +1,19 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.sp600uz
+  title: Olympus SP-600UZ
+  summary: 'A 2010 superzoom. Its firmware starts in om-san-emu, with menus. Nothing to install.'
+  source_refs:
+  - source.om-san-emu.readme
+  topics: []
+  last_reviewed: '2026-12-26'
+  aliases:
+  - SP-600UZ
+  - SP-600 Ultra Zoom
+  - SP600UZ
+  model_codes:
+  - E432
+  project_ids:
+  - project.om-san-emu
+  coverage: initial-review

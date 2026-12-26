@@ -67,10 +67,17 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 
 An SLR and compacts from other camera lines that have a project in the Atlas.
 
+- [XZ-10](../views/cameras/xz10.md) (2013, compact, TruePic VI)
+- [XZ-2](../views/cameras/xz2.md) (2012, compact, TruePic VI)
+- [SZ-12](../views/cameras/sz12.md) (2012, compact)
 - [XZ-1](../views/cameras/xz1.md) (2011, compact, TruePic V)
+- [SP-600UZ](../views/cameras/sp600uz.md) (2010, compact, TruePic III)
+- [mju 7000](../views/cameras/mju7000.md) (2009, compact, also sold as Stylus 7000)
 - [SP-550UZ](../views/cameras/sp550uz.md) (2007, compact, TruePic III according to its project)
 - [E-500](../views/cameras/e500.md) (2005, Four Thirds SLR, TruePic Turbo)
 - [C-2, also sold as D-230](../views/cameras/c2.md) (2001, compact)
+
+The XZ-2 and XZ-10 share the name TruePic VI with the PEN bodies above, but not the processor. [om-san-emu](../views/projects/om-san-emu.md) describes them as built by Sanyo, with an ARM processor.
 
 ## Sources
 
@@ -80,3 +87,4 @@ The list and original artwork come from the [contributor’s processor overview]
 - Olympus announcements for [E-M1X](https://www.olympus-global.com/news/2019/nr01113.html), [E-PL8](https://www.olympus-global.com/news/2016/nr161012epl8e.html), [PEN-F](https://www.olympus-global.com/news/2016/nr160127penfe.html) and [E-PL1s](https://www.olympus.co.jp/jp/news/2010b/nr101116epl1sj.html).
 - OM SYSTEM’s [archive of discontinued cameras](https://jp.omsystem.com/product/dslr/record/index.html).
 - Digital Photography Review on the [XZ-1](https://www.dpreview.com/articles/5993044524/olympusxz1/), [E-500](https://www.dpreview.com/reviews/olympuse500/2) and [C-2](https://www.dpreview.com/articles/5263535774/olympusc2/).
+- Announcements of the [XZ-2](https://dc.watch.impress.co.jp/docs/news/560328.html), [XZ-10](https://k43.pbase.com/equipment/image/165998735) and [SP-600UZ](https://www.adorama.com/alc/?p=3338). Years of the SZ-12 and mju 7000 are from [om-san-emu](../views/sources/om-san-emu.family.md).

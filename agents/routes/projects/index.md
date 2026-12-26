@@ -64,6 +64,7 @@ Open only the matching route.
 | [om-emu additions (patch set)](om-emu-additions.md) | Eleven patches for the om-emu emulator that add screen layers and pre-flash crash checks. |
 | [OM Firmware Index](om-firmware-index.md) | A searchable list of official Olympus and OM SYSTEM firmware: 159 cameras with model codes, newest versions and file names. |
 | [OM Recipe Viewer](om-recipe-viewer.md) | A web page that shows which colour profile, tone and white balance settings a camera used for a JPEG. |
+| [om-san-emu](om-san-emu.md) | An emulator for Olympus compacts that were built by Sanyo, with the XZ-2 as its reference. For developers. |
 | [OM Startrack](om-startrack.md) | Follows the stars with the sensor stabiliser on the OM-1 (1.9) and OM-1 Mark II (1.3), guided by an Android app. |
 | [OM Tether (browser)](om-tether-browser.md) | Remote control and automatic photo transfer for the OM-5 Mark II over Wi-Fi, in your web browser. In eight languages. |
 | [omtether for Linux](om-tether-linux.md) | Wireless and USB tethering on Linux for the OM-1 Mark II, with darktable and astronomy software. |

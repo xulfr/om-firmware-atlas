@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.mju7000
+  title: Olympus mju 7000
+  summary: 'A 2009 compact, sold in America as the Stylus 7000. Its firmware starts in om-san-emu, with menus and live view. Nothing to install.'
+  source_refs:
+  - source.om-san-emu.readme
+  topics: []
+  last_reviewed: '2026-12-26'
+  aliases:
+  - mju 7000
+  - mju7000
+  - µ 7000
+  - Stylus 7000
+  model_codes:
+  - E392
+  project_ids:
+  - project.om-san-emu
+  coverage: initial-review

@@ -381,6 +381,12 @@ Everything the Atlas cites, at the version it read.
 | [OM Startrack supported firmware](../sources/startrack.targets.md) | kingoflolz/om-startrack | 23 Dec 2026 |
 | [OM firmware delivery system](../sources/om-firmware-index.delivery.md) | Knix6593/om-firmware-index | 24 Dec 2026 |
 | [OM Firmware Index overview](../sources/om-firmware-index.readme.md) | Knix6593/om-firmware-index | 24 Dec 2026 |
+| [om-san-emu firmware file digests](../sources/om-san-emu.files.md) | Knix6593/om-san-emu | 26 Dec 2026 |
+| [om-san-emu overview](../sources/om-san-emu.readme.md) | Knix6593/om-san-emu | 26 Dec 2026 |
+| [om-san-emu user guide](../sources/om-san-emu.guide.md) | Knix6593/om-san-emu | 26 Dec 2026 |
+| [Sanyo-built camera family](../sources/om-san-emu.family.md) | Knix6593/om-san-emu | 26 Dec 2026 |
+| [XZ-2 architecture map](../sources/om-san-emu.architecture.md) | Knix6593/om-san-emu | 26 Dec 2026 |
+| [XZ-2 update file layout](../sources/om-san-emu.container.md) | Knix6593/om-san-emu | 26 Dec 2026 |
 | [PEN-F colour grain](../sources/pen-f-tone-grain.grain.md) | kterui9019/oly_fw_analysis | 24 Dec 2026 |
 | [PEN-F creative shading](../sources/pen-f-tone-grain.shading.md) | kterui9019/oly_fw_analysis | 24 Dec 2026 |
 | [PEN-F RGB tone curves](../sources/pen-f-tone-grain.tone.md) | kterui9019/oly_fw_analysis | 24 Dec 2026 |

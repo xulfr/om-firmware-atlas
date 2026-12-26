@@ -1,0 +1,85 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om-san-emu
+  title: om-san-emu
+  summary: An emulator for Olympus compacts that were built by Sanyo, with the XZ-2 as its reference. For developers.
+  source_refs:
+  - source.om-san-emu.readme
+  - source.om-san-emu.guide
+  - source.om-san-emu.family
+  - source.om-san-emu.architecture
+  - source.om-san-emu.container
+  - source.om-san-emu.files
+  topics:
+  - emulation
+  - platform
+  - tooling
+  last_reviewed: '2026-12-26'
+  url: https://github.com/Knix6593/om-san-emu
+  kind: emulator
+  camera_ids:
+  - camera.xz2
+  - camera.xz10
+  - camera.sz12
+  - camera.sp600uz
+  - camera.mju7000
+  contribution_home: https://github.com/Knix6593/om-san-emu/issues
+  related_projects:
+  - project.om-emu
+  - project.sp550uz-re
+  - project.om-firmware-index
+  status_summary: Version 0.13, December 2026. By the project's own account only the XZ-2 has most of its functions emulated; the
+    other four start and can be operated, but take no photos. Nothing was checked against a real camera, and the project says a
+    good run does not show that a changed file is safe to flash. The code and much of the analysis were written with AI assistance.
+  tagline: Run the firmware of Sanyo-built Olympus compacts on your computer.
+  description:
+  - Some Olympus compacts were designed and built by Sanyo. They have an ARM processor, unlike the MN10300 cameras that
+    OM-Emu runs. Their update files have names that begin with SAN_E.
+  - The emulator starts the camera's own program from reset, with the hardware around it modelled in Python. On the XZ-2 it takes
+    photos, records and plays movies, and works with memory cards, USB and HDMI. The picture is a test chart or an image you choose.
+  - You supply the official update file and build the program yourself. There is nothing to install on a camera.
+  goals:
+  - Start and menus on the mju 1060, FE-370, SP-550UZ, SP-310 and C-5060WZ
+  - Photos on the cameras other than the XZ-2
+  maintainers:
+  - label: Knix6593
+    url: https://github.com/Knix6593
+  camera_notes:
+  - camera_id: camera.xz2
+    note: The reference camera. Firmware 1.3 runs with most of its functions.
+  - camera_id: camera.xz10
+    note: Start, menus and live view. No photos or movies yet.
+  - camera_id: camera.sz12
+    note: Start, menus and live view, which is too bright. No photos yet.
+  - camera_id: camera.sp600uz
+    note: Start and menus. Live view stays black, and it takes no photos yet.
+  - camera_id: camera.mju7000
+    note: Start, menus and live view. No photos yet.
+  features:
+  - name: Camera in a window
+    summary: Start, menus and the camera's own buttons, from the official update file.
+    camera_ids:
+    - camera.xz2
+    - camera.xz10
+    - camera.sz12
+    - camera.sp600uz
+    - camera.mju7000
+    status: alpha
+    source_ref: source.om-san-emu.readme
+  - name: Photos, movies and playback
+    summary: JPEG and RAW photos, bursts and brackets. Movies need FFmpeg, which is not included.
+    camera_ids:
+    - camera.xz2
+    status: alpha
+    source_ref: source.om-san-emu.guide
+  - name: Patch files and debugger
+    summary: Applies checked byte patches in memory only, with breakpoints, traces and calls into firmware routines.
+    camera_ids: []
+    status: alpha
+    source_ref: source.om-san-emu.guide
+  - name: Notes on the Sanyo chips
+    summary: How the generations EV1 to EV7 differ, and how much code and hardware they share.
+    camera_ids: []
+    status: research
+    source_ref: source.om-san-emu.family

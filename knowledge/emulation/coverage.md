@@ -6,9 +6,9 @@ summary: Record the lab, revision, model, scenario and stand-ins; distinguish ph
 load_when: [using emulator evidence, selecting a test harness]
 topics: [emulation]
 camera_ids: []
-project_ids: [project.om-emu, project.oly-fw-analysis, project.caduceus-om5, project.em5-iii-notes, project.fenykl, project.om10mi-mods]
+project_ids: [project.om-emu, project.om-san-emu, project.oly-fw-analysis, project.caduceus-om5, project.em5-iii-notes, project.fenykl, project.om10mi-mods]
 depends_on: []
-source_refs: [source.emu.readme, source.emu.architecture, source.fishcu.validation, source.om5.image-store, source.om5.dev0565, source.em5n.tool-omemu-c3d, source.em5n.c3d-gpu, source.fenykl.dsp, source.fenykl.dsp-explainer, source.harness.readme, source.caduceus-discord.general, source.caduceus-discord.om3-updates]
+source_refs: [source.om-san-emu.readme, source.om-san-emu.guide, source.emu.readme, source.emu.architecture, source.fishcu.validation, source.om5.image-store, source.om5.dev0565, source.em5n.tool-omemu-c3d, source.em5n.c3d-gpu, source.fenykl.dsp, source.fenykl.dsp-explainer, source.harness.readme, source.caduceus-discord.general, source.caduceus-discord.om3-updates]
 last_reviewed: '2026-12-06'
 ---
 # An emulator result has a scope
@@ -28,6 +28,7 @@ Some screens, such as the colour wheels, are drawn by the camera's vector GPU (c
 # Additional harnesses and blind spots
 
 - **Pre-flash MN10300 harness (`oly-truepic-harness`):** [oly-truepic-harness](../../views/sources/harness.readme.md) pairs a Python/Rust MN10300/AM33 emulator with negative-control mutation checks where each test must first fail on a deliberately broken image.
+- **Sanyo-built ARM compacts (`om-san-emu`):** [om-san-emu](../../views/sources/om-san-emu.readme.md) runs the XZ-2 and four related compacts from reset, on a CPU emulator with the hardware modelled in Python. Its [guide](../../views/sources/om-san-emu.guide.md) lists what is stood in or skipped, such as the image sensor and, on some models, the lens start-up. It says nothing was checked on a real camera. Results do not carry over to MN10300 bodies, including those also called TruePic VI.
 - **TruePic VII VLIW DSP simulator (`fenykl`):** [fenykl's DSP documentation](../../views/sources/fenykl.dsp.md) and [core explainer](../../views/sources/fenykl.dsp-explainer.md) describe an assembler, register model and executor for the 320-bit horizontal-microcode VLIW DSP (32×16-bit SIMD lanes at ~190M words/s).
 - **Draft Discord blind-spot notes (unverified):**
   - **Inter-section gaps (`[observed]`, #general 17 Nov, androidfanman):** `om-emu` maps inter-section gaps that the real OM-3 loader skips, hiding unloaded-code bugs ([section-bounds hazard](../../views/reference/hazard.ff-is-not-free.md)).

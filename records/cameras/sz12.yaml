@@ -1,0 +1,18 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.sz12
+  title: Olympus SZ-12
+  summary: 'A 2012 superzoom compact. Its firmware starts in om-san-emu, with menus and live view. Nothing to install.'
+  source_refs:
+  - source.om-san-emu.readme
+  topics: []
+  last_reviewed: '2026-12-26'
+  aliases:
+  - SZ-12
+  - SZ12
+  model_codes:
+  - E541
+  project_ids:
+  - project.om-san-emu
+  coverage: initial-review

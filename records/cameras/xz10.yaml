@@ -1,0 +1,19 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.xz10
+  title: Olympus XZ-10
+  summary: 'A 2013 premium compact. Its firmware starts in om-san-emu, with menus and live view. Nothing to install.'
+  source_refs:
+  - source.om-san-emu.readme
+  topics: []
+  last_reviewed: '2026-12-26'
+  aliases:
+  - XZ-10
+  - XZ10
+  - Stylus XZ-10
+  model_codes:
+  - E546
+  project_ids:
+  - project.om-san-emu
+  coverage: initial-review
