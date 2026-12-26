@@ -60,6 +60,8 @@ Choose your exact model to see what you can install, and what is known about its
 
 [PEN E-PM2 · E101](epm2.md){ data-names="Olympus PEN E-PM2|E-PM2|PEN mini E-PM2|EPM2|E101|E101" }
 
+[mju 7000 · E392](mju7000.md){ data-names="Olympus mju 7000|mju 7000|mju7000|µ 7000|Stylus 7000|E392" }
+
 [OM-1 · E143](om1.md){ data-names="OM SYSTEM OM-1|OM-1|OM1|OM-1 Mark I|E143|E143" }
 
 [OM-1 Mark II · E146](om1-ii.md){ data-names="OM SYSTEM OM-1 Mark II|OM-1 II|OM-1 Mark II|OM1II|E146|E146" }
@@ -74,9 +76,17 @@ Choose your exact model to see what you can install, and what is known about its
 
 [SP-550UZ · E321](sp550uz.md){ data-names="Olympus SP-550UZ|SP-550UZ|SP-550 Ultra Zoom|SP550UZ|E321" }
 
+[SP-600UZ · E432](sp600uz.md){ data-names="Olympus SP-600UZ|SP-600UZ|SP-600 Ultra Zoom|SP600UZ|E432" }
+
+[SZ-12 · E541](sz12.md){ data-names="Olympus SZ-12|SZ-12|SZ12|E541" }
+
 [Tough TG-7 · E145](tg7.md){ data-names="OM SYSTEM Tough TG-7|TG-7|TG7|Tough TG-7|E145|E145" }
 
 [XZ-1 · E071](xz1.md){ data-names="Olympus XZ-1|XZ-1|XZ1|E071|E071" }
+
+[XZ-10 · E546](xz10.md){ data-names="Olympus XZ-10|XZ-10|XZ10|Stylus XZ-10|E546" }
+
+[XZ-2 · E531](xz2.md){ data-names="Olympus XZ-2|XZ-2|XZ2|Stylus XZ-2|E531" }
 
 </div>
 
@@ -542,6 +552,34 @@ No mods yet, research only
 
 <div class="camera-card" markdown="1">
 
+[SP-600UZ](sp600uz.md){ .card-title }
+
+E432
+{ .model-code }
+
+A 2010 superzoom. Its firmware starts in om-san-emu, with menus. Nothing to install.
+
+No mods yet, research only
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[SZ-12](sz12.md){ .card-title }
+
+E541
+{ .model-code }
+
+A 2012 superzoom compact. Its firmware starts in om-san-emu, with menus and live view. Nothing to install.
+
+No mods yet, research only
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
 [XZ-1](xz1.md){ .card-title }
 
 E071
@@ -550,6 +588,48 @@ E071
 E071: a 2011 compact, with a child lock for firmware 1.5 that its author installed on one camera.
 
 1 mod or port, none released yet
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[XZ-10](xz10.md){ .card-title }
+
+E546
+{ .model-code }
+
+A 2013 premium compact. Its firmware starts in om-san-emu, with menus and live view. Nothing to install.
+
+No mods yet, research only
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[XZ-2](xz2.md){ .card-title }
+
+E531
+{ .model-code }
+
+A 2012 premium compact and the reference camera of om-san-emu, which runs its firmware 1.3 on a computer. Nothing to install.
+
+No mods yet, research only
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[mju 7000](mju7000.md){ .card-title }
+
+E392
+{ .model-code }
+
+A 2009 compact, sold in America as the Stylus 7000. Its firmware starts in om-san-emu, with menus and live view. Nothing to install.
+
+No mods yet, research only
 { .card-meta }
 
 </div>

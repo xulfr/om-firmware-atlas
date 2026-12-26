@@ -779,6 +779,20 @@ records:
   project_ids:
   - project.om-firmware-index
 - type: repo
+  id: repo.knix6593-om-san-emu
+  full_name: Knix6593/om-san-emu
+  listing: listed
+  licences:
+  - covers: code and documentation
+    spdx: GPL-2.0-only
+  screening:
+    files: false
+    releases: false
+    checked_on: '2026-12-26'
+    basis: README says no firmware is included, and no tracked file has an update-file name. The repository has no releases.
+  project_ids:
+  - project.om-san-emu
+- type: repo
   id: repo.kterui9019-oly-fw-analysis
   full_name: kterui9019/oly_fw_analysis
   listing: listed

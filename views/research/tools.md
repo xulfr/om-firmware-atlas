@@ -40,6 +40,20 @@ Tool
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="XZ-2|XZ-10|SZ-12|SP-600UZ|mju 7000" markdown="1">
+
+[om-san-emu](../projects/om-san-emu.md){ .card-title }
+
+Run the firmware of Sanyo-built Olympus compacts on your computer.
+
+For: XZ-2, XZ-10, SZ-12, SP-600UZ, mju 7000
+{ .card-cameras }
+
+Emulator
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="OM-D E-M5 Mark III" markdown="1">
 
 [om-emu additions (patch set)](../projects/om-emu-additions.md){ .card-title }

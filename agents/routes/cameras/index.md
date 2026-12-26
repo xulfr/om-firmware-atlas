@@ -29,6 +29,7 @@ Open only the matching route.
 | [Olympus PEN E-PL8](epl8.md) | E126: film looks in the Picture Mode list or the Art Filter slots, and focus distance and depth of field from a card-loaded port, for firmware 1.1. |
 | [Olympus PEN E-PL9](epl9.md) | E133: two research projects for firmware 1.1. One of them found that its camera refuses updates from an SD card, so nothing can be installed yet. |
 | [Olympus PEN E-PM2](epm2.md) | E101, TruePic VI (2012): one camera-tested mod; its addresses and edits do not carry over to newer bodies. |
+| [Olympus mju 7000](mju7000.md) | A 2009 compact, sold in America as the Stylus 7000. Its firmware starts in om-san-emu, with menus and live view. Nothing to install. |
 | [OM SYSTEM OM-1](om1.md) | E143: the original OM-1, with a colour wheel and wide photo shapes that are partly tested, and an experimental star tracker, all for firmware 1.9. |
 | [OM SYSTEM OM-1 Mark II](om1-ii.md) | E146: TruePic X platform comparisons, emulator coverage and Discord firmware research leads, and an experimental star tracker for 1.3. |
 | [OM SYSTEM OM-3](om3.md) | E147: advanced Caduceus work, other modifications and an established research notebook. |
@@ -36,7 +37,11 @@ Open only the matching route.
 | [OM SYSTEM OM-5 Mark II](om5-ii.md) | E148: Caduceus Studio runs from the SD card on OMKit as a test version; original OM-5 work is separate. |
 | [Olympus PEN-F](pen-f.md) | E122: foundational HSL research; exact internal build identity matters. |
 | [Olympus SP-550UZ](sp550uz.md) | A 2007 superzoom compact with a detailed hardware and firmware reference. Nothing to install. |
+| [Olympus SP-600UZ](sp600uz.md) | A 2010 superzoom. Its firmware starts in om-san-emu, with menus. Nothing to install. |
+| [Olympus SZ-12](sz12.md) | A 2012 superzoom compact. Its firmware starts in om-san-emu, with menus and live view. Nothing to install. |
 | [OM SYSTEM Tough TG-7](tg7.md) | E145: a compact camera, with an experimental manual exposure mode for firmware 1.1. |
 | [Olympus XZ-1](xz1.md) | E071: a 2011 compact, with a child lock for firmware 1.5 that its author installed on one camera. |
+| [Olympus XZ-10](xz10.md) | A 2013 premium compact. Its firmware starts in om-san-emu, with menus and live view. Nothing to install. |
+| [Olympus XZ-2](xz2.md) | A 2012 premium compact and the reference camera of om-san-emu, which runs its firmware 1.3 on a computer. Nothing to install. |
 
 If the model/generation is ambiguous, ask before applying target-specific information. An absent listing means a catalogue gap.

@@ -1,0 +1,56 @@
+schema_version: 1
+records:
+- type: source
+  id: source.om-san-emu.readme
+  title: om-san-emu overview
+  summary: 'Which cameras run, how to build it, and its disclaimers.'
+  source_kind: github-file
+  repo_id: repo.knix6593-om-san-emu
+  path: README.md
+  commit: ca23a06b7adf7ed0aef792d04179bf4482cd7723
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.om-san-emu.guide
+  title: om-san-emu user guide
+  summary: 'What works on the XZ-2, what is not done, cards, patches, the debugger and the regression check.'
+  source_kind: github-file
+  repo_id: repo.knix6593-om-san-emu
+  path: emu/README.md
+  commit: ca23a06b7adf7ed0aef792d04179bf4482cd7723
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.om-san-emu.family
+  title: Sanyo-built camera family
+  summary: 'Twelve cameras compared, with chip generations and the code and hardware registers they share.'
+  source_kind: github-file
+  repo_id: repo.knix6593-om-san-emu
+  path: docs/sanyo-family.md
+  commit: ca23a06b7adf7ed0aef792d04179bf4482cd7723
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.om-san-emu.architecture
+  title: XZ-2 architecture map
+  summary: 'Registers, interrupts and firmware functions of the XZ-2, firmware 1.3.'
+  source_kind: github-file
+  repo_id: repo.knix6593-om-san-emu
+  path: docs/xz2-architecture.md
+  commit: ca23a06b7adf7ed0aef792d04179bf4482cd7723
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.om-san-emu.container
+  title: XZ-2 update file layout
+  summary: 'Scramble, records and checksums, and settings for Ghidra.'
+  source_kind: github-file
+  repo_id: repo.knix6593-om-san-emu
+  path: docs/xz2-firmware-container.md
+  commit: ca23a06b7adf7ed0aef792d04179bf4482cd7723
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.om-san-emu.files
+  title: om-san-emu firmware file digests
+  summary: 'SHA-256 of the update files that the emulator and its tools use.'
+  source_kind: github-file
+  repo_id: repo.knix6593-om-san-emu
+  path: FIRMWARE.md
+  commit: ca23a06b7adf7ed0aef792d04179bf4482cd7723
+  last_reviewed: '2026-12-26'

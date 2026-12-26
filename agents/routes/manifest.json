@@ -6,8 +6,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/emulation/coverage.md": {
-      "approx_tokens": 991,
-      "bytes": 3962,
+      "approx_tokens": 1132,
+      "bytes": 4527,
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/interfaces/debug-and-rigs.md": {
@@ -165,6 +165,11 @@
       "bytes": 461,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/cameras/mju7000.yaml": {
+      "approx_tokens": 119,
+      "bytes": 475,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/cameras/om1-ii.yaml": {
       "approx_tokens": 155,
       "bytes": 619,
@@ -200,6 +205,16 @@
       "bytes": 428,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/cameras/sp600uz.yaml": {
+      "approx_tokens": 106,
+      "bytes": 421,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/cameras/sz12.yaml": {
+      "approx_tokens": 103,
+      "bytes": 409,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/cameras/tg7.yaml": {
       "approx_tokens": 105,
       "bytes": 418,
@@ -208,6 +223,16 @@
     "records/cameras/xz1.yaml": {
       "approx_tokens": 103,
       "bytes": 411,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/cameras/xz10.yaml": {
+      "approx_tokens": 106,
+      "bytes": 424,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/cameras/xz2.yaml": {
+      "approx_tokens": 110,
+      "bytes": 440,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/capabilities/em10-ii/em10-ii-fenykl.yaml": {
@@ -850,6 +875,11 @@
       "bytes": 1317,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/projects/om-san-emu.yaml": {
+      "approx_tokens": 880,
+      "bytes": 3520,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/projects/om-startrack.yaml": {
       "approx_tokens": 425,
       "bytes": 1700,
@@ -1473,6 +1503,11 @@
     "records/sources/om-recipe-viewer.yaml": {
       "approx_tokens": 86,
       "bytes": 341,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/sources/om-san-emu.yaml": {
+      "approx_tokens": 515,
+      "bytes": 2058,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/om-startrack.yaml": {
