@@ -7,6 +7,7 @@ Open only the matching route.
 | Route | Scope |
 |---|---|
 | [Asclepius](asclepius.md) | Adds 15 film looks and in-camera controls for them to the E-PL8 on 1.1, built on your computer from your own firmware file. |
+| [CadOS](cados.md) | Focus peaking, warmer white balance, two more white balance slots and Panasonic aperture rings for the original E-M5 on 2.3. |
 | [Caduceus for E-M1 Mark II](caduceus-em1-ii.md) | Film looks from the SD card, 65:24 and 21:9 shapes, and longer movies for the E-M1 Mark II on 3.7. |
 | [Caduceus for E-M10 Mark II](caduceus-em10-ii.md) | An experimental Caduceus port for the E-M10 Mark II on 1.4 with 30 film looks and help for manual lenses. |
 | [Caduceus for E-M10 Mark IV](caduceus-em10-iv.md) | A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter or Color Creator, in photos and video. |
@@ -28,7 +29,7 @@ Open only the matching route.
 | [em1II-final-mod](em1-ii-final-mod.md) | Ten menu, button and movie changes for the E-M1 Mark II on 3.7, applied to your own copy of the official file. |
 | [E-M1 Mark II firmware hack](em1-ii-firmware-hack.md) | em1II-final-mod with a red frame while recording, for the E-M1 Mark II on 3.7, plus two experiments based on EM12 Firmware. |
 | [E-M1 Mark III Mod Builder](em1-iii-mod-builder.md) | Mac and Windows app that builds a modified firmware file for the E-M1 Mark III from 24 mods, on stock firmware 1.6. |
-| [em10-fw](em10-fw.md) | Notes, an emulator, an SD card plugin loader and an experimental open kernel for the original E-M10 on 1.4. |
+| [em10brew](em10-fw.md) | SD card plugins, an emulator, a compiler and firmware notes for the original E-M10 on 1.4. |
 | [E-M10 Mark III battery icon fix](em10-iii-battery-icon.md) | Hides the full-battery icon on the E-M10 Mark III on 1.2, for clean video over HDMI. |
 | [E-M10 Mark I documentation](em10-mk1-docs.md) | Firmware and interface documentation for the original E-M10 on 1.4, with large symbol maps. |
 | [EM10-OpenFW](em10-openfw.md) | A small open firmware and emulator for the original E-M10. For computers only, not for cameras. In Chinese. |
@@ -40,6 +41,7 @@ Open only the matching route.
 | [E-P1 Film Simulation Mod](ep1-film-mod.md) | Six film looks on the ART dial and three more in Picture Mode for the PEN E-P1 on 1.4. |
 | [E-P1 no-IBIS mod](ep1-no-ibis-mod.md) | Starts a PEN E-P1 on 1.4 with the stabiliser off, for bodies where it is broken and a red icon keeps blinking. |
 | [E-P5 film simulation research](ep5-fw-reverse.md) | Firmware research for the PEN E-P5 on 1.8, aiming at film looks made in the camera from colour tables. In Chinese. |
+| [E-P7 Film Hack](ep7-film-hack.md) | Hue and lightness for the COLOR profiles of the PEN E-P7 on 1.1, with recipes sent over Wi-Fi. For developers. |
 | [EP7HSL](ep7hsl.md) | Colour wheel with hue and lightness, automatic dynamic range, flash link and handheld RAW stacking for the PEN E-P7 on 1.1. Mostly in Chinese. |
 | [EPL2 Mod](epl2-mod.md) | Focus peaking for the PEN E-PL2 on 1.4, in four strengths and four colours. |
 | [E-PL3 firmware research](epl3-research.md) | A checked map of PEN E-PL3 1.6 firmware, where each decoded instruction is tied to a hash of the official file. |
@@ -49,6 +51,7 @@ Open only the matching route.
 | [EXSpark](exspark.md) | RAW photos for the CAMEDIA C-2 (also sold as D-230) and C-720 Ultra Zoom, with manual exposure, manual focus, white balance and Lua scripts on the C-2. |
 | [fenykl](fenykl.md) | Loader flashed once, then C plugins from the SD card hook the firmware. E-M10 Mark II 1.4. |
 | [fenykl film recipes](fenykl-film-recipes.md) | Twelve film recipes on one button for the E-M10 Mark II on 1.4, as an add-on for fenykl. |
+| [FilmPen](filmpen.md) | Copies new JPEGs from a PEN E-PL9 over Wi-Fi and gives them one of three film looks on your computer. |
 | [fovea](fovea.md) | A fork of fenykl that keeps the E-PL3 1.6 line, with film looks, grain and shooting aids; partial E-M10 Mark II 1.4 build. |
 | [Fovea-Film](fovea-film.md) | 161 film looks with a picker on the Fn button, grain, light leaks, a date stamp and XPan frames for the PEN E-PL3 on 1.6. |
 | [Ghidra MN103 processor module](ghidra-mn103.md) | Ghidra disassembly and decompiler support for MN10300, AM33 and AM33-2. |
@@ -57,7 +60,9 @@ Open only the matching route.
 | [OM camera plug-in for N.I.N.A.](nina-omcamera.md) | Lets the free astronomy program N.I.N.A. control OM SYSTEM and Olympus OM-D cameras over USB, with RAW files and focus. |
 | [Nostalgia-OM](nostalgia-om.md) | Film rolls developed inside the OM-3 from RAW data, a film box to pick them, and an early version for the PEN E-P1. In Chinese. |
 | [Olympus firmware research](oly-fw-analysis.md) | Foundational firmware work with deep PEN-F coverage. |
+| [Oly ImageShare](oly-imageshare.md) | A small open-source Android app that browses, downloads and deletes photos on Wi-Fi Olympus and OM SYSTEM cameras. |
 | [Oly Remote](oly-remote.md) | An open source Android remote with live view and full exposure control for cameras with Wi-Fi. No ads, no account. |
+| [Olymging Recipe](olymging-recipe.md) | Nikon recipes and Lightroom presets as in-camera looks, with film grain and star ratings, for the E-M1 Mark II, E-M5 Mark II and E-M10 Mark II. |
 | [olympus-wifi](olympus-wifi.md) | Python tools for Olympus cameras with Wi-Fi: download photos, watch live view, take pictures and set the clock. |
 | [olyom ISP bench](olyom-isp-bench.md) | A browser page that shows how the PEN-F and close relatives turn RAW data into a picture, step by step, mainly for sharpening. |
 | [OM-Emu](om-emu.md) | Firmware lab, model ports, traces and patch overlays. |
@@ -69,6 +74,7 @@ Open only the matching route.
 | [OM Tether (browser)](om-tether-browser.md) | Remote control and automatic photo transfer for the OM-5 Mark II over Wi-Fi, in your web browser. In eight languages. |
 | [omtether for Linux](om-tether-linux.md) | Wireless and USB tethering on Linux for the OM-1 Mark II, with darktable and astronomy software. |
 | [om-usb](om-usb.md) | Controls a PEN E-P7 from a Windows PC over USB while the camera keeps working, with a simulator and a porting guide. |
+| [OM Workspace control](om-workspace-control.md) | Develops ORF files from the command line with OM Workspace on a Mac, and searches for settings that match a look. For developers. |
 | [OM-1 colour profiles](om1-color-profiles.md) | Five colour-wheel profiles and 5:4, XPan and 21:9 shapes for the original OM-1 on 1.9. In Chinese. |
 | [om10mi-mods](om10mi-mods.md) | Firmware mod for the original OM-D E-M10 with 18 film looks, a colour wheel, per-colour and per-look colour editors, an optional look pack builder and a 59:50 video limit. |
 | [OM-3 autofocus profiles](om3-af-profiles.md) | A design for a separate focus area on the AF-ON button of the OM-3 on 1.1, tested in an emulator only. |
@@ -83,10 +89,14 @@ Open only the matching route.
 | [OMLight](omlight.md) | A small Android app for saving photos and shooting by remote over the camera's Wi-Fi. In Japanese. |
 | [open-em1m3](open-em1m3.md) | Eight film looks switched on the camera and a Windows look converter for the E-M1 Mark III on 1.6. In Chinese and English. |
 | [ORF clean-room decoder](orf-cleanroom.md) | Notes and a reference decoder for compressed Olympus and OM SYSTEM RAW files. Its clean-room origin is unverified. |
-| [pen-ep-mods](pen-ep-mods.md) | Builds for the E-P1, E-P2 and E-P3 that turn off a broken stabiliser, with film looks and focus aids for the E-P1. |
+| [pen-ep-mods](pen-ep-mods.md) | Builds for the E-P1, E-P2 and E-P3 that turn off a broken stabiliser, with film looks and focus aids for the E-P1 and E-P2. |
 | [PEN-F tone curves and grain](pen-f-tone-grain.md) | Five-point tone curves for red, green and blue, film grain and gentler shading for the PEN-F on 3.1. |
 | [firmware-ep7 (phocean)](phocean-ep7.md) | A small set of byte-level ergonomics patches for the PEN E-P7 1.1, built locally from the official download. |
 | [preflash-mn103](preflash-mn103.md) | Checks a modified E-M5 Mark III 1.7 update for known start-up faults before it goes on a camera. |
+| [RAWSpark](rawspark.md) | Turns the RAW files that EXSpark saves on a C-2, D-230 or C-720 Ultra Zoom into DNG files for Lightroom and other editors. |
+| [E-300 custom firmware](revive-e300.md) | Develops RAW photos into 57 film and colour looks inside the 2004 E-300 SLR on 1.5, and unlocks all nine menu languages. |
+| [Shutterlink](shutterlink.md) | A paid remote control for the PEN-F and other Wi-Fi cameras, for iPhone, Apple Watch and Android. |
 | [SP-550UZ knowledge base](sp550uz-re.md) | A hardware and firmware reference for the 2007 SP-550UZ superzoom, with a searchable database. For developers. |
 | [TG-7 Unlocked](tg7-unlocked.md) | Manual exposure on the mode dial of the Tough TG-7, from 4 seconds to 1/2000, with lasting focus peaking. In Chinese. |
+| [ToughFix](toughfix.md) | Makes and loads fresh GPS assistance data for the Tough TG-1 and TG-6 from a Linux computer. |
 | [XZ-1 child lock](xz1-childlock.md) | Locks the XZ-1 compact on 1.5 to iAUTO with only the shutter, zoom, power and Movie buttons, until you enter a secret sequence. |

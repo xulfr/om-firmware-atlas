@@ -25,4 +25,6 @@ records:
   - project.caduceus-em10-ii
   - project.fenykl-film-recipes
   - project.em1-ii-feature-ports
+  - project.olymging-recipe
+  - project.oly-imageshare
   coverage: initial-review

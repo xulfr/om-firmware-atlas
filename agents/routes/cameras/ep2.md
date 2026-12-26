@@ -13,6 +13,6 @@ Exact ID: `camera.ep2`. Codes: E070. [Human status view](../../../views/cameras/
 
 ## Existing project homes
 
-- [pen-ep-mods](../projects/pen-ep-mods.md): Builds for the E-P1, E-P2 and E-P3 that turn off a broken stabiliser, with film looks and focus aids for the E-P1.
+- [pen-ep-mods](../projects/pen-ep-mods.md): Builds for the E-P1, E-P2 and E-P3 that turn off a broken stabiliser, with film looks and focus aids for the E-P1 and E-P2.
 
 Then choose the [task topic](../topics/index.md). Read exact upstream sections only as needed. Do not transfer test results between models or packages.

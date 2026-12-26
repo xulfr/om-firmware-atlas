@@ -151,3 +151,12 @@ records:
   last_reviewed: '2026-12-26'
   reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
     in this review.
+- type: source
+  id: source.cem10iv.jbierling-fork
+  title: Caduceus for E-M10 Mark IV, fork by jbierling
+  summary: What version 0.6.0 of the fork adds, how to use it and its camera result.
+  source_kind: github-file
+  repo_id: repo.jbierling-caduceus-em10iv
+  path: README.md
+  commit: d0fc27785968e5335214b238a952671814a56003
+  last_reviewed: '2026-12-26'

@@ -1,0 +1,38 @@
+schema_version: 1
+records:
+- type: source
+  id: source.revive-e300.readme
+  title: E-300 custom firmware overview
+  summary: Features, quick start and how the parts fit together.
+  source_kind: github-file
+  repo_id: repo.webnovel-web-revivee300
+  path: README.md
+  commit: 95f8c697768a42c35217ab8c2f1e44baca116ef2
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.revive-e300.manual
+  title: E-300 custom firmware manual
+  summary: Install steps, daily use, starting as stock and going back.
+  source_kind: github-file
+  repo_id: repo.webnovel-web-revivee300
+  path: docs/MANUAL_EN.md
+  commit: 95f8c697768a42c35217ab8c2f1e44baca116ef2
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.revive-e300.presets
+  title: E-300 look list
+  summary: The 57 looks by group.
+  source_kind: github-file
+  repo_id: repo.webnovel-web-revivee300
+  path: docs/PRESETS_EN.md
+  commit: 95f8c697768a42c35217ab8c2f1e44baca116ef2
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.revive-e300.build
+  title: E-300 custom firmware build guide
+  summary: Toolchain, module sizes and reproducible hashes for developers.
+  source_kind: github-file
+  repo_id: repo.webnovel-web-revivee300
+  path: BUILD.md
+  commit: 95f8c697768a42c35217ab8c2f1e44baca116ef2
+  last_reviewed: '2026-12-26'

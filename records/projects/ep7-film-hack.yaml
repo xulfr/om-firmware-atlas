@@ -1,0 +1,57 @@
+schema_version: 1
+records:
+- type: project
+  id: project.ep7-film-hack
+  title: E-P7 Film Hack
+  summary: Hue and lightness for the COLOR profiles of the PEN E-P7 on 1.1, with recipes sent over Wi-Fi. For developers.
+  source_refs:
+  - source.ep7-film-hack.readme
+  - source.ep7-film-hack.wifi
+  - source.ep7-film-hack.profiles
+  topics:
+  - colour
+  - interfaces
+  - patching
+  last_reviewed: '2026-12-26'
+  url: https://github.com/ZakuZakuu/ep7-film-hack
+  kind: mod
+  camera_ids:
+  - camera.ep7
+  contribution_home: https://github.com/ZakuZakuu/ep7-film-hack/issues
+  related_projects:
+  - project.oly-fw-analysis
+  - project.caduceus-ep7
+  - project.ep7hsl
+  status_summary: The owner reported working photos with version 2 of the COLOR change. Version 4 and the Wi-Fi program
+    are checked on a computer only. The newest commit is from 2026-10-29. Most owners will want Caduceus for E-P7 instead.
+  tagline: A second route to colour recipes on the PEN E-P7.
+  description:
+  - It brings the PEN-F colour wheel method by fishcu to the E-P7, with its own code. COLOR 1 to 4 get hue and lightness
+    changes in JPEGs.
+  - A desktop program is meant to read, back up, write and check the camera's recipes over Wi-Fi. It needs the changed
+    firmware.
+  - The notes record each finding with its evidence, including routes that failed. Many are in Chinese.
+  maintainers:
+  - label: ZakuZakuu
+    url: https://github.com/ZakuZakuu
+  camera_notes:
+  - camera_id: camera.ep7
+    note: Research for developers, so no install guide is linked here.
+  features:
+  - name: Hue and lightness in COLOR profiles
+    summary: Set for each of the four profiles when the update is built.
+    camera_ids:
+    - camera.ep7
+    status: testing
+    themes:
+    - colour-editing
+    source_ref: source.ep7-film-hack.readme
+  - name: Recipes over Wi-Fi
+    summary: Reads, backs up and writes recipes. Checked on a computer only.
+    camera_ids:
+    - camera.ep7
+    status: in-development
+    themes:
+    - own-looks
+    - computer
+    source_ref: source.ep7-film-hack.wifi

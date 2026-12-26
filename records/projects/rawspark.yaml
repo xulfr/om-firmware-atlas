@@ -1,0 +1,43 @@
+schema_version: 1
+records:
+- type: project
+  id: project.rawspark
+  title: RAWSpark
+  summary: Turns the RAW files that EXSpark saves on a C-2, D-230 or C-720 Ultra Zoom into DNG files for Lightroom and
+    other editors.
+  source_refs:
+  - source.rawspark.readme
+  - source.rawspark.development
+  topics:
+  - colour
+  - tooling
+  last_reviewed: '2026-12-26'
+  url: https://github.com/FamousMaslina/RAWSpark
+  kind: tool
+  camera_ids:
+  - camera.c2
+  - camera.c720uz
+  contribution_home: https://github.com/FamousMaslina/RAWSpark/issues
+  related_projects:
+  - project.exspark
+  status_summary: Version 0.4 is from 2026-12-25, with a Windows app. Colours are provisional. The author warns against
+    opening one C-2 option, Native CMYG, in darktable 5.6.2, which crashed. The repository states no licence.
+  tagline: Opens EXSpark RAW photos in your photo editor.
+  description:
+  - Add your files, press Convert all, and each photo becomes a DNG. It works on several at once and never replaces a
+    file.
+  - C-2 photos can come out in natural colour, in a warmer Olympus colour or in grey. C-720 Ultra Zoom photos keep the
+    full sensor data, and the author reports that Lightroom AI Denoise works on them.
+  maintainers:
+  - label: FamousMaslina
+    url: https://github.com/FamousMaslina
+  features:
+  - name: DNG from EXSpark RAW
+    summary: Several photos at once, with the original kept inside if you wish.
+    camera_ids:
+    - camera.c2
+    - camera.c720uz
+    status: released
+    themes:
+    - computer
+    source_ref: source.rawspark.readme

@@ -1,0 +1,18 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.tg6
+  title: Olympus Tough TG-6
+  summary: A 2019 waterproof compact, with a Linux app that loads fresh GPS assistance data.
+  source_refs:
+  - source.toughfix.readme
+  topics: []
+  last_reviewed: '2026-12-26'
+  aliases:
+  - TG-6
+  - TG6
+  - Tough TG-6
+  model_codes: []
+  project_ids:
+  - project.toughfix
+  coverage: initial-review

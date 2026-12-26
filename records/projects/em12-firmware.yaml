@@ -9,6 +9,7 @@ records:
   - source.em12-firmware.readme
   - source.em12-firmware.v152
   - source.em12-firmware.v160
+  - source.em12-firmware.english
   topics:
   - colour
   - capture
@@ -105,3 +106,12 @@ records:
     status: testing
     since: v1.6.0
     source_ref: source.em12-firmware.v160
+  - name: English menus (fork)
+    summary: 'A script by abalakov turns the added menu text into English. Its author calls it tested. It is for developers:
+      there is no guide or finished file.'
+    camera_ids:
+    - camera.em1-ii
+    status: testing
+    themes:
+    - languages
+    source_ref: source.em12-firmware.english

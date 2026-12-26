@@ -177,6 +177,8 @@ The guide specifically targets build 3101, not every file labelled 3.1.
 - [E-M1 Capture (omcap)](../projects/omcap.md#for-pen-f) · [Repository or project home](https://github.com/HolmHaensel/omcap)
 - [PEN-F tone curves and grain](../projects/pen-f-tone-grain.md#for-pen-f) · [Repository or project home](https://github.com/kterui9019/oly_fw_analysis)
 - [olyom ISP bench](../projects/olyom-isp-bench.md#for-pen-f) · [Repository or project home](https://github.com/SmilingChaosCloud/olyom-isp-bench)
+- [Shutterlink](../projects/shutterlink.md#for-pen-f) · [Repository or project home](https://github.com/Isaacsol211/Pen-F-app)
+- [OM Workspace control](../projects/om-workspace-control.md#for-pen-f) · [Repository or project home](https://github.com/mattb/olympus-color-profiles)
 
 ## Named addresses { #address-list }
 

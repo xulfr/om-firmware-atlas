@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: release
+  id: release.em10-fw.r4
+  project_id: project.em10-fw
+  tag: r4
+  title: em10brew adabit56
+  date: '2026-12-24'
+  prerelease: false
+  camera_ids:
+  - camera.em10
+  highlights:
+  - Eleven plugins that load from the SD card, with their own page in the Setup menu.
+  - Three new ones, for leaning buildings, film negatives and raw exposure, have run in the emulator only.
+  - Continuous autofocus with adapted Four Thirds lenses.
+  warning: Use only the file the guide makes. A file that overwrites the start-up region stops the camera for good.
+  source_ref: source.em10-fw.guide

@@ -1,0 +1,106 @@
+schema_version: 1
+records:
+- type: project
+  id: project.olymging-recipe
+  title: Olymging Recipe
+  summary: Nikon recipes and Lightroom presets as in-camera looks, with film grain and star ratings, for the E-M1 Mark
+    II, E-M5 Mark II and E-M10 Mark II.
+  source_refs:
+  - source.olymging-recipe.readme
+  topics:
+  - colour
+  - capture
+  - patching
+  - tooling
+  last_reviewed: '2026-12-26'
+  url: https://github.com/gguram/Olymging_Recipe
+  kind: mod
+  camera_ids:
+  - camera.em1-ii
+  - camera.em5-ii
+  - camera.em10-ii
+  contribution_home: https://github.com/gguram/Olymging_Recipe/issues
+  related_projects:
+  - project.caduceus-ep7
+  - project.caduceus-em1-ii
+  - project.em12-firmware
+  - project.caduceus-em5-ii
+  status_summary: 'The E-M1 Mark II and E-M5 Mark II are the supported cameras. The E-M10 Mark II is in test: a user reports
+    that it works, but the current build has not been checked on a camera, and exposure changes may not show in the viewfinder.'
+  install_guides:
+  - camera_id: camera.em1-ii
+    firmware_id: firmware.em1-ii-3700
+    url: https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation
+    effort: some-setup
+    needs: A computer with Python installed, a charged battery and an SD card. A window then builds the files; it can
+      fetch the official firmware for you.
+    going_back: The tool also saves the official file in a restore folder. Copy it to the card and update the same way.
+    checked_on: '2026-12-26'
+  - camera_id: camera.em5-ii
+    firmware_id: firmware.em5-ii-4100
+    url: https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation
+    effort: some-setup
+    needs: A computer with Python installed, a charged battery and an SD card. A window then builds the files; it can
+      fetch the official firmware for you.
+    going_back: The tool also saves the official file in a restore folder. Copy it to the card and update the same way.
+    checked_on: '2026-12-26'
+  tagline: Use Nikon recipes and Lightroom presets inside an Olympus camera.
+  description:
+  - A converter on your computer turns Nikon Picture Control files and Lightroom presets into recipes. You load them from
+    the SD card into slots and pick them like a picture mode.
+  - On the E-M1 Mark II, two slower modes match the original preset more closely, taking about 4 or 16 seconds a photo.
+    Film grain has six strengths and three sizes.
+  - In playback, a button gives photos a star rating that Lightroom and Windows can read. The tool is in English and Korean.
+  maintainers:
+  - label: gguram
+    url: https://github.com/gguram
+  camera_notes:
+  - camera_id: camera.em10-ii
+    note: A test version. Its current build has not been checked on a camera, so no install guide is linked here.
+  features:
+  - name: Recipes from Nikon and Lightroom files
+    summary: Converted on your computer, then chosen from the Picture Mode list.
+    camera_ids:
+    - camera.em1-ii
+    - camera.em5-ii
+    status: released
+    themes:
+    - own-looks
+    - film-looks
+    - card-loaded
+    source_ref: source.olymging-recipe.readme
+  - name: Heavy and Super Heavy modes
+    summary: Closer to the original preset, with clarity, texture and dehaze, for about 4 or 16 seconds a photo.
+    camera_ids:
+    - camera.em1-ii
+    status: released
+    themes:
+    - colour-editing
+    source_ref: source.olymging-recipe.readme
+  - name: Film grain
+    summary: Six strengths, three sizes and optional colour grain, in photos only.
+    camera_ids:
+    - camera.em1-ii
+    - camera.em5-ii
+    status: released
+    themes:
+    - grain-and-glow
+    source_ref: source.olymging-recipe.readme
+  - name: Star ratings
+    summary: Rate photos in playback; Lightroom and Windows read the stars.
+    camera_ids:
+    - camera.em1-ii
+    - camera.em5-ii
+    status: released
+    themes:
+    - controls
+    source_ref: source.olymging-recipe.readme
+  - name: E-M10 Mark II test version
+    summary: Recipes, grain and ratings, not yet checked on a camera in the current build.
+    camera_ids:
+    - camera.em10-ii
+    status: testing
+    themes:
+    - film-looks
+    - grain-and-glow
+    source_ref: source.olymging-recipe.readme

@@ -18,4 +18,5 @@ records:
   project_ids:
   - project.mark-one
   - project.em5-shutter-fix
+  - project.cados
   coverage: initial-review

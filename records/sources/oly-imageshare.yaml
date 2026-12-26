@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.oly-imageshare.readme
+  title: Oly ImageShare overview
+  summary: Features, requirements, privacy and build steps.
+  source_kind: github-file
+  repo_id: repo.rigacciorg-oly-imageshare
+  path: README.md
+  commit: 376fe98495514d9b0ee8793fbef2d1975ae4b95e
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.oly-imageshare.api
+  title: Oly ImageShare camera API notes
+  summary: Commands and answers of the camera's Wi-Fi interface.
+  source_kind: github-file
+  repo_id: repo.rigacciorg-oly-imageshare
+  path: docs/CAMERA_API.md
+  commit: 376fe98495514d9b0ee8793fbef2d1975ae4b95e
+  last_reviewed: '2026-12-26'

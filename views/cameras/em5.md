@@ -10,7 +10,7 @@ Model E097
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [Mark One](#mark-one) · [In development](#in-development)
+On this page: [CadOS](#cados) · [Mark One](#mark-one) · [In development](#in-development)
 { .page-jumps }
 
 
@@ -20,6 +20,37 @@ On this page: [Mark One](#mark-one) · [In development](#in-development)
 - **Check the model.** These mods are for the OM-D E-M5 only. The [OM-D E-M5 Mark II](em5-ii.md) and [OM-D E-M5 Mark III](em5-iii.md) are different cameras.
 - **Check the firmware.** The mods below start from official firmware 2.3. Your camera's settings show its version.
 
+
+<section class="model-panel" markdown="1">
+
+## CadOS { #cados }
+
+**v0.1.0**, 25 Dec 2026 · For official firmware 2.3
+{ .release-scope }
+
+Tested on one camera. At 3x, peaking also marks parts that are not in focus. No recovery is known for an E-M5 that will not start.
+{ .release-warning }
+
+[Install guide](https://github.com/jbierling/CadOS-EM5I/blob/main/docs/flashing.md){ .btn .btn-primary } · [Release notes & files](https://github.com/jbierling/CadOS-EM5I/releases/tag/v0.1.0)
+
+**What you get**
+
+- **Focus peaking.** Lines in four colours in manual focus, and a 3x magnify step.
+- **White balance from 1000 K.** With four one-touch slots instead of two.
+- **Panasonic aperture rings.** The ring sets the aperture in A and M.
+
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **For experienced users: build it yourself in a terminal.** A computer with Python installed, a charged battery and an SD card, with a second card to go back. You type one command and supply the official 2.3 file.
+- **Going back to stock.** Install the official 2.3 file from a second card in the same way. The guide has you try this first. No recovery is known if the camera will not start.
+
+</div>
+
+[Full project details](../projects/cados.md#for-em5)
+
+</section>
 
 <section class="model-panel" markdown="1">
 
@@ -103,6 +134,7 @@ Stock update file OLY_E_097_2300_0000_0000.BIN.
 
 - [Mark One](../projects/mark-one.md#for-em5) · [Repository or project home](https://github.com/superhighfives/mark-one)
 - [E-M5 shutter fault fix](../projects/em5-shutter-fix.md#for-em5) · [Repository or project home](https://github.com/skykery/em5-shutter-fix)
+- [CadOS](../projects/cados.md#for-em5) · [Repository or project home](https://github.com/jbierling/CadOS-EM5I)
 
 ## Sources and record
 

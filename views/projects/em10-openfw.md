@@ -96,7 +96,7 @@ Version 0.0.1-dev (2026-12-20) starts, passes its self-test and handles a timer 
 
 ## Related work
 
-[em10-fw](em10-fw.md), [OM-Emu](om-emu.md)
+[em10brew](em10-fw.md), [OM-Emu](om-emu.md)
 
 ## Sources and record
 

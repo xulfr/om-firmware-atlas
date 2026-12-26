@@ -1,0 +1,45 @@
+schema_version: 1
+records:
+- type: project
+  id: project.filmpen
+  title: FilmPen
+  summary: Copies new JPEGs from a PEN E-PL9 over Wi-Fi and gives them one of three film looks on your computer.
+  source_refs:
+  - source.filmpen.readme
+  topics:
+  - colour
+  - interfaces
+  - tooling
+  last_reviewed: '2026-12-26'
+  url: https://github.com/dferreiramarques/filmpen
+  kind: tool
+  camera_ids:
+  - camera.epl9
+  contribution_home: https://github.com/dferreiramarques/filmpen/issues
+  related_projects:
+  - project.olympus-wifi
+  - project.caduceus-epl9
+  status_summary: Written for the E-PL9; the README expects other Wi-Fi bodies to work but names no tests. The newest
+    commit is from 2026-12-11.
+  tagline: Load a film on your laptop and let your PEN photos develop themselves.
+  description:
+  - Pick a warm negative, a slide film or black and white. New photos are fetched when the camera is connected and appear
+    in a gallery with the look applied.
+  - A web version works with photos you drop on the page and sends nothing away. It cannot talk to the camera.
+  - It works with the official firmware and changes nothing in the camera. The camera cannot shoot while it is connected.
+  maintainers:
+  - label: dferreiramarques
+    url: https://github.com/dferreiramarques
+  links:
+  - label: Web version
+    url: https://dferreiramarques.github.io/filmpen/app/
+  features:
+  - name: Looks applied as photos arrive
+    summary: Three film looks, for JPEGs fetched over Wi-Fi.
+    camera_ids:
+    - camera.epl9
+    status: released
+    themes:
+    - film-looks
+    - computer
+    source_ref: source.filmpen.readme

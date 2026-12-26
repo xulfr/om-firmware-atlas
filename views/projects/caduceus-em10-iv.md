@@ -21,7 +21,7 @@ Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color 
 **Type:** mod · **Cameras:** [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.5.2-rc2 (pre-release)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc2), 24 Dec 2026 · **Maintained by** [hessius](https://github.com/hessius)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Lens correction and screenshot buttons</li><li>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li></ul><p>and 11 more</p></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Lens correction and screenshot buttons</li><li>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li></ul><p>and 12 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -48,7 +48,7 @@ The release changes only the main 0x100 component and ships a stock restore file
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 17 features, including Lens correction and screenshot buttons, Film looks in video and XPan 65:24 and 21:9.
+**For this camera:** 18 features, including Lens correction and screenshot buttons, Film looks in video and XPan 65:24 and 21:9.
 { .card-for }
 
 **Get it:** [v0.5.2-rc2 (pre-release)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc2), 24 Dec 2026 · [Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md)
@@ -269,6 +269,18 @@ The Delete and Super Control Panel buttons can take other functions, with new ac
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Small focus point, lens correction and screenshot (fork)** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-small-focus-point-lens-correction-and-screenshot-fork }
+
+Version 0.6.0 of a fork by jbierling adds a focus point about half the size, and buttons for lens corrections and screenshots. It worked on one camera; the parts were not reported one by one.
+
+[OM-D E-M10 Mark IV](../cameras/em10-iv.md)
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
@@ -320,5 +332,6 @@ v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 
 - [Caduceus for E-M10 Mark IV v0.5.1 release notes](../sources/cem10iv.v051.md)
 - [Caduceus for E-M10 Mark IV v0.5.2-rc1 release notes](../sources/cem10iv.v052rc1.md)
 - [Caduceus for E-M10 Mark IV v0.5.2-rc2 release notes](../sources/cem10iv.v052rc2.md)
+- [Caduceus for E-M10 Mark IV, fork by jbierling](../sources/cem10iv.jbierling-fork.md)
 
 [Canonical record](../../records/projects/caduceus-em10-iv.yaml) · Last reviewed 26 Dec 2026.

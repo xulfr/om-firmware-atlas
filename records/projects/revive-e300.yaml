@@ -1,0 +1,70 @@
+schema_version: 1
+records:
+- type: project
+  id: project.revive-e300
+  title: E-300 custom firmware
+  summary: Develops RAW photos into 57 film and colour looks inside the 2004 E-300 SLR on 1.5, and unlocks all nine menu
+    languages.
+  source_refs:
+  - source.revive-e300.readme
+  - source.revive-e300.manual
+  - source.revive-e300.presets
+  - source.revive-e300.build
+  topics:
+  - colour
+  - capture
+  - patching
+  last_reviewed: '2026-12-26'
+  url: https://github.com/webnovel-web/REVIVEE300
+  kind: mod
+  camera_ids:
+  - camera.e300
+  contribution_home: https://github.com/webnovel-web/REVIVEE300/issues
+  related_projects:
+  - project.e500-firmware-mods
+  status_summary: Version 1.0.0 is from 2026-12-24. The documents show the camera screens, but do not say what was tested
+    on a camera or whether a failed update can be recovered.
+  tagline: Film looks, developed inside an E-300 from 2004.
+  description:
+  - You shoot in RAW, and the camera queues each photo. Press Delete in shooting mode, choose a look and grain, and it
+    makes JPEGs while your RAW files stay as they were.
+  - A web page patches your own official 1.5 file on your computer. The camera is updated once; the rest lives on the
+    CompactFlash card, so later versions need no update.
+  - Hold MENU while switching on to start the camera as stock. All nine languages in the firmware can be used on any body.
+  maintainers:
+  - label: webnovel-web
+    url: https://github.com/webnovel-web
+  links:
+  - label: Install guide
+    url: https://github.com/webnovel-web/REVIVEE300/blob/main/docs/MANUAL_EN.md#3-installation-guide
+  camera_notes:
+  - camera_id: camera.e300
+    note: The install guide is linked on the project page. It takes a web browser, a CompactFlash card and your own official
+      1.5 file. The project does not say whether a failed update can be recovered.
+  features:
+  - name: Looks developed in the camera
+    summary: 57 colour, black and white and creative looks with optional grain, from RAW.
+    camera_ids:
+    - camera.e300
+    status: released
+    themes:
+    - film-looks
+    - monochrome
+    - card-loaded
+    source_ref: source.revive-e300.manual
+  - name: Queue that finishes on its own
+    summary: Works through a burst with the buttons locked, then switches the camera off.
+    camera_ids:
+    - camera.e300
+    status: released
+    themes:
+    - bursts
+    source_ref: source.revive-e300.manual
+  - name: All nine menu languages
+    summary: Including Japanese, Chinese and Korean, on a body from any region.
+    camera_ids:
+    - camera.e300
+    status: released
+    themes:
+    - languages
+    source_ref: source.revive-e300.manual

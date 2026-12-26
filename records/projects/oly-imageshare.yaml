@@ -1,0 +1,43 @@
+schema_version: 1
+records:
+- type: project
+  id: project.oly-imageshare
+  title: Oly ImageShare
+  summary: A small open-source Android app that browses, downloads and deletes photos on Wi-Fi Olympus and OM SYSTEM cameras.
+  source_refs:
+  - source.oly-imageshare.readme
+  - source.oly-imageshare.api
+  topics:
+  - interfaces
+  - tooling
+  last_reviewed: '2026-12-26'
+  url: https://github.com/RigacciOrg/oly-imageshare
+  kind: tool
+  camera_ids:
+  - camera.em10-iv
+  - camera.em10-ii
+  contribution_home: https://github.com/RigacciOrg/oly-imageshare/issues
+  related_projects:
+  - project.camera-wifi-manager
+  - project.olympus-wifi
+  status_summary: The notes record answers from an E-M10 Mark IV and an E-M10 Mark II; other cameras with Connection to
+    Smartphone may work. The newest commit is from 2026-11-14.
+  tagline: A small photo download app without ads or tracking.
+  description:
+  - See everything on the card, newest first, then download or delete what you select, including RAW files and movies.
+    It checks the connection for you.
+  - It talks only to the camera and asks for no account. It works with the official firmware and changes nothing in the
+    camera.
+  maintainers:
+  - label: RigacciOrg
+    url: https://github.com/RigacciOrg
+  features:
+  - name: Browse, download and delete
+    summary: Photos, RAW files and movies, on Android 7 or newer.
+    camera_ids:
+    - camera.em10-iv
+    - camera.em10-ii
+    status: released
+    themes:
+    - computer
+    source_ref: source.oly-imageshare.readme

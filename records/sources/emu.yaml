@@ -7,7 +7,7 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: README.md
-  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
+  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
   last_reviewed: '2026-12-26'
 - type: source
   id: source.emu.container
@@ -16,7 +16,7 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: docs/firmware-container.md
-  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
+  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
   last_reviewed: '2026-12-26'
 - type: source
   id: source.emu.architecture
@@ -26,7 +26,7 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: emu/ARCHITECTURE.md
-  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
+  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
   last_reviewed: '2026-12-26'
 - type: source
   id: source.emu.cores
@@ -35,7 +35,7 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: docs/om1-cores-spec.md
-  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
+  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
   last_reviewed: '2026-12-26'
 - type: source
   id: source.emu.readme-current
@@ -44,7 +44,7 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: README.md
-  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
+  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
   locator: 'README.md: introduction, What works today, body table'
   published_on: null
   last_reviewed: '2026-12-26'
@@ -57,7 +57,7 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: analysis/caduceus-om3/README.md
-  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
+  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
   last_reviewed: '2026-12-26'
 - type: source
   id: source.emu.modelcheck-nov19
@@ -90,7 +90,7 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: docs/mcp.md
-  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
+  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
   last_reviewed: '2026-12-26'
 - type: source
   id: source.emu.models
@@ -99,7 +99,7 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: emu/src/fw/models.mjs
-  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
+  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
   last_reviewed: '2026-12-26'
 - type: source
   id: source.emu.fork-e113
@@ -134,3 +134,23 @@ records:
   last_checked: '2026-12-26'
   tracked_ref: ce2f7fb25b9ae046a36588db57ecd3ea564cab42
   last_reviewed: '2026-12-24'
+- type: source
+  id: source.emu.fork-e111
+  title: 'OM-Emu fork by snipsengineering: Stylus 1 start-up'
+  summary: How the Stylus 1 starts in the emulator and what is not modelled.
+  source_kind: github-file
+  repo_id: repo.snipsengineering-om-emu-stylus1
+  path: docs/e111-boot-spec.md
+  commit: 4c9ed8cc3a99ddbcb5402ad0ba5d792ac3d490a7
+  tracked_ref: e111
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.emu.fork-e111-films
+  title: Film looks for the Stylus 1, emulator only
+  summary: Puts EPM2Mod looks in the 11 art filters; not tried on a camera.
+  source_kind: github-file
+  repo_id: repo.snipsengineering-om-emu-stylus1
+  path: tools/stylus1-films/README.md
+  commit: 4c9ed8cc3a99ddbcb5402ad0ba5d792ac3d490a7
+  tracked_ref: e111
+  last_reviewed: '2026-12-26'

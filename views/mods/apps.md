@@ -48,6 +48,34 @@ Latest: v0.11.0, 16 Dec 2026
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="PEN E-PL9" markdown="1">
+
+[FilmPen](../projects/filmpen.md){ .card-title }
+
+Load a film on your laptop and let your PEN photos develop themselves.
+
+For: PEN E-PL9
+{ .card-cameras }
+
+Tool
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-D E-M10 Mark IV|OM-D E-M10 Mark II" markdown="1">
+
+[Oly ImageShare](../projects/oly-imageshare.md){ .card-title }
+
+A small photo download app without ads or tracking.
+
+For: OM-D E-M10 Mark IV, OM-D E-M10 Mark II
+{ .card-cameras }
+
+Tool
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="" markdown="1">
 
 [Oly Remote](../projects/oly-remote.md){ .card-title }
@@ -161,6 +189,48 @@ For: OM-1 Mark II
 { .card-cameras }
 
 Latest: v0.5.0-beta2 (pre-release), 9 Nov 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="CAMEDIA C-2|CAMEDIA C-720 Ultra Zoom" markdown="1">
+
+[RAWSpark](../projects/rawspark.md){ .card-title }
+
+Opens EXSpark RAW photos in your photo editor.
+
+For: CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom
+{ .card-cameras }
+
+Latest: V0.4-b0016, 25 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="PEN-F" markdown="1">
+
+[Shutterlink](../projects/shutterlink.md){ .card-title }
+
+Live view and long exposures from your phone or watch.
+
+For: PEN-F
+{ .card-cameras }
+
+Tool
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="Tough TG-6|Tough TG-1" markdown="1">
+
+[ToughFix](../projects/toughfix.md){ .card-title }
+
+Fresh GPS data for Tough cameras, straight from Linux.
+
+For: Tough TG-6, Tough TG-1
+{ .card-cameras }
+
+Latest: v0.1.3, 8 Nov 2026
 { .card-meta }
 
 </div>

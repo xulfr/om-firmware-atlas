@@ -4,11 +4,11 @@
 
 Update file name, version and runtime base of the main program for each supported camera.
 
-**[Open original source](https://github.com/flatpanda/om-emu/blob/1264d737dedb2dc5aec08a9f397f7e98d89808a4/emu/src/fw/models.mjs)**
+**[Open original source](https://github.com/flatpanda/om-emu/blob/be40c96eb5c55a5dfe91b2672ca4808f469ddc6b/emu/src/fw/models.mjs)**
 
 **Kind:** github file. **Locator:** emu/src/fw/models.mjs.
 
-**Revision / release:** `1264d737dedb2dc5aec08a9f397f7e98d89808a4`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `be40c96eb5c55a5dfe91b2672ca4808f469ddc6b`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

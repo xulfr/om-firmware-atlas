@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: release
+  id: release.revive-e300.v1.0.0
+  project_id: project.revive-e300
+  tag: v1.0.0
+  title: E-300 custom firmware DV2D73-A
+  date: '2026-12-24'
+  prerelease: false
+  camera_ids:
+  - camera.e300
+  highlights:
+  - 57 looks developed in the camera from RAW
+  - Queue with a lock and automatic power-off
+  - All nine menu languages
+  warning: The project does not say what was tested on a camera or whether a failed update can be recovered.
+  source_ref: source.revive-e300.readme

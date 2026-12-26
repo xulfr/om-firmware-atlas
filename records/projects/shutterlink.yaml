@@ -1,0 +1,42 @@
+schema_version: 1
+records:
+- type: project
+  id: project.shutterlink
+  title: Shutterlink
+  summary: A paid remote control for the PEN-F and other Wi-Fi cameras, for iPhone, Apple Watch and Android.
+  source_refs:
+  - source.shutterlink.readme
+  topics:
+  - interfaces
+  - capture
+  - tooling
+  last_reviewed: '2026-12-26'
+  url: https://github.com/Isaacsol211/Pen-F-app
+  kind: tool
+  camera_ids:
+  - camera.pen-f
+  contribution_home: https://github.com/Isaacsol211/Pen-F-app/issues
+  related_projects:
+  - project.oly-remote
+  - project.omlight
+  status_summary: Only the PEN-F has been tried on a real camera. Every other Olympus and OM SYSTEM body on its list is
+    marked researched only. The README gives a 30-day free trial, then one payment of $4.99. The newest commit is from
+    2026-12-08.
+  tagline: Live view and long exposures from your phone or watch.
+  description:
+  - Shows live view and sets aperture, shutter, ISO and white balance. It runs Bulb, Live Time and Live Composite, records
+    video and downloads photos and RAW files.
+  - It works with the official firmware and changes nothing in the camera. The code is public, but the repository states
+    no licence.
+  maintainers:
+  - label: Isaacsol211
+    url: https://github.com/Isaacsol211
+  features:
+  - name: Remote control with live view
+    summary: Exposure settings, touch focus, long exposures, video and downloads.
+    camera_ids:
+    - camera.pen-f
+    status: released
+    themes:
+    - computer
+    source_ref: source.shutterlink.readme

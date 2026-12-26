@@ -1,0 +1,18 @@
+schema_version: 1
+records:
+- type: release
+  id: release.cados.v0.1.0
+  project_id: project.cados
+  tag: v0.1.0
+  title: CadOS 0.1.0
+  date: '2026-12-25'
+  prerelease: false
+  camera_ids:
+  - camera.em5
+  highlights:
+  - Focus peaking in four colours and a 3x magnify step
+  - White balance from 1000 K and four one-touch slots
+  - Aperture ring of Panasonic lenses in A and M
+  warning: Tested on one camera. At 3x, peaking also marks parts that are not in focus. No recovery is known for an E-M5
+    that will not start.
+  source_ref: source.cados.versions

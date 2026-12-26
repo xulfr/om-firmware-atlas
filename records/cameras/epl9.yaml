@@ -20,4 +20,5 @@ records:
   project_ids:
   - project.epl9-lab
   - project.caduceus-epl9
+  - project.filmpen
   coverage: initial-review

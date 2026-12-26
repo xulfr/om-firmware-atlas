@@ -21,4 +21,5 @@ records:
   - project.caduceus-em5-ii
   - project.em5ii-fw
   - project.omlight
+  - project.olymging-recipe
   coverage: initial-review

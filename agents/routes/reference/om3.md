@@ -84,18 +84,18 @@ Exact-build facts only: never apply an address to another build or body. Status:
 [d8]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-gnd.md#donor-choice
 [d9]: https://github.com/androidfanman/caduceus-om3/blob/7c87953dadeba226e8b44ee1d25ccb7843955295/research/notes/areas/stock-reuse.md#other
 [d10]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/docs/DEVELOPER_NOTES.md#proven-on-the-camera
-[d11]: https://github.com/flatpanda/om-emu/blob/1264d737dedb2dc5aec08a9f397f7e98d89808a4/analysis/caduceus-om3/README.md#21-the-section-table-and-the-loaders-end-words
-[d12]: https://github.com/flatpanda/om-emu/blob/1264d737dedb2dc5aec08a9f397f7e98d89808a4/analysis/caduceus-om3/README.md#22-the-copied-mask-and-its-single-writer
+[d11]: https://github.com/flatpanda/om-emu/blob/be40c96eb5c55a5dfe91b2672ca4808f469ddc6b/analysis/caduceus-om3/README.md#21-the-section-table-and-the-loaders-end-words
+[d12]: https://github.com/flatpanda/om-emu/blob/be40c96eb5c55a5dfe91b2672ca4808f469ddc6b/analysis/caduceus-om3/README.md#22-the-copied-mask-and-its-single-writer
 [d13]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/2026-11-17-75-picture-mode-closes-after-30-s-idle-not-8.md
-[d14]: https://github.com/flatpanda/om-emu/blob/1264d737dedb2dc5aec08a9f397f7e98d89808a4/analysis/caduceus-om3/README.md#83-what-in-their-recent-work-is-useful-to-om-emu
+[d14]: https://github.com/flatpanda/om-emu/blob/be40c96eb5c55a5dfe91b2672ca4808f469ddc6b/analysis/caduceus-om3/README.md#83-what-in-their-recent-work-is-useful-to-om-emu
 [d15]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/2026-12-14-camera-font-table-read-over-usb.md
-[d16]: https://github.com/flatpanda/om-emu/blob/1264d737dedb2dc5aec08a9f397f7e98d89808a4/analysis/caduceus-om3/README.md#27-the-creative-dial-and-the-settings-getters
+[d16]: https://github.com/flatpanda/om-emu/blob/be40c96eb5c55a5dfe91b2672ca4808f469ddc6b/analysis/caduceus-om3/README.md#27-the-creative-dial-and-the-settings-getters
 [d17]: https://github.com/androidfanman/caduceus-om3/blob/7c87953dadeba226e8b44ee1d25ccb7843955295/research/notes/areas/stock-reuse.md#settings-storage
 [d18]: https://github.com/androidfanman/caduceus-om3/blob/7c87953dadeba226e8b44ee1d25ccb7843955295/research/notes/areas/stock-reuse.md#crop-modes-image-aspect-54-xpan-219
 [d19]: https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/research/notes/2026-12-17-stock-colour-areas-found.md
 [d20]: https://github.com/androidfanman/caduceus-om3/blob/7c87953dadeba226e8b44ee1d25ccb7843955295/research/notes/areas/stock-reuse.md#files-and-card
 [d21]: https://github.com/androidfanman/caduceus-om3/blob/7c87953dadeba226e8b44ee1d25ccb7843955295/research/notes/areas/stock-reuse.md#text-and-fonts
 [d22]: https://github.com/androidfanman/caduceus-om3/blob/7c87953dadeba226e8b44ee1d25ccb7843955295/research/notes/areas/stock-reuse.md#pictures-and-icons
-[d23]: https://github.com/flatpanda/om-emu/blob/1264d737dedb2dc5aec08a9f397f7e98d89808a4/analysis/caduceus-om3/README.md#25-store-ms-tail
+[d23]: https://github.com/flatpanda/om-emu/blob/be40c96eb5c55a5dfe91b2672ca4808f469ddc6b/analysis/caduceus-om3/README.md#25-store-ms-tail
 
 Records: [hazards-om3.yaml](../../../records/reference/hazards-om3.yaml), [hazards-sections.yaml](../../../records/reference/hazards-sections.yaml), [hazards.yaml](../../../records/reference/hazards.yaml), [om3-1100-boot.yaml](../../../records/reference/om3-1100-boot.yaml), [om3-1100-gui.yaml](../../../records/reference/om3-1100-gui.yaml), [om3-1100-platform.yaml](../../../records/reference/om3-1100-platform.yaml), [om3-1100-stock.yaml](../../../records/reference/om3-1100-stock.yaml), [om3-1100.yaml](../../../records/reference/om3-1100.yaml).

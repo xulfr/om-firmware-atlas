@@ -151,6 +151,7 @@ Stock update file OLY_E_140_1100_0000_0000.BIN, 111,017,984 bytes; the only inpu
 - [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv) · [Repository or project home](https://github.com/hessius/Caduceus-EM10IV)
 - [OM-Emu](../projects/om-emu.md#for-em10-iv) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [db firmware / om-c-firmware](../projects/db-firmware.md#for-em10-iv) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
+- [Oly ImageShare](../projects/oly-imageshare.md#for-em10-iv) · [Repository or project home](https://github.com/RigacciOrg/oly-imageshare)
 
 ## Named addresses { #address-list }
 

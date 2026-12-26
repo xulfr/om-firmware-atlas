@@ -8,7 +8,7 @@ Exact ID: `camera.pen-f`. Codes: E122. [Human status view](../../../views/camera
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [pen-f.yaml](../../../records/cameras/pen-f.yaml) | Identity and aliases | 555 | ~139 |
+| [pen-f.yaml](../../../records/cameras/pen-f.yaml) | Identity and aliases | 612 | ~153 |
 | [pen-f-3101.yaml](../../../records/firmware/pen-f/pen-f-3101.yaml) | PEN-F firmware 3.1 | 519 | ~130 |
 
 ## Existing project homes
@@ -21,6 +21,8 @@ Exact ID: `camera.pen-f`. Codes: E122. [Human status view](../../../views/camera
 - [E-M1 Capture (omcap)](../projects/omcap.md): Controls the original E-M1 from a computer browser over Wi-Fi or USB, on stock firmware.
 - [PEN-F tone curves and grain](../projects/pen-f-tone-grain.md): Five-point tone curves for red, green and blue, film grain and gentler shading for the PEN-F on 3.1.
 - [olyom ISP bench](../projects/olyom-isp-bench.md): A browser page that shows how the PEN-F and close relatives turn RAW data into a picture, step by step, mainly for sharpening.
+- [Shutterlink](../projects/shutterlink.md): A paid remote control for the PEN-F and other Wi-Fi cameras, for iPhone, Apple Watch and Android.
+- [OM Workspace control](../projects/om-workspace-control.md): Develops ORF files from the command line with OM Workspace on a Mac, and searches for settings that match a look. For developers.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 

@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.om-workspace-control.readme
+  title: OM Workspace control overview
+  summary: The two commands, first steps and limits.
+  source_kind: github-file
+  repo_id: repo.mattb-olympus-color-profiles
+  path: README.md
+  commit: 4408f372fb2b6dac03a441ea9f44a5e0b4e38a53
+  last_reviewed: '2026-12-26'
+- type: source
+  id: source.om-workspace-control.compatibility
+  title: OM Workspace control compatibility
+  summary: What was verified, on which versions and files.
+  source_kind: github-file
+  repo_id: repo.mattb-olympus-color-profiles
+  path: docs/compatibility.md
+  commit: 4408f372fb2b6dac03a441ea9f44a5e0b4e38a53
+  last_reviewed: '2026-12-26'

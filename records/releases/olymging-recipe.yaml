@@ -1,0 +1,30 @@
+schema_version: 1
+records:
+- type: release
+  id: release.olymging-recipe.hv12
+  project_id: project.olymging-recipe
+  tag: hv12
+  title: Olymging Recipe hv12
+  date: '2026-12-25'
+  prerelease: false
+  camera_ids:
+  - camera.em1-ii
+  highlights:
+  - Light, Heavy and Super Heavy modes, chosen for each recipe.
+  - Each recipe keeps its own film grain.
+  warning: Use at your own risk. The project does not promise that a failed update can be recovered.
+  source_ref: source.olymging-recipe.readme
+- type: release
+  id: release.olymging-recipe.g62-v9g
+  project_id: project.olymging-recipe
+  tag: g62-v9g
+  title: Olymging Recipe v9g
+  date: '2026-12-24'
+  prerelease: false
+  camera_ids:
+  - camera.em5-ii
+  highlights:
+  - New film grain in three sizes, with optional colour grain.
+  - Black and white recipes come out as true black and white.
+  warning: Use at your own risk. The project does not promise that a failed update can be recovered.
+  source_ref: source.olymging-recipe.readme

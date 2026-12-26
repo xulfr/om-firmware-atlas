@@ -10,6 +10,9 @@ Model E118
 
 <section class="camera-view" id="install" data-view markdown="1">
 
+On this page: [Olymging Recipe](#olymging-recipe) · [Caduceus for E-M5 Mark II](#caduceus-em5-ii)
+{ .page-jumps }
+
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
@@ -17,6 +20,37 @@ Model E118
 - **Check the model.** These mods are for the OM-D E-M5 Mark II only. The [OM-D E-M5](em5.md) and [OM-D E-M5 Mark III](em5-iii.md) are different cameras.
 - **Check the firmware.** The mods below start from official firmware 4.1. Your camera's settings show its version.
 
+
+<section class="model-panel" markdown="1">
+
+## Olymging Recipe { #olymging-recipe }
+
+**g62-v9g**, 24 Dec 2026 · For official firmware 4.1
+{ .release-scope }
+
+Use at your own risk. The project does not promise that a failed update can be recovered.
+{ .release-warning }
+
+[Install guide](https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation){ .btn .btn-primary } · [Release notes & files](https://github.com/gguram/Olymging_Recipe/releases/tag/g62-v9g)
+
+**What you get**
+
+- **Recipes from Nikon and Lightroom files.** Converted on your computer, then chosen from the Picture Mode list.
+- **Film grain.** Six strengths, three sizes and optional colour grain, in photos only.
+- **Star ratings.** Rate photos in playback; Lightroom and Windows read the stars.
+
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. A window then builds the files; it can fetch the official firmware for you.
+- **Going back to stock.** The tool also saves the official file in a restore folder. Copy it to the card and update the same way.
+
+</div>
+
+[Full project details](../projects/olymging-recipe.md#for-em5-ii)
+
+</section>
 
 <section class="model-panel" markdown="1">
 
@@ -83,6 +117,7 @@ Stock update file OLY_E_118_4100_0000_0000.BIN.
 - [Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md#for-em5-ii) · [Repository or project home](https://github.com/yogihybo/Olympus-EM5ii-Firmware)
 - [E-M5 Mark II colour research](../projects/em5ii-fw.md#for-em5-ii) · [Repository or project home](https://github.com/harshmandan/em5ii-fw)
 - [OMLight](../projects/omlight.md#for-em5-ii) · [Repository or project home](https://github.com/nico2525nn/omlight)
+- [Olymging Recipe](../projects/olymging-recipe.md#for-em5-ii) · [Repository or project home](https://github.com/gguram/Olymging_Recipe)
 
 ## Sources and record
 

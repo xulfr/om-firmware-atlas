@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.e300
+  title: Olympus E-300
+  summary: 'E012: a 2004 Four Thirds SLR, with a mod for firmware 1.5 that develops film looks in the camera.'
+  source_refs:
+  - source.revive-e300.readme
+  topics: []
+  last_reviewed: '2026-12-26'
+  aliases:
+  - E-300
+  - E300
+  - EVOLT E-300
+  - E012
+  model_codes:
+  - E012
+  project_ids:
+  - project.revive-e300
+  coverage: initial-review

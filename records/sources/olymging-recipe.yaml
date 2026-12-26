@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.olymging-recipe.readme
+  title: Olymging Recipe overview and install
+  summary: Features, install steps, differences per camera, limits and going back to stock.
+  source_kind: github-file
+  repo_id: repo.gguram-olymging-recipe
+  path: README_EN.md
+  commit: 78cfcfd722cb11e9f210c3f6d4a8d6213e2d720e
+  last_reviewed: '2026-12-26'

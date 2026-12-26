@@ -8,8 +8,8 @@ Colour wheel, XPan format, eight switchable looks, shutter sounds and digital cr
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em12-firmware.yaml](../../../records/projects/em12-firmware.yaml) | Project scope, related work and contribution destination | 4,348 | ~1,087 |
+| [em12-firmware.yaml](../../../records/projects/em12-firmware.yaml) | Project scope, related work and contribution destination | 4,709 | ~1,178 |
 | [em12-firmware.yaml](../../../records/releases/em12-firmware.yaml) | Releases, newest first, with install details and warnings | 1,095 | ~274 |
-| [em12-firmware.yaml](../../../records/sources/em12-firmware.yaml) | Find the relevant source/observation ID; use bounded reads | 1,076 | ~269 |
+| [em12-firmware.yaml](../../../records/sources/em12-firmware.yaml) | Find the relevant source/observation ID; use bounded reads | 1,481 | ~371 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

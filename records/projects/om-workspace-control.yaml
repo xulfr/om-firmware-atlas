@@ -1,0 +1,48 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om-workspace-control
+  title: OM Workspace control
+  summary: Develops ORF files from the command line with OM Workspace on a Mac, and searches for settings that match a
+    look. For developers.
+  source_refs:
+  - source.om-workspace-control.readme
+  - source.om-workspace-control.compatibility
+  topics:
+  - tooling
+  last_reviewed: '2026-12-26'
+  url: https://github.com/mattb/olympus-color-profiles
+  kind: tool
+  camera_ids:
+  - camera.pen-f
+  contribution_home: https://github.com/mattb/olympus-color-profiles/issues
+  related_projects:
+  - project.oly-fw-analysis
+  - project.om-recipe-viewer
+  status_summary: Checked with OM Workspace 2.5.0.2 on Apple Silicon, with RAW files from a PEN-F and an E-M10 Mark II.
+    Other versions may not work, as it relies on undocumented parts of the program. The newest commit is from 2026-11-15.
+  tagline: Drive the official RAW engine from a script.
+  description:
+  - One command develops batches of RAW files with the OM Workspace installed on your Mac. Another tries many settings
+    and finds the closest match to an edited photo.
+  - It can also read and load the PEN-F colour and monochrome profiles. Loading writes settings to the camera, not firmware.
+  maintainers:
+  - label: mattb
+    url: https://github.com/mattb
+  features:
+  - name: RAW development by script
+    summary: Uses the installed OM Workspace engine for batches of ORF files.
+    camera_ids:
+    - camera.pen-f
+    status: released
+    themes:
+    - computer
+    source_ref: source.om-workspace-control.readme
+  - name: Match a look
+    summary: Searches for settings that come close to an edited photo.
+    camera_ids:
+    - camera.pen-f
+    status: released
+    themes:
+    - own-looks
+    source_ref: source.om-workspace-control.readme

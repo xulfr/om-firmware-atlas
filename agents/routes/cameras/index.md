@@ -8,6 +8,7 @@ Open only the matching route.
 |---|---|
 | [Olympus CAMEDIA C-2](c2.md) | A 2001 compact, also sold as D-230, with released firmware that adds RAW and manual control. |
 | [Olympus CAMEDIA C-720 Ultra Zoom](c720uz.md) | A 2002 compact with an 8x zoom, with released firmware that adds RAW photos. |
+| [Olympus E-300](e300.md) | E012: a 2004 Four Thirds SLR, with a mod for firmware 1.5 that develops film looks in the camera. |
 | [Olympus E-500](e500.md) | E035: a 2005 Four Thirds SLR, with long exposure brackets for firmware 1.3 that its author uses on one camera. |
 | [Olympus OM-D E-M1](em1.md) | E109: the original 2013 E-M1, with computer control on stock firmware, small optional patches and Panasonic Dual I.S. support for 4.6. |
 | [Olympus OM-D E-M1 Mark II](em1-ii.md) | E125: ten everyday menu and button changes for firmware 3.7, tested on a camera by their author. |
@@ -40,6 +41,8 @@ Open only the matching route.
 | [Olympus SP-550UZ](sp550uz.md) | A 2007 superzoom compact with a detailed hardware and firmware reference. Nothing to install. |
 | [Olympus SP-600UZ](sp600uz.md) | A 2010 superzoom. Its firmware starts in om-san-emu, with menus. Nothing to install. |
 | [Olympus SZ-12](sz12.md) | A 2012 superzoom compact. Its firmware starts in om-san-emu, with menus and live view. Nothing to install. |
+| [Olympus Tough TG-1](tg1.md) | A 2012 waterproof compact, with a Linux app that replaces its discontinued GPS assistance updates. |
+| [Olympus Tough TG-6](tg6.md) | A 2019 waterproof compact, with a Linux app that loads fresh GPS assistance data. |
 | [OM SYSTEM Tough TG-7](tg7.md) | E145: a compact camera, with an experimental manual exposure mode for firmware 1.1. |
 | [Olympus XZ-1](xz1.md) | E071: a 2011 compact, with a child lock for firmware 1.5 that its author installed on one camera. |
 | [Olympus XZ-10](xz10.md) | A 2013 premium compact. Its firmware starts in om-san-emu, with menus and live view. Nothing to install. |

@@ -4,11 +4,11 @@
 
 Changes, limits and test plan of the E-P1 2.6 build.
 
-**[Open original source](https://github.com/Ilia/pen-ep-mods/blob/a872521a0bcd33116160c441a07f9d410ec3add7/docs/releases/e-p1-v2.6.md)**
+**[Open original source](https://github.com/Ilia/pen-ep-mods/blob/535a3bc523b0373a9c9164514fc831cfa7e85bb5/docs/releases/e-p1-v2.6.md)**
 
 **Kind:** github file. **Locator:** docs/releases/e-p1-v2.6.md.
 
-**Revision / release:** `a872521a0bcd33116160c441a07f9d410ec3add7`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `535a3bc523b0373a9c9164514fc831cfa7e85bb5`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

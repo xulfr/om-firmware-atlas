@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.filmpen.readme
+  title: FilmPen overview and install
+  summary: Looks, install, connection steps, options and camera commands.
+  source_kind: github-file
+  repo_id: repo.dferreiramarques-filmpen
+  path: README.md
+  commit: cd3b4f47ee431b1712ff5f9070231d24f384df3e
+  last_reviewed: '2026-12-26'

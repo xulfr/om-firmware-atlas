@@ -8,7 +8,7 @@ Exact ID: `camera.em1-ii`. Codes: E125. [Human status view](../../../views/camer
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1-ii.yaml](../../../records/cameras/em1-ii.yaml) | Identity and aliases | 597 | ~150 |
+| [em1-ii.yaml](../../../records/cameras/em1-ii.yaml) | Identity and aliases | 625 | ~157 |
 | [em1-ii-3700.yaml](../../../records/firmware/em1-ii/em1-ii-3700.yaml) | OM-D E-M1 Mark II firmware 3.7 | 555 | ~139 |
 
 ## Existing project homes
@@ -19,6 +19,7 @@ Exact ID: `camera.em1-ii`. Codes: E125. [Human status view](../../../views/camer
 - [Caduceus for E-M1 Mark II](../projects/caduceus-em1-ii.md): Film looks from the SD card, 65:24 and 21:9 shapes, and longer movies for the E-M1 Mark II on 3.7.
 - [E-M1 Mark II feature ports](../projects/em1-ii-feature-ports.md): Stacking with any lens, no recording limit and Pro Capture L with any lens, moved to E-M1 Mark II 3.7 and never tried on a camera.
 - [E-M1 Capture (omcap)](../projects/omcap.md): Controls the original E-M1 from a computer browser over Wi-Fi or USB, on stock firmware.
+- [Olymging Recipe](../projects/olymging-recipe.md): Nikon recipes and Lightroom presets as in-camera looks, with film grain and star ratings, for the E-M1 Mark II, E-M5 Mark II and E-M10 Mark II.
 
 Compact technical reference for this camera: [reference shard](../reference/em1-ii.md).
 

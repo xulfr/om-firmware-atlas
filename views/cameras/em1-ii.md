@@ -10,7 +10,7 @@ Model E125
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [EM12 Firmware](#em12-firmware) · [em1II-final-mod](#em1-ii-final-mod) · [In development](#in-development)
+On this page: [EM12 Firmware](#em12-firmware) · [Olymging Recipe](#olymging-recipe) · [em1II-final-mod](#em1-ii-final-mod) · [In development](#in-development)
 { .page-jumps }
 
 
@@ -53,6 +53,38 @@ Unofficial, and only for the E-M1 Mark II. The publisher did only a first camera
 </div>
 
 [Full project details](../projects/em12-firmware.md#for-em1-ii)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
+## Olymging Recipe { #olymging-recipe }
+
+**hv12**, 25 Dec 2026 · For official firmware 3.7
+{ .release-scope }
+
+Use at your own risk. The project does not promise that a failed update can be recovered.
+{ .release-warning }
+
+[Install guide](https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation){ .btn .btn-primary } · [Release notes & files](https://github.com/gguram/Olymging_Recipe/releases/tag/hv12)
+
+**What you get**
+
+- **Recipes from Nikon and Lightroom files.** Converted on your computer, then chosen from the Picture Mode list.
+- **Heavy and Super Heavy modes.** Closer to the original preset, with clarity, texture and dehaze, for about 4 or 16 seconds a photo.
+- **Film grain.** Six strengths, three sizes and optional colour grain, in photos only.
+- [1 more feature](../projects/olymging-recipe.md#features)
+
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. A window then builds the files; it can fetch the official firmware for you.
+- **Going back to stock.** The tool also saves the official file in a restore folder. Copy it to the card and update the same way.
+
+</div>
+
+[Full project details](../projects/olymging-recipe.md#for-em1-ii)
 
 </section>
 
@@ -152,6 +184,7 @@ Stock update file OLY_E_125_3700_0000_0000.BIN.
 - [Caduceus for E-M1 Mark II](../projects/caduceus-em1-ii.md#for-em1-ii) · [Repository or project home](https://github.com/emudojo/caduceus)
 - [E-M1 Mark II feature ports](../projects/em1-ii-feature-ports.md#for-em1-ii) · [Repository or project home](https://github.com/kylemsguy/oly_fw_analysis)
 - [E-M1 Capture (omcap)](../projects/omcap.md#for-em1-ii) · [Repository or project home](https://github.com/HolmHaensel/omcap)
+- [Olymging Recipe](../projects/olymging-recipe.md#for-em1-ii) · [Repository or project home](https://github.com/gguram/Olymging_Recipe)
 
 ## Named addresses { #address-list }
 

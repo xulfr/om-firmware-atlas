@@ -8,12 +8,13 @@ Exact ID: `camera.epl9`. Codes: E133. [Human status view](../../../views/cameras
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [epl9.yaml](../../../records/cameras/epl9.yaml) | Identity and aliases | 539 | ~135 |
+| [epl9.yaml](../../../records/cameras/epl9.yaml) | Identity and aliases | 559 | ~140 |
 | [epl9-1101.yaml](../../../records/firmware/epl9/epl9-1101.yaml) | E-PL9 firmware 1.1, build 1101 | 520 | ~130 |
 
 ## Existing project homes
 
 - [E-PL9 Lab](../projects/epl9-lab.md): Film look research for the PEN E-PL9 on 1.1, run in an emulator. Nothing here is ready for a camera.
 - [Caduceus for E-PL9](../projects/caduceus-epl9.md): Shows that the PEN E-PL9 has the colour engine Caduceus needs, and that one tested camera refused every firmware update from an SD card.
+- [FilmPen](../projects/filmpen.md): Copies new JPEGs from a PEN E-PL9 over Wi-Fi and gives them one of three film looks on your computer.
 
 Then choose the [task topic](../topics/index.md). Read exact upstream sections only as needed. Do not transfer test results between models or packages.
