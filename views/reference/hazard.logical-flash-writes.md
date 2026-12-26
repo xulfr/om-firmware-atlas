@@ -20,11 +20,11 @@ Patch code should never write into the logical flash range. This is an inference
 - **Static analysis** ([Caduceus for E-P7](../projects/caduceus-ep7.md)): Marked as an inference with brick risk in the E-P7 firmware guide. Source: [E-P7 firmware guide](../sources/ep7.guide.md).
 - **Static analysis** ([Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)): On the E-M5 III 1.7 a stock write guard resets the camera on any flash write outside three data windows; program and boot areas are written only by updates. Source: [E-M5 III recovery](../sources/em5n.recovery.md).
 
-**[Full detail upstream](https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md)**
+**[Full detail upstream](https://github.com/cakelesscoder/caduceus-ep7/blob/50d4fb6734dd763e01d2a904699f3be0c14c4b3a/docs/FIRMWARE_GUIDE.md)**
 
 ## Sources and record
 
 - [E-P7 firmware guide](../sources/ep7.guide.md)
 - [E-M5 III recovery](../sources/em5n.recovery.md)
 
-[Canonical record](../../records/reference/hazards.yaml) · Last reviewed 18 Nov 2026.
+[Canonical record](../../records/reference/hazards.yaml) · Last reviewed 26 Dec 2026.

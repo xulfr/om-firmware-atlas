@@ -4,14 +4,14 @@
 
 How an AI coding tool can start a camera in the emulator, press keys, read the display and work with settings and memory, one call at a time.
 
-**[Open original source](https://github.com/flatpanda/om-emu/blob/75333b9eb9158986d0d8054c1b997501914cb361/docs/mcp.md)**
+**[Open original source](https://github.com/flatpanda/om-emu/blob/1264d737dedb2dc5aec08a9f397f7e98d89808a4/docs/mcp.md)**
 
 **Kind:** github file. **Locator:** docs/mcp.md.
 
-**Revision / release:** `75333b9eb9158986d0d8054c1b997501914cb361`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `1264d737dedb2dc5aec08a9f397f7e98d89808a4`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/emu.yaml) · Last reviewed 26 Dec 2026.

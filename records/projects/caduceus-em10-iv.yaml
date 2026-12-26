@@ -17,11 +17,12 @@ records:
   - source.cem10iv.v050
   - source.cem10iv.v051
   - source.cem10iv.v052rc1
+  - source.cem10iv.v052rc2
   topics:
   - colour
   - interfaces
   - patching
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   url: https://github.com/hessius/Caduceus-EM10IV
   kind: mod
   camera_ids:
@@ -35,8 +36,8 @@ records:
   status_summary: 'v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 file. Its notes report
     a short camera test on 2026-12-21; the longer video limit past 30 minutes is untested, and the hidden settings and Panasonic
     aperture ring were checked in an emulator only. v0.4.1 brought the Color Creator looks back after the freezes of earlier
-    versions (#115, #117), and v0.5.0 added looks in video, borders and wide aspects. A test version, v0.5.2-rc1 (2026-12-22),
-    is newer; its notes say neither of its two builds had been flashed and advise staying on v0.5.1 for everyday use.'
+    versions (#115, #117), and v0.5.0 added looks in video, borders and wide aspects. A test version, v0.5.2-rc2 (2026-12-24),
+    is newer; its notes say its final images ran only in an emulator and advise staying on v0.5.1 for everyday use.'
   install_guides:
   - camera_id: camera.em10-iv
     firmware_id: firmware.em10-iv-1100
@@ -75,6 +76,17 @@ records:
   - label: Roadmap tracker
     url: https://github.com/hessius/Caduceus-EM10IV/issues/35
   features:
+  - name: Lens correction and screenshot buttons
+    summary: A button that turns lens corrections off or on, and one that saves the screen to the card. In a test version
+      only, checked in an emulator.
+    camera_ids:
+    - camera.em10-iv
+    status: testing
+    themes:
+    - controls
+    - lenses
+    since: v0.5.2-rc2
+    source_ref: source.cem10iv.v052rc2
   - name: Film looks in video
     summary: Looks apply to video at the full frame rate since v0.5.0; grain, glow and the other effects are for photos only.
       Time-lapse movies get no looks (#161).

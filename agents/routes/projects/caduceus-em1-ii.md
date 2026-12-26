@@ -9,6 +9,6 @@ Film looks from the SD card, 65:24 and 21:9 shapes, and longer movies for the E-
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [caduceus-em1-ii.yaml](../../../records/projects/caduceus-em1-ii.yaml) | Project scope, related work and contribution destination | 2,675 | ~669 |
-| [caduceus-em1-ii.yaml](../../../records/sources/caduceus-em1-ii.yaml) | Find the relevant source/observation ID; use bounded reads | 1,069 | ~268 |
+| [caduceus-em1-ii.yaml](../../../records/sources/caduceus-em1-ii.yaml) | Find the relevant source/observation ID; use bounded reads | 1,291 | ~323 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

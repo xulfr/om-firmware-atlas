@@ -155,7 +155,7 @@ Stock update file OLY_E_137_1700_0000_0000.BIN; the notes' addresses refer to it
 - [Avoid the bare data-cache invalidate](../reference/hazard.bare-cache-invalidate.md) (single source)
 - [Write card files with 8.3 names from cached heap buffers](../reference/hazard.card-file-names.md) (camera-confirmed)
 - [Keep CPU reads of image memory below 0xc0000000](../reference/hazard.cpu-read-high-ram.md) (camera-confirmed)
-- [Check image-engine records against the bridge's limits](../reference/hazard.engine-record-refused.md) (camera-confirmed)
+- [Check image-engine records against the Live ND port's limits](../reference/hazard.engine-record-refused.md) (camera-confirmed)
 - [Never write to the logical flash range](../reference/hazard.logical-flash-writes.md) (corroborated)
 - [Runtime card loaders run too late to alter boot layouts or early IBIS init](../reference/hazard.runtime-loader-after-boot-layout.md) (draft, unverified (discord))
 - [Only call code in a section that has already loaded](../reference/hazard.section-load-order.md) (camera-confirmed)

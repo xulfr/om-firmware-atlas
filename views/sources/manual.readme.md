@@ -8,7 +8,7 @@ SD update research and explicitly obsolete static download links.
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `11df6ecf0cb2af97c6d51aded3f5e9c8d9e139cc`. **Retrieved:** 2026-11-17. **Last source check:** 2026-11-17.
+**Revision / release:** `11df6ecf0cb2af97c6d51aded3f5e9c8d9e139cc`. **Retrieved:** 2026-11-17. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

@@ -4,12 +4,12 @@
 
 E-P7 modifications and shared-panel/port research.
 
-[Contribution home](https://github.com/cakelesscoder/caduceus-ep7/issues). The latest release is v0.37 beta (2026-12-11, re-released 2026-12-12) for E-P7 firmware 1.1, a settings update mostly by piratenpanda with bracketing, High Res Shot and ND, spot metering at the AF target and manual-lens settings; its notes say it was camera-tested on an E-P7, with High Res and ND experimental. The changelog still lists the XPan freeze (#66) from v0.36, and v0.36 reversed the direction of hand-set Hue values. E-M10 IV is a research target here; hessius's separate port is released.
+[Contribution home](https://github.com/cakelesscoder/caduceus-ep7/issues). The latest release is v0.38.1 beta (2026-12-24) for E-P7 firmware 1.1. It adds Pro Capture, custom modes and longer focus brackets, mostly by piratenpanda, and its changelog says it was tested on a camera. It replaces v0.38, withdrawn the same day because its raw histogram could hang the camera. High Res Shot and ND stay experimental: a second shot started while the first is still being saved restarts the camera. The XPan freeze (#66) from v0.36 is still open. E-M10 IV is a research target here; hessius's separate port is released.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-ep7.yaml](../../../records/projects/caduceus-ep7.yaml) | Project scope, related work and contribution destination | 9,773 | ~2,444 |
-| [caduceus-ep7.yaml](../../../records/releases/caduceus-ep7.yaml) | Releases, newest first, with install details and warnings | 9,405 | ~2,352 |
-| [ep7.yaml](../../../records/sources/ep7.yaml) | Find the relevant source/observation ID; use bounded reads | 4,255 | ~1,064 |
+| [caduceus-ep7.yaml](../../../records/projects/caduceus-ep7.yaml) | Project scope, related work and contribution destination | 11,200 | ~2,800 |
+| [caduceus-ep7.yaml](../../../records/releases/caduceus-ep7.yaml) | Releases, newest first, with install details and warnings | 10,672 | ~2,668 |
+| [ep7.yaml](../../../records/sources/ep7.yaml) | Find the relevant source/observation ID; use bounded reads | 4,238 | ~1,060 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

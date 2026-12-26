@@ -22,7 +22,7 @@ The widest set of extras for the OM-D E-M1 Mark II.
 **Type:** mod · **Cameras:** [OM-D E-M1 Mark II](#for-em1-ii) · **Latest release:** [v1.6.0](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.0), 22 Dec 2026 · **Maintained by** [jinl1874](https://github.com/jinl1874)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>XPan 65:24</li><li>12-colour wheel</li><li>Looks on a button</li><li>Shutter sounds</li><li>Digital crop and AF-ON</li><li>Movie tools</li></ul><p>and 1 more</p></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>More picture formats</li><li>XPan 65:24</li><li>12-colour wheel</li><li>Looks on a button</li><li>Shutter sounds</li><li>Digital crop and AF-ON</li></ul><p>and 2 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -45,7 +45,7 @@ The menus and documents are in Chinese. The camera keeps showing 3.7.0 as its ve
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 7 features, including XPan 65:24, 12-colour wheel and Looks on a button.
+**For this camera:** 8 features, including More picture formats, XPan 65:24 and 12-colour wheel.
 { .card-for }
 
 **Get it:** [v1.6.0](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.0), 22 Dec 2026 · [Install guide](https://github.com/jinl1874/em12-firmware/blob/main/README.md)
@@ -64,6 +64,18 @@ As the project describes them. Status is the project's own; linked evidence is w
 
 <div class="feature-card" markdown="1">
 
+**More picture formats** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-more-picture-formats }
+
+2:1, 17:9, 2.39:1 and 5:4 beside the usual ones.
+
+[OM-D E-M1 Mark II](../cameras/em1-ii.md) · since v1.6.0
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
 **XPan 65:24** <span class="pill pill-released">Available</span>
 { .feature-head #feature-xpan-65-24 }
 
@@ -79,7 +91,7 @@ A wide 5184 x 1920 photo with matching frame lines and playback. It takes the pl
 **12-colour wheel** <span class="pill pill-released">Available</span>
 { .feature-head #feature-12-colour-wheel }
 
-Sets the strength of 12 colours from the Super Control Panel.
+Sets hue, saturation and lightness of 12 colours from the Super Control Panel.
 
 [OM-D E-M1 Mark II](../cameras/em1-ii.md)
 { .card-meta }
@@ -171,7 +183,7 @@ OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atl
 
 ## Status and open questions { #research-notes }
 
-Version 1.6.0 (2026-12-22) is the newest. Its notes say the publisher did a first test on a camera and that it needs more testing with other bodies, lenses and cards. Version 1.5.2 (2026-12-18) is the one the README reports as fully tested on a camera.
+Version 1.6.0 (2026-12-22) is the newest. The README says the publisher did a first test on a camera and that it needs more testing with other bodies, lenses and cards. It names 1.5.2 (2026-12-18), fully tested on a camera, as the version to go back to.
 
 ## Talk and report { #where-to-talk }
 
@@ -188,4 +200,4 @@ Version 1.6.0 (2026-12-22) is the newest. Its notes say the publisher did a firs
 - [EM12 Firmware 1.5.2 notes](../sources/em12-firmware.v152.md)
 - [EM12 Firmware 1.6.0 notes](../sources/em12-firmware.v160.md)
 
-[Canonical record](../../records/projects/em12-firmware.yaml) · Last reviewed 24 Dec 2026.
+[Canonical record](../../records/projects/em12-firmware.yaml) · Last reviewed 26 Dec 2026.

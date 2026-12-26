@@ -8,6 +8,8 @@ records:
   repo_id: repo.emudojo-caduceus
   path: docs/PORT_EM1MK2.md
   commit: 8bed0ae55d4e9bd4e737a23d272726b711be60c0
+  last_checked: '2026-12-26'
+  tracked_ref: omdem12-implement-colors-more
   last_reviewed: '2026-12-24'
 - type: source
   id: source.caduceus-em1-ii.changelog
@@ -17,6 +19,8 @@ records:
   repo_id: repo.emudojo-caduceus
   path: patches/omdem1mk2/CHANGELOG.md
   commit: 8bed0ae55d4e9bd4e737a23d272726b711be60c0
+  last_checked: '2026-12-26'
+  tracked_ref: omdem12-implement-colors-more
   last_reviewed: '2026-12-24'
 - type: source
   id: source.caduceus-em1-ii.memory
@@ -26,4 +30,6 @@ records:
   repo_id: repo.emudojo-caduceus
   path: docs/OMD-EM1-II/ARCHITECTURE_AND_MEMORY_MAP.md
   commit: 8bed0ae55d4e9bd4e737a23d272726b711be60c0
+  last_checked: '2026-12-26'
+  tracked_ref: omdem12-implement-colors-more
   last_reviewed: '2026-12-24'

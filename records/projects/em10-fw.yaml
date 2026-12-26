@@ -17,20 +17,21 @@ records:
   - emulation
   - interfaces
   - patching
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   url: https://github.com/cmdada/em10-fw
   kind: research
   camera_ids:
   - camera.em10
-  contribution_home: https://github.com/cmdada/em10-fw/issues
+  contribution_home: https://github.com/em10brew/em10-fw/issues
   related_projects:
   - project.om10mi-mods
   - project.om-emu
   - project.ghidra-mn103
   - project.fenykl
-  status_summary: 'The README lists what ran on the author''s camera: the loader, the capture plugins, the theme and the
-    web pages work; focus bracketing does not move the lens, and photo upload never got a network address. The newest commit
-    is from 2026-10-20.'
+  status_summary: 'The project has moved to the em10brew organisation, and this repository is archived; the author calls
+    its README out of date. That README lists what ran on the author''s camera: the loader, the capture plugins, the theme
+    and the web pages work; focus bracketing does not move the lens, and photo upload never got a network address. The Atlas
+    has not reviewed the new repositories yet.'
   tagline: A deep look inside the original OM-D E-M10, with plugins that load from the SD card.
   description:
   - The notes cover memory, start-up, the operating system, USB, Wi-Fi, movies, focus, menus and what a firmware update
@@ -42,6 +43,11 @@ records:
   maintainers:
   - label: cmdada
     url: https://github.com/cmdada
+  links:
+  - label: New home and install page
+    url: https://em10.adabit.org
+  - label: New repositories
+    url: https://github.com/em10brew
   features:
   - name: SD card plugins
     summary: A loader and an SDK for small programs that run from the card, with a page in the Setup menu.

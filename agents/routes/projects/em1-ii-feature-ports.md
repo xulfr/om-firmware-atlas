@@ -9,6 +9,6 @@ Stacking with any lens, no recording limit and Pro Capture L with any lens, move
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [em1-ii-feature-ports.yaml](../../../records/projects/em1-ii-feature-ports.yaml) | Project scope, related work and contribution destination | 2,183 | ~546 |
-| [em1-ii-feature-ports.yaml](../../../records/sources/em1-ii-feature-ports.yaml) | Find the relevant source/observation ID; use bounded reads | 753 | ~189 |
+| [em1-ii-feature-ports.yaml](../../../records/sources/em1-ii-feature-ports.yaml) | Find the relevant source/observation ID; use bounded reads | 891 | ~223 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

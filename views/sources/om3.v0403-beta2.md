@@ -8,7 +8,7 @@ Test version on top of v0.40.3-beta fixing #91, #97 and #99; camera-tested on an
 
 **Kind:** github file. **Locator:** releases/v0.40.3-beta2/NOTES.md (tag v0.40.3-beta2).
 
-**Revision / release:** `42ec22c6ca5fa9e5b1b5ec7460e4a4ae6309c1f5`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `42ec22c6ca5fa9e5b1b5ec7460e4a4ae6309c1f5`. **Retrieved:** 2026-11-21. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

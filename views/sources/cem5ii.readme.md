@@ -4,14 +4,14 @@
 
 Features, install steps, stock file hashes, use, lens results and going back to stock.
 
-**[Open original source](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/92db794e880e0315063d75520632d71485cefedd/README.md)**
+**[Open original source](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/9c60159d0624034dcbe4756604345cb18afe9193/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `92db794e880e0315063d75520632d71485cefedd`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `9c60159d0624034dcbe4756604345cb18afe9193`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em5-ii.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/caduceus-em5-ii.yaml) · Last reviewed 26 Dec 2026.

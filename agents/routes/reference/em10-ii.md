@@ -43,7 +43,7 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Power-on factor word | runtime-uncached | `0xa1c17c14` | data | camera-confirmed | [d12] |
 
 [d1]: https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/README.md#cable-at-run-time-the-card-gate
-[d2]: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md
+[d2]: https://github.com/cakelesscoder/caduceus-ep7/blob/50d4fb6734dd763e01d2a904699f3be0c14c4b3a/docs/FIRMWARE_GUIDE.md
 [d3]: https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/README.md#payload-rules
 [d4]: https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/README.md#hooks
 [d5]: https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/README.md#how-to-install-on-the-e-m10-mark-ii

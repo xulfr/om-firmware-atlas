@@ -8,7 +8,7 @@ Owner test of the first peaking-mf candidate and the rebuilt, pinned firmware on
 
 **Kind:** github file. **Locator:** docs/camera-log/2026-11-21-peaking-mf.md.
 
-**Revision / release:** `475486f4d581d090162ea9f733fb31e05bc6e08a`. **Retrieved:** 2026-11-22. **Last source check:** 2026-11-22.
+**Revision / release:** `475486f4d581d090162ea9f733fb31e05bc6e08a`. **Retrieved:** 2026-11-22. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

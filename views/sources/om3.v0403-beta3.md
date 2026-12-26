@@ -8,7 +8,7 @@ Test version on top of v0.40.3-beta fixing #91, #97, #99 and #101 (Delete); repl
 
 **Kind:** github file. **Locator:** releases/v0.40.3-beta3/NOTES.md (tag v0.40.3-beta3).
 
-**Revision / release:** `5a74a6074a96488dbf2ce03e13a370586a93ff6d`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `5a74a6074a96488dbf2ce03e13a370586a93ff6d`. **Retrieved:** 2026-11-21. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

@@ -200,7 +200,7 @@ The stabiliser runs on a separate chip with two MN10300-family cores; its progra
 **USB webcam (parked)** <span class="pill pill-research">Research</span>
 { .feature-head #feature-usb-webcam-parked }
 
-Test builds enumerate as a UVC webcam and stream a generated picture; live view over USB failed, so the work is parked.
+Test builds enumerate as a UVC webcam and stream a generated picture; live view over USB failed, so the work is parked. On test firmware based on the OM-5 II software, that camera's own webcam mode worked on the E-M5 III.
 
 [OM-D E-M5 Mark III](../cameras/em5-iii.md) · [Evidence](../capabilities/em5-iii-uvc-webcam.md)
 { .card-meta }
@@ -753,4 +753,4 @@ A research wiki with advice on mods. It ships no mods, builds, firmware or decom
 - [Sweep panorama](../sources/em5n.panorama.md)
 - [Cameras](../sources/em5n.cameras.md)
 
-[Canonical record](../../records/projects/em5-iii-notes.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/em5-iii-notes.yaml) · Last reviewed 26 Dec 2026.

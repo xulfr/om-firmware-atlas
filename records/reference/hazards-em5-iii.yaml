@@ -2,16 +2,17 @@ schema_version: 1
 records:
 - type: reference
   id: reference.hazard.engine-record-refused
-  title: Check image-engine records against the bridge's limits
-  summary: A record the bridge refuses parks the worker; the next image-engine use hangs.
+  title: Check image-engine records against the Live ND port's limits
+  summary: The notes' own Live ND port refuses a bad record and stops its worker; the next image-engine use hangs.
   topics:
   - capture
   - patching
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: hazard
   firmware_ids:
   - firmware.em5-iii-1700
-  note: Read the bridge checks (capacity, frame counts) for every change made to a job record before submitting it.
+  note: The check, called the bridge, belongs to the notes' Live ND port and looks at job 11 records. It is not in the stock
+    firmware. Read its limits (table sizes, frame counts) for every change made to a record before submitting it.
   consequence: Camera hang the next time anything uses the image processor, until the battery is pulled.
   symptoms:
   - symptom.freeze
@@ -19,7 +20,7 @@ records:
   - method: physical-camera
     source_ref: source.em5n.image-engine
     project_id: project.em5-iii-notes
-    summary: A record over the bridge's capacity hung an E-M5 III until a battery pull.
+    summary: A record over the port's own limits hung an E-M5 III until a battery pull.
   conflicts: []
   detail:
     source_ref: source.em5n.image-engine
@@ -56,7 +57,7 @@ records:
   topics:
   - platform
   - capture
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: hazard
   firmware_ids:
   - firmware.em5-iii-1700
@@ -82,7 +83,7 @@ records:
   topics:
   - platform
   - capture
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: hazard
   firmware_ids:
   - firmware.em5-iii-1700
@@ -105,7 +106,7 @@ records:
   summary: Long names and uncached source buffers produced empty files.
   topics:
   - patching
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   category: hazard
   firmware_ids:
   - firmware.em5-iii-1700

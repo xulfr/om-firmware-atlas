@@ -16,18 +16,18 @@ records:
   - interfaces
   - capture
   - tooling
-  last_reviewed: '2026-12-13'
+  last_reviewed: '2026-12-26'
   url: https://github.com/cakelesscoder/caduceus-ep7
   kind: mod
   camera_ids:
   - camera.ep7
   - camera.em10-iv
   contribution_home: https://github.com/cakelesscoder/caduceus-ep7/issues
-  status_summary: "The latest release is v0.37 beta (2026-12-11, re-released 2026-12-12) for E-P7 firmware 1.1, a
-    settings update mostly by piratenpanda with bracketing, High Res Shot and ND, spot metering at the AF target and
-    manual-lens settings; its notes say it was camera-tested on an E-P7, with High Res and ND experimental. The
-    changelog still lists the XPan freeze (#66) from v0.36, and v0.36 reversed the direction of hand-set Hue values.
-    E-M10 IV is a research target here; hessius's separate port is released."
+  status_summary: 'The latest release is v0.38.1 beta (2026-12-24) for E-P7 firmware 1.1. It adds Pro Capture, custom modes
+    and longer focus brackets, mostly by piratenpanda, and its changelog says it was tested on a camera. It replaces v0.38,
+    withdrawn the same day because its raw histogram could hang the camera. High Res Shot and ND stay experimental: a second
+    shot started while the first is still being saved restarts the camera. The XPan freeze (#66) from v0.36 is still open.
+    E-M10 IV is a research target here; hessius''s separate port is released.'
   related_projects:
   - project.caduceus-em10-iv
   - project.caduceus-om3
@@ -83,6 +83,53 @@ records:
   - label: Ports to other bodies
     url: https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/BODIES.md
   features:
+  - name: Pro Capture H and L
+    summary: Two drive modes that also save the frames from just before you press the shutter fully.
+    camera_ids:
+    - camera.ep7
+    status: released
+    themes:
+    - bursts
+    since: v0.38.1
+    source_ref: source.ep7.changelog
+  - name: AE and focus bracketing
+    summary: Bracketing in P, A, S and M. Focus brackets take 3 to 255 frames or stop at infinity since v0.38.1.
+    camera_ids:
+    - camera.ep7
+    status: released
+    themes:
+    - bursts
+    since: v0.37
+    source_ref: source.ep7.changelog
+  - name: Autofocus limiter
+    summary: Three distance ranges to keep the autofocus in. The limits are approximate.
+    camera_ids:
+    - camera.ep7
+    status: released
+    themes:
+    - focus-aids
+    since: v0.38.1
+    source_ref: source.ep7.changelog
+  - name: Custom Modes C1 to C3
+    summary: Store your settings and call them up from a menu or a button.
+    camera_ids:
+    - camera.ep7
+    status: released
+    themes:
+    - controls
+    since: v0.38.1
+    source_ref: source.ep7.changelog
+  - name: High Res Shot and averaged ND
+    summary: 80 MP raw files from a tripod, and ND2, ND4 or ND8 averaged into one raw file. Experimental, raw only, with
+      a wait needed between shots.
+    camera_ids:
+    - camera.ep7
+    status: testing
+    themes:
+    - high-res
+    - live-nd
+    since: v0.37
+    source_ref: source.ep7.changelog
   - name: On-camera look editor (HSLFX)
     summary: Film, Saturation, Hue, Light and Effects pages on the camera's own colour wheel; changed
       looks are marked with *.

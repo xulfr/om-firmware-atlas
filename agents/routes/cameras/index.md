@@ -7,6 +7,7 @@ Open only the matching route.
 | Route | Scope |
 |---|---|
 | [Olympus CAMEDIA C-2](c2.md) | A 2001 compact, also sold as D-230, with released firmware that adds RAW and manual control. |
+| [Olympus CAMEDIA C-720 Ultra Zoom](c720uz.md) | A 2002 compact with an 8x zoom, with released firmware that adds RAW photos. |
 | [Olympus E-500](e500.md) | E035: a 2005 Four Thirds SLR, with long exposure brackets for firmware 1.3 that its author uses on one camera. |
 | [Olympus OM-D E-M1](em1.md) | E109: the original 2013 E-M1, with computer control on stock firmware, small optional patches and Panasonic Dual I.S. support for 4.6. |
 | [Olympus OM-D E-M1 Mark II](em1-ii.md) | E125: ten everyday menu and button changes for firmware 3.7, tested on a camera by their author. |

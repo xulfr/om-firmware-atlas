@@ -8,7 +8,7 @@ PEN-F 3101 bases, section 3 descriptor and load callback.
 
 **Kind:** github file. **Locator:** docs/format/pen-f/ADDRESS_SPACES.md.
 
-**Revision / release:** `d565cb664d3bc37f883f844a3a0c9620efe018e4`. **Retrieved:** 2026-11-18. **Last source check:** 2026-11-18.
+**Revision / release:** `d565cb664d3bc37f883f844a3a0c9620efe018e4`. **Retrieved:** 2026-11-18. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

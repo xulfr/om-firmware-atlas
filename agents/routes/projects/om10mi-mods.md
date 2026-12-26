@@ -10,7 +10,7 @@ Firmware mod for the original OM-D E-M10 with 18 film looks, a colour wheel, per
 |---|---|---:|---:|
 | [om10mi-mods.yaml](../../../records/projects/om10mi-mods.yaml) | Project scope, related work and contribution destination | 8,823 | ~2,206 |
 | [om10mi-mods.yaml](../../../records/releases/om10mi-mods.yaml) | Releases, newest first, with install details and warnings | 4,156 | ~1,039 |
-| [om10mi-mods.yaml](../../../records/sources/om10mi-mods.yaml) | Find the relevant source/observation ID; use bounded reads | 8,352 | ~2,088 |
+| [om10mi-mods.yaml](../../../records/sources/om10mi-mods.yaml) | Find the relevant source/observation ID; use bounded reads | 8,470 | ~2,118 |
 | [om10mi-mods.yaml](../../../records/evidence/om10mi-mods.yaml) | Find the relevant source/observation ID; use bounded reads | 7,605 | ~1,902 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

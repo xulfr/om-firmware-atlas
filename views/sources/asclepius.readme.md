@@ -4,14 +4,14 @@
 
 Looks, features, credits and licences.
 
-**[Open original source](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/e9cad2ececf4e522abd6a36e17d9a1d1084b361c/README.md)**
+**[Open original source](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/a41b22cd624216a4f09e9182839d4c7565d1650e/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `e9cad2ececf4e522abd6a36e17d9a1d1084b361c`. **Retrieved:** 2026-12-25. **Last source check:** 2026-12-25.
+**Revision / release:** `a41b22cd624216a4f09e9182839d4c7565d1650e`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/asclepius.yaml) · Last reviewed 25 Dec 2026.
+[Canonical record](../../records/sources/asclepius.yaml) · Last reviewed 26 Dec 2026.

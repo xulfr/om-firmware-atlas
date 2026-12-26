@@ -16,14 +16,15 @@ records:
 - type: source
   id: source.db.releases
   title: db firmware releases
-  summary: Beta release notes through v0.4.8a, in Korean and English.
+  summary: Beta release notes through v0.5.0.a, in Korean and English.
   source_kind: github-release
   repo_id: repo.azqeurio-om-c-firmware
-  newest_tag: dbv0.4.8a
-  locator: Release listing, first page, through dbv0.4.8a (read 2026-12-13); dbv0.4.6b, dbv0.4.8 and dbv0.4.8a pages read
-    on 2026-12-13 except dbv0.4.6b
-  published_on: '2026-12-07'
+  newest_tag: dbv0.5.0.a
+  locator: Release listing read from the daily check of 2026-12-26. Notes through dbv0.4.8a were read on the release pages
+    on 2026-12-13, except dbv0.4.6b
+  published_on: '2026-12-15'
   last_reviewed: '2026-12-13'
+  last_checked: '2026-12-26'
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
   id: source.db.release042
@@ -126,6 +127,7 @@ records:
   tracked_ref: 036763267140bb418286d88b6dccb6246d91d7f7
   locator: README.md (Read before using, Features, Supported Cameras)
   last_reviewed: '2026-11-24'
+  last_checked: '2026-12-26'
 - type: source
   id: source.db.catalog048
   title: db firmware support server, 0.4.8 notes

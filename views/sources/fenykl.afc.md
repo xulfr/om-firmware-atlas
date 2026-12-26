@@ -8,7 +8,7 @@ The own contrast-AF client of the focus meter: what it reads, its state machine 
 
 **Kind:** github file. **Locator:** sdk/docs/afc.md.
 
-**Revision / release:** `dd8dde0ead63bfc2a722f65a7b86e19577ad9778`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `dd8dde0ead63bfc2a722f65a7b86e19577ad9778`. **Retrieved:** 2026-11-21. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

@@ -7,14 +7,14 @@ records:
   source_kind: github-file
   repo_id: repo.yogihybo-olympus-em5ii-firmware
   path: README.md
-  commit: 92db794e880e0315063d75520632d71485cefedd
-  last_reviewed: '2026-12-23'
+  commit: 9c60159d0624034dcbe4756604345cb18afe9193
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.cem5ii.changelog
   title: Caduceus for E-M5 Mark II changelog
-  summary: Changes in each version, including 1.1.2 and the 1.2.0 test versions.
+  summary: Changes in each version, including 1.2.0 and the 1.3.0 test versions.
   source_kind: github-file
   repo_id: repo.yogihybo-olympus-em5ii-firmware
   path: CHANGELOG.md
-  commit: 92db794e880e0315063d75520632d71485cefedd
-  last_reviewed: '2026-12-23'
+  commit: 9c60159d0624034dcbe4756604345cb18afe9193
+  last_reviewed: '2026-12-26'

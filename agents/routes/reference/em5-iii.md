@@ -12,7 +12,7 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Avoid the bare data-cache invalidate | single-source | [d2] |
 | Write card files with 8.3 names from cached heap buffers | camera-confirmed | [d3] |
 | Keep CPU reads of image memory below 0xc0000000 | camera-confirmed | [d4] |
-| Check image-engine records against the bridge's limits | camera-confirmed | [d5] |
+| Check image-engine records against the Live ND port's limits | camera-confirmed | [d5] |
 | Never write to the logical flash range | corroborated | [d6] |
 | Runtime card loaders run too late to alter boot layouts or early IBIS init | draft | — |
 | Only call code in a section that has already loaded | camera-confirmed | [d6] |
@@ -177,74 +177,74 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | User settings image (store 50) | runtime-cached | `0x623d1000..0x62411000` | data | camera-confirmed | [d30] |
 | Section ready bits | runtime-uncached | `0xa26565c0` | data | camera-confirmed | [d23] |
 
-[d1]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/reference/gotchas.md#corrected-beliefs
-[d2]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/reference/gotchas.md
-[d3]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/reference/gotchas.md#cache-and-card-files
-[d4]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/reference/gotchas.md#memory-and-buffers
-[d5]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/image-engine.md#safe-submission
-[d6]: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md
+[d1]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/reference/gotchas.md#corrected-beliefs
+[d2]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/reference/gotchas.md
+[d3]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/reference/gotchas.md#cache-and-card-files
+[d4]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/reference/gotchas.md#memory-and-buffers
+[d5]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/image-engine.md#safe-submission
+[d6]: https://github.com/cakelesscoder/caduceus-ep7/blob/50d4fb6734dd763e01d2a904699f3be0c14c4b3a/docs/FIRMWARE_GUIDE.md
 [d7]: https://github.com/atx/fenykl/blob/e599654bb5e0b93fa0cdbe1a356670d4d58a6c03/sdk/README.md#hooks
 [d8]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/boot-and-sections.md#boot-order-and-why-hooks-need-a-guard
 [d9]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/live-nd-port-layers.md#join-points-found-on-the-camera
-[d10]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/bodies/comparison.md
-[d11]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/live-nd.md#what-the-e-m5-iii-already-has
-[d12]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/webcam.md
+[d10]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/bodies/comparison.md
+[d11]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/features/live-nd.md#what-the-e-m5-iii-already-has
+[d12]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/features/webcam.md
 [d13]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-gnd.md#live-gnd-by-body
-[d14]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/hhhr.md#on-the-e-m5-iii
+[d14]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/features/hhhr.md#in-the-stock-e-m5-iii
 [d15]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/starry-sky-af.md#feature-on-newer-bodies
 [d16]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/boot-and-sections.md#addresses
 [d17]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/boot-and-sections.md#address-reference
-[d18]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/memory-and-storage.md#address-reference
-[d19]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/power-block.md#address-reference
+[d18]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/memory-and-storage.md#address-reference
+[d19]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/power-block.md#address-reference
 [d20]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#useful-routines-by-address
 [d21]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/mn103-cpu.md#address-reference
-[d22]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/memory-map.md#address-reference
+[d22]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/memory-map.md#address-reference
 [d23]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/boot-and-sections.md#sections-load-in-the-background
 [d24]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/interrupts-timers-dma.md#address-reference
 [d25]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/os-and-framework.md#address-reference
-[d26]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/recovery.md#address-reference
-[d27]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/cpu1-cpu2.md#address-reference
+[d26]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/firmware/recovery.md#address-reference
+[d27]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/cpu1-cpu2.md#address-reference
 [d28]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/soc-overview.md#address-reference
-[d29]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/arm-coprocessor.md#address-reference
+[d29]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/arm-coprocessor.md#address-reference
 [d30]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/saved-settings-and-menu-rows.md#where-the-values-live
-[d31]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/exposure.md#address-reference
+[d31]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/firmware/exposure.md#address-reference
 [d32]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/small-devices.md#address-reference
-[d33]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/recovery.md#flash-map-and-what-an-update-writes
-[d34]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/shutter.md#address-reference
+[d33]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/firmware/recovery.md#flash-map-and-what-an-update-writes
+[d34]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/shutter.md#address-reference
 [d35]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/stabiliser.md#address-reference
-[d36]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/wifi-debug-shell.md#simulated-button-presses
+[d36]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/features/wifi-debug-shell.md#simulated-button-presses
 [d37]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/sensor-link.md#address-reference
-[d38]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/flash.md#address-reference
+[d38]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/flash.md#address-reference
 [d39]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/display.md#address-reference
 [d40]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/graphics-pipeline.md#address-reference
-[d41]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/shell-commands.md#address-reference
-[d42]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/wifi-debug-shell.md#first-camera-test
-[d43]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/sensor.md#sensor-mode-requests
+[d41]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/features/shell-commands.md#address-reference
+[d42]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/features/wifi-debug-shell.md#first-camera-test
+[d43]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/sensor.md#sensor-mode-requests
 [d44]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/lens-communication.md#address-reference
 [d45]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/sync-is-panasonic.md#address-reference
 [d46]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/vsc-display-controller.md#address-reference
-[d47]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/image-engine.md#the-parameter-window-at-0x9d000000
+[d47]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/image-engine.md#the-parameter-window-at-0x9d000000
 [d48]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/c3d-gpu.md#address-reference
 [d49]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/shooting-sequencer.md#address-reference
-[d50]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/pen-f-profiles.md#address-reference
+[d50]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/features/pen-f-profiles.md#address-reference
 [d51]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/cpp-shooting-layer.md#address-reference
 [d52]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/saved-settings-and-menu-rows.md#how-the-menu-rows-are-added
-[d53]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/firmware/settings-and-menus.md#address-reference
-[d54]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/sensor.md#address-reference
+[d53]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/firmware/settings-and-menus.md#address-reference
+[d54]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/sensor.md#address-reference
 [d55]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/movie-stack.md#address-reference
-[d56]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/movie.md#address-reference
+[d56]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/features/movie.md#address-reference
 [d57]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/shooting-sequencer.md#the-state-table
-[d58]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/reference/gotchas.md#address-reference
+[d58]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/reference/gotchas.md#address-reference
 [d59]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/saved-settings-and-menu-rows.md#where-the-code-goes-the-boot-lesson
 [d60]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/patches/focus-stacking-any-lens.md#the-function
-[d61]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/audio.md#address-reference
-[d62]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/memory-map.md#spare-space-for-our-code
-[d63]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/usb.md#address-reference
+[d61]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/audio.md#address-reference
+[d62]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/memory-map.md#spare-space-for-our-code
+[d63]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/usb.md#address-reference
 [d64]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/osd-drawing.md#address-reference
 [d65]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/hardware/osd-drawing.md#the-draw-calls
-[d66]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/hardware/caches.md#address-reference
-[d67]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/wifi-debug-shell.md#start-up-from-the-card-file
-[d68]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/wifi-debug-shell.md#address-reference
+[d66]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/caches.md#address-reference
+[d67]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/features/wifi-debug-shell.md#start-up-from-the-card-file
+[d68]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/features/wifi-debug-shell.md#address-reference
 [d69]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/playback.md#address-reference
 
 Records: [em5-iii-1700-boot.yaml](../../../records/reference/em5-iii-1700-boot.yaml), [em5-iii-1700-capture.yaml](../../../records/reference/em5-iii-1700-capture.yaml), [em5-iii-1700-drawing.yaml](../../../records/reference/em5-iii-1700-drawing.yaml), [em5-iii-1700-notes-capture-1.yaml](../../../records/reference/em5-iii-1700-notes-capture-1.yaml), [em5-iii-1700-notes-capture-2.yaml](../../../records/reference/em5-iii-1700-notes-capture-2.yaml), [em5-iii-1700-notes-colour.yaml](../../../records/reference/em5-iii-1700-notes-colour.yaml), [em5-iii-1700-notes-display-1.yaml](../../../records/reference/em5-iii-1700-notes-display-1.yaml), [em5-iii-1700-notes-display-2.yaml](../../../records/reference/em5-iii-1700-notes-display-2.yaml), [em5-iii-1700-notes-interfaces.yaml](../../../records/reference/em5-iii-1700-notes-interfaces.yaml), [em5-iii-1700-notes-platform-1.yaml](../../../records/reference/em5-iii-1700-notes-platform-1.yaml), [em5-iii-1700-notes-platform-2.yaml](../../../records/reference/em5-iii-1700-notes-platform-2.yaml), [em5-iii-1700-notes-platform-3.yaml](../../../records/reference/em5-iii-1700-notes-platform-3.yaml), [em5-iii-1700-notes-tooling.yaml](../../../records/reference/em5-iii-1700-notes-tooling.yaml), [em5-iii-1700-platform.yaml](../../../records/reference/em5-iii-1700-platform.yaml), [em5-iii-1700-routines.yaml](../../../records/reference/em5-iii-1700-routines.yaml), [em5-iii-1700-settings.yaml](../../../records/reference/em5-iii-1700-settings.yaml), [hazards-em10-ii.yaml](../../../records/reference/hazards-em10-ii.yaml), [hazards-em5-iii.yaml](../../../records/reference/hazards-em5-iii.yaml), [hazards-sections.yaml](../../../records/reference/hazards-sections.yaml), [hazards.yaml](../../../records/reference/hazards.yaml).

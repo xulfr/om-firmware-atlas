@@ -8,7 +8,7 @@ Server code with single steps, breakpoints and watchpoints.
 
 **Kind:** github file. **Locator:** emu/bin/mcp.mjs.
 
-**Revision / release:** `ce2f7fb25b9ae046a36588db57ecd3ea564cab42`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
+**Revision / release:** `ce2f7fb25b9ae046a36588db57ecd3ea564cab42`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

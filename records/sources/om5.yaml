@@ -30,7 +30,7 @@ records:
   path: releases/v0.1.0-alpha12/README.md
   commit: 1357ef68b73df6c3636795f5a21d353fb8774110
   last_reviewed: '2026-11-17'
-  last_checked: '2026-11-21'
+  last_checked: '2026-12-26'
   retrieved_on: '2026-11-20'
 - type: source
   id: source.om5.image-store
@@ -41,7 +41,7 @@ records:
   path: research/OM5II-IMAGE-STORE-FAULT-2026-11-11.md
   commit: 1357ef68b73df6c3636795f5a21d353fb8774110
   last_reviewed: '2026-11-17'
-  last_checked: '2026-11-21'
+  last_checked: '2026-12-26'
   retrieved_on: '2026-11-20'
 - type: source
   id: source.om5.builder
@@ -55,13 +55,14 @@ records:
 - type: source
   id: source.om5.releases
   title: Caduceus OM-5 releases
-  summary: Published pre-releases for the OM-5 Mark II; v0.2.0-alpha1 is the newest.
+  summary: Published pre-releases for the OM-5 Mark II; v0.3.0-alpha1 is the newest.
   source_kind: github-release
   repo_id: repo.xulfr-caduceus-om5
-  newest_tag: v0.2.0-alpha1
-  locator: Releases page; release v0.2.0-alpha1
-  published_on: '2026-11-20'
+  newest_tag: v0.3.0-alpha1
+  locator: Release listing read from the daily check of 2026-12-26. Release v0.2.0-alpha1 was read on its page on 2026-11-20
+  published_on: '2026-12-22'
   last_reviewed: '2026-11-20'
+  last_checked: '2026-12-26'
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
   id: source.om5.roadmap
@@ -86,7 +87,7 @@ records:
   path: research/OM5II-STARTUP-FIX-2026-11-06.md
   commit: 1357ef68b73df6c3636795f5a21d353fb8774110
   last_reviewed: '2026-11-18'
-  last_checked: '2026-11-21'
+  last_checked: '2026-12-26'
   retrieved_on: '2026-11-20'
 - type: source
   id: source.om5.brick-risk
@@ -97,7 +98,7 @@ records:
   path: research/OM5II-BRICK-RISK.md
   commit: 1357ef68b73df6c3636795f5a21d353fb8774110
   last_reviewed: '2026-11-18'
-  last_checked: '2026-11-21'
+  last_checked: '2026-12-26'
   retrieved_on: '2026-11-20'
 - type: source
   id: source.om5.section7
@@ -108,7 +109,7 @@ records:
   path: research/OM5II-STOCK-SECTION7.md
   commit: 1357ef68b73df6c3636795f5a21d353fb8774110
   last_reviewed: '2026-11-18'
-  last_checked: '2026-11-21'
+  last_checked: '2026-12-26'
   retrieved_on: '2026-11-20'
 - type: source
   id: source.om5.v020-dev
@@ -148,7 +149,7 @@ records:
   commit: 1357ef68b73df6c3636795f5a21d353fb8774110
   published_on: null
   last_reviewed: '2026-11-20'
-  last_checked: '2026-11-21'
+  last_checked: '2026-12-26'
   reuse_note: Attributed synthesis of upstream documentation.
 - type: source
   id: source.om5.cp-grain
@@ -160,7 +161,7 @@ records:
   commit: 1357ef68b73df6c3636795f5a21d353fb8774110
   published_on: null
   last_reviewed: '2026-11-20'
-  last_checked: '2026-11-21'
+  last_checked: '2026-12-26'
   reuse_note: Attributed synthesis of upstream documentation.
 - type: source
   id: source.om5.v040-dev

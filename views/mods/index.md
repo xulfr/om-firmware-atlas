@@ -9,7 +9,7 @@ What people have built for these cameras. Each project is independent, with its 
 
 <div class="filter-bar" data-filter="mods" hidden>
 <label>Search<input type="search" data-filter-text placeholder="Name or feature" autocomplete="off"></label>
-<label>Camera<select data-filter-by="camera"><option value="">All</option><option value="CAMEDIA C-2">CAMEDIA C-2</option><option value="E-500">E-500</option><option value="OM-1">OM-1</option><option value="OM-1 Mark II">OM-1 Mark II</option><option value="OM-3">OM-3</option><option value="OM-5">OM-5</option><option value="OM-5 Mark II">OM-5 Mark II</option><option value="OM-D E-M1">OM-D E-M1</option><option value="OM-D E-M1 Mark II">OM-D E-M1 Mark II</option><option value="OM-D E-M1 Mark III">OM-D E-M1 Mark III</option><option value="OM-D E-M10 (Mark I)">OM-D E-M10 (Mark I)</option><option value="OM-D E-M10 Mark II">OM-D E-M10 Mark II</option><option value="OM-D E-M10 Mark III">OM-D E-M10 Mark III</option><option value="OM-D E-M10 Mark IV">OM-D E-M10 Mark IV</option><option value="OM-D E-M1X">OM-D E-M1X</option><option value="OM-D E-M5">OM-D E-M5</option><option value="OM-D E-M5 Mark II">OM-D E-M5 Mark II</option><option value="OM-D E-M5 Mark III">OM-D E-M5 Mark III</option><option value="PEN E-P1">PEN E-P1</option><option value="PEN E-P2">PEN E-P2</option><option value="PEN E-P3">PEN E-P3</option><option value="PEN E-P7">PEN E-P7</option><option value="PEN E-PL2">PEN E-PL2</option><option value="PEN E-PL3">PEN E-PL3</option><option value="PEN E-PL8">PEN E-PL8</option><option value="PEN E-PM2">PEN E-PM2</option><option value="PEN-F">PEN-F</option><option value="Tough TG-7">Tough TG-7</option><option value="XZ-1">XZ-1</option></select></label>
+<label>Camera<select data-filter-by="camera"><option value="">All</option><option value="CAMEDIA C-2">CAMEDIA C-2</option><option value="CAMEDIA C-720 Ultra Zoom">CAMEDIA C-720 Ultra Zoom</option><option value="E-500">E-500</option><option value="OM-1">OM-1</option><option value="OM-1 Mark II">OM-1 Mark II</option><option value="OM-3">OM-3</option><option value="OM-5">OM-5</option><option value="OM-5 Mark II">OM-5 Mark II</option><option value="OM-D E-M1">OM-D E-M1</option><option value="OM-D E-M1 Mark II">OM-D E-M1 Mark II</option><option value="OM-D E-M1 Mark III">OM-D E-M1 Mark III</option><option value="OM-D E-M10 (Mark I)">OM-D E-M10 (Mark I)</option><option value="OM-D E-M10 Mark II">OM-D E-M10 Mark II</option><option value="OM-D E-M10 Mark III">OM-D E-M10 Mark III</option><option value="OM-D E-M10 Mark IV">OM-D E-M10 Mark IV</option><option value="OM-D E-M1X">OM-D E-M1X</option><option value="OM-D E-M5">OM-D E-M5</option><option value="OM-D E-M5 Mark II">OM-D E-M5 Mark II</option><option value="OM-D E-M5 Mark III">OM-D E-M5 Mark III</option><option value="PEN E-P1">PEN E-P1</option><option value="PEN E-P2">PEN E-P2</option><option value="PEN E-P3">PEN E-P3</option><option value="PEN E-P7">PEN E-P7</option><option value="PEN E-PL2">PEN E-PL2</option><option value="PEN E-PL3">PEN E-PL3</option><option value="PEN E-PL8">PEN E-PL8</option><option value="PEN E-PM2">PEN E-PM2</option><option value="PEN-F">PEN-F</option><option value="Tough TG-7">Tough TG-7</option><option value="XZ-1">XZ-1</option></select></label>
 <p role="status" data-filter-status></p>
 </div>
 
@@ -17,6 +17,46 @@ Menu lists on a dark screen are drawn by the Atlas from the project's feature li
 { .image-caption }
 
 <div class="project-grid" id="mods" markdown="1">
+
+<div class="project-card" data-filter-item data-camera="OM-3" markdown="1">
+
+![A Paris street scene at night with warm, soft colour](../../docs/assets/projects/caduceus-om3/film-portra-400.jpg)
+{ .card-image }
+
+[Caduceus for OM-3](../projects/caduceus-om3.md){ .card-title }
+
+Film looks and a full colour editor, built into the OM SYSTEM OM-3.
+
+Black and white films · Level line · Peaking from the menu
+{ .card-features }
+
+For: OM-3
+{ .card-cameras }
+
+Latest: v0.42.1, 24 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="PEN E-P7|OM-D E-M10 Mark IV" markdown="1">
+
+![Eight film looks shown on four sample scenes](../../docs/assets/projects/caduceus-ep7/film-looks.jpg)
+{ .card-image }
+
+[Caduceus for E-P7](../projects/caduceus-ep7.md){ .card-title }
+
+The original Caduceus: HSLFX colour editing and 29 film looks for the PEN E-P7.
+
+Pro Capture H and L · AE and focus bracketing · Autofocus limiter
+{ .card-features }
+
+For: PEN E-P7
+{ .card-cameras }
+
+Latest: v0.38.1, 24 Dec 2026
+{ .card-meta }
+
+</div>
 
 <div class="project-card" data-filter-item data-camera="OM-5|OM-5 Mark II" markdown="1">
 
@@ -38,42 +78,34 @@ Latest: v0.3.0-alpha1 (pre-release), 22 Dec 2026
 
 </div>
 
-<div class="project-card" data-filter-item data-camera="OM-3" markdown="1">
+<div class="project-card" data-filter-item data-camera="OM-D E-M5 Mark II" markdown="1">
 
-![A Paris street scene at night with warm, soft colour](../../docs/assets/projects/caduceus-om3/film-portra-400.jpg)
-{ .card-image }
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>More look packs</li><li>Film looks on Color Creator</li><li>Preset MF</li><li>Focus distance bar</li><li>Screenshot button</li><li>Custom Features menu</li></ul><p>and 1 more</p></div></div>
 
-[Caduceus for OM-3](../projects/caduceus-om3.md){ .card-title }
+[Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md){ .card-title }
 
-Film looks and a full colour editor, built into the OM SYSTEM OM-3.
+Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark II.
 
-Peaking from the menu · Dials and the Fn lever · SD card build
-{ .card-features }
-
-For: OM-3
+For: OM-D E-M5 Mark II
 { .card-cameras }
 
-Latest: v0.42-beta (pre-release), 16 Dec 2026
+Latest: v1.3.0-alpha.2 (pre-release), 26 Dec 2026
 { .card-meta }
 
 </div>
 
-<div class="project-card" data-filter-item data-camera="PEN E-P7|OM-D E-M10 Mark IV" markdown="1">
+<div class="project-card" data-filter-item data-camera="CAMEDIA C-2|CAMEDIA C-720 Ultra Zoom" markdown="1">
 
-![Eight film looks shown on four sample scenes](../../docs/assets/projects/caduceus-ep7/film-looks.jpg)
-{ .card-image }
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Live view menu</li><li>Film recipes</li><li>RAW photos</li><li>Manual exposure</li><li>Lua scripts</li><li>Manual focus</li></ul><p>and 2 more</p></div></div>
 
-[Caduceus for E-P7](../projects/caduceus-ep7.md){ .card-title }
+[EXSpark](../projects/exspark.md){ .card-title }
 
-The original Caduceus: HSLFX colour editing and 29 film looks for the PEN E-P7.
+RAW for two compacts from 2001 and 2002, and full manual control on the C-2.
 
-On-camera look editor (HSLFX) · 29 film simulations · Colour mix and base curve
-{ .card-features }
-
-For: PEN E-P7
+For: CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom
 { .card-cameras }
 
-Latest: v0.37, 11 Dec 2026
+Latest: c720uz-fw-v0.2, 25 Dec 2026
 { .card-meta }
 
 </div>
@@ -94,6 +126,54 @@ Latest: v0.1, 25 Dec 2026
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="PEN E-P1|PEN E-P2|PEN E-P3" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Screen information</li><li>Stabiliser off</li><li>Film looks</li><li>Focus peaking and zebra</li><li>5:4, 21:9 and XPan formats</li><li>Portra 400 look</li></ul></div></div>
+
+[pen-ep-mods](../projects/pen-ep-mods.md){ .card-title }
+
+Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
+
+For: PEN E-P1, PEN E-P2, PEN E-P3
+{ .card-cameras }
+
+Latest: e-p1-v2.7-beta1 (pre-release), 24 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="PEN E-PL3|OM-D E-M10 Mark II" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>MySet</li><li>Card-loaded plugins</li><li>Film looks</li><li>Your own looks from LUTs and presets</li><li>Tone curves, grain and halation</li><li>Look name and manual lens data in EXIF</li></ul><p>and 5 more</p></div></div>
+
+[fovea](../projects/fovea.md){ .card-title }
+
+Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
+
+For: PEN E-PL3, OM-D E-M10 Mark II
+{ .card-cameras }
+
+Latest: v0.1.0, 24 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-D E-M10 Mark IV" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Lens correction and screenshot buttons</li><li>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li></ul><p>and 11 more</p></div></div>
+
+[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md){ .card-title }
+
+Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
+
+For: OM-D E-M10 Mark IV
+{ .card-cameras }
+
+Latest: v0.5.2-rc2 (pre-release), 24 Dec 2026
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="OM-5 Mark II" markdown="1">
 
 <div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Live ND32 and ND64 (LIVEND)</li><li>Filters and favourites for film looks</li><li>Lenses on stills</li><li>Card-loaded core and modules</li><li>Creative profiles (CREATPRF)</li><li>Film look (FILMLOOK)</li></ul><p>and 6 more</p></div></div>
@@ -110,41 +190,9 @@ Latest: v0.4.0, 23 Dec 2026
 
 </div>
 
-<div class="project-card" data-filter-item data-camera="CAMEDIA C-2" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>RAW with JPEG</li><li>Manual exposure</li><li>Lua scripts</li><li>Manual focus</li><li>Your own white balance</li><li>EXS-Harness emulator</li></ul></div></div>
-
-[EXSpark](../projects/exspark.md){ .card-title }
-
-RAW and full manual control for a 2 megapixel compact from 2001.
-
-For: CAMEDIA C-2
-{ .card-cameras }
-
-Latest: fw-v3.2-rc2-core-v1.2-rc2-b3 (pre-release), 23 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" data-filter-item data-camera="OM-D E-M5 Mark II" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks on Color Creator</li><li>Preset MF</li><li>Focus distance bar</li><li>Screenshot button</li><li>Custom Features menu</li><li>Edit a look on the camera</li></ul></div></div>
-
-[Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md){ .card-title }
-
-Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark II.
-
-For: OM-D E-M5 Mark II
-{ .card-cameras }
-
-Latest: v1.2.0-alpha.3 (pre-release), 23 Dec 2026
-{ .card-meta }
-
-</div>
-
 <div class="project-card" data-filter-item data-camera="OM-D E-M1 Mark II" markdown="1">
 
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>XPan 65:24</li><li>12-colour wheel</li><li>Looks on a button</li><li>Shutter sounds</li><li>Digital crop and AF-ON</li><li>Movie tools</li></ul><p>and 1 more</p></div></div>
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>More picture formats</li><li>XPan 65:24</li><li>12-colour wheel</li><li>Looks on a button</li><li>Shutter sounds</li><li>Digital crop and AF-ON</li></ul><p>and 2 more</p></div></div>
 
 [EM12 Firmware](../projects/em12-firmware.md){ .card-title }
 
@@ -154,22 +202,6 @@ For: OM-D E-M1 Mark II
 { .card-cameras }
 
 Latest: v1.6.0, 22 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" data-filter-item data-camera="OM-D E-M10 Mark IV" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li><li>Shared LOOKS.BIN, loaded at boot</li></ul><p>and 10 more</p></div></div>
-
-[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md){ .card-title }
-
-Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
-
-For: OM-D E-M10 Mark IV
-{ .card-cameras }
-
-Latest: v0.5.2-rc1 (pre-release), 22 Dec 2026
 { .card-meta }
 
 </div>
@@ -414,22 +446,6 @@ Latest: v2026.12.11, 11 Dec 2026
 
 </div>
 
-<div class="project-card" data-filter-item data-camera="PEN E-P1|PEN E-P2|PEN E-P3" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Stabiliser off</li><li>Film looks</li><li>Focus peaking and zebra</li><li>5:4, 21:9 and XPan formats</li><li>Portra 400 look</li></ul></div></div>
-
-[pen-ep-mods](../projects/pen-ep-mods.md){ .card-title }
-
-Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
-
-For: PEN E-P1, PEN E-P2, PEN E-P3
-{ .card-cameras }
-
-Latest: e-p1-v2.6, 8 Dec 2026
-{ .card-meta }
-
-</div>
-
 <div class="project-card" data-filter-item data-camera="OM-D E-M5" markdown="1">
 
 <div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>USB webcam</li><li>Webcam choice on the camera</li><li>Updates over USB</li></ul></div></div>
@@ -475,22 +491,6 @@ Custom looks · Card-loaded plugins · Settings tab L in the Custom menu
 { .card-features }
 
 For: OM-D E-M10 Mark II, PEN E-PL8
-{ .card-cameras }
-
-No release yet
-{ .card-meta }
-
-</div>
-
-<div class="project-card" data-filter-item data-camera="PEN E-PL3|OM-D E-M10 Mark II" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>MySet</li><li>Card-loaded plugins</li><li>Film looks</li><li>Looks fitted to Lightroom presets</li><li>Tone curves, grain and halation</li><li>Look name and manual lens data in EXIF</li></ul><p>and 5 more</p></div></div>
-
-[fovea](../projects/fovea.md){ .card-title }
-
-Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
-
-For: PEN E-PL3, OM-D E-M10 Mark II
 { .card-cameras }
 
 No release yet
@@ -770,7 +770,7 @@ No release yet
 
 <div class="project-card" data-filter-item data-camera="OM-D E-M10 Mark II" markdown="1">
 
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks</li><li>Manual lens list</li><li>Screenshot button</li><li>Lens correction button</li><li>65:24 and 21:9 formats</li></ul></div></div>
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Pre-capture</li><li>Battery percentage and Live Info</li><li>Shutter in Video</li><li>Film looks</li><li>Manual lens list</li><li>Screenshot button</li></ul><p>and 2 more</p></div></div>
 
 [Caduceus for E-M10 Mark II](../projects/caduceus-em10-ii.md){ .card-title }
 

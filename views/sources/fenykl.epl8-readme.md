@@ -8,7 +8,7 @@ What the E-PL8 port runs and its install steps.
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `d7296a235bf1c156b24e39e04980d680559fc0e8`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
+**Revision / release:** `d7296a235bf1c156b24e39e04980d680559fc0e8`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

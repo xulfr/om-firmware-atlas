@@ -8,7 +8,7 @@ Status on the camera, memory, two-stage loading and what is untested.
 
 **Kind:** github file. **Locator:** sdk/docs/epl8.md.
 
-**Revision / release:** `d7296a235bf1c156b24e39e04980d680559fc0e8`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
+**Revision / release:** `d7296a235bf1c156b24e39e04980d680559fc0e8`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

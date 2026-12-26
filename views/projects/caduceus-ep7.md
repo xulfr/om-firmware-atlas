@@ -19,7 +19,7 @@ The original Caduceus: HSLFX colour editing and 29 film looks for the PEN E-P7.
 
 </div>
 
-**Type:** mod · **Cameras:** [PEN E-P7](#for-ep7), [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.37](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37), 11 Dec 2026 · **Maintained by** [cakelesscoder](https://github.com/cakelesscoder)
+**Type:** mod · **Cameras:** [PEN E-P7](#for-ep7), [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.38.1](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.38.1), 24 Dec 2026 · **Maintained by** [cakelesscoder](https://github.com/cakelesscoder)
 { .facts }
 
 ![Eight film looks shown on four sample scenes](../../docs/assets/projects/caduceus-ep7/film-looks.jpg)
@@ -51,10 +51,10 @@ The author calls it beta and experimental: flashing modified firmware can crash 
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 19 features, including On-camera look editor (HSLFX), 29 film simulations and Colour mix and base curve.
+**For this camera:** 24 features, including Pro Capture H and L, AE and focus bracketing and Autofocus limiter.
 { .card-for }
 
-**Get it:** [v0.37](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37), 11 Dec 2026 · [Install guide](https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/INSTALL.md)
+**Get it:** [v0.38.1](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.38.1), 24 Dec 2026 · [Install guide](https://github.com/cakelesscoder/caduceus-ep7/blob/main/docs/INSTALL.md)
 { .card-get }
 
 [Install a mod on this camera](../cameras/ep7.md) · [Research and tests](../cameras/ep7.md#research)
@@ -83,6 +83,66 @@ The author calls it beta and experimental: flashing modified firmware can crash 
 As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
+
+<div class="feature-card" markdown="1">
+
+**Pro Capture H and L** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-pro-capture-h-and-l }
+
+Two drive modes that also save the frames from just before you press the shutter fully.
+
+[PEN E-P7](../cameras/ep7.md) · since v0.38.1
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**AE and focus bracketing** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-ae-and-focus-bracketing }
+
+Bracketing in P, A, S and M. Focus brackets take 3 to 255 frames or stop at infinity since v0.38.1.
+
+[PEN E-P7](../cameras/ep7.md) · since v0.37
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Autofocus limiter** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-autofocus-limiter }
+
+Three distance ranges to keep the autofocus in. The limits are approximate.
+
+[PEN E-P7](../cameras/ep7.md) · since v0.38.1
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Custom Modes C1 to C3** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-custom-modes-c1-to-c3 }
+
+Store your settings and call them up from a menu or a button.
+
+[PEN E-P7](../cameras/ep7.md) · since v0.38.1
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**High Res Shot and averaged ND** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-high-res-shot-and-averaged-nd }
+
+80 MP raw files from a tripod, and ND2, ND4 or ND8 averaged into one raw file. Experimental, raw only, with a wait needed between shots.
+
+[PEN E-P7](../cameras/ep7.md) · since v0.37
+{ .card-meta }
+
+</div>
 
 <div class="feature-card" markdown="1">
 
@@ -318,27 +378,27 @@ Make, preview and share looks in your browser, and export them for the camera or
 
 <div class="release-item" markdown="1">
 
-**[Caduceus v0.37 (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.37)** · 11 Dec 2026
+**[Caduceus v0.38.1 (beta)](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.38.1)** · 24 Dec 2026
 { .release-head }
 
-- A settings update almost all by piratenpanda (PRs #75 to #83): AE and Focus bracketing in P/A/S/M, Spot Metering at the AF target, EV Step and ISO Step, the full Peaking page, Lens Info Settings for manual lenses and Focus Ring direction.
-- High Res Shot (80 MP RAW) and ND2/ND4/ND8 averaged into one 20 MP RAW, experimental and RAW only, from a new EP7MOD/HIGHRES.BIN.
-- The notes say the update was camera-tested on an E-P7.
-- Re-released on 2026-12-12 so that Focus BKT moves the focus with Olympus lenses too (#84); the firmware screen still reads 0.37, so builds made before that date should be rebuilt and flashed again.
+- Pro Capture H and L, Custom Modes C1 to C3, a button for exposing to the right, an autofocus limiter and more of the camera's hidden menus. Almost all of it is by piratenpanda (PRs #88 to #115).
+- Focus bracketing takes the 3 to 255 frames you set, or stops at infinity. Version 0.37 stopped at 8.
+- Fixes for High Res files: their numbering, All Erase and the crop in DxO PhotoLab. The changelog says the release was tested on a camera.
+- It replaces v0.38, which was withdrawn on the day it came out. If you flashed v0.38, flash v0.38.1 over it.
 
-Beta. Known issue #66: in XPan (65:24) or 21:9, moving the Profile lever from COLOR or MONO back to the centre can freeze the camera (battery pull needed); switch to 4:3 first. High Res needs a tripod and merged files do not show in camera playback. The author warns that flashing can brick the camera; never flash an E-P7 build on another body.
+Beta. Wait a few seconds after the card light goes out between High Res or ND shots: starting a second one while the first is still being saved restarts the camera, also in v0.37. Do not shoot in the High Res drive with the Super Control Panel open. The XPan and Profile lever freeze (#66) is still open; switch to 4:3 first. High Res and ND need the new EP7MOD/HIGHRES.BIN. Never flash an E-P7 build on another body.
 { .release-warning }
 
-PEN E-P7: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.37)
+PEN E-P7: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P7+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-P7+%C2%B7+v0.38.1)
 { .release-scope }
 
 </div>
 
-[All 15 releases](../releases/caduceus-ep7.md)
+[All 16 releases](../releases/caduceus-ep7.md)
 
 ## Status and open questions { #research-notes }
 
-The latest release is v0.37 beta (2026-12-11, re-released 2026-12-12) for E-P7 firmware 1.1, a settings update mostly by piratenpanda with bracketing, High Res Shot and ND, spot metering at the AF target and manual-lens settings; its notes say it was camera-tested on an E-P7, with High Res and ND experimental. The changelog still lists the XPan freeze (#66) from v0.36, and v0.36 reversed the direction of hand-set Hue values. E-M10 IV is a research target here; hessius's separate port is released.
+The latest release is v0.38.1 beta (2026-12-24) for E-P7 firmware 1.1. It adds Pro Capture, custom modes and longer focus brackets, mostly by piratenpanda, and its changelog says it was tested on a camera. It replaces v0.38, withdrawn the same day because its raw histogram could hang the camera. High Res Shot and ND stay experimental: a second shot started while the first is still being saved restarts the camera. The XPan freeze (#66) from v0.36 is still open. E-M10 IV is a research target here; hessius's separate port is released.
 
 - [E-M10 IV target needs physical-camera evidence](https://github.com/cakelesscoder/caduceus-ep7/issues/21) (needs evidence)
 
@@ -359,6 +419,6 @@ Talk about it at [Caduceus Discord](../../docs/community.md#caduceus-discord), [
 - [Shared Control Panel direction](../sources/ep7.panel.md)
 - [Caduceus E-P7 releases](../sources/ep7.releases.md)
 - [Caduceus v0.35 (beta)](../sources/ep7.v035.md)
-- [Caduceus E-P7 changelog at v0.36.1](../sources/ep7.changelog.md)
+- [Caduceus E-P7 changelog at v0.38.1](../sources/ep7.changelog.md)
 
-[Canonical record](../../records/projects/caduceus-ep7.yaml) · Last reviewed 13 Dec 2026.
+[Canonical record](../../records/projects/caduceus-ep7.yaml) · Last reviewed 26 Dec 2026.

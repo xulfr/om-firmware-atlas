@@ -4,11 +4,11 @@
 
 An experimental Caduceus port for the E-M10 Mark II on 1.4 with 30 film looks and help for manual lenses.
 
-[Contribution home](https://github.com/jbierling/Caduceus-EM10II/issues). Version 0.3.0 is experimental and runs on one real camera. Menus, one look in a photo, lens data, screenshots, lens correction and glow were seen there. The other looks, wide formats, infrared swap and aperture ring are unconfirmed.
+[Contribution home](https://github.com/jbierling/Caduceus-EM10II/issues). Version 0.5.0 (2026-12-25) is experimental and runs on one real camera. Its notes list what was tried there, some of it in earlier test builds: pre-capture, looks in photos, faster glow, battery percentage and Live Info. Much of the rest ran in an emulator only. Update from any version before 0.4.1: those restart when you move the focus point in 65:24 or 21:9 and can show a wrong F-number.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-em10-ii.yaml](../../../records/projects/caduceus-em10-ii.yaml) | Project scope, related work and contribution destination | 3,544 | ~886 |
+| [caduceus-em10-ii.yaml](../../../records/projects/caduceus-em10-ii.yaml) | Project scope, related work and contribution destination | 4,786 | ~1,197 |
 | [caduceus-em10-ii.yaml](../../../records/sources/caduceus-em10-ii.yaml) | Find the relevant source/observation ID; use bounded reads | 1,030 | ~258 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

@@ -8,7 +8,7 @@ Reported coverage for 18 ports, native card support and EVF display limits.
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `ccfe2e0b39b90c0880f85f1ff2b3781663154dbb`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-20.
+**Revision / release:** `ccfe2e0b39b90c0880f85f1ff2b3781663154dbb`. **Retrieved:** 2026-11-20. **Last source check:** 2026-12-26.
 
 **Publication:** public. Attributed synthesis of upstream documentation.
 

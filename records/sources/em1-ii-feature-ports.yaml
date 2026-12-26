@@ -8,6 +8,8 @@ records:
   repo_id: repo.kylemsguy-oly-fw-analysis
   path: docs/features/em1-ii/FEATURE_PATCHES.md
   commit: 3171720a5a033dd1f8dab64d90de416ef215a27c
+  last_checked: '2026-12-26'
+  tracked_ref: feat/em1ii-pro-capture-l
   last_reviewed: '2026-12-24'
 - type: source
   id: source.em1-ii-feature-ports.em10-ii
@@ -17,4 +19,6 @@ records:
   repo_id: repo.kylemsguy-oly-fw-analysis
   path: docs/features/em10-ii/FEATURE_PATCHES.md
   commit: 3171720a5a033dd1f8dab64d90de416ef215a27c
+  last_checked: '2026-12-26'
+  tracked_ref: feat/em1ii-pro-capture-l
   last_reviewed: '2026-12-24'

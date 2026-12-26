@@ -39,7 +39,7 @@ Unofficial, and only for the E-M1 Mark II. The publisher did only a first camera
 **What you get**
 
 - **XPan 65:24.** A wide 5184 x 1920 photo with matching frame lines and playback. It takes the place of 3:4.
-- **12-colour wheel.** Sets the strength of 12 colours from the Super Control Panel.
+- **12-colour wheel.** Sets hue, saturation and lightness of 12 colours from the Super Control Panel.
 - **Looks on a button.** Eight looks from the SD card, switched with one button and named on the screen.
 - [2 more features](../projects/em12-firmware.md#features)
 
@@ -48,7 +48,7 @@ Unofficial, and only for the E-M1 Mark II. The publisher did only a first camera
 <div class="install-facts" markdown="1">
 
 - **Easiest: download it and follow the steps.** A charged battery and an SD card of 32 GB or less. The project offers a finished file, so nothing has to be built. The guide is in Chinese.
-- **Going back to stock.** The README says the official 3.7 file is offered beside version 1.0.15. Copy it to the card and update the same way.
+- **Going back to stock.** The README says the official 3.7 file is offered with release v1.4.0-Stable. Copy it to the card and update the same way.
 
 </div>
 

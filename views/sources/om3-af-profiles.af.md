@@ -8,7 +8,7 @@ Design, stock behaviour, emulator results and what is unsolved.
 
 **Kind:** github file. **Locator:** docs/features/om-3/AF_BUTTON_PROFILES.md.
 
-**Revision / release:** `3639ada26e32863e70327e35f8c9e000640aa43c`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
+**Revision / release:** `3639ada26e32863e70327e35f8c9e000640aa43c`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

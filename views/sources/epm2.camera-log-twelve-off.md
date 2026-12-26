@@ -8,7 +8,7 @@ Owner camera result for the films-twelve-off build on 2026-11-21, the checks not
 
 **Kind:** github file. **Locator:** docs/camera-log/2026-11-21-films-twelve-off.md.
 
-**Revision / release:** `f8f173d8b53d4370f85505cdec7be2b52d1ec830`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `f8f173d8b53d4370f85505cdec7be2b52d1ec830`. **Retrieved:** 2026-11-21. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

@@ -8,8 +8,8 @@ records:
   source_kind: github-file
   repo_id: repo.meghnus-om10mi-mods
   path: README.md
-  commit: a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb
-  last_reviewed: '2026-12-23'
+  commit: 05e4bda015cbb7f7c7dd3517138aeaedb238085e
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.om10mi.install
   title: om10mi-mods install guide
@@ -29,6 +29,7 @@ records:
   path: docs/GUIDE-56.md
   commit: c8d72448b8a2981cc995b70230e1619f1a89d39f
   last_reviewed: '2026-11-24'
+  last_checked: '2026-12-26'
 - type: source
   id: source.om10mi.changelog
   title: om10mi-mods changes
@@ -58,18 +59,20 @@ records:
   path: docs/lookfile/LOOKFILE_SPEC.md
   commit: c8d72448b8a2981cc995b70230e1619f1a89d39f
   last_reviewed: '2026-11-24'
+  last_checked: '2026-12-26'
 - type: source
   id: source.om10mi.releases
   title: om10mi-mods releases
-  summary: 'Four releases: v94 (2026-11-24), v88 (2026-11-23, pre-release, superseded), v87 (2026-11-21) and v56 (2026-11-10);
-    each has a Windows exe and a Python zip with SHA-256s, and the stock and result SHA-1s.'
+  summary: 'Five releases: v132 (2026-12-20), v94 (2026-11-24), v88 (2026-11-23, pre-release, superseded), v87 (2026-11-21)
+    and v56 (2026-11-10); each has a Windows exe and a Python zip.'
   source_kind: github-release
   repo_id: repo.meghnus-om10mi-mods
-  newest_tag: v94
+  newest_tag: v132
   locator: Releases page; release v94 at commit 84d4f36365270a9393d0b46b8beeae44a8e3491d; release v88 at commit 04f5184fc8c8a745ad4ec686b3f839177ee2ff4f;
     release v87 at commit 46874155947715e0d54baabe2df5006376c8bbab; release v56 at commit 20ef8fe846ec432bbfa361b8be3f0edca91d51ee
-  published_on: '2026-11-24'
+  published_on: '2026-12-20'
   last_reviewed: '2026-11-24'
+  last_checked: '2026-12-26'
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
   id: source.om10mi.issue-1
@@ -128,6 +131,7 @@ records:
   path: docs/GUIDE-COLOR-WHEEL.md
   commit: c8d72448b8a2981cc995b70230e1619f1a89d39f
   last_reviewed: '2026-11-24'
+  last_checked: '2026-12-26'
 - type: source
   id: source.om10mi.development
   title: om10mi-mods development and testing method
@@ -138,6 +142,7 @@ records:
   path: docs/DEVELOPMENT.md
   commit: c8d72448b8a2981cc995b70230e1619f1a89d39f
   last_reviewed: '2026-11-24'
+  last_checked: '2026-12-26'
 - type: source
   id: source.harness.readme
   title: oly-truepic-harness overview

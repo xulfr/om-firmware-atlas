@@ -8,7 +8,7 @@ The native Custom menu tab L: limits, persistence and the E-M10 Mark II install,
 
 **Kind:** github file. **Locator:** sdk/docs/ui.md.
 
-**Revision / release:** `dd8dde0ead63bfc2a722f65a7b86e19577ad9778`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `dd8dde0ead63bfc2a722f65a7b86e19577ad9778`. **Retrieved:** 2026-11-21. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

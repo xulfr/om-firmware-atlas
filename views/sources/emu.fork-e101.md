@@ -8,7 +8,7 @@ How the PEN E-PM2 starts in the emulator.
 
 **Kind:** github file. **Locator:** docs/e101-boot-spec.md.
 
-**Revision / release:** `39a1becf0ac264b27a4ea5963d32196719efffdb`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
+**Revision / release:** `39a1becf0ac264b27a4ea5963d32196719efffdb`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

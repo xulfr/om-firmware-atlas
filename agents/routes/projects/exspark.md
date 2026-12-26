@@ -2,14 +2,14 @@
 
 # EXSpark
 
-RAW photos, manual exposure, manual focus, white balance and Lua scripts for the 2001 CAMEDIA C-2, also sold as D-230.
+RAW photos for the CAMEDIA C-2 (also sold as D-230) and C-720 Ultra Zoom, with manual exposure, manual focus, white balance and Lua scripts on the C-2.
 
-[Contribution home](https://github.com/FamousMaslina/EXSpark/issues). Version 3.1 (2026-12-20) is the stable release; 3.2 RC2 (2026-12-23) is a pre-release. The author tests on their own C-2, and the newest menu changes passed computer tests only. Going back to stock worked with an earlier version.
+[Contribution home](https://github.com/FamousMaslina/EXSpark/issues). C-2 firmware 3.2 and C-720 Ultra Zoom firmware 0.2, both from 2026-12-25, are the current releases and share one Core file, 1.3. The README says every published release was tested on a camera. Going back to stock worked on a C-2 with an earlier version; recovery of a C-720 Ultra Zoom is not verified.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [exspark.yaml](../../../records/projects/exspark.yaml) | Project scope, related work and contribution destination | 3,303 | ~826 |
-| [exspark.yaml](../../../records/releases/exspark.yaml) | Releases, newest first, with install details and warnings | 856 | ~214 |
+| [exspark.yaml](../../../records/projects/exspark.yaml) | Project scope, related work and contribution destination | 4,536 | ~1,134 |
+| [exspark.yaml](../../../records/releases/exspark.yaml) | Releases, newest first, with install details and warnings | 2,717 | ~680 |
 | [exspark.yaml](../../../records/sources/exspark.yaml) | Find the relevant source/observation ID; use bounded reads | 1,285 | ~322 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

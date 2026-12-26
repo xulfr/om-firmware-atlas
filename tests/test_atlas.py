@@ -211,7 +211,8 @@ class AtlasTests(unittest.TestCase):
     def test_publication_age_does_not_renew_sources(self):
         row = self.catalogue.records["camera.om5-ii"]
         checked = self.catalogue.records["source.om5.readme"]["last_checked"]
-        notice = review_notice(self.catalogue, row, dt.date(2027, 1, 1))
+        oldest = min(self.catalogue.records[s]["last_checked"] for s in row["source_refs"])
+        notice = review_notice(self.catalogue, row, dt.date.fromisoformat(oldest) + dt.timedelta(days=31))
         self.assertIn("Sources last checked", notice)
         self.assertIn("may have changed since", notice)
         self.assertNotIn("may have changed", review_notice(self.catalogue, row, dt.date.fromisoformat(checked)))

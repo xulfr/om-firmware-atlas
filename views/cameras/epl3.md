@@ -10,7 +10,7 @@ Model E086
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [Fovea-Film](#fovea-film) · [In development](#in-development)
+On this page: [Fovea-Film](#fovea-film) · [fovea](#fovea)
 { .page-jumps }
 
 
@@ -50,30 +50,30 @@ On this page: [Fovea-Film](#fovea-film) · [In development](#in-development)
 
 </section>
 
-## In development { #in-development }
+<section class="model-panel" markdown="1">
 
-### fovea { #fovea }
+## fovea { #fovea }
 
-Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
+**v0.1.0**, 24 Dec 2026 · For official firmware 1.6
+{ .release-scope }
 
-- **MySet.** fovea's settings follow the E-PL3's Mysets, and P, A, S and M can each recall a Myset after a half-second pause. The README calls it new with a first camera run done (2026-12-06).
-- **Card-loaded plugins.** A one-time loader patch runs FOVEA.BIN from the card root at every normal boot; without the file the camera runs as stock. Cameras flashed with the fenykl loader need the fovea loader once.
-- **Film looks.** Looks modelled on film stocks such as Portra 400, Gold 200, Ektar 100, Kodachrome, Velvia, CineStill, Tri-X, HP5 and Acros, with strength and warmth, applied through the camera's colour matrix and white-balance gains. The README counts 21; the look table at the pinned commit lists 24.
-- **Tone curves, grain and halation.** Replacement tone and RGB curves and a Color Chrome style effect on stills, with grain and halation added to the raw image before the camera develops it. The curve hooks were measured on the camera; the Color Chrome effect and toning are marked not yet run there.
+Experimental: a failed flash can brick the camera, and the README says to use only one you can afford to lose. The apps are not signed. You need your own copy of the official firmware file.
+{ .release-warning }
 
-No release is published, so you build this yourself.
+[Install guide](https://github.com/leanderkuehnel0/fovea/blob/main/README.md#the-fovea-manager-app){ .btn .btn-primary } · [Release notes & files](https://github.com/leanderkuehnel0/fovea/releases/tag/v0.1.0)
 
-[Install guide](https://github.com/leanderkuehnel0/fovea/blob/main/README.md#install-on-the-e-pl3){ .btn .btn-ghost }
+**How it was tested.** No camera test recorded for this release. See the camera report for [fovea-loader (epl3/fovea-loader v3, FNL2 header)](../evidence/epl3-fovea-loader.md).
 
 <div class="install-facts" markdown="1">
 
-- **For experienced users: build it yourself in a terminal.** Linux or macOS, a terminal, your own copy of the official firmware and about 3.5 GB of build tools. The author says to use only a camera you can afford to lose.
+- **Some setup: install a tool or find a file first.** A Windows, macOS or Linux computer, your own copy of the official firmware, a charged battery and an SD card. An unsigned app patches the file and writes the card. The author says to use only a camera you can afford to lose.
 - **Going back to stock.** Remove FOVEA.BIN from the card for stock behaviour. The guide has no separate steps for removing the loader.
 
 </div>
 
 [Full project details](../projects/fovea.md#for-epl3)
 
+</section>
 
 ## Going back, and getting help { #help }
 

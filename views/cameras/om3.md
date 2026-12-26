@@ -10,7 +10,7 @@ Model E147
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [db firmware / om-c-firmware](#db-firmware) · [Caduceus for OM-3](#caduceus-om3) · [Nostalgia-OM](#nostalgia-om) · [In development](#in-development)
+On this page: [Caduceus for OM-3](#caduceus-om3) · [db firmware / om-c-firmware](#db-firmware) · [Nostalgia-OM](#nostalgia-om) · [In development](#in-development)
 { .page-jumps }
 
 
@@ -20,6 +20,44 @@ On this page: [db firmware / om-c-firmware](#db-firmware) · [Caduceus for OM-3]
 - **Check the model.** These mods are for the OM-3 only.
 - **Check the firmware.** The mods below start from official firmware 1.1. Your camera's settings show its version.
 
+
+<section class="model-panel" markdown="1">
+
+## Caduceus for OM-3 { #caduceus-om3 }
+
+**v0.42.1**, 24 Dec 2026 · For official firmware 1.1
+{ .release-scope }
+
+SD card build: from v0.42 you only copy the card files, from any older version flash the loader once. After flashing, delete DCOLYMP/E1479999.BIN from the card.
+{ .release-warning }
+
+[Install guide](https://androidfanman.github.io/caduceus-om3/pages/install/){ .btn .btn-primary } · [Release notes & files](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42.1)
+
+**What you get**
+
+- **Black and white films.** A B&W choice on the Color Channels row, with the camera's own eight colour filters, each with a level.
+- **Level line.** A horizon line that turns and moves with the camera and goes green when it is level from side to side.
+- **Peaking from the menu.** Rows on the camera's MF Assist page keep a button's peaking on at half-press, show it only at half-press, or bring it back by itself after menus and playback.
+- [22 more features](../projects/caduceus-om3.md#features)
+
+![A Paris street scene at night with warm, soft colour](../../docs/assets/projects/caduceus-om3/film-portra-400.jpg)
+{ .hero-image }
+
+FILM 1, Portra 400, on a sample photo from the project's tour. *Caduceus for OM-3 tour; photo by Pierre Blaché, public domain.*
+{ .image-caption }
+
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download it and follow the steps.** About 15 minutes, a Windows, macOS or Linux computer, a charged battery and an SD card. A small program asks which build you want and makes the update file for you.
+- **Going back to stock.** First set Image Aspect to 4:3 if it is 5:4, XPan or 21:9, in each custom mode too. The program also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/androidfanman/caduceus-om3/blob/main/docs/INSTALL.md#going-back-to-the-cameras-own-firmware)
+
+</div>
+
+[Full project details](../projects/caduceus-om3.md#for-om3)
+
+</section>
 
 <section class="model-panel" markdown="1">
 
@@ -50,44 +88,6 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 </div>
 
 [Full project details](../projects/db-firmware.md#for-om3)
-
-</section>
-
-<section class="model-panel" markdown="1">
-
-## Caduceus for OM-3 { #caduceus-om3 }
-
-**v0.42-beta (pre-release)**, 16 Dec 2026 · For official firmware 1.1
-{ .release-scope }
-
-A test version: the notes keep v0.41.1 as the current version. Hue settings in looks you made yourself turn by a new amount. The launcher asks before replacing your own films; after flashing, delete DCOLYMP/E1479999.BIN.
-{ .release-warning }
-
-[Install guide](https://androidfanman.github.io/caduceus-om3/pages/install/){ .btn .btn-primary } · [Release notes & files](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42-beta)
-
-**What you get**
-
-- **Peaking from the menu.** Rows on the camera's MF Assist page keep a button's peaking on at half-press, show it only at half-press, or bring it back by itself after menus and playback.
-- **Dials and the Fn lever.** Dial Swap swaps the dials' jobs; in A a dial can set Auto ISO's slowest shutter speed or highest ISO; each Fn lever position keeps its own Drive and Subject Detection, and from v0.41.1 per custom mode.
-- **SD card build.** The same release with only a small loader flashed; Caduceus is read from OM3MOD on the card at each switch-on, using a method credited to OMKit. Without the card files the camera runs stock until the next switch-on.
-- [20 more features](../projects/caduceus-om3.md#features)
-
-![A Paris street scene at night with warm, soft colour](../../docs/assets/projects/caduceus-om3/film-portra-400.jpg)
-{ .hero-image }
-
-FILM 1, Portra 400, on a sample photo from the project's tour. *Caduceus for OM-3 tour; photo by Pierre Blaché, public domain.*
-{ .image-caption }
-
-**How it was tested.** No camera test recorded for this release.
-
-<div class="install-facts" markdown="1">
-
-- **Easiest: download it and follow the steps.** About 15 minutes, a Windows, macOS or Linux computer, a charged battery and an SD card. A small program makes the update file for you.
-- **Going back to stock.** The program also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/androidfanman/caduceus-om3/blob/main/docs/INSTALL.md#going-back-to-the-cameras-own-firmware)
-
-</div>
-
-[Full project details](../projects/caduceus-om3.md#for-om3)
 
 </section>
 

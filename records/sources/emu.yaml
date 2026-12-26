@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: README.md
-  commit: 23d35f9939ff1b87a31721d43e4209b103503dfc
-  last_reviewed: '2026-12-24'
+  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.emu.container
   title: Acquisition and containers
@@ -16,8 +16,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: docs/firmware-container.md
-  commit: cafd92d94126006b3099e360f188bc2bf5493c31
-  last_reviewed: '2026-11-25'
+  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.emu.architecture
   title: OM-Emu architecture
@@ -26,8 +26,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: emu/ARCHITECTURE.md
-  commit: 75333b9eb9158986d0d8054c1b997501914cb361
-  last_reviewed: '2026-12-23'
+  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.emu.cores
   title: OM-1 processor roles
@@ -35,8 +35,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: docs/om1-cores-spec.md
-  commit: 24f286618c99757ac607a1d040eb980daf0a1634
-  last_reviewed: '2026-12-02'
+  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.emu.readme-current
   title: OM-Emu overview (current)
@@ -44,10 +44,10 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: README.md
-  commit: 23d35f9939ff1b87a31721d43e4209b103503dfc
+  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
   locator: 'README.md: introduction, What works today, body table'
   published_on: null
-  last_reviewed: '2026-12-24'
+  last_reviewed: '2026-12-26'
   reuse_note: Attributed summary; no firmware or code imported.
 - type: source
   id: source.emu.caduceus-om3
@@ -57,8 +57,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: analysis/caduceus-om3/README.md
-  commit: 75333b9eb9158986d0d8054c1b997501914cb361
-  last_reviewed: '2026-12-23'
+  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.emu.modelcheck-nov19
   title: OM-Emu model check on 19 November
@@ -70,6 +70,7 @@ records:
   tracked_ref: ccfe2e0b39b90c0880f85f1ff2b3781663154dbb
   published_on: null
   last_reviewed: '2026-11-20'
+  last_checked: '2026-12-26'
   reuse_note: Attributed synthesis of upstream documentation.
 - type: source
   id: source.emu.blobs
@@ -89,8 +90,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: docs/mcp.md
-  commit: 75333b9eb9158986d0d8054c1b997501914cb361
-  last_reviewed: '2026-12-23'
+  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.emu.models
   title: OM-Emu camera table
@@ -98,8 +99,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: emu/src/fw/models.mjs
-  commit: 75333b9eb9158986d0d8054c1b997501914cb361
-  last_reviewed: '2026-12-23'
+  commit: 1264d737dedb2dc5aec08a9f397f7e98d89808a4
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.emu.fork-e113
   title: 'OM-Emu fork by matozoid: model survey'
@@ -108,6 +109,8 @@ records:
   repo_id: repo.matozoid-om-emu
   path: docs/model-survey.md
   commit: 7d49c55441bd9e2a877cccf0f4311f34b013228f
+  last_checked: '2026-12-26'
+  tracked_ref: e113-port
   last_reviewed: '2026-12-24'
 - type: source
   id: source.emu.fork-e101
@@ -117,6 +120,8 @@ records:
   repo_id: repo.cfu288-om-emu
   path: docs/e101-boot-spec.md
   commit: 39a1becf0ac264b27a4ea5963d32196719efffdb
+  last_checked: '2026-12-26'
+  tracked_ref: e101
   last_reviewed: '2026-12-24'
 - type: source
   id: source.emu.fork-mcp
@@ -126,4 +131,6 @@ records:
   repo_id: repo.yogihybo-om-emu
   path: emu/bin/mcp.mjs
   commit: ce2f7fb25b9ae046a36588db57ecd3ea564cab42
+  last_checked: '2026-12-26'
+  tracked_ref: ce2f7fb25b9ae046a36588db57ecd3ea564cab42
   last_reviewed: '2026-12-24'

@@ -8,7 +8,7 @@ Exact PEN-F input identity and bounded native probes.
 
 **Kind:** github file. **Locator:** REPRODUCING.md.
 
-**Revision / release:** `d565cb664d3bc37f883f844a3a0c9620efe018e4`. **Retrieved:** 2026-11-17. **Last source check:** 2026-11-17.
+**Revision / release:** `d565cb664d3bc37f883f844a3a0c9620efe018e4`. **Retrieved:** 2026-11-17. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

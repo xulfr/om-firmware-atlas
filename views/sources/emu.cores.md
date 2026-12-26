@@ -4,14 +4,14 @@
 
 Scoped static analysis of several cores and external processors.
 
-**[Open original source](https://github.com/flatpanda/om-emu/blob/24f286618c99757ac607a1d040eb980daf0a1634/docs/om1-cores-spec.md)**
+**[Open original source](https://github.com/flatpanda/om-emu/blob/1264d737dedb2dc5aec08a9f397f7e98d89808a4/docs/om1-cores-spec.md)**
 
 **Kind:** github file. **Locator:** docs/om1-cores-spec.md.
 
-**Revision / release:** `24f286618c99757ac607a1d040eb980daf0a1634`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `1264d737dedb2dc5aec08a9f397f7e98d89808a4`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Last reviewed 2 Dec 2026.
+[Canonical record](../../records/sources/emu.yaml) · Last reviewed 26 Dec 2026.

@@ -2,13 +2,13 @@
 
 # Caduceus OM-5 releases
 
-Published pre-releases for the OM-5 Mark II; v0.2.0-alpha1 is the newest.
+Published pre-releases for the OM-5 Mark II; v0.3.0-alpha1 is the newest.
 
 **[Open original source](https://github.com/xulfr/caduceus-om5/releases)**
 
-**Kind:** github release. **Locator:** Releases page; release v0.2.0-alpha1.
+**Kind:** github release. **Locator:** Release listing read from the daily check of 2026-12-26. Release v0.2.0-alpha1 was read on its page on 2026-11-20.
 
-**Revision / release:** `v0.2.0-alpha1`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-20.
+**Revision / release:** `v0.3.0-alpha1`. **Retrieved:** 2026-11-20. **Last source check:** 2026-12-26.
 
 **Publication:** public. Attributed summary of mutable release notes; no code, firmware or executables imported.
 

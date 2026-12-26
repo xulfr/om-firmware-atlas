@@ -11,6 +11,7 @@ records:
   tracked_ref: om5-port
   locator: docs/PORT_OM5.md on branch om5-port
   last_reviewed: '2026-11-20'
+  last_checked: '2026-12-26'
 - type: source
   id: source.tom5.worklog
   title: OM-5 camera ladder log (tadejs)
@@ -22,6 +23,7 @@ records:
   tracked_ref: om5-port
   locator: 'WORKLOG.md on branch om5-port: the OM-5 C1–C5 and COLOR back end entries'
   last_reviewed: '2026-11-20'
+  last_checked: '2026-12-26'
 - type: source
   id: source.tom5.pr1
   title: OM-5 port pull request (tadejs)

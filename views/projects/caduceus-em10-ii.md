@@ -19,7 +19,7 @@
 **Type:** mod · **Cameras:** [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [jbierling](https://github.com/jbierling)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks</li><li>Manual lens list</li><li>Screenshot button</li><li>Lens correction button</li><li>65:24 and 21:9 formats</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Pre-capture</li><li>Battery percentage and Live Info</li><li>Shutter in Video</li><li>Film looks</li><li>Manual lens list</li><li>Screenshot button</li></ul><p>and 2 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -38,7 +38,7 @@ It is a port of Caduceus for the E-M10 Mark IV. Your computer downloads the offi
 
 ### OM-D E-M10 Mark II { #for-em10-ii }
 
-**For this camera:** 5 features, including Film looks, Manual lens list and Screenshot button.
+**For this camera:** 8 features, including Pre-capture, Battery percentage and Live Info and Shutter in Video.
 { .card-for }
 
 **Get it:** No release for this camera yet.
@@ -54,6 +54,42 @@ It is a port of Caduceus for the E-M10 Mark IV. Your computer downloads the offi
 As the project describes them. Status is the project's own; linked evidence is what the Atlas has on record.
 
 <div class="feature-grid" markdown="1">
+
+<div class="feature-card" markdown="1">
+
+**Pre-capture** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-pre-capture }
+
+Saves up to six photos from just before you press the shutter fully. Needs the H Silent sequence and flash off.
+
+[OM-D E-M10 Mark II](../cameras/em10-ii.md) · since 0.5.0
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Battery percentage and Live Info** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-battery-percentage-and-live-info }
+
+A battery percentage, and focus distance, depth of field and a focus meter in live view. The percentage is not calibrated for this camera.
+
+[OM-D E-M10 Mark II](../cameras/em10-ii.md) · since 0.5.0
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Shutter in Video** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-shutter-in-video }
+
+In movie mode, half press the shutter to focus and press it fully to start or stop recording.
+
+[OM-D E-M10 Mark II](../cameras/em10-ii.md) · since 0.4.0
+{ .card-meta }
+
+</div>
 
 <div class="feature-card" markdown="1">
 
@@ -108,7 +144,7 @@ Turns distortion and colour fringe correction off and on.
 **65:24 and 21:9 formats** <span class="pill pill-testing">Testing</span>
 { .feature-head #feature-65-24-and-21-9-formats }
 
-Wide photo formats, not confirmed on a camera.
+Wide photo formats. Since 0.4.1 the focus point can be moved in them without a restart.
 
 [OM-D E-M10 Mark II](../cameras/em10-ii.md)
 { .card-meta }
@@ -119,7 +155,7 @@ Wide photo formats, not confirmed on a camera.
 
 ## Status and open questions { #research-notes }
 
-Version 0.3.0 is experimental and runs on one real camera. Menus, one look in a photo, lens data, screenshots, lens correction and glow were seen there. The other looks, wide formats, infrared swap and aperture ring are unconfirmed.
+Version 0.5.0 (2026-12-25) is experimental and runs on one real camera. Its notes list what was tried there, some of it in earlier test builds: pre-capture, looks in photos, faster glow, battery percentage and Live Info. Much of the rest ran in an emulator only. Update from any version before 0.4.1: those restart when you move the focus point in 65:24 or 21:9 and can show a wrong F-number.
 
 ## Talk and report { #where-to-talk }
 
@@ -136,4 +172,4 @@ Version 0.3.0 is experimental and runs on one real camera. Menus, one look in a 
 - [Caduceus for E-M10 Mark II install guide](../sources/cem10ii.install.md)
 - [Caduceus for E-M10 Mark II release notes](../sources/cem10ii.notes.md)
 
-[Canonical record](../../records/projects/caduceus-em10-ii.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/caduceus-em10-ii.yaml) · Last reviewed 26 Dec 2026.

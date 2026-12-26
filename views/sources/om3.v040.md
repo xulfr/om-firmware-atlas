@@ -8,7 +8,7 @@ Release notes for the v0.40-alpha test version, read at its tag.
 
 **Kind:** github file. **Locator:** releases/v0.40-alpha/NOTES.md.
 
-**Revision / release:** `a2551d07eb540e2defdaa2e8387e3826a36229e8`. **Retrieved:** 2026-11-18. **Last source check:** 2026-11-18.
+**Revision / release:** `a2551d07eb540e2defdaa2e8387e3826a36229e8`. **Retrieved:** 2026-11-18. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

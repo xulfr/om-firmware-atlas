@@ -13,7 +13,7 @@ records:
   - capture
   - display
   - patching
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   url: https://github.com/jbierling/Caduceus-EM10II
   kind: mod
   camera_ids:
@@ -24,8 +24,10 @@ records:
   - project.caduceus-ep7
   - project.fenykl
   - project.caduceus-em5-ii
-  status_summary: Version 0.3.0 is experimental and runs on one real camera. Menus, one look in a photo, lens data, screenshots,
-    lens correction and glow were seen there. The other looks, wide formats, infrared swap and aperture ring are unconfirmed.
+  status_summary: 'Version 0.5.0 (2026-12-25) is experimental and runs on one real camera. Its notes list what was tried
+    there, some of it in earlier test builds: pre-capture, looks in photos, faster glow, battery percentage and Live Info.
+    Much of the rest ran in an emulator only. Update from any version before 0.4.1: those restart when you move the focus
+    point in 65:24 or 21:9 and can show a wrong F-number.'
   install_guides:
   - camera_id: camera.em10-ii
     firmware_id: firmware.em10-ii-1400
@@ -33,9 +35,10 @@ records:
     effort: some-setup
     needs: A computer with Python installed, a charged battery and an SD card, plus a spare card for the rescue file. You
       type a few commands, which also download the official firmware.
-    going_back: Every build also makes a rescue file with the official firmware. Update from the rescue card the same way.
+    going_back: Every build also makes a rescue file with the official firmware. First set Shutter in Video to Stock and give
+      any Pre-capture or Live Info button another function. Then update from the rescue card the same way.
     going_back_url: https://github.com/jbierling/Caduceus-EM10II/blob/main/README.md#going-back-to-normal
-    checked_on: '2026-12-23'
+    checked_on: '2026-12-26'
   tagline: 30 film looks and manual lens help for the OM-D E-M10 Mark II.
   description:
   - Film-inspired looks take the place of the Art Filters. The first 14 have grain, halation and other settings on the camera,
@@ -51,6 +54,36 @@ records:
   - label: Install guide
     url: https://github.com/jbierling/Caduceus-EM10II/blob/f7089896cb1034bf0151d6e23a44f07a073dab6e/docs/INSTALL.md
   features:
+  - name: Pre-capture
+    summary: Saves up to six photos from just before you press the shutter fully. Needs the H Silent sequence and flash off.
+    camera_ids:
+    - camera.em10-ii
+    status: testing
+    themes:
+    - bursts
+    since: 0.5.0
+    source_ref: source.cem10ii.notes
+  - name: Battery percentage and Live Info
+    summary: A battery percentage, and focus distance, depth of field and a focus meter in live view. The percentage is not
+      calibrated for this camera.
+    camera_ids:
+    - camera.em10-ii
+    status: testing
+    themes:
+    - screens
+    - focus-aids
+    since: 0.5.0
+    source_ref: source.cem10ii.notes
+  - name: Shutter in Video
+    summary: In movie mode, half press the shutter to focus and press it fully to start or stop recording.
+    camera_ids:
+    - camera.em10-ii
+    status: testing
+    themes:
+    - video
+    - controls
+    since: 0.4.0
+    source_ref: source.cem10ii.notes
   - name: Film looks
     summary: 14 full looks in the Art Filter places and 30 on Color Creator as colour only.
     camera_ids:
@@ -80,9 +113,9 @@ records:
     themes: [controls, lenses]
     source_ref: source.cem10ii.readme
   - name: 65:24 and 21:9 formats
-    summary: Wide photo formats, not confirmed on a camera.
+    summary: Wide photo formats. Since 0.4.1 the focus point can be moved in them without a restart.
     camera_ids:
     - camera.em10-ii
     status: testing
     themes: [aspect-ratios]
-    source_ref: source.cem10ii.readme
+    source_ref: source.cem10ii.notes

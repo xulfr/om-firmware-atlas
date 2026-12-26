@@ -8,7 +8,7 @@ Setup, use, camera results and limits of the experimental module.
 
 **Kind:** github file. **Locator:** docs/modules/livegnd/README.md.
 
-**Revision / release:** `7440c8829eeae2ec39bcd92f4d595c1c62dbea92`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
+**Revision / release:** `7440c8829eeae2ec39bcd92f4d595c1c62dbea92`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

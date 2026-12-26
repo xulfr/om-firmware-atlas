@@ -24,7 +24,7 @@ Drawn by the Atlas from the project's feature list. Not a screenshot.
 
 OM-Emu is a lab that runs Olympus and OM SYSTEM camera firmware outside the camera. It emulates the camera's processor and the devices its screens depend on, then runs the firmware's own menus and camera application. You can try it in your browser: you supply the official firmware file, and nothing is uploaded.
 
-Upstream reports passing model checks and native card file-system paths across 18 ports as of 19 November 2026. Menus and playback work on the rear screen of the OM-3. The OM-3’s EVF uses a plane level the emulator does not draw yet.
+Upstream reports passing model checks across 18 ports as of 24 December 2026. On the OM-3 and OM-1 Mark II, menus and playback work on the rear screen and in the viewfinder.
 
 It is not a whole camera: the image sensor, autofocus and recording hardware are replaced by named stand-ins, so a result in the lab is not a result on a real camera.
 
@@ -251,7 +251,7 @@ Mount one of 76 lenses in the lab, by brand, with its own apertures; the player 
 **MCP server for AI tools** <span class="pill pill-released">Available</span>
 { .feature-head #feature-mcp-server-for-ai-tools }
 
-Lets an AI coding tool drive an emulated camera one step at a time: start it, press a key, look at the display and read settings or memory. Added on 2026-12-23.
+Lets an AI coding tool drive an emulated camera one step at a time: start it, press a key, look at the display, read settings or memory, and stop at breakpoints. Added on 2026-12-23.
 
 </div>
 
@@ -278,7 +278,7 @@ A branch by cfu288, who also runs EPM2Mod, adds the PEN E-PM2 and a model of the
 **Debugger for AI tools (fork)** <span class="pill pill-in-development">In development</span>
 { .feature-head #feature-debugger-for-ai-tools-fork }
 
-A branch by yogihybo gives the MCP server single steps, breakpoints, watchpoints and a view of the stack and tasks.
+yogihybo's version of the MCP server with single steps, breakpoints, watchpoints and a view of the stack and tasks. OM-Emu's own server now has these too.
 
 </div>
 
@@ -286,7 +286,7 @@ A branch by yogihybo gives the MCP server single steps, breakpoints, watchpoints
 
 ## Status and open questions { #research-notes }
 
-These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. Since 2026-12-04 the shutter and record buttons run through the firmware's own shooting tasks, with AF, per-frame exposure work and the capture still stood in, and from 2026-12-06 the image engine is emulated with a port of atx's fenykl (MIT). On 2026-12-23 the project added 76 lens models and a server that lets AI tools drive a camera.
+These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. On the OM-1, OM-1 Mark II and OM-3 the shutter and record buttons run through the firmware's own shooting tasks, with autofocus scanning, exposure work and the capture still stood in. High Res Shot, Live ND and focus stacking stop at their merge. On 2026-12-23 the project added 76 lens models and a server that lets AI tools drive a camera, and the server gained breakpoints and single steps soon after.
 
 ## Related work
 
@@ -303,4 +303,4 @@ These cameras are only the Atlas subset. Named stand-ins and harness-driven star
 - [OM-Emu fork by cfu288: E-PM2 start-up](../sources/emu.fork-e101.md)
 - [OM-Emu fork by yogihybo: debugger for AI tools](../sources/emu.fork-mcp.md)
 
-[Canonical record](../../records/projects/om-emu.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/om-emu.yaml) · Last reviewed 26 Dec 2026.

@@ -2,7 +2,24 @@
 
 # Caduceus for E-M10 Mark IV: releases
 
-8 releases, newest first. [Back to the project](../projects/caduceus-em10-iv.md).
+9 releases, newest first. [Back to the project](../projects/caduceus-em10-iv.md).
+
+<div class="release-item" markdown="1">
+
+**[Caduceus for OM-D E-M10 Mark IV v0.5.2-rc2 (test version)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc2)** <span class="pill pill-alpha">Pre-release</span> · 24 Dec 2026
+{ .release-head }
+
+- Two new button functions, one that turns lens corrections off and one that saves the screen to the card, from work by jbierling. Both ran in the emulator only here.
+- Fixes for jittery live view with Bloom, a stray photo after closing a menu and the Log button.
+- A main and an experimental build, as in rc1.
+
+A test version: the notes say the final images have run only in the emulator, and "For everyday use, stay on v0.5.1". Saving a custom mode in the experimental build overwrites two stored ones. With Shutter in Video set to record, a half press does not focus. The installer at this tag still builds v0.5.1.
+{ .release-warning }
+
+OM-D E-M10 Mark IV: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.5.2-rc2)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

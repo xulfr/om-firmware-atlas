@@ -39,6 +39,7 @@ records:
   path: docs/platform/om5m2/fw1100/patch.md
   commit: a29db07f4cab2f9f9688462975ffa510b4d6fd97
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.omkit.install
   title: Installing OMKit on the OM-5 Mark II 1.1
@@ -59,6 +60,7 @@ records:
   path: docs/platform/om5m2/firmware.md
   commit: a29db07f4cab2f9f9688462975ffa510b4d6fd97
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.omkit.identity
   title: OM-5 Mark II firmware 1.1 identity
@@ -68,6 +70,7 @@ records:
   path: docs/platform/om5m2/fw1100/README.md
   commit: a29db07f4cab2f9f9688462975ffa510b4d6fd97
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.omkit.system
   title: OM-5 Mark II 1.1 system catalogue
@@ -115,18 +118,19 @@ records:
   path: docs/apps/README.md
   commit: a29db07f4cab2f9f9688462975ffa510b4d6fd97
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-26'
 - type: source
   id: source.omkit.releases
   title: OMKit releases
-  summary: Releases v0.1.0 (core 1.32, CREATPRF 1.5, FILMLOOK 1.12, 2026-11-20), v0.2.0 (core 1.46, CREATPRF 1.6, FILMLOOK
-    1.13, 2026-11-27) and v0.3.0 (core 1.47, FILMLOOK 1.14, 2026-12-10).
+  summary: Releases v0.1.0 (2026-11-20), v0.2.0 (2026-11-27), v0.3.0 (2026-12-10) and v0.4.0 (2026-12-23).
   source_kind: github-release
   repo_id: repo.necrostaz-omkit
-  newest_tag: v0.3.0
-  locator: Releases page through v0.3.0 (read 2026-12-13); v0.3.0 at commit 37633e39c7a3c647111ba63f62dec944af2f1c07, whose
-    CHANGELOG.md section is the release text (source.omkit.changelog)
-  published_on: '2026-12-10'
+  newest_tag: v0.4.0
+  locator: Release listing read from the daily check of 2026-12-26. v0.3.0 at commit 37633e39c7a3c647111ba63f62dec944af2f1c07
+    and v0.4.0 were read from CHANGELOG.md (source.omkit.changelog, source.omkit.v040)
+  published_on: '2026-12-23'
   last_reviewed: '2026-12-13'
+  last_checked: '2026-12-26'
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
   id: source.omkit.v040
@@ -151,4 +155,6 @@ records:
   repo_id: repo.sgirard84-omkit
   path: docs/modules/livegnd/README.md
   commit: 7440c8829eeae2ec39bcd92f4d595c1c62dbea92
+  last_checked: '2026-12-26'
+  tracked_ref: feature/live-gnd
   last_reviewed: '2026-12-24'

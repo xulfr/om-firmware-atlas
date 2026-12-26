@@ -17,8 +17,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/overview.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
-  last_reviewed: '2026-12-23'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.container
@@ -47,8 +47,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/live-nd.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
-  last_reviewed: '2026-12-23'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.gmn103.readme
@@ -79,8 +79,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/memory-map.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
-  last_reviewed: '2026-12-23'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.recovery
@@ -89,8 +89,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/firmware/recovery.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
-  last_reviewed: '2026-12-23'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.image-engine
@@ -99,8 +99,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/image-engine.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
-  last_reviewed: '2026-12-23'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.sensor
@@ -109,8 +109,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/sensor.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.sequencer
@@ -149,8 +149,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/wifi-debug-shell.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
-  last_reviewed: '2026-12-23'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.webcam
@@ -159,8 +159,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/webcam.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.gotchas
@@ -169,8 +169,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/reference/gotchas.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
-  last_reviewed: '2026-12-23'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.patching
@@ -179,8 +179,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/firmware/patching-techniques.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.focus-stacking
@@ -189,8 +189,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/focus-stacking.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.comparison
@@ -199,8 +199,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/bodies/comparison.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
-  last_reviewed: '2026-12-23'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.hhhr
@@ -209,8 +209,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/hhhr.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
-  last_reviewed: '2026-12-23'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.live-gnd
@@ -284,9 +284,9 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/guides/drawing-to-the-screen.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
   published_on: null
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-26'
   reuse_note: Attributed synthesis of upstream documentation.
 - type: source
   id: source.em5n.card-mods
@@ -296,8 +296,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/card-mods.md
-  commit: eece56a34d817cc688fc03363ba4c4b93edd5f05
-  last_reviewed: '2026-12-23'
+  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
+  last_reviewed: '2026-12-26'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.display-controller

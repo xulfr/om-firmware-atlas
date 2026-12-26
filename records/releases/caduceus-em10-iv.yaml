@@ -1,6 +1,24 @@
 schema_version: 1
 records:
 - type: release
+  id: release.caduceus-em10-iv.v0.5.2-rc2
+  project_id: project.caduceus-em10-iv
+  tag: v0.5.2-rc2
+  title: Caduceus for OM-D E-M10 Mark IV v0.5.2-rc2 (test version)
+  date: '2026-12-24'
+  prerelease: true
+  camera_ids:
+  - camera.em10-iv
+  highlights:
+  - Two new button functions, one that turns lens corrections off and one that saves the screen to the card, from work by
+    jbierling. Both ran in the emulator only here.
+  - Fixes for jittery live view with Bloom, a stray photo after closing a menu and the Log button.
+  - A main and an experimental build, as in rc1.
+  warning: 'A test version: the notes say the final images have run only in the emulator, and "For everyday use, stay on
+    v0.5.1". Saving a custom mode in the experimental build overwrites two stored ones. With Shutter in Video set to record,
+    a half press does not focus. The installer at this tag still builds v0.5.1.'
+  source_ref: source.cem10iv.v052rc2
+- type: release
   id: release.caduceus-em10-iv.v0.5.2-rc1
   project_id: project.caduceus-em10-iv
   tag: v0.5.2-rc1

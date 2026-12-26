@@ -43,11 +43,11 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Update file validator | runtime-cached | `0x60c964c1` | function | single-source | [d4] |
 | Section loaded mask | runtime-uncached | `0xa272e420` | data | corroborated | [d3] |
 
-[d1]: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md
+[d1]: https://github.com/cakelesscoder/caduceus-ep7/blob/50d4fb6734dd763e01d2a904699f3be0c14c4b3a/docs/FIRMWARE_GUIDE.md
 [d2]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-IMAGE-STORE-FAULT-2026-11-11.md
-[d3]: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md#2-the-main-program
-[d4]: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md#1-the-firmware-package
-[d5]: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/FIRMWARE_GUIDE.md#3-the-settings-system
+[d3]: https://github.com/cakelesscoder/caduceus-ep7/blob/50d4fb6734dd763e01d2a904699f3be0c14c4b3a/docs/FIRMWARE_GUIDE.md#2-the-main-program
+[d4]: https://github.com/cakelesscoder/caduceus-ep7/blob/50d4fb6734dd763e01d2a904699f3be0c14c4b3a/docs/FIRMWARE_GUIDE.md#1-the-firmware-package
+[d5]: https://github.com/cakelesscoder/caduceus-ep7/blob/50d4fb6734dd763e01d2a904699f3be0c14c4b3a/docs/FIRMWARE_GUIDE.md#3-the-settings-system
 [d6]: https://github.com/r-hg/om-usb/blob/b185b99dd31b6efb9396448a5641e4ca5f674a72/docs/FIRMWARE-INTEGRATION.md#3-what-om-usb-uses
 [d7]: https://github.com/r-hg/om-usb/blob/b185b99dd31b6efb9396448a5641e4ca5f674a72/docs/PORTING.md#every-hook-with-what-we-found
 

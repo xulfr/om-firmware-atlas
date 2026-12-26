@@ -4,14 +4,14 @@
 
 Versions, features, camera test results and install steps.
 
-**[Open original source](https://github.com/jinl1874/em12-firmware/blob/7dd9f8c79ce75b2fe1d4142200687861df1ec5e0/README.md)**
+**[Open original source](https://github.com/jinl1874/em12-firmware/blob/e0477dae7985faa4dd91e48459f852f1866e7900/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `7dd9f8c79ce75b2fe1d4142200687861df1ec5e0`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `e0477dae7985faa4dd91e48459f852f1866e7900`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em12-firmware.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/em12-firmware.yaml) · Last reviewed 26 Dec 2026.

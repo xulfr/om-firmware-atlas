@@ -4,14 +4,14 @@
 
 OM3P layout and release-specific semantics, including the v0.40 border and film grain fields and the CURVES.BIN v2 grain byte read from v0.41-beta6.
 
-**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/02f1feabcf6caede04fdabf682178aec236c6d78/docs/FORMATS.md)**
+**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/7c87953dadeba226e8b44ee1d25ccb7843955295/docs/FORMATS.md)**
 
 **Kind:** github file. **Locator:** docs/FORMATS.md.
 
-**Revision / release:** `02f1feabcf6caede04fdabf682178aec236c6d78`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `7c87953dadeba226e8b44ee1d25ccb7843955295`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 26 Dec 2026.

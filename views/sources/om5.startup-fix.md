@@ -8,7 +8,7 @@ E148 section-ready words, the section 5 loaded extent and an overlay defect.
 
 **Kind:** github file. **Locator:** research/OM5II-STARTUP-FIX-2026-11-06.md.
 
-**Revision / release:** `1357ef68b73df6c3636795f5a21d353fb8774110`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-21.
+**Revision / release:** `1357ef68b73df6c3636795f5a21d353fb8774110`. **Retrieved:** 2026-11-20. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

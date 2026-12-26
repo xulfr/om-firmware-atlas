@@ -3,12 +3,13 @@ records:
 - type: source
   id: source.em10-fw.readme
   title: em10-fw overview
-  summary: Contents, build steps, what ran on the camera and how one failed update was recovered.
+  summary: Notice that the project moved to em10brew, then the old contents, build steps, what ran on the camera and how
+    one failed update was recovered.
   source_kind: github-file
   repo_id: repo.cmdada-em10-fw
   path: README.md
-  commit: 6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1
-  last_reviewed: '2026-12-23'
+  commit: aa70f141ffa6a30c9336984df6225f1c7f7dbe77
+  last_reviewed: '2026-12-26'
 - type: source
   id: source.em10-fw.notes
   title: em10-fw notes index

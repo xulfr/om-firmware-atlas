@@ -1,0 +1,22 @@
+schema_version: 1
+records:
+- type: release
+  id: release.fovea.v0.1.0
+  project_id: project.fovea
+  tag: v0.1.0
+  title: fovea 0.1.0
+  date: '2026-12-24'
+  prerelease: false
+  camera_ids:
+  - camera.epl3
+  installation:
+    camera.epl3:
+      firmware_id: firmware.epl3-1600
+      url: https://github.com/leanderkuehnel0/fovea/blob/596a22f3b1f2bc4cd89dfba1b01a399e1e084168/README.md#the-fovea-manager-app
+  highlights:
+  - The first release, with a manager app for Windows, macOS and Linux that patches the official firmware, lets you pick
+    looks and writes the SD card.
+  - Make your own looks from LUTs or Lightroom presets, with room for 30 looks on the camera.
+  warning: 'Experimental: a failed flash can brick the camera, and the README says to use only one you can afford to lose.
+    The apps are not signed. You need your own copy of the official firmware file.'
+  source_ref: source.fovea.v010

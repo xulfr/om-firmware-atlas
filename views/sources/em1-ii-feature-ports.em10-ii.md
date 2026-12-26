@@ -8,7 +8,7 @@ What an old 1.4 modification changed.
 
 **Kind:** github file. **Locator:** docs/features/em10-ii/FEATURE_PATCHES.md.
 
-**Revision / release:** `3171720a5a033dd1f8dab64d90de416ef215a27c`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
+**Revision / release:** `3171720a5a033dd1f8dab64d90de416ef215a27c`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

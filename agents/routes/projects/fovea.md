@@ -4,12 +4,13 @@
 
 A fork of fenykl that keeps the E-PL3 1.6 line, with film looks, grain and shooting aids; partial E-M10 Mark II 1.4 build.
 
-[Contribution home](https://github.com/leanderkuehnel0/fovea). No release or tag; users build the patched update file and the plugin from the repository and a stock file they supply. The README calls it experimental software that can brick the camera. The SDK reports the loader and the main plugin working on an E-PL3 on 1.6; several image-pipeline features, including the looks fitted to Lightroom presets, are marked built but not yet run on the camera.
+[Contribution home](https://github.com/leanderkuehnel0/fovea). Version 0.1.0 (2026-12-24) is the first release. It comes with a manager app that patches a stock file you supply and writes the card. The README calls it experimental software that can brick the camera. The SDK reports the loader and the main plugin working on an E-PL3 on 1.6; several image features, including looks fitted to LUTs, are marked built but not yet run on the camera.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [fovea.yaml](../../../records/projects/fovea.yaml) | Project scope, related work and contribution destination | 7,656 | ~1,914 |
-| [fovea.yaml](../../../records/sources/fovea.yaml) | Find the relevant source/observation ID; use bounded reads | 4,331 | ~1,083 |
+| [fovea.yaml](../../../records/projects/fovea.yaml) | Project scope, related work and contribution destination | 7,752 | ~1,938 |
+| [fovea.yaml](../../../records/releases/fovea.yaml) | Releases, newest first, with install details and warnings | 907 | ~227 |
+| [fovea.yaml](../../../records/sources/fovea.yaml) | Find the relevant source/observation ID; use bounded reads | 4,813 | ~1,204 |
 | [fovea.yaml](../../../records/evidence/fovea.yaml) | Find the relevant source/observation ID; use bounded reads | 1,727 | ~432 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

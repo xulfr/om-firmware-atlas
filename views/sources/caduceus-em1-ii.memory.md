@@ -8,7 +8,7 @@ Memory layout and main parts of firmware 3.7.
 
 **Kind:** github file. **Locator:** docs/OMD-EM1-II/ARCHITECTURE_AND_MEMORY_MAP.md.
 
-**Revision / release:** `8bed0ae55d4e9bd4e737a23d272726b711be60c0`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
+**Revision / release:** `8bed0ae55d4e9bd4e737a23d272726b711be60c0`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

@@ -49,14 +49,16 @@ records:
 - type: source
   id: source.em1m3.releases
   title: E-M1 III Mod Builder releases
-  summary: Mac and Windows builder releases through mod-builder-1.32. Tags mod-builder-1.29 and 1.30 (2026-12-08) and the
-    1.32 test tags have no published release.
+  summary: Mac and Windows builder releases through mod-builder-1.38 (2026-12-20). Tags mod-builder-1.29, 1.30, 1.33, 1.34
+    and 1.36 have no published release.
   source_kind: github-release
   repo_id: repo.dfeldt91-blip-e-m1-miii
-  newest_tag: mod-builder-1.32
-  locator: Release listing, first page, through mod-builder-1.32 (read 2026-12-13)
-  published_on: '2026-12-10'
+  newest_tag: mod-builder-1.38
+  locator: Release listing read from the daily check of 2026-12-26. Listing read on the release page through mod-builder-1.32
+    on 2026-12-13
+  published_on: '2026-12-20'
   last_reviewed: '2026-12-13'
+  last_checked: '2026-12-26'
   content_sha256: 1ebb26ac7c28dd099f315fd60a0c01d248050a71192a68dd78cbec401d4f488f
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
@@ -95,6 +97,7 @@ records:
   tracked_ref: mod-builder-1.19
   locator: builder/mods.json at mod-builder-1.19, mono_slots
   last_reviewed: '2026-11-22'
+  last_checked: '2026-12-26'
   reuse_note: Summarised metadata only.
 - type: source
   id: source.em1m3.sharp-off

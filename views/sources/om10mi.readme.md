@@ -4,14 +4,14 @@
 
 Features of version 132, the colour wheel, the look pack builder and in-browser firmware build, test status per version, known limits, credits and licences.
 
-**[Open original source](https://github.com/Meghnus/om10mi-mods/blob/a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb/README.md)**
+**[Open original source](https://github.com/Meghnus/om10mi-mods/blob/05e4bda015cbb7f7c7dd3517138aeaedb238085e/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `a4f7315ec1fa176db2137cb2b4e2caf7cac7fdbb`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `05e4bda015cbb7f7c7dd3517138aeaedb238085e`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om10mi-mods.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/om10mi-mods.yaml) · Last reviewed 26 Dec 2026.

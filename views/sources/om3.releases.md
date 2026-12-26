@@ -6,12 +6,12 @@ Release notes through v0.41.1 and its SD card edition v0.41.1-sd (2026-12-12). v
 
 **[Open original source](https://github.com/androidfanman/caduceus-om3/releases)**
 
-**Kind:** github release. **Locator:** Release listing through v0.41.1-sd (read 2026-12-13); v0.41-beta8 to v0.41.1-sd also reviewed from releases/<tag>/NOTES.md at each tag commit.
+**Kind:** github release. **Locator:** Release listing read from the daily check of 2026-12-26. The notes of v0.42 and v0.42.1 were read from the repository (source.om3.v042, source.om3.v0421).
 
-**Revision / release:** `v0.41.1-sd`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `v0.42.1`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
 
 **Publication:** public. Attributed summary of mutable release notes; no code, firmware or executables imported.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Last reviewed 13 Dec 2026.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 26 Dec 2026.
