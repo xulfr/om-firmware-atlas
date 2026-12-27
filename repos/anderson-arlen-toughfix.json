@@ -1,0 +1,180 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "anderson-arlen/ToughFix",
+ "head": "75d4536e998351e84e6040ae5d7321968d695339",
+ "head_date": "2026-11-08",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-11-09",
+   "files": [
+    {
+     "digest": "sha256:a14dbe31e7637c8e11f7b07dfd2551fa9e4c08197f9a080f4dd3ab213891e088",
+     "name": "SHA256SUMS",
+     "size": 102
+    },
+    {
+     "digest": "sha256:f618bb6c02cef1ef62859ad0cdf5f9578e9e0671279f973dc25d29cedaa7c1aa",
+     "name": "toughfix-0.1.3-1-x86_64.pkg.tar.zst",
+     "size": 11734817
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.1.3"
+  },
+  {
+   "date": "2026-10-24",
+   "files": [
+    {
+     "digest": "sha256:18538a3be0ea4bdc99d8892ddcd338472b623627a982c6353b784af778039208",
+     "name": "SHA256SUMS",
+     "size": 102
+    },
+    {
+     "digest": "sha256:07bae3c89a3a03ebc92444cdfed0c20fc1606ad1af46374bc87491036345c81b",
+     "name": "toughfix-0.1.2-1-x86_64.pkg.tar.zst",
+     "size": 11731612
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.1.2"
+  },
+  {
+   "date": "2026-10-20",
+   "files": [
+    {
+     "digest": "sha256:b8fe4c7a99416542617b7e955ee53b462226a00aca4627bf1a433270bfb25267",
+     "name": "SHA256SUMS",
+     "size": 102
+    },
+    {
+     "digest": "sha256:a49fb2f5b0ecf072ebe4a7358ac21718803174922bd4155f343f3d16bbf6787b",
+     "name": "toughfix-0.1.1-1-x86_64.pkg.tar.zst",
+     "size": 11735571
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.1.1"
+  },
+  {
+   "date": "2026-10-16",
+   "files": [
+    {
+     "digest": "sha256:41e7b5cfbfabb37be913b294dbe98b14868e2992fd43e8e6924c92085c182f36",
+     "name": "SHA256SUMS",
+     "size": 102
+    },
+    {
+     "digest": "sha256:9a5e0cb6b8fb7d80be2331eb2fa5f45f71b8660cfd284e1028d5b31a01289ccd",
+     "name": "toughfix-0.1.0-1-x86_64.pkg.tar.zst",
+     "size": 11731955
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.1.0"
+  },
+  {
+   "date": "2026-10-15",
+   "files": [
+    {
+     "digest": "sha256:abe8b7f1746b284b1e92f022679124b2795821816c082eb611b44e345dc087eb",
+     "name": "SHA256SUMS",
+     "size": 108
+    },
+    {
+     "digest": "sha256:7e5da29e357c602f555a3b5cbc9b5f6926b557c47bd6966d38f4d270b434e024",
+     "name": "toughfix-0.1.0alpha3-1-x86_64.pkg.tar.zst",
+     "size": 11705024
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.1.0-alpha.3"
+  },
+  {
+   "date": "2026-10-02",
+   "files": [
+    {
+     "digest": "sha256:ee4ddb5d701704e3160c454973ceb15c751404f92627460a0b0e32b45c153a33",
+     "name": "SHA256SUMS",
+     "size": 108
+    },
+    {
+     "digest": "sha256:e6d4b22cfcf05ebec164c5ff4b4294727b7ee09a9c384235685425ca47198f1e",
+     "name": "toughfix-0.1.0alpha2-1-x86_64.pkg.tar.zst",
+     "size": 8732273
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.1.0-alpha.2"
+  },
+  {
+   "date": "2026-10-01",
+   "files": [
+    {
+     "digest": "sha256:1e027bce6699bc889ab3d86860ebcbc63ae77caa0170c3e99b3bc02030a37122",
+     "name": "SHA256SUMS",
+     "size": 108
+    },
+    {
+     "digest": "sha256:fce3592e2e4f623f9143d9a2a64cc07c9095efc2a833cc6f0c498e006546fd3f",
+     "name": "toughfix-0.1.0alpha1-1-x86_64.pkg.tar.zst",
+     "size": 6328795
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.1.0-alpha.1"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.anderson-arlen-toughfix",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "75d4536e998351e84e6040ae5d7321968d695339",
+   "date": "2026-11-08",
+   "first_seen": "2026-12-27",
+   "name": "v0.1.3"
+  },
+  {
+   "commit": "1faf909bec7f5606b247cdcfb3097c33c3b97fa4",
+   "date": "2026-10-24",
+   "first_seen": "2026-12-27",
+   "name": "v0.1.2"
+  },
+  {
+   "commit": "2fe2c46905359fb86fbbd2b63c0c3297c6c6ffec",
+   "date": "2026-10-18",
+   "first_seen": "2026-12-27",
+   "name": "v0.1.1"
+  },
+  {
+   "commit": "b0951cef0905f56cb19d3261a284ce02fa8c3dda",
+   "date": "2026-10-16",
+   "first_seen": "2026-12-27",
+   "name": "v0.1.0"
+  },
+  {
+   "commit": "76f4cc4afe9c2679262d1544ce2082e2b7de1ff7",
+   "date": "2026-10-15",
+   "first_seen": "2026-12-27",
+   "name": "v0.1.0-alpha.3"
+  },
+  {
+   "commit": "55ac671a7db2bc35baca2ea06a3077bd32dfe6de",
+   "date": "2026-10-01",
+   "first_seen": "2026-12-27",
+   "name": "v0.1.0-alpha.2"
+  },
+  {
+   "commit": "a23ddb3da95039e6f02d3850cd30e1f1427226b5",
+   "date": "2026-10-01",
+   "first_seen": "2026-12-27",
+   "name": "v0.1.0-alpha.1"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "RigacciOrg/oly-imageshare",
+ "head": "376fe98495514d9b0ee8793fbef2d1975ae4b95e",
+ "head_date": "2026-11-14",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-11-08",
+   "files": [
+    {
+     "digest": "sha256:2d42dae26bfe6c7fbd4130ef1b75fca62358846e5b820b6e86f5056029620242",
+     "name": "oly-imageshare-0.5-build7-universal-debug.apk",
+     "size": 3959315
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.5-build7"
+  },
+  {
+   "date": "2026-11-06",
+   "files": [
+    {
+     "digest": "sha256:2ee96150c55de6f193badced41d77d893d8ae8da24d50573a56b79ce5f9fb415",
+     "name": "oly-imageshare-0.4-build5-universal-debug.apk",
+     "size": 3958323
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.4.5"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.rigacciorg-oly-imageshare",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "3773023f86341555df8a7b2d00fde9d53d9c1357",
+   "date": "2026-11-08",
+   "first_seen": "2026-12-27",
+   "name": "v0.5-build7"
+  },
+  {
+   "commit": "fd48c88be0c25818e19c62530106810f1b38aaca",
+   "date": "2026-11-06",
+   "first_seen": "2026-12-27",
+   "name": "v0.4.5"
+  }
+ ]
+}

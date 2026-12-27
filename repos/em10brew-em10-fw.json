@@ -1,0 +1,196 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "em10brew/em10-fw",
+ "head": "beff7074180bcbcec7b0fbcc357d124fb5024f02",
+ "head_date": "2026-12-24",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-25",
+   "files": [
+    {
+     "digest": "sha256:8b35e23c62822a8d9f304edc0a057a1bc4929af84d70ddeefe7ca67be4f3eb78",
+     "name": "adabit56.xor.gz",
+     "size": 5588882
+    },
+    {
+     "digest": "sha256:1dd75b46241531afe8accf53f16c4dcfa62dacf860cb48eab8a1456bddca6769",
+     "name": "loader.data",
+     "size": 15532
+    },
+    {
+     "digest": "sha256:4422ce46a02a5195bcf1812603f383db3ce87e693707dc3461edb96b96cb1315",
+     "name": "loader.hbui",
+     "size": 42896
+    },
+    {
+     "digest": "sha256:65798a47f75f71085fdceb4ce622f159a0d200b327511c35532ce279cca6f423",
+     "name": "loader.sym",
+     "size": 54109
+    },
+    {
+     "digest": "sha256:cf6b93987222104d212d3ba4a2403c68ac11124ab89c9fd104ebbbaf37ec50b0",
+     "name": "loader.text",
+     "size": 56032
+    },
+    {
+     "digest": "sha256:22f12e8e42b0aaad350968fab9e81f7c9330d712a91ba0128f6bee2344e0fc55",
+     "name": "plugins.zip",
+     "size": 36653
+    },
+    {
+     "digest": "sha256:1654e25861d5379071f3240a4c34dfdebde96e898489828b77b5f097edbda770",
+     "name": "r4.sha256",
+     "size": 471
+    }
+   ],
+   "prerelease": false,
+   "tag": "r4"
+  },
+  {
+   "date": "2026-12-24",
+   "files": [
+    {
+     "digest": "sha256:e584aa4cb67b4fbc7073f188071dc3e9b8257f47308fb722cf9fa665b49627c8",
+     "name": "adabit55.xor.gz",
+     "size": 5588874
+    },
+    {
+     "digest": "sha256:1dd75b46241531afe8accf53f16c4dcfa62dacf860cb48eab8a1456bddca6769",
+     "name": "loader.data",
+     "size": 15532
+    },
+    {
+     "digest": "sha256:4422ce46a02a5195bcf1812603f383db3ce87e693707dc3461edb96b96cb1315",
+     "name": "loader.hbui",
+     "size": 42896
+    },
+    {
+     "digest": "sha256:85b46b274830b6b76c82307e21caaa45d61dfa40f6956d8a03b452cfd8426c4e",
+     "name": "loader.sym",
+     "size": 54109
+    },
+    {
+     "digest": "sha256:7f2fa46d5079d68438f25e47a4170452e1debbfe506a0ee41cebb35050dc8154",
+     "name": "loader.text",
+     "size": 56032
+    },
+    {
+     "digest": "sha256:fa01086d5ac46ff6a998e61d472aee86cf030fa138f803e3dcce70572768fb3d",
+     "name": "plugins.zip",
+     "size": 24406
+    },
+    {
+     "digest": "sha256:290ebbe7d37c7e0f17abe08be05f740aa5bba50ea40219217dfd65c84a993331",
+     "name": "r3.sha256",
+     "size": 471
+    }
+   ],
+   "prerelease": false,
+   "tag": "r3"
+  },
+  {
+   "date": "2026-12-24",
+   "files": [
+    {
+     "digest": "sha256:306cc9a86443482818302c304c72871b6b8c5ce16d6b2a11254ff875c50eafee",
+     "name": "adabit53.xor.gz",
+     "size": 5581751
+    },
+    {
+     "digest": "sha256:4e43817efa9edf735c16026956f4e91c41d5fe8b46c6048f3b91ae75b942314c",
+     "name": "plugins.zip",
+     "size": 18537
+    },
+    {
+     "digest": "sha256:9d240c82ab56f5d5876ec08521a320e44b7325ad4796058221b0946b9c5eaae4",
+     "name": "r2.sha256",
+     "size": 160
+    }
+   ],
+   "prerelease": false,
+   "tag": "r2"
+  },
+  {
+   "date": "2026-12-24",
+   "files": [
+    {
+     "digest": "sha256:54937fef567611d8de41af214706a85a023d2be280973fe8ba3e78ffb4c9b929",
+     "name": "card-noflash.zip",
+     "size": 671
+    },
+    {
+     "digest": "sha256:ac797f8317b2353817d1a3254170f6157b2dbfc70d678399c8fc50f9ca9759e0",
+     "name": "card-plugins.zip",
+     "size": 18912
+    },
+    {
+     "digest": "sha256:9bf0b9dbf60cc43071c2d6c6c62a5d5d3af8066f0fe331c2d5f6e87d30e35cda",
+     "name": "em10brew-r1.sha256",
+     "size": 1209
+    },
+    {
+     "digest": "sha256:cd3aab8e1ea9e111516e7d171bc902c343d5910c7436a94236b27b8a851ca63f",
+     "name": "em10brew-r1.zip",
+     "size": 73667
+    },
+    {
+     "digest": "sha256:734c757bde19b89c1179d6d289154b36cb7a1753c086e9f90446017e3c402a6f",
+     "name": "loader.data",
+     "size": 13804
+    },
+    {
+     "digest": "sha256:4422ce46a02a5195bcf1812603f383db3ce87e693707dc3461edb96b96cb1315",
+     "name": "loader.hbui",
+     "size": 42896
+    },
+    {
+     "digest": "sha256:eda6e10a96551d898e02f99c0dc579f87acbf5050ccf23d5a1f89391dfb31975",
+     "name": "loader.sym",
+     "size": 45678
+    },
+    {
+     "digest": "sha256:a02e08ba5b7f04e9b45d1ff562539f30a53fd0398fa6930fb1459034abf1d9ec",
+     "name": "loader.text",
+     "size": 48204
+    }
+   ],
+   "prerelease": false,
+   "tag": "r1"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.em10brew-em10-fw",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "df860f6e84a43115d92e1e513568507d035cd310",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-27",
+   "name": "r4"
+  },
+  {
+   "commit": "5bf187244ac2365d88492766d0cb6f95b124e2c6",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-27",
+   "name": "r3"
+  },
+  {
+   "commit": "fd3673f818c47c244e3d34e36bd152e954a80bed",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-27",
+   "name": "r2"
+  },
+  {
+   "commit": "fd3673f818c47c244e3d34e36bd152e954a80bed",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-27",
+   "name": "r1"
+  }
+ ]
+}

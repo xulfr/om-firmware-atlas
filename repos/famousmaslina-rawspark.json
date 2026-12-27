@@ -1,0 +1,337 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "FamousMaslina/RAWSpark",
+ "head": "89b8603b6846b936894622bb12fe6a3af7d531f6",
+ "head_date": "2026-12-25",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-25",
+   "files": [
+    {
+     "digest": "sha256:f87dd807401cf166443bb4c272a7e740b8c0f8875f352054202510b2fb071e55",
+     "name": "RAWSpark-V0.4-b0016.zip",
+     "size": 37087746
+    },
+    {
+     "digest": "sha256:841736077e8ee9b1d031c7184a5a2bb379419f4d0e1c3a9e53470094b1541587",
+     "name": "SHA256SUMS.txt",
+     "size": 90
+    }
+   ],
+   "prerelease": false,
+   "tag": "V0.4-b0016"
+  },
+  {
+   "date": "2026-12-24",
+   "files": [
+    {
+     "digest": "sha256:1b671fd7f5f90784a73ad70b95b183da48a7563b74a2eb32e88d8a0a7ee10b33",
+     "name": "RAWSpark-V0.3-b0015.zip",
+     "size": 37084004
+    },
+    {
+     "digest": "sha256:f7d0a1e2a4c5c48dd285d7f54f79aa8095f91a7c04465927314917afeb8b0a93",
+     "name": "SHA256SUMS.txt",
+     "size": 90
+    }
+   ],
+   "prerelease": true,
+   "tag": "V0.3-b0015"
+  },
+  {
+   "date": "2026-12-23",
+   "files": [
+    {
+     "digest": "sha256:98fd83ba087554c4e63fbc47c1e8a37d20144fe2403c8335cf72203a1ed64b23",
+     "name": "RAWSpark-V0.2.7-b0014.zip",
+     "size": 37076388
+    },
+    {
+     "digest": "sha256:8689d2c6320b345cbe2b2da1d8a39742215eff51b99de078ec168a85186a7e8e",
+     "name": "SHA256SUMS.txt",
+     "size": 92
+    }
+   ],
+   "prerelease": true,
+   "tag": "V0.2.7-b0014"
+  },
+  {
+   "date": "2026-12-21",
+   "files": [
+    {
+     "digest": "sha256:c8037f20fb90ded94eb69370e425552535b1edd20496e7675a8d9075c1ae14a2",
+     "name": "RAWSpark-V0.2.6-b0013.zip",
+     "size": 37076293
+    },
+    {
+     "digest": "sha256:58c03eea3fa7f271f015e465f8f5ab2a4dbfba012c1a6295d0249b0883cf818e",
+     "name": "SHA256SUMS.txt",
+     "size": 92
+    }
+   ],
+   "prerelease": true,
+   "tag": "V0.2.6-b0013"
+  },
+  {
+   "date": "2026-12-20",
+   "files": [
+    {
+     "digest": "sha256:dc116fdb5381bbe881cb7043c02411cced4ee9acf69ce21c259d0cb215701da4",
+     "name": "RAWSpark-V0.2.5-b0011.zip",
+     "size": 37076684
+    },
+    {
+     "digest": "sha256:f3feba21e972e8700c21e1aef59c6efd326581b8d59777b0a248133881373347",
+     "name": "SHA256SUMS.txt",
+     "size": 92
+    }
+   ],
+   "prerelease": false,
+   "tag": "V0.2.5-b0011"
+  },
+  {
+   "date": "2026-12-19",
+   "files": [
+    {
+     "digest": "sha256:0ac52b00175a51b966242585e1b2b5cf4562580344ca968e3723f9271cdebc06",
+     "name": "RAWSpark-V0.2.2-b0008.zip",
+     "size": 35308505
+    },
+    {
+     "digest": "sha256:9a219aa4e7e7b5a2b846a9cad4dd06b49588e8d843af6ae0ae57f39fb76d2233",
+     "name": "SHA256SUMS.txt",
+     "size": 92
+    }
+   ],
+   "prerelease": false,
+   "tag": "V0.2.2-b0008"
+  },
+  {
+   "date": "2026-12-19",
+   "files": [
+    {
+     "digest": "sha256:555bc05a6462059a57091ec5459729eac3dd68f522bac361abef8857a0e8effd",
+     "name": "RAWSpark-V0.2.1-b0007.zip",
+     "size": 35308382
+    },
+    {
+     "digest": "sha256:d295747a0f266ef27b311ccdbc761fa008afb63f365ef8620f08365d2b526146",
+     "name": "SHA256SUMS.txt",
+     "size": 92
+    }
+   ],
+   "prerelease": false,
+   "tag": "V0.2.1-b0007"
+  },
+  {
+   "date": "2026-12-18",
+   "files": [
+    {
+     "digest": "sha256:ee3c3d770994fc0b3693d10e4882530132fd3428bb4fcccff900c21cb970e7ad",
+     "name": "RAW0003-calibrated.dng",
+     "size": 11895580
+    },
+    {
+     "digest": "sha256:b29422e1e6cbfa9a7c0d5c95c49714b62fb9c91b5ba0296fb4aadfd67db7a529",
+     "name": "RAW0003-color.dng",
+     "size": 11895502
+    },
+    {
+     "digest": "sha256:7fb3b221907bbf1941b220fd12b98aa9b35acef6405148169c60de94e75c5c82",
+     "name": "RAW0003-grayscale.dng",
+     "size": 4119158
+    },
+    {
+     "digest": "sha256:db24afb189c53c4d3abd2d2b682c346f54ffd86c7cdc8e3bb772585d72d53730",
+     "name": "RAWSpark-V0.2-b0006.json",
+     "size": 1353
+    },
+    {
+     "digest": "sha256:f67a58888988b8c603b6ffcbf99a3ea7ad7fc2a9ecae4e9cb3e71a5ee83da3a7",
+     "name": "RAWSpark-V0.2-b0006.zip",
+     "size": 34709426
+    },
+    {
+     "digest": "sha256:b40e4a23be6c409a5e7de517337f850099dda3ff0b50632c2abb179df57c6306",
+     "name": "SHA256SUMS.txt",
+     "size": 442
+    }
+   ],
+   "prerelease": false,
+   "tag": "V0.2-b0006"
+  },
+  {
+   "date": "2026-12-16",
+   "files": [
+    {
+     "digest": "sha256:b0dff8bc0a645d066c4e21b3df2943ca8c75b623b4d392d5325ebcf11a1184eb",
+     "name": "RAW0003-color.dng",
+     "size": 11895504
+    },
+    {
+     "digest": "sha256:0d51f0a8423209b49c8cb6d7b1d77d510b4f95cdb535ac438a25db56d817f9cb",
+     "name": "RAW0003-grayscale.dng",
+     "size": 4119160
+    },
+    {
+     "digest": "sha256:c82b5a45d14c6f52fb41ec3e09c46973ffa3fb52218132c23fe7445c77f47a6d",
+     "name": "RAWSpark-V0.1.2-b0004.json",
+     "size": 652
+    },
+    {
+     "digest": "sha256:ce7c13c9b472300b5e633df2d98e76937bc9daf53a2b77c17d56e73de1aa716a",
+     "name": "RAWSpark-V0.1.2-b0004.zip",
+     "size": 35288758
+    },
+    {
+     "digest": "sha256:4f1b45c43683bdef8248ac09fe6b8cd9bf3c50400f9c6efd7dd2fda9c4fcff93",
+     "name": "SHA256SUMS.txt",
+     "size": 357
+    }
+   ],
+   "prerelease": false,
+   "tag": "V0.1.2-b0004"
+  },
+  {
+   "date": "2026-12-15",
+   "files": [
+    {
+     "digest": "sha256:6b01dad475b62f8b4b72c8616d356fdd8125aa0d76eddd03d0b178e1120a00f0",
+     "name": "RAW0003-color.dng",
+     "size": 11895504
+    },
+    {
+     "digest": "sha256:8fc115b3945eee7d56e6b9945d19639bc90924c55b78d811ec653deb04aa5238",
+     "name": "RAW0003-grayscale.dng",
+     "size": 4119160
+    },
+    {
+     "digest": "sha256:e1ee677a586c1b3a45cb5a4b6420717cddded1df529e0661c55d9db66cddd5ac",
+     "name": "RAWSpark-V0.1.1-b0003.json",
+     "size": 802
+    },
+    {
+     "digest": "sha256:51d15206082efe4a3c9399177b67555bbc578f552117058e6af87193c79d05ba",
+     "name": "RAWSpark-V0.1.1-b0003.zip",
+     "size": 35288765
+    },
+    {
+     "digest": "sha256:6c206c98f4d4217d6888ea5ef4f51b2009f9040569ecea53f3783c21d069366c",
+     "name": "SHA256SUMS.txt",
+     "size": 357
+    }
+   ],
+   "prerelease": false,
+   "tag": "V0.1.1-b0003"
+  },
+  {
+   "date": "2026-12-14",
+   "files": [
+    {
+     "digest": "sha256:00066926dda5b475ad778c5524b3954ccbf283f2ee3c8e3ccd8aad11bb76a4b6",
+     "name": "RAW0001-color.dng",
+     "size": 11895502
+    },
+    {
+     "digest": "sha256:7006b802345ae69099a479ef5d2141208e943a60831de14eb94ffa5e59252239",
+     "name": "RAW0001-grayscale.dng",
+     "size": 4119158
+    },
+    {
+     "digest": "sha256:af9d2c6987eba4dee88584de40cc46acf989d86eb78e0cc0c12094e305aac45a",
+     "name": "RAWSpark-V0.1-b0001.json",
+     "size": 1238
+    },
+    {
+     "digest": "sha256:16e930001ae46ff4217a6722d9134e53e22810493860a91dc5666294b00ee82f",
+     "name": "RAWSpark-V0.1-b0001.zip",
+     "size": 35782703
+    },
+    {
+     "digest": "sha256:7d4f81bcbd5d2e73c39d6fecb07eb66296d8bb65c2000ba2fabad143ef91e2d1",
+     "name": "SHA256SUMS.txt",
+     "size": 353
+    }
+   ],
+   "prerelease": false,
+   "tag": "V0.1-b0001"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.famousmaslina-rawspark",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "4ef5802e97387310598ee5c37c16d388f9186a5a",
+   "date": "2026-12-25",
+   "first_seen": "2026-12-27",
+   "name": "V0.4-b0016"
+  },
+  {
+   "commit": "ce52cf73409b8ab855775934f9d389a268f3d62a",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-27",
+   "name": "V0.3-b0015"
+  },
+  {
+   "commit": "712b7b37347918acd24786268f4d8632d0f2741f",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-27",
+   "name": "V0.2.7-b0014"
+  },
+  {
+   "commit": "0988c3919ea39248d3be4a3e9554268d3e35ee03",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-27",
+   "name": "V0.2.6-b0013"
+  },
+  {
+   "commit": "a9ee330cdce97328714afa9731eeceec19289d0b",
+   "date": "2026-12-20",
+   "first_seen": "2026-12-27",
+   "name": "V0.2.5-b0011"
+  },
+  {
+   "commit": "0ebb0e47d10b1356aea1f8118c05a9a2c85208b8",
+   "date": "2026-12-19",
+   "first_seen": "2026-12-27",
+   "name": "V0.2.2-b0008"
+  },
+  {
+   "commit": "59485de39527d769e14c4baf658b4eafa0d1c1a0",
+   "date": "2026-12-19",
+   "first_seen": "2026-12-27",
+   "name": "V0.2.1-b0007"
+  },
+  {
+   "commit": "5b5852dfce15d0fbd23c805c7acc2a254c220e42",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-27",
+   "name": "V0.2-b0006"
+  },
+  {
+   "commit": "2ab1bf85d15ccb3367ee62245e11b20670a8f2cc",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-27",
+   "name": "V0.1.2-b0004"
+  },
+  {
+   "commit": "449ec8f3abef12d9836a497fd4f279ebc9da02f2",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-27",
+   "name": "V0.1.1-b0003"
+  },
+  {
+   "commit": "e49dea1e9077fd09b855ab3e197316fe9c835356",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-27",
+   "name": "V0.1-b0001"
+  }
+ ]
+}

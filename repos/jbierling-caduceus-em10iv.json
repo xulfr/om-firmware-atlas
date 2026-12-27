@@ -1,0 +1,22 @@
+{
+ "branches": [
+  "0.5.1",
+  "claude/lens-corr-screenshot-buttons",
+  "combine-v0.5.2-rc1",
+  "feat-precap",
+  "lens-correction-button",
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "jbierling/Caduceus-EM10IV",
+ "head": "c3df8cb761da2bb057b75d325972265bec0ca8bc",
+ "head_date": "2026-12-26",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.jbierling-caduceus-em10iv",
+ "schema_version": 1,
+ "tags": []
+}

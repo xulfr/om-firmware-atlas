@@ -1,0 +1,17 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "Ldsc2002/Caduceus-LookLab-Community",
+ "head": "1a5a1180d5ddb99b8cdd93a1823d9814e5f55ce5",
+ "head_date": "2026-12-14",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.ldsc2002-caduceus-looklab-community",
+ "schema_version": 1,
+ "tags": []
+}

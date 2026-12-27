@@ -1,0 +1,17 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "57-TechSolutions/Olympus-Air-A01-M5View",
+ "head": "653d6e8cb7210f0571e776e9f62186e89d716a78",
+ "head_date": "2026-11-21",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.57-techsolutions-olympus-air-a01-m5view",
+ "schema_version": 1,
+ "tags": []
+}

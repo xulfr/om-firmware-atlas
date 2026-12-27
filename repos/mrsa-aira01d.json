@@ -1,0 +1,57 @@
+{
+ "branches": [
+  "master",
+  "v1",
+  "v1.6"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "MRSa/AirA01d",
+ "head": "3609e900c7d60eef961123c7fda767be2467c408",
+ "head_date": "2026-10-25",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-06-17",
+   "files": [
+    {
+     "digest": "sha256:3fccf8afa4a786cd93f1a83eddce6262ce9615269ba0464b6c3ed41b30953878",
+     "name": "aira01d-v150-app-release.apk",
+     "size": 18221609
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.5.0"
+  },
+  {
+   "date": "2026-05-30",
+   "files": [
+    {
+     "digest": "sha256:c97663b6cd98c2cbbdea1096fa0010cb096b6448390565d09474200eb888339a",
+     "name": "aira01d-v110-app-release.apk",
+     "size": 17539274
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.mrsa-aira01d",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "0aadd6ce5dd8a2ca897679d6ccb4a30826679ff8",
+   "date": "2026-06-17",
+   "first_seen": "2026-12-27",
+   "name": "v1.5.0"
+  },
+  {
+   "commit": "cffb241d8b369287e1fe5eaedf242cef20d28936",
+   "date": "2026-05-30",
+   "first_seen": "2026-12-27",
+   "name": "v1.1.0"
+  }
+ ]
+}

@@ -1,12 +1,19 @@
 {
  "branches": [
+  "agy/camera-test-automation",
+  "agy/combined-test1",
+  "agy/combined-test2",
+  "agy/usb-charge-on",
+  "agy/usb-charging",
   "chore/cleanup-main-post-v050",
   "chore/v050-public-checkpoint",
   "claude/project-thread-0ionaf",
   "claude/project-thread-5pi96e",
   "claude/project-thread-96f6h6",
   "claude/project-thread-9cbfoh",
+  "claude/project-thread-bmpsgd",
   "claude/project-thread-fsx19j",
+  "claude/project-thread-g3ygyw",
   "claude/project-thread-icizgn",
   "claude/project-thread-ijn3d0",
   "claude/project-thread-lv4beh",
@@ -32,9 +39,15 @@
  "full_name": "hessius/Caduceus-EM10IV",
  "head": "4ace620a7808d4f1477a1aab36685cdac4dd07de",
  "head_date": "2026-12-21",
- "observed_on": "2026-12-26",
+ "observed_on": "2026-12-27",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-26",
+   "files": [],
+   "prerelease": true,
+   "tag": "v0.5.2-rc3"
+  },
   {
    "date": "2026-12-24",
    "files": [],
@@ -94,6 +107,12 @@
  "repo_id": "repo.hessius-caduceus-em10iv",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "04afd06497ba1713162dbfdd5be7a03a2a43fe68",
+   "date": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "name": "v0.5.2-rc3"
+  },
   {
    "commit": "26a6f0869d79a34cb8803d7517b0d68856d2ad62",
    "date": "2026-12-24",

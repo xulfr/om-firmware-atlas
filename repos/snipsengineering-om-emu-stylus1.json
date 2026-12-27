@@ -1,0 +1,20 @@
+{
+ "branches": [
+  "dcache-model",
+  "e101",
+  "e111",
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "snipsengineering/om-emu-stylus1",
+ "head": "0819080133f6ca7edd455dfdfa209bd9eed291cc",
+ "head_date": "2026-11-14",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.snipsengineering-om-emu-stylus1",
+ "schema_version": 1,
+ "tags": []
+}

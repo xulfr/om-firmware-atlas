@@ -1,0 +1,17 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "57-TechSolutions/Olympus-Air-A01-M5View-Stopwatch",
+ "head": "b925d71abab2a4a22e8b820cea8b4503cb87bbb7",
+ "head_date": "2026-12-15",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.57-techsolutions-olympus-air-a01-m5view-stopwatch",
+ "schema_version": 1,
+ "tags": []
+}

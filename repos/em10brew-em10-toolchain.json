@@ -1,0 +1,67 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "em10brew/em10-toolchain",
+ "head": "e4384890b49e8b6b5150d8686665dd209c18b765",
+ "head_date": "2026-12-24",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-24",
+   "files": [
+    {
+     "digest": "sha256:c50c0e7f9cb188980e2cc97e4537626b1672441815587f1eab69d2a1bfbef5d2",
+     "name": "binutils-2.45.tar.xz",
+     "size": 27868232
+    },
+    {
+     "digest": "sha256:e0dc77297625631ac8e50fa92fffefe899a4eb702592da5c32ef04e2293aca3a",
+     "name": "gcc-14.3.0.tar.xz",
+     "size": 95212220
+    },
+    {
+     "digest": "sha256:eae9326beb4158c386e39a356818031bd28f3124cf915f8c5b1dc4c7a36b4d7c",
+     "name": "gmp-6.2.1.tar.bz2",
+     "size": 2493916
+    },
+    {
+     "digest": "sha256:f969e3770daa33a591a197721cdc9e10f5ef959d10d2d3fea1abcbbe0e8df11d",
+     "name": "mn10300-elf-linux-x86_64.tar.xz",
+     "size": 30963168
+    },
+    {
+     "digest": "sha256:c04b448d07b8c05e68d02824223e3515052487016c12f399253a53373c231117",
+     "name": "mn10300-elf-linux-x86_64.tar.xz.sha256",
+     "size": 98
+    },
+    {
+     "digest": "sha256:17503d2c395dfcf106b622dc142683c1199431d095367c6aacba6eec30340459",
+     "name": "mpc-1.2.1.tar.gz",
+     "size": 838731
+    },
+    {
+     "digest": "sha256:feced2d430dd5a97805fa289fed3fc8ff2b094c02d05287fd6133e7f1f0ec926",
+     "name": "mpfr-4.1.0.tar.bz2",
+     "size": 1747243
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.em10brew-em10-toolchain",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "e4384890b49e8b6b5150d8686665dd209c18b765",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-27",
+   "name": "v1"
+  }
+ ]
+}

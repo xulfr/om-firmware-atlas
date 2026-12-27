@@ -5,11 +5,23 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "RigacciOrg/oly-remote",
- "head": "5fd2ddb070bbde09ce61c79c70eb757305eb8ce3",
- "head_date": "2026-12-20",
- "observed_on": "2026-12-26",
+ "head": "a132c0a886774b65ecaeb847a2f3683d7793228c",
+ "head_date": "2026-12-27",
+ "observed_on": "2026-12-27",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-27",
+   "files": [
+    {
+     "digest": "sha256:0a13841178bf4be1f5fa6ebab11ee089af6a5a24f11d3469ba29e0ede6d4743f",
+     "name": "oly-remote-1.2-build28-universal-debug.apk",
+     "size": 11918856
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.2-build28"
+  },
   {
    "date": "2026-12-20",
    "files": [
@@ -27,6 +39,12 @@
  "repo_id": "repo.rigacciorg-oly-remote",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "a132c0a886774b65ecaeb847a2f3683d7793228c",
+   "date": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "name": "v1.2-build28"
+  },
   {
    "commit": "5fd2ddb070bbde09ce61c79c70eb757305eb8ce3",
    "date": "2026-12-20",

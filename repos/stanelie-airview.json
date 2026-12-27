@@ -1,0 +1,55 @@
+{
+ "branches": [
+  "master"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "stanelie/airview",
+ "head": "a895c0ac072dec0471d717961c634317b8b72343",
+ "head_date": "2026-08-25",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-08-25",
+   "files": [
+    {
+     "digest": "sha256:4d1eddbb4130c0d8d562c9bdaacfd8a6cec6181b97be66d2e366c0110ce54fda",
+     "name": "airview-v0.2.0-merged.bin",
+     "size": 1104208
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.2.0"
+  },
+  {
+   "date": "2026-08-25",
+   "files": [
+    {
+     "digest": "sha256:f57803d2694e178b9aea73db4ee20bbbba0ad6b7cd4f788ca5db87804c3a784d",
+     "name": "airview-v0.1.0-merged.bin",
+     "size": 1099472
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.stanelie-airview",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "a895c0ac072dec0471d717961c634317b8b72343",
+   "date": "2026-08-25",
+   "first_seen": "2026-12-27",
+   "name": "v0.2.0"
+  },
+  {
+   "commit": "5411c4e78f16929f709bfbb9180ce037ab06b426",
+   "date": "2026-08-25",
+   "first_seen": "2026-12-27",
+   "name": "v0.1.0"
+  }
+ ]
+}

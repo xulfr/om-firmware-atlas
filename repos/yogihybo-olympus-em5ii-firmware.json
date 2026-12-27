@@ -16,11 +16,17 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "yogihybo/Olympus-EM5ii-Firmware",
- "head": "9c60159d0624034dcbe4756604345cb18afe9193",
- "head_date": "2026-12-26",
- "observed_on": "2026-12-26",
+ "head": "4ef25505ac37fd6006429450caa35d6551c6b37e",
+ "head_date": "2026-12-27",
+ "observed_on": "2026-12-27",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-27",
+   "files": [],
+   "prerelease": true,
+   "tag": "v1.3.0-alpha.3"
+  },
   {
    "date": "2026-12-26",
    "files": [],
@@ -98,6 +104,12 @@
  "repo_id": "repo.yogihybo-olympus-em5ii-firmware",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "bb1ec246708c990a388afda7a6fcf88f40645ded",
+   "date": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "name": "v1.3.0-alpha.3"
+  },
   {
    "commit": "284358ae89cfccf902a7bcf1138172643cc5e343",
    "date": "2026-12-26",

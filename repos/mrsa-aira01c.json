@@ -1,0 +1,147 @@
+{
+ "branches": [
+  "master",
+  "v1",
+  "v1.5"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "MRSa/AirA01c",
+ "head": "ea91ba0d767fef51c4a2e17ab171ee6d56ec6842",
+ "head_date": "2026-05-23",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-05-23",
+   "files": [
+    {
+     "digest": "sha256:bfde4c54ffdc3bbe2934a05e78afe66448c5fb95bdbae229f20be1872cb11490",
+     "name": "aira01c-v124-app-release.apk",
+     "size": 7068797
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.2.4"
+  },
+  {
+   "date": "2024-11-08",
+   "files": [
+    {
+     "digest": null,
+     "name": "AirA01c-app-v122-release.apk",
+     "size": 7052569
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1,2,2"
+  },
+  {
+   "date": "2024-11-03",
+   "files": [
+    {
+     "digest": null,
+     "name": "AirA01c-app-v121-release.apk",
+     "size": 7051504
+    }
+   ],
+   "prerelease": true,
+   "tag": "v1.2.1"
+  },
+  {
+   "date": "2024-10-27",
+   "files": [
+    {
+     "digest": null,
+     "name": "AirA01c-app-v120-release.apk",
+     "size": 7039001
+    }
+   ],
+   "prerelease": true,
+   "tag": "v1.2.0"
+  },
+  {
+   "date": "2024-08-17",
+   "files": [
+    {
+     "digest": null,
+     "name": "AirA01c-v110-app-release.apk",
+     "size": 7007687
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.1.0"
+  },
+  {
+   "date": "2024-08-14",
+   "files": [
+    {
+     "digest": null,
+     "name": "AirA01c-v101-app-release.apk",
+     "size": 6964965
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0.1"
+  },
+  {
+   "date": "2024-08-11",
+   "files": [
+    {
+     "digest": null,
+     "name": "AirA01c-v100-release.apk",
+     "size": 6832757
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.mrsa-aira01c",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "ea91ba0d767fef51c4a2e17ab171ee6d56ec6842",
+   "date": "2026-05-23",
+   "first_seen": "2026-12-27",
+   "name": "v1.2.4"
+  },
+  {
+   "commit": "576f7a8e84a2dc48511e3a08448d83a937033795",
+   "date": "2024-11-09",
+   "first_seen": "2026-12-27",
+   "name": "v1,2,2"
+  },
+  {
+   "commit": "57b55e3517e2d2a6af03f7df6cb946a4becc6523",
+   "date": "2024-11-03",
+   "first_seen": "2026-12-27",
+   "name": "v1.2.1"
+  },
+  {
+   "commit": "a0a9ae0e7a1d92dd67dc67bb19b2b288511e5f3b",
+   "date": "2024-10-27",
+   "first_seen": "2026-12-27",
+   "name": "v1.2.0"
+  },
+  {
+   "commit": "b87473b03dff3665ac306951b5633cc804d63048",
+   "date": "2024-08-17",
+   "first_seen": "2026-12-27",
+   "name": "v1.1.0"
+  },
+  {
+   "commit": "5d8c53bd749983f545e7e662b0334a1ae91bdb2e",
+   "date": "2024-08-14",
+   "first_seen": "2026-12-27",
+   "name": "v1.0.1"
+  },
+  {
+   "commit": "762f99c8ccd9aebadc7a6827ae9bf7fc3db17502",
+   "date": "2024-08-11",
+   "first_seen": "2026-12-27",
+   "name": "v1.0.0"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "branches": [
+  "claude/project-thread-xwlc9t",
+  "main",
+  "obtainium-releases"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "haoling/olympus-air-home",
+ "head": "23f1bdd017bae784c45855339c958e096c96d22f",
+ "head_date": "2026-11-30",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-11-30",
+   "files": [
+    {
+     "digest": "sha256:1fe9e3e2b118653f6472e2ff7466b67760faa55cec7c67caa91fe933dba07c41",
+     "name": "air-home-v0.1.24.apk",
+     "size": 54886500
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.1.24"
+  },
+  {
+   "date": "2026-11-28",
+   "files": [
+    {
+     "digest": "sha256:eded745f703e9da509e5557c148c8953800650c73fab63c3140b94d8cb8eb2d7",
+     "name": "air-home-v0.1.21.apk",
+     "size": 54689896
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.1.21"
+  },
+  {
+   "date": "2026-11-28",
+   "files": [
+    {
+     "digest": "sha256:3476b9544b3363e85fd18a1eaad046b7148179974277973846b64020cad3d191",
+     "name": "air-home-v0.1.19.apk",
+     "size": 54689892
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.1.19"
+  },
+  {
+   "date": "2026-11-28",
+   "files": [
+    {
+     "digest": "sha256:45785a7ff707d768a7e56b3898e22d6be35e29685d445c683a3a104c474ad911",
+     "name": "air-home-v0.1.13.apk",
+     "size": 54657104
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.1.13"
+  },
+  {
+   "date": "2026-11-28",
+   "files": [
+    {
+     "digest": "sha256:5a75dc63f6fc17103a60d247e88857bc91d2f43fccb37daa5c273023bbca7240",
+     "name": "air-home-v0.1.9.apk",
+     "size": 54524938
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.1.9"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.haoling-olympus-air-home",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "23f1bdd017bae784c45855339c958e096c96d22f",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-27",
+   "name": "v0.1.24"
+  },
+  {
+   "commit": "b3d40053d722ccc0c8c5e4738bfa2e9c4086545d",
+   "date": "2026-11-28",
+   "first_seen": "2026-12-27",
+   "name": "v0.1.9"
+  },
+  {
+   "commit": "e53e3a8dd0c759e2c8d4a43ed2524ca0f54aed73",
+   "date": "2026-11-28",
+   "first_seen": "2026-12-27",
+   "name": "v0.1.21"
+  },
+  {
+   "commit": "b42f1dd6401083fe9a6ccd643bf3b3768be34e7f",
+   "date": "2026-11-28",
+   "first_seen": "2026-12-27",
+   "name": "v0.1.19"
+  },
+  {
+   "commit": "66dcfa204688f28c6fad2c8d9f8149096f31d068",
+   "date": "2026-11-28",
+   "first_seen": "2026-12-27",
+   "name": "v0.1.13"
+  }
+ ]
+}

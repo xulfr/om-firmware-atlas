@@ -1,0 +1,55 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "gguram/Olymging_Recipe",
+ "head": "78cfcfd722cb11e9f210c3f6d4a8d6213e2d720e",
+ "head_date": "2026-12-25",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-25",
+   "files": [],
+   "prerelease": false,
+   "tag": "hv6"
+  },
+  {
+   "date": "2026-12-25",
+   "files": [],
+   "prerelease": false,
+   "tag": "hv12"
+  },
+  {
+   "date": "2026-12-24",
+   "files": [],
+   "prerelease": false,
+   "tag": "g62-v9g"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.gguram-olymging-recipe",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "7fb01a441c8739cd3f59464fee2b29b770e054fe",
+   "date": "2026-12-25",
+   "first_seen": "2026-12-27",
+   "name": "hv6"
+  },
+  {
+   "commit": "78cfcfd722cb11e9f210c3f6d4a8d6213e2d720e",
+   "date": "2026-12-25",
+   "first_seen": "2026-12-27",
+   "name": "hv12"
+  },
+  {
+   "commit": "a030a0120b657d9ae7daf2d1971e8ed99a4b0e23",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-27",
+   "name": "g62-v9g"
+  }
+ ]
+}

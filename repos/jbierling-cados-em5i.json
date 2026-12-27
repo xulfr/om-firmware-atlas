@@ -1,0 +1,31 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "jbierling/CadOS-EM5I",
+ "head": "2e1a8609df2dcab1563a2b1968412a98aa888c00",
+ "head_date": "2026-12-25",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-26",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.jbierling-cados-em5i",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "2e1a8609df2dcab1563a2b1968412a98aa888c00",
+   "date": "2026-12-25",
+   "first_seen": "2026-12-27",
+   "name": "v0.1.0"
+  }
+ ]
+}

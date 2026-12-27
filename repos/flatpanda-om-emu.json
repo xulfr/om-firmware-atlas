@@ -5,13 +5,39 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "flatpanda/om-emu",
- "head": "be40c96eb5c55a5dfe91b2672ca4808f469ddc6b",
- "head_date": "2026-12-26",
- "observed_on": "2026-12-26",
+ "head": "c679f51498c8d90b1f6f0e06143220f549bfdeb0",
+ "head_date": "2026-12-27",
+ "observed_on": "2026-12-27",
  "reachable": true,
- "releases": [],
+ "releases": [
+  {
+   "date": "2026-12-27",
+   "files": [],
+   "prerelease": false,
+   "tag": "v2026.12.27"
+  },
+  {
+   "date": "2026-12-27",
+   "files": [],
+   "prerelease": false,
+   "tag": "v2026.12.26"
+  }
+ ],
  "releases_read": true,
  "repo_id": "repo.flatpanda-om-emu",
  "schema_version": 1,
- "tags": []
+ "tags": [
+  {
+   "commit": "c679f51498c8d90b1f6f0e06143220f549bfdeb0",
+   "date": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "name": "v2026.12.27"
+  },
+  {
+   "commit": "ef6642c8e7936c38d19f12abe103078640513eb4",
+   "date": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "name": "v2026.12.26"
+  }
+ ]
 }

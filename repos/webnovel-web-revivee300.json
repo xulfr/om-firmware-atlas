@@ -1,0 +1,42 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "webnovel-web/REVIVEE300",
+ "head": "95f8c697768a42c35217ab8c2f1e44baca116ef2",
+ "head_date": "2026-12-24",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-24",
+   "files": [
+    {
+     "digest": "sha256:578de137b38b1cbbea8539dd641acd0f071f2379065640e789a4d547f3cb9ceb",
+     "name": "DV2D73-A-release.zip",
+     "size": 359460
+    },
+    {
+     "digest": "sha256:c3cadec6f70a697c14b4f9c41e156803a66f59e887455535d75b8a0166fc919b",
+     "name": "SHA256SUMS.txt",
+     "size": 937
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.webnovel-web-revivee300",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "f6787e450b8998f0021399f223fbd6054bf03c7b",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-27",
+   "name": "v1.0.0"
+  }
+ ]
+}

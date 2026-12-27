@@ -1,0 +1,22 @@
+{
+ "branches": [
+  "codex/d13-english-menu",
+  "codex/d13-exif-profile-name",
+  "codex/d13-iso-nr",
+  "codex/d13-preview-overlay",
+  "main",
+  "patch-1"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "abalakov/em12-firmware",
+ "head": "7dd9f8c79ce75b2fe1d4142200687861df1ec5e0",
+ "head_date": "2026-12-22",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.abalakov-em12-firmware",
+ "schema_version": 1,
+ "tags": []
+}

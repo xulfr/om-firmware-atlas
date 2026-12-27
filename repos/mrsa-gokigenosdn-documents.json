@@ -1,0 +1,17 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "MRSa/GokigenOSDN_documents",
+ "head": "bc4c9c78c425b4c346138979c4773d7a1bff1451",
+ "head_date": "2026-12-06",
+ "observed_on": "2026-12-27",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.mrsa-gokigenosdn-documents",
+ "schema_version": 1,
+ "tags": []
+}
