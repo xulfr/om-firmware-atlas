@@ -12,10 +12,10 @@ Control the original E-M1 from your computer, with no firmware change.
 
 </div>
 
-**Type:** tool · **Cameras:** [OM-D E-M1](#for-em1), [PEN-F](#for-pen-f), [OM-D E-M1 Mark II](#for-em1-ii) · **Latest release:** [v0.11.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.11.0), 16 Dec 2026 · **Maintained by** [HolmHaensel](https://github.com/HolmHaensel)
+**Type:** tool · **Cameras:** [OM-D E-M1](#for-em1), [PEN-F](#for-pen-f), [OM-D E-M1 Mark II](#for-em1-ii) · **Latest release:** [v0.12.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.0), 27 Dec 2026 · **Maintained by** [HolmHaensel](https://github.com/HolmHaensel)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Remote control with live view</li><li>Shoot without a card</li><li>Star focus aid</li><li>Webcam output</li><li>E-M1 Mark II support</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Remote control with live view</li><li>Shoot without a card</li><li>Star focus aid</li><li>Webcam output</li><li>E-M1 Mark II support</li><li>Panorama guide</li></ul></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -34,10 +34,10 @@ It never writes firmware. The separate em1-fwmod patches add a few extras, such 
 
 ### OM-D E-M1 { #for-em1 }
 
-**For this camera:** A tool; it does not change the camera. Covers this camera for: 4 features, including Remote control with live view, Shoot without a card and Star focus aid.
+**For this camera:** A tool; it does not change the camera. Covers this camera for: 5 features, including Remote control with live view, Shoot without a card and Star focus aid.
 { .card-for }
 
-**Get it:** [v0.11.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.11.0), 16 Dec 2026. See the release notes for this model.
+**Get it:** [v0.12.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.0), 27 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/em1.md) · [Research and tests](../cameras/em1.md#research)
@@ -51,7 +51,7 @@ It never writes firmware. The separate em1-fwmod patches add a few extras, such 
 **For this camera:** Made for the original E-M1. The README says one user runs it with a PEN-F.
 { .card-for }
 
-**Get it:** [v0.11.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.11.0), 16 Dec 2026. See the release notes for this model.
+**Get it:** [v0.12.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.0), 27 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/pen-f.md) · [Research and tests](../cameras/pen-f.md#research)
@@ -139,26 +139,41 @@ Remote control over Wi-Fi and USB for the E-M1 Mark II, with a new screen design
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Panorama guide** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-panorama-guide }
+
+Shows the overlap, can release the shutter by itself, and joins the pictures on the computer. Tried on a camera over USB and Wi-Fi on 2026-12-27.
+
+[OM-D E-M1](../cameras/em1.md) · since v0.12.0
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
-**[v0.11.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.11.0)** · 16 Dec 2026
+**[v0.12.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.0)** · 27 Dec 2026
 { .release-head }
 
-- Newest tagged version
+- Panorama guide with automatic release and joining on the computer.
+- Sets the camera clock over USB and saves the GPS position in photos.
+- A dark red page for Star AF, tried only with a simulated camera.
 
-OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.11.0) · PEN-F: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.11.0)
+OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.12.0) · PEN-F: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.12.0)
 { .release-scope }
 
 </div>
 
+[All 2 releases](../releases/omcap.md)
 
 ## Status and open questions { #research-notes }
 
-Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F. Windows had not been tried on a real PC. v0.11.0 (2026-12-16) is the newest tag.
+Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F. Windows had not been tried on a real PC. v0.12.0 (2026-12-27) is the newest tag.
 
 ## Related work
 
@@ -172,4 +187,4 @@ Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F.
 - [omcap on the E-M1 Mark II: Wi-Fi results](../sources/omcap.mk2.md)
 - [omcap fork with E-M1 Mark II support](../sources/omcap.mk2-readme.md)
 
-[Canonical record](../../records/projects/omcap.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/omcap.yaml) · Last reviewed 28 Dec 2026.

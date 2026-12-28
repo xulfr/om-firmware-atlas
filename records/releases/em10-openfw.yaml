@@ -1,6 +1,32 @@
 schema_version: 1
 records:
 - type: release
+  id: release.em10-openfw.v0.1.0-dev
+  project_id: project.em10-openfw
+  tag: v0.1.0-dev
+  title: 0.1.0-dev
+  date: '2026-12-28'
+  prerelease: true
+  camera_ids:
+  - camera.em10
+  highlights:
+  - Captured pictures are saved to a simulated card.
+  - Not for use on a camera
+  source_ref: source.em10-openfw.readme
+- type: release
+  id: release.em10-openfw.v0.0.2-dev
+  project_id: project.em10-openfw
+  tag: v0.0.2-dev
+  title: 0.0.2-dev
+  date: '2026-12-27'
+  prerelease: true
+  camera_ids:
+  - camera.em10
+  highlights:
+  - Interrupts, start-up and storage in the emulator.
+  - Not for use on a camera
+  source_ref: source.em10-openfw.readme
+- type: release
   id: release.em10-openfw.v0.0.1-dev
   project_id: project.em10-openfw
   tag: v0.0.1-dev

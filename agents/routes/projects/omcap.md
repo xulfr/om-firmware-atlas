@@ -4,12 +4,12 @@
 
 Controls the original E-M1 from a computer browser over Wi-Fi or USB, on stock firmware.
 
-[Contribution home](https://github.com/HolmHaensel/omcap/issues). Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F. Windows had not been tried on a real PC. v0.11.0 (2026-12-16) is the newest tag.
+[Contribution home](https://github.com/HolmHaensel/omcap/issues). Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F. Windows had not been tried on a real PC. v0.12.0 (2026-12-27) is the newest tag.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [omcap.yaml](../../../records/projects/omcap.yaml) | Project scope, related work and contribution destination | 2,908 | ~727 |
-| [omcap.yaml](../../../records/releases/omcap.yaml) | Releases, newest first, with install details and warnings | 292 | ~73 |
+| [omcap.yaml](../../../records/projects/omcap.yaml) | Project scope, related work and contribution destination | 3,255 | ~814 |
+| [omcap.yaml](../../../records/releases/omcap.yaml) | Releases, newest first, with install details and warnings | 744 | ~186 |
 | [omcap.yaml](../../../records/sources/omcap.yaml) | Find the relevant source/observation ID; use bounded reads | 1,549 | ~388 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

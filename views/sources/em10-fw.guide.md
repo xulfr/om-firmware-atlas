@@ -4,14 +4,14 @@
 
 Which camera and firmware it is for, the risk and the steps.
 
-**[Open original source](https://github.com/em10brew/em10brew.github.io/blob/0a60268f6153c266481fe827496dfdcb475be865/content/before-you-begin.md)**
+**[Open original source](https://github.com/em10brew/em10brew.github.io/blob/012af7c283240df0f266c518678567370eded5df/content/before-you-begin.md)**
 
 **Kind:** github file. **Locator:** content/before-you-begin.md.
 
-**Revision / release:** `0a60268f6153c266481fe827496dfdcb475be865`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `012af7c283240df0f266c518678567370eded5df`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em10-fw.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/sources/em10-fw.yaml) · Last reviewed 28 Dec 2026.

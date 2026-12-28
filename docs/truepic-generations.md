@@ -59,7 +59,7 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 
 - [E-PL2](../views/cameras/epl2.md) (2011)
 - E-PL1s (2010, Japan only)
-- E-PL1 (2010)
+- [E-PL1](../views/cameras/epl1.md) (2010)
 - [E-P2](../views/cameras/ep2.md) (2009)
 - [E-P1](../views/cameras/ep1.md) (2009)
 
@@ -68,6 +68,7 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 SLRs and compacts from other camera lines that have a project in the Atlas.
 
 - [Tough TG-6](../views/cameras/tg6.md) (2019, compact)
+- [Tough TG-5](../views/cameras/tg5.md) (2017, compact)
 - [XZ-10](../views/cameras/xz10.md) (2013, compact, TruePic VI)
 - [XZ-2](../views/cameras/xz2.md) (2012, compact, TruePic VI)
 - [Tough TG-1](../views/cameras/tg1.md) (2012, compact)

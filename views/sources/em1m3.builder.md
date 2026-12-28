@@ -4,7 +4,7 @@
 
 What the builder does, the mod list with the owner's camera status per mod, and install steps.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/01cfa048d7cae0e748669e55293f48ccf0eed9d4/builder/README.md)**
+No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/blob/01cfa048d7cae0e748669e55293f48ccf0eed9d4/builder/README.md`.
 
 **Kind:** github file. **Locator:** builder/README.md.
 

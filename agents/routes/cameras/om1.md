@@ -8,7 +8,7 @@ Exact ID: `camera.om1`. Codes: E143. [Human status view](../../../views/cameras/
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om1.yaml](../../../records/cameras/om1.yaml) | Identity and aliases | 597 | ~150 |
+| [om1.yaml](../../../records/cameras/om1.yaml) | Identity and aliases | 642 | ~161 |
 | [om1-1900.yaml](../../../records/firmware/om1/om1-1900.yaml) | OM-1 firmware 1.9, build 1900 | 538 | ~135 |
 
 ## Existing project homes
@@ -17,5 +17,7 @@ Exact ID: `camera.om1`. Codes: E143. [Human status view](../../../views/cameras/
 - [OM-1 colour profiles](../projects/om1-color-profiles.md): Five colour-wheel profiles and 5:4, XPan and 21:9 shapes for the original OM-1 on 1.9. In Chinese.
 - [Camera WiFi Manager](../projects/camera-wifi-manager.md): Browse, download and delete photos on a camera over Wi-Fi, from Android, Windows, Mac or a browser.
 - [db link](../projects/db-link.md): An Android app with remote control, transfer and location tagging over Wi-Fi, plus USB tethering and star stacking.
+- [Nostalgia-OM](../projects/nostalgia-om.md): Film rolls developed inside the OM-3 from RAW data, a film box to pick them, and an early version for the PEN E-P1. In Chinese.
+- [OMPhone](../projects/omphone.md): An Android app that copies photos from an OM SYSTEM camera as you shoot. In Chinese.
 
 Then choose the [task topic](../topics/index.md). Read exact upstream sections only as needed. Do not transfer test results between models or packages.

@@ -15,14 +15,16 @@ The GitHub repositories behind the Atlas. A listing is not an endorsement or a r
 | [aceeedev/om-viewer](https://github.com/aceeedev/om-viewer) | [OM Recipe Viewer](../projects/om-recipe-viewer.md) | MIT |
 | [adrian3/olympus-e-m10-mark-iii-battery-icon-fix](https://github.com/adrian3/olympus-e-m10-mark-iii-battery-icon-fix) | [E-M10 Mark III battery icon fix](../projects/em10-iii-battery-icon.md) | None stated |
 | [aglotero/NINA.Plugin.OMCamera](https://github.com/aglotero/NINA.Plugin.OMCamera) | [OM camera plug-in for N.I.N.A.](../projects/nina-omcamera.md) | MIT |
-| [aleph-void/ghidra-mn103-extension](https://github.com/aleph-void/ghidra-mn103-extension) | [Ghidra MN103 processor module](../projects/ghidra-mn103.md) | Apache-2.0 |
+| [aleph-void/AV-Ghidra-SLEIGH-Panasonic-MN10300](https://github.com/aleph-void/AV-Ghidra-SLEIGH-Panasonic-MN10300) | [Ghidra MN103 processor module](../projects/ghidra-mn103.md) | Apache-2.0 |
 | [anderson-arlen/ToughFix](https://github.com/anderson-arlen/ToughFix) | [ToughFix](../projects/toughfix.md) | MIT |
 | [androidfanman/caduceus-om3](https://github.com/androidfanman/caduceus-om3) | [Caduceus for OM-3](../projects/caduceus-om3.md) | Apache-2.0 |
 | [atx/fenykl](https://github.com/atx/fenykl) | [fenykl](../projects/fenykl.md) | MIT |
 | [avold1/om-tether](https://github.com/avold1/om-tether) | [OM Tether (browser)](../projects/om-tether-browser.md) | MIT |
 | [azqeurio/db_link](https://github.com/azqeurio/db_link) | [db link](../projects/db-link.md) | MIT |
 | [azqeurio/om-c-firmware](https://github.com/azqeurio/om-c-firmware) | [db firmware / om-c-firmware](../projects/db-firmware.md) | None stated |
+| [bisen/epl9-lab](https://github.com/bisen/epl9-lab) | [E-PL9 Lab](../projects/epl9-lab.md) | None stated |
 | [bk2gf59w5d-ui/em1x-mod](https://github.com/bk2gf59w5d-ui/em1x-mod) | [E-M1X Stage13](../projects/em1x-stage13.md) | MIT |
+| [BlueRibbonBeer/Nostalgia-OM1](https://github.com/BlueRibbonBeer/Nostalgia-OM1) | [Nostalgia-OM](../projects/nostalgia-om.md) | Apache-2.0 |
 | [BlueRibbonBeer/om1-color-profiles](https://github.com/BlueRibbonBeer/om1-color-profiles) | [OM-1 colour profiles](../projects/om1-color-profiles.md) | MIT |
 | [bobczan/omcap](https://github.com/bobczan/omcap) | [E-M1 Capture (omcap)](../projects/omcap.md) | GPL-3.0 |
 | [buburun/caduceus-om3](https://github.com/buburun/caduceus-om3) | [Caduceus for OM-3](../projects/caduceus-om3.md) | Apache-2.0 |
@@ -35,10 +37,12 @@ The GitHub repositories behind the Atlas. A listing is not an endorsement or a r
 | [CoralHymn/em10-fw-zh](https://github.com/CoralHymn/em10-fw-zh) | [em10brew](../projects/em10-fw.md) | GPL-3.0 |
 | [CoralHymn/EM10-OpenFW](https://github.com/CoralHymn/EM10-OpenFW) | [EM10-OpenFW](../projects/em10-openfw.md) | Apache-2.0 |
 | [Cribug2022/open-em1m3](https://github.com/Cribug2022/open-em1m3) | [open-em1m3](../projects/open-em1m3.md) | MIT |
-| [dfeldt91-blip/E-M1-Miii](https://github.com/dfeldt91-blip/E-M1-Miii) | [E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) | None stated |
+| dfeldt91-blip/E-M1-Miii (no longer on GitHub) | [E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) | None stated |
 | [dferreiramarques/filmpen](https://github.com/dferreiramarques/filmpen) | [FilmPen](../projects/filmpen.md) | MIT |
 | [dpolarov/olympus-view-and-delete](https://github.com/dpolarov/olympus-view-and-delete) | [Camera WiFi Manager](../projects/camera-wifi-manager.md) | None stated |
+| [drojilla/oly_fw_snap_focus](https://github.com/drojilla/oly_fw_snap_focus) | [PEN-F Snap Focus](../projects/pen-f-snap-focus.md) | Apache-2.0 |
 | [elenhinan/em1-mft-dual-is](https://github.com/elenhinan/em1-mft-dual-is) | [E-M1 Panasonic Dual I.S.](../projects/em1-dual-is.md) | None stated |
+| [Elwimen/olympus-tg5-tool](https://github.com/Elwimen/olympus-tg5-tool) | [Olympus TG-5 tool](../projects/tg5-tool.md) | MIT |
 | [em10brew/em10-exploit](https://github.com/em10brew/em10-exploit) | [em10brew](../projects/em10-fw.md) | GPL-3.0 |
 | [em10brew/em10-fw](https://github.com/em10brew/em10-fw) | [em10brew](../projects/em10-fw.md) | GPL-3.0 |
 | [em10brew/em10-loader](https://github.com/em10brew/em10-loader) | [em10brew](../projects/em10-fw.md) | GPL-3.0 |
@@ -68,17 +72,21 @@ The GitHub repositories behind the Atlas. A listing is not an endorsement or a r
 | [jbierling/Caduceus-EM10IV](https://github.com/jbierling/Caduceus-EM10IV) | [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md) | Apache-2.0 |
 | [JDui/oly_fw_analysis_ep7](https://github.com/JDui/oly_fw_analysis_ep7) | [EP7HSL](../projects/ep7hsl.md) | None stated |
 | [Jezzman12/caduceus-penf](https://github.com/Jezzman12/caduceus-penf) | [Caduceus for PEN-F](../projects/caduceus-pen-f.md) | Apache-2.0 |
+| [jimmyLC/OM-Photos](https://github.com/jimmyLC/OM-Photos) | [OM Photos](../projects/om-photos.md) | None stated |
 | [jinl1874/em12-firmware](https://github.com/jinl1874/em12-firmware) | [EM12 Firmware](../projects/em12-firmware.md) | None stated |
 | [joergmlpts/olympus-wifi](https://github.com/joergmlpts/olympus-wifi) | [olympus-wifi](../projects/olympus-wifi.md) | MIT |
 | [JuiceLee999/caduceus-epl9](https://github.com/JuiceLee999/caduceus-epl9) | [Caduceus for E-PL9](../projects/caduceus-epl9.md) | Apache-2.0 |
 | [justindisney/OlympusAirA01_Docs](https://github.com/justindisney/OlympusAirA01_Docs) | [Olympus Air A01 documentation](../projects/air-a01-docs.md) | None stated |
 | [KingArthur10/Olympus_E-500](https://github.com/KingArthur10/Olympus_E-500) | [E-500 bracketing mod](../projects/e500-firmware-mods.md) | MIT |
 | [kingoflolz/om-startrack](https://github.com/kingoflolz/om-startrack) | [OM Startrack](../projects/om-startrack.md) | Apache-2.0 |
+| [kittycatphoto/oly_fw_pen-f](https://github.com/kittycatphoto/oly_fw_pen-f) | [PEN-F Live ND and films](../projects/pen-f-live-nd.md) | Apache-2.0 |
 | [Knix6593/om-firmware-index](https://github.com/Knix6593/om-firmware-index) | [OM Firmware Index](../projects/om-firmware-index.md) | None stated |
 | [Knix6593/om-san-emu](https://github.com/Knix6593/om-san-emu) | [om-san-emu](../projects/om-san-emu.md) | GPL-2.0-only |
 | [kterui9019/oly_fw_analysis](https://github.com/kterui9019/oly_fw_analysis) | [PEN-F tone curves and grain](../projects/pen-f-tone-grain.md) | None stated |
+| [Kylehub-Kyle/OMPhone](https://github.com/Kylehub-Kyle/OMPhone) | [OMPhone](../projects/omphone.md) | MIT |
 | [kylemsguy/oly_fw_analysis](https://github.com/kylemsguy/oly_fw_analysis) | [E-M1 Mark II feature ports](../projects/em1-ii-feature-ports.md) | None stated |
 | [leanderkuehnel0/fovea](https://github.com/leanderkuehnel0/fovea) | [fovea](../projects/fovea.md) | MIT |
+| [LoopLin/em10ii-look-lab](https://github.com/LoopLin/em10ii-look-lab) | [E-M10 II Look Lab](../projects/em10ii-look-lab.md) | GPL-3.0-only |
 | [matozoid/om-emu](https://github.com/matozoid/om-emu) | [OM-Emu](../projects/om-emu.md) | MIT |
 | [mattb/olympus-color-profiles](https://github.com/mattb/olympus-color-profiles) | [OM Workspace control](../projects/om-workspace-control.md) | MIT |
 | [Meghnus/oly-truepic-harness](https://github.com/Meghnus/oly-truepic-harness) | [om10mi-mods](../projects/om10mi-mods.md) | Apache-2.0 |
@@ -99,6 +107,7 @@ The GitHub repositories behind the Atlas. A listing is not an endorsement or a r
 | [nsud-dev/olympus-firmware-notes](https://github.com/nsud-dev/olympus-firmware-notes) | [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md), [om-emu additions (patch set)](../projects/om-emu-additions.md) | CC-BY-4.0 (documentation); MIT (tools) |
 | [nsud-dev/preflash-mn103](https://github.com/nsud-dev/preflash-mn103) | [preflash-mn103](../projects/preflash-mn103.md) | Apache-2.0 |
 | [ofo10/Fovea-Film](https://github.com/ofo10/Fovea-Film) | [Fovea-Film](../projects/fovea-film.md) | None stated |
+| [Olypolybius/EPL1Mod](https://github.com/Olypolybius/EPL1Mod) | [EPL1Mod](../projects/epl1mod.md) | MIT |
 | [phocean/omsystem-ep7](https://github.com/phocean/omsystem-ep7) | [firmware-ep7 (phocean)](../projects/phocean-ep7.md) | GPL-3.0-or-later |
 | [Pixel-Meister/olympus-sp550uz-re](https://github.com/Pixel-Meister/olympus-sp550uz-re) | [SP-550UZ knowledge base](../projects/sp550uz-re.md) | MIT (software and tools); CC-BY-SA-4.0 (documentation, photos and data) |
 | [pongallery/OMD-Add-on-Firmware](https://github.com/pongallery/OMD-Add-on-Firmware) | [OMD Add-on Firmware](../projects/omd-add-on-firmware.md) | Apache-2.0 |
@@ -121,7 +130,9 @@ The GitHub repositories behind the Atlas. A listing is not an endorsement or a r
 | [sympho-ru/olympus-e-pl3-research](https://github.com/sympho-ru/olympus-e-pl3-research) | [E-PL3 firmware research](../projects/epl3-research.md) | Apache-2.0 |
 | [tadejs/caduceus-om5](https://github.com/tadejs/caduceus-om5) | [Caduceus port for the original OM-5 (tadejs)](../projects/caduceus-om5-tadejs.md) | Apache-2.0 |
 | [thrains0220-byte/ep5-fw-reverse](https://github.com/thrains0220-byte/ep5-fw-reverse) | [E-P5 film simulation research](../projects/ep5-fw-reverse.md) | None stated |
+| [traragonm/oly-em1mk1](https://github.com/traragonm/oly-em1mk1) | [E-M1 calibration dump](../projects/em1-calibration-dump.md) | None stated |
 | [tsmkirby/oly_fw_analysis](https://github.com/tsmkirby/oly_fw_analysis) | [OM-3 autofocus profiles](../projects/om3-af-profiles.md) | Apache-2.0 |
+| [vick112200/om3-recipes-tool](https://github.com/vick112200/om3-recipes-tool) | [OM-3 Recipes Tool](../projects/om3-recipes-tool.md) | None stated |
 | [WaltNara/om3-minigame](https://github.com/WaltNara/om3-minigame) | [OM-3 Minigames](../projects/om3-minigame.md) | Apache-2.0 |
 | [webnovel-web/REVIVEE300](https://github.com/webnovel-web/REVIVEE300) | [E-300 custom firmware](../projects/revive-e300.md) | GPL-3.0 |
 | [xulfr/caduceus-om5](https://github.com/xulfr/caduceus-om5) | [Caduceus for OM-5](../projects/caduceus-om5.md) | Apache-2.0 |

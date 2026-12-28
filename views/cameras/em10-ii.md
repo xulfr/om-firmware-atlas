@@ -10,7 +10,7 @@ Model E120
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [db firmware / om-c-firmware](#db-firmware) · [In development](#in-development)
+On this page: [Caduceus for E-M10 Mark II](#caduceus-em10-ii) · [db firmware / om-c-firmware](#db-firmware) · [In development](#in-development)
 { .page-jumps }
 
 
@@ -20,6 +20,31 @@ On this page: [db firmware / om-c-firmware](#db-firmware) · [In development](#i
 - **Check the model.** These mods are for the OM-D E-M10 Mark II only. The [OM-D E-M10 (Mark I)](em10.md) and [OM-D E-M10 Mark III](em10-iii.md) and [OM-D E-M10 Mark IV](em10-iv.md) are different cameras.
 - **Check the firmware.** The mods below start from official firmware 1.4. Your camera's settings show its version.
 
+
+<section class="model-panel" markdown="1">
+
+## Caduceus for E-M10 Mark II { #caduceus-em10-ii }
+
+**v0.5.4**, 27 Dec 2026 · For official firmware 1.4
+{ .release-scope }
+
+Tested as test builds on one camera. The release files themselves ran only in an emulator.
+{ .release-warning }
+
+[Install guide](https://github.com/jbierling/Caduceus-EM10II/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/jbierling/Caduceus-EM10II/releases/tag/v0.5.4)
+
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card, plus a spare card for the rescue file. You type a few commands, which also download the official firmware.
+- **Going back to stock.** Every build also makes a rescue file with the official firmware. First set Shutter in Video to Stock. In a version before 0.5.4, also give any Pre-capture or Live Info button another function. Then update from the rescue card the same way. [Steps for going back](https://github.com/jbierling/Caduceus-EM10II/blob/main/README.md#going-back-to-normal)
+
+</div>
+
+[Full project details](../projects/caduceus-em10-ii.md#for-em10-ii)
+
+</section>
 
 <section class="model-panel" markdown="1">
 
@@ -55,28 +80,6 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 </section>
 
 ## In development { #in-development }
-
-### Caduceus for E-M10 Mark II { #caduceus-em10-ii }
-
-30 film looks and manual lens help for the OM-D E-M10 Mark II.
-
-- **Pre-capture.** Saves up to six photos from just before you press the shutter fully. Needs the H Silent sequence and flash off.
-- **Battery percentage and Live Info.** A battery percentage, and focus distance, depth of field and a focus meter in live view. The percentage is not calibrated for this camera.
-- **Shutter in Video.** In movie mode, half press the shutter to focus and press it fully to start or stop recording.
-- **Film looks.** 14 full looks in the Art Filter places and 30 on Color Creator as colour only.
-
-No release is published, so you build this yourself.
-
-[Install guide](https://github.com/jbierling/Caduceus-EM10II/blob/main/docs/INSTALL.md){ .btn .btn-ghost }
-
-<div class="install-facts" markdown="1">
-
-- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card, plus a spare card for the rescue file. You type a few commands, which also download the official firmware.
-- **Going back to stock.** Every build also makes a rescue file with the official firmware. First set Shutter in Video to Stock and give any Pre-capture or Live Info button another function. Then update from the rescue card the same way. [Steps for going back](https://github.com/jbierling/Caduceus-EM10II/blob/main/README.md#going-back-to-normal)
-
-</div>
-
-[Full project details](../projects/caduceus-em10-ii.md#for-em10-ii)
 
 ### fenykl { #fenykl }
 
@@ -211,6 +214,7 @@ Stock update file OLY_E_120_1400_0000_0000.BIN, 69,599,232 bytes; the only input
 - [E-M1 Mark II feature ports](../projects/em1-ii-feature-ports.md#for-em10-ii) · [Repository or project home](https://github.com/kylemsguy/oly_fw_analysis)
 - [Olymging Recipe](../projects/olymging-recipe.md#for-em10-ii) · [Repository or project home](https://github.com/gguram/Olymging_Recipe)
 - [Oly ImageShare](../projects/oly-imageshare.md#for-em10-ii) · [Repository or project home](https://github.com/RigacciOrg/oly-imageshare)
+- [E-M10 II Look Lab](../projects/em10ii-look-lab.md#for-em10-ii) · [Repository or project home](https://github.com/LoopLin/em10ii-look-lab)
 
 ## Named addresses { #address-list }
 

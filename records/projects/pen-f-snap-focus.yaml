@@ -1,0 +1,39 @@
+schema_version: 1
+records:
+- type: project
+  id: project.pen-f-snap-focus
+  title: PEN-F Snap Focus
+  summary: Research into a full-press snap focus for the PEN-F.
+  source_refs:
+  - source.pen-f-snap-focus.guide
+  - source.pen-f-snap-focus.status
+  topics:
+  - capture
+  - patching
+  last_reviewed: '2026-12-28'
+  url: https://github.com/drojilla/oly_fw_snap_focus
+  kind: research
+  camera_ids:
+  - camera.pen-f
+  contribution_home: https://github.com/drojilla/oly_fw_snap_focus/issues
+  related_projects:
+  - project.oly-fw-analysis
+  - project.epm2mod
+  status_summary: Work on the computer is finished, as of 2026-12-27. No firmware has been built, installed or tested on
+    a camera.
+  tagline: A preset focus distance for quick shots on the PEN-F.
+  description:
+  - The plan is to send the lens to a distance you chose earlier, so a quick press does not wait for autofocus.
+  - The repository documents how the PEN-F 3.1 firmware moves the lens.
+  maintainers:
+  - label: drojilla
+    url: https://github.com/drojilla
+  features:
+  - name: Snap Focus
+    summary: Drive the lens to a preset distance on a quick full press.
+    camera_ids:
+    - camera.pen-f
+    status: research
+    themes:
+    - focus-aids
+    source_ref: source.pen-f-snap-focus.status

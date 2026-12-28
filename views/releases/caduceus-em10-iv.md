@@ -2,7 +2,24 @@
 
 # Caduceus for E-M10 Mark IV: releases
 
-9 releases, newest first. [Back to the project](../projects/caduceus-em10-iv.md).
+10 releases, newest first. [Back to the project](../projects/caduceus-em10-iv.md).
+
+<div class="release-item" markdown="1">
+
+**[Caduceus for OM-D E-M10 Mark IV v0.5.2-rc3 (test version)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc3)** <span class="pill pill-alpha">Pre-release</span> · 26 Dec 2026
+{ .release-head }
+
+- One build replaces the separate main and experimental ones.
+- Half-pressing the shutter focuses in video, custom modes can be saved from the menu, and all art filter slots are in the quick menu.
+- Screenshots are saved as PNG.
+
+A test version: the image has run only in the emulator, and the notes say "For everyday use, stay on v0.5.1". Saving a custom mode overwrites the stored ones. The installer still builds v0.5.1.
+{ .release-warning }
+
+OM-D E-M10 Mark IV: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.5.2-rc3)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

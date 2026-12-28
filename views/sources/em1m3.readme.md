@@ -4,7 +4,7 @@
 
 The README of 2026-12-23 says the project is on hold again. The author reports that the PEN-F colour profiles work on the camera, but the wheel graphic does not, so there is no view of which colour is being changed.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/7dbc7d6c67827a67fe28e86ff48fc2bb8b529fe6/README.md)**
+No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/blob/7dbc7d6c67827a67fe28e86ff48fc2bb8b529fe6/README.md`.
 
 **Kind:** github file. **Locator:** README.md.
 

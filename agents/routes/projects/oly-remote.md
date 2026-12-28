@@ -4,12 +4,12 @@
 
 An open source Android remote with live view and full exposure control for cameras with Wi-Fi. No ads, no account.
 
-[Contribution home](https://github.com/RigacciOrg/oly-remote/issues). Version 1.0 build 25 is from 2026-12-20. The page does not list the cameras it was tested with.
+[Contribution home](https://github.com/RigacciOrg/oly-remote/issues). Version 1.2 build 28 is from 2026-12-27. The page does not list the cameras it was tested with. Live Composite is not supported yet.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [oly-remote.yaml](../../../records/projects/oly-remote.yaml) | Project scope, related work and contribution destination | 1,354 | ~339 |
-| [oly-remote.yaml](../../../records/releases/oly-remote.yaml) | Releases, newest first, with install details and warnings | 341 | ~86 |
+| [oly-remote.yaml](../../../records/projects/oly-remote.yaml) | Project scope, related work and contribution destination | 1,634 | ~409 |
+| [oly-remote.yaml](../../../records/releases/oly-remote.yaml) | Releases, newest first, with install details and warnings | 620 | ~155 |
 | [oly-remote.yaml](../../../records/sources/oly-remote.yaml) | Find the relevant source/observation ID; use bounded reads | 321 | ~81 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

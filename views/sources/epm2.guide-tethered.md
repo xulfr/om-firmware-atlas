@@ -4,14 +4,14 @@
 
 How to send each photo to a folder on a Mac over the USB cable.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/3e519f19fc02129d877cd02f4be1353f6099b01b/docs/guide/tethered-shooting.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7/docs/guide/tethered-shooting.md)**
 
 **Kind:** github file. **Locator:** docs/guide/tethered-shooting.md.
 
-**Revision / release:** `3e519f19fc02129d877cd02f4be1353f6099b01b`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 28 Dec 2026.

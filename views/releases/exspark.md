@@ -2,7 +2,41 @@
 
 # EXSpark: releases
 
-5 releases, newest first. [Back to the project](../projects/exspark.md).
+7 releases, newest first. [Back to the project](../projects/exspark.md).
+
+<div class="release-item" markdown="1">
+
+**[C-720 Ultra Zoom firmware 2.0](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v2.0)** · 27 Dec 2026
+{ .release-head }
+
+- ISO 100 to 1600, and an extra 1800 setting.
+- Manual focus with a 3x magnified view and focus peaking.
+- An experimental JPEG quality setting. Use it with Core 1.4.
+
+Only for a C-720 Ultra Zoom with the stock versions named in the project's install page. The update starts without asking, and recovery on a real camera is not verified. USB lets a computer read the camera's memory, which can hold your photos, so connect only to a computer you trust.
+{ .release-warning }
+
+CAMEDIA C-720 Ultra Zoom: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+CAMEDIA+C-720+Ultra+Zoom+%C2%B7+stock+firmware%3A+&package=EXSpark+%C2%B7+c720uz-fw-v2.0)
+{ .release-scope }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[C-720 Ultra Zoom firmware 1.0](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v1.0)** · 27 Dec 2026
+{ .release-head }
+
+- RAW and JPEG from one shot.
+- White balance from white paper, and seven Kelvin presets.
+- BULB up to 60 seconds.
+
+Only for a C-720 Ultra Zoom with the stock versions named in the project's install page. The update starts without asking, and recovery on a real camera is not verified. USB lets a computer read the camera's memory, which can hold your photos, so connect only to a computer you trust.
+{ .release-warning }
+
+CAMEDIA C-720 Ultra Zoom: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+CAMEDIA+C-720+Ultra+Zoom+%C2%B7+stock+firmware%3A+&package=EXSpark+%C2%B7+c720uz-fw-v1.0)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

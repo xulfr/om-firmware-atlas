@@ -4,14 +4,14 @@
 
 Checks, install steps and what to do if something goes wrong.
 
-**[Open original source](https://github.com/jbierling/Caduceus-EM10II/blob/187d4d001abd7fd94a4f20004cbb09441ff98055/docs/INSTALL.md)**
+**[Open original source](https://github.com/jbierling/Caduceus-EM10II/blob/2c173e177859f368139a62111846f239c2ddafa0/docs/INSTALL.md)**
 
 **Kind:** github file. **Locator:** docs/INSTALL.md.
 
-**Revision / release:** `187d4d001abd7fd94a4f20004cbb09441ff98055`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `2c173e177859f368139a62111846f239c2ddafa0`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em10-ii.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/sources/caduceus-em10-ii.yaml) · Last reviewed 28 Dec 2026.

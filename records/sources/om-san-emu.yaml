@@ -16,8 +16,8 @@ records:
   source_kind: github-file
   repo_id: repo.knix6593-om-san-emu
   path: emu/README.md
-  commit: ca23a06b7adf7ed0aef792d04179bf4482cd7723
-  last_reviewed: '2026-12-26'
+  commit: 6a31fb49c03f96811bc6e594b0e6af168421b96a
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.om-san-emu.family
   title: Sanyo-built camera family
@@ -34,8 +34,8 @@ records:
   source_kind: github-file
   repo_id: repo.knix6593-om-san-emu
   path: docs/xz2-architecture.md
-  commit: ca23a06b7adf7ed0aef792d04179bf4482cd7723
-  last_reviewed: '2026-12-26'
+  commit: 6a31fb49c03f96811bc6e594b0e6af168421b96a
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.om-san-emu.container
   title: XZ-2 update file layout

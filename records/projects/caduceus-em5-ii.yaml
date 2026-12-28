@@ -13,7 +13,7 @@ records:
   - capture
   - display
   - patching
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-28'
   url: https://github.com/yogihybo/Olympus-EM5ii-Firmware
   kind: mod
   camera_ids:
@@ -22,18 +22,18 @@ records:
   related_projects:
   - project.caduceus-ep7
   - project.caduceus-em10-ii
-  status_summary: Version 1.2.0 (2026-12-26) is the current release, and 1.3.0-alpha.2 of the same day is a test version
-    with more look packs. The README says every build was flashed and tested on a real E-M5 Mark II. It also says a user
-    confirmed Preset MF with the Panasonic 12-32mm.
+  status_summary: Version 1.2.0 (2026-12-26) is the current release. 1.3.0-alpha.3 (2026-12-27) is a test version with a
+    list of looks and your own looks saved on the camera. The README says every build was flashed and tested on a real E-M5
+    Mark II. It also says a user confirmed Preset MF with the Panasonic 12-32mm.
   install_guides:
   - camera_id: camera.em5-ii
     firmware_id: firmware.em5-ii-4100
     url: https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install
     effort: some-setup
-    needs: A computer with an up-to-date browser, a charged battery and an SD card. You download two official firmware
-      files yourself, for the E-M5 Mark II and the PEN-F, and a web page makes the update from them.
-    going_back: The builder also saves the official firmware in the restore folder. Copy it to the card and update the
-      same way.
+    needs: A computer with an up-to-date browser, a charged battery and an SD card. You download two official firmware files
+      yourself, for the E-M5 Mark II and the PEN-F, and a web page makes the update from them.
+    going_back: The builder also saves the official firmware in the restore folder. Copy it to the card and update the same
+      way.
     going_back_url: https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#back-to-stock
     checked_on: '2026-12-26'
   tagline: Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark II.
@@ -66,28 +66,33 @@ records:
     camera_ids:
     - camera.em5-ii
     status: released
-    themes: [film-looks, monochrome]
+    themes:
+    - film-looks
+    - monochrome
     source_ref: source.cem5ii.readme
   - name: Preset MF
     summary: An extra AF mode that keeps the lens at a distance you saved, for shooting without waiting for autofocus.
     camera_ids:
     - camera.em5-ii
     status: released
-    themes: [focus-aids]
+    themes:
+    - focus-aids
     source_ref: source.cem5ii.readme
   - name: Focus distance bar
     summary: A distance scale in live view with the depth of field marked.
     camera_ids:
     - camera.em5-ii
     status: released
-    themes: [focus-aids]
+    themes:
+    - focus-aids
     source_ref: source.cem5ii.readme
   - name: Screenshot button
     summary: A button function that saves the camera's screen to the card.
     camera_ids:
     - camera.em5-ii
     status: released
-    themes: [controls]
+    themes:
+    - controls
     source_ref: source.cem5ii.readme
   - name: Custom Features menu
     summary: A menu tab with switches for the distance bar, focus stacking with more lenses and movies past 29 minutes.
@@ -95,7 +100,10 @@ records:
     - camera.em5-ii
     status: released
     since: v1.2.0
-    themes: [screens, focus-stacking, video]
+    themes:
+    - screens
+    - focus-stacking
+    - video
     source_ref: source.cem5ii.readme
   - name: Edit a look on the camera
     status: released
@@ -108,3 +116,14 @@ records:
     - colour-editing
     - film-looks
     source_ref: source.cem5ii.changelog
+  - name: Look list and My Looks
+    summary: A list of looks in place of the colour wheel, with your own looks saved on the camera. In a test version that
+      you build with Python.
+    camera_ids:
+    - camera.em5-ii
+    status: testing
+    themes:
+    - film-looks
+    - own-looks
+    since: v1.3.0-alpha.3
+    source_ref: source.cem5ii.readme

@@ -1,0 +1,38 @@
+schema_version: 1
+records:
+- type: project
+  id: project.em1-calibration-dump
+  title: E-M1 calibration dump
+  summary: Research into saving the factory calibration of an original E-M1 to the card.
+  source_refs:
+  - source.em1-calibration-dump.readme
+  - source.em1-calibration-dump.handoff
+  topics:
+  - platform
+  - patching
+  last_reviewed: '2026-12-28'
+  url: https://github.com/traragonm/oly-em1mk1
+  kind: research
+  camera_ids:
+  - camera.em1
+  contribution_home: https://github.com/traragonm/oly-em1mk1/issues
+  related_projects:
+  - project.em10-fw
+  - project.om10mi-mods
+  status_summary: In progress on 2026-12-28. A changed update file was accepted by a real camera, and the dump worked in
+    an emulator. Starting it automatically on the camera does not work yet.
+  tagline: A backup of the settings each camera gets at the factory.
+  description:
+  - Each camera leaves the factory with its own calibration. This project wants to copy it to the card without opening the
+    body.
+  - It uses a write command in the camera's own debug shell.
+  maintainers:
+  - label: traragonm
+    url: https://github.com/traragonm
+  features:
+  - name: Calibration backup
+    summary: Writes the calibration memory to a file on the card.
+    camera_ids:
+    - camera.em1
+    status: research
+    source_ref: source.em1-calibration-dump.handoff

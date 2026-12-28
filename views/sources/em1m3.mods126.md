@@ -4,7 +4,7 @@
 
 The 20 mods at mod-builder-1.26 (2026-12-04), the 1.24 set plus sat_zero with the owner's camera note; cmode_video has the same edits as in 1.24.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/2343b02245232ece432129d93174e6a24a0120dc/builder/mods.json)**
+No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/blob/2343b02245232ece432129d93174e6a24a0120dc/builder/mods.json`.
 
 **Kind:** github file. **Locator:** builder/mods.json at mod-builder-1.26 (sat_zero, cmode_video).
 

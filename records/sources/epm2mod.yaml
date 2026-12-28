@@ -8,8 +8,8 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: README.md
-  commit: 9ae81151aee34920affa320bd098d82456ebe9da
-  last_reviewed: '2026-12-26'
+  commit: 27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.epm2.feasibility
   title: E-PM2 feasibility and real limits
@@ -18,8 +18,8 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/dev/feasibility.md
-  commit: 9ae81151aee34920affa320bd098d82456ebe9da
-  last_reviewed: '2026-12-26'
+  commit: 27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.epm2.install
   title: EPM2Mod pinned build
@@ -70,8 +70,8 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/reference/landscape.md
-  commit: 9ae81151aee34920affa320bd098d82456ebe9da
-  last_reviewed: '2026-12-26'
+  commit: 27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.epm2.releases
   title: EPM2Mod releases
@@ -312,8 +312,8 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/guide/webcam.md
-  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
-  last_reviewed: '2026-12-23'
+  commit: 27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.epm2.guide-tethered
   title: EPM2Mod tethered shooting guide
@@ -321,5 +321,5 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/guide/tethered-shooting.md
-  commit: 3e519f19fc02129d877cd02f4be1353f6099b01b
-  last_reviewed: '2026-12-23'
+  commit: 27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7
+  last_reviewed: '2026-12-28'

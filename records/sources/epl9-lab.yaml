@@ -27,3 +27,13 @@ records:
   path: docs/epl9-1.1-initial-findings.md
   commit: cfac45eb2d2b660169b6a955524d1913cf3b2c5a
   last_reviewed: '2026-12-24'
+- type: source
+  id: source.epl9-lab.usb-test
+  title: E-PL9 USB update test
+  summary: First install of the Gold and Portra build on a real E-PL9, and what failed.
+  source_kind: github-file
+  repo_id: repo.bisen-epl9-lab
+  path: docs/epl9-usb-update-live-20261222.md
+  commit: 35db64b2a91db0e4ce342b4df7a76669855920e1
+  last_reviewed: '2026-12-28'
+  tracked_ref: research/epl9-usb-update-live-20261222

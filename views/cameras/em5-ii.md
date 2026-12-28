@@ -56,13 +56,13 @@ Use at your own risk. The project does not promise that a failed update can be r
 
 ## Caduceus for E-M5 Mark II { #caduceus-em5-ii }
 
-**v1.3.0-alpha.2 (pre-release)**, 26 Dec 2026 · For official firmware 4.1
+**v1.3.0-alpha.3 (pre-release)**, 27 Dec 2026 · For official firmware 4.1
 { .release-scope }
 
-A test version. For normal use, take 1.2.0.
+A test version. The online builder makes 1.2.0, the version for everyday use; this one needs Python.
 { .release-warning }
 
-[Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.2)
+[Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.3)
 
 **What you get**
 

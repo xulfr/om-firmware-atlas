@@ -4,14 +4,14 @@
 
 What works on the XZ-2, what is not done, cards, patches, the debugger and the regression check.
 
-**[Open original source](https://github.com/Knix6593/om-san-emu/blob/ca23a06b7adf7ed0aef792d04179bf4482cd7723/emu/README.md)**
+**[Open original source](https://github.com/Knix6593/om-san-emu/blob/6a31fb49c03f96811bc6e594b0e6af168421b96a/emu/README.md)**
 
 **Kind:** github file. **Locator:** emu/README.md.
 
-**Revision / release:** `ca23a06b7adf7ed0aef792d04179bf4482cd7723`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `6a31fb49c03f96811bc6e594b0e6af168421b96a`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om-san-emu.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/sources/om-san-emu.yaml) · Last reviewed 28 Dec 2026.

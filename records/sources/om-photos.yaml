@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.om-photos.readme
+  title: OM Photos overview
+  summary: What it does, requirements and building it, in Chinese.
+  source_kind: github-file
+  repo_id: repo.jimmylc-om-photos
+  path: README.md
+  commit: 180b68fbf87888fbafe0427bea45ea34b078f7c7
+  last_reviewed: '2026-12-28'

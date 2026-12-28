@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.om3-recipes-tool.readme
+  title: OM-3 Recipes Tool overview
+  summary: Recipes, camera connection and versions, in Chinese.
+  source_kind: github-file
+  repo_id: repo.vick112200-om3-recipes-tool
+  path: README.md
+  commit: e1830d78504226a983157108b46c0ab2c7abda85
+  last_reviewed: '2026-12-28'

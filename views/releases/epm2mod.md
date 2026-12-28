@@ -2,7 +2,38 @@
 
 # EPM2Mod: releases
 
-13 releases, newest first. [Back to the project](../projects/epm2mod.md).
+15 releases, newest first. [Back to the project](../projects/epm2mod.md).
+
+<div class="release-item" markdown="1">
+
+**[EPM2Mod 2026.12.27 rc.2 (test version)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.2)** <span class="pill pill-alpha">Pre-release</span> · 27 Dec 2026
+{ .release-head }
+
+- Fixes the Mac webcam part being replaced on update.
+
+A test version. Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk.
+{ .release-warning }
+
+PEN E-PM2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.27-rc.2)
+{ .release-scope }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[EPM2Mod 2026.12.27 rc.1 (test version)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.1)** <span class="pill pill-alpha">Pre-release</span> · 27 Dec 2026
+{ .release-head }
+
+- Webcam for a Mac over the USB cable.
+- Tethered shooting to a folder on a Mac.
+
+A test version. Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk.
+{ .release-warning }
+
+PEN E-PM2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.27-rc.1)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

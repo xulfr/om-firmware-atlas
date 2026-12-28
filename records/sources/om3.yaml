@@ -36,8 +36,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: research/README.md
-  commit: 7c87953dadeba226e8b44ee1d25ccb7843955295
-  last_reviewed: '2026-12-26'
+  commit: 21311e1b4d23e0bd95c02999803a35c79d92d7ee
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.om3.roadmap
   title: Caduceus OM-3 roadmap
@@ -505,8 +505,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: research/notes/areas/stock-reuse.md
-  commit: 7c87953dadeba226e8b44ee1d25ccb7843955295
-  last_reviewed: '2026-12-26'
+  commit: 21311e1b4d23e0bd95c02999803a35c79d92d7ee
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.om3.note-tone-colour
   title: OM-3 tone and colour summary

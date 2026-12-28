@@ -1,0 +1,22 @@
+schema_version: 1
+records:
+- type: source
+  id: source.pen-f-snap-focus.guide
+  title: Snap Focus user guide (planned)
+  summary: How the planned function should behave.
+  source_kind: github-file
+  repo_id: repo.drojilla-oly-fw-snap-focus
+  path: docs/focus/pen-f/guides/snap-focus-user-guide.en.md
+  commit: 32bb642a73ef684a0f173ccb2e753c0c3aa4202a
+  last_reviewed: '2026-12-28'
+  tracked_ref: research/focus-engine
+- type: source
+  id: source.pen-f-snap-focus.status
+  title: Snap Focus status
+  summary: What is finished on the computer and what is still to be tested.
+  source_kind: github-file
+  repo_id: repo.drojilla-oly-fw-snap-focus
+  path: research/penf_snap_focus/SNAP-FOCUS-STATUS.md
+  commit: 32bb642a73ef684a0f173ccb2e753c0c3aa4202a
+  last_reviewed: '2026-12-28'
+  tracked_ref: research/focus-engine

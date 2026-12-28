@@ -32,7 +32,7 @@ Exact-build facts only: never apply an address to another build or body. Status:
 [d1]: https://github.com/cfu288/EPM2Mod/blob/3b6827892ed4f031a72acb7fec4496aaf9a29348/experiments/2026-11-24-slow-boot/NOTES.md
 [d2]: https://github.com/cakelesscoder/caduceus-ep7/blob/50d4fb6734dd763e01d2a904699f3be0c14c4b3a/docs/FIRMWARE_GUIDE.md
 [d3]: https://github.com/cfu288/EPM2Mod/blob/9ae81151aee34920affa320bd098d82456ebe9da/docs/reference/model-matrix.md#1-the-generations
-[d4]: https://github.com/cfu288/EPM2Mod/blob/9ae81151aee34920affa320bd098d82456ebe9da/docs/dev/feasibility.md#what-the-body-has
+[d4]: https://github.com/cfu288/EPM2Mod/blob/27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7/docs/dev/feasibility.md#what-the-body-has
 [d5]: https://github.com/cfu288/EPM2Mod/blob/9ae81151aee34920affa320bd098d82456ebe9da/docs/reference/firmware-format.md#oe-block
 [d6]: https://github.com/cfu288/EPM2Mod/blob/9ae81151aee34920affa320bd098d82456ebe9da/docs/reference/firmware-format.md#e-pm2-v16-blocks
 

@@ -1,6 +1,17 @@
 schema_version: 1
 records:
 - type: release
+  id: release.oly-remote.v1.2-build28
+  project_id: project.oly-remote
+  tag: v1.2-build28
+  title: Oly Remote 1.2 build 28
+  date: '2026-12-27'
+  prerelease: false
+  camera_ids: []
+  highlights:
+  - Live Bulb and Live Time
+  source_ref: source.oly-remote.readme
+- type: release
   id: release.oly-remote.v1.0-build25
   project_id: project.oly-remote
   tag: v1.0-build25

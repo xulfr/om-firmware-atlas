@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em1-calibration-dump.readme
+  title: E-M1 calibration dump overview
+  summary: Goal, method and results.
+  source_kind: github-file
+  repo_id: repo.traragonm-oly-em1mk1
+  path: README.md
+  commit: fd1924f78fc92e36553905c220e25d9153460ea6
+  last_reviewed: '2026-12-28'
+- type: source
+  id: source.em1-calibration-dump.handoff
+  title: E-M1 calibration dump notes
+  summary: Addresses, the command used and open problems on firmware 4.6.
+  source_kind: github-file
+  repo_id: repo.traragonm-oly-em1mk1
+  path: HANDOFF.md
+  commit: fd1924f78fc92e36553905c220e25d9153460ea6
+  last_reviewed: '2026-12-28'

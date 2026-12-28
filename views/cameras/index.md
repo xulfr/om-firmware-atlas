@@ -56,6 +56,8 @@ Choose your exact model to see what you can install, and what is known about its
 
 [PEN E-P7 · E142](ep7.md){ data-names="Olympus PEN E-P7|E-P7|EP7|PEN E-P7|E142|E142" }
 
+[PEN E-PL1 · E074](epl1.md){ data-names="Olympus PEN E-PL1|E-PL1|EPL1|PEN Lite E-PL1|E074|E074" }
+
 [PEN E-PL2 · E081](epl2.md){ data-names="Olympus PEN E-PL2|E-PL2|EPL2|PEN Lite E-PL2|E081|E081" }
 
 [PEN E-PL3 · E086](epl3.md){ data-names="Olympus PEN E-PL3|E-PL3|PEN Lite E-PL3|EPL3|E086|E086" }
@@ -88,6 +90,8 @@ Choose your exact model to see what you can install, and what is known about its
 
 [Tough TG-1](tg1.md){ data-names="Olympus Tough TG-1|TG-1|TG1|Tough TG-1" }
 
+[Tough TG-5](tg5.md){ data-names="Olympus Tough TG-5|TG-5|TG5|Tough TG-5" }
+
 [Tough TG-6](tg6.md){ data-names="Olympus Tough TG-6|TG-6|TG6|Tough TG-6" }
 
 [Tough TG-7 · E145](tg7.md){ data-names="OM SYSTEM Tough TG-7|TG-7|TG7|Tough TG-7|E145|E145" }
@@ -117,7 +121,7 @@ E143
 
 E143: the original OM-1, with a colour wheel and wide photo shapes that are partly tested, and an experimental star tracker, all for firmware 1.9.
 
-2 mods or ports, 1 with a release
+3 mods or ports, 1 with a release
 { .card-meta }
 
 </div>
@@ -233,9 +237,9 @@ E125: ten everyday menu and button changes for firmware 3.7, tested on a camera 
 E139
 { .model-code }
 
-E139: one mod builder for firmware 1.6; owner camera reports per mod, no Atlas evidence imported.
+E139: db firmware lists features for it, checked in simulation only, and an open toolkit is in progress. The older E-M1 Mark III Mod Builder is no longer public.
 
-3 mods or ports, 3 with a release
+3 mods or ports, 2 with a release
 { .card-meta }
 
 </div>
@@ -263,7 +267,7 @@ E120
 
 E120: a card-loaded plugin project for firmware 1.4, tested by its maintainer on one body, and a partial build in its fork fovea; distinct from the E-M10 Mark I and Mark IV.
 
-6 mods or ports, 1 with a release
+6 mods or ports, 2 with a release
 { .card-meta }
 
 </div>
@@ -430,6 +434,20 @@ E142: original Caduceus project and a documented Ghidra/REA setup.
 
 <div class="camera-card" markdown="1">
 
+[PEN E-PL1](epl1.md){ .card-title }
+
+E074
+{ .model-code }
+
+E074: film looks, film grain and focus peaking for firmware 1.3, with a Windows installer.
+
+1 mod or port, 1 with a release
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
 [PEN E-PL2](epl2.md){ .card-title }
 
 E081
@@ -507,7 +525,7 @@ E122
 
 E122: foundational HSL research; exact internal build identity matters.
 
-4 mods or ports, 3 with a release
+5 mods or ports, 3 with a release
 { .card-meta }
 
 </div>
@@ -640,6 +658,17 @@ No mods yet, 1 app
 
 <div class="camera-card" markdown="1">
 
+[Tough TG-5](tg5.md){ .card-title }
+
+A 2017 waterproof compact, with a computer tool that loads fresh GPS assistance data.
+
+No mods yet, 1 app
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
 [Tough TG-6](tg6.md){ .card-title }
 
 A 2019 waterproof compact, with a Linux app that loads fresh GPS assistance data.
@@ -727,49 +756,37 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 
 <div class="release-item" markdown="1">
 
-**PEN E-P2**
+**OM-D E-M10 (Mark I)**
 { .release-model }
 
-[pen-ep-mods](../projects/pen-ep-mods.md) · [e-p2-v2.7-beta1](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p2-v2.7-beta1) · 26 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
+[EM10-OpenFW](../projects/em10-openfw.md) · [v0.1.0-dev](https://github.com/CoralHymn/EM10-OpenFW/releases/tag/v0.1.0-dev) · 28 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
 { .release-head }
 
-Six film looks and your own from the SD card, in the Art Filters and in P, A, S and M.
+Captured pictures are saved to a simulated card.
 
 </div>
 
 <div class="release-item" markdown="1">
 
-**OM-D E-M5 Mark II**
+**Camera scope unspecified**
 { .release-model }
 
-[Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md) · [v1.3.0-alpha.2](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.2) · 26 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
+[Oly Remote](../projects/oly-remote.md) · [v1.2-build28](https://github.com/RigacciOrg/oly-remote/releases/tag/v1.2-build28) · 27 Dec 2026
 { .release-head }
 
-Up to six more look packs on the SD card besides LOOKS.BIN. The extra packs are off by default.
+Live Bulb and Live Time
 
 </div>
 
 <div class="release-item" markdown="1">
 
-**CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom**
+**Camera scope unspecified**
 { .release-model }
 
-[RAWSpark](../projects/rawspark.md) · [V0.4-b0016](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.4-b0016) · 25 Dec 2026
+[OM-Emu](../projects/om-emu.md) · [v2026.12.27](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.27) · 27 Dec 2026
 { .release-head }
 
-Converts several photos at once
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-D E-M1 Mark II**
-{ .release-model }
-
-[Olymging Recipe](../projects/olymging-recipe.md) · [hv12](https://github.com/gguram/Olymging_Recipe/releases/tag/hv12) · 25 Dec 2026
-{ .release-head }
-
-Light, Heavy and Super Heavy modes, chosen for each recipe.
+An update of the first numbered release.
 
 </div>
 
@@ -778,22 +795,34 @@ Light, Heavy and Super Heavy modes, chosen for each recipe.
 **CAMEDIA C-720 Ultra Zoom**
 { .release-model }
 
-[EXSpark](../projects/exspark.md) · [c720uz-fw-v0.2](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v0.2) · 25 Dec 2026
+[EXSpark](../projects/exspark.md) · [c720uz-fw-v2.0](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v2.0) · 27 Dec 2026
 { .release-head }
 
-A menu with four tabs in live view, and RAW on or off with the rear Flash button.
+ISO 100 to 1600, and an extra 1800 setting.
 
 </div>
 
 <div class="release-item" markdown="1">
 
-**OM-D E-M5**
+**PEN E-PM2**
 { .release-model }
 
-[CadOS](../projects/cados.md) · [v0.1.0](https://github.com/jbierling/CadOS-EM5I/releases/tag/v0.1.0) · 25 Dec 2026
+[EPM2Mod](../projects/epm2mod.md) · [v2026.12.27-rc.2](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.2) · 27 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
 { .release-head }
 
-Focus peaking in four colours and a 3x magnify step
+Fixes the Mac webcam part being replaced on update.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**PEN E-PL1**
+{ .release-model }
+
+[EPL1Mod](../projects/epl1mod.md) · [v1.0.0](https://github.com/Olypolybius/EPL1Mod/releases/tag/v1.0.0) · 27 Dec 2026
+{ .release-head }
+
+Ten film looks, film grain and focus peaking.
 
 </div>
 

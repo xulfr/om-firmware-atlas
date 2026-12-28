@@ -3,7 +3,8 @@ records:
 - type: project
   id: project.caduceus-em10-iv
   title: Caduceus for E-M10 Mark IV
-  summary: A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter or Color Creator, in photos and video.
+  summary: A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter or Color Creator, in photos
+    and video.
   source_refs:
   - source.cem10iv.readme
   - source.cem10iv.install
@@ -19,11 +20,12 @@ records:
   - source.cem10iv.v052rc1
   - source.cem10iv.v052rc2
   - source.cem10iv.jbierling-fork
+  - source.cem10iv.v052rc3
   topics:
   - colour
   - interfaces
   - patching
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-28'
   url: https://github.com/hessius/Caduceus-EM10IV
   kind: mod
   camera_ids:
@@ -37,8 +39,8 @@ records:
   status_summary: 'v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 file. Its notes report
     a short camera test on 2026-12-21; the longer video limit past 30 minutes is untested, and the hidden settings and Panasonic
     aperture ring were checked in an emulator only. v0.4.1 brought the Color Creator looks back after the freezes of earlier
-    versions (#115, #117), and v0.5.0 added looks in video, borders and wide aspects. A test version, v0.5.2-rc2 (2026-12-24),
-    is newer; its notes say its final images ran only in an emulator and advise staying on v0.5.1 for everyday use.'
+    versions (#115, #117), and v0.5.0 added looks in video, borders and wide aspects. A test version, v0.5.2-rc3 (2026-12-26),
+    is newer; its notes say its image ran only in an emulator and advise staying on v0.5.1 for everyday use.'
   install_guides:
   - camera_id: camera.em10-iv
     firmware_id: firmware.em10-iv-1100
@@ -46,22 +48,22 @@ records:
     effort: some-setup
     needs: A computer with Python installed, a charged battery and an SD card. You first fetch the official firmware with
       a command from the project README, then double-click a launcher.
-    going_back: The launcher also saves the camera's own firmware in the restore folder. Copy it to the card and update the
-      same way.
+    going_back: The launcher also saves the camera's own firmware in the restore folder. Copy it to the card and update
+      the same way.
     going_back_url: https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md#6-restore-to-stock--uninstall
     checked_on: '2026-12-23'
   tagline: Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
   description:
-  - hessius's port brings Caduceus for the PEN E-P7 by cakelesscoder to the OM-D E-M10 Mark IV (E140) on firmware
-    1.1, with research and tooling credited to om-emu, Caduceus for E-M1 II, Caduceus for OM-3 and tadejs's OM-5
-    port. Every E140 address was located again for this body; none were copied from the E-P7.
-  - Film looks come from the shared Caduceus LOOKS.BIN file in EM10MOD on the card, loaded at boot; a missing or
-    corrupt file falls back to stock. Each look applies 12-sector HSL, a v4 colour matrix and a Blacks/Whites tone
-    curve to the JPEG; the ORF raw is left untouched. Looks appear in the 31 ART Filter slots with their names, or on
-    the Color Creator hue wheel.
-  - The release changes only the main 0x100 component and ships a stock restore file for it. The camera was taken
-    through a six-step ladder, from a stock update and restore to harmless text, data and hook steps, before the
-    film looks were flashed.
+  - hessius's port brings Caduceus for the PEN E-P7 by cakelesscoder to the OM-D E-M10 Mark IV (E140) on firmware 1.1, with
+    research and tooling credited to om-emu, Caduceus for E-M1 II, Caduceus for OM-3 and tadejs's OM-5 port. Every E140
+    address was located again for this body; none were copied from the E-P7.
+  - Film looks come from the shared Caduceus LOOKS.BIN file in EM10MOD on the card, loaded at boot; a missing or corrupt
+    file falls back to stock. Each look applies 12-sector HSL, a v4 colour matrix and a Blacks/Whites tone curve to the
+    JPEG; the ORF raw is left untouched. Looks appear in the 31 ART Filter slots with their names, or on the Color Creator
+    hue wheel.
+  - The release changes only the main 0x100 component and ships a stock restore file for it. The camera was taken through
+    a six-step ladder, from a stock update and restore to harmless text, data and hook steps, before the film looks were
+    flashed.
   goals:
   - One build with a selectable film-look entry point (ART Filter, Color Creator or both).
   - Extended look effects such as split toning, grain, bloom, clarity and halation.
@@ -89,78 +91,96 @@ records:
     since: v0.5.2-rc2
     source_ref: source.cem10iv.v052rc2
   - name: Film looks in video
-    summary: Looks apply to video at the full frame rate since v0.5.0; grain, glow and the other effects are for photos only.
-      Time-lapse movies get no looks (#161).
-    camera_ids: &cem10iv
+    summary: Looks apply to video at the full frame rate since v0.5.0; grain, glow and the other effects are for photos
+      only. Time-lapse movies get no looks (#161).
+    camera_ids:
     - camera.em10-iv
     status: released
-    themes: [film-looks, video]
+    themes:
+    - film-looks
+    - video
     since: v0.5.0
     source_ref: source.cem10iv.v050
   - name: XPan 65:24 and 21:9
     summary: Two wide aspect ratios for stills. The grid lines are missing in XPan.
-    camera_ids: *cem10iv
+    camera_ids:
+    - camera.em10-iv
     status: released
-    themes: [aspect-ratios]
+    themes:
+    - aspect-ratios
     since: v0.5.0
     source_ref: source.cem10iv.v050
   - name: Nine-hour video limit
     summary: Raises the 30-minute recording limit to nine hours. The notes say recording past 30 minutes is not yet tested.
-    camera_ids: *cem10iv
+    camera_ids:
+    - camera.em10-iv
     status: testing
-    themes: [video]
+    themes:
+    - video
     since: v0.5.1
     source_ref: source.cem10iv.v051
   - name: Film looks in the ART Filter menu
-    summary: Looks from LOOKS.BIN fill ART1 to ART16 with their I/II/III variations, 31 slots, showing each look's
-      name; unassigned slots keep the stock effect.
-    camera_ids: *cem10iv
+    summary: Looks from LOOKS.BIN fill ART1 to ART16 with their I/II/III variations, 31 slots, showing each look's name;
+      unassigned slots keep the stock effect.
+    camera_ids:
+    - camera.em10-iv
     status: released
-    themes: [film-looks]
+    themes:
+    - film-looks
     since: v0.1.0
     source_ref: source.cem10iv.v010
     capability_id: capability.em10-iv-caduceus-art-v010
   - name: Film looks on the Color Creator wheel
     summary: The hue wheel picks a look by index; hues past the last look keep stock Color Creator. A separate build in
       v0.1.0, turned off in v0.3.0 and v0.4.0 because of freezes, and back since v0.4.1 with the looks' colour only.
-    camera_ids: *cem10iv
+    camera_ids:
+    - camera.em10-iv
     status: released
-    themes: [film-looks]
+    themes:
+    - film-looks
     since: v0.4.1
     source_ref: source.cem10iv.v041
     capability_id: capability.em10-iv-caduceus-color-creator
   - name: Shared LOOKS.BIN, loaded at boot
-    summary: The same v3/v4 file and pk1_ share codes as the Caduceus Control Panel; an E-P7 export works as is
-      once copied to EM10MOD. An E140 export target is offered upstream.
-    camera_ids: *cem10iv
+    summary: The same v3/v4 file and pk1_ share codes as the Caduceus Control Panel; an E-P7 export works as is once copied
+      to EM10MOD. An E140 export target is offered upstream.
+    camera_ids:
+    - camera.em10-iv
     status: released
-    themes: [own-looks]
+    themes:
+    - own-looks
     since: v0.1.0
     source_ref: source.cem10iv.readme
   - name: ART Filter and Color Creator together
     summary: The looks are in both places since v0.4.1. Color Creator applies their colour only, without grain, glow or
       halation.
-    camera_ids: *cem10iv
+    camera_ids:
+    - camera.em10-iv
     status: released
-    themes: [film-looks]
+    themes:
+    - film-looks
     since: v0.4.1
     source_ref: source.cem10iv.v041
   - name: Per-look base curve and LCD tint trim
-    summary: Applies each look's base curve and trims the LCD's green or magenta cast. In default development builds
-      after v0.1.0; a user-reported visual check passed.
-    camera_ids: *cem10iv
+    summary: Applies each look's base curve and trims the LCD's green or magenta cast. In default development builds after
+      v0.1.0; a user-reported visual check passed.
+    camera_ids:
+    - camera.em10-iv
     status: testing
     source_ref: source.cem10iv.hardware
   - name: Infrared R/B swap
     summary: An opt-in swap of red and blue for infrared-converted bodies, offered by the installer; not for a normal camera.
-    camera_ids: *cem10iv
+    camera_ids:
+    - camera.em10-iv
     status: testing
-    themes: [infrared]
+    themes:
+    - infrared
     since: v0.4.1
     source_ref: source.cem10iv.v041
   - name: Diagnostic log
     summary: With DEBUG.TXT on the card the firmware writes CADLOG.TXT; without it nothing is written.
-    camera_ids: *cem10iv
+    camera_ids:
+    - camera.em10-iv
     status: released
     since: v0.1.0
     source_ref: source.cem10iv.v010
@@ -228,4 +248,16 @@ records:
     - controls
     - lenses
     - focus-aids
+    source_ref: source.cem10iv.jbierling-fork
+  - name: Pre-capture drive modes (fork)
+    summary: Version 0.8.0 of the fork by jbierling adds Pro CapH and Pro CapL, at about 11 and 5 photos a second, a preset
+      focus mode and a menu page for the AF limiter. The pre-capture modes and preset focus worked on a real camera; the
+      rest was not checked one by one.
+    camera_ids:
+    - camera.em10-iv
+    status: testing
+    themes:
+    - bursts
+    - focus-aids
+    since: 0.8.0
     source_ref: source.cem10iv.jbierling-fork

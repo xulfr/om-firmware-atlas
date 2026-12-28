@@ -4,14 +4,14 @@
 
 State of each line of work, in Chinese.
 
-**[Open original source](https://github.com/thrains0220-byte/ep5-fw-reverse/blob/70021316a860df608ce4e19b1805e9c4a13690ee/README.md)**
+**[Open original source](https://github.com/thrains0220-byte/ep5-fw-reverse/blob/76689b1f0b220dcde70fac9beade8c5e0928f016/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `70021316a860df608ce4e19b1805e9c4a13690ee`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
+**Revision / release:** `76689b1f0b220dcde70fac9beade8c5e0928f016`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/ep5-fw-reverse.yaml) · Last reviewed 24 Dec 2026.
+[Canonical record](../../records/sources/ep5-fw-reverse.yaml) · Last reviewed 28 Dec 2026.

@@ -1,0 +1,46 @@
+schema_version: 1
+records:
+- type: project
+  id: project.tg5-tool
+  title: Olympus TG-5 tool
+  summary: A Python tool that loads fresh GPS assistance data into the TG-5.
+  source_refs:
+  - source.tg5-tool.readme
+  topics:
+  - interfaces
+  - tooling
+  last_reviewed: '2026-12-28'
+  url: https://github.com/Elwimen/olympus-tg5-tool
+  kind: tool
+  camera_ids:
+  - camera.tg5
+  contribution_home: https://github.com/Elwimen/olympus-tg5-tool/issues
+  related_projects:
+  - project.toughfix
+  status_summary: The author tested the USB way and says the GPS lock came down from 30 to 60 seconds to 5 to 15 seconds.
+    The Wi-Fi way and live view had less testing. The newest commit is from 2025-11-20.
+  tagline: Faster GPS for the TG-5, now that the Olympus server is gone.
+  description:
+  - The server that Olympus used for GPS assistance data is no longer available. This tool gets the data from another public
+    source and copies it to the camera.
+  - It is run from a command line with Python. It does not change the camera's firmware.
+  maintainers:
+  - label: Elwimen
+    url: https://github.com/Elwimen
+  features:
+  - name: GPS assistance data
+    summary: Download it and copy it over USB or Wi-Fi.
+    camera_ids:
+    - camera.tg5
+    status: released
+    themes:
+    - computer
+    source_ref: source.tg5-tool.readme
+  - name: Live view and clock
+    summary: Shows live view on the computer and sets the camera's clock over Wi-Fi.
+    camera_ids:
+    - camera.tg5
+    status: testing
+    themes:
+    - computer
+    source_ref: source.tg5-tool.readme

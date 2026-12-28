@@ -22,4 +22,5 @@ records:
   - project.em1-dual-is
   - project.em1-fwmod
   - project.omcap
+  - project.em1-calibration-dump
   coverage: initial-review

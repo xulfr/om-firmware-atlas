@@ -1,6 +1,21 @@
 schema_version: 1
 records:
 - type: release
+  id: release.omcap.v0.12.0
+  project_id: project.omcap
+  tag: v0.12.0
+  title: v0.12.0
+  date: '2026-12-27'
+  prerelease: false
+  camera_ids:
+  - camera.em1
+  - camera.pen-f
+  highlights:
+  - Panorama guide with automatic release and joining on the computer.
+  - Sets the camera clock over USB and saves the GPS position in photos.
+  - A dark red page for Star AF, tried only with a simulated camera.
+  source_ref: source.omcap.readme
+- type: release
   id: release.omcap.v0.11.0
   project_id: project.omcap
   tag: v0.11.0

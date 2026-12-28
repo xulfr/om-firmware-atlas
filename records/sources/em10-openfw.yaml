@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.coralhymn-em10-openfw
   path: README.md
-  commit: 9c70ac5bdd0cdabfef3d2359d3c98897ee938e54
-  last_reviewed: '2026-12-23'
+  commit: 0c521716f9e9bbc8431de4bc4df8e62a07c2bc43
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.em10-openfw.architecture
   title: EM10-OpenFW architecture
@@ -16,5 +16,5 @@ records:
   source_kind: github-file
   repo_id: repo.coralhymn-em10-openfw
   path: docs/architecture.md
-  commit: 9c70ac5bdd0cdabfef3d2359d3c98897ee938e54
-  last_reviewed: '2026-12-23'
+  commit: 0c521716f9e9bbc8431de4bc4df8e62a07c2bc43
+  last_reviewed: '2026-12-28'

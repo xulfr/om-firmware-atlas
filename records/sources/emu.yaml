@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: README.md
-  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
-  last_reviewed: '2026-12-26'
+  commit: 4d4155cac83467892c889cbcdb42c824cb720150
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.emu.container
   title: Acquisition and containers
@@ -26,8 +26,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: emu/ARCHITECTURE.md
-  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
-  last_reviewed: '2026-12-26'
+  commit: 4d4155cac83467892c889cbcdb42c824cb720150
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.emu.cores
   title: OM-1 processor roles
@@ -35,8 +35,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: docs/om1-cores-spec.md
-  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
-  last_reviewed: '2026-12-26'
+  commit: 4d4155cac83467892c889cbcdb42c824cb720150
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.emu.readme-current
   title: OM-Emu overview (current)
@@ -44,10 +44,10 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: README.md
-  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
+  commit: 4d4155cac83467892c889cbcdb42c824cb720150
   locator: 'README.md: introduction, What works today, body table'
   published_on: null
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-28'
   reuse_note: Attributed summary; no firmware or code imported.
 - type: source
   id: source.emu.caduceus-om3
@@ -90,8 +90,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: docs/mcp.md
-  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
-  last_reviewed: '2026-12-26'
+  commit: 4d4155cac83467892c889cbcdb42c824cb720150
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.emu.models
   title: OM-Emu camera table
@@ -99,8 +99,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: emu/src/fw/models.mjs
-  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
-  last_reviewed: '2026-12-26'
+  commit: 4d4155cac83467892c889cbcdb42c824cb720150
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.emu.fork-e113
   title: 'OM-Emu fork by matozoid: model survey'

@@ -1,0 +1,47 @@
+schema_version: 1
+records:
+- type: source
+  id: source.epl1mod.readme
+  title: EPL1Mod overview
+  summary: What it adds, versions and credits.
+  source_kind: github-file
+  repo_id: repo.olypolybius-epl1mod
+  path: README.md
+  commit: 43da0887bbd84e90785c257fe4c7db27f73d6a97
+  last_reviewed: '2026-12-28'
+- type: source
+  id: source.epl1mod.install
+  title: EPL1Mod install guide
+  summary: Preparing the card, updating and going back.
+  source_kind: github-file
+  repo_id: repo.olypolybius-epl1mod
+  path: docs/install.md
+  commit: 43da0887bbd84e90785c257fe4c7db27f73d6a97
+  last_reviewed: '2026-12-28'
+- type: source
+  id: source.epl1mod.features
+  title: EPL1Mod features and settings
+  summary: Every new setting and where to find it.
+  source_kind: github-file
+  repo_id: repo.olypolybius-epl1mod
+  path: docs/features.md
+  commit: 43da0887bbd84e90785c257fe4c7db27f73d6a97
+  last_reviewed: '2026-12-28'
+- type: source
+  id: source.epl1mod.how
+  title: How EPL1Mod works
+  summary: How the firmware is changed.
+  source_kind: github-file
+  repo_id: repo.olypolybius-epl1mod
+  path: docs/how-it-works.md
+  commit: 43da0887bbd84e90785c257fe4c7db27f73d6a97
+  last_reviewed: '2026-12-28'
+- type: source
+  id: source.epl1mod.films
+  title: EPL1Mod film look tool
+  summary: The look builder, with the main program's base address.
+  source_kind: github-file
+  repo_id: repo.olypolybius-epl1mod
+  path: dev/tools/films.py
+  commit: 43da0887bbd84e90785c257fe4c7db27f73d6a97
+  last_reviewed: '2026-12-28'

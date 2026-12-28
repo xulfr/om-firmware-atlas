@@ -4,7 +4,7 @@
 
 The Digital Teleconverter button cycles 1x, 2x and 3x.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.28)**
+No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.28`.
 
 **Kind:** github release. **Locator:** release notes.
 

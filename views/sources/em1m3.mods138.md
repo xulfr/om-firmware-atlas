@@ -4,7 +4,7 @@
 
 24 mods, adding Highlight and Shadow per picture mode, which the author reports working on the camera on 2026-12-18.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/c9ba022f7243cabfc0e0f942f7312ed4d44fc962/builder/mods.json)**
+No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/blob/c9ba022f7243cabfc0e0f942f7312ed4d44fc962/builder/mods.json`.
 
 **Kind:** github file. **Locator:** builder/mods.json (hs_per_mode, cmode_video), with the commits since mod-builder-1.35.
 

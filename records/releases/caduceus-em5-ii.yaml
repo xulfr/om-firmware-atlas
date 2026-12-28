@@ -1,6 +1,21 @@
 schema_version: 1
 records:
 - type: release
+  id: release.caduceus-em5-ii.v1.3.0-alpha.3
+  project_id: project.caduceus-em5-ii
+  tag: v1.3.0-alpha.3
+  title: 1.3.0-alpha.3 (test version)
+  date: '2026-12-27'
+  prerelease: true
+  camera_ids:
+  - camera.em5-ii
+  highlights:
+  - A list of looks takes the place of the Color Creator wheel, and the front dial changes groups.
+  - My Looks saves your own looks on the camera.
+  - A Film picture mode.
+  warning: A test version. The online builder makes 1.2.0, the version for everyday use; this one needs Python.
+  source_ref: source.cem5ii.readme
+- type: release
   id: release.caduceus-em5-ii.v1.3.0-alpha.2
   project_id: project.caduceus-em5-ii
   tag: v1.3.0-alpha.2

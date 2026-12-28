@@ -4,11 +4,11 @@
 
 SD card plugins, an emulator, a compiler and firmware notes for the original E-M10 on 1.4.
 
-[Contribution home](https://github.com/em10brew/em10-fw/issues). Formerly em10-fw by cmdada, whose old repository is archived. Of the eleven plugins, seven are marked as working on the camera, three have run in the emulator only, and focus bracketing does not work yet. The author brought the camera back from bad updates more than once with the OK button update; overwriting its start-up region cannot be undone.
+[Contribution home](https://github.com/em10brew/em10-fw/issues). Formerly em10-fw by cmdada, whose old repository is archived. The download page now lets you choose from five tweaks and eleven plugins. It marks the plugins that have run in the emulator only, and focus bracketing does not work yet. The author brought the camera back from bad updates more than once with the OK button update; overwriting its start-up region cannot be undone.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em10-fw.yaml](../../../records/projects/em10-fw.yaml) | Project scope, related work and contribution destination | 4,746 | ~1,187 |
+| [em10-fw.yaml](../../../records/projects/em10-fw.yaml) | Project scope, related work and contribution destination | 4,775 | ~1,194 |
 | [em10-fw.yaml](../../../records/releases/em10-fw.yaml) | Releases, newest first, with install details and warnings | 622 | ~156 |
 | [em10-fw.yaml](../../../records/sources/em10-fw.yaml) | Find the relevant source/observation ID; use bounded reads | 4,540 | ~1,135 |
 

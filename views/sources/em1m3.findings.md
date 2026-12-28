@@ -4,7 +4,7 @@
 
 Research notes behind the mods: compressed regions, menus, icons, art filters and, since 2026-12-06, a static map of block 0 on firmware 1.6. Several of its listings point at files that are not in the repository.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/01cfa048d7cae0e748669e55293f48ccf0eed9d4/docs/FINDINGS.md)**
+No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/blob/01cfa048d7cae0e748669e55293f48ccf0eed9d4/docs/FINDINGS.md`.
 
 **Kind:** github file. **Locator:** docs/FINDINGS.md: Multiple Exposure frames.
 

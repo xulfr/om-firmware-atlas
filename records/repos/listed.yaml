@@ -57,7 +57,7 @@ records:
   - project.nina-omcamera
 - type: repo
   id: repo.aleph-void-ghidra-mn103-extension
-  full_name: aleph-void/ghidra-mn103-extension
+  full_name: aleph-void/AV-Ghidra-SLEIGH-Panasonic-MN10300
   listing: listed
   project_ids:
   - project.ghidra-mn103
@@ -70,6 +70,8 @@ records:
     checked_on: '2026-12-24'
     basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
       judged by name, not opened.
+  former_names:
+  - aleph-void/ghidra-mn103-extension
 - type: repo
   id: repo.androidfanman-caduceus-om3
   full_name: androidfanman/caduceus-om3
@@ -353,7 +355,7 @@ records:
 - type: repo
   id: repo.dfeldt91-blip-e-m1-miii
   full_name: dfeldt91-blip/E-M1-Miii
-  listing: listed
+  listing: gone
   project_ids:
   - project.em1-iii-mod-builder
   licences: []
@@ -1656,8 +1658,8 @@ records:
     files: true
     releases: null
     checked_on: '2026-12-26'
-    basis: The fork keeps a file with the main part of the E-M1 Mark II firmware from the original repository. Releases were
-      not checked.
+    basis: The fork keeps a file with the main part of the E-M1 Mark II firmware from the original repository. Releases
+      were not checked.
   fork_of:
     full_name: jinl1874/em12-firmware
     branch: codex/d13-english-menu
@@ -1674,8 +1676,8 @@ records:
     files: false
     releases: null
     checked_on: '2026-12-26'
-    basis: Setup script downloads the official file; no update image among the tracked file names. Release attachments
-      were not opened.
+    basis: Setup script downloads the official file; no update image among the tracked file names. Release attachments were
+      not opened.
   project_ids:
   - project.em10-fw
 - type: repo
@@ -1832,7 +1834,8 @@ records:
     files: false
     releases: null
     checked_on: '2026-12-26'
-    basis: No camera update image among the tracked file names; some files are for M5Stack sound modules. Release attachments were not opened.
+    basis: No camera update image among the tracked file names; some files are for M5Stack sound modules. Release attachments
+      were not opened.
   project_ids:
   - project.aira01-apps
 - type: repo
@@ -1847,3 +1850,157 @@ records:
     basis: No update image among the tracked file names. Release attachments were not opened.
   project_ids:
   - project.air-a01-docs
+- type: repo
+  id: repo.olypolybius-epl1mod
+  full_name: Olypolybius/EPL1Mod
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.epl1mod
+- type: repo
+  id: repo.looplin-em10ii-look-lab
+  full_name: LoopLin/em10ii-look-lab
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: GPL-3.0-only
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.em10ii-look-lab
+- type: repo
+  id: repo.kittycatphoto-oly-fw-pen-f
+  full_name: kittycatphoto/oly_fw_pen-f
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  fork_of:
+    full_name: fishcu/oly_fw_analysis
+  project_ids:
+  - project.pen-f-live-nd
+- type: repo
+  id: repo.drojilla-oly-fw-snap-focus
+  full_name: drojilla/oly_fw_snap_focus
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  fork_of:
+    full_name: fishcu/oly_fw_analysis
+  project_ids:
+  - project.pen-f-snap-focus
+- type: repo
+  id: repo.traragonm-oly-em1mk1
+  full_name: traragonm/oly-em1mk1
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.em1-calibration-dump
+- type: repo
+  id: repo.elwimen-olympus-tg5-tool
+  full_name: Elwimen/olympus-tg5-tool
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.tg5-tool
+- type: repo
+  id: repo.vick112200-om3-recipes-tool
+  full_name: vick112200/om3-recipes-tool
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.om3-recipes-tool
+- type: repo
+  id: repo.kylehub-kyle-omphone
+  full_name: Kylehub-Kyle/OMPhone
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.omphone
+- type: repo
+  id: repo.jimmylc-om-photos
+  full_name: jimmyLC/OM-Photos
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  project_ids:
+  - project.om-photos
+- type: repo
+  id: repo.bisen-epl9-lab
+  full_name: bisen/epl9-lab
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  fork_of:
+    full_name: RemeraLl1/epl9-lab
+  project_ids:
+  - project.epl9-lab
+- type: repo
+  id: repo.blueribbonbeer-nostalgia-om1
+  full_name: BlueRibbonBeer/Nostalgia-OM1
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  fork_of:
+    full_name: SengokuCola/Nostalgia-OM
+  project_ids:
+  - project.nostalgia-om

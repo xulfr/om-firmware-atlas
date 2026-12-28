@@ -1,0 +1,39 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om3-recipes-tool
+  title: OM-3 Recipes Tool
+  summary: An Android app that writes film recipes to the OM-3 over Wi-Fi. In Chinese.
+  source_refs:
+  - source.om3-recipes-tool.readme
+  topics:
+  - interfaces
+  - colour
+  last_reviewed: '2026-12-28'
+  url: https://github.com/vick112200/om3-recipes-tool
+  kind: tool
+  camera_ids:
+  - camera.om3
+  contribution_home: https://github.com/vick112200/om3-recipes-tool/issues
+  related_projects:
+  - project.om3-recipe-studio
+  - project.om-recipe-viewer
+  status_summary: Version 3.48 is the newest, from 2026-09-29. The repository names no licence.
+  tagline: Eighty film recipes, sent from your phone to the mode dial.
+  description:
+  - The app holds 80 recipes from om-recipes.com. It writes one recipe or a set of them to the custom modes C1 to C4.
+  - This replaces what is stored in those custom modes. It does not change the camera's firmware.
+  maintainers:
+  - label: vick112200
+    url: https://github.com/vick112200
+  features:
+  - name: Recipes to C1 to C4
+    summary: Send a recipe or a set over the camera's Wi-Fi.
+    camera_ids:
+    - camera.om3
+    status: released
+    themes:
+    - own-looks
+    - film-looks
+    - computer
+    source_ref: source.om3-recipes-tool.readme

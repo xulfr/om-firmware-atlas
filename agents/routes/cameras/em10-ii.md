@@ -8,7 +8,7 @@ Exact ID: `camera.em10-ii`. Codes: E120. [Human status view](../../../views/came
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em10-ii.yaml](../../../records/cameras/em10-ii.yaml) | Identity and aliases | 765 | ~192 |
+| [em10-ii.yaml](../../../records/cameras/em10-ii.yaml) | Identity and aliases | 797 | ~200 |
 | [em10-ii-1400.yaml](../../../records/firmware/em10-ii/em10-ii-1400.yaml) | OM-D E-M10 Mark II firmware 1.4 | 709 | ~178 |
 
 ## Existing project homes
@@ -22,6 +22,7 @@ Exact ID: `camera.em10-ii`. Codes: E120. [Human status view](../../../views/came
 - [E-M1 Mark II feature ports](../projects/em1-ii-feature-ports.md): Stacking with any lens, no recording limit and Pro Capture L with any lens, moved to E-M1 Mark II 3.7 and never tried on a camera.
 - [Olymging Recipe](../projects/olymging-recipe.md): Nikon recipes and Lightroom presets as in-camera looks, with film grain and star ratings, for the E-M1 Mark II, E-M5 Mark II and E-M10 Mark II.
 - [Oly ImageShare](../projects/oly-imageshare.md): A small open-source Android app that browses, downloads and deletes photos on Wi-Fi Olympus and OM SYSTEM cameras.
+- [E-M10 II Look Lab](../projects/em10ii-look-lab.md): A plugin with film looks and film can pictures for the E-M10 Mark II, still in development.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 

@@ -13,7 +13,7 @@ Open only the matching route.
 | [Olympus E-500](e500.md) | E035: a 2005 Four Thirds SLR, with long exposure brackets for firmware 1.3 that its author uses on one camera. |
 | [Olympus OM-D E-M1](em1.md) | E109: the original 2013 E-M1, with computer control on stock firmware, small optional patches and Panasonic Dual I.S. support for 4.6. |
 | [Olympus OM-D E-M1 Mark II](em1-ii.md) | E125: ten everyday menu and button changes for firmware 3.7, tested on a camera by their author. |
-| [Olympus OM-D E-M1 Mark III](em1-iii.md) | E139: one mod builder for firmware 1.6; owner camera reports per mod, no Atlas evidence imported. |
+| [Olympus OM-D E-M1 Mark III](em1-iii.md) | E139: db firmware lists features for it, checked in simulation only, and an open toolkit is in progress. The older E-M1 Mark III Mod Builder is no longer public. |
 | [Olympus OM-D E-M10 (Mark I)](em10.md) | E113 (2014): one mod built for firmware 1.4 and field-tested on one owner body; distinct from the E-M10 Mark II and Mark IV. |
 | [Olympus OM-D E-M10 Mark II](em10-ii.md) | E120: a card-loaded plugin project for firmware 1.4, tested by its maintainer on one body, and a partial build in its fork fovea; distinct from the E-M10 Mark I and Mark IV. |
 | [Olympus OM-D E-M10 Mark III](em10-iii.md) | E130: one small display change for firmware 1.2 that cleans up HDMI video, tested on a camera by its author. |
@@ -27,6 +27,7 @@ Open only the matching route.
 | [Olympus PEN E-P3](ep3.md) | E085: builds for firmware 1.6 that turn off a broken stabiliser and add a Portra 400 look, tested on a camera by their author. |
 | [Olympus PEN E-P5](ep5.md) | E108: film look research for firmware 1.8. One early build ran on a camera; nothing is ready to install. |
 | [Olympus PEN E-P7](ep7.md) | E142: original Caduceus project and a documented Ghidra/REA setup. |
+| [Olympus PEN E-PL1](epl1.md) | E074: film looks, film grain and focus peaking for firmware 1.3, with a Windows installer. |
 | [Olympus PEN E-PL2](epl2.md) | E081: focus peaking for firmware 1.4, tried on one camera by its author. |
 | [Olympus PEN E-PL3](epl3.md) | E086: card-loaded plugins for firmware 1.6 with focus aids and 161 film looks, with camera results reported by their developers; addresses do not carry over to other bodies. |
 | [Olympus PEN E-PL8](epl8.md) | E126: film looks in the Picture Mode list or the Art Filter slots, and focus distance and depth of field from a card-loaded port, for firmware 1.1. |
@@ -43,6 +44,7 @@ Open only the matching route.
 | [Olympus SP-600UZ](sp600uz.md) | A 2010 superzoom. Its firmware starts in om-san-emu, with menus. Nothing to install. |
 | [Olympus SZ-12](sz12.md) | A 2012 superzoom compact. Its firmware starts in om-san-emu, with menus and live view. Nothing to install. |
 | [Olympus Tough TG-1](tg1.md) | A 2012 waterproof compact, with a Linux app that replaces its discontinued GPS assistance updates. |
+| [Olympus Tough TG-5](tg5.md) | A 2017 waterproof compact, with a computer tool that loads fresh GPS assistance data. |
 | [Olympus Tough TG-6](tg6.md) | A 2019 waterproof compact, with a Linux app that loads fresh GPS assistance data. |
 | [OM SYSTEM Tough TG-7](tg7.md) | E145: a compact camera, with an experimental manual exposure mode for firmware 1.1. |
 | [Olympus XZ-1](xz1.md) | E071: a 2011 compact, with a child lock for firmware 1.5 that its author installed on one camera. |

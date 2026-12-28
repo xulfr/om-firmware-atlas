@@ -1,0 +1,59 @@
+schema_version: 1
+records:
+- type: release
+  id: release.caduceus-em10-ii.v0.5.4
+  project_id: project.caduceus-em10-ii
+  tag: v0.5.4
+  title: 0.5.4
+  date: '2026-12-27'
+  prerelease: false
+  camera_ids:
+  - camera.em10-ii
+  highlights:
+  - Pre-capture is now a drive mode, Pro Cap, with green arrows on the screen.
+  - The button function for pre-capture is gone.
+  warning: Tested as test builds on one camera. The release files themselves ran only in an emulator.
+  source_ref: source.cem10ii.notes
+  installation:
+    camera.em10-ii:
+      firmware_id: firmware.em10-ii-1400
+      url: https://github.com/jbierling/Caduceus-EM10II/blob/2c173e177859f368139a62111846f239c2ddafa0/docs/INSTALL.md
+- type: release
+  id: release.caduceus-em10-ii.v0.5.3
+  project_id: project.caduceus-em10-ii
+  tag: v0.5.3
+  title: 0.5.3
+  date: '2026-12-26'
+  prerelease: false
+  camera_ids:
+  - camera.em10-ii
+  highlights:
+  - The menu shows whether the infrared colour swap is on or off.
+  warning: Tested as test builds on one camera. The release files themselves ran only in an emulator.
+  source_ref: source.cem10ii.notes
+- type: release
+  id: release.caduceus-em10-ii.v0.5.2
+  project_id: project.caduceus-em10-ii
+  tag: v0.5.2
+  title: 0.5.2
+  date: '2026-12-26'
+  prerelease: false
+  camera_ids:
+  - camera.em10-ii
+  highlights:
+  - Fixes the infrared colour swap turning itself back on, a fault in 0.3.0 to 0.5.1.
+  warning: Tested as test builds on one camera. The release files themselves ran only in an emulator.
+  source_ref: source.cem10ii.notes
+- type: release
+  id: release.caduceus-em10-ii.v0.5.1
+  project_id: project.caduceus-em10-ii
+  tag: v0.5.1
+  title: 0.5.1
+  date: '2026-12-26'
+  prerelease: false
+  camera_ids:
+  - camera.em10-ii
+  highlights:
+  - Fixes pre-capture stopping at 5 photos a second.
+  warning: Tested as test builds on one camera. The release files themselves ran only in an emulator.
+  source_ref: source.cem10ii.notes

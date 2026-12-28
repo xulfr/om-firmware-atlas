@@ -4,7 +4,7 @@
 
 Packaged builder for E-M1 Mark III firmware 1.6, with Windows and macOS assets.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.19)**
+No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.19`.
 
 **Kind:** github release. **Locator:** GitHub release notes for mod-builder-1.19.
 

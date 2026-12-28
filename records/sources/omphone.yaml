@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.omphone.readme
+  title: OMPhone overview
+  summary: How it connects, building it and use, in Chinese.
+  source_kind: github-file
+  repo_id: repo.kylehub-kyle-omphone
+  path: README.md
+  commit: f6633e153063beda9743365852fa628001f38a50
+  last_reviewed: '2026-12-28'

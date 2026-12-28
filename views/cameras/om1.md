@@ -61,6 +61,12 @@ No release is published, so you build this yourself.
 
 [Full project details](../projects/om1-color-profiles.md#for-om1)
 
+### Nostalgia-OM { #nostalgia-om }
+
+A film darkroom inside the OM-3, with a film box and a browser workbench.
+
+[Full project details](../projects/nostalgia-om.md#for-om1)
+
 
 ## Apps for this camera { #apps }
 
@@ -68,6 +74,7 @@ These run on your phone, computer or another device. They do not replace the cam
 
 - **[Camera WiFi Manager](../projects/camera-wifi-manager.md#for-om1).** Browse, download and delete photos on a camera over Wi-Fi, from Android, Windows, Mac or a browser.
 - **[db link](../projects/db-link.md#for-om1).** An Android app with remote control, transfer and location tagging over Wi-Fi, plus USB tethering and star stacking.
+- **[OMPhone](../projects/omphone.md#for-om1).** An Android app that copies photos from an OM SYSTEM camera as you shoot. In Chinese.
 
 ## Going back, and getting help { #help }
 
@@ -103,6 +110,8 @@ Stock update file OLY_E_143_1900_0000_0000.BIN.
 - [OM-1 colour profiles](../projects/om1-color-profiles.md#for-om1) · [Repository or project home](https://github.com/BlueRibbonBeer/om1-color-profiles)
 - [Camera WiFi Manager](../projects/camera-wifi-manager.md#for-om1) · [Repository or project home](https://github.com/dpolarov/olympus-view-and-delete)
 - [db link](../projects/db-link.md#for-om1) · [Repository or project home](https://github.com/azqeurio/db_link)
+- [Nostalgia-OM](../projects/nostalgia-om.md#for-om1) · [Repository or project home](https://github.com/SengokuCola/Nostalgia-OM)
+- [OMPhone](../projects/omphone.md#for-om1) · [Repository or project home](https://github.com/Kylehub-Kyle/OMPhone)
 
 ## Sources and record
 

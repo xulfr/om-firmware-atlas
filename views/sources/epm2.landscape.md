@@ -4,14 +4,14 @@
 
 Known Olympus firmware projects by camera on 2026-12-21, with this Atlas among its sources.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/9ae81151aee34920affa320bd098d82456ebe9da/docs/reference/landscape.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7/docs/reference/landscape.md)**
 
 **Kind:** github file. **Locator:** docs/reference/landscape.md.
 
-**Revision / release:** `9ae81151aee34920affa320bd098d82456ebe9da`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 28 Dec 2026.

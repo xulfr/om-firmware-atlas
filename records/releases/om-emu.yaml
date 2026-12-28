@@ -1,0 +1,26 @@
+schema_version: 1
+records:
+- type: release
+  id: release.om-emu.v2026.12.27
+  project_id: project.om-emu
+  tag: v2026.12.27
+  title: om-emu 2026.12.27
+  date: '2026-12-27'
+  prerelease: false
+  camera_ids: []
+  highlights:
+  - An update of the first numbered release.
+  source_ref: source.emu.readme-current
+- type: release
+  id: release.om-emu.v2026.12.26
+  project_id: project.om-emu
+  tag: v2026.12.26
+  title: om-emu 2026.12.26
+  date: '2026-12-27'
+  prerelease: false
+  camera_ids: []
+  highlights:
+  - First numbered release, for 18 camera bodies.
+  - High Res Shot, focus stacking, Live ND, Live GND, Live Time and Live Composite run to the end with a stand-in for the
+    image processor.
+  source_ref: source.emu.readme-current

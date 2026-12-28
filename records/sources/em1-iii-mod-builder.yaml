@@ -11,6 +11,7 @@ records:
   commit: 7dbc7d6c67827a67fe28e86ff48fc2bb8b529fe6
   last_reviewed: '2026-12-24'
   reuse_note: Linked and summarised; upstream material retains its own terms.
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.builder
   title: E-M1 III mod builder guide
@@ -21,6 +22,7 @@ records:
   commit: 01cfa048d7cae0e748669e55293f48ccf0eed9d4
   last_reviewed: '2026-12-23'
   last_checked: '2026-12-13'
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.mods
   title: E-M1 III mod pack
@@ -35,6 +37,7 @@ records:
   locator: 'builder/mods.json: firmware and each mod''s title, description and camera fields'
   last_reviewed: '2026-12-05'
   reuse_note: Summarised metadata only; no edit lists, code or firmware imported.
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.findings
   title: E-M1 III firmware findings
@@ -46,6 +49,7 @@ records:
   commit: 01cfa048d7cae0e748669e55293f48ccf0eed9d4
   locator: 'docs/FINDINGS.md: Multiple Exposure frames'
   last_reviewed: '2026-12-23'
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.releases
   title: E-M1 III Mod Builder releases
@@ -61,6 +65,7 @@ records:
   last_checked: '2026-12-26'
   content_sha256: 1ebb26ac7c28dd099f315fd60a0c01d248050a71192a68dd78cbec401d4f488f
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.author-note
   title: Author's note on project status
@@ -73,6 +78,7 @@ records:
   last_reviewed: '2026-11-20'
   publication: authorised-summary
   reuse_note: Summarised at the author's request; no other private material published.
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.release119
   title: E-M1 III Mod Builder mod-builder-1.19
@@ -85,6 +91,7 @@ records:
   last_reviewed: '2026-11-22'
   content_sha256: 1ebb26ac7c28dd099f315fd60a0c01d248050a71192a68dd78cbec401d4f488f
   reuse_note: Attributed summary of the maintainer’s release notes.
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.mods119
   title: E-M1 III mod pack at builder 1.19
@@ -99,6 +106,7 @@ records:
   last_reviewed: '2026-11-22'
   last_checked: '2026-12-26'
   reuse_note: Summarised metadata only.
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.sharp-off
   title: E-M1 III linear Sharpness patch tool
@@ -111,6 +119,7 @@ records:
   locator: 'tools/patch_sharp_off.py: module docstring'
   last_reviewed: '2026-11-25'
   reuse_note: Docstring summarised; no patch code imported.
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.mods124
   title: E-M1 III mod pack at builder 1.24
@@ -125,6 +134,7 @@ records:
   published_on: '2026-11-28'
   last_reviewed: '2026-12-02'
   reuse_note: Summarised metadata only.
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.mods125
   title: E-M1 III mod pack at builder 1.25
@@ -141,6 +151,7 @@ records:
   published_on: '2026-12-04'
   last_reviewed: '2026-12-05'
   reuse_note: Summarised metadata only.
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.mods126
   title: E-M1 III mod pack at builder 1.26
@@ -155,6 +166,7 @@ records:
   published_on: '2026-12-04'
   last_reviewed: '2026-12-05'
   reuse_note: Summarised metadata only.
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.release132
   title: E-M1 III Mod Builder 1.32 release notes
@@ -165,6 +177,7 @@ records:
   tag: mod-builder-1.32
   published_on: '2026-12-10'
   last_reviewed: '2026-12-13'
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.release131
   title: E-M1 III Mod Builder 1.31 release notes
@@ -175,6 +188,7 @@ records:
   tag: mod-builder-1.31
   published_on: '2026-12-08'
   last_reviewed: '2026-12-13'
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.release128
   title: E-M1 III Mod Builder 1.28 release notes
@@ -184,6 +198,7 @@ records:
   tag: mod-builder-1.28
   published_on: '2026-12-07'
   last_reviewed: '2026-12-13'
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.release127
   title: E-M1 III Mod Builder 1.27 release notes
@@ -194,6 +209,7 @@ records:
   tag: mod-builder-1.27
   published_on: '2026-12-06'
   last_reviewed: '2026-12-13'
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.mods135
   title: E-M1 III mod list at 1.35
@@ -208,6 +224,7 @@ records:
   last_reviewed: '2026-12-23'
   reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
     in this review.
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.mods138
   title: E-M1 III mod list at 1.38
@@ -222,6 +239,7 @@ records:
   last_reviewed: '2026-12-23'
   reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
     in this review.
+  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.readme-1221
   title: E-M1 III README, 2026-12-21
@@ -233,3 +251,4 @@ records:
   commit: 93f39dcd74cc836d614153a524b71cf9905d1fab
   tracked_ref: 93f39dcd74cc836d614153a524b71cf9905d1fab
   last_reviewed: '2026-12-23'
+  removed_upstream: '2026-12-27'

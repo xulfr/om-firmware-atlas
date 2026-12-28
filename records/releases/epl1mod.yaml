@@ -1,0 +1,21 @@
+schema_version: 1
+records:
+- type: release
+  id: release.epl1mod.v1.0.0
+  project_id: project.epl1mod
+  tag: v1.0.0
+  title: EPL1Mod 1.0.0
+  date: '2026-12-27'
+  prerelease: false
+  camera_ids:
+  - camera.epl1
+  highlights:
+  - Ten film looks, film grain and focus peaking.
+  - A Windows installer that downloads the official firmware.
+  warning: Only for the E-PL1, not the E-PL1s or E-PL2. Version 4.8 has not run on a camera yet, and there is no known way
+    to repair the camera at home.
+  source_ref: source.epl1mod.readme
+  installation:
+    camera.epl1:
+      firmware_id: firmware.epl1-1302
+      url: https://github.com/Olypolybius/EPL1Mod/blob/43da0887bbd84e90785c257fe4c7db27f73d6a97/docs/install.md

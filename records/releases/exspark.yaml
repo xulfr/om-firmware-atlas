@@ -1,6 +1,40 @@
 schema_version: 1
 records:
 - type: release
+  id: release.exspark.c720uz-fw-v2.0
+  project_id: project.exspark
+  tag: c720uz-fw-v2.0
+  title: C-720 Ultra Zoom firmware 2.0
+  date: '2026-12-27'
+  prerelease: false
+  camera_ids:
+  - camera.c720uz
+  highlights:
+  - ISO 100 to 1600, and an extra 1800 setting.
+  - Manual focus with a 3x magnified view and focus peaking.
+  - An experimental JPEG quality setting. Use it with Core 1.4.
+  warning: Only for a C-720 Ultra Zoom with the stock versions named in the project's install page. The update starts without
+    asking, and recovery on a real camera is not verified. USB lets a computer read the camera's memory, which can hold
+    your photos, so connect only to a computer you trust.
+  source_ref: source.exspark.changelog
+- type: release
+  id: release.exspark.c720uz-fw-v1.0
+  project_id: project.exspark
+  tag: c720uz-fw-v1.0
+  title: C-720 Ultra Zoom firmware 1.0
+  date: '2026-12-27'
+  prerelease: false
+  camera_ids:
+  - camera.c720uz
+  highlights:
+  - RAW and JPEG from one shot.
+  - White balance from white paper, and seven Kelvin presets.
+  - BULB up to 60 seconds.
+  warning: Only for a C-720 Ultra Zoom with the stock versions named in the project's install page. The update starts without
+    asking, and recovery on a real camera is not verified. USB lets a computer read the camera's memory, which can hold
+    your photos, so connect only to a computer you trust.
+  source_ref: source.exspark.changelog
+- type: release
   id: release.exspark.c720uz-fw-v0.2
   project_id: project.exspark
   tag: c720uz-fw-v0.2
