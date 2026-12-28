@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.epl1
+  title: Olympus PEN E-PL1
+  summary: 'E074: film looks, film grain and focus peaking for firmware 1.3, with a Windows installer.'
+  source_refs:
+  - source.epl1mod.readme
+  topics: []
+  last_reviewed: '2026-12-28'
+  aliases:
+  - E-PL1
+  - EPL1
+  - PEN Lite E-PL1
+  - E074
+  model_codes:
+  - E074
+  project_ids:
+  - project.epl1mod
+  coverage: initial-review

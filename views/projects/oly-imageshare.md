@@ -11,7 +11,7 @@ A small photo download app without ads or tracking.
 
 </div>
 
-**Type:** tool · **Cameras:** [OM-D E-M10 Mark IV](#for-em10-iv), [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [RigacciOrg](https://github.com/RigacciOrg)
+**Type:** tool · **Cameras:** [OM-D E-M10 Mark IV](#for-em10-iv), [OM-D E-M10 Mark II](#for-em10-ii) · **Latest release:** [v0.5-build7](https://github.com/RigacciOrg/oly-imageshare/releases/tag/v0.5-build7), 8 Nov 2026 · **Maintained by** [RigacciOrg](https://github.com/RigacciOrg)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Browse, download and delete</li></ul></div></div>
@@ -34,7 +34,7 @@ It talks only to the camera and asks for no account. It works with the official 
 **For this camera:** A tool; it does not change the camera. Covers this camera for: Browse, download and delete (released).
 { .card-for }
 
-**Get it:** [Project home](https://github.com/RigacciOrg/oly-imageshare)
+**Get it:** [v0.5-build7](https://github.com/RigacciOrg/oly-imageshare/releases/tag/v0.5-build7), 8 Nov 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/em10-iv.md) · [Research and tests](../cameras/em10-iv.md#research)
@@ -48,7 +48,7 @@ It talks only to the camera and asks for no account. It works with the official 
 **For this camera:** A tool; it does not change the camera. Covers this camera for: Browse, download and delete (released).
 { .card-for }
 
-**Get it:** [Project home](https://github.com/RigacciOrg/oly-imageshare)
+**Get it:** [v0.5-build7](https://github.com/RigacciOrg/oly-imageshare/releases/tag/v0.5-build7), 8 Nov 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/em10-ii.md) · [Research and tests](../cameras/em10-ii.md#research)
@@ -75,6 +75,21 @@ Photos, RAW files and movies, on Android 7 or newer.
 </div>
 
 </div>
+
+## Latest release { #releases }
+
+<div class="release-item" markdown="1">
+
+**[oly-imageshare 0.5 build 7](https://github.com/RigacciOrg/oly-imageshare/releases/tag/v0.5-build7)** · 8 Nov 2026
+{ .release-head }
+
+- Browse, download and delete pictures on an Android phone.
+
+OM-D E-M10 Mark IV: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Oly+ImageShare+%C2%B7+v0.5-build7) · OM-D E-M10 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+&package=Oly+ImageShare+%C2%B7+v0.5-build7)
+{ .release-scope }
+
+</div>
+
 
 ## Status and open questions { #research-notes }
 

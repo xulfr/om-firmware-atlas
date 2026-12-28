@@ -1,0 +1,59 @@
+schema_version: 1
+records:
+- type: project
+  id: project.pen-f-live-nd
+  title: PEN-F Live ND and films
+  summary: Live ND, an AF limiter and 19 film looks for the PEN-F, built from source.
+  source_refs:
+  - source.pen-f-live-nd.live-nd
+  - source.pen-f-live-nd.films
+  topics:
+  - patching
+  - colour
+  - capture
+  last_reviewed: '2026-12-28'
+  url: https://github.com/kittycatphoto/oly_fw_pen-f
+  kind: mod
+  camera_ids:
+  - camera.pen-f
+  contribution_home: https://github.com/kittycatphoto/oly_fw_pen-f/issues
+  related_projects:
+  - project.oly-fw-analysis
+  - project.caduceus-pen-f
+  - project.caduceus-om3
+  status_summary: The author tests on one PEN-F. Films 1.3 was tried there on 2026-11-25; bursts and movies with a film
+    look were still untested. A first build of 1.2 did not start, and the camera was recovered with the OK button update.
+    There is no ready-made file.
+  tagline: Live ND on a camera that never had it.
+  description:
+  - It starts from the PEN-F HSL firmware and adds Live ND, a multiple exposure that blurs movement without a filter.
+  - The films branch adds 19 looks to the Picture Mode list, based on Caduceus for OM-3.
+  - You build the file yourself from the official 3.1 firmware with Python and developer tools.
+  maintainers:
+  - label: kittycatphoto
+    url: https://github.com/kittycatphoto
+  features:
+  - name: Live ND
+    summary: Combines 2, 4 or 8 frames. Handheld frames are not lined up, so use a tripod.
+    camera_ids:
+    - camera.pen-f
+    status: testing
+    themes:
+    - exposure
+    source_ref: source.pen-f-live-nd.live-nd
+  - name: AF limiter
+    summary: Cuts the focus range to three quarters, a half or a quarter in continuous autofocus.
+    camera_ids:
+    - camera.pen-f
+    status: testing
+    themes:
+    - focus-aids
+    source_ref: source.pen-f-live-nd.live-nd
+  - name: 19 film looks
+    summary: Looks in the Picture Mode list, with split toning, colour curves and a white balance shift.
+    camera_ids:
+    - camera.pen-f
+    status: testing
+    themes:
+    - film-looks
+    source_ref: source.pen-f-live-nd.films

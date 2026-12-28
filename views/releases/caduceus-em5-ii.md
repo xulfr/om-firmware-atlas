@@ -2,7 +2,24 @@
 
 # Caduceus for E-M5 Mark II: releases
 
-4 releases, newest first. [Back to the project](../projects/caduceus-em5-ii.md).
+5 releases, newest first. [Back to the project](../projects/caduceus-em5-ii.md).
+
+<div class="release-item" markdown="1">
+
+**[1.3.0-alpha.3 (test version)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.3)** <span class="pill pill-alpha">Pre-release</span> · 27 Dec 2026
+{ .release-head }
+
+- A list of looks takes the place of the Color Creator wheel, and the front dial changes groups.
+- My Looks saves your own looks on the camera.
+- A Film picture mode.
+
+A test version. The online builder makes 1.2.0, the version for everyday use; this one needs Python.
+{ .release-warning }
+
+OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M5+Mark+II+%C2%B7+v1.3.0-alpha.3)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

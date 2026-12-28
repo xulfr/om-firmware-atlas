@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.holmhaensel-omcap
   path: README.md
-  commit: 998f929ca70155c77b6773f68e927ced15ea9712
-  last_reviewed: '2026-12-23'
+  commit: bb15b305e8292d3519e6949dc42aa18bc55f31ee
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.omcap.setup
   title: omcap setup guide
@@ -25,8 +25,8 @@ records:
   source_kind: github-file
   repo_id: repo.holmhaensel-omcap
   path: FEATURES.md
-  commit: 998f929ca70155c77b6773f68e927ced15ea9712
-  last_reviewed: '2026-12-23'
+  commit: bb15b305e8292d3519e6949dc42aa18bc55f31ee
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.omcap.mk2
   title: 'omcap on the E-M1 Mark II: Wi-Fi results'

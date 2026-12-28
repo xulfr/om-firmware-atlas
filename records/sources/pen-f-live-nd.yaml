@@ -1,0 +1,21 @@
+schema_version: 1
+records:
+- type: source
+  id: source.pen-f-live-nd.live-nd
+  title: PEN-F Live ND and AF limiter
+  summary: What it adds, how to build it and camera results.
+  source_kind: github-file
+  repo_id: repo.kittycatphoto-oly-fw-pen-f
+  path: patches/live-nd-af-limiter/pen-f/README.md
+  commit: cf07fb2fda1802abb06a32452e3443de62e747ad
+  last_reviewed: '2026-12-28'
+- type: source
+  id: source.pen-f-live-nd.films
+  title: PEN-F films 1.1 to 1.3
+  summary: Film looks, their status and the camera tests of each version.
+  source_kind: github-file
+  repo_id: repo.kittycatphoto-oly-fw-pen-f
+  path: patches/films/pen-f/README.md
+  commit: 364b301d161cee0db5264419cd6434e2c9079b0a
+  last_reviewed: '2026-12-28'
+  tracked_ref: penf-films-v1.2

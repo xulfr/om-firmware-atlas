@@ -4,14 +4,14 @@
 
 Highlights, quick start, what works over Wi-Fi and USB, speed and safety.
 
-**[Open original source](https://github.com/HolmHaensel/omcap/blob/998f929ca70155c77b6773f68e927ced15ea9712/README.md)**
+**[Open original source](https://github.com/HolmHaensel/omcap/blob/bb15b305e8292d3519e6949dc42aa18bc55f31ee/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `998f929ca70155c77b6773f68e927ced15ea9712`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `bb15b305e8292d3519e6949dc42aa18bc55f31ee`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omcap.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/omcap.yaml) · Last reviewed 28 Dec 2026.

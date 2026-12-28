@@ -71,7 +71,7 @@ Control the original E-M1 from your computer, with no firmware change.
 For: OM-D E-M1, PEN-F, OM-D E-M1 Mark II
 { .card-cameras }
 
-Latest: v0.11.0, 16 Dec 2026
+Latest: v0.12.0, 27 Dec 2026
 { .card-meta }
 
 </div>
@@ -99,7 +99,7 @@ A small photo download app without ads or tracking.
 For: OM-D E-M10 Mark IV, OM-D E-M10 Mark II
 { .card-cameras }
 
-Tool
+Latest: v0.5-build7, 8 Nov 2026
 { .card-meta }
 
 </div>
@@ -110,7 +110,7 @@ Tool
 
 A simple Wi-Fi remote for Android.
 
-Latest: v1.0-build25, 20 Dec 2026
+Latest: v1.2-build28, 27 Dec 2026
 { .card-meta }
 
 </div>
@@ -122,6 +122,20 @@ Latest: v1.0-build25, 20 Dec 2026
 Every Air A01 setting in one place.
 
 For: Air A01
+{ .card-cameras }
+
+Tool
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="Tough TG-5" markdown="1">
+
+[Olympus TG-5 tool](../projects/tg5-tool.md){ .card-title }
+
+Faster GPS for the TG-5, now that the Olympus server is gone.
+
+For: Tough TG-5
 { .card-cameras }
 
 Tool
@@ -182,6 +196,20 @@ Latest: v1.3.0, 4 Nov 2026
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="OM-3" markdown="1">
+
+[OM Photos](../projects/om-photos.md){ .card-title }
+
+Quick photo import for Apple devices.
+
+For: OM-3
+{ .card-cameras }
+
+Tool
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="" markdown="1">
 
 [OM Recipe Viewer](../projects/om-recipe-viewer.md){ .card-title }
@@ -221,6 +249,20 @@ Latest: v0.9.5-public-beta (pre-release), 2 Dec 2026
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="OM-3" markdown="1">
+
+[OM-3 Recipes Tool](../projects/om3-recipes-tool.md){ .card-title }
+
+Eighty film recipes, sent from your phone to the mode dial.
+
+For: OM-3
+{ .card-cameras }
+
+Tool
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="OM-5" markdown="1">
 
 [OM-5 USB tethering](../projects/om5-usb-tether.md){ .card-title }
@@ -245,6 +287,20 @@ For: OM-D E-M5 Mark II
 { .card-cameras }
 
 Latest: v1.0.2, 22 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-1" markdown="1">
+
+[OMPhone](../projects/omphone.md){ .card-title }
+
+Photos arrive on the phone while you shoot.
+
+For: OM-1
+{ .card-cameras }
+
+Tool
 { .card-meta }
 
 </div>

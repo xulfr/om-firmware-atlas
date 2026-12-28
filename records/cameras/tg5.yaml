@@ -1,0 +1,18 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.tg5
+  title: Olympus Tough TG-5
+  summary: A 2017 waterproof compact, with a computer tool that loads fresh GPS assistance data.
+  source_refs:
+  - source.tg5-tool.readme
+  topics: []
+  last_reviewed: '2026-12-28'
+  aliases:
+  - TG-5
+  - TG5
+  - Tough TG-5
+  model_codes: []
+  project_ids:
+  - project.tg5-tool
+  coverage: initial-review

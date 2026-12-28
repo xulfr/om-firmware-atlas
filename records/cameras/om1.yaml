@@ -22,4 +22,6 @@ records:
   - project.om1-color-profiles
   - project.camera-wifi-manager
   - project.db-link
+  - project.nostalgia-om
+  - project.omphone
   coverage: initial-review

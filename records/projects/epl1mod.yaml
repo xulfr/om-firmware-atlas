@@ -1,0 +1,87 @@
+schema_version: 1
+records:
+- type: project
+  id: project.epl1mod
+  title: EPL1Mod
+  summary: Film looks, film grain and focus peaking for the Olympus PEN E-PL1, with a Windows installer.
+  source_refs:
+  - source.epl1mod.readme
+  - source.epl1mod.install
+  - source.epl1mod.features
+  - source.epl1mod.how
+  - source.epl1mod.films
+  topics:
+  - patching
+  - colour
+  - capture
+  last_reviewed: '2026-12-28'
+  url: https://github.com/Olypolybius/EPL1Mod
+  kind: mod
+  camera_ids:
+  - camera.epl1
+  contribution_home: https://github.com/Olypolybius/EPL1Mod/issues
+  related_projects:
+  - project.pen-ep-mods
+  - project.epm2mod
+  - project.epl2-mod
+  status_summary: Version 1.0.0 is from 2026-12-27. Firmware 3.8, for cameras with a broken stabiliser, was tested on two
+    E-PL1 bodies. Firmware 4.8, for a working stabiliser, has not run on a camera yet. Going back to stock has not been
+    tested either.
+  tagline: Ten film looks and focus peaking for a 2010 PEN.
+  description:
+  - EPL1Mod replaces the art filters of the E-PL1 with ten film looks and adds film grain you can set.
+  - It also gives the camera focus peaking for manual focus, and new choices for the Fn and record buttons.
+  - The author says there is no known way to repair the camera at home if an update goes wrong.
+  maintainers:
+  - label: Olypolybius
+    url: https://github.com/Olypolybius
+  features:
+  - name: Ten film looks
+    summary: Looks named after Kodachrome 64, Portra 400, Tri-X 400 and others, in place of the art filters.
+    camera_ids:
+    - camera.epl1
+    status: released
+    themes:
+    - film-looks
+    source_ref: source.epl1mod.features
+  - name: Film grain
+    summary: Off, low, standard or high, in the photo with a film look.
+    camera_ids:
+    - camera.epl1
+    status: released
+    themes:
+    - film-looks
+    source_ref: source.epl1mod.features
+  - name: Focus peaking
+    summary: Red, yellow or white edges in manual focus.
+    camera_ids:
+    - camera.epl1
+    status: released
+    themes:
+    - focus-aids
+    source_ref: source.epl1mod.features
+  - name: More button functions
+    summary: Peaking, ISO, white balance or metering on the Fn and record buttons.
+    camera_ids:
+    - camera.epl1
+    status: released
+    themes:
+    - controls
+    source_ref: source.epl1mod.features
+  - name: Stabiliser off
+    summary: Version 3.8 keeps a broken stabiliser switched off, for cameras that grind at start-up.
+    camera_ids:
+    - camera.epl1
+    status: released
+    source_ref: source.epl1mod.install
+  install_guides:
+  - camera_id: camera.epl1
+    firmware_id: firmware.epl1-1302
+    url: https://github.com/Olypolybius/EPL1Mod/blob/main/docs/install.md
+    effort: easy
+    needs: A Windows computer, a charged battery and an SD card of 32 GB or less. You run an installer that downloads the
+      official firmware and prepares the card.
+    going_back: Set the Fn and record buttons to the camera's own functions. Then choose Original Olympus firmware 1.3 in
+      the installer and update the same way. The author has not tested this on a camera.
+    going_back_url: https://github.com/Olypolybius/EPL1Mod/blob/main/docs/install.md#go-back-to-the-original-firmware
+    checked_on: '2026-12-28'

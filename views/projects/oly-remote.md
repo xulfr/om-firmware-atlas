@@ -11,10 +11,10 @@ A simple Wi-Fi remote for Android.
 
 </div>
 
-**Type:** tool · **Latest release:** [v1.0-build25](https://github.com/RigacciOrg/oly-remote/releases/tag/v1.0-build25), 20 Dec 2026 · **Maintained by** [RigacciOrg](https://github.com/RigacciOrg)
+**Type:** tool · **Latest release:** [v1.2-build28](https://github.com/RigacciOrg/oly-remote/releases/tag/v1.2-build28), 27 Dec 2026 · **Maintained by** [RigacciOrg](https://github.com/RigacciOrg)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Remote control with live view</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Remote control with live view</li><li>Live Bulb and Live Time</li></ul></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -40,24 +40,36 @@ P, A, S, M and movie, with ISO, speed, aperture, white balance and drive mode.
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Live Bulb and Live Time** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-live-bulb-and-live-time }
+
+Watch a long exposure build up on the phone.
+
+since v1.2-build28
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
-**[Oly Remote 1.0 build 25](https://github.com/RigacciOrg/oly-remote/releases/tag/v1.0-build25)** · 20 Dec 2026
+**[Oly Remote 1.2 build 28](https://github.com/RigacciOrg/oly-remote/releases/tag/v1.2-build28)** · 27 Dec 2026
 { .release-head }
 
-- Fixes the zoom control
-- A message during long exposures
+- Live Bulb and Live Time
 
 </div>
 
+[All 2 releases](../releases/oly-remote.md)
 
 ## Status and open questions { #research-notes }
 
-Version 1.0 build 25 is from 2026-12-20. The page does not list the cameras it was tested with.
+Version 1.2 build 28 is from 2026-12-27. The page does not list the cameras it was tested with. Live Composite is not supported yet.
 
 ## Related work
 
@@ -67,4 +79,4 @@ Version 1.0 build 25 is from 2026-12-20. The page does not list the cameras it w
 
 - [Oly Remote overview](../sources/oly-remote.readme.md)
 
-[Canonical record](../../records/projects/oly-remote.yaml) · Last reviewed 24 Dec 2026.
+[Canonical record](../../records/projects/oly-remote.yaml) · Last reviewed 28 Dec 2026.

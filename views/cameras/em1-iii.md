@@ -10,7 +10,7 @@ Model E139
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [E-M1 Mark III Mod Builder](#em1-iii-mod-builder) · [db firmware / om-c-firmware](#db-firmware) · [open-em1m3](#open-em1m3)
+On this page: [db firmware / om-c-firmware](#db-firmware) · [open-em1m3](#open-em1m3) · [In development](#in-development)
 { .page-jumps }
 
 
@@ -20,38 +20,6 @@ On this page: [E-M1 Mark III Mod Builder](#em1-iii-mod-builder) · [db firmware 
 - **Check the model.** These mods are for the OM-D E-M1 Mark III only. The [OM-D E-M1](em1.md) and [OM-D E-M1 Mark II](em1-ii.md) are different cameras.
 - **Check the firmware.** The mods below start from official firmware 1.6. Your camera's settings show its version.
 
-
-<section class="model-panel" markdown="1">
-
-## E-M1 Mark III Mod Builder { #em1-iii-mod-builder }
-
-**mod-builder-1.38**, 20 Dec 2026 · For official firmware 1.6
-{ .release-scope }
-
-Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
-{ .release-warning }
-
-[Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.38)
-
-**What you get**
-
-- **Highlight and Shadow per picture mode.** Each picture mode and art filter keeps its own shadow, midtone and highlight values, which survive a power cycle. The author reports it working on the camera on 2026-12-18. The Diorama filter is left out.
-- **2:1 aspect.** A 2:1 aspect (5184 x 2592) that could be built instead of XPAN 65:24. The release notes report it camera-tested. Removed from the builder in mod-builder-1.34; last offered in 1.33.
-- **Panorama 65:24.** Replaces the 7:6 aspect with 65:24 in the menu, live-view frame, AF areas and raw frame. Worked on the camera (1.5 build). From mod-builder-1.21 it includes the XPAN icons as one option.
-- [17 more features](../projects/em1-iii-mod-builder.md#features)
-
-**How it was tested.** No camera test recorded for this release.
-
-<div class="install-facts" markdown="1">
-
-- **Easiest: download it and follow the steps.** A Windows or macOS computer, a charged battery and an SD card. You download an app and tick the changes you want. The app is unsigned, so your computer will warn you.
-- **Going back to stock.** Build again in the app with no changes ticked, then update the camera from the card the same way. [Steps for going back](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md#install-on-the-camera)
-
-</div>
-
-[Full project details](../projects/em1-iii-mod-builder.md#for-em1-iii)
-
-</section>
 
 <section class="model-panel" markdown="1">
 
@@ -121,6 +89,15 @@ Unofficial, and only for the E-M1 Mark III on 1.6. The changelog describes menu 
 
 </section>
 
+## In development { #in-development }
+
+### E-M1 Mark III Mod Builder { #em1-iii-mod-builder }
+
+A firmware mod builder for the E-M1 Mark III, no longer available.
+
+[Full project details](../projects/em1-iii-mod-builder.md#for-em1-iii)
+
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
@@ -156,7 +133,7 @@ Stock update file OLY_E_139_1600_0000_0000.BIN, the input the E-M1 III mod build
 
 ## Projects and repositories
 
-- [E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md#for-em1-iii) · [Repository or project home](https://github.com/dfeldt91-blip/E-M1-Miii)
+- [E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md#for-em1-iii) · [Repository or project home](https://github.com/dfeldt91-blip)
 - [db firmware / om-c-firmware](../projects/db-firmware.md#for-em1-iii) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
 - [OM-Emu](../projects/om-emu.md#for-em1-iii) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [open-em1m3](../projects/open-em1m3.md#for-em1-iii) · [Repository or project home](https://github.com/Cribug2022/open-em1m3)
@@ -189,6 +166,6 @@ Each address belongs to one exact build and never transfers to another.
 
 - [E-M1 III mod builder guide](../sources/em1m3.builder.md)
 
-[Canonical record](../../records/cameras/em1-iii.yaml) · Last reviewed 21 Nov 2026.
+[Canonical record](../../records/cameras/em1-iii.yaml) · Last reviewed 28 Dec 2026.
 
 </section>

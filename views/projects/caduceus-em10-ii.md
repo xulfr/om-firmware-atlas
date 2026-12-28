@@ -10,13 +10,13 @@
 
 <div class="cta-row" markdown="1">
 
-[Project home](https://github.com/jbierling/Caduceus-EM10II){ .btn .btn-primary }
+[Read the install guide](https://github.com/jbierling/Caduceus-EM10II/blob/main/docs/INSTALL.md){ .btn .btn-primary }
+[Project home](https://github.com/jbierling/Caduceus-EM10II){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/jbierling/Caduceus-EM10II/issues){ .btn .btn-ghost }
-[Install guide](https://github.com/jbierling/Caduceus-EM10II/blob/f7089896cb1034bf0151d6e23a44f07a073dab6e/docs/INSTALL.md){ .btn .btn-ghost }
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [jbierling](https://github.com/jbierling)
+**Type:** mod · **Cameras:** [OM-D E-M10 Mark II](#for-em10-ii) · **Latest release:** [v0.5.4](https://github.com/jbierling/Caduceus-EM10II/releases/tag/v0.5.4), 27 Dec 2026 · **Maintained by** [jbierling](https://github.com/jbierling)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Pre-capture</li><li>Battery percentage and Live Info</li><li>Shutter in Video</li><li>Film looks</li><li>Manual lens list</li><li>Screenshot button</li></ul><p>and 2 more</p></div></div>
@@ -38,10 +38,12 @@ It is a port of Caduceus for the E-M10 Mark IV. Your computer downloads the offi
 
 ### OM-D E-M10 Mark II { #for-em10-ii }
 
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
 **For this camera:** 8 features, including Pre-capture, Battery percentage and Live Info and Shutter in Video.
 { .card-for }
 
-**Get it:** No release for this camera yet.
+**Get it:** [v0.5.4](https://github.com/jbierling/Caduceus-EM10II/releases/tag/v0.5.4), 27 Dec 2026 · [Install guide](https://github.com/jbierling/Caduceus-EM10II/blob/main/docs/INSTALL.md)
 { .card-get }
 
 [Install a mod on this camera](../cameras/em10-ii.md) · [Research and tests](../cameras/em10-ii.md#research)
@@ -60,9 +62,9 @@ As the project describes them. Status is the project's own; linked evidence is w
 **Pre-capture** <span class="pill pill-testing">Testing</span>
 { .feature-head #feature-pre-capture }
 
-Saves up to six photos from just before you press the shutter fully. Needs the H Silent sequence and flash off.
+Saves up to six photos from just before you press the shutter fully. Since 0.5.4 it is a drive mode called Pro Cap instead of a button function.
 
-[OM-D E-M10 Mark II](../cameras/em10-ii.md) · since 0.5.0
+[OM-D E-M10 Mark II](../cameras/em10-ii.md) · since 0.5.1
 { .card-meta }
 
 </div>
@@ -153,9 +155,29 @@ Wide photo formats. Since 0.4.1 the focus point can be moved in them without a r
 
 </div>
 
+## Latest release { #releases }
+
+<div class="release-item" markdown="1">
+
+**[0.5.4](https://github.com/jbierling/Caduceus-EM10II/releases/tag/v0.5.4)** · 27 Dec 2026
+{ .release-head }
+
+- Pre-capture is now a drive mode, Pro Cap, with green arrows on the screen.
+- The button function for pre-capture is gone.
+
+Tested as test builds on one camera. The release files themselves ran only in an emulator.
+{ .release-warning }
+
+OM-D E-M10 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+II+%C2%B7+v0.5.4)
+{ .release-scope }
+
+</div>
+
+[All 4 releases](../releases/caduceus-em10-ii.md)
+
 ## Status and open questions { #research-notes }
 
-Version 0.5.0 (2026-12-25) is experimental and runs on one real camera. Its notes list what was tried there, some of it in earlier test builds: pre-capture, looks in photos, faster glow, battery percentage and Live Info. Much of the rest ran in an emulator only. Update from any version before 0.4.1: those restart when you move the focus point in 65:24 or 21:9 and can show a wrong F-number.
+Version 0.5.4 (2026-12-27) is experimental and runs on one real camera. Its changes were tried there in test builds, while the release files ran only in an emulator. Update from any older version: those before 0.4.1 can restart when you move the focus point in 65:24 or 21:9, and 0.3.0 to 0.5.1 could turn the infrared colour swap back on.
 
 ## Talk and report { #where-to-talk }
 
@@ -172,4 +194,4 @@ Version 0.5.0 (2026-12-25) is experimental and runs on one real camera. Its note
 - [Caduceus for E-M10 Mark II install guide](../sources/cem10ii.install.md)
 - [Caduceus for E-M10 Mark II release notes](../sources/cem10ii.notes.md)
 
-[Canonical record](../../records/projects/caduceus-em10-ii.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/projects/caduceus-em10-ii.yaml) · Last reviewed 28 Dec 2026.

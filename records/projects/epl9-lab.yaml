@@ -8,11 +8,12 @@ records:
   - source.epl9-lab.readme
   - source.epl9-lab.status
   - source.epl9-lab.findings
+  - source.epl9-lab.usb-test
   topics:
   - colour
   - emulation
   - patching
-  last_reviewed: '2026-12-24'
+  last_reviewed: '2026-12-28'
   url: https://github.com/RemeraLl1/epl9-lab
   kind: research
   camera_ids:
@@ -22,8 +23,9 @@ records:
   - project.caduceus-epl9
   - project.caduceus-ep7
   - project.om-emu
-  status_summary: A research build that has not been tested on a camera. The project says there is no approved install guide.
-    The status page is from 2026-11-12 and other branches changed until 2026-11-15.
+  status_summary: Research only, with no approved install guide. A fork by bisen put the Gold and Portra build on a real
+    E-PL9 over USB on 2026-12-22. The menu icons changed, but choosing the looks did not work and live view repeated frames.
+    Going back to stock was still to be done when the report was written.
   tagline: Finding a way to film looks on the PEN E-PL9.
   description:
   - The first experiment turns the two Watercolor Art Filters into looks inspired by Gold 200 and Portra 400. It builds

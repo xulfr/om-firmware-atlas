@@ -4,14 +4,14 @@
 
 Builds and test status for each camera, roadmap, flashing steps and safety notes.
 
-**[Open original source](https://github.com/Ilia/pen-ep-mods/blob/535a3bc523b0373a9c9164514fc831cfa7e85bb5/README.md)**
+**[Open original source](https://github.com/Ilia/pen-ep-mods/blob/485e48cda07df082dffa55034dd3a6bea6d638ab/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `535a3bc523b0373a9c9164514fc831cfa7e85bb5`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `485e48cda07df082dffa55034dd3a6bea6d638ab`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/pen-ep-mods.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/sources/pen-ep-mods.yaml) · Last reviewed 28 Dec 2026.

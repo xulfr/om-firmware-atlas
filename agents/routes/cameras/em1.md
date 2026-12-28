@@ -8,7 +8,7 @@ Exact ID: `camera.em1`. Codes: E109. [Human status view](../../../views/cameras/
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1.yaml](../../../records/cameras/em1.yaml) | Identity and aliases | 558 | ~140 |
+| [em1.yaml](../../../records/cameras/em1.yaml) | Identity and aliases | 591 | ~148 |
 | [em1-4600.yaml](../../../records/firmware/em1/em1-4600.yaml) | OM-D E-M1 firmware 4.6 | 539 | ~135 |
 
 ## Existing project homes
@@ -16,5 +16,6 @@ Exact ID: `camera.em1`. Codes: E109. [Human status view](../../../views/cameras/
 - [E-M1 Panasonic Dual I.S.](../projects/em1-dual-is.md): Lets the original E-M1 on 4.6 use its body stabiliser together with a Panasonic lens stabiliser.
 - [em1-fwmod](../projects/em1-fwmod.md): Small patches for the original E-M1 on 4.6 that you choose one by one, with a test log for each.
 - [E-M1 Capture (omcap)](../projects/omcap.md): Controls the original E-M1 from a computer browser over Wi-Fi or USB, on stock firmware.
+- [E-M1 calibration dump](../projects/em1-calibration-dump.md): Research into saving the factory calibration of an original E-M1 to the card.
 
 Then choose the [task topic](../topics/index.md). Read exact upstream sections only as needed. Do not transfer test results between models or packages.

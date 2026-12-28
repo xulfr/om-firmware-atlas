@@ -1,6 +1,33 @@
 schema_version: 1
 records:
 - type: release
+  id: release.epm2mod.v2026.12.27-rc.2
+  project_id: project.epm2mod
+  tag: v2026.12.27-rc.2
+  title: EPM2Mod 2026.12.27 rc.2 (test version)
+  date: '2026-12-27'
+  prerelease: true
+  camera_ids:
+  - camera.epm2
+  highlights:
+  - Fixes the Mac webcam part being replaced on update.
+  warning: A test version. Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk.
+  source_ref: source.epm2.guide-webcam
+- type: release
+  id: release.epm2mod.v2026.12.27-rc.1
+  project_id: project.epm2mod
+  tag: v2026.12.27-rc.1
+  title: EPM2Mod 2026.12.27 rc.1 (test version)
+  date: '2026-12-27'
+  prerelease: true
+  camera_ids:
+  - camera.epm2
+  highlights:
+  - Webcam for a Mac over the USB cable.
+  - Tethered shooting to a folder on a Mac.
+  warning: A test version. Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk.
+  source_ref: source.epm2.guide-webcam
+- type: release
   id: release.epm2mod.v2026.12.11
   project_id: project.epm2mod
   tag: v2026.12.11

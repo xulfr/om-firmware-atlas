@@ -3,11 +3,12 @@ records:
 - type: camera
   id: camera.em1-iii
   title: Olympus OM-D E-M1 Mark III
-  summary: 'E139: one mod builder for firmware 1.6; owner camera reports per mod, no Atlas evidence imported.'
+  summary: 'E139: db firmware lists features for it, checked in simulation only, and an open toolkit is in progress. The older E-M1 Mark III Mod Builder
+    is no longer public.'
   source_refs:
   - source.em1m3.builder
   topics: []
-  last_reviewed: '2026-11-21'
+  last_reviewed: '2026-12-28'
   aliases:
   - E-M1 III
   - E-M1 Mark III

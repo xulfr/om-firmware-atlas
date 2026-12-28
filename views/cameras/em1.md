@@ -111,6 +111,7 @@ Stock update file OLY_E_109_4600_0000_0000.BIN.
 - [E-M1 Panasonic Dual I.S.](../projects/em1-dual-is.md#for-em1) · [Repository or project home](https://github.com/elenhinan/em1-mft-dual-is)
 - [em1-fwmod](../projects/em1-fwmod.md#for-em1) · [Repository or project home](https://github.com/HolmHaensel/em1-fwmod)
 - [E-M1 Capture (omcap)](../projects/omcap.md#for-em1) · [Repository or project home](https://github.com/HolmHaensel/omcap)
+- [E-M1 calibration dump](../projects/em1-calibration-dump.md#for-em1) · [Repository or project home](https://github.com/traragonm/oly-em1mk1)
 
 ## Sources and record
 

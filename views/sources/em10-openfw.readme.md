@@ -4,14 +4,14 @@
 
 State, parts, how to build and run it in the emulator, and the warning not to flash it.
 
-**[Open original source](https://github.com/CoralHymn/EM10-OpenFW/blob/9c70ac5bdd0cdabfef3d2359d3c98897ee938e54/README.md)**
+**[Open original source](https://github.com/CoralHymn/EM10-OpenFW/blob/0c521716f9e9bbc8431de4bc4df8e62a07c2bc43/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `9c70ac5bdd0cdabfef3d2359d3c98897ee938e54`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `0c521716f9e9bbc8431de4bc4df8e62a07c2bc43`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em10-openfw.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/em10-openfw.yaml) · Last reviewed 28 Dec 2026.

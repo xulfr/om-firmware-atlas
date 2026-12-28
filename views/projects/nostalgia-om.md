@@ -16,10 +16,10 @@ A film darkroom inside the OM-3, with a film box and a browser workbench.
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-3](#for-om3), [PEN E-P1](#for-ep1) · **Latest release:** [v0.8.0 (pre-release)](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0), 14 Dec 2026 · **Maintained by** [SengokuCola](https://github.com/SengokuCola)
+**Type:** mod · **Cameras:** [OM-3](#for-om3), [PEN E-P1](#for-ep1), [OM-1](#for-om1) · **Latest release:** [v0.8.0 (pre-release)](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0), 14 Dec 2026 · **Maintained by** [SengokuCola](https://github.com/SengokuCola)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Physical films</li><li>Film box</li><li>Sensor-shift composites</li><li>Date stamp</li><li>LookLab</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Physical films</li><li>Film box</li><li>Sensor-shift composites</li><li>Date stamp</li><li>LookLab</li><li>OM-1 port (fork)</li></ul></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -63,6 +63,20 @@ It began as a fork of Caduceus for OM-3 and builds on its version 0.40.2. The do
 { .card-get }
 
 [Install a mod on this camera](../cameras/ep1.md) · [Research and tests](../cameras/ep1.md#research)
+
+</div>
+
+<div class="model-panel" markdown="1">
+
+### OM-1 { #for-om1 }
+
+**For this camera:** Listed for this camera: OM-1 port (fork) (beta).
+{ .card-for }
+
+**Get it:** No release for this camera yet.
+{ .card-get }
+
+[Install a mod on this camera](../cameras/om1.md) · [Research and tests](../cameras/om1.md#research)
 
 </div>
 
@@ -133,6 +147,18 @@ A browser page and Windows program for making films, previewing RAW files and bu
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**OM-1 port (fork)** <span class="pill pill-beta">Beta</span>
+{ .feature-head #feature-om-1-port-fork }
+
+The film box, live preview, date stamp and physical films on the OM-1 with firmware 1.9, in a fork by BlueRibbonBeer. The author lists these as checked on a real camera. You build it from source, and the guide is in Chinese.
+
+[OM-1](../cameras/om1.md)
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
@@ -156,7 +182,7 @@ OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new
 
 ## Status and open questions { #research-notes }
 
-Version 0.8.0 (2026-12-14) is a pre-release. The OM-3 side is called a beta, and its date stamp was tested only in an emulator. The E-P1 side is an alpha: reading the card and taking photos are still to be confirmed on a camera.
+Version 0.8.0 (2026-12-14) is a pre-release. The OM-3 side is called a beta, and its date stamp was tested only in an emulator. The E-P1 side is an alpha: reading the card and taking photos are still to be confirmed on a camera. A fork by BlueRibbonBeer brings it to the OM-1.
 
 ## Talk and report { #where-to-talk }
 
@@ -171,5 +197,6 @@ Version 0.8.0 (2026-12-14) is a pre-release. The OM-3 side is called a beta, and
 
 - [Nostalgia-OM overview and install](../sources/nostalgia-om.readme.md)
 - [Nostalgia-OM on the PEN E-P1](../sources/nostalgia-om.ep1.md)
+- [Nostalgia-OM for the OM-1](../sources/nostalgia-om.om1.md)
 
-[Canonical record](../../records/projects/nostalgia-om.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/nostalgia-om.yaml) · Last reviewed 28 Dec 2026.

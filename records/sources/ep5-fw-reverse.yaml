@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.thrains0220-byte-ep5-fw-reverse
   path: README.md
-  commit: 70021316a860df608ce4e19b1805e9c4a13690ee
-  last_reviewed: '2026-12-24'
+  commit: 76689b1f0b220dcde70fac9beade8c5e0928f016
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.ep5-fw-reverse.trial
   title: E-P5 first camera trial

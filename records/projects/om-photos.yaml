@@ -1,0 +1,37 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om-photos
+  title: OM Photos
+  summary: A Mac, iPhone and iPad app that imports photos over Wi-Fi or USB-C. In Chinese.
+  source_refs:
+  - source.om-photos.readme
+  topics:
+  - interfaces
+  last_reviewed: '2026-12-28'
+  url: https://github.com/jimmyLC/OM-Photos
+  kind: tool
+  camera_ids:
+  - camera.om3
+  contribution_home: https://github.com/jimmyLC/OM-Photos/issues
+  related_projects:
+  - project.camera-wifi-manager
+  - project.shutterlink
+  status_summary: Version 0.1.0 has been tried with an OM-3 only. The newest commit is from 2026-11-27. The repository names
+    no licence.
+  tagline: Quick photo import for Apple devices.
+  description:
+  - It shows what is on the card and copies the pictures you choose. It needs macOS 27 or iOS 27.
+  - You build it yourself with Xcode. It does not change the camera's firmware.
+  maintainers:
+  - label: jimmyLC
+    url: https://github.com/jimmyLC
+  features:
+  - name: Import over Wi-Fi or USB-C
+    summary: Browse the card and copy pictures to a Mac, iPhone or iPad.
+    camera_ids:
+    - camera.om3
+    status: released
+    themes:
+    - computer
+    source_ref: source.om-photos.readme

@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.em10brew-em10-fw
   path: README
-  commit: beff7074180bcbcec7b0fbcc357d124fb5024f02
-  last_reviewed: '2026-12-26'
+  commit: ba2a65affb7d3d659f300516b8717ee5e590f755
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.em10-fw.notes
   title: em10-fw notes index
@@ -16,8 +16,8 @@ records:
   source_kind: github-file
   repo_id: repo.em10brew-em10-fw
   path: notes/README.md
-  commit: beff7074180bcbcec7b0fbcc357d124fb5024f02
-  last_reviewed: '2026-12-26'
+  commit: ba2a65affb7d3d659f300516b8717ee5e590f755
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.em10-fw.system
   title: em10-fw system notes
@@ -61,8 +61,8 @@ records:
   source_kind: github-file
   repo_id: repo.em10brew-em10brew-github-io
   path: content/before-you-begin.md
-  commit: 0a60268f6153c266481fe827496dfdcb475be865
-  last_reviewed: '2026-12-26'
+  commit: 012af7c283240df0f266c518678567370eded5df
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.em10-fw.recovery
   title: em10brew recovery page
@@ -70,8 +70,8 @@ records:
   source_kind: github-file
   repo_id: repo.em10brew-em10brew-github-io
   path: content/recovery.md
-  commit: 0a60268f6153c266481fe827496dfdcb475be865
-  last_reviewed: '2026-12-26'
+  commit: 012af7c283240df0f266c518678567370eded5df
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.em10-fw.plugin-list
   title: em10brew plugin list
@@ -79,8 +79,8 @@ records:
   source_kind: github-file
   repo_id: repo.em10brew-em10brew-github-io
   path: content/plugins.md
-  commit: 0a60268f6153c266481fe827496dfdcb475be865
-  last_reviewed: '2026-12-26'
+  commit: 012af7c283240df0f266c518678567370eded5df
+  last_reviewed: '2026-12-28'
 - type: source
   id: source.em10-fw.loader
   title: em10-loader overview

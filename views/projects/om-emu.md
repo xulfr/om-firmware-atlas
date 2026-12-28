@@ -12,7 +12,7 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 
 </div>
 
-**Type:** emulator · **Cameras:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M10 Mark IV](#for-em10-iv), [OM-D E-M10 Mark II](#for-em10-ii), [OM-D E-M1 Mark III](#for-em1-iii), [OM-D E-M5 Mark III](#for-em5-iii) · **Maintained by** [flatpanda](https://github.com/flatpanda)
+**Type:** emulator · **Cameras:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M10 Mark IV](#for-em10-iv), [OM-D E-M10 Mark II](#for-em10-ii), [OM-D E-M1 Mark III](#for-em1-iii), [OM-D E-M5 Mark III](#for-em5-iii) · **Latest release:** [v2026.12.27](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.27), 27 Dec 2026 · **Maintained by** [flatpanda](https://github.com/flatpanda)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Browser player</li><li>Patch overlays</li><li>Caduceus release checks</li><li>Scripted sessions and debug API</li><li>Native card file system</li><li>Lens models</li></ul><p>and 5 more</p></div></div>
@@ -293,9 +293,22 @@ A branch by snipsengineering starts the Stylus 1 on 2.004 up to its menus, witho
 
 </div>
 
+## Latest release { #releases }
+
+<div class="release-item" markdown="1">
+
+**[om-emu 2026.12.27](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.27)** · 27 Dec 2026
+{ .release-head }
+
+- An update of the first numbered release.
+
+</div>
+
+[All 2 releases](../releases/om-emu.md)
+
 ## Status and open questions { #research-notes }
 
-These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. On the OM-1, OM-1 Mark II and OM-3 the shutter and record buttons run through the firmware's own shooting tasks, with autofocus scanning, exposure work and the capture still stood in. High Res Shot and focus stacking stop at their merge, and Live ND at its first request. On 2026-12-23 the project added 76 lens models and a server that lets AI tools drive a camera, and the server gained breakpoints and single steps soon after.
+These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. On the OM-1, OM-1 Mark II and OM-3 the shutter and record buttons run through the firmware's own shooting tasks, with autofocus scanning, exposure work and the capture still stood in. High Res Shot, focus stacking, Live ND and Live GND now finish, but the merge is a stand-in for the image processor. The first numbered releases, v2026.12.26 and v2026.12.27, cover 18 bodies.
 
 ## Related work
 
@@ -314,4 +327,4 @@ These cameras are only the Atlas subset. Named stand-ins and harness-driven star
 - [OM-Emu fork by snipsengineering: Stylus 1 start-up](../sources/emu.fork-e111.md)
 - [Film looks for the Stylus 1, emulator only](../sources/emu.fork-e111-films.md)
 
-[Canonical record](../../records/projects/om-emu.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/projects/om-emu.yaml) · Last reviewed 28 Dec 2026.

@@ -66,7 +66,7 @@ Tap to focus, and set mode, shutter speed, aperture, ISO, exposure compensation 
 
 ## Status and open questions { #research-notes }
 
-The author built and measured it with a real Air A01. The newest commit is from 2026-08-25. There is no ready-made file, so you build it yourself.
+The author built and measured it with a real Air A01. The newest release tag is v0.2.0 from 2026-08-25. The Atlas has not checked whether it includes a ready-made file, so expect to build it yourself.
 
 ## Related work
 
@@ -77,4 +77,4 @@ The author built and measured it with a real Air A01. The newest commit is from 
 - [airview overview and build](../sources/airview.readme.md)
 - [Air A01 behaviour notes](../sources/airview.notes.md)
 
-[Canonical record](../../records/projects/airview.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/projects/airview.yaml) · Last reviewed 28 Dec 2026.

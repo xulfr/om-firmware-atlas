@@ -78,7 +78,7 @@ Runs parts of the camera's own update code against a copy of its memory.
 
 ## Status and open questions { #research-notes }
 
-A research build that has not been tested on a camera. The project says there is no approved install guide. The status page is from 2026-11-12 and other branches changed until 2026-11-15.
+Research only, with no approved install guide. A fork by bisen put the Gold and Portra build on a real E-PL9 over USB on 2026-12-22. The menu icons changed, but choosing the looks did not work and live view repeated frames. Going back to stock was still to be done when the report was written.
 
 ## Related work
 
@@ -89,5 +89,6 @@ A research build that has not been tested on a camera. The project says there is
 - [E-PL9 Lab overview](../sources/epl9-lab.readme.md)
 - [E-PL9 Lab status](../sources/epl9-lab.status.md)
 - [E-PL9 1.1 first findings](../sources/epl9-lab.findings.md)
+- [E-PL9 USB update test](../sources/epl9-lab.usb-test.md)
 
-[Canonical record](../../records/projects/epl9-lab.yaml) · Last reviewed 24 Dec 2026.
+[Canonical record](../../records/projects/epl9-lab.yaml) · Last reviewed 28 Dec 2026.

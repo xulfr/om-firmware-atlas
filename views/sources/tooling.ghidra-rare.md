@@ -4,7 +4,7 @@
 
 Alternative SLEIGH specification for MN10300, AM33 and AM33-2 targeting Ghidra 12.1.x–12.2, including setlb loop context and UDF20–35 immediate forms.
 
-**[Open original source](https://github.com/aleph-void/ghidra-mn103-extension/blob/32d7ce4d79dfd4c16c064e48858b2f087f165c4e/GHIDRA-RARE.md)**
+**[Open original source](https://github.com/aleph-void/AV-Ghidra-SLEIGH-Panasonic-MN10300/blob/32d7ce4d79dfd4c16c064e48858b2f087f165c4e/GHIDRA-RARE.md)**
 
 **Kind:** github file. **Locator:** GHIDRA-RARE.md.
 

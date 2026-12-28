@@ -40,7 +40,7 @@ records:
   - patching
   - emulation
   - tooling
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-28'
   url: https://github.com/cfu288/EPM2Mod
   kind: mod
   camera_ids:
@@ -51,7 +51,7 @@ records:
     more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge, focus peaking, Lowest
     S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured as not usable on 2026-12-04.
     The v2026.11.20 release is no longer published. The project calls the firmware unofficial and at the user's own risk.
-    Work since then adds a webcam and tethered shooting for a Mac, which are not in a final release yet.
+    Two test versions of 2026-12-27 add a webcam and tethered shooting for a Mac, which are not in a final release yet.
   related_projects:
   - project.om-emu
   - project.caduceus-ep7
@@ -67,32 +67,30 @@ records:
     firmware_id: firmware.epm2-1600
     url: https://github.com/cfu288/EPM2Mod/blob/main/README.md#install
     effort: easy
-    needs: A Windows, macOS or Linux computer, a charged battery and an SD card. An installer opens in your browser and guides
-      you.
-    going_back: Choose "Olympus original" in the installer, then update the camera from the card the same way. The guide includes
-      a settings reset.
+    needs: A Windows, macOS or Linux computer, a charged battery and an SD card. An installer opens in your browser and
+      guides you.
+    going_back: Choose "Olympus original" in the installer, then update the camera from the card the same way. The guide
+      includes a settings reset.
     going_back_url: https://github.com/cfu288/EPM2Mod/blob/main/docs/user/install.md#restore-original-firmware
     checked_on: '2026-12-23'
   tagline: Film simulations, interval shooting, focus peaking and a level gauge for the PEN E-PM2.
   description:
-  - EPM2Mod is a firmware mod for the Olympus PEN E-PM2 (2012). It loads film
-    simulations such as Portra, Ektachrome and Velvia into the art-filter entries, and adds interval shooting up
-    to 240 frames, a level gauge, focus peaking, a lowest shutter speed for ISO Auto and spot metering at the AF
-    point. In playback, Light Box shows two photos side by side, and ART BKT in RAW Data Edit develops one RAW in
-    several film simulations.
-  - The E-PM2 is two image-processor generations older than the bodies the Caduceus family patches and has no
-    Color Profiles, so nothing carries over by address. The film simulations are fitted to the camera's own adjustable
-    tone and six-axis colour stages from spektrafilm and Spectral Film LUT renders, and a film file on the
-    card is loaded from a Custom Menu row. The camera keeps them, with their names, after power-off and without
-    the card.
-  - The research is unusually explicit about evidence. Every limit is labelled verified, inferred or unknown, each
-    flash is logged before and after, and each build that moves a hook is run through an emulator boot test first.
-    Five builds failed on the camera, and a normal card update recovered each; a recovery from a boot loop has not
-    been recorded on this body. The project says it was made with heavy use of AI assistance.
-  - Not every limit can be lifted. A test build that raised the shutter limit to 1/8000 s was measured on two bodies
-    on 2026-12-04; it gave about 1/13500 s and up to 1.4 stops less light at one edge of the frame than at the other,
-    and the project records 1/8000 s as not usable on this shutter. The same runs found the stock 1/4000 s about a
-    third of a stop short.
+  - EPM2Mod is a firmware mod for the Olympus PEN E-PM2 (2012). It loads film simulations such as Portra, Ektachrome and
+    Velvia into the art-filter entries, and adds interval shooting up to 240 frames, a level gauge, focus peaking, a lowest
+    shutter speed for ISO Auto and spot metering at the AF point. In playback, Light Box shows two photos side by side,
+    and ART BKT in RAW Data Edit develops one RAW in several film simulations.
+  - The E-PM2 is two image-processor generations older than the bodies the Caduceus family patches and has no Color Profiles,
+    so nothing carries over by address. The film simulations are fitted to the camera's own adjustable tone and six-axis
+    colour stages from spektrafilm and Spectral Film LUT renders, and a film file on the card is loaded from a Custom Menu
+    row. The camera keeps them, with their names, after power-off and without the card.
+  - The research is unusually explicit about evidence. Every limit is labelled verified, inferred or unknown, each flash
+    is logged before and after, and each build that moves a hook is run through an emulator boot test first. Five builds
+    failed on the camera, and a normal card update recovered each; a recovery from a boot loop has not been recorded on
+    this body. The project says it was made with heavy use of AI assistance.
+  - Not every limit can be lifted. A test build that raised the shutter limit to 1/8000 s was measured on two bodies on
+    2026-12-04; it gave about 1/13500 s and up to 1.4 stops less light at one edge of the frame than at the other, and the
+    project records 1/8000 s as not usable on this shutter. The same runs found the stock 1/4000 s about a third of a stop
+    short.
   goals:
   - Add Effects on film simulations, and a higher movie bit rate without the 29-minute limit.
   - The other E-PL6 additions, such as a small AF target, and a simple on-camera editor.
@@ -116,110 +114,131 @@ records:
     camera_ids:
     - camera.epm2
     status: released
-    themes: [controls]
+    themes:
+    - controls
     since: v2026.12.11
     source_ref: source.epm2.v20261211
   - name: Film simulations
-    summary: Up to 12 of 32 film simulations in the ART entries, loaded from a card file with Load Looks; kept after
-      power-off. For photos and live view; the photo records the film's name.
-    camera_ids: &id001
+    summary: Up to 12 of 32 film simulations in the ART entries, loaded from a card file with Load Looks; kept after power-off.
+      For photos and live view; the photo records the film's name.
+    camera_ids:
     - camera.epm2
     status: beta
-    themes: [film-looks]
+    themes:
+    - film-looks
     since: v2026.11.20-rc.1
     source_ref: source.epm2.install
     capability_id: capability.epm2-films-look-exif
   - name: Interval shooting
     summary: Time Lapse Settings with up to 240 frames.
-    camera_ids: *id001
+    camera_ids:
+    - camera.epm2
     status: beta
-    themes: [bursts]
+    themes:
+    - bursts
     since: null
     source_ref: source.epm2.install
   - name: Level gauge
-    summary: The firmware's own gauge as an LV-Info view, with calibration and the histogram screen's shooting
-      information. Three data edits, no new code.
-    camera_ids: *id001
+    summary: The firmware's own gauge as an LV-Info view, with calibration and the histogram screen's shooting information.
+      Three data edits, no new code.
+    camera_ids:
+    - camera.epm2
     status: beta
-    themes: [screens]
+    themes:
+    - screens
     since: null
     source_ref: source.epm2.feasibility
   - name: Focus peaking
-    summary: From rc.3, focus peaking stays visible in normal live view in MF with any lens. MF Assist also shows
-      peaking when the focus ring turns. 2026.11.25-rc.1 moves part of it so that cold starts are no longer slow.
-    camera_ids: *id001
+    summary: From rc.3, focus peaking stays visible in normal live view in MF with any lens. MF Assist also shows peaking
+      when the focus ring turns. 2026.11.25-rc.1 moves part of it so that cold starts are no longer slow.
+    camera_ids:
+    - camera.epm2
     status: beta
-    themes: [focus-aids]
+    themes:
+    - focus-aids
     since: v2026.11.20-rc.3
     source_ref: source.epm2.rc3
   - name: Lowest S/S Setting for ISO Auto
     summary: In P and A, the shutter speed at which ISO Auto starts to rise; a copy of the PEN-F 3.1's logic.
-    camera_ids: *id001
-    status: beta
-    themes: [exposure]
-    since: null
-    source_ref: source.epm2.feasibility
-  - name: Spot metering at the AF point
-    summary: Custom Menu E › Spot Metering moves Spot, Spot Hilight and Spot Shadow metering to a touched point or
-      the selected AF target, as on the E-M5 II. Off by default; faces are ignored.
     camera_ids:
     - camera.epm2
     status: beta
-    themes: [exposure]
+    themes:
+    - exposure
+    since: null
+    source_ref: source.epm2.feasibility
+  - name: Spot metering at the AF point
+    summary: Custom Menu E › Spot Metering moves Spot, Spot Hilight and Spot Shadow metering to a touched point or the selected
+      AF target, as on the E-M5 II. Off by default; faces are ignored.
+    camera_ids:
+    - camera.epm2
+    status: beta
+    themes:
+    - exposure
     since: v2026.11.25-rc.1
     source_ref: source.epm2.v20261125-rc1
   - name: Light Box
-    summary: Shows two photos side by side in playback, as one switch in the ▶ Info list as on the E-M10 and later
-      bodies; the control dial zooms one step per click. The display code was already in the firmware.
-    camera_ids: *id001
+    summary: Shows two photos side by side in playback, as one switch in the ▶ Info list as on the E-M10 and later bodies;
+      the control dial zooms one step per click. The display code was already in the firmware.
+    camera_ids:
+    - camera.epm2
     status: beta
-    themes: [screens]
+    themes:
+    - screens
     since: null
     source_ref: source.epm2.feasibility
   - name: ART BKT in RAW Data Edit
-    summary: A fifth RAW Data Edit row develops one RAW once per film simulation ticked in ART BKT, each JPEG with its
-      film's name. Not camera-tested with keys or power-off during the run, or a full card.
-    camera_ids: *id001
+    summary: A fifth RAW Data Edit row develops one RAW once per film simulation ticked in ART BKT, each JPEG with its film's
+      name. Not camera-tested with keys or power-off during the run, or a full card.
+    camera_ids:
+    - camera.epm2
     status: beta
-    themes: [film-looks]
+    themes:
+    - film-looks
     since: null
     source_ref: source.epm2.feasibility
   - name: Disable IBIS
-    summary: An installer option for bodies with a broken image stabilizer (the IS icon blinks), which turns the
-      stabilizer off at start; the project's survey says it was camera-tested on a body with a broken stabilizer.
-    camera_ids: *id001
+    summary: An installer option for bodies with a broken image stabilizer (the IS icon blinks), which turns the stabilizer
+      off at start; the project's survey says it was camera-tested on a body with a broken stabilizer.
+    camera_ids:
+    - camera.epm2
     status: beta
     since: null
     source_ref: source.epm2.model-matrix
   - name: Snap focus (Preset MF)
-    summary: Fn drives the lens to a preset focus distance so you can shoot without waiting for AF. Released in
-      v2026.12.11; the README says it works with the five Olympus M.Zuiko lenses tested so far and not with Panasonic
-      Lumix lenses.
-    camera_ids: *id001
+    summary: Fn drives the lens to a preset focus distance so you can shoot without waiting for AF. Released in v2026.12.11;
+      the README says it works with the five Olympus M.Zuiko lenses tested so far and not with Panasonic Lumix lenses.
+    camera_ids:
+    - camera.epm2
     status: released
-    themes: [focus-aids, controls]
+    themes:
+    - focus-aids
+    - controls
     since: v2026.12.11
     source_ref: source.epm2.readme
   - name: Debug Log
     summary: A Custom Menu J row, Off by default, that writes EPM2LOG.BIN to the card for developers.
-    camera_ids: *id001
+    camera_ids:
+    - camera.epm2
     status: beta
     since: null
     source_ref: source.epm2.install
   - name: Webcam for Mac
-    status: in-development
+    status: testing
     summary: Streams 1920 x 1080 live view at 30 frames a second to video apps on a Mac over USB, with its own menu bar
-      app. The build passed its camera test on 2026-12-15 but is not in a final release yet.
+      app. In a test version.
     camera_ids:
     - camera.epm2
     source_ref: source.epm2.guide-webcam
     themes:
     - computer
+    since: v2026.12.27-rc.1
   - name: Tethered shooting for Mac
-    status: in-development
-    summary: Sends each photo over the USB cable to a folder on a Mac as you shoot. Newer than the v2026.12.11 release.
+    status: testing
+    summary: Sends each photo over the USB cable to a folder on a Mac as you shoot. In a test version.
     camera_ids:
     - camera.epm2
     source_ref: source.epm2.guide-tethered
     themes:
     - computer
+    since: v2026.12.27-rc.1

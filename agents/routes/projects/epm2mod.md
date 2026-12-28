@@ -4,12 +4,12 @@
 
 Firmware mod for the 2012 PEN E-PM2 with film simulations, interval shooting, level gauge and focus peaking.
 
-[Contribution home](https://github.com/cfu288/EPM2Mod/issues). The latest final release is v2026.12.11, which its notes call the camera-tested build. It adds Mysets on Fn and the top menu, snap focus (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix lenses), three more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge, focus peaking, Lowest S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured as not usable on 2026-12-04. The v2026.11.20 release is no longer published. The project calls the firmware unofficial and at the user's own risk. Work since then adds a webcam and tethered shooting for a Mac, which are not in a final release yet.
+[Contribution home](https://github.com/cfu288/EPM2Mod/issues). The latest final release is v2026.12.11, which its notes call the camera-tested build. It adds Mysets on Fn and the top menu, snap focus (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix lenses), three more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge, focus peaking, Lowest S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured as not usable on 2026-12-04. The v2026.11.20 release is no longer published. The project calls the firmware unofficial and at the user's own risk. Two test versions of 2026-12-27 add a webcam and tethered shooting for a Mac, which are not in a final release yet.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [epm2mod.yaml](../../../records/projects/epm2mod.yaml) | Project scope, related work and contribution destination | 10,468 | ~2,617 |
-| [epm2mod.yaml](../../../records/releases/epm2mod.yaml) | Releases, newest first, with install details and warnings | 8,050 | ~2,013 |
+| [epm2mod.yaml](../../../records/projects/epm2mod.yaml) | Project scope, related work and contribution destination | 10,568 | ~2,642 |
+| [epm2mod.yaml](../../../records/releases/epm2mod.yaml) | Releases, newest first, with install details and warnings | 8,945 | ~2,237 |
 | [epm2mod.yaml](../../../records/sources/epm2mod.yaml) | Find the relevant source/observation ID; use bounded reads | 14,135 | ~3,534 |
 | [epm2mod.yaml](../../../records/evidence/epm2mod.yaml) | Find the relevant source/observation ID; use bounded reads | 8,660 | ~2,165 |
 

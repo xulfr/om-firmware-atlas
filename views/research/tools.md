@@ -96,6 +96,20 @@ Research
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="PEN-F" markdown="1">
+
+[PEN-F Snap Focus](../projects/pen-f-snap-focus.md){ .card-title }
+
+A preset focus distance for quick shots on the PEN-F.
+
+For: PEN-F
+{ .card-cameras }
+
+Research
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="PEN-F|OM-5|PEN E-P7|OM-3" markdown="1">
 
 [Olympus firmware research](../projects/oly-fw-analysis.md){ .card-title }
@@ -130,7 +144,7 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M10 Mark IV, OM-D E-M10 Mark II, OM-D E-M1 Mark III, OM-D E-M5 Mark III
 { .card-cameras }
 
-Emulator
+Latest: v2026.12.27, 27 Dec 2026
 { .card-meta }
 
 </div>
@@ -239,7 +253,7 @@ An open firmware experiment for the original OM-D E-M10, on a computer only.
 For: OM-D E-M10 (Mark I)
 { .card-cameras }
 
-Latest: v0.0.1-dev (pre-release), 20 Dec 2026
+Latest: v0.1.0-dev (pre-release), 28 Dec 2026
 { .card-meta }
 
 </div>
@@ -307,6 +321,34 @@ Research
 Reference documents for the inside of the original OM-D E-M10.
 
 For: OM-D E-M10 (Mark I)
+{ .card-cameras }
+
+Research
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-D E-M10 Mark II" markdown="1">
+
+[E-M10 II Look Lab](../projects/em10ii-look-lab.md){ .card-title }
+
+Film looks with a drawn film can for each one.
+
+For: OM-D E-M10 Mark II
+{ .card-cameras }
+
+Research
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-D E-M1" markdown="1">
+
+[E-M1 calibration dump](../projects/em1-calibration-dump.md){ .card-title }
+
+A backup of the settings each camera gets at the factory.
+
+For: OM-D E-M1
 { .card-cameras }
 
 Research

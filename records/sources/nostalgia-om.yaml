@@ -18,3 +18,12 @@ records:
   path: docs/EP1.md
   commit: 8ca4f8fd5d1c4d9b8bf6ff8217676509b5bc8083
   last_reviewed: '2026-12-23'
+- type: source
+  id: source.nostalgia-om.om1
+  title: Nostalgia-OM for the OM-1
+  summary: What works on the OM-1, how to build and install it, in Chinese.
+  source_kind: github-file
+  repo_id: repo.blueribbonbeer-nostalgia-om1
+  path: docs/OM1.md
+  commit: 1c0520b8d240e1fe95733ad24d9e9257ab709053
+  last_reviewed: '2026-12-28'

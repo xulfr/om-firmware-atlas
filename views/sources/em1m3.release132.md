@@ -4,7 +4,7 @@
 
 A new builder user interface with no new mods; the README adds uploading a photo to shape the two custom tone curves.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.32)**
+No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.32`.
 
 **Kind:** github release. **Locator:** release notes.
 

@@ -1,0 +1,39 @@
+schema_version: 1
+records:
+- type: project
+  id: project.em10ii-look-lab
+  title: E-M10 II Look Lab
+  summary: A plugin with film looks and film can pictures for the E-M10 Mark II, still in development.
+  source_refs:
+  - source.em10ii-look-lab.readme
+  topics:
+  - patching
+  - colour
+  last_reviewed: '2026-12-28'
+  url: https://github.com/LoopLin/em10ii-look-lab
+  kind: research
+  camera_ids:
+  - camera.em10-ii
+  contribution_home: https://github.com/LoopLin/em10ii-look-lab/issues
+  related_projects:
+  - project.fenykl
+  - project.fenykl-film-recipes
+  status_summary: In development, with nothing to download. The combined version 0.4.0 has not run on a camera yet. The
+    newest commit is from 2026-12-18.
+  tagline: Film looks with a drawn film can for each one.
+  description:
+  - A plugin for the fenykl loader with eleven film looks. Each look has a picture of a film can and a suggested ISO.
+  - The project is written in Chinese.
+  maintainers:
+  - label: LoopLin
+    url: https://github.com/LoopLin
+  features:
+  - name: Eleven film looks
+    summary: Looks you choose from a list with drawn film cans.
+    camera_ids:
+    - camera.em10-ii
+    status: in-development
+    themes:
+    - film-looks
+    - card-loaded
+    source_ref: source.em10ii-look-lab.readme

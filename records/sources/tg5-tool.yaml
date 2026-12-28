@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.tg5-tool.readme
+  title: TG-5 tool guide
+  summary: Install, USB and Wi-Fi use, and test results.
+  source_kind: github-file
+  repo_id: repo.elwimen-olympus-tg5-tool
+  path: README.md
+  commit: 085d6ec30b69c06a92c7d8ec8c716fdbd35afd4d
+  last_reviewed: '2026-12-28'

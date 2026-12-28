@@ -143,6 +143,8 @@ Nothing to install from here. It is a fork where fixes are tried on an OM-3 befo
 These run on your phone, computer or another device. They do not replace the camera's firmware.
 
 - **[OM-3 Recipe Studio](../projects/om3-recipe-studio.md#for-om3).** A Windows program for making and sharing OM-3 colour and monochrome recipes on official firmware. Closed source.
+- **[OM-3 Recipes Tool](../projects/om3-recipes-tool.md#for-om3).** An Android app that writes film recipes to the OM-3 over Wi-Fi. In Chinese.
+- **[OM Photos](../projects/om-photos.md#for-om3).** A Mac, iPhone and iPad app that imports photos over Wi-Fi or USB-C. In Chinese.
 
 ## Going back, and getting help { #help }
 
@@ -225,6 +227,8 @@ Several official filenames appear upstream; advertised version alone is not byte
 - [OM-3 Minigames](../projects/om3-minigame.md#for-om3) · [Repository or project home](https://github.com/WaltNara/om3-minigame)
 - [OM-3 autofocus profiles](../projects/om3-af-profiles.md#for-om3) · [Repository or project home](https://github.com/tsmkirby/oly_fw_analysis)
 - [OM-3 Recipe Studio](../projects/om3-recipe-studio.md#for-om3) · [Repository or project home](https://github.com/roxsoulee/OM3-Recipe-Studio)
+- [OM-3 Recipes Tool](../projects/om3-recipes-tool.md#for-om3) · [Repository or project home](https://github.com/vick112200/om3-recipes-tool)
+- [OM Photos](../projects/om-photos.md#for-om3) · [Repository or project home](https://github.com/jimmyLC/OM-Photos)
 
 ## Named addresses { #address-list }
 

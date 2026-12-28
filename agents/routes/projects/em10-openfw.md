@@ -4,12 +4,12 @@
 
 A small open firmware and emulator for the original E-M10. For computers only, not for cameras. In Chinese.
 
-[Contribution home](https://github.com/CoralHymn/EM10-OpenFW/issues). Version 0.0.1-dev (2026-12-20) starts, passes its self-test and handles a timer in the emulator. The camera demo is in development for 0.0.2.
+[Contribution home](https://github.com/CoralHymn/EM10-OpenFW/issues). Version 0.1.0-dev is an emulator-only development build. It saves a captured picture to a simulated card. The drivers for real camera hardware are blocked on purpose, so it is not for use on a camera.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em10-openfw.yaml](../../../records/projects/em10-openfw.yaml) | Project scope, related work and contribution destination | 1,654 | ~414 |
-| [em10-openfw.yaml](../../../records/releases/em10-openfw.yaml) | Releases, newest first, with install details and warnings | 351 | ~88 |
+| [em10-openfw.yaml](../../../records/projects/em10-openfw.yaml) | Project scope, related work and contribution destination | 1,713 | ~429 |
+| [em10-openfw.yaml](../../../records/releases/em10-openfw.yaml) | Releases, newest first, with install details and warnings | 1,010 | ~253 |
 | [em10-openfw.yaml](../../../records/sources/em10-openfw.yaml) | Find the relevant source/observation ID; use bounded reads | 695 | ~174 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

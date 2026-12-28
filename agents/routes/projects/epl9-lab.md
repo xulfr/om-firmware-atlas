@@ -4,11 +4,11 @@
 
 Film look research for the PEN E-PL9 on 1.1, run in an emulator. Nothing here is ready for a camera.
 
-[Contribution home](https://github.com/RemeraLl1/epl9-lab/issues). A research build that has not been tested on a camera. The project says there is no approved install guide. The status page is from 2026-11-12 and other branches changed until 2026-11-15.
+[Contribution home](https://github.com/RemeraLl1/epl9-lab/issues). Research only, with no approved install guide. A fork by bisen put the Gold and Portra build on a real E-PL9 over USB on 2026-12-22. The menu icons changed, but choosing the looks did not work and live view repeated frames. Going back to stock was still to be done when the report was written.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [epl9-lab.yaml](../../../records/projects/epl9-lab.yaml) | Project scope, related work and contribution destination | 2,016 | ~504 |
-| [epl9-lab.yaml](../../../records/sources/epl9-lab.yaml) | Find the relevant source/observation ID; use bounded reads | 990 | ~248 |
+| [epl9-lab.yaml](../../../records/projects/epl9-lab.yaml) | Project scope, related work and contribution destination | 2,155 | ~539 |
+| [epl9-lab.yaml](../../../records/sources/epl9-lab.yaml) | Find the relevant source/observation ID; use bounded reads | 1,394 | ~349 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

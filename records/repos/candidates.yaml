@@ -49,7 +49,7 @@ records:
   - developers
   likely_cameras:
   - camera.om3
-  next_step: 'Reviewed 2026-12-24: started on 23 December, and its video work has only run in an emulator. Look again when
+  next_step: 'Reviewed 2026-12-28: started on 23 December, and its video work has only run in an emulator. Look again when
     there is a camera result.'
   fork_of:
     full_name: androidfanman/caduceus-om3
@@ -160,7 +160,8 @@ records:
   - owners
   likely_cameras:
   - camera.ep7
-  next_step: 'Reviewed 2026-12-26: one day old. Look again when the firmware change has a camera result.'
+  next_step: 'Reviewed 2026-12-28: the firmware change is still untested. Look again when the firmware change has a camera
+    result.'
   last_commit: '2026-12-26'
   test_claim:
     level: untested
@@ -333,7 +334,7 @@ records:
   audience:
   - owners
   likely_cameras: []
-  next_step: 'Reviewed 2026-12-26: the repository holds a README and no program source, so there is nothing to review.'
+  next_step: 'Reviewed 2026-12-28: version 3.0.0 now has source code, but it is a general viewer for GPS tracks.'
   last_commit: '2026-12-26'
   test_claim:
     level: not-stated
@@ -462,3 +463,214 @@ records:
   test_claim:
     level: not-stated
     basis: No test statement read
+- type: repo
+  id: repo.jakob-zett-olympus-film-recipes-lab
+  full_name: Jakob-zett/olympus-film-recipes-lab
+  listing: declined
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-27'
+    via: GitHub search
+  about: Research behind the listed fenykl film recipes.
+  audience:
+  - developers
+  likely_cameras:
+  - camera.em10-ii
+  next_step: 'Reviewed 2026-12-28: the Atlas lists the finished recipes by the same author instead.'
+  last_commit: '2026-11-26'
+  test_claim:
+    level: not-stated
+    basis: Not recorded in this review
+- type: repo
+  id: repo.alanrockefeller-stackcopy
+  full_name: AlanRockefeller/stackcopy
+  listing: declined
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-27'
+    via: GitHub search
+  about: Sorts focus stacking pictures on a computer.
+  audience:
+  - owners
+  likely_cameras: []
+  next_step: 'Reviewed 2026-12-28: it works on photo files, not on the camera.'
+  last_commit: '2026-11-25'
+  test_claim:
+    level: not-stated
+    basis: Not recorded in this review
+- type: repo
+  id: repo.unsungimg-om-hr-label
+  full_name: unsungIMG/om-hr-label
+  listing: declined
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-27'
+    via: GitHub search
+  about: Labels High Res photos on a computer.
+  audience:
+  - owners
+  likely_cameras: []
+  next_step: 'Reviewed 2026-12-28: it works on photo files, not on the camera.'
+  last_commit: '2026-05-25'
+  test_claim:
+    level: not-stated
+    basis: Not recorded in this review
+- type: repo
+  id: repo.g-lost-om-e300-profile
+  full_name: G-lost/om_e300_profile
+  listing: declined
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-27'
+    via: GitHub search
+  about: A Lightroom colour profile for the E-300.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.e300
+  next_step: 'Reviewed 2026-12-28: a Lightroom profile does not involve the camera or its firmware.'
+  last_commit: '2026-12-23'
+  test_claim:
+    level: not-stated
+    basis: Not recorded in this review
+- type: repo
+  id: repo.joseluu-serveur-olympus
+  full_name: joseluu/serveur-olympus
+  listing: declined
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-27'
+    via: GitHub search
+  about: A photo booth server for an E-M10 Mark II. In French.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.em10-ii
+  next_step: 'Reviewed 2026-12-28: it is made for one photo booth.'
+  last_commit: '2026-07-22'
+  test_claim:
+    level: not-stated
+    basis: Not recorded in this review
+- type: repo
+  id: repo.roykittrell-timelapser
+  full_name: RoyKittrell/Timelapser
+  listing: declined
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-27'
+    via: GitHub search
+  about: A Raspberry Pi time-lapse rig with an E-M5 Mark III.
+  audience:
+  - owners
+  likely_cameras:
+  - camera.em5-iii
+  next_step: 'Reviewed 2026-12-28: it is made for one person''s rig.'
+  last_commit: '2026-11-08'
+  test_claim:
+    level: not-stated
+    basis: Not recorded in this review
+- type: repo
+  id: repo.app-laden-omdphoto
+  full_name: app-laden/omdphoto
+  listing: declined
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-27'
+    via: GitHub search
+  about: A new photo transfer app.
+  audience:
+  - owners
+  likely_cameras: []
+  next_step: 'Reviewed 2026-12-28: the author calls it a private project.'
+  last_commit: '2026-12-27'
+  test_claim:
+    level: not-stated
+    basis: Not recorded in this review
+- type: repo
+  id: repo.volticks-suigetsu
+  full_name: volticks/Suigetsu
+  listing: declined
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-27'
+    via: GitHub search
+  about: A student's emulator for the MN103 processor.
+  audience:
+  - developers
+  likely_cameras: []
+  next_step: 'Reviewed 2026-12-28: it is unfinished, and the Atlas lists working emulators.'
+  last_commit: '2025-10-19'
+  test_claim:
+    level: not-stated
+    basis: Not recorded in this review
+- type: repo
+  id: repo.hendi48-mn103-ida
+  full_name: Hendi48/MN103_IDA
+  listing: declined
+  project_ids: []
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-28'
+    basis: No update image among the tracked file names. Release attachments were not opened.
+  found:
+    date: '2026-12-27'
+    via: GitHub search
+  about: A processor module for the MN103 in IDA 7.0.
+  audience:
+  - developers
+  likely_cameras: []
+  next_step: 'Reviewed 2026-12-28: the Atlas already lists Ghidra modules for this processor.'
+  last_commit: '2026-01-15'
+  test_claim:
+    level: not-stated
+    basis: Not recorded in this review

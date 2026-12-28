@@ -8,7 +8,7 @@ Exact ID: `camera.om3`. Codes: E147. [Human status view](../../../views/cameras/
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om3.yaml](../../../records/cameras/om3.yaml) | Identity and aliases | 622 | ~156 |
+| [om3.yaml](../../../records/cameras/om3.yaml) | Identity and aliases | 673 | ~169 |
 | [om3-1100.yaml](../../../records/firmware/om3/om3-1100.yaml) | OM-3 firmware 1.1 | 509 | ~128 |
 
 ## Existing project homes
@@ -23,6 +23,8 @@ Exact ID: `camera.om3`. Codes: E147. [Human status view](../../../views/cameras/
 - [OM-3 Minigames](../projects/om3-minigame.md): Five games, a choice of shutter sounds and a 2x photo enhancer for the OM-3 on 1.1, built on Caduceus for OM-3.
 - [OM-3 autofocus profiles](../projects/om3-af-profiles.md): A design for a separate focus area on the AF-ON button of the OM-3 on 1.1, tested in an emulator only.
 - [OM-3 Recipe Studio](../projects/om3-recipe-studio.md): A Windows program for making and sharing OM-3 colour and monochrome recipes on official firmware. Closed source.
+- [OM-3 Recipes Tool](../projects/om3-recipes-tool.md): An Android app that writes film recipes to the OM-3 over Wi-Fi. In Chinese.
+- [OM Photos](../projects/om-photos.md): A Mac, iPhone and iPad app that imports photos over Wi-Fi or USB-C. In Chinese.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 

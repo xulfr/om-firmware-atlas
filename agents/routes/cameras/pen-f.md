@@ -8,7 +8,7 @@ Exact ID: `camera.pen-f`. Codes: E122. [Human status view](../../../views/camera
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [pen-f.yaml](../../../records/cameras/pen-f.yaml) | Identity and aliases | 612 | ~153 |
+| [pen-f.yaml](../../../records/cameras/pen-f.yaml) | Identity and aliases | 667 | ~167 |
 | [pen-f-3101.yaml](../../../records/firmware/pen-f/pen-f-3101.yaml) | PEN-F firmware 3.1 | 519 | ~130 |
 
 ## Existing project homes
@@ -23,6 +23,8 @@ Exact ID: `camera.pen-f`. Codes: E122. [Human status view](../../../views/camera
 - [olyom ISP bench](../projects/olyom-isp-bench.md): A browser page that shows how the PEN-F and close relatives turn RAW data into a picture, step by step, mainly for sharpening.
 - [Shutterlink](../projects/shutterlink.md): A paid remote control for the PEN-F and other Wi-Fi cameras, for iPhone, Apple Watch and Android.
 - [OM Workspace control](../projects/om-workspace-control.md): Develops ORF files from the command line with OM Workspace on a Mac, and searches for settings that match a look. For developers.
+- [PEN-F Live ND and films](../projects/pen-f-live-nd.md): Live ND, an AF limiter and 19 film looks for the PEN-F, built from source.
+- [PEN-F Snap Focus](../projects/pen-f-snap-focus.md): Research into a full-press snap focus for the PEN-F.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 

@@ -9,6 +9,7 @@ A small open-source Android app that browses, downloads and deletes photos on Wi
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [oly-imageshare.yaml](../../../records/projects/oly-imageshare.yaml) | Project scope, related work and contribution destination | 1,527 | ~382 |
+| [oly-imageshare.yaml](../../../records/releases/oly-imageshare.yaml) | Releases, newest first, with install details and warnings | 388 | ~97 |
 | [oly-imageshare.yaml](../../../records/sources/oly-imageshare.yaml) | Find the relevant source/observation ID; use bounded reads | 668 | ~167 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

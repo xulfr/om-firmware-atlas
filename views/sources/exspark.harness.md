@@ -4,14 +4,14 @@
 
 Emulator behind EXSpark, its supported cameras and limits.
 
-**[Open original source](https://github.com/FamousMaslina/EXS-Harness/blob/2ea7777cd611c22d8b772109a522c12e48fd09c2/README.md)**
+**[Open original source](https://github.com/FamousMaslina/EXS-Harness/blob/2e322278176ee28b8d0a185665971883c8d74272/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `2ea7777cd611c22d8b772109a522c12e48fd09c2`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-24.
+**Revision / release:** `2e322278176ee28b8d0a185665971883c8d74272`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/exspark.yaml) · Last reviewed 24 Dec 2026.
+[Canonical record](../../records/sources/exspark.yaml) · Last reviewed 28 Dec 2026.

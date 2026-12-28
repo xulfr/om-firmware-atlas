@@ -18,10 +18,10 @@ Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color 
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.5.2-rc2 (pre-release)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc2), 24 Dec 2026 · **Maintained by** [hessius](https://github.com/hessius)
+**Type:** mod · **Cameras:** [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.5.2-rc3 (pre-release)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc3), 26 Dec 2026 · **Maintained by** [hessius](https://github.com/hessius)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Lens correction and screenshot buttons</li><li>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li></ul><p>and 12 more</p></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Lens correction and screenshot buttons</li><li>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li></ul><p>and 13 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -48,10 +48,10 @@ The release changes only the main 0x100 component and ships a stock restore file
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 18 features, including Lens correction and screenshot buttons, Film looks in video and XPan 65:24 and 21:9.
+**For this camera:** 19 features, including Lens correction and screenshot buttons, Film looks in video and XPan 65:24 and 21:9.
 { .card-for }
 
-**Get it:** [v0.5.2-rc2 (pre-release)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc2), 24 Dec 2026 · [Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md)
+**Get it:** [v0.5.2-rc3 (pre-release)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc3), 26 Dec 2026 · [Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md)
 { .card-get }
 
 [Install a mod on this camera](../cameras/em10-iv.md) · [Research and tests](../cameras/em10-iv.md#research)
@@ -281,32 +281,44 @@ Version 0.6.0 of a fork by jbierling adds a focus point about half the size, and
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Pre-capture drive modes (fork)** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-pre-capture-drive-modes-fork }
+
+Version 0.8.0 of the fork by jbierling adds Pro CapH and Pro CapL, at about 11 and 5 photos a second, a preset focus mode and a menu page for the AF limiter. The pre-capture modes and preset focus worked on a real camera; the rest was not checked one by one.
+
+[OM-D E-M10 Mark IV](../cameras/em10-iv.md) · since 0.8.0
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
-**[Caduceus for OM-D E-M10 Mark IV v0.5.2-rc2 (test version)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc2)** <span class="pill pill-alpha">Pre-release</span> · 24 Dec 2026
+**[Caduceus for OM-D E-M10 Mark IV v0.5.2-rc3 (test version)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc3)** <span class="pill pill-alpha">Pre-release</span> · 26 Dec 2026
 { .release-head }
 
-- Two new button functions, one that turns lens corrections off and one that saves the screen to the card, from work by jbierling. Both ran in the emulator only here.
-- Fixes for jittery live view with Bloom, a stray photo after closing a menu and the Log button.
-- A main and an experimental build, as in rc1.
+- One build replaces the separate main and experimental ones.
+- Half-pressing the shutter focuses in video, custom modes can be saved from the menu, and all art filter slots are in the quick menu.
+- Screenshots are saved as PNG.
 
-A test version: the notes say the final images have run only in the emulator, and "For everyday use, stay on v0.5.1". Saving a custom mode in the experimental build overwrites two stored ones. With Shutter in Video set to record, a half press does not focus. The installer at this tag still builds v0.5.1.
+A test version: the image has run only in the emulator, and the notes say "For everyday use, stay on v0.5.1". Saving a custom mode overwrites the stored ones. The installer still builds v0.5.1.
 { .release-warning }
 
-OM-D E-M10 Mark IV: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.5.2-rc2)
+OM-D E-M10 Mark IV: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.5.2-rc3)
 { .release-scope }
 
 </div>
 
-[All 9 releases](../releases/caduceus-em10-iv.md)
+[All 10 releases](../releases/caduceus-em10-iv.md)
 
 ## Status and open questions { #research-notes }
 
-v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 file. Its notes report a short camera test on 2026-12-21; the longer video limit past 30 minutes is untested, and the hidden settings and Panasonic aperture ring were checked in an emulator only. v0.4.1 brought the Color Creator looks back after the freezes of earlier versions (#115, #117), and v0.5.0 added looks in video, borders and wide aspects. A test version, v0.5.2-rc2 (2026-12-24), is newer; its notes say its final images ran only in an emulator and advise staying on v0.5.1 for everyday use.
+v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 file. Its notes report a short camera test on 2026-12-21; the longer video limit past 30 minutes is untested, and the hidden settings and Panasonic aperture ring were checked in an emulator only. v0.4.1 brought the Color Creator looks back after the freezes of earlier versions (#115, #117), and v0.5.0 added looks in video, borders and wide aspects. A test version, v0.5.2-rc3 (2026-12-26), is newer; its notes say its image ran only in an emulator and advise staying on v0.5.1 for everyday use.
 
 ## Talk and report { #where-to-talk }
 
@@ -333,5 +345,6 @@ v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 
 - [Caduceus for E-M10 Mark IV v0.5.2-rc1 release notes](../sources/cem10iv.v052rc1.md)
 - [Caduceus for E-M10 Mark IV v0.5.2-rc2 release notes](../sources/cem10iv.v052rc2.md)
 - [Caduceus for E-M10 Mark IV, fork by jbierling](../sources/cem10iv.jbierling-fork.md)
+- [Caduceus for E-M10 Mark IV v0.5.2-rc3 release notes](../sources/cem10iv.v052rc3.md)
 
-[Canonical record](../../records/projects/caduceus-em10-iv.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/projects/caduceus-em10-iv.yaml) · Last reviewed 28 Dec 2026.

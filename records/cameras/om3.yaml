@@ -25,4 +25,6 @@ records:
   - project.om3-minigame
   - project.om3-af-profiles
   - project.om3-recipe-studio
+  - project.om3-recipes-tool
+  - project.om-photos
   coverage: initial-review

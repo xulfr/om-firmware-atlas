@@ -4,7 +4,7 @@
 
 The 20 mods offered by mod-builder-1.24 (2026-11-28), with the owner's camera notes; compared with the mod packs at tags 1.20 to 1.23.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/06b16910117dde3831beead9f12deadd3d6a171a/builder/mods.json)**
+No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/blob/06b16910117dde3831beead9f12deadd3d6a171a/builder/mods.json`.
 
 **Kind:** github file. **Locator:** builder/mods.json at mod-builder-1.24 (mod ids, titles, descriptions and camera notes).
 

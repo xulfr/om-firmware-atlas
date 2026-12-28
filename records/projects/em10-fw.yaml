@@ -25,7 +25,7 @@ records:
   - emulation
   - interfaces
   - patching
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-28'
   url: https://github.com/em10brew/em10-fw
   kind: mod
   camera_ids:
@@ -36,10 +36,10 @@ records:
   - project.om-emu
   - project.ghidra-mn103
   - project.fenykl
-  status_summary: Formerly em10-fw by cmdada, whose old repository is archived. Of the eleven plugins, seven are marked
-    as working on the camera, three have run in the emulator only, and focus bracketing does not work yet. The author brought
-    the camera back from bad updates more than once with the OK button update; overwriting its start-up region cannot be
-    undone.
+  status_summary: Formerly em10-fw by cmdada, whose old repository is archived. The download page now lets you choose from
+    five tweaks and eleven plugins. It marks the plugins that have run in the emulator only, and focus bracketing does not
+    work yet. The author brought the camera back from bad updates more than once with the OK button update; overwriting
+    its start-up region cannot be undone.
   tagline: Plugins for the original OM-D E-M10, loaded from the SD card.
   description:
   - A small loader is added to the firmware once. After that, plugins go on the SD card and get their own page in the Setup

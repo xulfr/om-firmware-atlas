@@ -248,7 +248,7 @@ class AtlasTests(unittest.TestCase):
     def test_feature_page_groups_the_same_feature_across_projects(self):
         page = render(self.catalogue)["views/mods/features.md"]
         section = page.split("{ #focus-stacking }")[1].split("\n## ")[0]
-        for title in ("Caduceus for OM-3", "db firmware", "E-M1 Mark III Mod Builder"):
+        for title in ("Caduceus for OM-3", "db firmware"):
             self.assertIn(title, section)
         self.catalogue.records["project.omkit"]["features"][0]["themes"] = ["no-such-theme"]
         self.assertTrue(any("unknown theme" in e for e in self.catalogue.validate()))
@@ -456,8 +456,8 @@ class AtlasTests(unittest.TestCase):
         self.assertTrue(any("disagree on removed_upstream" in e for e in self.catalogue.validate()))
 
     def test_latest_link_must_open_the_newest_release(self):
-        project = self.catalogue.records["project.em1-iii-mod-builder"]
-        project["links"].append({"label": "Latest release", "url": project["releases"][1]["url"]})
+        project = self.catalogue.records["project.caduceus-em10-ii"]
+        project.setdefault("links", []).append({"label": "Latest release", "url": project["releases"][1]["url"]})
         self.assertTrue(any("not the newest recorded release" in e for e in self.catalogue.validate()))
         project["links"][-1]["url"] = project["releases"][0]["url"]
         self.assertEqual(self.catalogue.validate(), [])

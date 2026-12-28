@@ -4,14 +4,14 @@
 
 Index of the firmware notes, with the tools that go with them.
 
-**[Open original source](https://github.com/em10brew/em10-fw/blob/beff7074180bcbcec7b0fbcc357d124fb5024f02/notes/README.md)**
+**[Open original source](https://github.com/em10brew/em10-fw/blob/ba2a65affb7d3d659f300516b8717ee5e590f755/notes/README.md)**
 
 **Kind:** github file. **Locator:** notes/README.md.
 
-**Revision / release:** `beff7074180bcbcec7b0fbcc357d124fb5024f02`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `ba2a65affb7d3d659f300516b8717ee5e590f755`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em10-fw.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/sources/em10-fw.yaml) · Last reviewed 28 Dec 2026.

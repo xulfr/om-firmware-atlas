@@ -25,4 +25,6 @@ records:
   - project.olyom-isp-bench
   - project.shutterlink
   - project.om-workspace-control
+  - project.pen-f-live-nd
+  - project.pen-f-snap-focus
   coverage: initial-review

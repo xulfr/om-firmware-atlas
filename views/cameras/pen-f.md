@@ -111,6 +111,12 @@ Experimental; recovery from every failure is not guaranteed. Bring saturation va
 
 ## In development { #in-development }
 
+### PEN-F Live ND and films { #pen-f-live-nd }
+
+Live ND on a camera that never had it.
+
+[Full project details](../projects/pen-f-live-nd.md#for-pen-f)
+
 ### PEN-F tone curves and grain { #pen-f-tone-grain }
 
 You would have to build it yourself and there are no install steps, so no guide is linked here.
@@ -186,6 +192,8 @@ The guide specifically targets build 3101, not every file labelled 3.1.
 - [olyom ISP bench](../projects/olyom-isp-bench.md#for-pen-f) · [Repository or project home](https://github.com/SmilingChaosCloud/olyom-isp-bench)
 - [Shutterlink](../projects/shutterlink.md#for-pen-f) · [Repository or project home](https://github.com/Isaacsol211/Pen-F-app)
 - [OM Workspace control](../projects/om-workspace-control.md#for-pen-f) · [Repository or project home](https://github.com/mattb/olympus-color-profiles)
+- [PEN-F Live ND and films](../projects/pen-f-live-nd.md#for-pen-f) · [Repository or project home](https://github.com/kittycatphoto/oly_fw_pen-f)
+- [PEN-F Snap Focus](../projects/pen-f-snap-focus.md#for-pen-f) · [Repository or project home](https://github.com/drojilla/oly_fw_snap_focus)
 
 ## Named addresses { #address-list }
 

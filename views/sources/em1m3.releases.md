@@ -4,7 +4,7 @@
 
 Mac and Windows builder releases through mod-builder-1.38 (2026-12-20). Tags mod-builder-1.29, 1.30, 1.33, 1.34 and 1.36 have no published release.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/releases)**
+No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/releases`.
 
 **Kind:** github release. **Locator:** Release listing read from the daily check of 2026-12-26. Listing read on the release page through mod-builder-1.32 on 2026-12-13.
 

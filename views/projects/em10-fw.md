@@ -178,7 +178,7 @@ OM-D E-M10 (Mark I): [Report your result](https://github.com/xulfr/om-firmware-a
 
 ## Status and open questions { #research-notes }
 
-Formerly em10-fw by cmdada, whose old repository is archived. Of the eleven plugins, seven are marked as working on the camera, three have run in the emulator only, and focus bracketing does not work yet. The author brought the camera back from bad updates more than once with the OK button update; overwriting its start-up region cannot be undone.
+Formerly em10-fw by cmdada, whose old repository is archived. The download page now lets you choose from five tweaks and eleven plugins. It marks the plugins that have run in the emulator only, and focus bracketing does not work yet. The author brought the camera back from bad updates more than once with the OK button update; overwriting its start-up region cannot be undone.
 
 ## Talk and report { #where-to-talk }
 
@@ -206,4 +206,4 @@ Formerly em10-fw by cmdada, whose old repository is archived. Of the eleven plug
 - [em10-toolchain overview](../sources/em10-fw.toolchain.md)
 - [em10-fw with Chinese plugins](../sources/em10-fw.zh.md)
 
-[Canonical record](../../records/projects/em10-fw.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/projects/em10-fw.yaml) · Last reviewed 28 Dec 2026.

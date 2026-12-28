@@ -4,7 +4,7 @@
 
 The builder's 20 mods on the main branch on 2026-12-04, the same as mod-builder-1.26, with the SHA-256 required of stock 1.6 and the owner's camera note per mod where given. The Art Filter stage editor and second long-press of 2026-11-29 left main when it was returned to 1.24.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f/builder/mods.json)**
+No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/blob/cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f/builder/mods.json`.
 
 **Kind:** github file. **Locator:** builder/mods.json: firmware and each mod's title, description and camera fields.
 

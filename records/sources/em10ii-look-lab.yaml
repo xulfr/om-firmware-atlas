@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em10ii-look-lab.readme
+  title: E-M10 II Look Lab overview
+  summary: Looks, plans and test status, in Chinese.
+  source_kind: github-file
+  repo_id: repo.looplin-em10ii-look-lab
+  path: README.md
+  commit: 22d9db90057347c22419c10896bbb634b5c49f3b
+  last_reviewed: '2026-12-28'

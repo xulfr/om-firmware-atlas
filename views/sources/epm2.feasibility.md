@@ -4,14 +4,14 @@
 
 Measured limits, resources, recovery record and what is feasible, each labelled verified, inferred or unknown, with the state of every feature including the webcam and tethered shooting.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/9ae81151aee34920affa320bd098d82456ebe9da/docs/dev/feasibility.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7/docs/dev/feasibility.md)**
 
 **Kind:** github file. **Locator:** docs/dev/feasibility.md.
 
-**Revision / release:** `9ae81151aee34920affa320bd098d82456ebe9da`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 28 Dec 2026.

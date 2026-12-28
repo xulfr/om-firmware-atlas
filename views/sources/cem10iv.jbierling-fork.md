@@ -2,16 +2,16 @@
 
 # Caduceus for E-M10 Mark IV, fork by jbierling
 
-What version 0.6.0 of the fork adds, how to use it and its camera result.
+What version 0.8.0 of the fork adds, how to use it and its camera results.
 
-**[Open original source](https://github.com/jbierling/Caduceus-EM10IV/blob/d0fc27785968e5335214b238a952671814a56003/README.md)**
+**[Open original source](https://github.com/jbierling/Caduceus-EM10IV/blob/d35b5d56be19d49b669383c0d33a003490995cdf/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `d0fc27785968e5335214b238a952671814a56003`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `d35b5d56be19d49b669383c0d33a003490995cdf`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Last reviewed 28 Dec 2026.

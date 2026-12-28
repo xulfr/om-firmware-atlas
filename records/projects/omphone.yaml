@@ -1,0 +1,38 @@
+schema_version: 1
+records:
+- type: project
+  id: project.omphone
+  title: OMPhone
+  summary: An Android app that copies photos from an OM SYSTEM camera as you shoot. In Chinese.
+  source_refs:
+  - source.omphone.readme
+  topics:
+  - interfaces
+  - capture
+  last_reviewed: '2026-12-28'
+  url: https://github.com/Kylehub-Kyle/OMPhone
+  kind: tool
+  camera_ids:
+  - camera.om1
+  contribution_home: https://github.com/Kylehub-Kyle/OMPhone/issues
+  related_projects:
+  - project.om-tether-browser
+  - project.camera-wifi-manager
+  status_summary: Version 1.8 is from 2026-11-17, and the page shows it with an OM-1. There is no ready-made app file, so
+    you build it yourself.
+  tagline: Photos arrive on the phone while you shoot.
+  description:
+  - It connects over Wi-Fi the way the OM Capture computer program does, and downloads new pictures by itself.
+  - It does not change the camera's firmware.
+  maintainers:
+  - label: Kylehub-Kyle
+    url: https://github.com/Kylehub-Kyle
+  features:
+  - name: Automatic download
+    summary: New photos are copied to the phone over Wi-Fi.
+    camera_ids:
+    - camera.om1
+    status: released
+    themes:
+    - computer
+    source_ref: source.omphone.readme
