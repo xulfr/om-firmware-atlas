@@ -1,0 +1,17 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "traragonm/oly-em1mk1",
+ "head": "86ef4c7e5955cfab152e6ffd25377ef9369e8b5e",
+ "head_date": "2026-12-28",
+ "observed_on": "2026-12-28",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.traragonm-oly-em1mk1",
+ "schema_version": 1,
+ "tags": []
+}

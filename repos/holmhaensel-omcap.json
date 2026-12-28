@@ -1,27 +1,33 @@
 {
  "branches": [
-  "ci/main",
-  "claude/project-thread-0fowuw",
-  "claude/project-thread-4qwzve",
+  "claude/project-thread-6619vh",
   "claude/project-thread-6lb5le",
-  "claude/project-thread-78cyae",
-  "claude/project-thread-b0perw",
-  "claude/project-thread-byxuv7",
   "claude/project-thread-e3uraj",
-  "claude/project-thread-hkd7ov",
-  "claude/project-thread-np26zm",
-  "claude/project-thread-x2l4xk",
+  "claude/project-thread-l5bwpv",
+  "claude/project-thread-rt7bzj",
   "figma/capture-interface-redesign",
   "main"
  ],
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "HolmHaensel/omcap",
- "head": "998f929ca70155c77b6773f68e927ced15ea9712",
- "head_date": "2026-12-21",
- "observed_on": "2026-12-27",
+ "head": "c563876e6d79d89c57df1a2f1c8c0a91ffb48033",
+ "head_date": "2026-12-28",
+ "observed_on": "2026-12-28",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-27",
+   "files": [
+    {
+     "digest": "sha256:d6850dc6785ee1666da1979f94df4eebebdaf99b16692f5519293fd43f4e4659",
+     "name": "omcap-0.12.0.zip",
+     "size": 1360995
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.12.0"
+  },
   {
    "date": "2026-12-16",
    "files": [
@@ -225,6 +231,12 @@
  "repo_id": "repo.holmhaensel-omcap",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "09840a403bab79abbfaaa85d78a46769d606f5ab",
+   "date": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "name": "v0.12.0"
+  },
   {
    "commit": "9604293544bb03e16e66e6417a3202660d0e759d",
    "date": "2026-12-16",

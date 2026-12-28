@@ -5,11 +5,17 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "gguram/Olymging_Recipe",
- "head": "78cfcfd722cb11e9f210c3f6d4a8d6213e2d720e",
- "head_date": "2026-12-25",
- "observed_on": "2026-12-27",
+ "head": "6781270a53c1019efd4651275c55879b3908e9cd",
+ "head_date": "2026-12-28",
+ "observed_on": "2026-12-28",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-28",
+   "files": [],
+   "prerelease": false,
+   "tag": "hs3"
+  },
   {
    "date": "2026-12-25",
    "files": [],
@@ -33,6 +39,12 @@
  "repo_id": "repo.gguram-olymging-recipe",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "6781270a53c1019efd4651275c55879b3908e9cd",
+   "date": "2026-12-28",
+   "first_seen": "2026-12-28",
+   "name": "hs3"
+  },
   {
    "commit": "7fb01a441c8739cd3f59464fee2b29b770e054fe",
    "date": "2026-12-25",

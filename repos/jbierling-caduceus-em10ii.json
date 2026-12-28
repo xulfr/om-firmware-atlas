@@ -1,15 +1,22 @@
 {
  "branches": [
+  "claude/project-thread-4kfhaf",
   "main"
  ],
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "jbierling/Caduceus-EM10II",
- "head": "e6b473a23c4e4454e19ce37f2478b5454ee70f88",
- "head_date": "2026-12-26",
- "observed_on": "2026-12-27",
+ "head": "2c173e177859f368139a62111846f239c2ddafa0",
+ "head_date": "2026-12-27",
+ "observed_on": "2026-12-28",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-27",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.5.4"
+  },
   {
    "date": "2026-12-26",
    "files": [],
@@ -27,6 +34,12 @@
  "repo_id": "repo.jbierling-caduceus-em10ii",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "2c173e177859f368139a62111846f239c2ddafa0",
+   "date": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "name": "v0.5.4"
+  },
   {
    "commit": "e6b473a23c4e4454e19ce37f2478b5454ee70f88",
    "date": "2026-12-26",

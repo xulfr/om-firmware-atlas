@@ -6,10 +6,10 @@
  ],
  "firmware_downloads": [],
  "firmware_files": [],
- "full_name": "aleph-void/ghidra-mn103-extension",
+ "full_name": "aleph-void/AV-Ghidra-SLEIGH-Panasonic-MN10300",
  "head": "32d7ce4d79dfd4c16c064e48858b2f087f165c4e",
  "head_date": "2026-10-26",
- "observed_on": "2026-12-27",
+ "observed_on": "2026-12-28",
  "reachable": true,
  "releases": [
   {

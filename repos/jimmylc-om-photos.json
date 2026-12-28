@@ -1,0 +1,42 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "jimmyLC/OM-Photos",
+ "head": "180b68fbf87888fbafe0427bea45ea34b078f7c7",
+ "head_date": "2026-11-27",
+ "observed_on": "2026-12-28",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-11-26",
+   "files": [
+    {
+     "digest": "sha256:deb7235c22b81eb2b7a60143d77d155d63a350bdf30bce21615acf0946fc883c",
+     "name": "OM-Photos-0.1.0.dmg",
+     "size": 2835337
+    },
+    {
+     "digest": "sha256:deb7235c22b81eb2b7a60143d77d155d63a350bdf30bce21615acf0946fc883c",
+     "name": "OM-Photos.dmg",
+     "size": 2835337
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.1.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.jimmylc-om-photos",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "9ee7fb429c4692f05b28320c5ba6943d27ef194e",
+   "date": "2026-11-26",
+   "first_seen": "2026-12-28",
+   "name": "v0.1.0"
+  }
+ ]
+}

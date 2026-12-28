@@ -66,11 +66,45 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "cfu288/EPM2Mod",
- "head": "67bde9408431edc538a374e82871b1ff97285406",
- "head_date": "2026-12-27",
- "observed_on": "2026-12-27",
+ "head": "df98972265ebeb4d5015803a64b42b77d9bf55cf",
+ "head_date": "2026-12-28",
+ "observed_on": "2026-12-28",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-28",
+   "files": [
+    {
+     "digest": "sha256:e54f0a0b24962dcf304e19c1ecf76a36665741fa5821be5bbecca8679bb31a2d",
+     "name": "EPM2Mod-2026.12.28-rc.1.dmg",
+     "size": 2016129
+    },
+    {
+     "digest": "sha256:100b1cb7e15bbcf6ae3525cec4f77f4e05a649b36e8506d458aafab0c693c51e",
+     "name": "EPM2Mod-2026.12.28-rc.1.zip",
+     "size": 1099677
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.12.28-rc.1"
+  },
+  {
+   "date": "2026-12-27",
+   "files": [
+    {
+     "digest": "sha256:e99a2ea57c638781f2df251a0efbad06bcc366c455d3aca14e4c2c6bc5232c1e",
+     "name": "EPM2Mod-2026.12.27-rc.2.dmg",
+     "size": 2011430
+    },
+    {
+     "digest": "sha256:740885cde27b28510055375618cc453160d248f5d05ad6b40311524c0ac19f37",
+     "name": "EPM2Mod-2026.12.27-rc.2.zip",
+     "size": 1093522
+    }
+   ],
+   "prerelease": true,
+   "tag": "v2026.12.27-rc.2"
+  },
   {
    "date": "2026-12-27",
    "files": [
@@ -422,6 +456,18 @@
  "repo_id": "repo.cfu288-epm2mod",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "ba19bb27c380c0d2adffe61dc94763c706bdd018",
+   "date": "2026-12-28",
+   "first_seen": "2026-12-28",
+   "name": "v2026.12.28-rc.1"
+  },
+  {
+   "commit": "c9fed328ef4bbf465d0519416e297c04fb423764",
+   "date": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "name": "v2026.12.27-rc.2"
+  },
   {
    "commit": "57650d937406a76e8eefd79a5372b81320714089",
    "date": "2026-12-27",

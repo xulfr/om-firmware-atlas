@@ -1,0 +1,17 @@
+{
+ "branches": [
+  "master"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "Elwimen/olympus-tg5-tool",
+ "head": "085d6ec30b69c06a92c7d8ec8c716fdbd35afd4d",
+ "head_date": "2025-11-20",
+ "observed_on": "2026-12-28",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.elwimen-olympus-tg5-tool",
+ "schema_version": 1,
+ "tags": []
+}

@@ -1,0 +1,42 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "Olypolybius/EPL1Mod",
+ "head": "43da0887bbd84e90785c257fe4c7db27f73d6a97",
+ "head_date": "2026-12-27",
+ "observed_on": "2026-12-28",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-12-27",
+   "files": [
+    {
+     "digest": "sha256:3ed6c9faafa631781e1cf14bd38cc7144d43ac7dc512ccd411fee9a9234dda32",
+     "name": "EPL1Mod.exe",
+     "size": 7831040
+    },
+    {
+     "digest": "sha256:89cdda437eda8995ba8ed97986b0130da4a5d9ae02b8ae9d069132aefc5fa47c",
+     "name": "EPL1Mod.exe.sha256",
+     "size": 78
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.0.0"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.olypolybius-epl1mod",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "43da0887bbd84e90785c257fe4c7db27f73d6a97",
+   "date": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "name": "v1.0.0"
+  }
+ ]
+}

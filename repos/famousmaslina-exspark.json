@@ -5,11 +5,70 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "FamousMaslina/EXSpark",
- "head": "1a713d24ef5c928f934b84b3c77fcf74454377b1",
- "head_date": "2026-12-27",
- "observed_on": "2026-12-27",
+ "head": "169c432c05c7d11bdda6928406c3a8e93e191f5a",
+ "head_date": "2026-12-28",
+ "observed_on": "2026-12-28",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-28",
+   "files": [
+    {
+     "digest": "sha256:4f27417e7f6c2c7e040cec1bbd0ec3ef6371d3bc7e36249faaba29482538c47c",
+     "name": "CORE.BIN",
+     "size": 60636
+    },
+    {
+     "digest": "sha256:b71b95ae95d643ab755be388038acc7424ec735d0f726c18bff3422182640704",
+     "name": "EXSpark-Core-V1.4.1.zip",
+     "size": 458155
+    },
+    {
+     "digest": "sha256:129a08c3c577e74d145b986dd4f8662272c0dcbc531eecd56962addd39cb2b48",
+     "name": "firmware.bin",
+     "size": 950156
+    }
+   ],
+   "prerelease": false,
+   "tag": "fw-v3.3-core-v1.4.1"
+  },
+  {
+   "date": "2026-12-27",
+   "files": [
+    {
+     "digest": "sha256:3d3ab6bbef2dc72171b7d405a19e0a0393cf66c97024d9bc0ae2775885c48028",
+     "name": "CORE.BIN",
+     "size": 60280
+    },
+    {
+     "digest": "sha256:d1ea10ecef9408347adc6e75cf29aa0ab425693362edf7bd9de4ddcad69165c5",
+     "name": "E0031030.bin",
+     "size": 1769472
+    },
+    {
+     "digest": "sha256:7d6e159b472440b40c70e03044c526a4742431d9988f6148f3a109062d341f89",
+     "name": "EXSpark-C720UZ-USB-V2.0.zip",
+     "size": 21818
+    },
+    {
+     "digest": "sha256:035464eb1cb5f153e7aeab59d534627347f17900ebb79df1833681abb9745ca5",
+     "name": "EXSpark-C720UZ-V2.0-ISO1800-showcase.zip",
+     "size": 3284136
+    },
+    {
+     "digest": "sha256:751f5daa83b4f5871ffec8eb78014cf1fe4195a12016282f3c0ccb31b8c1a221",
+     "name": "EXSpark-Core-V1.4.zip",
+     "size": 457565
+    },
+    {
+     "digest": "sha256:85a0d6c30bea8ef0161cce379e423587436153a2c5cd85b2a440c91e935a8967",
+     "name": "P1010010.JPG",
+     "size": 634744
+    }
+   ],
+   "prerelease": false,
+   "tag": "c720uz-fw-v2.0"
+  },
   {
    "date": "2026-12-27",
    "files": [
@@ -437,6 +496,18 @@
  "repo_id": "repo.famousmaslina-exspark",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "169c432c05c7d11bdda6928406c3a8e93e191f5a",
+   "date": "2026-12-28",
+   "first_seen": "2026-12-28",
+   "name": "fw-v3.3-core-v1.4.1"
+  },
+  {
+   "commit": "5317b9e0e908994d5243afb5cf62dd031b7e6d55",
+   "date": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "name": "c720uz-fw-v2.0"
+  },
   {
    "commit": "1a713d24ef5c928f934b84b3c77fcf74454377b1",
    "date": "2026-12-27",

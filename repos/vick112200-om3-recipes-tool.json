@@ -1,0 +1,91 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "vick112200/om3-recipes-tool",
+ "head": "e1830d78504226a983157108b46c0ab2c7abda85",
+ "head_date": "2026-09-29",
+ "observed_on": "2026-12-28",
+ "reachable": true,
+ "releases": [
+  {
+   "date": "2026-09-29",
+   "files": [
+    {
+     "digest": "sha256:745adab6e0ee7e3f1035d3bdb6c6636d75493766752d32fa0bfe94a10202775d",
+     "name": "om3-recipes-tool-v3.48.apk",
+     "size": 79333513
+    }
+   ],
+   "prerelease": false,
+   "tag": "v3.48"
+  },
+  {
+   "date": "2026-09-29",
+   "files": [
+    {
+     "digest": "sha256:b9f09b031a4b9bc474f33e4e28b9afaea07d700b5dadcca726c2643a27c9ff7d",
+     "name": "om3-recipes-tool-v3.47.apk",
+     "size": 79333513
+    }
+   ],
+   "prerelease": false,
+   "tag": "v3.47"
+  },
+  {
+   "date": "2026-09-29",
+   "files": [
+    {
+     "digest": "sha256:e9e66e0c06517f2c5ffad6c2327fb0eb6bd99324552750423c0f0f0a93c29ad7",
+     "name": "om3-recipes-tool-v3.46.apk",
+     "size": 79333513
+    }
+   ],
+   "prerelease": false,
+   "tag": "v3.46"
+  },
+  {
+   "date": "2026-09-29",
+   "files": [
+    {
+     "digest": "sha256:776975e7b059415c1cb5886eeb4d71d53b73e1c3ab4e838def2437718ef99bd8",
+     "name": "om3-recipes-tool-v3.45.apk",
+     "size": 79333513
+    }
+   ],
+   "prerelease": false,
+   "tag": "v3.45"
+  }
+ ],
+ "releases_read": true,
+ "repo_id": "repo.vick112200-om3-recipes-tool",
+ "schema_version": 1,
+ "tags": [
+  {
+   "commit": "417890b44b54548bc9a541a873cf28b2ea98a8e2",
+   "date": "2026-09-29",
+   "first_seen": "2026-12-28",
+   "name": "v3.48"
+  },
+  {
+   "commit": "417890b44b54548bc9a541a873cf28b2ea98a8e2",
+   "date": "2026-09-29",
+   "first_seen": "2026-12-28",
+   "name": "v3.47"
+  },
+  {
+   "commit": "63753860f2de2d62da82b44248dda5fec44c68b5",
+   "date": "2026-09-29",
+   "first_seen": "2026-12-28",
+   "name": "v3.46"
+  },
+  {
+   "commit": "4814bc01b6b7ba9a8fcc17138e820b8110caedf4",
+   "date": "2026-09-29",
+   "first_seen": "2026-12-28",
+   "name": "v3.45"
+  }
+ ]
+}

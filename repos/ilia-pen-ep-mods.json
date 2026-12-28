@@ -14,7 +14,10 @@
   "board/146",
   "board/147",
   "board/149",
+  "board/151",
   "board/153",
+  "board/154",
+  "board/155",
   "board/156",
   "board/164-flash",
   "board/164-mutation",
@@ -48,9 +51,9 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "Ilia/pen-ep-mods",
- "head": "5524556f37159d97c1515e87247a2f3a8c374e21",
- "head_date": "2026-12-27",
- "observed_on": "2026-12-27",
+ "head": "485e48cda07df082dffa55034dd3a6bea6d638ab",
+ "head_date": "2026-12-28",
+ "observed_on": "2026-12-28",
  "reachable": true,
  "releases": [
   {

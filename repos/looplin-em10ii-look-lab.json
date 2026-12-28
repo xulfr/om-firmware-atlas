@@ -1,0 +1,17 @@
+{
+ "branches": [
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "LoopLin/em10ii-look-lab",
+ "head": "22d9db90057347c22419c10896bbb634b5c49f3b",
+ "head_date": "2026-12-18",
+ "observed_on": "2026-12-28",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.looplin-em10ii-look-lab",
+ "schema_version": 1,
+ "tags": []
+}

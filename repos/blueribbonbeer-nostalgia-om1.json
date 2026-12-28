@@ -1,0 +1,18 @@
+{
+ "branches": [
+  "feat/om1-support",
+  "main"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "BlueRibbonBeer/Nostalgia-OM1",
+ "head": "1c0520b8d240e1fe95733ad24d9e9257ab709053",
+ "head_date": "2026-12-19",
+ "observed_on": "2026-12-28",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.blueribbonbeer-nostalgia-om1",
+ "schema_version": 1,
+ "tags": []
+}

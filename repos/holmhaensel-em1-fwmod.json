@@ -1,10 +1,6 @@
 {
  "branches": [
   "claude/project-thread-0zx2qn",
-  "claude/project-thread-78cyae",
-  "claude/project-thread-nu6aur",
-  "claude/project-thread-qmbcuq",
-  "claude/project-thread-x2l4xk",
   "main"
  ],
  "firmware_downloads": [],
@@ -12,7 +8,7 @@
  "full_name": "HolmHaensel/em1-fwmod",
  "head": "998075a36b50212eca3e36e9401dbc3b60d5b847",
  "head_date": "2026-12-21",
- "observed_on": "2026-12-27",
+ "observed_on": "2026-12-28",
  "reachable": true,
  "releases": [
   {

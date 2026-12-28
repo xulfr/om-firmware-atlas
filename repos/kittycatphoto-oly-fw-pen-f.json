@@ -1,0 +1,20 @@
+{
+ "branches": [
+  "main",
+  "penf-films-v1.1",
+  "penf-films-v1.2",
+  "penf-live-nd-af-limiter"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "kittycatphoto/oly_fw_pen-f",
+ "head": "cf07fb2fda1802abb06a32452e3443de62e747ad",
+ "head_date": "2026-11-14",
+ "observed_on": "2026-12-28",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.kittycatphoto-oly-fw-pen-f",
+ "schema_version": 1,
+ "tags": []
+}

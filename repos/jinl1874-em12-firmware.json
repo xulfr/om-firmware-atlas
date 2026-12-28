@@ -13,9 +13,36 @@
  "full_name": "jinl1874/em12-firmware",
  "head": "e0477dae7985faa4dd91e48459f852f1866e7900",
  "head_date": "2026-12-24",
- "observed_on": "2026-12-27",
+ "observed_on": "2026-12-28",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-28",
+   "files": [
+    {
+     "digest": "sha256:f1e1d8e4850c5d44367a1de44f83b1ef6fd2a09a529c36642d29c76679e14a5c",
+     "name": "D18-Developer.zip",
+     "size": 374800
+    },
+    {
+     "digest": "sha256:fc585bf6d70b67ecb080567860f05b88d59cda6fef9decadeb9d6833a5cc56dc",
+     "name": "E125-D18-TEST.zip",
+     "size": 30211064
+    },
+    {
+     "digest": "sha256:a3461ecd2d089c2d99d71a912a048309b959e593fbbdc9ae4cd995317e9a5cd3",
+     "name": "QLUT-E125-32.zip",
+     "size": 73380
+    },
+    {
+     "digest": "sha256:2ee024a31289eea18a481e24dc45ba8f678a35267ac9a18cf0e5e89433644b44",
+     "name": "SHA256SUMS.txt",
+     "size": 2530
+    }
+   ],
+   "prerelease": true,
+   "tag": "v1.6.1-alpha"
+  },
   {
    "date": "2026-12-22",
    "files": [
@@ -149,6 +176,12 @@
  "repo_id": "repo.jinl1874-em12-firmware",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "e0477dae7985faa4dd91e48459f852f1866e7900",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-28",
+   "name": "v1.6.1-alpha"
+  },
   {
    "commit": "eec0e3267b9c1fa490a57a0e7b8d7f1bfa2d295f",
    "date": "2026-12-22",

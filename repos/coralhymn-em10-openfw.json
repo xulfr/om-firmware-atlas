@@ -5,11 +5,370 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "CoralHymn/EM10-OpenFW",
- "head": "9c70ac5bdd0cdabfef3d2359d3c98897ee938e54",
- "head_date": "2026-12-23",
- "observed_on": "2026-12-27",
+ "head": "0c521716f9e9bbc8431de4bc4df8e62a07c2bc43",
+ "head_date": "2026-12-28",
+ "observed_on": "2026-12-28",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-27",
+   "files": [
+    {
+     "digest": "sha256:fc9b573e6bedc829152d631adc2459d2f6d13374c29034efe4415acad1877d50",
+     "name": "audit.json",
+     "size": 10410
+    },
+    {
+     "digest": "sha256:efdf9714f2a13b1fe2f7a0c44fa04e6ad225759b4cee74b07776538f67a0b4a7",
+     "name": "boot-simulation.json",
+     "size": 551
+    },
+    {
+     "digest": "sha256:d5ad436f281275941a076cb09e8c7b995f313d02e792635ebfcf5ae10658161f",
+     "name": "camera-simulation.json",
+     "size": 3082
+    },
+    {
+     "digest": "sha256:6dc3b7381d57755dec338141a53d1efe143cf369d5add07572f4035a9b4bbb5c",
+     "name": "candidate-candidate.json",
+     "size": 1092
+    },
+    {
+     "digest": "sha256:e24cdd52ed5de4d2083f2879ca27a6add57c5f4c2407af63c3fb56cfc453b9f6",
+     "name": "candidate-payload.efw",
+     "size": 964
+    },
+    {
+     "digest": "sha256:af3dd08e3b531d08eda720ad90b77e26c537cb2c20519537906d475a1d68a265",
+     "name": "candidate-SHA256SUMS",
+     "size": 319
+    },
+    {
+     "digest": "sha256:a551e014839259218545864c774c204c4f2a5f405a9dc408a543df4b7bf6a5ae",
+     "name": "candidate-simulation.json",
+     "size": 975
+    },
+    {
+     "digest": "sha256:15bd786c93ecaad5e1ca93d070b7d75eb20bbe6c6b6486f0118697d25ac0970a",
+     "name": "candidate-WARNING.txt",
+     "size": 34
+    },
+    {
+     "digest": "sha256:569888585857c7ff41044b371a4b09f6624e732f55e2096f1f764376d58e063f",
+     "name": "capabilities.json",
+     "size": 74718
+    },
+    {
+     "digest": "sha256:346b8dd138079c9eb608cccb4e25d0a9b7b55209a7d885a7b9eff6356872efa2",
+     "name": "capabilities.schema.json",
+     "size": 10687
+    },
+    {
+     "digest": "sha256:885669959a997c490044264f44f8eb8ba87831fea93cbf78100d4e689f725ad8",
+     "name": "em10-openfw-0.1.0-dev-source.zip",
+     "size": 248519
+    },
+    {
+     "digest": "sha256:92f0b0de4efbda22b01c78e98324ad012113786981686c9ad431ddc20dffc4fb",
+     "name": "firmware-boot.efw",
+     "size": 1992
+    },
+    {
+     "digest": "sha256:1a6db7c6c9e78738d4ba85e34700b3da9f655edda8fc04be5546dbe06b9b07c9",
+     "name": "firmware-boot.elf",
+     "size": 11192
+    },
+    {
+     "digest": "sha256:93ba6f09d75a40c6b307978478523e7c9aa61004857e3875800fa06afdca6cc6",
+     "name": "firmware-boot.map",
+     "size": 3541
+    },
+    {
+     "digest": "sha256:625cb48cd0c79be640144d6688f4932eaacf2b4e814279ab62c99c5913666787",
+     "name": "firmware-camera.efw",
+     "size": 1780
+    },
+    {
+     "digest": "sha256:73d2de2d1034d0b250df54bd02e4663e8fc04c146d37680a66b934d7273cfefe",
+     "name": "firmware-camera.elf",
+     "size": 11156
+    },
+    {
+     "digest": "sha256:adc8a86e50ff0011ea523eac37a80e8bbb2797e02d771a72d70f751f8d57e127",
+     "name": "firmware-camera.map",
+     "size": 4937
+    },
+    {
+     "digest": "sha256:dd5d7f59fd8a05a4cbe1ee267d7c3a40ccea0cb401ef72ac5662c033187f7455",
+     "name": "firmware-hardware.efw",
+     "size": 7448
+    },
+    {
+     "digest": "sha256:bf4d119cbaabb9f025ff9a6f5a33d929a984397f880d8309c454e938543fc505",
+     "name": "firmware-hardware.elf",
+     "size": 19080
+    },
+    {
+     "digest": "sha256:fe337341ea2e8b306cd62565c97a7293077d1dd504b70713f42b597420df7c06",
+     "name": "firmware-hardware.map",
+     "size": 8587
+    },
+    {
+     "digest": "sha256:f528c8c5fcaec5f8d0313de7b2c6423aef15dfbaf6ab74da6d5c5af1b70edaaf",
+     "name": "firmware-interrupt.efw",
+     "size": 960
+    },
+    {
+     "digest": "sha256:5f25fbbfdec372edd2249f26210a521311bf355724ca7256a15d47a9e76bd1bd",
+     "name": "firmware-interrupt.elf",
+     "size": 10220
+    },
+    {
+     "digest": "sha256:0e1f9c068d877ac24a00da62565c39944e622bd034062121668bb18997a3a6b2",
+     "name": "firmware-interrupt.map",
+     "size": 4529
+    },
+    {
+     "digest": "sha256:0feed6f13c2e353385700f69e369e574a54924c165cfd98b3ba0833ca72cc2dc",
+     "name": "firmware-storage.efw",
+     "size": 16968
+    },
+    {
+     "digest": "sha256:4727eff0a7eb540c97d1b164282cec26f52f1430b49a3793d487508e2fcb0a67",
+     "name": "firmware-storage.elf",
+     "size": 39316
+    },
+    {
+     "digest": "sha256:c4a352389e577403da0f93bc8bd1cdde6aa14ba0cf0648cf79f4e7c595f064bf",
+     "name": "firmware-storage.map",
+     "size": 9563
+    },
+    {
+     "digest": "sha256:e24cdd52ed5de4d2083f2879ca27a6add57c5f4c2407af63c3fb56cfc453b9f6",
+     "name": "firmware.efw",
+     "size": 964
+    },
+    {
+     "digest": "sha256:865ceb4c242acdc683cc571f85ba2be8249331e9e0c0be5a05833cbd42987bc8",
+     "name": "firmware.elf",
+     "size": 10180
+    },
+    {
+     "digest": "sha256:822901d9fe21ebf9c6de97470c663cc6a147fe23c7614ebac07873babe2221ef",
+     "name": "firmware.map",
+     "size": 3580
+    },
+    {
+     "digest": "sha256:f792ddc6ae3ecc808bad9d475464d9661644675cd2fe91614ea9c21d294e902d",
+     "name": "hardware-simulation.json",
+     "size": 1367
+    },
+    {
+     "digest": "sha256:84e55d706621a3a1a93b65172b59c8d364ad4055dc49152fea7e1d7f570fa804",
+     "name": "interrupt-simulation.json",
+     "size": 606
+    },
+    {
+     "digest": "sha256:5c9817c129b98e7bb966bca028c43c19107102ef8e03fe799bffb4354f4ef015",
+     "name": "LICENSE",
+     "size": 11356
+    },
+    {
+     "digest": "sha256:f7d280bba9726209738e10e8ae3fcaa516ffdd981f0f8af1f452aff097814e12",
+     "name": "manifest-boot.json",
+     "size": 460
+    },
+    {
+     "digest": "sha256:018e12316bf438e9271201d22cf3a483f3e147a2460f768d46034881a226e053",
+     "name": "manifest-camera.json",
+     "size": 462
+    },
+    {
+     "digest": "sha256:5d85ec58ef10674348b5df46f4bca2b55992cee514ca9946fb5061fdc459cc15",
+     "name": "manifest-hardware.json",
+     "size": 464
+    },
+    {
+     "digest": "sha256:ce149a0f110442c77129f5f5c279ed3e34d6cf83c96a1b985694d5bf8c2357c0",
+     "name": "manifest-interrupt.json",
+     "size": 464
+    },
+    {
+     "digest": "sha256:1458353b3bfcd01fca2fc14700d198df923cb29ea8ff26dccc7f7b4a61a7c886",
+     "name": "manifest-storage.json",
+     "size": 464
+    },
+    {
+     "digest": "sha256:a960078325c9fb62a42ff8648ad29b7b79f7c92de386f8e1241689220c83df39",
+     "name": "manifest.json",
+     "size": 463
+    },
+    {
+     "digest": "sha256:221dcbd52700b7be64943d87d3faa26d26d49c7fa64664f25f140c4990415b96",
+     "name": "multicore-simulation.json",
+     "size": 1766
+    },
+    {
+     "digest": "sha256:4c0ffa85b7a305ac15378da610c6d8e4cd0d2bf54330252151ec05d697f0c560",
+     "name": "NOTICE",
+     "size": 270
+    },
+    {
+     "digest": "sha256:4cb91595ace150e936e05255067ffe08886abdfecd046f80c5b477a2e9d0c82c",
+     "name": "release-manifest.json",
+     "size": 23351
+    },
+    {
+     "digest": "sha256:f2c248f4782aa857dddfa03b98f32d8502046df318faf607ad9b502c3833bb9c",
+     "name": "RELEASE_NOTES.md",
+     "size": 2826
+    },
+    {
+     "digest": "sha256:5c6a1a3a44b99e857c84f29dfe9ad5e16d22494bde35dc1bf8ab59b6fab469cb",
+     "name": "SHA256SUMS",
+     "size": 3893
+    },
+    {
+     "digest": "sha256:bd8f233e63c38c87aebc37fe95250ceb2270fc8987ee904aff6b7f12a038bc77",
+     "name": "storage-simulation.json",
+     "size": 892
+    },
+    {
+     "digest": "sha256:47115156a514b18dd6ea1df2454eec86d2e25d5a74bef51db4dda57c5fba66c8",
+     "name": "verification-all.json",
+     "size": 7944
+    },
+    {
+     "digest": "sha256:e852a35a94143656d9e5f47fb31cb2df53abebd72e7cbcb6ccbffc85e5aca455",
+     "name": "verification.json",
+     "size": 367
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.1.0-dev"
+  },
+  {
+   "date": "2026-12-27",
+   "files": [
+    {
+     "digest": "sha256:7b277bff953062b3973c9a8be81850172aba70e7fec2cecaf1de22538435dc44",
+     "name": "audit.json",
+     "size": 1309
+    },
+    {
+     "digest": "sha256:22aaf4653c7654423591fac5bc7a62d7be083db1deb6f930fdc96d456549fd75",
+     "name": "camera-simulation.json",
+     "size": 2969
+    },
+    {
+     "digest": "sha256:18c3a7b901aa0b8611d9e7bb56dd87a7391d94e313a209403561511d0505bf08",
+     "name": "em10-openfw-0.0.2-dev-source.zip",
+     "size": 91848
+    },
+    {
+     "digest": "sha256:0f440b8ff39034f46f0e2056e7544ec41e14dfdedc526a86365ef03cdd31fdcc",
+     "name": "firmware-camera.efw",
+     "size": 1392
+    },
+    {
+     "digest": "sha256:e72f73e1d8c92519359362d0211e140a1a3a063f26c16c2da8933b583f5f440c",
+     "name": "firmware-camera.elf",
+     "size": 10520
+    },
+    {
+     "digest": "sha256:8c457181fa997214af3e9e60d5db6d2a7b540484ba881f695be7797c3468c56a",
+     "name": "firmware-camera.map",
+     "size": 4084
+    },
+    {
+     "digest": "sha256:cb7c7da42a594b44e9cde21704fcedd08da49aa6c49d9eebf080c638ef850096",
+     "name": "firmware-interrupt.efw",
+     "size": 576
+    },
+    {
+     "digest": "sha256:e74c313cdeb2925eb004b4b4c670713c333ea6c35c2f235f83ea89fd561eb254",
+     "name": "firmware-interrupt.elf",
+     "size": 9544
+    },
+    {
+     "digest": "sha256:8cf3effdcbdc6cc2000df8540892bbf0de21e0665190c545a03a563e0665db7d",
+     "name": "firmware-interrupt.map",
+     "size": 3730
+    },
+    {
+     "digest": "sha256:bd5559135f49cc3365ba095c010a1fd2a8a2be098512626af83a5fd131c476ef",
+     "name": "firmware.efw",
+     "size": 552
+    },
+    {
+     "digest": "sha256:b351962f83c5bdee32ef31d57ca98013fad530a8255345769dacf72184f2952c",
+     "name": "firmware.elf",
+     "size": 9452
+    },
+    {
+     "digest": "sha256:1d48ab60c20a504ac330a4450ea353c8c20ef602140740ddfceafeb5010b43c0",
+     "name": "firmware.map",
+     "size": 2612
+    },
+    {
+     "digest": "sha256:bfb1a14ffac6f4bd4e9b981d486f2c8dc5b4f5452edd087d1db2d4b5b974d2ae",
+     "name": "interrupt-simulation.json",
+     "size": 606
+    },
+    {
+     "digest": "sha256:5c9817c129b98e7bb966bca028c43c19107102ef8e03fe799bffb4354f4ef015",
+     "name": "LICENSE",
+     "size": 11356
+    },
+    {
+     "digest": "sha256:26165134cd39b5213b9e39689fe9c325d515cd5efcfb6beb6311e5f620497bc5",
+     "name": "manifest-camera.json",
+     "size": 462
+    },
+    {
+     "digest": "sha256:a7f045f626fc82365373c888ea4e0c9920c4909e257d9486ee0447e59822d80e",
+     "name": "manifest-interrupt.json",
+     "size": 464
+    },
+    {
+     "digest": "sha256:e6e80933152609634a38055cdd1da761f4c5ae5c6e51cb65969e9afb922c39ce",
+     "name": "manifest.json",
+     "size": 463
+    },
+    {
+     "digest": "sha256:4c0ffa85b7a305ac15378da610c6d8e4cd0d2bf54330252151ec05d697f0c560",
+     "name": "NOTICE",
+     "size": 270
+    },
+    {
+     "digest": "sha256:30737d832db8caae5bdcf16cdffbe7ebce9a43620640a1ccf8f15ddd375ef5e7",
+     "name": "release-manifest.json",
+     "size": 4221
+    },
+    {
+     "digest": "sha256:17fcff54a4a2760dbe22b49709616265326130e86fccd8f28f744654aed61e72",
+     "name": "RELEASE_NOTES.md",
+     "size": 864
+    },
+    {
+     "digest": "sha256:64b3d942e65b0b707d826fefef00636e733570ef46a10be6f9788645fb93cb48",
+     "name": "SHA256SUMS",
+     "size": 1866
+    },
+    {
+     "digest": "sha256:7abd8290b975ac68ff672f25d866d9183ab46982c37e8e08c23715f73fc492d7",
+     "name": "verification-all.json",
+     "size": 1218
+    },
+    {
+     "digest": "sha256:3ef2834b9f3d300da96376909097823aa0c16ad271c42b5c66929617bfd43652",
+     "name": "verification.json",
+     "size": 367
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.0.2-dev"
+  },
   {
    "date": "2026-12-20",
    "files": [
@@ -82,6 +441,18 @@
  "repo_id": "repo.coralhymn-em10-openfw",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "0c521716f9e9bbc8431de4bc4df8e62a07c2bc43",
+   "date": "2026-12-28",
+   "first_seen": "2026-12-28",
+   "name": "v0.1.0-dev"
+  },
+  {
+   "commit": "65dd19fb9eab82faf85cb4a045fe205d331b0f97",
+   "date": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "name": "v0.0.2-dev"
+  },
   {
    "commit": "eacafa9ded9d60da7297df6cd3e011bef86dcb07",
    "date": "2026-12-20",

@@ -2,7 +2,9 @@
  "branches": [
   "claude/project-thread-1vdzig",
   "claude/project-thread-47q8zl",
+  "claude/project-thread-63qa1v",
   "claude/project-thread-6c80yy",
+  "claude/project-thread-7d8l6g",
   "claude/project-thread-8c3edy",
   "claude/project-thread-8nunui",
   "claude/project-thread-9zhd08",
@@ -100,9 +102,9 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "androidfanman/caduceus-om3",
- "head": "935d72f6c6d666d31b25e31237eb66e98aeb5067",
- "head_date": "2026-12-26",
- "observed_on": "2026-12-27",
+ "head": "21311e1b4d23e0bd95c02999803a35c79d92d7ee",
+ "head_date": "2026-12-27",
+ "observed_on": "2026-12-28",
  "reachable": true,
  "releases": [
   {

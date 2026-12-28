@@ -1,0 +1,19 @@
+{
+ "branches": [
+  "main",
+  "research/focus-engine",
+  "wip/focus-engine"
+ ],
+ "firmware_downloads": [],
+ "firmware_files": [],
+ "full_name": "drojilla/oly_fw_snap_focus",
+ "head": "d565cb664d3bc37f883f844a3a0c9620efe018e4",
+ "head_date": "2026-11-14",
+ "observed_on": "2026-12-28",
+ "reachable": true,
+ "releases": [],
+ "releases_read": true,
+ "repo_id": "repo.drojilla-oly-fw-snap-focus",
+ "schema_version": 1,
+ "tags": []
+}

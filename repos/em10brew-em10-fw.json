@@ -5,9 +5,9 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "em10brew/em10-fw",
- "head": "beff7074180bcbcec7b0fbcc357d124fb5024f02",
- "head_date": "2026-12-24",
- "observed_on": "2026-12-27",
+ "head": "ba2a65affb7d3d659f300516b8717ee5e590f755",
+ "head_date": "2026-12-27",
+ "observed_on": "2026-12-28",
  "reachable": true,
  "releases": [
   {
