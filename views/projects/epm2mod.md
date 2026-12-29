@@ -20,7 +20,7 @@ Film simulations, interval shooting, focus peaking and a level gauge for the PEN
 
 </div>
 
-**Type:** mod · **Cameras:** [PEN E-PM2](#for-epm2) · **Latest release:** [v2026.12.27-rc.2 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.2), 27 Dec 2026 · **Maintained by** [cfu288](https://github.com/cfu288)
+**Type:** mod · **Cameras:** [PEN E-PM2](#for-epm2) · **Latest release:** [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11), 11 Dec 2026 · **Newer test version:** [v2026.12.27-rc.2 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.2), 27 Dec 2026 · **Maintained by** [cfu288](https://github.com/cfu288)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Mysets on Fn and the top menu</li><li>Film simulations</li><li>Interval shooting</li><li>Level gauge</li><li>Focus peaking</li><li>Lowest S/S Setting for ISO Auto</li></ul><p>and 8 more</p></div></div>
@@ -54,7 +54,10 @@ Not every limit can be lifted. A test build that raised the shutter limit to 1/8
 **For this camera:** 14 features, including Mysets on Fn and the top menu, Film simulations and Interval shooting.
 { .card-for }
 
-**Get it:** [v2026.12.27-rc.2 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.2), 27 Dec 2026 · [Install guide](https://github.com/cfu288/EPM2Mod/blob/main/README.md#install)
+**Get it:** [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11), 11 Dec 2026 · [Install guide](https://github.com/cfu288/EPM2Mod/blob/main/README.md#install)
+{ .card-get }
+
+Newer test version: [v2026.12.27-rc.2 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.2), 27 Dec 2026.
 { .card-get }
 
 [Install a mod on this camera](../cameras/epm2.md) · [Research and tests](../cameras/epm2.md#research)
@@ -239,6 +242,27 @@ Sends each photo over the USB cable to a folder on a Mac as you shoot. In a test
 </div>
 
 ## Latest release { #releases }
+
+<div class="release-item" markdown="1">
+
+**[EPM2Mod 2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11)** · 11 Dec 2026
+{ .release-head }
+
+- Mysets on Fn (a toggle) and in place of iAUTO on the top menu (Custom Menu B).
+- Snap focus: Fn drives to a preset focus distance. The notes say it was tested on three Olympus M.Zuiko lenses and accuracy depends on the lens.
+- Film simulations Nostalgic Neg., Classic Neg. and Bleach Bypass, your own .cube LUT, and slot selection that shows the default art filters.
+- Fixes for ART BKT EXIF metadata, the LV Close Up Mode label and SD corruption over USB with Debug Log on; a USB camera shell and on-camera scripts for developers.
+- The notes call it the camera-tested build with the release date put on the Firmware screen, so the released file's checksum differs from the tested build's.
+
+Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk. If the IS icon blinks at power-on the stabilizer is broken; use Disable IBIS in the installer.
+{ .release-warning }
+
+PEN E-PM2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.11)
+{ .release-scope }
+
+</div>
+
+### Newer test version { #test-version }
 
 <div class="release-item" markdown="1">
 

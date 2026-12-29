@@ -299,13 +299,13 @@ def github_repo(url):
 
 
 def project_releases(project, fetcher, cache):
-    """Compare a project's newest upstream release with the newest one recorded in its showcase."""
+    """Compare a project's newest upstream release, and its newest final one, with the releases recorded for it."""
     repo = github_repo(project["url"])
     recorded = [r["tag"] for r in project.get("releases", [])]
     row = dict(id=project["id"], title=project["title"], recorded_latest=recorded[0] if recorded else None)
     if not repo:
         return dict(row, state="not-github")
-    url = f"https://api.github.com/repos/{repo}/releases?per_page=1"
+    url = f"https://api.github.com/repos/{repo}/releases?per_page=100"
     try:
         if url not in cache:
             cache[url] = fetcher(url, json_response=True)
@@ -317,7 +317,12 @@ def project_releases(project, fetcher, cache):
     newest = listing[0]
     row.update(upstream_latest=newest.get("tag_name"), upstream_url=newest.get("html_url"),
                upstream_published=(newest.get("published_at") or "")[:10], upstream_prerelease=bool(newest.get("prerelease")))
-    row["state"] = "releases-current" if newest.get("tag_name") in recorded else "release-not-catalogued"
+    # A test version published after a final release would otherwise hide that release from the queue.
+    final = next((r for r in listing if not r.get("prerelease")), None)
+    row["missing"] = [dict(tag=r.get("tag_name"), url=r.get("html_url"), published=(r.get("published_at") or "")[:10],
+                           prerelease=bool(r.get("prerelease")))
+                      for r in ([newest] if final in (None, newest) else [newest, final]) if r.get("tag_name") not in recorded]
+    row["state"] = "release-not-catalogued" if row["missing"] else "releases-current"
     return row
 
 
@@ -348,16 +353,19 @@ def upstream_notice(catalogue, row, observed):
     for project_id in projects:
         fresh = [r for r in observed["projects"].get(project_id, {}).get("new_releases", []) if r["confirmed"]]
         if fresh:
+            # Upstream order is newest first, so `max` settles a shared date in favour of the later release.
             newest = max(fresh, key=lambda r: r["date"])
-            kind = "test version" if newest["prerelease"] else "release"
-            lines.append(f"> **{catalogue.records[project_id]['title']}** has a newer {kind}, [{newest['tag']}]({newest['url']}) "
-                         f"({newest['date']}). The Atlas has not reviewed it yet.")
+            final = max((r for r in fresh if not r["prerelease"]), key=lambda r: r["date"], default=newest)
+            found = [f"a newer {'test version' if r['prerelease'] else 'release'}, [{r['tag']}]({r['url']}) ({r['date']})"
+                     for r in ([final] if final is newest else [final, newest])]
+            lines.append(f"> **{catalogue.records[project_id]['title']}** has {', and '.join(found)}. "
+                         f"The Atlas has not reviewed {'it' if len(found) == 1 else 'them'} yet.")
     return "\n\n" + "\n>\n".join(lines) + "\n" if lines else ""
 
 
 QUEUE_PROMPT = """Read AGENTS.md and follow agents/start.md in xulfr/om-firmware-atlas, using the freshness job.
 Work through this update queue: for each new release, read its notes and add it to records/releases/ for the project
-(and features, if it adds or changes one); for each changed source, review it and update the records it supports.
+(and features, if it adds or changes one), and never leave out a final release because a newer test version exists; for each changed source, review it and update the records it supports.
 Keep claims attributed and scoped, regenerate, run the checks, tests and build, and open one focused PR.
 Do not approve or merge it."""
 
@@ -372,9 +380,9 @@ def update_queue(report):
              [p for p in report.get("projects", []) if p["state"] == "check-failed"]
     due = [s for s in report["sources"] if s.get("review_due")]
     lines += ["## New releases to add", ""]
-    lines += [f"- [ ] **{p['title']}**: [{p['upstream_latest']}]({p['upstream_url']})"
-              f"{' (pre-release)' if p.get('upstream_prerelease') else ''}, published {p['upstream_published']}. "
-              f"Newest recorded: {p['recorded_latest'] or 'none'}." for p in releases] or ["None."]
+    lines += [f"- [ ] **{p['title']}**: [{r['tag']}]({r['url']})"
+              f"{' (pre-release)' if r['prerelease'] else ''}, published {r['published']}. "
+              f"Newest recorded: {p['recorded_latest'] or 'none'}." for p in releases for r in p["missing"]] or ["None."]
     lines += ["", "## Changed sources to review", ""]
     lines += [f"- [ ] `{s['id']}` ({s['state']}): {s['url']}" for s in changed] or ["None."]
     lines += upstream_queue(report.get("upstream"))

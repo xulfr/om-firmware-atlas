@@ -135,7 +135,7 @@ Each project page is built from its project record. Besides the research fields,
 - a one-line **tagline** and a few paragraphs of **description**, written from the project's own documentation;
 - **goals**, **maintainers** and useful **links** such as an install guide or web tool;
 - **features**, each with the cameras it covers, a status (available, beta, alpha, testing, in development, planned or research) and, where the Atlas holds one, a link to its scoped evidence;
-- **releases**, newest first, with highlights and any warning from the release notes;
+- **releases**, newest first, with highlights and any warning from the release notes. Pages offer the newest final release for a camera and link a newer test version beside it. A test version comes first only when the project has no final release for that camera;
 - **images**, with a caption and credit. Only use images the project's maintainers have agreed to share.
 
 Every feature and release cites a source record. Features are described as the project describes them; the Atlas's own evidence stays separate. The checks reject a feature or release that names a camera the project doesn't cover, releases out of date order, and missing images. Each camera page lists the mods for that camera, installable ones first, then its research. Where what a project offers a camera isn't clear from the features and releases, for example a project listed for one failed test build, an optional **camera note** in the project record says it in a sentence or two.

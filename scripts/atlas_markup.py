@@ -5,7 +5,7 @@ import datetime as dt
 from html import escape
 from urllib.parse import urlencode
 
-from atlas_core import KINDS, link, reference_status, slug
+from atlas_core import KINDS, latest_release, link, newer_test_version, reference_status, slug
 
 
 def view_path(row):
@@ -161,13 +161,6 @@ def is_app(project):
     return project["kind"] == "tool" and bool(topics & {"interfaces", "capture", "colour"}) and not topics & {"platform", "patching", "emulation"}
 
 
-def latest_release(project, camera_id=None):
-    """The newest release still published upstream. Records are validated newest first, including same-day editorial order."""
-    return next((release for release in project.get("releases", [])
-                 if not release.get("removed_upstream")
-                 and (camera_id is None or camera_id in release["camera_ids"])), None)
-
-
 RELEASE_LIMITS = {
     "reported-not-working": "The project reports that this build does not work on this camera.",
     "features-unspecified": "The release names this camera without saying which features it adds.",
@@ -189,6 +182,16 @@ def release_notices(release, records):
 
 def release_name(release):
     return cell(release["tag"]) + (" (pre-release)" if release["prerelease"] else "")
+
+
+def test_version_note(project, camera_id=None):
+    """Points to a test version that is newer than the final release shown, or nothing."""
+    release = newer_test_version(project, camera_id)
+    if not release:
+        return ""
+    limit = release_limit(release, camera_id)
+    return (f"Newer test version: [{release_name(release)}]({release['url']}), {nice_date(release['date'])}."
+            + (f" {limit}" if limit else ""))
 
 
 def asset_link(origin, path):
