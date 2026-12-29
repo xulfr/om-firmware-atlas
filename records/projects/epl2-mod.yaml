@@ -12,7 +12,7 @@ records:
   - display
   - capture
   - patching
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-29'
   url: https://github.com/citymacro/epl2-mod
   kind: mod
   camera_ids:
@@ -21,8 +21,9 @@ records:
   related_projects:
   - project.pen-ep-mods
   - project.fovea
-  status_summary: Edition B of beta 3 (2026-12-19) is identical to beta 2, which was tried on one E-PL2. Edition A4 is for
-    offline study only.
+  status_summary: Edition B of beta 3 (2026-12-19) is the one for everyday use; it is identical to beta 2, which was tried
+    on one E-PL2. Edition D (2026-12-28) adds printed dates and is a trial that ran in offline tests only. Edition A4 is
+    for offline study only.
   install_guides:
   - camera_id: camera.epl2
     firmware_id: firmware.epl2-1402
@@ -36,8 +37,8 @@ records:
   description:
   - Coloured lines mark sharp edges while you turn the focus ring, in normal and magnified view. Two new rows in Custom
     Menu A set the strength and colour.
-  - 'Only edition B is for cameras. Edition A4 turns the stabiliser off and is for research on a computer: the project says
-    not to flash it.'
+  - 'Edition B is the standard one. Edition D, a trial, prints the date and exposure into new JPEGs for good. Edition A4
+    turns the stabiliser off and is for research on a computer: the project says not to flash it.'
   - You make the update from your own copy of the official 1.4 file. The project says it has no tested way to recover a
     camera that stops working.
   maintainers:
@@ -49,4 +50,10 @@ records:
     camera_ids:
     - camera.epl2
     status: beta
+    source_ref: source.epl2-mod.readme
+  - name: Date and exposure on the photo
+    summary: Prints the date, time and shooting data into the JPEG for good. In the trial edition D, tested offline only.
+    camera_ids:
+    - camera.epl2
+    status: testing
     source_ref: source.epl2-mod.readme

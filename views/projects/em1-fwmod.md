@@ -16,17 +16,17 @@ Pick-and-choose firmware patches for the original OM-D E-M1.
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-D E-M1](#for-em1) · **Latest release:** [v0.1.0](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.1.0), 16 Dec 2026 · **Maintained by** [HolmHaensel](https://github.com/HolmHaensel)
+**Type:** mod · **Cameras:** [OM-D E-M1](#for-em1) · **Latest release:** [v0.2.0](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.2.0), 29 Dec 2026 · **Maintained by** [HolmHaensel](https://github.com/HolmHaensel)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Focus stacking with any lens</li><li>Higher 1080p bitrate</li><li>Assignable arrow buttons</li><li>Battery voltage over USB</li><li>Longer video</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Focus stacking with any lens</li><li>Higher 1080p bitrate</li><li>Assignable arrow buttons</li><li>Battery voltage over USB</li><li>Longer video</li><li>Battery percentage on the screen</li></ul><p>and 2 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
 
 ## About
 
-Choices include focus stacking with any lens, a higher 1080p bitrate, 15 second sleep, freely assignable arrow buttons and battery voltage over USB for the companion app omcap.
+Choices include focus stacking with any lens, a higher 1080p bitrate, 15 second sleep, assignable arrow buttons, a battery percentage on the screen and upright portrait videos.
 
 The tool checks your original 4.6 file, applies the patches you name and writes a new file. It never talks to a camera.
 
@@ -40,10 +40,10 @@ Two patches, for focus stacking and longer video, come from the xdel collection.
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 5 features, including Focus stacking with any lens, Higher 1080p bitrate and Assignable arrow buttons.
+**For this camera:** 8 features, including Focus stacking with any lens, Higher 1080p bitrate and Assignable arrow buttons.
 { .card-for }
 
-**Get it:** [v0.1.0](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.1.0), 16 Dec 2026 · [Install guide](https://github.com/HolmHaensel/em1-fwmod/blob/main/INSTALL.md)
+**Get it:** [v0.2.0](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.2.0), 29 Dec 2026 · [Install guide](https://github.com/HolmHaensel/em1-fwmod/blob/main/INSTALL.md)
 { .card-get }
 
 [Install a mod on this camera](../cameras/em1.md) · [Research and tests](../cameras/em1.md#research)
@@ -86,9 +86,9 @@ Raises the Fine limit from 24 to 75 Mbps.
 **Assignable arrow buttons** <span class="pill pill-released">Available</span>
 { .feature-head #feature-assignable-arrow-buttons }
 
-The right and down buttons take any of 29 functions.
+The right and down buttons take 27 functions. The author tried the menus and four functions on the camera, the rest in an emulator. The version in v0.1.0 did not work.
 
-[OM-D E-M1](../cameras/em1.md)
+[OM-D E-M1](../cameras/em1.md) · since v0.2.0
 { .card-meta }
 
 </div>
@@ -117,26 +117,68 @@ Removes the 29:59 timer; the 4 GB file limit stays. The longer recording itself 
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Battery percentage on the screen** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-battery-percentage-on-the-screen }
+
+Live view and the Super Control Panel show the charge as a number instead of an icon.
+
+[OM-D E-M1](../cameras/em1.md) · since v0.2.0
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Upright portrait videos** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-upright-portrait-videos }
+
+Movies filmed with the camera turned play the right way up on computers and phones.
+
+[OM-D E-M1](../cameras/em1.md) · since v0.2.0
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Build tag on the firmware screen** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-build-tag-on-the-firmware-screen }
+
+The Firmware page shows a short tag, so you can tell which set of patches the camera runs.
+
+[OM-D E-M1](../cameras/em1.md) · since v0.2.0
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
-**[v0.1.0](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.1.0)** · 16 Dec 2026
+**[v0.2.0](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.2.0)** · 29 Dec 2026
 { .release-head }
 
-- First tagged version of the patch tool
+- A new patch for the right and down arrow buttons that offers 27 functions.
+- Battery percentage in live view.
+- Portrait videos play upright, and the Firmware page names the build.
 
-OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=em1-fwmod+%C2%B7+v0.1.0)
+Before you go back to the official file, set the right and down arrow buttons to Flash, Drive, ISO or WB.
+{ .release-warning }
+
+OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=em1-fwmod+%C2%B7+v0.2.0)
 { .release-scope }
 
 </div>
 
+[All 2 releases](../releases/em1-fwmod.md)
 
 ## Status and open questions { #research-notes }
 
-Most patches are marked camera-tested, many on two bodies. Two are marked not camera-tested, and no clip over 29:59 has been recorded to confirm the video patch. v0.1.0 is dated 2026-12-16.
+v0.2.0 (2026-12-29) is the current release. The author flashed and tested its build on one of two E-M1 bodies. On the same day the author withdrew a claim about v0.1.0: its arrow button patch did not offer the new functions. A new patch replaces it. No clip over 29:59 has been recorded to confirm the longer video.
 
 ## Talk and report { #where-to-talk }
 
@@ -154,4 +196,4 @@ Most patches are marked camera-tested, many on two bodies. Two are marked not ca
 - [em1-fwmod builds and hashes](../sources/em1fwmod.builds.md)
 - [em1-fwmod test log](../sources/em1fwmod.tests.md)
 
-[Canonical record](../../records/projects/em1-fwmod.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/em1-fwmod.yaml) · Last reviewed 29 Dec 2026.

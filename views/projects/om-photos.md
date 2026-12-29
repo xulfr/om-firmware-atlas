@@ -11,7 +11,7 @@ Quick photo import for Apple devices.
 
 </div>
 
-**Type:** tool · **Cameras:** [OM-3](#for-om3) · **Maintained by** [jimmyLC](https://github.com/jimmyLC)
+**Type:** tool · **Cameras:** [OM-3](#for-om3) · **Latest release:** [v0.1.0](https://github.com/jimmyLC/OM-Photos/releases/tag/v0.1.0), 26 Nov 2026 · **Maintained by** [jimmyLC](https://github.com/jimmyLC)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Import over Wi-Fi or USB-C</li></ul></div></div>
@@ -23,7 +23,7 @@ Drawn by the Atlas from the project's feature list. Not a screenshot.
 
 It shows what is on the card and copies the pictures you choose. It needs macOS 27 or iOS 27.
 
-You build it yourself with Xcode. It does not change the camera's firmware.
+The Mac version comes as a disk image; for an iPhone or iPad you build it yourself with Xcode. It does not change the camera's firmware.
 
 ## Cameras
 
@@ -34,7 +34,7 @@ You build it yourself with Xcode. It does not change the camera's firmware.
 **For this camera:** A tool; it does not change the camera. Covers this camera for: Import over Wi-Fi or USB-C (released).
 { .card-for }
 
-**Get it:** [Project home](https://github.com/jimmyLC/OM-Photos)
+**Get it:** [v0.1.0](https://github.com/jimmyLC/OM-Photos/releases/tag/v0.1.0), 26 Nov 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/om3.md) · [Research and tests](../cameras/om3.md#research)
@@ -62,6 +62,24 @@ Browse the card and copy pictures to a Mac, iPhone or iPad.
 
 </div>
 
+## Latest release { #releases }
+
+<div class="release-item" markdown="1">
+
+**[OM Photos 0.1.0](https://github.com/jimmyLC/OM-Photos/releases/tag/v0.1.0)** · 26 Nov 2026
+{ .release-head }
+
+- A disk image for the Mac, so you do not have to build that version yourself.
+
+Tried with an OM-3 only.
+{ .release-warning }
+
+OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=OM+Photos+%C2%B7+v0.1.0)
+{ .release-scope }
+
+</div>
+
+
 ## Status and open questions { #research-notes }
 
 Version 0.1.0 has been tried with an OM-3 only. The newest commit is from 2026-11-27. The repository names no licence.
@@ -74,4 +92,4 @@ Version 0.1.0 has been tried with an OM-3 only. The newest commit is from 2026-1
 
 - [OM Photos overview](../sources/om-photos.readme.md)
 
-[Canonical record](../../records/projects/om-photos.yaml) · Last reviewed 28 Dec 2026.
+[Canonical record](../../records/projects/om-photos.yaml) · Last reviewed 29 Dec 2026.

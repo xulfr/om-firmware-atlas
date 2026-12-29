@@ -2,16 +2,16 @@
 
 # Caduceus OM-3 overview
 
-Latest v0.42.1 (2026-12-24), one release with a firmware build and an SD card build; feature list, install steps and going back.
+Latest v0.42.1 (2026-12-24), one release with a firmware build and an SD card build, which is a beta since 2026-12-29; feature list, install steps and going back.
 
-**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/7c87953dadeba226e8b44ee1d25ccb7843955295/README.md)**
+**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/2e73bed65098e812718f7d524fd78d20d245eb89/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `7c87953dadeba226e8b44ee1d25ccb7843955295`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `2e73bed65098e812718f7d524fd78d20d245eb89`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 29 Dec 2026.

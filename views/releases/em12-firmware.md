@@ -2,7 +2,22 @@
 
 # EM12 Firmware: releases
 
-2 releases, newest first. [Back to the project](../projects/em12-firmware.md).
+3 releases, newest first. [Back to the project](../projects/em12-firmware.md).
+
+<div class="release-item" markdown="1">
+
+**[v1.6.1-alpha (test version)](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.1-alpha)** <span class="pill pill-alpha">Pre-release</span> · 28 Dec 2026
+{ .release-head }
+
+- A test build. Its changes are not described in the repository, and the Atlas could not read the release page.
+
+A test version, only for the E-M1 Mark II. The README still names 1.6.0 as the current version and 1.5.2 as the one to go back to.
+{ .release-warning }
+
+OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=EM12+Firmware+%C2%B7+v1.6.1-alpha)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

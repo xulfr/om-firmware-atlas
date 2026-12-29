@@ -3,7 +3,8 @@ records:
 - type: camera
   id: camera.em5
   title: Olympus OM-D E-M5
-  summary: 'E097: the original 2012 E-M5, with a Mac app and firmware change for 2.3 that turn it into a USB webcam, and a fix for bodies that switch off when the shutter fails.'
+  summary: 'E097: the original 2012 E-M5, with a Mac app and firmware change for 2.3 that turn it into a USB webcam, and
+    a fix for bodies that switch off when the shutter fails.'
   source_refs:
   - source.markone.readme
   topics: []
@@ -19,4 +20,5 @@ records:
   - project.mark-one
   - project.em5-shutter-fix
   - project.cados
+  - project.olymging-recipe
   coverage: initial-review

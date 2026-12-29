@@ -23,4 +23,5 @@ records:
   - project.em1-fwmod
   - project.omcap
   - project.em1-calibration-dump
+  - project.olymging-recipe
   coverage: initial-review

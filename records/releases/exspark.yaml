@@ -1,6 +1,34 @@
 schema_version: 1
 records:
 - type: release
+  id: release.exspark.z2-fw-v1.0
+  project_id: project.exspark
+  tag: z2-fw-v1.0
+  title: DiMAGE Z2 firmware 1.0 and Core 1.5
+  date: '2026-12-29'
+  prerelease: false
+  camera_ids: []
+  highlights:
+  - Firmware for the Konica Minolta DiMAGE Z2, which is not an Olympus camera.
+  - Its Core 1.5 file also works on a C-720 Ultra Zoom with firmware 2.0 and a C-2 with firmware 3.3.
+  warning: Never install the Z2 firmware on an Olympus camera. On the C-2 and C-720 Ultra Zoom, replace only the Core file
+    and keep a copy of the old one.
+  source_ref: source.exspark.changelog
+- type: release
+  id: release.exspark.fw-v3.3-core-v1.4.1
+  project_id: project.exspark
+  tag: fw-v3.3-core-v1.4.1
+  title: C-2 firmware 3.3 and Core 1.4.1
+  date: '2026-12-28'
+  prerelease: false
+  camera_ids:
+  - camera.c2
+  highlights:
+  - ISO up to 1600 instead of 400, once High ISO is switched on.
+  - The selected ISO shows on the screen and in the photo data.
+  warning: Only for the worldwide C-2 and D-230 with firmware v973u-75.
+  source_ref: source.exspark.changelog
+- type: release
   id: release.exspark.c720uz-fw-v2.0
   project_id: project.exspark
   tag: c720uz-fw-v2.0

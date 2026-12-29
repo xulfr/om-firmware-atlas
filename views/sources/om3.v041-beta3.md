@@ -8,7 +8,7 @@ Test version that fixes custom mode C5 keeping its own films, Hold, curves and F
 
 **Kind:** github file. **Locator:** releases/v0.41-beta3/NOTES.md.
 
-**Revision / release:** `c038fa6491d13f21908d3f06fe097b35fac553dc`. **Retrieved:** 2026-11-26. **Last source check:** 2026-11-26.
+**Revision / release:** `c038fa6491d13f21908d3f06fe097b35fac553dc`. **Retrieved:** 2026-11-26. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.
 

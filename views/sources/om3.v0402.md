@@ -8,7 +8,7 @@ Produces colour grain on every row to remove faint banding and reduces red–gre
 
 **Kind:** github release. **Locator:** GitHub release 452173741.
 
-**Revision / release:** `v0.40.2`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-20.
+**Revision / release:** `v0.40.2`. **Retrieved:** 2026-11-20. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of the maintainer’s release notes.
 

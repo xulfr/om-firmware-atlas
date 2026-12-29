@@ -4,11 +4,12 @@
 
 Two Android apps for the Olympus Air A01: one to shoot with, one to look after the camera.
 
-[Contribution home](https://github.com/MRSa/AirA01d/issues). Both guides link to Google Play. The shooting app was still being developed on 2026-10-25, and its guide lists version 1.6.1. The author's older AirA01a and AirA01b use the Olympus software kit.
+[Contribution home](https://github.com/MRSa/AirA01d/issues). Both guides link to Google Play. The shooting app was still being developed on 2026-10-25, and its guide lists version 1.6.1. The author's older AirA01a and AirA01b use the Olympus software kit. The newest download on GitHub is 1.5.0 of AirA01d from 2026-06-17.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [aira01-apps.yaml](../../../records/projects/aira01-apps.yaml) | Project scope, related work and contribution destination | 1,901 | ~476 |
+| [aira01-apps.yaml](../../../records/projects/aira01-apps.yaml) | Project scope, related work and contribution destination | 1,972 | ~493 |
+| [aira01-apps.yaml](../../../records/releases/aira01-apps.yaml) | Releases, newest first, with install details and warnings | 633 | ~159 |
 | [aira01-apps.yaml](../../../records/sources/aira01-apps.yaml) | Find the relevant source/observation ID; use bounded reads | 971 | ~243 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

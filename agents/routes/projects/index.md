@@ -27,7 +27,7 @@ Open only the matching route.
 | [db firmware / om-c-firmware](db-firmware.md) | Release-centred controls, localisation and other modifications. |
 | [db link](db-link.md) | An Android app with remote control, transfer and location tagging over Wi-Fi, plus USB tethering and star stacking. |
 | [E-500 bracketing mod](e500-firmware-mods.md) | Long exposure brackets of 13 to 37 frames for the 2005 E-500 SLR on 1.3, and bursts that continue past a full buffer. |
-| [E-M1 calibration dump](em1-calibration-dump.md) | Research into saving the factory calibration of an original E-M1 to the card. |
+| [E-M1 calibration dump](em1-calibration-dump.md) | Research into saving the factory calibration of an original E-M1 to the card. Its repository is no longer public. |
 | [E-M1 Panasonic Dual I.S.](em1-dual-is.md) | Lets the original E-M1 on 4.6 use its body stabiliser together with a Panasonic lens stabiliser. |
 | [em1-fwmod](em1-fwmod.md) | Small patches for the original E-M1 on 4.6 that you choose one by one, with a test log for each. |
 | [E-M1 Mark II feature ports](em1-ii-feature-ports.md) | Stacking with any lens, no recording limit and Pro Capture L with any lens, moved to E-M1 Mark II 3.7 and never tried on a camera. |
@@ -69,7 +69,7 @@ Open only the matching route.
 | [Olympus firmware research](oly-fw-analysis.md) | Foundational firmware work with deep PEN-F coverage. |
 | [Oly ImageShare](oly-imageshare.md) | A small open-source Android app that browses, downloads and deletes photos on Wi-Fi Olympus and OM SYSTEM cameras. |
 | [Oly Remote](oly-remote.md) | An open source Android remote with live view and full exposure control for cameras with Wi-Fi. No ads, no account. |
-| [Olymging Recipe](olymging-recipe.md) | Nikon recipes and Lightroom presets as in-camera looks, with film grain and star ratings, for the E-M1 Mark II, E-M5 Mark II and E-M10 Mark II. |
+| [Olymging Recipe](olymging-recipe.md) | Nikon recipes and Lightroom presets as in-camera looks, with film grain and star ratings, for the E-M1 Mark II and E-M5 Mark II, with test versions for four more cameras. |
 | [olympus-air-home](olympus-air-home.md) | An Android home screen that turns a spare phone into a dedicated Olympus Air A01 controller. |
 | [olympus-wifi](olympus-wifi.md) | Python tools for Olympus cameras with Wi-Fi: download photos, watch live view, take pictures and set the clock. |
 | [olyom ISP bench](olyom-isp-bench.md) | A browser page that shows how the PEN-F and close relatives turn RAW data into a picture, step by step, mainly for sharpening. |
@@ -84,7 +84,7 @@ Open only the matching route.
 | [omtether for Linux](om-tether-linux.md) | Wireless and USB tethering on Linux for the OM-1 Mark II, with darktable and astronomy software. |
 | [om-usb](om-usb.md) | Controls a PEN E-P7 from a Windows PC over USB while the camera keeps working, with a simulator and a porting guide. |
 | [OM Workspace control](om-workspace-control.md) | Develops ORF files from the command line with OM Workspace on a Mac, and searches for settings that match a look. For developers. |
-| [OM-1 colour profiles](om1-color-profiles.md) | Five colour-wheel profiles and 5:4, XPan and 21:9 shapes for the original OM-1 on 1.9. In Chinese. |
+| [OM-1 colour profiles](om1-color-profiles.md) | Five colour-wheel profiles, 5:4, XPan and 21:9 shapes, and two-in-one half-frame photos for the original OM-1 on 1.9. In Chinese. |
 | [om10mi-mods](om10mi-mods.md) | Firmware mod for the original OM-D E-M10 with 18 film looks, a colour wheel, per-colour and per-look colour editors, an optional look pack builder and a 59:50 video limit. |
 | [OM-3 autofocus profiles](om3-af-profiles.md) | A design for a separate focus area on the AF-ON button of the OM-3 on 1.1, tested in an emulator only. |
 | [OM-3 Minigames](om3-minigame.md) | Five games, a choice of shutter sounds and a 2x photo enhancer for the OM-3 on 1.1, built on Caduceus for OM-3. |

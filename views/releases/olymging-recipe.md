@@ -2,7 +2,22 @@
 
 # Olymging Recipe: releases
 
-2 releases, newest first. [Back to the project](../projects/olymging-recipe.md).
+3 releases, newest first. [Back to the project](../projects/olymging-recipe.md).
+
+<div class="release-item" markdown="1">
+
+**[Olymging Recipe hs3](https://github.com/gguram/Olymging_Recipe/releases/tag/hs3)** · 28 Dec 2026
+{ .release-head }
+
+- Hybrid shutter: the shutter type follows the shutter speed, up to 1/32000. It is off by default.
+
+Use at your own risk. Above 1/8000, moving subjects can look skewed and LED light can show banding. The project does not promise that a failed update can be recovered.
+{ .release-warning }
+
+OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+hs3)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

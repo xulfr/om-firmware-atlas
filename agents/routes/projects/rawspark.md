@@ -4,12 +4,12 @@
 
 Turns the RAW files that EXSpark saves on a C-2, D-230 or C-720 Ultra Zoom into DNG files for Lightroom and other editors.
 
-[Contribution home](https://github.com/FamousMaslina/RAWSpark/issues). Version 0.4 is from 2026-12-25, with a Windows app. Colours are provisional. The author warns against opening one C-2 option, Native CMYG, in darktable 5.6.2, which crashed. The repository states no licence.
+[Contribution home](https://github.com/FamousMaslina/RAWSpark/issues). Version 0.5 is from 2026-12-29, with a Windows app. It adds the Konica Minolta DiMAGE Z2. Colours are provisional. The author warns against opening one C-2 option, Native CMYG, in darktable 5.6.2, which crashed. The repository states no licence.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [rawspark.yaml](../../../records/projects/rawspark.yaml) | Project scope, related work and contribution destination | 1,557 | ~390 |
-| [rawspark.yaml](../../../records/releases/rawspark.yaml) | Releases, newest first, with install details and warnings | 385 | ~97 |
+| [rawspark.yaml](../../../records/projects/rawspark.yaml) | Project scope, related work and contribution destination | 1,595 | ~399 |
+| [rawspark.yaml](../../../records/releases/rawspark.yaml) | Releases, newest first, with install details and warnings | 777 | ~195 |
 | [rawspark.yaml](../../../records/sources/rawspark.yaml) | Find the relevant source/observation ID; use bounded reads | 633 | ~159 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

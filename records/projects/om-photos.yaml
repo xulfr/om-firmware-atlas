@@ -8,7 +8,7 @@ records:
   - source.om-photos.readme
   topics:
   - interfaces
-  last_reviewed: '2026-12-28'
+  last_reviewed: '2026-12-29'
   url: https://github.com/jimmyLC/OM-Photos
   kind: tool
   camera_ids:
@@ -22,7 +22,8 @@ records:
   tagline: Quick photo import for Apple devices.
   description:
   - It shows what is on the card and copies the pictures you choose. It needs macOS 27 or iOS 27.
-  - You build it yourself with Xcode. It does not change the camera's firmware.
+  - The Mac version comes as a disk image; for an iPhone or iPad you build it yourself with Xcode. It does not change the
+    camera's firmware.
   maintainers:
   - label: jimmyLC
     url: https://github.com/jimmyLC

@@ -93,6 +93,12 @@ def snapshot(repo, git, previous, today, fetcher):
                 firmware_downloads=[f"{row['tag']}/{item['name']}" for row in published or [] for item in row["files"] if FIRMWARE_FILE.search(item["name"])])
 
 
+def screened(repo, now):
+    """Whether the repo record already says it holds what was found, so the queue need not ask again."""
+    said = repo.get("screening") or {}
+    return all(said.get(field) is True for field, found in (("files", "firmware_files"), ("releases", "firmware_downloads")) if now.get(found))
+
+
 def source_state(source, git):
     """Compare a cited file with the same path at the head of the branch or tag it follows. A source that
     names its own commit there is kept as history, so it only reports whether that commit still exists."""
@@ -186,7 +192,8 @@ def observe(catalogue, out, folder, fetcher, today=None, workers=6):
             summary["repos"][repo["id"]] = dict(
                 reachable=now["reachable"], listing=repo["listing"], head=now.get("head"), head_date=now.get("head_date"),
                 releases_read=now.get("releases_read", False), firmware_files=len(now.get("firmware_files", [])),
-                firmware_downloads=len(now.get("firmware_downloads", [])))
+                firmware_downloads=len(now.get("firmware_downloads", [])),
+                screened=screened(repo, now))
             summary["sources"].update(states)
             summary["facts"].update(facts)
             if not now["reachable"]:

@@ -8,7 +8,7 @@ Offline tests, earlier AI-assisted reviews, om-emu string lookups and updater fi
 
 **Kind:** github file. **Locator:** docs/validation.md.
 
-**Revision / release:** `2ee2d5964b60f03fede1cb75dfe0e78719856804`. **Retrieved:** 2026-11-26. **Last source check:** 2026-11-26.
+**Revision / release:** `2ee2d5964b60f03fede1cb75dfe0e78719856804`. **Retrieved:** 2026-11-26. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

@@ -3,7 +3,8 @@ records:
 - type: camera
   id: camera.em5-iii
   title: Olympus OM-D E-M5 Mark III
-  summary: 'E137: firmware 1.7 studied in depth; focus stacking with any lens, a Live ND port and the card-file debug shell tested on one camera.'
+  summary: 'E137: firmware 1.7 studied in depth; focus stacking with any lens, a Live ND port and the card-file debug shell
+    tested on one camera.'
   source_refs:
   - source.em5n.overview
   topics:
@@ -26,4 +27,5 @@ records:
   - project.om-emu
   - project.db-firmware
   - project.preflash-mn103
+  - project.olymging-recipe
   coverage: initial-review

@@ -25,29 +25,26 @@ On this page: [Caduceus for E-M10 Mark IV](#caduceus-em10-iv) · [db firmware / 
 
 ## Caduceus for E-M10 Mark IV { #caduceus-em10-iv }
 
-**v0.5.1**, 21 Dec 2026 · For official firmware 1.1
+**v0.5.3**, 29 Dec 2026 · For official firmware 1.1
 { .release-scope }
 
-Newer test version: [v0.5.2-rc3 (pre-release)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc3), 26 Dec 2026.
-{ .release-scope }
-
-Build it yourself from the official 1.1 file. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Recording past 30 minutes is not tested, and time-lapse movies get no looks (#161).
+Charging while switched on is experimental. Use a wall adapter only, never a computer, hub or power bank. macOS shows the 80 megapixel files garbled; OM Workspace opens them.
 { .release-warning }
 
-[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1)
+[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.3)
 
 **What you get**
 
+- **Lens correction and screenshot buttons.** A button that turns lens corrections off or on, and one that saves the screen to the card. By jbierling.
 - **Film looks in video.** Looks apply to video at the full frame rate since v0.5.0; grain, glow and the other effects are for photos only. Time-lapse movies get no looks (#161).
 - **XPan 65:24 and 21:9.** Two wide aspect ratios for stills. The grid lines are missing in XPan.
-- **Film looks in the ART Filter menu.** Looks from LOOKS.BIN fill ART1 to ART16 with their I/II/III variations, 31 slots, showing each look's name; unassigned slots keep the stock effect.
-- [8 more features](../projects/caduceus-em10-iv.md#features)
+- [15 more features](../projects/caduceus-em10-iv.md#features)
 
 **How it was tested.** No camera test recorded for this release. See the camera report for [mvp_film_sims (Phase 4 step 6)](../evidence/em10-iv-caduceus-ladder.md).
 
 <div class="install-facts" markdown="1">
 
-- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You first fetch the official firmware with a command from the project README, then double-click a launcher.
+- **Some setup: install a tool or find a file first.** A computer with an up-to-date browser, a charged battery and an SD card. You first fetch the official firmware with a command from the project README. A web page then builds the update from it on your computer, or you can use the project's Python program.
 - **Going back to stock.** The launcher also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md#6-restore-to-stock--uninstall)
 
 </div>

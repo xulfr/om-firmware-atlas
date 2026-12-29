@@ -1,0 +1,15 @@
+schema_version: 1
+records:
+- type: release
+  id: release.olympus-air-home.v0.1.24
+  project_id: project.olympus-air-home
+  tag: v0.1.24
+  title: olympus-air-home 0.1.24
+  date: '2026-11-30'
+  prerelease: false
+  camera_ids:
+  - camera.air-a01
+  highlights:
+  - Fixes shooting settings that never finished loading.
+  warning: In development, and in Japanese only.
+  source_ref: source.olympus-air-home.readme

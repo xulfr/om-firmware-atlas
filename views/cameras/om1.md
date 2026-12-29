@@ -43,10 +43,11 @@ The project calls this a snapshot of a side project with no support, and warns t
 
 ### OM-1 colour profiles { #om1-color-profiles }
 
-A colour wheel and wide photo shapes for the original OM-1.
+A colour wheel, wide photo shapes and half-frame pairs for the original OM-1.
 
 - **Colour wheel.** Five profiles, each with its own strength for 12 colours.
 - **5:4, XPan and 21:9 shapes.** Extra choices in Image Aspect with frame lines on both screens. Saved photos are not yet confirmed.
+- **Half-frame pairs.** Two shots joined into one 5184 x 3456 JPEG, with the first shown beside live view. Version 5.7 worked on one camera; the combined 5.8 build has not been tried on one.
 
 No release is published, so you build this yourself.
 

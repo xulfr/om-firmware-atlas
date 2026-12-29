@@ -18,10 +18,10 @@ Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color 
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1), 21 Dec 2026 · **Newer test version:** [v0.5.2-rc3 (pre-release)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc3), 26 Dec 2026 · **Maintained by** [hessius](https://github.com/hessius)
+**Type:** mod · **Cameras:** [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.5.3](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.3), 29 Dec 2026 · **Maintained by** [hessius](https://github.com/hessius)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Lens correction and screenshot buttons</li><li>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li></ul><p>and 13 more</p></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Lens correction and screenshot buttons</li><li>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li></ul><p>and 16 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -48,13 +48,10 @@ The release changes only the main 0x100 component and ships a stock restore file
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 19 features, including Lens correction and screenshot buttons, Film looks in video and XPan 65:24 and 21:9.
+**For this camera:** 22 features, including Lens correction and screenshot buttons, Film looks in video and XPan 65:24 and 21:9.
 { .card-for }
 
-**Get it:** [v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1), 21 Dec 2026 · [Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md)
-{ .card-get }
-
-Newer test version: [v0.5.2-rc3 (pre-release)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc3), 26 Dec 2026.
+**Get it:** [v0.5.3](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.3), 29 Dec 2026 · [Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md)
 { .card-get }
 
 [Install a mod on this camera](../cameras/em10-iv.md) · [Research and tests](../cameras/em10-iv.md#research)
@@ -70,12 +67,12 @@ As the project describes them. Status is the project's own; linked evidence is w
 
 <div class="feature-card" markdown="1">
 
-**Lens correction and screenshot buttons** <span class="pill pill-testing">Testing</span>
+**Lens correction and screenshot buttons** <span class="pill pill-released">Available</span>
 { .feature-head #feature-lens-correction-and-screenshot-buttons }
 
-A button that turns lens corrections off or on, and one that saves the screen to the card. In a test version only, checked in an emulator.
+A button that turns lens corrections off or on, and one that saves the screen to the card. By jbierling.
 
-[OM-D E-M10 Mark IV](../cameras/em10-iv.md) · since v0.5.2-rc2
+[OM-D E-M10 Mark IV](../cameras/em10-iv.md) · since v0.5.2
 { .card-meta }
 
 </div>
@@ -205,7 +202,7 @@ With DEBUG.TXT on the card the firmware writes CADLOG.TXT; without it nothing is
 **Look recipe in every photo** <span class="pill pill-released">Available</span>
 { .feature-head #feature-look-recipe-in-every-photo }
 
-Each JPEG records the name of its look since v0.5.0; the test version v0.5.2-rc1 adds the full recipe.
+Each JPEG records the name of its look since v0.5.0, and the full recipe since v0.5.2.
 
 [OM-D E-M10 Mark IV](../cameras/em10-iv.md) · since v0.5.0
 { .card-meta }
@@ -250,48 +247,84 @@ Each look can carry its own Noise Filter setting.
 
 <div class="feature-card" markdown="1">
 
-**Panasonic aperture ring** <span class="pill pill-testing">Testing</span>
+**Panasonic aperture ring** <span class="pill pill-released">Available</span>
 { .feature-head #feature-panasonic-aperture-ring }
 
-The ring on Panasonic lenses sets the aperture. An option in v0.5.1, checked in an emulator only; on by default in the test version v0.5.2-rc1, with a camera test on one DJI 15 mm lens.
+The ring on Panasonic and Leica lenses sets the aperture. On by default since v0.5.2. Tested on the camera with one DJI 15 mm lens only.
 
-[OM-D E-M10 Mark IV](../cameras/em10-iv.md) · since v0.5.1
+[OM-D E-M10 Mark IV](../cameras/em10-iv.md) · since v0.5.2
 { .card-meta }
 
 </div>
 
 <div class="feature-card" markdown="1">
 
-**Buttons for Delete and Super Control Panel** <span class="pill pill-testing">Testing</span>
+**Buttons for Delete and Super Control Panel** <span class="pill pill-released">Available</span>
 { .feature-head #feature-buttons-for-delete-and-super-control-panel }
 
-The Delete and Super Control Panel buttons can take other functions, with new actions to choose from. In a test version only.
+The Delete and Super Control Panel buttons can take other functions, with new actions to choose from.
 
-[OM-D E-M10 Mark IV](../cameras/em10-iv.md) · since v0.5.2-rc1
+[OM-D E-M10 Mark IV](../cameras/em10-iv.md) · since v0.5.2
 { .card-meta }
 
 </div>
 
 <div class="feature-card" markdown="1">
 
-**Small focus point, lens correction and screenshot (fork)** <span class="pill pill-testing">Testing</span>
-{ .feature-head #feature-small-focus-point-lens-correction-and-screenshot-fork }
+**High Res Shot and Live ND** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-high-res-shot-and-live-nd }
 
-Version 0.6.0 of a fork by jbierling adds a focus point about half the size, and buttons for lens corrections and screenshots. It worked on one camera; the parts were not reported one by one.
+An 80 megapixel raw file from a tripod, or 2, 4 or 8 pictures averaged into one raw file so that water blurs. By jbierling.
 
-[OM-D E-M10 Mark IV](../cameras/em10-iv.md)
+[OM-D E-M10 Mark IV](../cameras/em10-iv.md) · since v0.5.3
 { .card-meta }
 
 </div>
 
 <div class="feature-card" markdown="1">
 
-**Pre-capture drive modes (fork)** <span class="pill pill-testing">Testing</span>
-{ .feature-head #feature-pre-capture-drive-modes-fork }
+**Pro Capture** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-pro-capture }
 
-Version 0.8.0 of the fork by jbierling adds Pro CapH and Pro CapL, at about 11 and 5 photos a second, a preset focus mode and a menu page for the AF limiter. The pre-capture modes and preset focus worked on a real camera; the rest was not checked one by one.
+Two drive modes that save pictures from just before you press the shutter fully. By jbierling.
 
-[OM-D E-M10 Mark IV](../cameras/em10-iv.md) · since 0.8.0
+[OM-D E-M10 Mark IV](../cameras/em10-iv.md) · since v0.5.3
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Small focus point and preset focus** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-small-focus-point-and-preset-focus }
+
+A smaller focus point, a focus mode that keeps a saved distance, and a second page of focus settings. By jbierling.
+
+[OM-D E-M10 Mark IV](../cameras/em10-iv.md) · since v0.5.3
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Custom modes from the menu** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-custom-modes-from-the-menu }
+
+Save and recall C1 to C4 in Shooting Menu 1. Saving replaces what the camera had stored there.
+
+[OM-D E-M10 Mark IV](../cameras/em10-iv.md) · since v0.5.2
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Charging while switched on** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-charging-while-switched-on }
+
+Charges in live view from a USB wall adapter, for up to two hours. Off until two files are on the card. Never use a computer, hub or power bank.
+
+[OM-D E-M10 Mark IV](../cameras/em10-iv.md) · since v0.5.3
 { .card-meta }
 
 </div>
@@ -302,46 +335,27 @@ Version 0.8.0 of the fork by jbierling adds Pro CapH and Pro CapL, at about 11 a
 
 <div class="release-item" markdown="1">
 
-**[Caduceus for OM-D E-M10 Mark IV v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1)** · 21 Dec 2026
+**[Caduceus for OM-D E-M10 Mark IV v0.5.3](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.3)** · 29 Dec 2026
 { .release-head }
 
-- Video recording limit raised to nine hours, an underscore in file names and a Noise Filter setting per look.
-- Hidden settings (Focus Ring, Lens Info, EV Step and a Peaking page) and an opt-in Panasonic aperture ring, checked in an emulator only.
-- Fixes for sound in Diorama-slot video and the monochrome starter looks; copy the new LOOKS.BIN to get them.
-- The notes report a short camera test passed on 2026-12-21. The installer needs Python 3.9 or later and no other packages.
+- High Res Shot, an 80 megapixel raw file from a tripod, and Live ND.
+- Pro Capture, a small focus point and a preset focus distance.
+- Highlights, midtones and shadows of a look now work, so some looks change.
+- A web page can build the update, with nothing to install.
 
-Build it yourself from the official 1.1 file. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Recording past 30 minutes is not tested, and time-lapse movies get no looks (#161).
+Charging while switched on is experimental. Use a wall adapter only, never a computer, hub or power bank. macOS shows the 80 megapixel files garbled; OM Workspace opens them.
 { .release-warning }
 
-OM-D E-M10 Mark IV: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.5.1)
+OM-D E-M10 Mark IV: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.5.3)
 { .release-scope }
 
 </div>
 
-### Newer test version { #test-version }
-
-<div class="release-item" markdown="1">
-
-**[Caduceus for OM-D E-M10 Mark IV v0.5.2-rc3 (test version)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc3)** <span class="pill pill-alpha">Pre-release</span> · 26 Dec 2026
-{ .release-head }
-
-- One build replaces the separate main and experimental ones.
-- Half-pressing the shutter focuses in video, custom modes can be saved from the menu, and all art filter slots are in the quick menu.
-- Screenshots are saved as PNG.
-
-A test version: the image has run only in the emulator, and the notes say "For everyday use, stay on v0.5.1". Saving a custom mode overwrites the stored ones. The installer still builds v0.5.1.
-{ .release-warning }
-
-OM-D E-M10 Mark IV: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.5.2-rc3)
-{ .release-scope }
-
-</div>
-
-[All 10 releases](../releases/caduceus-em10-iv.md)
+[All 12 releases](../releases/caduceus-em10-iv.md)
 
 ## Status and open questions { #research-notes }
 
-v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 file. Its notes report a short camera test on 2026-12-21; the longer video limit past 30 minutes is untested, and the hidden settings and Panasonic aperture ring were checked in an emulator only. v0.4.1 brought the Color Creator looks back after the freezes of earlier versions (#115, #117), and v0.5.0 added looks in video, borders and wide aspects. A test version, v0.5.2-rc3 (2026-12-26), is newer; its notes say its image ran only in an emulator and advise staying on v0.5.1 for everyday use.
+v0.5.3 (2026-12-29) is the current release, built on your own computer from the official 1.1 file. Its notes report camera tests of its test builds on the same day, and mark what ran in an emulator only. It adds High Res Shot, Live ND and Pro Capture, on top of v0.5.2's button choices and custom modes. Charging while switched on is experimental and off by default. Video past 30 minutes is still untested.
 
 ## Talk and report { #where-to-talk }
 
@@ -369,5 +383,7 @@ v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 
 - [Caduceus for E-M10 Mark IV v0.5.2-rc2 release notes](../sources/cem10iv.v052rc2.md)
 - [Caduceus for E-M10 Mark IV, fork by jbierling](../sources/cem10iv.jbierling-fork.md)
 - [Caduceus for E-M10 Mark IV v0.5.2-rc3 release notes](../sources/cem10iv.v052rc3.md)
+- [Caduceus for E-M10 Mark IV v0.5.2 release notes](../sources/cem10iv.v052.md)
+- [Caduceus for E-M10 Mark IV v0.5.3 release notes](../sources/cem10iv.v053.md)
 
-[Canonical record](../../records/projects/caduceus-em10-iv.yaml) · Last reviewed 28 Dec 2026.
+[Canonical record](../../records/projects/caduceus-em10-iv.yaml) · Last reviewed 29 Dec 2026.

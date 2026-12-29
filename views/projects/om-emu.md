@@ -12,10 +12,10 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 
 </div>
 
-**Type:** emulator · **Cameras:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M10 Mark IV](#for-em10-iv), [OM-D E-M10 Mark II](#for-em10-ii), [OM-D E-M1 Mark III](#for-em1-iii), [OM-D E-M5 Mark III](#for-em5-iii) · **Latest release:** [v2026.12.27](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.27), 27 Dec 2026 · **Maintained by** [flatpanda](https://github.com/flatpanda)
+**Type:** emulator · **Cameras:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M10 Mark IV](#for-em10-iv), [OM-D E-M10 Mark II](#for-em10-ii), [OM-D E-M1 Mark III](#for-em1-iii), [OM-D E-M5 Mark III](#for-em5-iii) · **Latest release:** [v2026.12.28.2](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.28.2), 29 Dec 2026 · **Maintained by** [flatpanda](https://github.com/flatpanda)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Browser player</li><li>Patch overlays</li><li>Caduceus release checks</li><li>Scripted sessions and debug API</li><li>Native card file system</li><li>Lens models</li></ul><p>and 5 more</p></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Browser player</li><li>Patch overlays</li><li>Caduceus release checks</li><li>Scripted sessions and debug API</li><li>Native card file system</li><li>Lens models</li></ul><p>and 7 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -62,7 +62,7 @@ It is not a whole camera: the image sensor, autofocus and recording hardware are
 
 ### OM-3 { #for-om3 }
 
-**For this camera:** An emulator; it does not change the camera. Covers this camera for: Browser player (released), Caduceus release checks (released), Native card file system (released).
+**For this camera:** An emulator; it does not change the camera. Covers this camera for: 5 features, including Browser player, Caduceus release checks and Native card file system.
 { .card-for }
 
 **Get it:** [Try it in your browser](https://flatpanda.github.io/om-emu/)
@@ -291,24 +291,49 @@ A branch by snipsengineering starts the Stylus 1 on 2.004 up to its menus, witho
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Subject detection** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-subject-detection }
+
+The firmware's own network finds birds, animals, people and vehicles in a picture you supply.
+
+[OM-3](../cameras/om3.md) · since v2026.12.28.2
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Time-lapse movies and firmware update** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-time-lapse-movies-and-firmware-update }
+
+Interval Shooting makes its movie, and a firmware update runs from the card to its end, on the OM-1, OM-1 Mark II and OM-3.
+
+[OM-3](../cameras/om3.md) · since v2026.12.28.2
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
-**[om-emu 2026.12.27](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.27)** · 27 Dec 2026
+**[om-emu 2026.12.28.2](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.28.2)** · 29 Dec 2026
 { .release-head }
 
-- An update of the first numbered release.
+- The firmware's own subject detection runs on your pictures.
+- Time-lapse movies, focus stacking by the camera's own library and a firmware update from the card.
 
 </div>
 
-[All 2 releases](../releases/om-emu.md)
+[All 5 releases](../releases/om-emu.md)
 
 ## Status and open questions { #research-notes }
 
-These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. On the OM-1, OM-1 Mark II and OM-3 the shutter and record buttons run through the firmware's own shooting tasks, with autofocus scanning, exposure work and the capture still stood in. High Res Shot, focus stacking, Live ND and Live GND now finish, but the merge is a stand-in for the image processor. The first numbered releases, v2026.12.26 and v2026.12.27, cover 18 bodies.
+These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. On the OM-1, OM-1 Mark II and OM-3 the shutter and record buttons run through the firmware's own shooting tasks, with autofocus scanning, exposure work and the capture still stood in. High Res Shot, focus stacking, Live ND and Live GND now finish, but the merge is a stand-in for the image processor. The newest release, v2026.12.28.2 (2026-12-29), covers 18 bodies.
 
 ## Related work
 
@@ -327,4 +352,4 @@ These cameras are only the Atlas subset. Named stand-ins and harness-driven star
 - [OM-Emu fork by snipsengineering: Stylus 1 start-up](../sources/emu.fork-e111.md)
 - [Film looks for the Stylus 1, emulator only](../sources/emu.fork-e111-films.md)
 
-[Canonical record](../../records/projects/om-emu.yaml) · Last reviewed 28 Dec 2026.
+[Canonical record](../../records/projects/om-emu.yaml) · Last reviewed 29 Dec 2026.

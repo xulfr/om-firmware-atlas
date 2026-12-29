@@ -13,7 +13,7 @@ records:
   - capture
   - display
   - patching
-  last_reviewed: '2026-12-28'
+  last_reviewed: '2026-12-29'
   url: https://github.com/yogihybo/Olympus-EM5ii-Firmware
   kind: mod
   camera_ids:
@@ -22,9 +22,10 @@ records:
   related_projects:
   - project.caduceus-ep7
   - project.caduceus-em10-ii
-  status_summary: Version 1.2.0 (2026-12-26) is the current release. 1.3.0-alpha.3 (2026-12-27) is a test version with a
-    list of looks and your own looks saved on the camera. The README says every build was flashed and tested on a real E-M5
-    Mark II. It also says a user confirmed Preset MF with the Panasonic 12-32mm.
+  status_summary: Version 1.3.0 (2026-12-29) is the current release. It replaces the colour wheel with a list of looks and
+    saves your own looks on the camera. 1.4.0-alpha.1 of the same day is a test version for autofocus with the Panasonic
+    20mm f/1.7. The changelog says every version was flashed and tested on a real E-M5 Mark II. The README also says a user
+    confirmed Preset MF with the Panasonic 12-32mm.
   install_guides:
   - camera_id: camera.em5-ii
     firmware_id: firmware.em5-ii-4100
@@ -35,11 +36,11 @@ records:
     going_back: The builder also saves the official firmware in the restore folder. Copy it to the card and update the same
       way.
     going_back_url: https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#back-to-stock
-    checked_on: '2026-12-26'
+    checked_on: '2026-12-29'
   tagline: Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark II.
   description:
-  - This is a port of cakelesscoder's Caduceus for the PEN E-P7. Looks sit on the Color Creator dial and come from a LOOKS.BIN
-    file on the SD card, so changing them needs no new flash.
+  - This is a port of cakelesscoder's Caduceus for the PEN E-P7. You pick looks from a list on the screen. They come from
+    a LOOKS.BIN file on the SD card, so changing them needs no new flash.
   - 'You build the update on your own computer from two official files: E-M5 Mark II firmware 4.1 and PEN-F firmware 3.1,
     which supplies a small piece of colour code. The builder stops unless the result matches the build the author tested.'
   - Taking LOOKS.BIN off the card turns the looks off. Flashing the stock file, which the builder also prepares, removes
@@ -52,17 +53,17 @@ records:
     url: https://yogihybo.github.io/Olympus-EM5ii-Firmware/
   features:
   - name: More look packs
-    summary: Up to six more look files on the card besides LOOKS.BIN. In a test version, off by default.
+    summary: Two more look files on the card besides LOOKS.BIN, chosen with the front dial.
     camera_ids:
     - camera.em5-ii
-    status: testing
+    status: released
     themes:
     - own-looks
-    since: v1.3.0-alpha.2
+    since: v1.3.0
     source_ref: source.cem5ii.changelog
-  - name: Film looks on Color Creator
-    summary: 29 colour looks and 10 black and white film stocks from LOOKS.BIN, with grain, bloom, halation and split toning
-      in the JPEG.
+  - name: Film looks
+    summary: A Film picture mode with up to 32 looks from LOOKS.BIN and 10 black and white film stocks, with grain, bloom,
+      halation and split toning in the JPEG. It takes the place of Color Creator while looks are loaded.
     camera_ids:
     - camera.em5-ii
     status: released
@@ -108,8 +109,8 @@ records:
   - name: Edit a look on the camera
     status: released
     since: v1.2.0
-    summary: Change saturation, grain, glow, white balance shift, tones and tints of a look from its info panel. Changes
-      last until the camera is switched off.
+    summary: Change saturation, grain, glow, white balance shift, tones and tints of a look, and since 1.3.0 save the result
+      in My Looks.
     camera_ids:
     - camera.em5-ii
     themes:
@@ -117,13 +118,21 @@ records:
     - film-looks
     source_ref: source.cem5ii.changelog
   - name: Look list and My Looks
-    summary: A list of looks in place of the colour wheel, with your own looks saved on the camera. In a test version that
-      you build with Python.
+    summary: A list of looks by name over live view, with up to 32 of your own saved on the card.
+    camera_ids:
+    - camera.em5-ii
+    status: released
+    themes:
+    - film-looks
+    - own-looks
+    since: v1.3.0
+    source_ref: source.cem5ii.changelog
+  - name: Calmer autofocus for one Panasonic lens
+    summary: A Reduce AF Hunting switch, off by default, for the Panasonic 20mm f/1.7. In a test version.
     camera_ids:
     - camera.em5-ii
     status: testing
     themes:
-    - film-looks
-    - own-looks
-    since: v1.3.0-alpha.3
+    - lenses
+    since: v1.4.0-alpha.1
     source_ref: source.cem5ii.readme

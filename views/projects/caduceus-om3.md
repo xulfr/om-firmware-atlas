@@ -122,10 +122,10 @@ Dial Swap swaps the dials' jobs; in A a dial can set Auto ISO's slowest shutter 
 
 <div class="feature-card" markdown="1">
 
-**SD card build** <span class="pill pill-released">Available</span>
+**SD card build** <span class="pill pill-beta">Beta</span>
 { .feature-head #feature-sd-card-build }
 
-The same release with only a small loader flashed; Caduceus is read from OM3MOD on the card at each switch-on, using a method credited to OMKit. Without the card files the camera runs stock until the next switch-on. Since v0.42 the launcher asks which build you want.
+A beta, not for everyday use, because some test builds restart the camera right after switch-on. The same release with only a small loader flashed; Caduceus is read from OM3MOD on the card at each switch-on, using a method credited to OMKit. Without the card files the camera runs stock until the next switch-on. Since v0.42 the launcher asks which build you want.
 
 [OM-3](../cameras/om3.md) · since v0.41.1-sd
 { .card-meta }
@@ -442,7 +442,7 @@ Halation at strength 5 on a sample photo. *Caduceus for OM-3 tour; photo by Bler
 - Dial Swap and Picture Mode come just before Off in the button lists.
 - The notes say the firmware build was tested on a camera and the SD card build in the emulator only.
 
-SD card build: from v0.42 you only copy the card files, from any older version flash the loader once. After flashing, delete DCOLYMP/E1479999.BIN from the card.
+The project has called the SD card build a beta since 2026-12-29, because some SD card test builds restart the camera right after switch-on. Take the firmware build for everyday use. SD card build: from v0.42 you only copy the card files, from any older version flash the loader once. After flashing, delete DCOLYMP/E1479999.BIN from the card.
 { .release-warning }
 
 OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-3+%C2%B7+v0.42.1)
@@ -454,7 +454,7 @@ OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new
 
 ## Status and open questions { #research-notes }
 
-The current release is v0.42.1 (2026-12-24) for OM-3 firmware 1.1, a small update to v0.42 of the same day. One release now holds both builds: one written into the firmware, and one that flashes only a small loader and reads the rest from the SD card. The notes say v0.42 was tested on a camera; for v0.42.1 that covers the firmware build, while the SD card build ran in the emulator only. v0.42 brought black and white films, crop modes that stay set and faster photos. The unused Film Rolls code is gone. On 2026-11-25 the owner made the port photo-only.
+The current release is v0.42.1 (2026-12-24) for OM-3 firmware 1.1, a small update to v0.42 of the same day. The project has called the SD card build a beta since 2026-12-29, because some SD card test builds restart the camera right after switch-on. Take the firmware build for everyday use. One release now holds both builds: one written into the firmware, and one that flashes only a small loader and reads the rest from the SD card. The notes say v0.42 was tested on a camera; for v0.42.1 that covers the firmware build, while the SD card build ran in the emulator only. v0.42 brought black and white films, crop modes that stay set and faster photos. The unused Film Rolls code is gone. On 2026-11-25 the owner made the port photo-only.
 
 - [Battery drain reports (#dev-general 22–23 Nov, androidfanman & fishku; #om3-help 23 Nov, Yima): early v0.40.x observation of ~21.6% per 100 shots (~460 vs CIPA 590), alongside a v0.40.3-beta4 counter-report of 136 shots over 2 h at −2 °C with 94% left when switched off between shots.](https://discord.gg/gUNSYHFJPg) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> (needs evidence)
 - [Cold start-up speed (#om3-help 23 Nov, Yima): start-up reported about 2× slower than stock on v0.40.3-beta4.](https://discord.gg/gUNSYHFJPg) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> (needs evidence)
@@ -524,4 +524,4 @@ Talk about it at [Caduceus Discord](../../docs/community.md#caduceus-discord), [
 - [OM-3 tone and colour summary](../sources/om3.note-tone-colour.md)
 - [Caduceus for OM-3, fork by buburun](../sources/om3.buburun-fork.md)
 
-[Canonical record](../../records/projects/caduceus-om3.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/projects/caduceus-om3.yaml) · Last reviewed 29 Dec 2026.

@@ -11,7 +11,7 @@ Unlock the phone and the camera wakes up.
 
 </div>
 
-**Type:** tool · **Cameras:** [Air A01](#for-air-a01) · **Maintained by** [haoling](https://github.com/haoling)
+**Type:** tool · **Cameras:** [Air A01](#for-air-a01) · **Latest release:** [v0.1.24](https://github.com/haoling/olympus-air-home/releases/tag/v0.1.24), 30 Nov 2026 · **Maintained by** [haoling](https://github.com/haoling)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Phone as a dedicated controller</li></ul></div></div>
@@ -36,7 +36,7 @@ It does not change the camera's firmware.
 **For this camera:** A tool; it does not change the camera. Covers this camera for: Phone as a dedicated controller (released).
 { .card-for }
 
-**Get it:** [Project home](https://github.com/haoling/olympus-air-home)
+**Get it:** [v0.1.24](https://github.com/haoling/olympus-air-home/releases/tag/v0.1.24), 30 Nov 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/air-a01.md) · [Research and tests](../cameras/air-a01.md#research)
@@ -63,6 +63,24 @@ Live view with touch focus, picture album and automatic connection.
 </div>
 
 </div>
+
+## Latest release { #releases }
+
+<div class="release-item" markdown="1">
+
+**[olympus-air-home 0.1.24](https://github.com/haoling/olympus-air-home/releases/tag/v0.1.24)** · 30 Nov 2026
+{ .release-head }
+
+- Fixes shooting settings that never finished loading.
+
+In development, and in Japanese only.
+{ .release-warning }
+
+Air A01: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+Air+A01+%C2%B7+stock+firmware%3A+&package=olympus-air-home+%C2%B7+v0.1.24)
+{ .release-scope }
+
+</div>
+
 
 ## Status and open questions { #research-notes }
 

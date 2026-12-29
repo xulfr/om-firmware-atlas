@@ -37,16 +37,16 @@ OM-D E-M10 Mark II: [Report your result](https://github.com/xulfr/om-firmware-at
 
 <div class="release-item" markdown="1">
 
-**[0.5.2](https://github.com/jbierling/Caduceus-EM10II/releases/tag/v0.5.2)** · 26 Dec 2026
+**0.5.2** · 26 Dec 2026
 { .release-head }
 
 - Fixes the infrared colour swap turning itself back on, a fault in 0.3.0 to 0.5.1.
 
+No longer on GitHub (checked 29 Dec 2026). Kept here as history.
+{ .release-scope }
+
 Tested as test builds on one camera. The release files themselves ran only in an emulator.
 { .release-warning }
-
-OM-D E-M10 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+II+%C2%B7+v0.5.2)
-{ .release-scope }
 
 </div>
 

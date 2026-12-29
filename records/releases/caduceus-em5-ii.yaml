@@ -1,6 +1,40 @@
 schema_version: 1
 records:
 - type: release
+  id: release.caduceus-em5-ii.v1.4.0-alpha.1
+  project_id: project.caduceus-em5-ii
+  tag: v1.4.0-alpha.1
+  title: 1.4.0-alpha.1 (test version)
+  date: '2026-12-29'
+  prerelease: true
+  camera_ids:
+  - camera.em5-ii
+  highlights:
+  - A switch meant to reduce autofocus hunting with the Panasonic 20mm f/1.7. It is off by default.
+  warning: A test version for one lens. The online builder makes 1.3.0, the version for everyday use.
+  source_ref: source.cem5ii.readme
+- type: release
+  id: release.caduceus-em5-ii.v1.3.0
+  project_id: project.caduceus-em5-ii
+  tag: v1.3.0
+  title: 1.3.0
+  date: '2026-12-29'
+  prerelease: false
+  camera_ids:
+  - camera.em5-ii
+  highlights:
+  - A list of looks by name in place of the Color Creator wheel.
+  - My Looks saves up to 32 of your own looks.
+  - Two extra look packs, and a Film picture mode.
+  - Aperture preview no longer moves the lens in Preset MF.
+  warning: Olympus's own Color Creator can't be reached while looks are loaded. Changing or saving a look while recording
+    a movie was not checked.
+  source_ref: source.cem5ii.changelog
+  installation:
+    camera.em5-ii:
+      firmware_id: firmware.em5-ii-4100
+      url: https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/0a08de327a1a386acdb0f8ae86659ed577a3c948/README.md#install
+- type: release
   id: release.caduceus-em5-ii.v1.3.0-alpha.3
   project_id: project.caduceus-em5-ii
   tag: v1.3.0-alpha.3

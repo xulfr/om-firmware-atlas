@@ -2,7 +2,43 @@
 
 # Caduceus for E-M10 Mark IV: releases
 
-10 releases, newest first. [Back to the project](../projects/caduceus-em10-iv.md).
+12 releases, newest first. [Back to the project](../projects/caduceus-em10-iv.md).
+
+<div class="release-item" markdown="1">
+
+**[Caduceus for OM-D E-M10 Mark IV v0.5.3](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.3)** · 29 Dec 2026
+{ .release-head }
+
+- High Res Shot, an 80 megapixel raw file from a tripod, and Live ND.
+- Pro Capture, a small focus point and a preset focus distance.
+- Highlights, midtones and shadows of a look now work, so some looks change.
+- A web page can build the update, with nothing to install.
+
+Charging while switched on is experimental. Use a wall adapter only, never a computer, hub or power bank. macOS shows the 80 megapixel files garbled; OM Workspace opens them.
+{ .release-warning }
+
+OM-D E-M10 Mark IV: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.5.3)
+{ .release-scope }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[Caduceus for OM-D E-M10 Mark IV v0.5.2](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2)** · 28 Dec 2026
+{ .release-head }
+
+- The Delete and Super Control Panel buttons can take other functions, with new actions such as Next Look and Screenshot.
+- Custom modes C1 to C4 can be saved and recalled from the menu.
+- AE bracketing, and a shutter button that can start and stop video.
+- Looks in slow motion and time-lapse movies.
+
+Saving a custom mode overwrites the stored C1 to C4. If you set ISO-Auto Default to LOW, set it back to 200 before you flash the official firmware.
+{ .release-warning }
+
+OM-D E-M10 Mark IV: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.5.2)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

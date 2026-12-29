@@ -9,6 +9,7 @@ An Android app that writes film recipes to the OM-3 over Wi-Fi. In Chinese.
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [om3-recipes-tool.yaml](../../../records/projects/om3-recipes-tool.yaml) | Project scope, related work and contribution destination | 1,292 | ~323 |
+| [om3-recipes-tool.yaml](../../../records/releases/om3-recipes-tool.yaml) | Releases, newest first, with install details and warnings | 436 | ~109 |
 | [om3-recipes-tool.yaml](../../../records/sources/om3-recipes-tool.yaml) | Find the relevant source/observation ID; use bounded reads | 349 | ~88 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

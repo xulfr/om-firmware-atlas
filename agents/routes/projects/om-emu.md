@@ -4,12 +4,12 @@
 
 Firmware lab, model ports, traces and patch overlays.
 
-[Contribution home](https://github.com/flatpanda/om-emu/issues). These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. On the OM-1, OM-1 Mark II and OM-3 the shutter and record buttons run through the firmware's own shooting tasks, with autofocus scanning, exposure work and the capture still stood in. High Res Shot, focus stacking, Live ND and Live GND now finish, but the merge is a stand-in for the image processor. The first numbered releases, v2026.12.26 and v2026.12.27, cover 18 bodies.
+[Contribution home](https://github.com/flatpanda/om-emu/issues). These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results establish. On the OM-1, OM-1 Mark II and OM-3 the shutter and record buttons run through the firmware's own shooting tasks, with autofocus scanning, exposure work and the capture still stood in. High Res Shot, focus stacking, Live ND and Live GND now finish, but the merge is a stand-in for the image processor. The newest release, v2026.12.28.2 (2026-12-29), covers 18 bodies.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om-emu.yaml](../../../records/projects/om-emu.yaml) | Project scope, related work and contribution destination | 5,602 | ~1,401 |
-| [om-emu.yaml](../../../records/releases/om-emu.yaml) | Releases, newest first, with install details and warnings | 737 | ~185 |
-| [emu.yaml](../../../records/sources/emu.yaml) | Find the relevant source/observation ID; use bounded reads | 5,901 | ~1,476 |
+| [om-emu.yaml](../../../records/projects/om-emu.yaml) | Project scope, related work and contribution destination | 6,161 | ~1,541 |
+| [om-emu.yaml](../../../records/releases/om-emu.yaml) | Releases, newest first, with install details and warnings | 1,799 | ~450 |
+| [emu.yaml](../../../records/sources/emu.yaml) | Find the relevant source/observation ID; use bounded reads | 5,872 | ~1,468 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

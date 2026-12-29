@@ -6,8 +6,7 @@ A backup of the settings each camera gets at the factory.
 
 <div class="cta-row" markdown="1">
 
-[Project home](https://github.com/traragonm/oly-em1mk1){ .btn .btn-primary }
-[Ask or report issues](https://github.com/traragonm/oly-em1mk1/issues){ .btn .btn-ghost }
+[Project home](https://github.com/traragonm){ .btn .btn-primary }
 
 </div>
 
@@ -34,7 +33,7 @@ It uses a write command in the camera's own debug shell.
 **For this camera:** A research project; it does not change the camera. Covers this camera for: Calibration backup (research).
 { .card-for }
 
-**Get it:** [Project home](https://github.com/traragonm/oly-em1mk1)
+**Get it:** [Project home](https://github.com/traragonm)
 { .card-get }
 
 [Install a mod on this camera](../cameras/em1.md) · [Research and tests](../cameras/em1.md#research)
@@ -64,7 +63,7 @@ Writes the calibration memory to a file on the card.
 
 ## Status and open questions { #research-notes }
 
-In progress on 2026-12-28. A changed update file was accepted by a real camera, and the dump worked in an emulator. Starting it automatically on the camera does not work yet.
+No longer public on GitHub, checked on 2026-12-29. No reason is known. On 2026-12-28 it was in progress: a changed update file was accepted by a real camera and the dump worked in an emulator, but starting it automatically on the camera did not work yet.
 
 ## Related work
 
@@ -75,4 +74,4 @@ In progress on 2026-12-28. A changed update file was accepted by a real camera, 
 - [E-M1 calibration dump overview](../sources/em1-calibration-dump.readme.md)
 - [E-M1 calibration dump notes](../sources/em1-calibration-dump.handoff.md)
 
-[Canonical record](../../records/projects/em1-calibration-dump.yaml) · Last reviewed 28 Dec 2026.
+[Canonical record](../../records/projects/em1-calibration-dump.yaml) · Last reviewed 29 Dec 2026.

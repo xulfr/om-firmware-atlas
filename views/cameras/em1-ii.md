@@ -31,6 +31,9 @@ On this page: [EM12 Firmware](#em12-firmware) · [Olymging Recipe](#olymging-rec
 **v1.6.0**, 22 Dec 2026 · For official firmware 3.7
 { .release-scope }
 
+Newer test version: [v1.6.1-alpha (pre-release)](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.1-alpha), 28 Dec 2026.
+{ .release-scope }
+
 Unofficial, and only for the E-M1 Mark II. The publisher did only a first camera test and says going back may not be possible after a fault. The debug log is on by default and can be turned off in the menu.
 { .release-warning }
 
@@ -60,20 +63,20 @@ Unofficial, and only for the E-M1 Mark II. The publisher did only a first camera
 
 ## Olymging Recipe { #olymging-recipe }
 
-**hv12**, 25 Dec 2026 · For official firmware 3.7
+**hs3**, 28 Dec 2026 · For official firmware 3.7
 { .release-scope }
 
-Use at your own risk. The project does not promise that a failed update can be recovered.
+Use at your own risk. Above 1/8000, moving subjects can look skewed and LED light can show banding. The project does not promise that a failed update can be recovered.
 { .release-warning }
 
-[Install guide](https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation){ .btn .btn-primary } · [Release notes & files](https://github.com/gguram/Olymging_Recipe/releases/tag/hv12)
+[Install guide](https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation){ .btn .btn-primary } · [Release notes & files](https://github.com/gguram/Olymging_Recipe/releases/tag/hs3)
 
 **What you get**
 
 - **Recipes from Nikon and Lightroom files.** Converted on your computer, then chosen from the Picture Mode list.
 - **Heavy and Super Heavy modes.** Closer to the original preset, with clarity, texture and dehaze, for about 4 or 16 seconds a photo.
 - **Film grain.** Six strengths, three sizes and optional colour grain, in photos only.
-- [1 more feature](../projects/olymging-recipe.md#features)
+- [2 more features](../projects/olymging-recipe.md#features)
 
 **How it was tested.** No camera test recorded for this release.
 

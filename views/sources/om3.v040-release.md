@@ -8,7 +8,7 @@ Releases XPan, 21:9 and 5:4 crops, black and white JPEG borders, and adjustable 
 
 **Kind:** github release. **Locator:** GitHub release 451697042.
 
-**Revision / release:** `v0.40`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-20.
+**Revision / release:** `v0.40`. **Retrieved:** 2026-11-20. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of the maintainer’s release notes.
 

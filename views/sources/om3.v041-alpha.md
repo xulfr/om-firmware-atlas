@@ -8,7 +8,7 @@ Early test version with new Picture Mode pages; the maintainer reports camera te
 
 **Kind:** github release. **Locator:** GitHub release notes for v0.41-alpha (tag commit 8876a94774602de44fb2c93bc65001593574d3e7).
 
-**Revision / release:** `v0.41-alpha`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `v0.41-alpha`. **Retrieved:** 2026-11-24. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of the maintainer’s release notes.
 

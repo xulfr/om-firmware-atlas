@@ -8,7 +8,7 @@ The researcher's submission to the Atlas, publication context and the scope of t
 
 **Kind:** github comment. **Locator:** Issue 45 opening post, 2026-11-26.
 
-**Revision / release:** `Mutable page; no pinned revision`. **Retrieved:** 2026-11-26. **Last source check:** 2026-11-26.
+**Revision / release:** `Mutable page; no pinned revision`. **Retrieved:** 2026-11-26. **Last source check:** 2026-12-29.
 
 **Publication:** public. Public submission by the researcher for reuse; summarised.
 

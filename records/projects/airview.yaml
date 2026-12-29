@@ -11,7 +11,7 @@ records:
   - interfaces
   - capture
   - tooling
-  last_reviewed: '2026-12-28'
+  last_reviewed: '2026-12-29'
   url: https://github.com/stanelie/airview
   kind: tool
   camera_ids:
@@ -20,8 +20,8 @@ records:
   related_projects:
   - project.air-m5view
   - project.aira01-apps
-  status_summary: The author built and measured it with a real Air A01. The newest release tag is v0.2.0 from 2026-08-25.
-    The Atlas has not checked whether it includes a ready-made file, so expect to build it yourself.
+  status_summary: The author built and measured it with a real Air A01. The newest release is v0.2.0 from 2026-08-25, with
+    a ready-made file for the display board.
   tagline: A round touch viewfinder with full exposure control.
   description:
   - It shows live view at about ten frames a second on a ready-made display board, with the shooting settings on top.

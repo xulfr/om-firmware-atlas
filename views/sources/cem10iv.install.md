@@ -2,16 +2,16 @@
 
 # Caduceus for E-M10 Mark IV install guide
 
-Checks, stock file identity, the installer and command-line builds, flashing, restore and the default features of v0.5.1.
+Browser builder, installer and command-line builds, every feature with its test state, flashing and restore, for v0.5.3.
 
-**[Open original source](https://github.com/hessius/Caduceus-EM10IV/blob/4ace620a7808d4f1477a1aab36685cdac4dd07de/docs/INSTALL.md)**
+**[Open original source](https://github.com/hessius/Caduceus-EM10IV/blob/dccf1e1715b1789e0d8b5514986d491d0061feaa/docs/INSTALL.md)**
 
 **Kind:** github file. **Locator:** docs/INSTALL.md.
 
-**Revision / release:** `4ace620a7808d4f1477a1aab36685cdac4dd07de`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `dccf1e1715b1789e0d8b5514986d491d0061feaa`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Last reviewed 29 Dec 2026.

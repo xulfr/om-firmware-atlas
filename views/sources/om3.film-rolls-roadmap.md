@@ -8,7 +8,7 @@ The flash-once design (thin flashed sockets, code and hooks in a card file), the
 
 **Kind:** github file. **Locator:** FILM-ROLLS-ROADMAP.md.
 
-**Revision / release:** `c038fa6491d13f21908d3f06fe097b35fac553dc`. **Retrieved:** 2026-11-26. **Last source check:** 2026-11-26.
+**Revision / release:** `c038fa6491d13f21908d3f06fe097b35fac553dc`. **Retrieved:** 2026-11-26. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; a working document that mixes camera-tested, emulator-only and planned items, kept apart here.
 

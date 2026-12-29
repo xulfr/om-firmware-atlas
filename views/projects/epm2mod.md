@@ -20,7 +20,7 @@ Film simulations, interval shooting, focus peaking and a level gauge for the PEN
 
 </div>
 
-**Type:** mod · **Cameras:** [PEN E-PM2](#for-epm2) · **Latest release:** [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11), 11 Dec 2026 · **Newer test version:** [v2026.12.27-rc.2 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.2), 27 Dec 2026 · **Maintained by** [cfu288](https://github.com/cfu288)
+**Type:** mod · **Cameras:** [PEN E-PM2](#for-epm2) · **Latest release:** [v2026.12.29](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.29), 29 Dec 2026 · **Maintained by** [cfu288](https://github.com/cfu288)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Mysets on Fn and the top menu</li><li>Film simulations</li><li>Interval shooting</li><li>Level gauge</li><li>Focus peaking</li><li>Lowest S/S Setting for ISO Auto</li></ul><p>and 8 more</p></div></div>
@@ -54,10 +54,7 @@ Not every limit can be lifted. A test build that raised the shutter limit to 1/8
 **For this camera:** 14 features, including Mysets on Fn and the top menu, Film simulations and Interval shooting.
 { .card-for }
 
-**Get it:** [v2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11), 11 Dec 2026 · [Install guide](https://github.com/cfu288/EPM2Mod/blob/main/README.md#install)
-{ .card-get }
-
-Newer test version: [v2026.12.27-rc.2 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.2), 27 Dec 2026.
+**Get it:** [v2026.12.29](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.29), 29 Dec 2026 · [Install guide](https://github.com/cfu288/EPM2Mod/blob/main/README.md#install)
 { .card-get }
 
 [Install a mod on this camera](../cameras/epm2.md) · [Research and tests](../cameras/epm2.md#research)
@@ -217,24 +214,24 @@ A Custom Menu J row, Off by default, that writes EPM2LOG.BIN to the card for dev
 
 <div class="feature-card" markdown="1">
 
-**Webcam for Mac** <span class="pill pill-testing">Testing</span>
+**Webcam for Mac** <span class="pill pill-released">Available</span>
 { .feature-head #feature-webcam-for-mac }
 
-Streams 1920 x 1080 live view at 30 frames a second to video apps on a Mac over USB, with its own menu bar app. In a test version.
+Streams 1920 x 1080 live view at 30 frames a second to video apps on a Mac over USB, with its own menu bar app.
 
-[PEN E-PM2](../cameras/epm2.md) · since v2026.12.27-rc.1
+[PEN E-PM2](../cameras/epm2.md) · since v2026.12.29
 { .card-meta }
 
 </div>
 
 <div class="feature-card" markdown="1">
 
-**Tethered shooting for Mac** <span class="pill pill-testing">Testing</span>
+**Tethered shooting for Mac** <span class="pill pill-released">Available</span>
 { .feature-head #feature-tethered-shooting-for-mac }
 
-Sends each photo over the USB cable to a folder on a Mac as you shoot. In a test version.
+Sends each photo over the USB cable to a folder on a Mac as you shoot. The guide shows how to use it with Capture One.
 
-[PEN E-PM2](../cameras/epm2.md) · since v2026.12.27-rc.1
+[PEN E-PM2](../cameras/epm2.md) · since v2026.12.29
 { .card-meta }
 
 </div>
@@ -245,45 +242,26 @@ Sends each photo over the USB cable to a folder on a Mac as you shoot. In a test
 
 <div class="release-item" markdown="1">
 
-**[EPM2Mod 2026.12.11](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11)** · 11 Dec 2026
+**[EPM2Mod 2026.12.29](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.29)** · 29 Dec 2026
 { .release-head }
 
-- Mysets on Fn (a toggle) and in place of iAUTO on the top menu (Custom Menu B).
-- Snap focus: Fn drives to a preset focus distance. The notes say it was tested on three Olympus M.Zuiko lenses and accuracy depends on the lens.
-- Film simulations Nostalgic Neg., Classic Neg. and Bleach Bypass, your own .cube LUT, and slot selection that shows the default art filters.
-- Fixes for ART BKT EXIF metadata, the LV Close Up Mode label and SD corruption over USB with Debug Log on; a USB camera shell and on-camera scripts for developers.
-- The notes call it the camera-tested build with the release date put on the Firmware screen, so the released file's checksum differs from the tested build's.
+- Use the camera as a webcam on a Mac over the USB cable.
+- Tethered shooting: each photo goes to a folder on the Mac.
+- Live view comes back when a USB session ends, and the camera keeps taking photos after the ON/OFF button is pressed with the cable in.
 
-Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk. If the IS icon blinks at power-on the stabilizer is broken; use Disable IBIS in the installer.
+Unofficial firmware, only for the Olympus PEN E-PM2. The webcam and tethered shooting need a Mac. Pulling the cable during a stream has not been tested on the camera.
 { .release-warning }
 
-PEN E-PM2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.11)
+PEN E-PM2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.29)
 { .release-scope }
 
 </div>
 
-### Newer test version { #test-version }
-
-<div class="release-item" markdown="1">
-
-**[EPM2Mod 2026.12.27 rc.2 (test version)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.2)** <span class="pill pill-alpha">Pre-release</span> · 27 Dec 2026
-{ .release-head }
-
-- Fixes the Mac webcam part being replaced on update.
-
-A test version. Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk.
-{ .release-warning }
-
-PEN E-PM2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.27-rc.2)
-{ .release-scope }
-
-</div>
-
-[All 15 releases](../releases/epm2mod.md)
+[All 18 releases](../releases/epm2mod.md)
 
 ## Status and open questions { #research-notes }
 
-The latest final release is v2026.12.11, which its notes call the camera-tested build. It adds Mysets on Fn and the top menu, snap focus (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix lenses), three more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge, focus peaking, Lowest S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured as not usable on 2026-12-04. The v2026.11.20 release is no longer published. The project calls the firmware unofficial and at the user's own risk. Two test versions of 2026-12-27 add a webcam and tethered shooting for a Mac, which are not in a final release yet.
+The latest final release is v2026.12.29. It adds a webcam and tethered shooting for a Mac, and the project reports that every webcam check on the camera passed. v2026.12.11 brought Mysets on Fn and the top menu, snap focus (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix lenses), three more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge, focus peaking, Lowest S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured as not usable on 2026-12-04. The v2026.11.20 release is no longer published. The project calls the firmware unofficial and at the user's own risk. Pulling the cable during a stream has not been tested on the camera.
 
 - [ISO LOW (about ISO 100, as on the E-PL6) was taken out of the release build on 2026-12-10. The E-P5 design worked on the camera but costs highlights in the RAW; a design using the ISO 200 gain hung the camera on bursts, and a third gives JPEGs 0.2 to 0.7 stop too dark.](https://github.com/cfu288/EPM2Mod/pull/43) (paused)
 
@@ -327,5 +305,7 @@ The latest final release is v2026.12.11, which its notes call the camera-tested 
 - [EPM2Mod 2026.12.11 release notes](../sources/epm2.v20261211.md)
 - [EPM2Mod webcam guide](../sources/epm2.guide-webcam.md)
 - [EPM2Mod tethered shooting guide](../sources/epm2.guide-tethered.md)
+- [EPM2Mod webcam-19 camera log](../sources/epm2.camera-log-webcam-19.md)
+- [EPM2Mod webcam-18 camera log](../sources/epm2.camera-log-webcam-18.md)
 
-[Canonical record](../../records/projects/epm2mod.yaml) · Last reviewed 28 Dec 2026.
+[Canonical record](../../records/projects/epm2mod.yaml) · Last reviewed 29 Dec 2026.

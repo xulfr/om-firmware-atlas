@@ -10,7 +10,7 @@ Model E109
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [E-M1 Panasonic Dual I.S.](#em1-dual-is) · [em1-fwmod](#em1-fwmod)
+On this page: [E-M1 Panasonic Dual I.S.](#em1-dual-is) · [em1-fwmod](#em1-fwmod) · [In development](#in-development)
 { .page-jumps }
 
 
@@ -47,30 +47,42 @@ On this page: [E-M1 Panasonic Dual I.S.](#em1-dual-is) · [em1-fwmod](#em1-fwmod
 
 ## em1-fwmod { #em1-fwmod }
 
-**v0.1.0**, 16 Dec 2026 · For official firmware 4.6
+**v0.2.0**, 29 Dec 2026 · For official firmware 4.6
 { .release-scope }
 
-[Install guide](https://github.com/HolmHaensel/em1-fwmod/blob/main/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.1.0)
+Before you go back to the official file, set the right and down arrow buttons to Flash, Drive, ISO or WB.
+{ .release-warning }
+
+[Install guide](https://github.com/HolmHaensel/em1-fwmod/blob/main/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.2.0)
 
 **What you get**
 
 - **Focus stacking with any lens.** Removes the lens list check. Results with unlisted lenses are not verified.
 - **Higher 1080p bitrate.** Raises the Fine limit from 24 to 75 Mbps.
-- **Assignable arrow buttons.** The right and down buttons take any of 29 functions.
-- [1 more feature](../projects/em1-fwmod.md#features)
+- **Assignable arrow buttons.** The right and down buttons take 27 functions. The author tried the menus and four functions on the camera, the rest in an emulator. The version in v0.1.0 did not work.
+- [4 more features](../projects/em1-fwmod.md#features)
 
 **How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
 - **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You get the official firmware file yourself, then run a command that names the changes you want.
-- **Going back to stock.** Copy the official file to the card and update the same way. The author tested this on one camera. [Steps for going back](https://github.com/HolmHaensel/em1-fwmod/blob/main/INSTALL.md#4-go-back-to-the-original-firmware)
+- **Going back to stock.** First set the right and down arrow buttons to Flash, Drive, ISO or WB. Then copy the official file to the card and update the same way. The author tested this on one camera. [Steps for going back](https://github.com/HolmHaensel/em1-fwmod/blob/main/INSTALL.md#4-go-back-to-the-original-firmware)
 
 </div>
 
 [Full project details](../projects/em1-fwmod.md#for-em1)
 
 </section>
+
+## In development { #in-development }
+
+### Olymging Recipe { #olymging-recipe }
+
+A test version that ran in an emulator only. The project says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
+
+[Full project details](../projects/olymging-recipe.md#for-em1)
+
 
 ## Apps for this camera { #apps }
 
@@ -111,7 +123,8 @@ Stock update file OLY_E_109_4600_0000_0000.BIN.
 - [E-M1 Panasonic Dual I.S.](../projects/em1-dual-is.md#for-em1) · [Repository or project home](https://github.com/elenhinan/em1-mft-dual-is)
 - [em1-fwmod](../projects/em1-fwmod.md#for-em1) · [Repository or project home](https://github.com/HolmHaensel/em1-fwmod)
 - [E-M1 Capture (omcap)](../projects/omcap.md#for-em1) · [Repository or project home](https://github.com/HolmHaensel/omcap)
-- [E-M1 calibration dump](../projects/em1-calibration-dump.md#for-em1) · [Repository or project home](https://github.com/traragonm/oly-em1mk1)
+- [E-M1 calibration dump](../projects/em1-calibration-dump.md#for-em1) · [Repository or project home](https://github.com/traragonm)
+- [Olymging Recipe](../projects/olymging-recipe.md#for-em1) · [Repository or project home](https://github.com/gguram/Olymging_Recipe)
 
 ## Sources and record
 

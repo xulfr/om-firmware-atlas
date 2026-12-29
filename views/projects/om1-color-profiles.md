@@ -2,7 +2,7 @@
 
 # OM-1 colour profiles
 
-A colour wheel and wide photo shapes for the original OM-1.
+A colour wheel, wide photo shapes and half-frame pairs for the original OM-1.
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
@@ -18,7 +18,7 @@ A colour wheel and wide photo shapes for the original OM-1.
 **Type:** mod · **Cameras:** [OM-1](#for-om1) · **Maintained by** [BlueRibbonBeer](https://github.com/BlueRibbonBeer)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Colour wheel</li><li>5:4, XPan and 21:9 shapes</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Colour wheel</li><li>5:4, XPan and 21:9 shapes</li><li>Half-frame pairs</li></ul></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -29,7 +29,9 @@ The colour wheel gives the OM-1 something the OM-3 has: five profiles where each
 
 Three extra photo shapes appear in the Image Aspect menu, with frame lines on the rear screen and in the viewfinder.
 
-One Python program adds both to your own copy of the firmware. It works on stock 1.9 and on a community version of OM-1 Mark II firmware for the OM-1, and stops if the file is anything else.
+The half-frame mode joins two shots into one picture, side by side, and keeps both originals. It needs an extra folder on the card.
+
+One Python program adds all three to your own copy of the firmware, and you can leave any of them out. It works on stock 1.9 and on a community version of OM-1 Mark II firmware for the OM-1, and stops if the file is anything else.
 
 ## Cameras
 
@@ -37,7 +39,7 @@ One Python program adds both to your own copy of the firmware. It works on stock
 
 ### OM-1 { #for-om1 }
 
-**For this camera:** Listed for this camera: Colour wheel (testing), 5:4, XPan and 21:9 shapes (testing).
+**For this camera:** Listed for this camera: Colour wheel (testing), 5:4, XPan and 21:9 shapes (testing), Half-frame pairs (testing).
 { .card-for }
 
 **Get it:** No release for this camera yet.
@@ -78,11 +80,23 @@ Extra choices in Image Aspect with frame lines on both screens. Saved photos are
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Half-frame pairs** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-half-frame-pairs }
+
+Two shots joined into one 5184 x 3456 JPEG, with the first shown beside live view. Version 5.7 worked on one camera; the combined 5.8 build has not been tried on one.
+
+[OM-1](../cameras/om1.md)
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Status and open questions { #research-notes }
 
-Partly tested. The README says the camera starts, shows the frame lines and moves the focus point normally. Saved photos, the histogram, playback and magnified focus are still to be checked on a camera.
+Partly tested, and only on an OM-1 that runs a community version of OM-1 Mark II firmware. There the wheel, the frame lines, the focus point and the half-frame mode worked. On stock 1.9 everything has run in an emulator only. Saved crops, the histogram, playback and magnified focus are still to be checked on a camera.
 
 ## Talk and report { #where-to-talk }
 
@@ -99,4 +113,4 @@ Partly tested. The README says the camera starts, shows the frame lines and move
 - [OM-1 colour wheel notes](../sources/om1-color-profiles.ccwheel.md)
 - [OM-1 photo shapes notes](../sources/om1-color-profiles.crop.md)
 
-[Canonical record](../../records/projects/om1-color-profiles.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/om1-color-profiles.yaml) · Last reviewed 29 Dec 2026.

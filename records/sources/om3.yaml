@@ -3,13 +3,13 @@ records:
 - type: source
   id: source.om3.readme
   title: Caduceus OM-3 overview
-  summary: Latest v0.42.1 (2026-12-24), one release with a firmware build and an SD card build; feature list, install steps
-    and going back.
+  summary: Latest v0.42.1 (2026-12-24), one release with a firmware build and an SD card build, which is a beta since 2026-12-29;
+    feature list, install steps and going back.
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: README.md
-  commit: 7c87953dadeba226e8b44ee1d25ccb7843955295
-  last_reviewed: '2026-12-26'
+  commit: 2e73bed65098e812718f7d524fd78d20d245eb89
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.om3.formats
   title: OM-3 card formats
@@ -18,8 +18,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: docs/FORMATS.md
-  commit: 7c87953dadeba226e8b44ee1d25ccb7843955295
-  last_reviewed: '2026-12-26'
+  commit: 2e73bed65098e812718f7d524fd78d20d245eb89
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.om3.looklab
   title: OM-3 LookLab
@@ -46,10 +46,10 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: ROADMAP.md
-  commit: 7c87953dadeba226e8b44ee1d25ccb7843955295
+  commit: 2e73bed65098e812718f7d524fd78d20d245eb89
   locator: 'ROADMAP.md: colour profiles, lenses, buttons and "Video: not planned"'
   published_on: null
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-29'
   reuse_note: Attributed summary; statuses are the owner's own.
 - type: source
   id: source.om3.releases
@@ -71,10 +71,10 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: docs/DEVELOPER_NOTES.md
-  commit: 02f1feabcf6caede04fdabf682178aec236c6d78
+  commit: 2e73bed65098e812718f7d524fd78d20d245eb89
   locator: 'docs/DEVELOPER_NOTES.md: Proven on the camera'
   published_on: null
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-29'
   reuse_note: Named addresses and short attributed notes only; derivations and code stay upstream.
 - type: source
   id: source.om3.notes
@@ -107,6 +107,7 @@ records:
   locator: GitHub release 452173741
   published_on: '2026-11-20'
   last_reviewed: '2026-11-20'
+  last_checked: '2026-12-29'
   content_sha256: 618c8dd63f2e917b99883c264e8123e4a407bde7604385cc0fb9311ca7ed6f7e
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
@@ -119,6 +120,7 @@ records:
   locator: GitHub release 452071874
   published_on: '2026-11-19'
   last_reviewed: '2026-11-20'
+  last_checked: '2026-12-29'
   content_sha256: 391b99ca70267ff9f323f70b1c9810fb81ef467af0d0e78316c749c6b95a62f2
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
@@ -131,6 +133,7 @@ records:
   locator: GitHub release 451697042
   published_on: '2026-11-19'
   last_reviewed: '2026-11-20'
+  last_checked: '2026-12-29'
   content_sha256: 2e45d25f6716b8efbe548b88852f50750043465ada057838ee540c2048a4b608
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
@@ -143,6 +146,7 @@ records:
   locator: GitHub release 451525944
   published_on: '2026-11-19'
   last_reviewed: '2026-11-20'
+  last_checked: '2026-12-29'
   content_sha256: 0eb5eab21d5a1ae8a4100b99a3a62c6d8881b443a453f954a786221e38847b96
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
@@ -155,6 +159,7 @@ records:
   locator: GitHub release 450903040
   published_on: '2026-11-19'
   last_reviewed: '2026-11-20'
+  last_checked: '2026-12-29'
   content_sha256: dd5049edeea5ca196fa0064208f87857b4349c727b68442107e794957606f041
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
@@ -167,6 +172,7 @@ records:
   locator: GitHub release 450743221
   published_on: '2026-11-19'
   last_reviewed: '2026-11-20'
+  last_checked: '2026-12-29'
   content_sha256: 96907b5c837914693fdc7afbdacb81e37d051d83ba87604dcc7804a0bb06af10
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
@@ -178,6 +184,7 @@ records:
   locator: Atlas issue 10, original report
   published_on: '2026-11-19'
   last_reviewed: '2026-11-20'
+  last_checked: '2026-12-29'
   reuse_note: Attributed user report. The issue gives a version label and no package hash.
 - type: source
   id: source.om3.v0403-beta2
@@ -228,6 +235,7 @@ records:
   locator: GitHub release notes for v0.40.3-beta4
   published_on: '2026-11-21'
   last_reviewed: '2026-11-22'
+  last_checked: '2026-12-29'
   content_sha256: 533324a51f5c6adbdc28b339803b804fd09675b358adfa3c33b479fe6eb6c268
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
@@ -238,8 +246,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: CHANGELOG.md
-  commit: 7c87953dadeba226e8b44ee1d25ccb7843955295
-  last_reviewed: '2026-12-26'
+  commit: 2e73bed65098e812718f7d524fd78d20d245eb89
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.om3.v0403
   title: Caduceus for OM-3 v0.40.3
@@ -251,6 +259,7 @@ records:
   locator: GitHub release notes for v0.40.3 (tag commit ffe1de9b1d83d5abfb59387eb2e9a8f0926c1090)
   published_on: '2026-11-23'
   last_reviewed: '2026-11-24'
+  last_checked: '2026-12-29'
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.om3.v041-alpha
@@ -262,6 +271,7 @@ records:
   locator: GitHub release notes for v0.41-alpha (tag commit 8876a94774602de44fb2c93bc65001593574d3e7)
   published_on: '2026-11-23'
   last_reviewed: '2026-11-24'
+  last_checked: '2026-12-29'
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.om3.v041-beta
@@ -274,6 +284,7 @@ records:
   locator: GitHub release notes for v0.41-beta (tag commit 27f155364d6b445ee72f647793e91e0cfad1b23f)
   published_on: '2026-11-24'
   last_reviewed: '2026-11-24'
+  last_checked: '2026-12-29'
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.om3.v041-beta2
@@ -287,6 +298,7 @@ records:
   tracked_ref: v0.41-beta2
   published_on: '2026-11-26'
   last_reviewed: '2026-11-26'
+  last_checked: '2026-12-29'
   reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
     in this review.
 - type: source
@@ -300,6 +312,7 @@ records:
   tracked_ref: v0.41-beta3
   published_on: '2026-11-26'
   last_reviewed: '2026-11-26'
+  last_checked: '2026-12-29'
   reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
     in this review.
 - type: source
@@ -314,6 +327,7 @@ records:
   tracked_ref: v0.41-beta3
   locator: 'docs/USING.md: Film Rolls'
   last_reviewed: '2026-11-26'
+  last_checked: '2026-12-29'
 - type: source
   id: source.om3.film-rolls-roadmap
   title: Caduceus OM-3 Film Rolls on the SD card, roadmap and lab status
@@ -325,6 +339,7 @@ records:
   commit: c038fa6491d13f21908d3f06fe097b35fac553dc
   tracked_ref: v0.41-beta3
   last_reviewed: '2026-11-26'
+  last_checked: '2026-12-29'
   reuse_note: Linked and synthesised; a working document that mixes camera-tested, emulator-only and planned items, kept
     apart here.
 - type: source
@@ -505,8 +520,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: research/notes/areas/stock-reuse.md
-  commit: 21311e1b4d23e0bd95c02999803a35c79d92d7ee
-  last_reviewed: '2026-12-28'
+  commit: 2e73bed65098e812718f7d524fd78d20d245eb89
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.om3.note-tone-colour
   title: OM-3 tone and colour summary
@@ -514,8 +529,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: research/notes/areas/tone-colour.md
-  commit: 7c87953dadeba226e8b44ee1d25ccb7843955295
-  last_reviewed: '2026-12-26'
+  commit: 2e73bed65098e812718f7d524fd78d20d245eb89
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.om3.note-colour-areas
   title: 'OM-3 note: the 12 colour areas'

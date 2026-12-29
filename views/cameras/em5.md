@@ -101,6 +101,12 @@ No release is published, so you build this yourself.
 
 [Full project details](../projects/em5-shutter-fix.md#for-em5)
 
+### Olymging Recipe { #olymging-recipe }
+
+A test version that ran in an emulator only. The project says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
+
+[Full project details](../projects/olymging-recipe.md#for-em5)
+
 
 ## Going back, and getting help { #help }
 
@@ -135,6 +141,7 @@ Stock update file OLY_E_097_2300_0000_0000.BIN.
 - [Mark One](../projects/mark-one.md#for-em5) · [Repository or project home](https://github.com/superhighfives/mark-one)
 - [E-M5 shutter fault fix](../projects/em5-shutter-fix.md#for-em5) · [Repository or project home](https://github.com/skykery/em5-shutter-fix)
 - [CadOS](../projects/cados.md#for-em5) · [Repository or project home](https://github.com/jbierling/CadOS-EM5I)
+- [Olymging Recipe](../projects/olymging-recipe.md#for-em5) · [Repository or project home](https://github.com/gguram/Olymging_Recipe)
 
 ## Sources and record
 

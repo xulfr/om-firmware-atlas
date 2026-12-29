@@ -8,7 +8,7 @@ The two PEN-F HSL alpha releases and their stated limits.
 
 **Kind:** github release. **Locator:** Releases page; alpha-20261013 and alpha-20261017.
 
-**Revision / release:** `alpha-20261017`. **Retrieved:** 2026-11-17. **Last source check:** 2026-11-17.
+**Revision / release:** `alpha-20261017`. **Retrieved:** 2026-11-17. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of mutable release notes; no code, firmware or executables imported.
 

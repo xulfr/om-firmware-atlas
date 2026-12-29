@@ -18,7 +18,7 @@ RAW for two compacts from 2001 and 2002, and full manual control on the C-2.
 
 </div>
 
-**Type:** mod · **Cameras:** [CAMEDIA C-2](#for-c2), [CAMEDIA C-720 Ultra Zoom](#for-c720uz) · **Latest release:** [c720uz-fw-v2.0](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v2.0), 27 Dec 2026 · **Maintained by** [FamousMaslina](https://github.com/FamousMaslina)
+**Type:** mod · **Cameras:** [CAMEDIA C-2](#for-c2), [CAMEDIA C-720 Ultra Zoom](#for-c720uz) · **Latest release:** [z2-fw-v1.0](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.0), 29 Dec 2026 · **Maintained by** [FamousMaslina](https://github.com/FamousMaslina)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Live view menu</li><li>Film recipes</li><li>RAW photos</li><li>Manual exposure</li><li>Lua scripts</li><li>Manual focus</li></ul><p>and 3 more</p></div></div>
@@ -28,11 +28,11 @@ Drawn by the Atlas from the project's feature list. Not a screenshot.
 
 ## About
 
-The C-2 only took automatic JPEGs. EXSpark adds aperture and shutter priority, manual exposure from 4 seconds to 1/1000, ISO 100 to 400 and a 10-bit RAW file beside each JPEG. A RAW histogram shows in playback.
+The C-2 only took automatic JPEGs. EXSpark adds aperture and shutter priority, manual exposure from 4 seconds to 1/1000, ISO 100 to 1600 and a 10-bit RAW file beside each JPEG. A RAW histogram shows in playback.
 
 Version 3.2 adds manual focus, your own white balance, an outline of the focus area and experimental film recipes. Small Lua scripts can draw on the screen.
 
-On the C-720 Ultra Zoom it adds 10-bit RAW, switched on and off with the rear Flash button, and a menu in live view. A RAW shot there has no JPEG beside it.
+On the C-720 Ultra Zoom it adds 10-bit RAW, switched on and off with the rear Flash button, and a menu in live view. Since firmware 1.0 it can save a JPEG beside the RAW.
 
 You install a firmware file for your camera, then add the program to the SmartMedia card. On the C-2, movies, bursts and panorama are switched off to free memory.
 
@@ -44,10 +44,10 @@ You install a firmware file for your camera, then add the program to the SmartMe
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** Only for the worldwide C-2 and D-230 with firmware v973u-75. Do not install it on any other camera. Version 3.2 is the stable one.
+**For this camera:** Only for the worldwide C-2 and D-230 with firmware v973u-75. Do not install it on any other camera. Version 3.3 is the current one.
 { .card-for }
 
-**Get it:** [fw-v3.2-core-v1.3](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-core-v1.3), 25 Dec 2026. See the release notes for this model.
+**Get it:** [fw-v3.3-core-v1.4.1](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.3-core-v1.4.1), 28 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/c2.md) · [Research and tests](../cameras/c2.md#research)
@@ -166,7 +166,7 @@ A reading from white paper on both cameras, red and blue gains on the C-2, and s
 **EXS-Harness emulator** <span class="pill pill-released">Available</span>
 { .feature-head #feature-exs-harness-emulator }
 
-Runs parts of the C-2 and C-720 Ultra Zoom firmware on a computer. The author uses it to try changes first.
+Runs parts of the firmware of six cameras on a computer, the C-2 and C-720 Ultra Zoom among them. The author uses it to try changes first.
 
 [CAMEDIA C-2](../cameras/c2.md), [CAMEDIA C-720 Ultra Zoom](../cameras/c720uz.md)
 { .card-meta }
@@ -178,9 +178,9 @@ Runs parts of the C-2 and C-720 Ultra Zoom firmware on a computer. The author us
 **ISO and long exposures** <span class="pill pill-released">Available</span>
 { .feature-head #feature-iso-and-long-exposures }
 
-ISO 100 to 1600 and an extra 1800 setting, and BULB up to 60 seconds.
+ISO up to 1600 on both cameras, with an extra 1800 setting and BULB up to 60 seconds on the C-720 Ultra Zoom.
 
-[CAMEDIA C-720 Ultra Zoom](../cameras/c720uz.md) · since c720uz-fw-v2.0
+[CAMEDIA C-2](../cameras/c2.md), [CAMEDIA C-720 Ultra Zoom](../cameras/c720uz.md)
 { .card-meta }
 
 </div>
@@ -191,26 +191,22 @@ ISO 100 to 1600 and an extra 1800 setting, and BULB up to 60 seconds.
 
 <div class="release-item" markdown="1">
 
-**[C-720 Ultra Zoom firmware 2.0](https://github.com/FamousMaslina/EXSpark/releases/tag/c720uz-fw-v2.0)** · 27 Dec 2026
+**[DiMAGE Z2 firmware 1.0 and Core 1.5](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.0)** · 29 Dec 2026
 { .release-head }
 
-- ISO 100 to 1600, and an extra 1800 setting.
-- Manual focus with a 3x magnified view and focus peaking.
-- An experimental JPEG quality setting. Use it with Core 1.4.
+- Firmware for the Konica Minolta DiMAGE Z2, which is not an Olympus camera.
+- Its Core 1.5 file also works on a C-720 Ultra Zoom with firmware 2.0 and a C-2 with firmware 3.3.
 
-Only for a C-720 Ultra Zoom with the stock versions named in the project's install page. The update starts without asking, and recovery on a real camera is not verified. USB lets a computer read the camera's memory, which can hold your photos, so connect only to a computer you trust.
+Never install the Z2 firmware on an Olympus camera. On the C-2 and C-720 Ultra Zoom, replace only the Core file and keep a copy of the old one.
 { .release-warning }
-
-CAMEDIA C-720 Ultra Zoom: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+CAMEDIA+C-720+Ultra+Zoom+%C2%B7+stock+firmware%3A+&package=EXSpark+%C2%B7+c720uz-fw-v2.0)
-{ .release-scope }
 
 </div>
 
-[All 7 releases](../releases/exspark.md)
+[All 9 releases](../releases/exspark.md)
 
 ## Status and open questions { #research-notes }
 
-C-720 Ultra Zoom firmware 2.0 with Core 1.4 (2026-12-27) and C-2 firmware 3.2 (2026-12-25) are the current releases. The README says every published release was tested on a camera. Going back to stock worked on a C-2 with an earlier version; recovery of a C-720 Ultra Zoom is not verified.
+C-720 Ultra Zoom firmware 2.0 (2026-12-27) and C-2 firmware 3.3 (2026-12-28) are the current releases for the two Olympus cameras. Core 1.5, released with a version for the Konica Minolta DiMAGE Z2 on 2026-12-29, works on both. The README says every published release was tested on a camera. Going back to stock worked on a C-2 with an earlier version; recovery of a C-720 Ultra Zoom is not verified.
 
 ## Talk and report { #where-to-talk }
 
@@ -224,4 +220,4 @@ C-720 Ultra Zoom firmware 2.0 with Core 1.4 (2026-12-27) and C-2 firmware 3.2 (2
 - [EXSpark changelog](../sources/exspark.changelog.md)
 - [EXS-Harness overview](../sources/exspark.harness.md)
 
-[Canonical record](../../records/projects/exspark.yaml) · Last reviewed 28 Dec 2026.
+[Canonical record](../../records/projects/exspark.yaml) · Last reviewed 29 Dec 2026.

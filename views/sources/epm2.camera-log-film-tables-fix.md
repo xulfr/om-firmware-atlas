@@ -8,7 +8,7 @@ Checks before the flash, the function-harness result with segments 2 and 3 not c
 
 **Kind:** github file. **Locator:** docs/camera-log/2026-11-25-film-tables-fix.md.
 
-**Revision / release:** `e1ef5acc1962d89d2f0d3c4b622e5f675c76320f`. **Retrieved:** 2026-11-26. **Last source check:** 2026-11-26.
+**Revision / release:** `e1ef5acc1962d89d2f0d3c4b622e5f675c76320f`. **Retrieved:** 2026-11-26. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

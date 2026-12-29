@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.famousmaslina-exspark
   path: README.md
-  commit: 5317b9e0e908994d5243afb5cf62dd031b7e6d55
-  last_reviewed: '2026-12-28'
+  commit: cb6b1e56c3cd2a6709a0f342d5cfe6c302d43d29
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.exspark.recovery
   title: EXSpark USB recovery research
@@ -25,14 +25,14 @@ records:
   source_kind: github-file
   repo_id: repo.famousmaslina-exspark
   path: CHANGELOG.md
-  commit: 5317b9e0e908994d5243afb5cf62dd031b7e6d55
-  last_reviewed: '2026-12-28'
+  commit: cb6b1e56c3cd2a6709a0f342d5cfe6c302d43d29
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.exspark.harness
   title: EXS-Harness overview
-  summary: Emulator behind EXSpark, its supported cameras and limits.
+  summary: Emulator behind EXSpark, its six supported cameras and limits.
   source_kind: github-file
   repo_id: repo.famousmaslina-exs-harness
   path: README.md
-  commit: 2e322278176ee28b8d0a185665971883c8d74272
-  last_reviewed: '2026-12-28'
+  commit: ba74476cc83da22f8de617345ec4bba9f2d0e5b8
+  last_reviewed: '2026-12-29'

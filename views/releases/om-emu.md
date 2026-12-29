@@ -2,7 +2,36 @@
 
 # OM-Emu: releases
 
-2 releases, newest first. [Back to the project](../projects/om-emu.md).
+5 releases, newest first. [Back to the project](../projects/om-emu.md).
+
+<div class="release-item" markdown="1">
+
+**[om-emu 2026.12.28.2](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.28.2)** · 29 Dec 2026
+{ .release-head }
+
+- The firmware's own subject detection runs on your pictures.
+- Time-lapse movies, focus stacking by the camera's own library and a firmware update from the card.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[om-emu 2026.12.28](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.28)** · 28 Dec 2026
+{ .release-head }
+
+- Full-size pictures, raw files of the scene, and playback by the firmware itself.
+- The lens runs natively in the E-M5 Mark II port.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[om-emu 2026.12.27.2](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.27.2)** · 27 Dec 2026
+{ .release-head }
+
+- A second update on the same day.
+
+</div>
 
 <div class="release-item" markdown="1">
 

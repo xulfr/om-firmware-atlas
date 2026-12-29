@@ -78,6 +78,22 @@ Latest: v0.3.0-alpha1 (pre-release), 22 Dec 2026
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="OM-D E-M1" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Focus stacking with any lens</li><li>Higher 1080p bitrate</li><li>Assignable arrow buttons</li><li>Battery voltage over USB</li><li>Longer video</li><li>Battery percentage on the screen</li></ul><p>and 2 more</p></div></div>
+
+[em1-fwmod](../projects/em1-fwmod.md){ .card-title }
+
+Pick-and-choose firmware patches for the original OM-D E-M1.
+
+For: OM-D E-M1
+{ .card-cameras }
+
+Latest: v0.2.0, 29 Dec 2026
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="CAMEDIA C-2|CAMEDIA C-720 Ultra Zoom" markdown="1">
 
 <div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Live view menu</li><li>Film recipes</li><li>RAW photos</li><li>Manual exposure</li><li>Lua scripts</li><li>Manual focus</li></ul><p>and 3 more</p></div></div>
@@ -89,7 +105,74 @@ RAW for two compacts from 2001 and 2002, and full manual control on the C-2.
 For: CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom
 { .card-cameras }
 
-Latest: c720uz-fw-v2.0, 27 Dec 2026
+Latest: z2-fw-v1.0, 29 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="PEN E-PM2" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Mysets on Fn and the top menu</li><li>Film simulations</li><li>Interval shooting</li><li>Level gauge</li><li>Focus peaking</li><li>Lowest S/S Setting for ISO Auto</li></ul><p>and 8 more</p></div></div>
+
+[EPM2Mod](../projects/epm2mod.md){ .card-title }
+
+Film simulations, interval shooting, focus peaking and a level gauge for the PEN E-PM2.
+
+For: PEN E-PM2
+{ .card-cameras }
+
+Latest: v2026.12.29, 29 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-D E-M5 Mark II" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>More look packs</li><li>Film looks</li><li>Preset MF</li><li>Focus distance bar</li><li>Screenshot button</li><li>Custom Features menu</li></ul><p>and 3 more</p></div></div>
+
+[Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md){ .card-title }
+
+Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark II.
+
+For: OM-D E-M5 Mark II
+{ .card-cameras }
+
+Latest: v1.3.0, 29 Dec 2026
+{ .card-meta }
+
+Newer test version: [v1.4.0-alpha.1 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.4.0-alpha.1), 29 Dec 2026.
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-D E-M10 Mark IV" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Lens correction and screenshot buttons</li><li>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li></ul><p>and 16 more</p></div></div>
+
+[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md){ .card-title }
+
+Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
+
+For: OM-D E-M10 Mark IV
+{ .card-cameras }
+
+Latest: v0.5.3, 29 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-D E-M1 Mark II|OM-D E-M5 Mark II|OM-D E-M10 Mark II|OM-D E-M1|OM-D E-M5|OM-D E-M5 Mark III" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Recipes from Nikon and Lightroom files</li><li>Heavy and Super Heavy modes</li><li>Film grain</li><li>Star ratings</li><li>E-M10 Mark II test version</li><li>Hybrid shutter</li></ul><p>and 3 more</p></div></div>
+
+[Olymging Recipe](../projects/olymging-recipe.md){ .card-title }
+
+Use Nikon recipes and Lightroom presets inside an Olympus camera.
+
+For: OM-D E-M1 Mark II, OM-D E-M5 Mark II, OM-D E-M10 Mark II, OM-D E-M1, OM-D E-M5, OM-D E-M5 Mark III
+{ .card-cameras }
+
+Latest: hs3, 28 Dec 2026
 { .card-meta }
 
 </div>
@@ -122,41 +205,6 @@ For: OM-D E-M10 Mark II
 { .card-cameras }
 
 Latest: v0.5.4, 27 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" data-filter-item data-camera="OM-D E-M5 Mark II" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>More look packs</li><li>Film looks on Color Creator</li><li>Preset MF</li><li>Focus distance bar</li><li>Screenshot button</li><li>Custom Features menu</li></ul><p>and 2 more</p></div></div>
-
-[Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md){ .card-title }
-
-Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark II.
-
-For: OM-D E-M5 Mark II
-{ .card-cameras }
-
-Latest: v1.2.0, 26 Dec 2026
-{ .card-meta }
-
-Newer test version: [v1.3.0-alpha.3 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.3), 27 Dec 2026.
-{ .card-meta }
-
-</div>
-
-<div class="project-card" data-filter-item data-camera="OM-D E-M1 Mark II|OM-D E-M5 Mark II|OM-D E-M10 Mark II" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Recipes from Nikon and Lightroom files</li><li>Heavy and Super Heavy modes</li><li>Film grain</li><li>Star ratings</li><li>E-M10 Mark II test version</li></ul></div></div>
-
-[Olymging Recipe](../projects/olymging-recipe.md){ .card-title }
-
-Use Nikon recipes and Lightroom presets inside an Olympus camera.
-
-For: OM-D E-M1 Mark II, OM-D E-M5 Mark II, OM-D E-M10 Mark II
-{ .card-cameras }
-
-Latest: hv12, 25 Dec 2026
 { .card-meta }
 
 </div>
@@ -271,23 +319,7 @@ For: OM-D E-M1 Mark II
 Latest: v1.6.0, 22 Dec 2026
 { .card-meta }
 
-</div>
-
-<div class="project-card" data-filter-item data-camera="OM-D E-M10 Mark IV" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Lens correction and screenshot buttons</li><li>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li></ul><p>and 13 more</p></div></div>
-
-[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md){ .card-title }
-
-Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
-
-For: OM-D E-M10 Mark IV
-{ .card-cameras }
-
-Latest: v0.5.1, 21 Dec 2026
-{ .card-meta }
-
-Newer test version: [v0.5.2-rc3 (pre-release)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc3), 26 Dec 2026.
+Newer test version: [v1.6.1-alpha (pre-release)](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.1-alpha), 28 Dec 2026.
 { .card-meta }
 
 </div>
@@ -342,7 +374,7 @@ Latest: v1.0, 19 Dec 2026
 
 <div class="project-card" data-filter-item data-camera="PEN E-PL2" markdown="1">
 
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Focus peaking</li></ul></div></div>
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Focus peaking</li><li>Date and exposure on the photo</li></ul></div></div>
 
 [EPL2 Mod](../projects/epl2-mod.md){ .card-title }
 
@@ -384,22 +416,6 @@ For: OM-D E-M1
 { .card-cameras }
 
 Latest: v1.3, 17 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" data-filter-item data-camera="OM-D E-M1" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Focus stacking with any lens</li><li>Higher 1080p bitrate</li><li>Assignable arrow buttons</li><li>Battery voltage over USB</li><li>Longer video</li></ul></div></div>
-
-[em1-fwmod](../projects/em1-fwmod.md){ .card-title }
-
-Pick-and-choose firmware patches for the original OM-D E-M1.
-
-For: OM-D E-M1
-{ .card-cameras }
-
-Latest: v0.1.0, 16 Dec 2026
 { .card-meta }
 
 </div>
@@ -496,25 +512,6 @@ For: PEN E-P7
 { .card-cameras }
 
 Latest: ep7hsl-052 (pre-release), 12 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" data-filter-item data-camera="PEN E-PM2" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Mysets on Fn and the top menu</li><li>Film simulations</li><li>Interval shooting</li><li>Level gauge</li><li>Focus peaking</li><li>Lowest S/S Setting for ISO Auto</li></ul><p>and 8 more</p></div></div>
-
-[EPM2Mod](../projects/epm2mod.md){ .card-title }
-
-Film simulations, interval shooting, focus peaking and a level gauge for the PEN E-PM2.
-
-For: PEN E-PM2
-{ .card-cameras }
-
-Latest: v2026.12.11, 11 Dec 2026
-{ .card-meta }
-
-Newer test version: [v2026.12.27-rc.2 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.2), 27 Dec 2026.
 { .card-meta }
 
 </div>
@@ -734,11 +731,11 @@ No release yet
 
 <div class="project-card" data-filter-item data-camera="OM-1" markdown="1">
 
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Colour wheel</li><li>5:4, XPan and 21:9 shapes</li></ul></div></div>
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Colour wheel</li><li>5:4, XPan and 21:9 shapes</li><li>Half-frame pairs</li></ul></div></div>
 
 [OM-1 colour profiles](../projects/om1-color-profiles.md){ .card-title }
 
-A colour wheel and wide photo shapes for the original OM-1.
+A colour wheel, wide photo shapes and half-frame pairs for the original OM-1.
 
 For: OM-1
 { .card-cameras }

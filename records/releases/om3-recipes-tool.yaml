@@ -1,0 +1,15 @@
+schema_version: 1
+records:
+- type: release
+  id: release.om3-recipes-tool.v3.48
+  project_id: project.om3-recipes-tool
+  tag: v3.48
+  title: OM-3 Recipes Tool 3.48
+  date: '2026-09-29'
+  prerelease: false
+  camera_ids:
+  - camera.om3
+  highlights:
+  - 80 recipes for the custom modes C1 to C4, from an Android phone.
+  warning: Sending recipes replaces what is stored in those custom modes.
+  source_ref: source.om3-recipes-tool.readme

@@ -130,7 +130,7 @@ The GitHub repositories behind the Atlas. A listing is not an endorsement or a r
 | [sympho-ru/olympus-e-pl3-research](https://github.com/sympho-ru/olympus-e-pl3-research) | [E-PL3 firmware research](../projects/epl3-research.md) | Apache-2.0 |
 | [tadejs/caduceus-om5](https://github.com/tadejs/caduceus-om5) | [Caduceus port for the original OM-5 (tadejs)](../projects/caduceus-om5-tadejs.md) | Apache-2.0 |
 | [thrains0220-byte/ep5-fw-reverse](https://github.com/thrains0220-byte/ep5-fw-reverse) | [E-P5 film simulation research](../projects/ep5-fw-reverse.md) | None stated |
-| [traragonm/oly-em1mk1](https://github.com/traragonm/oly-em1mk1) | [E-M1 calibration dump](../projects/em1-calibration-dump.md) | None stated |
+| traragonm/oly-em1mk1 (no longer on GitHub) | [E-M1 calibration dump](../projects/em1-calibration-dump.md) | None stated |
 | [tsmkirby/oly_fw_analysis](https://github.com/tsmkirby/oly_fw_analysis) | [OM-3 autofocus profiles](../projects/om3-af-profiles.md) | Apache-2.0 |
 | [vick112200/om3-recipes-tool](https://github.com/vick112200/om3-recipes-tool) | [OM-3 Recipes Tool](../projects/om3-recipes-tool.md) | None stated |
 | [WaltNara/om3-minigame](https://github.com/WaltNara/om3-minigame) | [OM-3 Minigames](../projects/om3-minigame.md) | Apache-2.0 |

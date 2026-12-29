@@ -12,7 +12,7 @@ records:
   - interfaces
   - capture
   - tooling
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-29'
   url: https://github.com/MRSa/AirA01d
   kind: tool
   camera_ids:
@@ -22,7 +22,8 @@ records:
   - project.olympus-air-home
   - project.air-m5view
   status_summary: Both guides link to Google Play. The shooting app was still being developed on 2026-10-25, and its guide
-    lists version 1.6.1. The author's older AirA01a and AirA01b use the Olympus software kit.
+    lists version 1.6.1. The author's older AirA01a and AirA01b use the Olympus software kit. The newest download on GitHub
+    is 1.5.0 of AirA01d from 2026-06-17.
   tagline: Phone apps that keep the Air A01 usable.
   description:
   - AirA01d shows live view, takes photos, changes settings and copies pictures to the phone.

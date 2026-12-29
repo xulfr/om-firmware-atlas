@@ -1,6 +1,20 @@
 schema_version: 1
 records:
 - type: release
+  id: release.rawspark.v0.5-b0018
+  project_id: project.rawspark
+  tag: V0.5-b0018
+  title: RAWSpark 0.5
+  date: '2026-12-29'
+  prerelease: false
+  camera_ids:
+  - camera.c2
+  - camera.c720uz
+  highlights:
+  - Converts RAW files from the Konica Minolta DiMAGE Z2 as well.
+  - Copies exposure data into the DNG when the camera recorded it.
+  source_ref: source.rawspark.readme
+- type: release
   id: release.rawspark.v0.4-b0016
   project_id: project.rawspark
   tag: V0.4-b0016

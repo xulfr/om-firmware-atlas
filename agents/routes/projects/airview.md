@@ -4,11 +4,12 @@
 
 An electronic viewfinder for the Olympus Air A01, built on a Waveshare round touch display.
 
-[Contribution home](https://github.com/stanelie/airview/issues). The author built and measured it with a real Air A01. The newest release tag is v0.2.0 from 2026-08-25. The Atlas has not checked whether it includes a ready-made file, so expect to build it yourself.
+[Contribution home](https://github.com/stanelie/airview/issues). The author built and measured it with a real Air A01. The newest release is v0.2.0 from 2026-08-25, with a ready-made file for the display board.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [airview.yaml](../../../records/projects/airview.yaml) | Project scope, related work and contribution destination | 1,609 | ~403 |
+| [airview.yaml](../../../records/projects/airview.yaml) | Project scope, related work and contribution destination | 1,554 | ~389 |
+| [airview.yaml](../../../records/releases/airview.yaml) | Releases, newest first, with install details and warnings | 639 | ~160 |
 | [airview.yaml](../../../records/sources/airview.yaml) | Find the relevant source/observation ID; use bounded reads | 640 | ~160 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

@@ -9,6 +9,7 @@ records:
   path: README.md
   commit: fd1924f78fc92e36553905c220e25d9153460ea6
   last_reviewed: '2026-12-28'
+  removed_upstream: '2026-12-29'
 - type: source
   id: source.em1-calibration-dump.handoff
   title: E-M1 calibration dump notes
@@ -18,3 +19,4 @@ records:
   path: HANDOFF.md
   commit: fd1924f78fc92e36553905c220e25d9153460ea6
   last_reviewed: '2026-12-28'
+  removed_upstream: '2026-12-29'

@@ -11,7 +11,7 @@ Phone apps that keep the Air A01 usable.
 
 </div>
 
-**Type:** tool · **Cameras:** [Air A01](#for-air-a01) · **Maintained by** [MRSa](https://github.com/MRSa)
+**Type:** tool · **Cameras:** [Air A01](#for-air-a01) · **Latest release:** [v1.5.0](https://github.com/MRSa/AirA01d/releases/tag/v1.5.0), 17 Jun 2026 · **Maintained by** [MRSa](https://github.com/MRSa)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Shoot from an Android phone</li><li>Camera upkeep without OA.Central</li></ul></div></div>
@@ -36,7 +36,7 @@ Both work with the official firmware. AirA01c can erase every picture on the car
 **For this camera:** A tool; it does not change the camera. Covers this camera for: Shoot from an Android phone (released), Camera upkeep without OA.Central (released).
 { .card-for }
 
-**Get it:** [Project home](https://github.com/MRSa/AirA01d)
+**Get it:** [v1.5.0](https://github.com/MRSa/AirA01d/releases/tag/v1.5.0), 17 Jun 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/air-a01.md) · [Research and tests](../cameras/air-a01.md#research)
@@ -76,9 +76,25 @@ Bluetooth power-on, clock, card format, pixel mapping and level adjustment.
 
 </div>
 
+## Latest release { #releases }
+
+<div class="release-item" markdown="1">
+
+**[AirA01d 1.5.0](https://github.com/MRSa/AirA01d/releases/tag/v1.5.0)** · 17 Jun 2026
+{ .release-head }
+
+- Copies pictures and videos to the phone, and can filter the list.
+
+Air A01: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+Air+A01+%C2%B7+stock+firmware%3A+&package=AirA01c+and+AirA01d+%C2%B7+v1.5.0)
+{ .release-scope }
+
+</div>
+
+[All 2 releases](../releases/aira01-apps.md)
+
 ## Status and open questions { #research-notes }
 
-Both guides link to Google Play. The shooting app was still being developed on 2026-10-25, and its guide lists version 1.6.1. The author's older AirA01a and AirA01b use the Olympus software kit.
+Both guides link to Google Play. The shooting app was still being developed on 2026-10-25, and its guide lists version 1.6.1. The author's older AirA01a and AirA01b use the Olympus software kit. The newest download on GitHub is 1.5.0 of AirA01d from 2026-06-17.
 
 ## Related work
 
@@ -90,4 +106,4 @@ Both guides link to Google Play. The shooting app was still being developed on 2
 - [AirA01c guide](../sources/aira01-apps.care.md)
 - [AirA01d source](../sources/aira01-apps.code.md)
 
-[Canonical record](../../records/projects/aira01-apps.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/projects/aira01-apps.yaml) · Last reviewed 29 Dec 2026.

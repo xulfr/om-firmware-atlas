@@ -1913,7 +1913,7 @@ records:
 - type: repo
   id: repo.traragonm-oly-em1mk1
   full_name: traragonm/oly-em1mk1
-  listing: listed
+  listing: gone
   licences: []
   screening:
     files: false

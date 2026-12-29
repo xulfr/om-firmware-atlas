@@ -8,7 +8,7 @@ The reporter described a roughly 300 K display offset in Lightroom Classic, then
 
 **Kind:** github comment. **Locator:** Issue 3 and replies through 2026-11-22; closed.
 
-**Revision / release:** `Mutable page; no pinned revision`. **Retrieved:** 2026-11-22. **Last source check:** 2026-11-22.
+**Revision / release:** `Mutable page; no pinned revision`. **Retrieved:** 2026-11-22. **Last source check:** 2026-12-29.
 
 **Publication:** public. Public issue paraphrased with attribution; issue text is mutable.
 

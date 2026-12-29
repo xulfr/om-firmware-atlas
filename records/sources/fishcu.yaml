@@ -60,6 +60,7 @@ records:
   locator: Releases page; alpha-20261013 and alpha-20261017
   published_on: '2026-10-18'
   last_reviewed: '2026-11-17'
+  last_checked: '2026-12-29'
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
   id: source.fishcu.code-space

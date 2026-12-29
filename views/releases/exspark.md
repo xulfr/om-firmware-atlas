@@ -2,7 +2,36 @@
 
 # EXSpark: releases
 
-7 releases, newest first. [Back to the project](../projects/exspark.md).
+9 releases, newest first. [Back to the project](../projects/exspark.md).
+
+<div class="release-item" markdown="1">
+
+**[DiMAGE Z2 firmware 1.0 and Core 1.5](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.0)** · 29 Dec 2026
+{ .release-head }
+
+- Firmware for the Konica Minolta DiMAGE Z2, which is not an Olympus camera.
+- Its Core 1.5 file also works on a C-720 Ultra Zoom with firmware 2.0 and a C-2 with firmware 3.3.
+
+Never install the Z2 firmware on an Olympus camera. On the C-2 and C-720 Ultra Zoom, replace only the Core file and keep a copy of the old one.
+{ .release-warning }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[C-2 firmware 3.3 and Core 1.4.1](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.3-core-v1.4.1)** · 28 Dec 2026
+{ .release-head }
+
+- ISO up to 1600 instead of 400, once High ISO is switched on.
+- The selected ISO shows on the screen and in the photo data.
+
+Only for the worldwide C-2 and D-230 with firmware v973u-75.
+{ .release-warning }
+
+CAMEDIA C-2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+CAMEDIA+C-2+%C2%B7+stock+firmware%3A+&package=EXSpark+%C2%B7+fw-v3.3-core-v1.4.1)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

@@ -8,7 +8,7 @@ Issue
 
 **Kind:** github file. **Locator:** experiments/2026-11-24-slow-boot/NOTES.md.
 
-**Revision / release:** `3b6827892ed4f031a72acb7fec4496aaf9a29348`. **Retrieved:** 2026-11-25. **Last source check:** 2026-11-25.
+**Revision / release:** `3b6827892ed4f031a72acb7fec4496aaf9a29348`. **Retrieved:** 2026-11-25. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

@@ -2,16 +2,16 @@
 
 # OM-1 colour profiles overview and build
 
-Build steps, features, what was tested on a camera and supported stock files.
+Three modules, what was tested on a camera, build steps and supported stock files.
 
-**[Open original source](https://github.com/BlueRibbonBeer/om1-color-profiles/blob/3c73db51076369b66593e5668e110f7d24c43a65/README.md)**
+**[Open original source](https://github.com/BlueRibbonBeer/om1-color-profiles/blob/2b5cda342172e26302fae19553fc9510c8f1db10/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `3c73db51076369b66593e5668e110f7d24c43a65`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `2b5cda342172e26302fae19553fc9510c8f1db10`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om1-color-profiles.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/om1-color-profiles.yaml) · Last reviewed 29 Dec 2026.

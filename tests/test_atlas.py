@@ -579,6 +579,19 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(upstream_notice(self.catalogue, before["project.omkit"], observed), "")
         self.assertEqual(before, self.catalogue.records)
 
+    def test_firmware_files_are_queued_until_the_repo_record_names_them(self):
+        from atlas_observe import screened
+        found = dict(firmware_files=["DCOLYMP/E1309999.BIN"], firmware_downloads=[])
+        self.assertFalse(screened(dict(screening=dict(files=False, releases=False)), found))
+        self.assertFalse(screened({}, found))
+        self.assertTrue(screened(dict(screening=dict(files=True, releases=False)), found))
+        self.assertFalse(screened(dict(screening=dict(files=True, releases=False)), dict(found, firmware_downloads=["v1/E1309999.BIN"])))
+        observed = dict(projects={}, facts={}, sources={}, repos={
+            f"repo.{name}": dict(reachable=True, firmware_files=1, firmware_downloads=0, screened=known) for name, known in (("a-known", True), ("b-new", False))})
+        queue = update_queue(dict(checked_on="2026-12-29", sources=[], projects=[], upstream=observed))
+        self.assertIn("`repo.b-new`", queue)
+        self.assertNotIn("`repo.a-known`", queue)
+
     def test_links_are_built_from_repository_source_and_section(self):
         records = self.catalogue.records
         row = next(r for r in self.catalogue.of_type("reference") if (r.get("detail") or {}).get("section"))

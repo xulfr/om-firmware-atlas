@@ -8,7 +8,7 @@ Test version that adds Film Rolls from the SD card, keeps XPan at start-up (#105
 
 **Kind:** github file. **Locator:** releases/v0.41-beta2/NOTES.md.
 
-**Revision / release:** `c82deeaa0cd510d1a13efa0b988495dfc6451cbe`. **Retrieved:** 2026-11-26. **Last source check:** 2026-11-26.
+**Revision / release:** `c82deeaa0cd510d1a13efa0b988495dfc6451cbe`. **Retrieved:** 2026-11-26. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.
 

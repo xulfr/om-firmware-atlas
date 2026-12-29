@@ -14,7 +14,7 @@ Exact ID: `camera.om1`. Codes: E143. [Human status view](../../../views/cameras/
 ## Existing project homes
 
 - [OM Startrack](../projects/om-startrack.md): Follows the stars with the sensor stabiliser on the OM-1 (1.9) and OM-1 Mark II (1.3), guided by an Android app.
-- [OM-1 colour profiles](../projects/om1-color-profiles.md): Five colour-wheel profiles and 5:4, XPan and 21:9 shapes for the original OM-1 on 1.9. In Chinese.
+- [OM-1 colour profiles](../projects/om1-color-profiles.md): Five colour-wheel profiles, 5:4, XPan and 21:9 shapes, and two-in-one half-frame photos for the original OM-1 on 1.9. In Chinese.
 - [Camera WiFi Manager](../projects/camera-wifi-manager.md): Browse, download and delete photos on a camera over Wi-Fi, from Android, Windows, Mac or a browser.
 - [db link](../projects/db-link.md): An Android app with remote control, transfer and location tagging over Wi-Fi, plus USB tethering and star stacking.
 - [Nostalgia-OM](../projects/nostalgia-om.md): Film rolls developed inside the OM-3 from RAW data, a film box to pick them, and an early version for the PEN E-P1. In Chinese.

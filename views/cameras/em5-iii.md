@@ -10,6 +10,9 @@ Model E137
 
 <section class="camera-view" id="install" data-view markdown="1">
 
+On this page: [db firmware / om-c-firmware](#db-firmware) · [In development](#in-development)
+{ .page-jumps }
+
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
@@ -51,6 +54,15 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 [Full project details](../projects/db-firmware.md#for-em5-iii)
 
 </section>
+
+## In development { #in-development }
+
+### Olymging Recipe { #olymging-recipe }
+
+A test version that ran in an emulator only. The project says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
+
+[Full project details](../projects/olymging-recipe.md#for-em5-iii)
+
 
 ## What researchers have running { #research-highlights }
 
@@ -171,6 +183,7 @@ Stock update file OLY_E_137_1700_0000_0000.BIN; the notes' addresses refer to it
 - [OM-Emu](../projects/om-emu.md#for-em5-iii) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [db firmware / om-c-firmware](../projects/db-firmware.md#for-em5-iii) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
 - [preflash-mn103](../projects/preflash-mn103.md#for-em5-iii) · [Repository or project home](https://github.com/nsud-dev/preflash-mn103)
+- [Olymging Recipe](../projects/olymging-recipe.md#for-em5-iii) · [Repository or project home](https://github.com/gguram/Olymging_Recipe)
 
 ## Named addresses { #address-list }
 

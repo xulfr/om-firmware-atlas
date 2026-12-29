@@ -2,7 +2,21 @@
 
 # E-M1 Capture (omcap): releases
 
-2 releases, newest first. [Back to the project](../projects/omcap.md).
+3 releases, newest first. [Back to the project](../projects/omcap.md).
+
+<div class="release-item" markdown="1">
+
+**[v0.12.1](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.1)** · 29 Dec 2026
+{ .release-head }
+
+- Time-lapse movies in Full HD or 4K that keep the shape of the pictures.
+- The panorama guide finds the direction by itself and works over Wi-Fi too.
+- The camera clock sets itself over USB, and the app works from the keyboard.
+
+OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.12.1) · PEN-F: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.12.1)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

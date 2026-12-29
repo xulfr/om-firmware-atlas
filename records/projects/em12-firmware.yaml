@@ -15,7 +15,7 @@ records:
   - capture
   - display
   - patching
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-29'
   url: https://github.com/jinl1874/em12-firmware
   kind: mod
   camera_ids:
@@ -26,9 +26,9 @@ records:
   - project.em1-iii-mod-builder
   - project.db-firmware
   - project.em1-ii-firmware-hack
-  status_summary: Version 1.6.0 (2026-12-22) is the newest. The README says the publisher did a first test on a camera and
-    that it needs more testing with other bodies, lenses and cards. It names 1.5.2 (2026-12-18), fully tested on a camera,
-    as the version to go back to.
+  status_summary: Version 1.6.0 (2026-12-22) is the current release; 1.6.1-alpha (2026-12-28) is a test version. The README
+    says the publisher did a first test on a camera and that it needs more testing with other bodies, lenses and cards.
+    It names 1.5.2 (2026-12-18), fully tested on a camera, as the version to go back to.
   install_guides:
   - camera_id: camera.em1-ii
     firmware_id: firmware.em1-ii-3700
@@ -36,8 +36,8 @@ records:
     effort: easy
     needs: A charged battery and an SD card of 32 GB or less. The project offers a finished file, so nothing has to be built.
       The guide is in Chinese.
-    going_back: The README says the official 3.7 file is offered with release v1.4.0-Stable. Copy it to the card and update the
-      same way.
+    going_back: The README says the official 3.7 file is offered with release v1.4.0-Stable. Copy it to the card and update
+      the same way.
     checked_on: '2026-12-26'
   tagline: The widest set of extras for the OM-D E-M1 Mark II.
   description:

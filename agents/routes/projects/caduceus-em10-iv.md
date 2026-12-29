@@ -4,13 +4,13 @@
 
 A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter or Color Creator, in photos and video.
 
-[Contribution home](https://github.com/hessius/Caduceus-EM10IV/issues). v0.5.1 (2026-12-21) is the current release, built locally from the official 1.1 file. Its notes report a short camera test on 2026-12-21; the longer video limit past 30 minutes is untested, and the hidden settings and Panasonic aperture ring were checked in an emulator only. v0.4.1 brought the Color Creator looks back after the freezes of earlier versions (#115, #117), and v0.5.0 added looks in video, borders and wide aspects. A test version, v0.5.2-rc3 (2026-12-26), is newer; its notes say its image ran only in an emulator and advise staying on v0.5.1 for everyday use.
+[Contribution home](https://github.com/hessius/Caduceus-EM10IV/issues). v0.5.3 (2026-12-29) is the current release, built on your own computer from the official 1.1 file. Its notes report camera tests of its test builds on the same day, and mark what ran in an emulator only. It adds High Res Shot, Live ND and Pro Capture, on top of v0.5.2's button choices and custom modes. Charging while switched on is experimental and off by default. Video past 30 minutes is still untested.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-em10-iv.yaml](../../../records/projects/caduceus-em10-iv.yaml) | Project scope, related work and contribution destination | 10,497 | ~2,625 |
-| [caduceus-em10-iv.yaml](../../../records/releases/caduceus-em10-iv.yaml) | Releases, newest first, with install details and warnings | 10,981 | ~2,746 |
-| [caduceus-em10-iv.yaml](../../../records/sources/caduceus-em10-iv.yaml) | Find the relevant source/observation ID; use bounded reads | 7,769 | ~1,943 |
+| [caduceus-em10-iv.yaml](../../../records/projects/caduceus-em10-iv.yaml) | Project scope, related work and contribution destination | 10,878 | ~2,720 |
+| [caduceus-em10-iv.yaml](../../../records/releases/caduceus-em10-iv.yaml) | Releases, newest first, with install details and warnings | 12,863 | ~3,216 |
+| [caduceus-em10-iv.yaml](../../../records/sources/caduceus-em10-iv.yaml) | Find the relevant source/observation ID; use bounded reads | 8,959 | ~2,240 |
 | [caduceus-em10-iv.yaml](../../../records/evidence/caduceus-em10-iv.yaml) | Find the relevant source/observation ID; use bounded reads | 5,929 | ~1,483 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

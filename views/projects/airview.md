@@ -11,7 +11,7 @@ A round touch viewfinder with full exposure control.
 
 </div>
 
-**Type:** tool · **Cameras:** [Air A01](#for-air-a01) · **Maintained by** [stanelie](https://github.com/stanelie)
+**Type:** tool · **Cameras:** [Air A01](#for-air-a01) · **Latest release:** [v0.2.0](https://github.com/stanelie/airview/releases/tag/v0.2.0), 25 Aug 2026 · **Maintained by** [stanelie](https://github.com/stanelie)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Touch viewfinder</li></ul></div></div>
@@ -36,7 +36,7 @@ It works over the camera's own Wi-Fi and does not touch the camera's firmware.
 **For this camera:** A tool; it does not change the camera. Covers this camera for: Touch viewfinder (released).
 { .card-for }
 
-**Get it:** [Project home](https://github.com/stanelie/airview)
+**Get it:** [v0.2.0](https://github.com/stanelie/airview/releases/tag/v0.2.0), 25 Aug 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/air-a01.md) · [Research and tests](../cameras/air-a01.md#research)
@@ -64,9 +64,26 @@ Tap to focus, and set mode, shutter speed, aperture, ISO, exposure compensation 
 
 </div>
 
+## Latest release { #releases }
+
+<div class="release-item" markdown="1">
+
+**[airview 0.2.0](https://github.com/stanelie/airview/releases/tag/v0.2.0)** · 25 Aug 2026
+{ .release-head }
+
+- A ready-made file for the display board.
+- Notes on how the camera behaves beyond the official documents.
+
+Air A01: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+Air+A01+%C2%B7+stock+firmware%3A+&package=airview+%C2%B7+v0.2.0)
+{ .release-scope }
+
+</div>
+
+[All 2 releases](../releases/airview.md)
+
 ## Status and open questions { #research-notes }
 
-The author built and measured it with a real Air A01. The newest release tag is v0.2.0 from 2026-08-25. The Atlas has not checked whether it includes a ready-made file, so expect to build it yourself.
+The author built and measured it with a real Air A01. The newest release is v0.2.0 from 2026-08-25, with a ready-made file for the display board.
 
 ## Related work
 
@@ -77,4 +94,4 @@ The author built and measured it with a real Air A01. The newest release tag is 
 - [airview overview and build](../sources/airview.readme.md)
 - [Air A01 behaviour notes](../sources/airview.notes.md)
 
-[Canonical record](../../records/projects/airview.yaml) · Last reviewed 28 Dec 2026.
+[Canonical record](../../records/projects/airview.yaml) · Last reviewed 29 Dec 2026.

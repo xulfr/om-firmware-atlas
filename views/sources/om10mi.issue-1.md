@@ -8,7 +8,7 @@ Port request for the E-M10 II and original E-M1; the maintainer declined for now
 
 **Kind:** github comment. **Locator:** Issue 1 by MrOptionist, opened 2026-11-11; maintainer reply by Meghnus and closure on 2026-11-15.
 
-**Revision / release:** `Mutable page; no pinned revision`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `Mutable page; no pinned revision`. **Retrieved:** 2026-11-21. **Last source check:** 2026-12-29.
 
 **Publication:** public. Public issue paraphrased with attribution; issue text is mutable.
 
