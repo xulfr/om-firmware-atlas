@@ -4,7 +4,7 @@
 
 Public #dev-general channel discussion on the Caduceus Discord server (13 Nov – 6 Dec 2026).
 
-**[Open original source](https://discord.gg/fKpcKGsNPY)**
+**[Open original source](https://discord.gg/gUNSYHFJPg)**
 
 **Kind:** discord. **Locator:** #dev-general channel, 13 Nov – 6 Dec 2026.
 

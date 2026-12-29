@@ -253,8 +253,8 @@ OM-5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/is
 
 v0.3.0-alpha1 is the current release: Caduceus Studio on OMKit, run from the SD card, for the OM-5 Mark II only. It is an alpha that has run on one camera, the owner's. The earlier flashed builds are superseded; v0.2.0-alpha1 was reported partly broken on 2026-12-13.
 
-- [OM-5 Mark II flash space near capacity (#other-firmware 20 Nov, Xulfer): [observed] stock firmware space reported almost completely full, motivating SD-card payload loading.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> (open)
-- [Unverified cross-body OM-5 Mark II firmware report (#other-firmware 20 Nov, Xulfer): [unverified lead] second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> (needs evidence)
+- [OM-5 Mark II flash space near capacity (#other-firmware 20 Nov, Xulfer): [observed] stock firmware space reported almost completely full, motivating SD-card payload loading.](https://discord.gg/gUNSYHFJPg) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> (open)
+- [Unverified cross-body OM-5 Mark II firmware report (#other-firmware 20 Nov, Xulfer): [unverified lead] second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared.](https://discord.gg/gUNSYHFJPg) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> (needs evidence)
 
 ## Talk and report { #where-to-talk }
 

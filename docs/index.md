@@ -5,6 +5,14 @@
 Film looks, colour editors and new shooting features, built by independent projects. Press the camera’s buttons to see what people have made.
 { .home-lede }
 
+<div class="home-discord" markdown="1">
+
+[Join the Caduceus Discord](https://discord.gg/gUNSYHFJPg){ .btn .btn-primary }
+
+Ask questions and talk to the people making and testing Caduceus.
+
+</div>
+
 <!-- atlas:camera-back -->
 
 </section>

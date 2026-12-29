@@ -25,23 +25,23 @@ records:
 - type: community
   id: community.caduceus-discord
   title: Caduceus Discord
-  summary: Public invite linked by the OM-3 project and confirmed for this directory by the Atlas maintainer.
+  summary: Discord server for the Caduceus projects. Invite supplied for this directory by the Atlas maintainer.
   source_refs:
-  - source.om3.readme
+  - source.caduceus-discord
   topics:
   - community
-  last_reviewed: '2026-11-17'
-  url: https://discord.gg/fKpcKGsNPY
+  last_reviewed: '2026-12-29'
+  url: https://discord.gg/gUNSYHFJPg
   platform: discord
   scope: Join via the published invite. Private contents and current activity were not inspected.
-  listing_basis: upstream-linked
+  listing_basis: community-reported
   access: invite-required
   project_ids:
   - project.caduceus-om3
   - project.caduceus-ep7
   - project.caduceus-om5
-  link_state: linked-not-joined
-  checked_on: '2026-11-17'
+  link_state: unchecked
+  checked_on: '2026-12-29'
 - type: community
   id: community.firmware-hero
   title: Firmware Hero (Caduceus OM-3 tracker)

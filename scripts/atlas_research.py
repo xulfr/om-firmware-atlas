@@ -209,7 +209,8 @@ def venues(catalogue, origin):
     for row in catalogue.of_type("community"):
         text += f'<div class="person-card" id="{slug(row["id"])}" markdown="1">\n\n[{cell(row["title"])}]({row["url"]}){{ .venue-title }}\n\n{row["summary"]}\n\n'
         projects = ", ".join(record_link(origin, catalogue.records[p]) for p in row["project_ids"])
-        checked = f"Link checked {nice_date(row['checked_on'])}"
+        verb = "added" if row["link_state"] == "unchecked" else "checked"
+        checked = f"Link {verb} {nice_date(row['checked_on'])}"
         text += (f"Projects: {projects}. " if projects else "") + f"{checked}.\n{{ .card-meta }}\n\n</div>\n\n"
     return text + "</div>\n"
 

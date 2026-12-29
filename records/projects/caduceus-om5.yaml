@@ -45,13 +45,13 @@ records:
   work_items:
   - summary: 'OM-5 Mark II flash space near capacity (#other-firmware 20 Nov, Xulfer): [observed] stock firmware space reported almost completely full, motivating SD-card payload loading.'
     state: open
-    url: https://discord.gg/fKpcKGsNPY
+    url: https://discord.gg/gUNSYHFJPg
     owner: xulfr
     source_ref: source.caduceus-discord.other-firmware
     review_status: draft
   - summary: 'Unverified cross-body OM-5 Mark II firmware report (#other-firmware 20 Nov, Xulfer): [unverified lead] second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared.'
     state: needs-evidence
-    url: https://discord.gg/fKpcKGsNPY
+    url: https://discord.gg/gUNSYHFJPg
     owner: null
     source_ref: source.caduceus-discord.other-firmware
     review_status: draft

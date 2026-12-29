@@ -1,6 +1,6 @@
 # Community
 
-[Join the Caduceus Discord](https://discord.gg/fKpcKGsNPY){ .btn .btn-primary }
+[Join the Caduceus Discord](https://discord.gg/gUNSYHFJPg){ .btn .btn-primary }
 
 Ask about a build, discuss an idea or find the people working on your camera.
 

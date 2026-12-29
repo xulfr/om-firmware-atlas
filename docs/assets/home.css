@@ -13,6 +13,9 @@
 .home-hero h1 { margin: 0 0 .8rem; max-width: 30ch; font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.02; color: inherit; }
 .home-hero a, .home-hero h2 { color: inherit; }
 .prose .home-hero a:hover { color: inherit; text-decoration-color: currentColor; }
+.home-discord { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.prose .home-discord p { margin: 0; }
+.prose .home-hero a.btn-primary, .prose .home-hero a.btn-primary:hover { color: var(--accent-ink); }
 .cam { max-width: 860px; margin: clamp(18px, 3vw, 34px) auto 0; }
 .cam-top { display: block; width: 100%; margin-bottom: -1px; }
 .metal-1 { stop-color: var(--metal-1); } .metal-2 { stop-color: var(--metal-2); }

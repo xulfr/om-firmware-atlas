@@ -4,7 +4,7 @@
 
 Public #om3-updates channel announcements and release notes on the Caduceus Discord server (13 Nov – 6 Dec 2026).
 
-**[Open original source](https://discord.gg/fKpcKGsNPY)**
+**[Open original source](https://discord.gg/gUNSYHFJPg)**
 
 **Kind:** discord. **Locator:** #om3-updates channel, 13 Nov – 6 Dec 2026.
 

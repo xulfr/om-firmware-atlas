@@ -4,7 +4,7 @@
 
 Public #om3-help user reports and troubleshooting channel on the Caduceus Discord server (13 Nov – 6 Dec 2026).
 
-**[Open original source](https://discord.gg/fKpcKGsNPY)**
+**[Open original source](https://discord.gg/gUNSYHFJPg)**
 
 **Kind:** discord. **Locator:** #om3-help channel, 13 Nov – 6 Dec 2026.
 
