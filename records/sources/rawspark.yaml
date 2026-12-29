@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.famousmaslina-rawspark
   path: README.md
-  commit: 89b8603b6846b936894622bb12fe6a3af7d531f6
-  last_reviewed: '2026-12-26'
+  commit: 369d0be53b6920650f393967e447c1b6c2121825
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.rawspark.development
   title: RAWSpark development notes
@@ -16,5 +16,5 @@ records:
   source_kind: github-file
   repo_id: repo.famousmaslina-rawspark
   path: DEVELOPMENT.md
-  commit: 89b8603b6846b936894622bb12fe6a3af7d531f6
-  last_reviewed: '2026-12-26'
+  commit: 369d0be53b6920650f393967e447c1b6c2121825
+  last_reviewed: '2026-12-29'

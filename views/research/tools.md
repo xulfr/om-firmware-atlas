@@ -144,7 +144,7 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M10 Mark IV, OM-D E-M10 Mark II, OM-D E-M1 Mark III, OM-D E-M5 Mark III
 { .card-cameras }
 
-Latest: v2026.12.27, 27 Dec 2026
+Latest: v2026.12.28.2, 29 Dec 2026
 { .card-meta }
 
 </div>

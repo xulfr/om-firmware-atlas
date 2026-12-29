@@ -2,13 +2,13 @@
 
 # E-M1 calibration dump
 
-Research into saving the factory calibration of an original E-M1 to the card.
+Research into saving the factory calibration of an original E-M1 to the card. Its repository is no longer public.
 
-[Contribution home](https://github.com/traragonm/oly-em1mk1/issues). In progress on 2026-12-28. A changed update file was accepted by a real camera, and the dump worked in an emulator. Starting it automatically on the camera does not work yet.
+[Contribution home](https://github.com/traragonm). No longer public on GitHub, checked on 2026-12-29. No reason is known. On 2026-12-28 it was in progress: a changed update file was accepted by a real camera and the dump worked in an emulator, but starting it automatically on the camera did not work yet.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1-calibration-dump.yaml](../../../records/projects/em1-calibration-dump.yaml) | Project scope, related work and contribution destination | 1,345 | ~337 |
-| [em1-calibration-dump.yaml](../../../records/sources/em1-calibration-dump.yaml) | Find the relevant source/observation ID; use bounded reads | 655 | ~164 |
+| [em1-calibration-dump.yaml](../../../records/projects/em1-calibration-dump.yaml) | Project scope, related work and contribution destination | 1,438 | ~360 |
+| [em1-calibration-dump.yaml](../../../records/sources/em1-calibration-dump.yaml) | Find the relevant source/observation ID; use bounded reads | 721 | ~181 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

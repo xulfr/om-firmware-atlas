@@ -8,7 +8,7 @@ Fixes missed quick single shots with debug logging, speeds up Halation and fixes
 
 **Kind:** github release. **Locator:** GitHub release 451525944.
 
-**Revision / release:** `v0.40-beta3`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-20.
+**Revision / release:** `v0.40-beta3`. **Retrieved:** 2026-11-20. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of the maintainer’s release notes.
 

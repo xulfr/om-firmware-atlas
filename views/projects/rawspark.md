@@ -11,7 +11,7 @@ Opens EXSpark RAW photos in your photo editor.
 
 </div>
 
-**Type:** tool · **Cameras:** [CAMEDIA C-2](#for-c2), [CAMEDIA C-720 Ultra Zoom](#for-c720uz) · **Latest release:** [V0.4-b0016](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.4-b0016), 25 Dec 2026 · **Maintained by** [FamousMaslina](https://github.com/FamousMaslina)
+**Type:** tool · **Cameras:** [CAMEDIA C-2](#for-c2), [CAMEDIA C-720 Ultra Zoom](#for-c720uz) · **Latest release:** [V0.5-b0018](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.5-b0018), 29 Dec 2026 · **Maintained by** [FamousMaslina](https://github.com/FamousMaslina)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>DNG from EXSpark RAW</li></ul></div></div>
@@ -34,7 +34,7 @@ C-2 photos can come out in natural colour, in a warmer Olympus colour or in grey
 **For this camera:** A tool; it does not change the camera. Covers this camera for: DNG from EXSpark RAW (released).
 { .card-for }
 
-**Get it:** [V0.4-b0016](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.4-b0016), 25 Dec 2026. See the release notes for this model.
+**Get it:** [V0.5-b0018](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.5-b0018), 29 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/c2.md) · [Research and tests](../cameras/c2.md#research)
@@ -48,7 +48,7 @@ C-2 photos can come out in natural colour, in a warmer Olympus colour or in grey
 **For this camera:** A tool; it does not change the camera. Covers this camera for: DNG from EXSpark RAW (released).
 { .card-for }
 
-**Get it:** [V0.4-b0016](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.4-b0016), 25 Dec 2026. See the release notes for this model.
+**Get it:** [V0.5-b0018](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.5-b0018), 29 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/c720uz.md) · [Research and tests](../cameras/c720uz.md#research)
@@ -80,21 +80,22 @@ Several photos at once, with the original kept inside if you wish.
 
 <div class="release-item" markdown="1">
 
-**[RAWSpark 0.4](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.4-b0016)** · 25 Dec 2026
+**[RAWSpark 0.5](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.5-b0018)** · 29 Dec 2026
 { .release-head }
 
-- Converts several photos at once
-- Accepts files from any EXSpark version with a known layout
+- Converts RAW files from the Konica Minolta DiMAGE Z2 as well.
+- Copies exposure data into the DNG when the camera recorded it.
 
-CAMEDIA C-2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+CAMEDIA+C-2+%C2%B7+stock+firmware%3A+&package=RAWSpark+%C2%B7+V0.4-b0016) · CAMEDIA C-720 Ultra Zoom: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+CAMEDIA+C-720+Ultra+Zoom+%C2%B7+stock+firmware%3A+&package=RAWSpark+%C2%B7+V0.4-b0016)
+CAMEDIA C-2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+CAMEDIA+C-2+%C2%B7+stock+firmware%3A+&package=RAWSpark+%C2%B7+V0.5-b0018) · CAMEDIA C-720 Ultra Zoom: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+CAMEDIA+C-720+Ultra+Zoom+%C2%B7+stock+firmware%3A+&package=RAWSpark+%C2%B7+V0.5-b0018)
 { .release-scope }
 
 </div>
 
+[All 2 releases](../releases/rawspark.md)
 
 ## Status and open questions { #research-notes }
 
-Version 0.4 is from 2026-12-25, with a Windows app. Colours are provisional. The author warns against opening one C-2 option, Native CMYG, in darktable 5.6.2, which crashed. The repository states no licence.
+Version 0.5 is from 2026-12-29, with a Windows app. It adds the Konica Minolta DiMAGE Z2. Colours are provisional. The author warns against opening one C-2 option, Native CMYG, in darktable 5.6.2, which crashed. The repository states no licence.
 
 ## Related work
 
@@ -105,4 +106,4 @@ Version 0.4 is from 2026-12-25, with a Windows app. Colours are provisional. The
 - [RAWSpark overview](../sources/rawspark.readme.md)
 - [RAWSpark development notes](../sources/rawspark.development.md)
 
-[Canonical record](../../records/projects/rawspark.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/projects/rawspark.yaml) · Last reviewed 29 Dec 2026.

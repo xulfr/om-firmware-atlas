@@ -1,0 +1,27 @@
+schema_version: 1
+records:
+- type: release
+  id: release.airview.v0.2.0
+  project_id: project.airview
+  tag: v0.2.0
+  title: airview 0.2.0
+  date: '2026-08-25'
+  prerelease: false
+  camera_ids:
+  - camera.air-a01
+  highlights:
+  - A ready-made file for the display board.
+  - Notes on how the camera behaves beyond the official documents.
+  source_ref: source.airview.readme
+- type: release
+  id: release.airview.v0.1.0
+  project_id: project.airview
+  tag: v0.1.0
+  title: airview 0.1.0
+  date: '2026-08-25'
+  prerelease: false
+  camera_ids:
+  - camera.air-a01
+  highlights:
+  - First numbered version.
+  source_ref: source.airview.readme

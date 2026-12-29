@@ -8,7 +8,7 @@ More dial functions, an M-mode dial for manual lenses, and fixes for the Shortcu
 
 **Kind:** github release. **Locator:** GitHub release notes for v0.35 (tag commit 7ae6366e1c48a5557f586728c2148f71ee61016f).
 
-**Revision / release:** `v0.35`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `v0.35`. **Retrieved:** 2026-11-24. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of the maintainer’s release notes.
 

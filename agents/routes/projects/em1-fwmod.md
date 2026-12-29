@@ -4,12 +4,12 @@
 
 Small patches for the original E-M1 on 4.6 that you choose one by one, with a test log for each.
 
-[Contribution home](https://github.com/HolmHaensel/em1-fwmod/issues). Most patches are marked camera-tested, many on two bodies. Two are marked not camera-tested, and no clip over 29:59 has been recorded to confirm the video patch. v0.1.0 is dated 2026-12-16.
+[Contribution home](https://github.com/HolmHaensel/em1-fwmod/issues). v0.2.0 (2026-12-29) is the current release. The author flashed and tested its build on one of two E-M1 bodies. On the same day the author withdrew a claim about v0.1.0: its arrow button patch did not offer the new functions. A new patch replaces it. No clip over 29:59 has been recorded to confirm the longer video.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1-fwmod.yaml](../../../records/projects/em1-fwmod.yaml) | Project scope, related work and contribution destination | 3,233 | ~809 |
-| [em1-fwmod.yaml](../../../records/releases/em1-fwmod.yaml) | Releases, newest first, with install details and warnings | 478 | ~120 |
+| [em1-fwmod.yaml](../../../records/projects/em1-fwmod.yaml) | Project scope, related work and contribution destination | 4,435 | ~1,109 |
+| [em1-fwmod.yaml](../../../records/releases/em1-fwmod.yaml) | Releases, newest first, with install details and warnings | 1,322 | ~331 |
 | [em1-fwmod.yaml](../../../records/sources/em1-fwmod.yaml) | Find the relevant source/observation ID; use bounded reads | 1,256 | ~314 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

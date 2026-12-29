@@ -8,7 +8,7 @@ Corrects the dark Tri-X look and expands the online film comparison.
 
 **Kind:** github release. **Locator:** GitHub release notes for v2026.11.20-rc.5.
 
-**Revision / release:** `v2026.11.20-rc.5`. **Retrieved:** 2026-11-22. **Last source check:** 2026-11-22.
+**Revision / release:** `v2026.11.20-rc.5`. **Retrieved:** 2026-11-22. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of the maintainer’s release notes.
 

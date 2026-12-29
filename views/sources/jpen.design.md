@@ -8,7 +8,7 @@ Component 0101's resource records on E148 1.1, the English-based table and the e
 
 **Kind:** github file. **Locator:** docs/design.md.
 
-**Revision / release:** `2ee2d5964b60f03fede1cb75dfe0e78719856804`. **Retrieved:** 2026-11-26. **Last source check:** 2026-11-26.
+**Revision / release:** `2ee2d5964b60f03fede1cb75dfe0e78719856804`. **Retrieved:** 2026-11-26. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; offsets stay upstream except one table address.
 

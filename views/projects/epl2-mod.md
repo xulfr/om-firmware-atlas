@@ -19,7 +19,7 @@ Focus peaking for the PEN E-PL2.
 **Type:** mod · **Cameras:** [PEN E-PL2](#for-epl2) · **Latest release:** [v0.1.0-beta.3 (pre-release)](https://github.com/citymacro/epl2-mod/releases/tag/v0.1.0-beta.3), 19 Dec 2026 · **Maintained by** [citymacro](https://github.com/citymacro)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Focus peaking</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Focus peaking</li><li>Date and exposure on the photo</li></ul></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -28,7 +28,7 @@ Drawn by the Atlas from the project's feature list. Not a screenshot.
 
 Coloured lines mark sharp edges while you turn the focus ring, in normal and magnified view. Two new rows in Custom Menu A set the strength and colour.
 
-Only edition B is for cameras. Edition A4 turns the stabiliser off and is for research on a computer: the project says not to flash it.
+Edition B is the standard one. Edition D, a trial, prints the date and exposure into new JPEGs for good. Edition A4 turns the stabiliser off and is for research on a computer: the project says not to flash it.
 
 You make the update from your own copy of the official 1.4 file. The project says it has no tested way to recover a camera that stops working.
 
@@ -40,7 +40,7 @@ You make the update from your own copy of the official 1.4 file. The project say
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** Listed for this camera: Focus peaking (beta).
+**For this camera:** Listed for this camera: Focus peaking (beta), Date and exposure on the photo (testing).
 { .card-for }
 
 **Get it:** [v0.1.0-beta.3 (pre-release)](https://github.com/citymacro/epl2-mod/releases/tag/v0.1.0-beta.3), 19 Dec 2026 · [Install guide](https://github.com/citymacro/epl2-mod/blob/main/README.md#install-from-an-sd-card)
@@ -63,6 +63,18 @@ As the project describes them. Status is the project's own; linked evidence is w
 { .feature-head #feature-focus-peaking }
 
 Coloured outlines on sharp edges, in four strengths and in red, yellow, white or blue.
+
+[PEN E-PL2](../cameras/epl2.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Date and exposure on the photo** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-date-and-exposure-on-the-photo }
+
+Prints the date, time and shooting data into the JPEG for good. In the trial edition D, tested offline only.
 
 [PEN E-PL2](../cameras/epl2.md)
 { .card-meta }
@@ -92,7 +104,7 @@ PEN E-PL2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issue
 
 ## Status and open questions { #research-notes }
 
-Edition B of beta 3 (2026-12-19) is identical to beta 2, which was tried on one E-PL2. Edition A4 is for offline study only.
+Edition B of beta 3 (2026-12-19) is the one for everyday use; it is identical to beta 2, which was tried on one E-PL2. Edition D (2026-12-28) adds printed dates and is a trial that ran in offline tests only. Edition A4 is for offline study only.
 
 ## Talk and report { #where-to-talk }
 
@@ -109,4 +121,4 @@ Edition B of beta 3 (2026-12-19) is identical to beta 2, which was tried on one 
 - [EPL2 Mod changelog](../sources/epl2-mod.changelog.md)
 - [EPL2 Mod menu builder](../sources/epl2-mod.menu.md)
 
-[Canonical record](../../records/projects/epl2-mod.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/epl2-mod.yaml) · Last reviewed 29 Dec 2026.

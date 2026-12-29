@@ -1,6 +1,48 @@
 schema_version: 1
 records:
 - type: release
+  id: release.caduceus-em10-iv.v0.5.3
+  project_id: project.caduceus-em10-iv
+  tag: v0.5.3
+  title: Caduceus for OM-D E-M10 Mark IV v0.5.3
+  date: '2026-12-29'
+  prerelease: false
+  camera_ids:
+  - camera.em10-iv
+  highlights:
+  - High Res Shot, an 80 megapixel raw file from a tripod, and Live ND.
+  - Pro Capture, a small focus point and a preset focus distance.
+  - Highlights, midtones and shadows of a look now work, so some looks change.
+  - A web page can build the update, with nothing to install.
+  warning: Charging while switched on is experimental. Use a wall adapter only, never a computer, hub or power bank. macOS
+    shows the 80 megapixel files garbled; OM Workspace opens them.
+  source_ref: source.cem10iv.v053
+  installation:
+    camera.em10-iv:
+      firmware_id: firmware.em10-iv-1100
+      url: https://github.com/hessius/Caduceus-EM10IV/blob/4c04327485db8cf7a43eb34b734bb8b30a1df842/docs/INSTALL.md
+- type: release
+  id: release.caduceus-em10-iv.v0.5.2
+  project_id: project.caduceus-em10-iv
+  tag: v0.5.2
+  title: Caduceus for OM-D E-M10 Mark IV v0.5.2
+  date: '2026-12-28'
+  prerelease: false
+  camera_ids:
+  - camera.em10-iv
+  highlights:
+  - The Delete and Super Control Panel buttons can take other functions, with new actions such as Next Look and Screenshot.
+  - Custom modes C1 to C4 can be saved and recalled from the menu.
+  - AE bracketing, and a shutter button that can start and stop video.
+  - Looks in slow motion and time-lapse movies.
+  warning: Saving a custom mode overwrites the stored C1 to C4. If you set ISO-Auto Default to LOW, set it back to 200 before
+    you flash the official firmware.
+  source_ref: source.cem10iv.v052
+  installation:
+    camera.em10-iv:
+      firmware_id: firmware.em10-iv-1100
+      url: https://github.com/hessius/Caduceus-EM10IV/blob/19d467ff851e1bc7c6a5116044648cdfa178ec0b/docs/INSTALL.md
+- type: release
   id: release.caduceus-em10-iv.v0.5.2-rc3
   project_id: project.caduceus-em10-iv
   tag: v0.5.2-rc3

@@ -14,7 +14,7 @@ records:
   - interfaces
   - capture
   - tooling
-  last_reviewed: '2026-12-28'
+  last_reviewed: '2026-12-29'
   url: https://github.com/HolmHaensel/omcap
   kind: tool
   camera_ids:
@@ -25,7 +25,7 @@ records:
   related_projects:
   - project.em1-fwmod
   status_summary: Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F. Windows had not been
-    tried on a real PC. v0.12.0 (2026-12-27) is the newest tag.
+    tried on a real PC. v0.12.1 (2026-12-29) is the newest tag.
   tagline: Control the original E-M1 from your computer, with no firmware change.
   description:
   - The app shows live view in your browser, with tap to focus, exposure settings, playback and saving pictures to the computer.
@@ -89,8 +89,8 @@ records:
     - computer
     source_ref: source.omcap.mk2-readme
   - name: Panorama guide
-    summary: Shows the overlap, can release the shutter by itself, and joins the pictures on the computer. Tried on a camera
-      over USB and Wi-Fi on 2026-12-27.
+    summary: Finds the direction you turn, releases the shutter by itself when the overlap is right, and joins the pictures
+      on the computer. Tried on a camera over USB and Wi-Fi.
     camera_ids:
     - camera.em1
     status: released
@@ -98,3 +98,13 @@ records:
     - computer
     since: v0.12.0
     source_ref: source.omcap.readme
+  - name: Time-lapse movies
+    summary: Joins a series into a Full HD or 4K movie on the computer.
+    camera_ids:
+    - camera.em1
+    status: released
+    themes:
+    - computer
+    - video
+    since: v0.12.1
+    source_ref: source.omcap.features

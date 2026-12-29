@@ -8,7 +8,8 @@ A Mac, iPhone and iPad app that imports photos over Wi-Fi or USB-C. In Chinese.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om-photos.yaml](../../../records/projects/om-photos.yaml) | Project scope, related work and contribution destination | 1,198 | ~300 |
+| [om-photos.yaml](../../../records/projects/om-photos.yaml) | Project scope, related work and contribution destination | 1,263 | ~316 |
+| [om-photos.yaml](../../../records/releases/om-photos.yaml) | Releases, newest first, with install details and warnings | 384 | ~96 |
 | [om-photos.yaml](../../../records/sources/om-photos.yaml) | Find the relevant source/observation ID; use bounded reads | 327 | ~82 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

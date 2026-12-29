@@ -3,12 +3,12 @@ records:
 - type: source
   id: source.om1-color-profiles.readme
   title: OM-1 colour profiles overview and build
-  summary: Build steps, features, what was tested on a camera and supported stock files.
+  summary: Three modules, what was tested on a camera, build steps and supported stock files.
   source_kind: github-file
   repo_id: repo.blueribbonbeer-om1-color-profiles
   path: README.md
-  commit: 3c73db51076369b66593e5668e110f7d24c43a65
-  last_reviewed: '2026-12-23'
+  commit: 2b5cda342172e26302fae19553fc9510c8f1db10
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.om1-color-profiles.ccwheel
   title: OM-1 colour wheel notes
@@ -16,8 +16,8 @@ records:
   source_kind: github-file
   repo_id: repo.blueribbonbeer-om1-color-profiles
   path: docs/CCWHEEL_5P_SUMMARY.md
-  commit: 3c73db51076369b66593e5668e110f7d24c43a65
-  last_reviewed: '2026-12-23'
+  commit: 2b5cda342172e26302fae19553fc9510c8f1db10
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.om1-color-profiles.crop
   title: OM-1 photo shapes notes
@@ -25,5 +25,5 @@ records:
   source_kind: github-file
   repo_id: repo.blueribbonbeer-om1-color-profiles
   path: docs/CROP_MODES_PITFALLS.md
-  commit: 3c73db51076369b66593e5668e110f7d24c43a65
-  last_reviewed: '2026-12-23'
+  commit: 2b5cda342172e26302fae19553fc9510c8f1db10
+  last_reviewed: '2026-12-29'

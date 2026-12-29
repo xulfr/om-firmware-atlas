@@ -1,6 +1,41 @@
 schema_version: 1
 records:
 - type: release
+  id: release.om-emu.v2026.12.28.2
+  project_id: project.om-emu
+  tag: v2026.12.28.2
+  title: om-emu 2026.12.28.2
+  date: '2026-12-29'
+  prerelease: false
+  camera_ids: []
+  highlights:
+  - The firmware's own subject detection runs on your pictures.
+  - Time-lapse movies, focus stacking by the camera's own library and a firmware update from the card.
+  source_ref: source.emu.readme-current
+- type: release
+  id: release.om-emu.v2026.12.28
+  project_id: project.om-emu
+  tag: v2026.12.28
+  title: om-emu 2026.12.28
+  date: '2026-12-28'
+  prerelease: false
+  camera_ids: []
+  highlights:
+  - Full-size pictures, raw files of the scene, and playback by the firmware itself.
+  - The lens runs natively in the E-M5 Mark II port.
+  source_ref: source.emu.readme-current
+- type: release
+  id: release.om-emu.v2026.12.27.2
+  project_id: project.om-emu
+  tag: v2026.12.27.2
+  title: om-emu 2026.12.27.2
+  date: '2026-12-27'
+  prerelease: false
+  camera_ids: []
+  highlights:
+  - A second update on the same day.
+  source_ref: source.emu.readme-current
+- type: release
   id: release.om-emu.v2026.12.27
   project_id: project.om-emu
   tag: v2026.12.27

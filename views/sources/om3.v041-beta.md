@@ -8,7 +8,7 @@ Test version that tidies the v0.41-alpha pages and adds photo code om3.2; the ma
 
 **Kind:** github release. **Locator:** GitHub release notes for v0.41-beta (tag commit 27f155364d6b445ee72f647793e91e0cfad1b23f).
 
-**Revision / release:** `v0.41-beta`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `v0.41-beta`. **Retrieved:** 2026-11-24. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of the maintainer’s release notes.
 

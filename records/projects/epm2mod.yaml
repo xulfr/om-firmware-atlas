@@ -34,24 +34,27 @@ records:
   - source.epm2.v20261211
   - source.epm2.guide-webcam
   - source.epm2.guide-tethered
+  - source.epm2.camera-log-webcam-19
+  - source.epm2.camera-log-webcam-18
   topics:
   - colour
   - capture
   - patching
   - emulation
   - tooling
-  last_reviewed: '2026-12-28'
+  last_reviewed: '2026-12-29'
   url: https://github.com/cfu288/EPM2Mod
   kind: mod
   camera_ids:
   - camera.epm2
   contribution_home: https://github.com/cfu288/EPM2Mod/issues
-  status_summary: The latest final release is v2026.12.11, which its notes call the camera-tested build. It adds Mysets
-    on Fn and the top menu, snap focus (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix lenses), three
-    more film simulations and your own .cube LUTs, on top of the films, interval shooting, level gauge, focus peaking, Lowest
-    S/S, spot metering, Light Box, ART BKT and Disable IBIS. A 1/8000 s test build was measured as not usable on 2026-12-04.
-    The v2026.11.20 release is no longer published. The project calls the firmware unofficial and at the user's own risk.
-    Two test versions of 2026-12-27 add a webcam and tethered shooting for a Mac, which are not in a final release yet.
+  status_summary: The latest final release is v2026.12.29. It adds a webcam and tethered shooting for a Mac, and the project
+    reports that every webcam check on the camera passed. v2026.12.11 brought Mysets on Fn and the top menu, snap focus
+    (working with the Olympus M.Zuiko lenses tested, not Panasonic Lumix lenses), three more film simulations and your own
+    .cube LUTs, on top of the films, interval shooting, level gauge, focus peaking, Lowest S/S, spot metering, Light Box,
+    ART BKT and Disable IBIS. A 1/8000 s test build was measured as not usable on 2026-12-04. The v2026.11.20 release is
+    no longer published. The project calls the firmware unofficial and at the user's own risk. Pulling the cable during
+    a stream has not been tested on the camera.
   related_projects:
   - project.om-emu
   - project.caduceus-ep7
@@ -224,21 +227,22 @@ records:
     since: null
     source_ref: source.epm2.install
   - name: Webcam for Mac
-    status: testing
+    status: released
     summary: Streams 1920 x 1080 live view at 30 frames a second to video apps on a Mac over USB, with its own menu bar
-      app. In a test version.
+      app.
     camera_ids:
     - camera.epm2
     source_ref: source.epm2.guide-webcam
     themes:
     - computer
-    since: v2026.12.27-rc.1
+    since: v2026.12.29
   - name: Tethered shooting for Mac
-    status: testing
-    summary: Sends each photo over the USB cable to a folder on a Mac as you shoot. In a test version.
+    status: released
+    summary: Sends each photo over the USB cable to a folder on a Mac as you shoot. The guide shows how to use it with Capture
+      One.
     camera_ids:
     - camera.epm2
     source_ref: source.epm2.guide-tethered
     themes:
     - computer
-    since: v2026.12.27-rc.1
+    since: v2026.12.29

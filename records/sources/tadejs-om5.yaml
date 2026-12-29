@@ -34,4 +34,5 @@ records:
   revision: d8fd0ccfb06557d2b63be84a46f3ab5ad6eae066
   locator: 'Pull request #1, head om5-port at d8fd0cc'
   last_reviewed: '2026-11-20'
+  last_checked: '2026-12-29'
   reuse_note: Attributed summary of a mutable PR description; no code, firmware or executables imported.

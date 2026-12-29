@@ -7,7 +7,7 @@ Releases, test results and research notes, by the date each was published or, fo
 <div class="filter-bar" data-filter="news" hidden>
 <label>Search<input type="search" data-filter-text placeholder="Project, camera or topic" autocomplete="off"></label>
 <label>Kind<select data-filter-by="kind"><option value="">All</option><option value="Release">Release</option><option value="Test result">Test result</option><option value="Research notes">Research notes</option></select></label>
-<label>Camera<select data-filter-by="camera"><option value="">All</option><option value="CAMEDIA C-2">CAMEDIA C-2</option><option value="CAMEDIA C-720 Ultra Zoom">CAMEDIA C-720 Ultra Zoom</option><option value="E-300">E-300</option><option value="OM-1">OM-1</option><option value="OM-1 Mark II">OM-1 Mark II</option><option value="OM-3">OM-3</option><option value="OM-5">OM-5</option><option value="OM-5 Mark II">OM-5 Mark II</option><option value="OM-D E-M1">OM-D E-M1</option><option value="OM-D E-M1 Mark II">OM-D E-M1 Mark II</option><option value="OM-D E-M1 Mark III">OM-D E-M1 Mark III</option><option value="OM-D E-M10 (Mark I)">OM-D E-M10 (Mark I)</option><option value="OM-D E-M10 Mark II">OM-D E-M10 Mark II</option><option value="OM-D E-M10 Mark IV">OM-D E-M10 Mark IV</option><option value="OM-D E-M1X">OM-D E-M1X</option><option value="OM-D E-M5">OM-D E-M5</option><option value="OM-D E-M5 Mark II">OM-D E-M5 Mark II</option><option value="OM-D E-M5 Mark III">OM-D E-M5 Mark III</option><option value="PEN E-P1">PEN E-P1</option><option value="PEN E-P2">PEN E-P2</option><option value="PEN E-P7">PEN E-P7</option><option value="PEN E-PL1">PEN E-PL1</option><option value="PEN E-PL2">PEN E-PL2</option><option value="PEN E-PL3">PEN E-PL3</option><option value="PEN E-PL8">PEN E-PL8</option><option value="PEN E-PM2">PEN E-PM2</option><option value="PEN-F">PEN-F</option><option value="Tough TG-1">Tough TG-1</option><option value="Tough TG-6">Tough TG-6</option></select></label>
+<label>Camera<select data-filter-by="camera"><option value="">All</option><option value="Air A01">Air A01</option><option value="CAMEDIA C-2">CAMEDIA C-2</option><option value="CAMEDIA C-720 Ultra Zoom">CAMEDIA C-720 Ultra Zoom</option><option value="E-300">E-300</option><option value="OM-1">OM-1</option><option value="OM-1 Mark II">OM-1 Mark II</option><option value="OM-3">OM-3</option><option value="OM-5">OM-5</option><option value="OM-5 Mark II">OM-5 Mark II</option><option value="OM-D E-M1">OM-D E-M1</option><option value="OM-D E-M1 Mark II">OM-D E-M1 Mark II</option><option value="OM-D E-M1 Mark III">OM-D E-M1 Mark III</option><option value="OM-D E-M10 (Mark I)">OM-D E-M10 (Mark I)</option><option value="OM-D E-M10 Mark II">OM-D E-M10 Mark II</option><option value="OM-D E-M10 Mark IV">OM-D E-M10 Mark IV</option><option value="OM-D E-M1X">OM-D E-M1X</option><option value="OM-D E-M5">OM-D E-M5</option><option value="OM-D E-M5 Mark II">OM-D E-M5 Mark II</option><option value="OM-D E-M5 Mark III">OM-D E-M5 Mark III</option><option value="PEN E-P1">PEN E-P1</option><option value="PEN E-P2">PEN E-P2</option><option value="PEN E-P7">PEN E-P7</option><option value="PEN E-PL1">PEN E-PL1</option><option value="PEN E-PL2">PEN E-PL2</option><option value="PEN E-PL3">PEN E-PL3</option><option value="PEN E-PL8">PEN E-PL8</option><option value="PEN E-PM2">PEN E-PM2</option><option value="PEN-F">PEN-F</option><option value="Tough TG-1">Tough TG-1</option><option value="Tough TG-6">Tough TG-6</option></select></label>
 <p role="status" data-filter-status></p>
 </div>
 
@@ -19,13 +19,34 @@ Releases, test results and research notes, by the date each was published or, fo
 
 | Date | What | Kind | Camera |
 |---|---|---|---|
+| 29 Dec | [RAWSpark V0.5-b0018](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.5-b0018)<br>Converts RAW files from the Konica Minolta DiMAGE Z2 as well. | Release | CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom |
+| 29 Dec | [E-M1 Capture (omcap) v0.12.1](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.1)<br>Time-lapse movies in Full HD or 4K that keep the shape of the pictures. | Release | OM-D E-M1, PEN-F |
+| 29 Dec | [OM-Emu v2026.12.28.2](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.28.2)<br>The firmware's own subject detection runs on your pictures. | Release |  |
+| 29 Dec | [EXSpark z2-fw-v1.0](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.0)<br>Firmware for the Konica Minolta DiMAGE Z2, which is not an Olympus camera. | Release |  |
+| 29 Dec | [EPM2Mod v2026.12.29-rc.1](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.29-rc.1)<br>Made from the same code as the final 2026.12.29. | Release | PEN E-PM2 |
+| 29 Dec | [EPM2Mod v2026.12.29](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.29)<br>Use the camera as a webcam on a Mac over the USB cable. | Release | PEN E-PM2 |
+| 29 Dec | [em1-fwmod v0.2.0](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.2.0)<br>A new patch for the right and down arrow buttons that offers 27 functions. | Release | OM-D E-M1 |
+| 29 Dec | [Caduceus for E-M5 Mark II v1.4.0-alpha.1](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.4.0-alpha.1)<br>A switch meant to reduce autofocus hunting with the Panasonic 20mm f/1.7. It is off by default. | Release | OM-D E-M5 Mark II |
+| 29 Dec | [Caduceus for E-M5 Mark II v1.3.0](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0)<br>A list of looks by name in place of the Color Creator wheel. | Release | OM-D E-M5 Mark II |
+| 29 Dec | [Caduceus for E-M10 Mark IV v0.5.3](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.3)<br>High Res Shot, an 80 megapixel raw file from a tripod, and Live ND. | Release | OM-D E-M10 Mark IV |
+| 29 Dec | [6 pages read from hessius/Caduceus-EM10IV](https://github.com/hessius/Caduceus-EM10IV)<br>Caduceus for E-M10 Mark IV address map, E140 1.1; Caduceus for E-M10 Mark IV hardware test log; Caduceus for E-M10 Mark IV install guide; and 3 more | Research notes |  |
+| 29 Dec | [8 pages read from flatpanda/om-emu](https://github.com/flatpanda/om-emu)<br>OM-Emu architecture; OM-Emu study of Caduceus OM-3; Acquisition and containers; and 5 more | Research notes |  |
+| 29 Dec | [8 pages read from cfu288/EPM2Mod](https://github.com/cfu288/EPM2Mod)<br>EPM2Mod webcam-18 camera log; EPM2Mod webcam-19 camera log; E-PM2 feasibility and real limits; and 5 more | Research notes |  |
+| 29 Dec | [7 pages read from androidfanman/caduceus-om3](https://github.com/androidfanman/caduceus-om3)<br>Caduceus OM-3 developer notes; OM-3 card formats; LookLab import and preview updates; and 4 more | Research notes |  |
+| 29 Dec | [4 pages read from HolmHaensel/em1-fwmod](https://github.com/HolmHaensel/em1-fwmod)<br>em1-fwmod builds and hashes; em1-fwmod install guide; em1-fwmod overview and patches; and 1 more | Research notes |  |
+| 29 Dec | [3 pages read from BlueRibbonBeer/om1-color-profiles](https://github.com/BlueRibbonBeer/om1-color-profiles)<br>OM-1 colour wheel notes; OM-1 photo shapes notes; OM-1 colour profiles overview and build | Research notes |  |
+| 28 Dec | [OM-Emu v2026.12.28](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.28)<br>Full-size pictures, raw files of the scene, and playback by the firmware itself. | Release |  |
+| 28 Dec | [Olymging Recipe hs3](https://github.com/gguram/Olymging_Recipe/releases/tag/hs3)<br>Hybrid shutter: the shutter type follows the shutter speed, up to 1/32000. It is off by default. | Release | OM-D E-M1 Mark II |
+| 28 Dec | [EXSpark fw-v3.3-core-v1.4.1](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.3-core-v1.4.1)<br>ISO up to 1600 instead of 400, once High ISO is switched on. | Release | CAMEDIA C-2 |
+| 28 Dec | [EPM2Mod v2026.12.28-rc.1](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.28-rc.1)<br>Fixes for the webcam and for the camera after a USB session. | Release | PEN E-PM2 |
+| 28 Dec | [EM12 Firmware v1.6.1-alpha](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.1-alpha)<br>A test build. Its changes are not described in the repository, and the Atlas could not read the release page. | Release | OM-D E-M1 Mark II |
 | 28 Dec | [EM10-OpenFW v0.1.0-dev](https://github.com/CoralHymn/EM10-OpenFW/releases/tag/v0.1.0-dev)<br>Captured pictures are saved to a simulated card. | Release | OM-D E-M10 (Mark I) |
+| 28 Dec | [Caduceus for E-M10 Mark IV v0.5.2](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2)<br>The Delete and Super Control Panel buttons can take other functions, with new actions such as Next Look and Screenshot. | Release | OM-D E-M10 Mark IV |
 | 28 Dec | [3 pages read from jbierling/Caduceus-EM10II](https://github.com/jbierling/Caduceus-EM10II)<br>Caduceus for E-M10 Mark II install guide; Caduceus for E-M10 Mark II release notes; Caduceus for E-M10 Mark II overview and install | Research notes |  |
-| 28 Dec | [6 pages read from flatpanda/om-emu](https://github.com/flatpanda/om-emu)<br>OM-Emu architecture; OM-1 processor roles; OM-Emu MCP server; and 3 more | Research notes |  |
 | 28 Dec | [3 pages read from em10brew/em10brew.github.io](https://github.com/em10brew/em10brew.github.io)<br>em10brew install guide; em10brew plugin list; em10brew recovery page | Research notes |  |
-| 28 Dec | [5 pages read from cfu288/EPM2Mod](https://github.com/cfu288/EPM2Mod)<br>E-PM2 feasibility and real limits; EPM2Mod tethered shooting guide; EPM2Mod webcam guide; and 2 more | Research notes |  |
 | 28 Dec | [5 pages read from Olypolybius/EPL1Mod](https://github.com/Olypolybius/EPL1Mod)<br>EPL1Mod features and settings; EPL1Mod film look tool; How EPL1Mod works; and 2 more | Research notes |  |
 | 27 Dec | [E-M1 Capture (omcap) v0.12.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.0)<br>Panorama guide with automatic release and joining on the computer. | Release | OM-D E-M1, PEN-F |
+| 27 Dec | [OM-Emu v2026.12.27.2](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.27.2)<br>A second update on the same day. | Release |  |
 | 27 Dec | [OM-Emu v2026.12.27](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.27)<br>An update of the first numbered release. | Release |  |
 | 27 Dec | [OM-Emu v2026.12.26](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.26)<br>First numbered release, for 18 camera bodies. | Release |  |
 | 27 Dec | [Oly Remote v1.2-build28](https://github.com/RigacciOrg/oly-remote/releases/tag/v1.2-build28)<br>Live Bulb and Live Time | Release |  |
@@ -43,7 +64,6 @@ Releases, test results and research notes, by the date each was published or, fo
 | 26 Dec | [Caduceus for E-M5 Mark II v1.2.0](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0)<br>Change a look on the camera, from an info panel on the Color Creator wheel. Changes last until the camera is switched off. | Release | OM-D E-M5 Mark II |
 | 26 Dec | [Caduceus for E-M10 Mark IV v0.5.2-rc3](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc3)<br>One build replaces the separate main and experimental ones. | Release | OM-D E-M10 Mark IV |
 | 26 Dec | [Caduceus for E-M10 Mark II v0.5.3](https://github.com/jbierling/Caduceus-EM10II/releases/tag/v0.5.3)<br>The menu shows whether the infrared colour swap is on or off. | Release | OM-D E-M10 Mark II |
-| 26 Dec | [Caduceus for E-M10 Mark II v0.5.2](https://github.com/jbierling/Caduceus-EM10II/releases/tag/v0.5.2)<br>Fixes the infrared colour swap turning itself back on, a fault in 0.3.0 to 0.5.1. | Release | OM-D E-M10 Mark II |
 | 26 Dec | [Caduceus for E-M10 Mark II v0.5.1](https://github.com/jbierling/Caduceus-EM10II/releases/tag/v0.5.1)<br>Fixes pre-capture stopping at 5 photos a second. | Release | OM-D E-M10 Mark II |
 | 26 Dec | [46 pages read from nsud-dev/olympus-firmware-notes](https://github.com/nsud-dev/olympus-firmware-notes)<br>ARM co-processor; Audio; Autofocus and tracking AF; and 43 more | Research notes |  |
 | 26 Dec | [4 pages read from leanderkuehnel0/fovea](https://github.com/leanderkuehnel0/fovea)<br>fovea film look table; fovea image pipeline notes, E-PL3; fovea overview and install; and 1 more | Research notes |  |
@@ -51,7 +71,7 @@ Releases, test results and research notes, by the date each was published or, fo
 | 26 Dec | [3 pages read from haoling/olympus-air-home](https://github.com/haoling/olympus-air-home)<br>Air A01 Bluetooth power-on; Air A01 undocumented commands; olympus-air-home overview | Research notes |  |
 | 26 Dec | [4 pages read from em10brew/em10-fw](https://github.com/em10brew/em10-fw)<br>em10-fw notes on the E-M10 Mark II; em10-fw focus notes; em10-fw plugin loader notes; and 1 more | Research notes |  |
 | 26 Dec | [3 pages read from cakelesscoder/caduceus-ep7](https://github.com/cakelesscoder/caduceus-ep7)<br>Caduceus E-P7 changelog at v0.38.1; E-P7 firmware guide; Caduceus E-P7 overview | Research notes |  |
-| 26 Dec | [8 pages read from androidfanman/caduceus-om3](https://github.com/androidfanman/caduceus-om3)<br>OM-3 card formats; OM-3 LookLab; LookLab import and preview updates; and 5 more | Research notes |  |
+| 26 Dec | [3 pages read from androidfanman/caduceus-om3](https://github.com/androidfanman/caduceus-om3)<br>OM-3 LookLab; Caduceus for OM-3 v0.42 notes; Caduceus for OM-3 v0.42.1 notes | Research notes |  |
 | 26 Dec | [3 pages read from ZakuZakuu/ep7-film-hack](https://github.com/ZakuZakuu/ep7-film-hack)<br>E-P7 COLOR profile change; E-P7 Film Hack overview; E-P7 Wi-Fi recipe protocol | Research notes |  |
 | 26 Dec | [4 pages read from Knix6593/om-san-emu](https://github.com/Knix6593/om-san-emu)<br>XZ-2 update file layout; Sanyo-built camera family; om-san-emu firmware file digests; and 1 more | Research notes |  |
 | 26 Dec | [3 pages read from Ilia/pen-ep-mods](https://github.com/Ilia/pen-ep-mods)<br>pen-ep-mods E-P2 2.7 beta 1 release notes; pen-ep-mods E-P1 2.6 release notes; pen-ep-mods E-P1 2.7 beta 1 release notes | Research notes |  |
@@ -93,16 +113,13 @@ Releases, test results and research notes, by the date each was published or, fo
 | 23 Dec | [12 pages read from nsud-dev/olympus-firmware-notes](https://github.com/nsud-dev/olympus-firmware-notes)<br>AF subject, face and eye detection; E-M5 III boot and section loading; E-M5 III vector GPU (c3d) reference; and 9 more | Research notes |  |
 | 23 Dec | [8 pages read from necrostaz/omkit](https://github.com/necrostaz/omkit)<br>OMKit architecture; OMKit changelog; CREATPRF module; and 5 more | Research notes |  |
 | 23 Dec | [4 pages read from meukmachine/em10_mk1](https://github.com/meukmachine/em10_mk1)<br>E-M10 Mark I update file format; E-M10 Mark I memory map; E-M10 Mark I documentation overview; and 1 more | Research notes |  |
-| 23 Dec | [8 pages read from hessius/Caduceus-EM10IV](https://github.com/hessius/Caduceus-EM10IV)<br>Caduceus for E-M10 Mark IV address map, E140 1.1; Caduceus for E-M10 Mark IV hardware test log; Caduceus for E-M10 Mark IV install guide; and 5 more | Research notes |  |
+| 23 Dec | [4 pages read from hessius/Caduceus-EM10IV](https://github.com/hessius/Caduceus-EM10IV)<br>Caduceus for E-M10 Mark IV v0.4.1 release notes; Caduceus for E-M10 Mark IV v0.5.0 release notes; Caduceus for E-M10 Mark IV v0.5.1 release notes; and 1 more | Research notes |  |
 | 23 Dec | [5 pages read from dfeldt91-blip/E-M1-Miii](https://github.com/dfeldt91-blip/E-M1-Miii)<br>E-M1 III mod builder guide; E-M1 III firmware findings; E-M1 III mod list at 1.35; and 2 more | Research notes |  |
-| 23 Dec | [3 pages read from citymacro/epl2-mod](https://github.com/citymacro/epl2-mod)<br>EPL2 Mod changelog; EPL2 Mod menu builder; EPL2 Mod overview and install | Research notes |  |
 | 23 Dec | [3 pages read from bk2gf59w5d-ui/em1x-mod](https://github.com/bk2gf59w5d-ui/em1x-mod)<br>E-M1X Stage13 changelog; E-M1X Stage13 checks; E-M1X Stage13 overview and install | Research notes |  |
-| 23 Dec | [8 pages read from androidfanman/caduceus-om3](https://github.com/androidfanman/caduceus-om3)<br>Caduceus OM-3 developer notes; OM-3 note: the 12 colour areas; OM-3 note: dial label per page; and 5 more | Research notes |  |
+| 23 Dec | [7 pages read from androidfanman/caduceus-om3](https://github.com/androidfanman/caduceus-om3)<br>OM-3 note: the 12 colour areas; OM-3 note: dial label per page; OM-3 note: camera font table; and 4 more | Research notes |  |
 | 23 Dec | [3 pages read from WaltNara/om3-minigame](https://github.com/WaltNara/om3-minigame)<br>OM-3 Enhance 2x install and use; OM-3 Minigames overview; OM-3 Minigames test record | Research notes |  |
 | 23 Dec | [4 pages read from Meghnus/om10mi-mods](https://github.com/Meghnus/om10mi-mods)<br>om10mi-mods changes; om10mi-mods install guide; om10mi-mods notice; and 1 more | Research notes |  |
-| 23 Dec | [4 pages read from HolmHaensel/em1-fwmod](https://github.com/HolmHaensel/em1-fwmod)<br>em1-fwmod builds and hashes; em1-fwmod install guide; em1-fwmod overview and patches; and 1 more | Research notes |  |
 | 23 Dec | [3 pages read from Cribug2022/open-em1m3](https://github.com/Cribug2022/open-em1m3)<br>open-em1m3 changelog; open-em1m3 overview and build; open-em1m3 safety rules | Research notes |  |
-| 23 Dec | [3 pages read from BlueRibbonBeer/om1-color-profiles](https://github.com/BlueRibbonBeer/om1-color-profiles)<br>OM-1 colour wheel notes; OM-1 photo shapes notes; OM-1 colour profiles overview and build | Research notes |  |
 | 22 Dec | [OMLight v1.0.2](https://github.com/nico2525nn/omlight/releases/tag/v1.0.2)<br>More reliable transfers | Release | OM-D E-M5 Mark II |
 | 22 Dec | [EM12 Firmware v1.6.0](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.0)<br>160 Mbps option for 4K UHD at 24, 25 and 30p | Release | OM-D E-M1 Mark II |
 | 22 Dec | [Caduceus for OM-5 v0.3.0-alpha1](https://github.com/xulfr/caduceus-om5/releases/tag/v0.3.0-alpha1)<br>Studio, a recipe editor on the camera, on OMKit's loader and run from the SD card. | Release | OM-5 Mark II |
@@ -180,6 +197,7 @@ Releases, test results and research notes, by the date each was published or, fo
 
 | Date | What | Kind | Camera |
 |---|---|---|---|
+| 30 Nov | [olympus-air-home v0.1.24](https://github.com/haoling/olympus-air-home/releases/tag/v0.1.24)<br>Fixes shooting settings that never finished loading. | Release | Air A01 |
 | 30 Nov | [EPM2Mod v2026.11.30](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.30)<br>The installer writes the build light-box-dial, which the owner reports camera-tested on 28 November. | Release | PEN E-PM2 |
 | 30 Nov | [Caduceus for OM-3 v0.41-beta5](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta5)<br>Fixes a restart loop after switching on at the viewfinder (#124) by halving what the camera copies at switch-on. | Release | OM-3 |
 | 29 Nov | [Caduceus for E-P7 v0.36.1](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.36.1)<br>The Halo dial's yellow side now works on looks with a plain Glow- bloom; every other halo renders as in v0.36. | Release | PEN E-P7 |
@@ -187,6 +205,7 @@ Releases, test results and research notes, by the date each was published or, fo
 | 29 Nov | [Caduceus for E-P7 v0.35.1](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.35.1)<br>Builder only; firmware and card files are byte-identical to v0.35. | Release | PEN E-P7 |
 | 27 Nov | [OMKit v0.2.0](https://github.com/necrostaz/omkit/releases/tag/v0.2.0)<br>Bloom and Halation per film-look preset, on stills only; core 1.46, CREATPRF 1.6, FILMLOOK 1.13, which need this release's core. | Release | OM-5 Mark II |
 | 27 Nov | [Caduceus for OM-3 v0.41-beta4](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta4)<br>Cross and Ticks centre lines in Displayed Grid (#104). | Release | OM-3 |
+| 26 Nov | [OM Photos v0.1.0](https://github.com/jimmyLC/OM-Photos/releases/tag/v0.1.0)<br>A disk image for the Mac, so you do not have to build that version yourself. | Release | OM-3 |
 | 26 Nov | [Caduceus for OM-3 v0.41-beta3](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta3)<br>Custom mode C5 brings back its own films at every dial turn, follows Save Settings Hold, and gets Color Mix and the RGB curves (#116, | Release | OM-3 |
 | 26 Nov | [Caduceus for OM-3 v0.41-beta2](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta2)<br>Film Rolls: shoot 24, 36 or 72 exposures at a fixed film and ISO, with no review until the rewind. Turned on by copying the release's FILMROLL folder into OM3MOD. | Release | OM-3 |
 | 26 Nov | [OM-5 Mark II JP English r01: one owner's camera](evidence/om5-ii-jp-english-r01.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | OM-5 Mark II |
@@ -308,11 +327,52 @@ Releases, test results and research notes, by the date each was published or, fo
 
 <div data-filter-group markdown="1">
 
+## Sep 2026
+
+| Date | What | Kind | Camera |
+|---|---|---|---|
+| 29 Sep | [OM-3 Recipes Tool v3.48](https://github.com/vick112200/om3-recipes-tool/releases/tag/v3.48)<br>80 recipes for the custom modes C1 to C4, from an Android phone. | Release | OM-3 |
+
+</div>
+
+<div data-filter-group markdown="1">
+
+## Aug 2026
+
+| Date | What | Kind | Camera |
+|---|---|---|---|
+| 25 Aug | [airview v0.2.0](https://github.com/stanelie/airview/releases/tag/v0.2.0)<br>A ready-made file for the display board. | Release | Air A01 |
+| 25 Aug | [airview v0.1.0](https://github.com/stanelie/airview/releases/tag/v0.1.0)<br>First numbered version. | Release | Air A01 |
+
+</div>
+
+<div data-filter-group markdown="1">
+
 ## Jul 2026
 
 | Date | What | Kind | Camera |
 |---|---|---|---|
 | 16 Jul | [db link v1.2.0i](https://github.com/azqeurio/db_link/releases/tag/v1.2.0i)<br>RAW processing with RawForge | Release | OM-1 |
+
+</div>
+
+<div data-filter-group markdown="1">
+
+## Jun 2026
+
+| Date | What | Kind | Camera |
+|---|---|---|---|
+| 17 Jun | [AirA01c and AirA01d v1.5.0](https://github.com/MRSa/AirA01d/releases/tag/v1.5.0)<br>Copies pictures and videos to the phone, and can filter the list. | Release | Air A01 |
+
+</div>
+
+<div data-filter-group markdown="1">
+
+## May 2026
+
+| Date | What | Kind | Camera |
+|---|---|---|---|
+| 30 May | [AirA01c and AirA01d v1.1.0](https://github.com/MRSa/AirA01d/releases/tag/v1.1.0)<br>An earlier version of the shooting app. | Release | Air A01 |
 
 </div>
 

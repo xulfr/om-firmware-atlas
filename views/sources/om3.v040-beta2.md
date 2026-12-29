@@ -8,7 +8,7 @@ Adds separate rear-screen toggles for subject detection, the exposure level mete
 
 **Kind:** github release. **Locator:** GitHub release 450903040.
 
-**Revision / release:** `v0.40-beta2`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-20.
+**Revision / release:** `v0.40-beta2`. **Retrieved:** 2026-11-20. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of the maintainer’s release notes.
 

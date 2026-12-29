@@ -8,8 +8,8 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: README.md
-  commit: 27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7
-  last_reviewed: '2026-12-28'
+  commit: a660c6f65b4472e678935bcfaadf795d3f0feb8b
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.epm2.feasibility
   title: E-PM2 feasibility and real limits
@@ -18,8 +18,8 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/dev/feasibility.md
-  commit: 27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7
-  last_reviewed: '2026-12-28'
+  commit: a660c6f65b4472e678935bcfaadf795d3f0feb8b
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.epm2.install
   title: EPM2Mod pinned build
@@ -61,8 +61,8 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/reference/model-matrix.md
-  commit: 9ae81151aee34920affa320bd098d82456ebe9da
-  last_reviewed: '2026-12-26'
+  commit: a660c6f65b4472e678935bcfaadf795d3f0feb8b
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.epm2.landscape
   title: Olympus custom firmware landscape
@@ -70,19 +70,20 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/reference/landscape.md
-  commit: 27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7
-  last_reviewed: '2026-12-28'
+  commit: a660c6f65b4472e678935bcfaadf795d3f0feb8b
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.epm2.releases
   title: EPM2Mod releases
-  summary: Installer releases through v2026.12.11, the newest final release (2026-12-11), and its pre-release v2026.12.11-rc.1
-    on the same commit. The v2026.11.20 tag was no longer published by 2026-12-02.
+  summary: Installer releases through v2026.12.29, the newest final release (2026-12-29), and its test versions. The v2026.11.20
+    tag was no longer published by 2026-12-02.
   source_kind: github-release
   repo_id: repo.cfu288-epm2mod
-  newest_tag: v2026.12.11
-  locator: Release listing through v2026.12.11; the v2026.12.11 and rc.1 pages read on 2026-12-13
-  published_on: '2026-12-11'
-  last_reviewed: '2026-12-13'
+  newest_tag: v2026.12.29
+  locator: Release listing through v2026.12.29; the v2026.12.11 and rc.1 pages read on 2026-12-13, later releases from their
+    tags
+  published_on: '2026-12-29'
+  last_reviewed: '2026-12-29'
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
   id: source.epm2.camera-log-twelve-off
@@ -105,6 +106,7 @@ records:
   locator: GitHub release notes for v2026.11.20-rc.2
   published_on: '2026-11-21'
   last_reviewed: '2026-11-22'
+  last_checked: '2026-12-29'
   content_sha256: 822e8cdf0ab6ea975edeca8144fcbe70de09e21ae0f9409ed80e3f1987ef726a
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
@@ -117,6 +119,7 @@ records:
   locator: GitHub release notes for v2026.11.20-rc.3
   published_on: '2026-11-22'
   last_reviewed: '2026-11-22'
+  last_checked: '2026-12-29'
   content_sha256: 0554ce704c08d0c6ad65b094bae613172fa45cb3ce0aa6b08843c5dad9fcc1b1
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
@@ -129,6 +132,7 @@ records:
   locator: GitHub release notes for v2026.11.20-rc.4
   published_on: '2026-11-22'
   last_reviewed: '2026-11-22'
+  last_checked: '2026-12-29'
   content_sha256: 7df2918a704ba65413069ee2aa98daf79cd2df7824086f4552c30e21e52dc091
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
@@ -141,6 +145,7 @@ records:
   locator: GitHub release notes for v2026.11.20-rc.5
   published_on: '2026-11-22'
   last_reviewed: '2026-11-22'
+  last_checked: '2026-12-29'
   content_sha256: 0a48040460005306596ac48215055f7704a573b417a71229cc94e17a42311bed
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
@@ -153,6 +158,7 @@ records:
   locator: GitHub release notes for v2026.11.20-pana-ring-probe.1
   published_on: '2026-11-22'
   last_reviewed: '2026-11-22'
+  last_checked: '2026-12-29'
   content_sha256: 1f66f5c7c66a89ea6f6b603d9d037e48624aa829a8d77048dae60c6fc59eea38
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
@@ -200,6 +206,7 @@ records:
   locator: GitHub release notes for v2026.11.25-rc.1
   published_on: '2026-11-25'
   last_reviewed: '2026-11-25'
+  last_checked: '2026-12-29'
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.epm2.rc6
@@ -212,6 +219,7 @@ records:
   locator: GitHub release notes for v2026.11.20-rc.6
   published_on: '2026-11-23'
   last_reviewed: '2026-11-25'
+  last_checked: '2026-12-29'
   reuse_note: Attributed summary of the maintainer’s release notes.
 - type: source
   id: source.epm2.slow-boot
@@ -222,6 +230,7 @@ records:
   path: experiments/2026-11-24-slow-boot/NOTES.md
   commit: 3b6827892ed4f031a72acb7fec4496aaf9a29348
   last_reviewed: '2026-11-25'
+  last_checked: '2026-12-29'
 - type: source
   id: source.epm2.camera-log-cold-start-fix
   title: E-PM2 cold-start-fix camera log
@@ -231,6 +240,7 @@ records:
   path: docs/camera-log/2026-11-25-cold-start-fix.md
   commit: 3b6827892ed4f031a72acb7fec4496aaf9a29348
   last_reviewed: '2026-11-25'
+  last_checked: '2026-12-29'
 - type: source
   id: source.epm2.camera-log-film-tables-fix
   title: E-PM2 film-tables-fix camera log
@@ -241,6 +251,7 @@ records:
   path: docs/camera-log/2026-11-25-film-tables-fix.md
   commit: e1ef5acc1962d89d2f0d3c4b622e5f675c76320f
   last_reviewed: '2026-11-26'
+  last_checked: '2026-12-29'
 - type: source
   id: source.epm2.load-order
   title: E-PM2 load order, space and open risks
@@ -312,14 +323,34 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/guide/webcam.md
-  commit: 27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7
-  last_reviewed: '2026-12-28'
+  commit: a660c6f65b4472e678935bcfaadf795d3f0feb8b
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.epm2.guide-tethered
   title: EPM2Mod tethered shooting guide
-  summary: How to send each photo to a folder on a Mac over the USB cable.
+  summary: How to send each photo to a folder on a Mac over the USB cable, with Capture One steps.
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/guide/tethered-shooting.md
-  commit: 27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7
-  last_reviewed: '2026-12-28'
+  commit: a660c6f65b4472e678935bcfaadf795d3f0feb8b
+  last_reviewed: '2026-12-29'
+- type: source
+  id: source.epm2.camera-log-webcam-19
+  title: EPM2Mod webcam-19 camera log
+  summary: Camera checks of the firmware in 2026.12.29.
+  source_kind: github-file
+  repo_id: repo.cfu288-epm2mod
+  path: docs/camera-log/2026-12-29-webcam-19.md
+  commit: 51d863fc8df4d6280e7772d57fb5a394d685842e
+  last_reviewed: '2026-12-29'
+  tracked_ref: 51d863fc8df4d6280e7772d57fb5a394d685842e
+- type: source
+  id: source.epm2.camera-log-webcam-18
+  title: EPM2Mod webcam-18 camera log
+  summary: Camera checks of the firmware in 2026.12.28 rc.1.
+  source_kind: github-file
+  repo_id: repo.cfu288-epm2mod
+  path: docs/camera-log/2026-12-28-webcam-18.md
+  commit: ba19bb27c380c0d2adffe61dc94763c706bdd018
+  last_reviewed: '2026-12-29'
+  tracked_ref: ba19bb27c380c0d2adffe61dc94763c706bdd018

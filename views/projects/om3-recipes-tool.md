@@ -11,7 +11,7 @@ Eighty film recipes, sent from your phone to the mode dial.
 
 </div>
 
-**Type:** tool · **Cameras:** [OM-3](#for-om3) · **Maintained by** [vick112200](https://github.com/vick112200)
+**Type:** tool · **Cameras:** [OM-3](#for-om3) · **Latest release:** [v3.48](https://github.com/vick112200/om3-recipes-tool/releases/tag/v3.48), 29 Sep 2026 · **Maintained by** [vick112200](https://github.com/vick112200)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Recipes to C1 to C4</li></ul></div></div>
@@ -34,7 +34,7 @@ This replaces what is stored in those custom modes. It does not change the camer
 **For this camera:** A tool; it does not change the camera. Covers this camera for: Recipes to C1 to C4 (released).
 { .card-for }
 
-**Get it:** [Project home](https://github.com/vick112200/om3-recipes-tool)
+**Get it:** [v3.48](https://github.com/vick112200/om3-recipes-tool/releases/tag/v3.48), 29 Sep 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/om3.md) · [Research and tests](../cameras/om3.md#research)
@@ -61,6 +61,24 @@ Send a recipe or a set over the camera's Wi-Fi.
 </div>
 
 </div>
+
+## Latest release { #releases }
+
+<div class="release-item" markdown="1">
+
+**[OM-3 Recipes Tool 3.48](https://github.com/vick112200/om3-recipes-tool/releases/tag/v3.48)** · 29 Sep 2026
+{ .release-head }
+
+- 80 recipes for the custom modes C1 to C4, from an Android phone.
+
+Sending recipes replaces what is stored in those custom modes.
+{ .release-warning }
+
+OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=OM-3+Recipes+Tool+%C2%B7+v3.48)
+{ .release-scope }
+
+</div>
+
 
 ## Status and open questions { #research-notes }
 

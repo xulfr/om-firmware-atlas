@@ -8,7 +8,7 @@ Ships continuous focus peaking in MF and applies stored looks before the first s
 
 **Kind:** github release. **Locator:** GitHub release notes for v2026.11.20-rc.3.
 
-**Revision / release:** `v2026.11.20-rc.3`. **Retrieved:** 2026-11-22. **Last source check:** 2026-11-22.
+**Revision / release:** `v2026.11.20-rc.3`. **Retrieved:** 2026-11-22. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of the maintainer’s release notes.
 

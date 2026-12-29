@@ -8,7 +8,7 @@ Stable release of the v0.40.3 test versions, camera-tested as v0.40.3-beta4: Hal
 
 **Kind:** github release. **Locator:** GitHub release notes for v0.40.3 (tag commit ffe1de9b1d83d5abfb59387eb2e9a8f0926c1090).
 
-**Revision / release:** `v0.40.3`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `v0.40.3`. **Retrieved:** 2026-11-24. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of the maintainer’s release notes.
 

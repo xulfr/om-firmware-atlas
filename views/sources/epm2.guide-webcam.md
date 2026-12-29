@@ -4,14 +4,14 @@
 
 How to use the E-PM2 as a webcam on a Mac over USB, from a menu bar app.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7/docs/guide/webcam.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/a660c6f65b4472e678935bcfaadf795d3f0feb8b/docs/guide/webcam.md)**
 
 **Kind:** github file. **Locator:** docs/guide/webcam.md.
 
-**Revision / release:** `27bd83b0569530a70dbdfd0f3dcb625ecd3c00f7`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
+**Revision / release:** `a660c6f65b4472e678935bcfaadf795d3f0feb8b`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 28 Dec 2026.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 29 Dec 2026.

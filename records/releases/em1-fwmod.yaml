@@ -1,6 +1,25 @@
 schema_version: 1
 records:
 - type: release
+  id: release.em1-fwmod.v0.2.0
+  project_id: project.em1-fwmod
+  tag: v0.2.0
+  title: v0.2.0
+  date: '2026-12-29'
+  prerelease: false
+  camera_ids:
+  - camera.em1
+  highlights:
+  - A new patch for the right and down arrow buttons that offers 27 functions.
+  - Battery percentage in live view.
+  - Portrait videos play upright, and the Firmware page names the build.
+  warning: Before you go back to the official file, set the right and down arrow buttons to Flash, Drive, ISO or WB.
+  source_ref: source.em1fwmod.readme
+  installation:
+    camera.em1:
+      firmware_id: firmware.em1-4600
+      url: https://github.com/HolmHaensel/em1-fwmod/blob/9b73db87d918cee340d067aa1dcb653c93bfc57f/INSTALL.md
+- type: release
   id: release.em1-fwmod.v0.1.0
   project_id: project.em1-fwmod
   tag: v0.1.0
@@ -16,3 +35,4 @@ records:
     camera.em1:
       firmware_id: firmware.em1-4600
       url: https://github.com/HolmHaensel/em1-fwmod/blob/998075a36b50212eca3e36e9401dbc3b60d5b847/INSTALL.md
+  warning: The arrow button patch in this version does not offer the new functions. The author corrected the claim on 2026-12-29.

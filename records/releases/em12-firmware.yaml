@@ -1,6 +1,20 @@
 schema_version: 1
 records:
 - type: release
+  id: release.em12-firmware.v1.6.1-alpha
+  project_id: project.em12-firmware
+  tag: v1.6.1-alpha
+  title: v1.6.1-alpha (test version)
+  date: '2026-12-28'
+  prerelease: true
+  camera_ids:
+  - camera.em1-ii
+  highlights:
+  - A test build. Its changes are not described in the repository, and the Atlas could not read the release page.
+  warning: A test version, only for the E-M1 Mark II. The README still names 1.6.0 as the current version and 1.5.2 as the
+    one to go back to.
+  source_ref: source.em12-firmware.readme
+- type: release
   id: release.em12-firmware.v1.6.0
   project_id: project.em12-firmware
   tag: v1.6.0

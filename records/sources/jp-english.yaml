@@ -9,6 +9,7 @@ records:
   path: README.md
   commit: 2ee2d5964b60f03fede1cb75dfe0e78719856804
   last_reviewed: '2026-11-26'
+  last_checked: '2026-12-29'
   reuse_note: Linked and synthesised; Apache-2.0 upstream. The repository holds no firmware, vendor string tables or fonts.
 - type: source
   id: source.jpen.design
@@ -20,6 +21,7 @@ records:
   path: docs/design.md
   commit: 2ee2d5964b60f03fede1cb75dfe0e78719856804
   last_reviewed: '2026-11-26'
+  last_checked: '2026-12-29'
   reuse_note: Linked and synthesised; offsets stay upstream except one table address.
 - type: source
   id: source.jpen.validation
@@ -31,6 +33,7 @@ records:
   path: docs/validation.md
   commit: 2ee2d5964b60f03fede1cb75dfe0e78719856804
   last_reviewed: '2026-11-26'
+  last_checked: '2026-12-29'
 - type: source
   id: source.jpen.hardware
   title: OM-5 Mark II JP English one-camera report
@@ -42,6 +45,7 @@ records:
   commit: 2ee2d5964b60f03fede1cb75dfe0e78719856804
   published_on: '2026-11-26'
   last_reviewed: '2026-11-26'
+  last_checked: '2026-12-29'
   reuse_note: Owner report, summarised; device identifiers are omitted upstream.
 - type: source
   id: source.jpen.atlas-issue
@@ -52,4 +56,5 @@ records:
   locator: Issue 45 opening post, 2026-11-26
   published_on: '2026-11-26'
   last_reviewed: '2026-11-26'
+  last_checked: '2026-12-29'
   reuse_note: Public submission by the researcher for reuse; summarised.

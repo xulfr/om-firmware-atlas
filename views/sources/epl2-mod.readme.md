@@ -2,16 +2,16 @@
 
 # EPL2 Mod overview and install
 
-Editions, English and Chinese install steps, file hashes and limits.
+Editions B, D and A4, English and Chinese install steps, file hashes and limits.
 
-**[Open original source](https://github.com/citymacro/epl2-mod/blob/dd8a2c6e93c58f9e960e64d7ea9452dc58367c17/README.md)**
+**[Open original source](https://github.com/citymacro/epl2-mod/blob/1467cf77d3898ce8ff6a96c851a9aee197a06f97/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `dd8a2c6e93c58f9e960e64d7ea9452dc58367c17`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `1467cf77d3898ce8ff6a96c851a9aee197a06f97`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epl2-mod.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/epl2-mod.yaml) · Last reviewed 29 Dec 2026.

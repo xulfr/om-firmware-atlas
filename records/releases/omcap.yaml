@@ -1,6 +1,21 @@
 schema_version: 1
 records:
 - type: release
+  id: release.omcap.v0.12.1
+  project_id: project.omcap
+  tag: v0.12.1
+  title: v0.12.1
+  date: '2026-12-29'
+  prerelease: false
+  camera_ids:
+  - camera.em1
+  - camera.pen-f
+  highlights:
+  - Time-lapse movies in Full HD or 4K that keep the shape of the pictures.
+  - The panorama guide finds the direction by itself and works over Wi-Fi too.
+  - The camera clock sets itself over USB, and the app works from the keyboard.
+  source_ref: source.omcap.readme
+- type: release
   id: release.omcap.v0.12.0
   project_id: project.omcap
   tag: v0.12.0

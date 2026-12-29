@@ -4,14 +4,14 @@
 
 How the PEN E-PM2 starts in the emulator.
 
-**[Open original source](https://github.com/cfu288/om-emu/blob/39a1becf0ac264b27a4ea5963d32196719efffdb/docs/e101-boot-spec.md)**
+**[Open original source](https://github.com/cfu288/om-emu/blob/f817d4e7e20d112a4d9dbaa156c684e8ce2492ce/docs/e101-boot-spec.md)**
 
 **Kind:** github file. **Locator:** docs/e101-boot-spec.md.
 
-**Revision / release:** `39a1becf0ac264b27a4ea5963d32196719efffdb`. **Retrieved:** 2026-12-24. **Last source check:** 2026-12-26.
+**Revision / release:** `f817d4e7e20d112a4d9dbaa156c684e8ce2492ce`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Last reviewed 24 Dec 2026.
+[Canonical record](../../records/sources/emu.yaml) · Last reviewed 29 Dec 2026.

@@ -17,17 +17,17 @@ Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark 
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-D E-M5 Mark II](#for-em5-ii) · **Latest release:** [v1.2.0](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0), 26 Dec 2026 · **Newer test version:** [v1.3.0-alpha.3 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.3), 27 Dec 2026 · **Maintained by** [yogihybo](https://github.com/yogihybo)
+**Type:** mod · **Cameras:** [OM-D E-M5 Mark II](#for-em5-ii) · **Latest release:** [v1.3.0](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0), 29 Dec 2026 · **Newer test version:** [v1.4.0-alpha.1 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.4.0-alpha.1), 29 Dec 2026 · **Maintained by** [yogihybo](https://github.com/yogihybo)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>More look packs</li><li>Film looks on Color Creator</li><li>Preset MF</li><li>Focus distance bar</li><li>Screenshot button</li><li>Custom Features menu</li></ul><p>and 2 more</p></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>More look packs</li><li>Film looks</li><li>Preset MF</li><li>Focus distance bar</li><li>Screenshot button</li><li>Custom Features menu</li></ul><p>and 3 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
 
 ## About
 
-This is a port of cakelesscoder's Caduceus for the PEN E-P7. Looks sit on the Color Creator dial and come from a LOOKS.BIN file on the SD card, so changing them needs no new flash.
+This is a port of cakelesscoder's Caduceus for the PEN E-P7. You pick looks from a list on the screen. They come from a LOOKS.BIN file on the SD card, so changing them needs no new flash.
 
 You build the update on your own computer from two official files: E-M5 Mark II firmware 4.1 and PEN-F firmware 3.1, which supplies a small piece of colour code. The builder stops unless the result matches the build the author tested.
 
@@ -41,13 +41,13 @@ Taking LOOKS.BIN off the card turns the looks off. Flashing the stock file, whic
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 8 features, including More look packs, Film looks on Color Creator and Preset MF.
+**For this camera:** 9 features, including More look packs, Film looks and Preset MF.
 { .card-for }
 
-**Get it:** [v1.2.0](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0), 26 Dec 2026 · [Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install)
+**Get it:** [v1.3.0](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0), 29 Dec 2026 · [Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install)
 { .card-get }
 
-Newer test version: [v1.3.0-alpha.3 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.3), 27 Dec 2026.
+Newer test version: [v1.4.0-alpha.1 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.4.0-alpha.1), 29 Dec 2026.
 { .card-get }
 
 [Install a mod on this camera](../cameras/em5-ii.md) · [Research and tests](../cameras/em5-ii.md#research)
@@ -63,22 +63,22 @@ As the project describes them. Status is the project's own; linked evidence is w
 
 <div class="feature-card" markdown="1">
 
-**More look packs** <span class="pill pill-testing">Testing</span>
+**More look packs** <span class="pill pill-released">Available</span>
 { .feature-head #feature-more-look-packs }
 
-Up to six more look files on the card besides LOOKS.BIN. In a test version, off by default.
+Two more look files on the card besides LOOKS.BIN, chosen with the front dial.
 
-[OM-D E-M5 Mark II](../cameras/em5-ii.md) · since v1.3.0-alpha.2
+[OM-D E-M5 Mark II](../cameras/em5-ii.md) · since v1.3.0
 { .card-meta }
 
 </div>
 
 <div class="feature-card" markdown="1">
 
-**Film looks on Color Creator** <span class="pill pill-released">Available</span>
-{ .feature-head #feature-film-looks-on-color-creator }
+**Film looks** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-film-looks }
 
-29 colour looks and 10 black and white film stocks from LOOKS.BIN, with grain, bloom, halation and split toning in the JPEG.
+A Film picture mode with up to 32 looks from LOOKS.BIN and 10 black and white film stocks, with grain, bloom, halation and split toning in the JPEG. It takes the place of Color Creator while looks are loaded.
 
 [OM-D E-M5 Mark II](../cameras/em5-ii.md)
 { .card-meta }
@@ -138,7 +138,7 @@ A menu tab with switches for the distance bar, focus stacking with more lenses a
 **Edit a look on the camera** <span class="pill pill-released">Available</span>
 { .feature-head #feature-edit-a-look-on-the-camera }
 
-Change saturation, grain, glow, white balance shift, tones and tints of a look from its info panel. Changes last until the camera is switched off.
+Change saturation, grain, glow, white balance shift, tones and tints of a look, and since 1.3.0 save the result in My Looks.
 
 [OM-D E-M5 Mark II](../cameras/em5-ii.md) · since v1.2.0
 { .card-meta }
@@ -147,12 +147,24 @@ Change saturation, grain, glow, white balance shift, tones and tints of a look f
 
 <div class="feature-card" markdown="1">
 
-**Look list and My Looks** <span class="pill pill-testing">Testing</span>
+**Look list and My Looks** <span class="pill pill-released">Available</span>
 { .feature-head #feature-look-list-and-my-looks }
 
-A list of looks in place of the colour wheel, with your own looks saved on the camera. In a test version that you build with Python.
+A list of looks by name over live view, with up to 32 of your own saved on the card.
 
-[OM-D E-M5 Mark II](../cameras/em5-ii.md) · since v1.3.0-alpha.3
+[OM-D E-M5 Mark II](../cameras/em5-ii.md) · since v1.3.0
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Calmer autofocus for one Panasonic lens** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-calmer-autofocus-for-one-panasonic-lens }
+
+A Reduce AF Hunting switch, off by default, for the Panasonic 20mm f/1.7. In a test version.
+
+[OM-D E-M5 Mark II](../cameras/em5-ii.md) · since v1.4.0-alpha.1
 { .card-meta }
 
 </div>
@@ -163,18 +175,18 @@ A list of looks in place of the colour wheel, with your own looks saved on the c
 
 <div class="release-item" markdown="1">
 
-**[1.2.0](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0)** · 26 Dec 2026
+**[1.3.0](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0)** · 29 Dec 2026
 { .release-head }
 
-- Change a look on the camera, from an info panel on the Color Creator wheel. Changes last until the camera is switched off.
-- A Custom Features menu tab with switches for the distance bar, focus stacking with any lens and movies past 29 minutes.
-- Build the update in your browser, without Python.
-- The changelog says every version was flashed and tested on a real E-M5 Mark II.
+- A list of looks by name in place of the Color Creator wheel.
+- My Looks saves up to 32 of your own looks.
+- Two extra look packs, and a Film picture mode.
+- Aperture preview no longer moves the lens in Preset MF.
 
-Changing a look while recording a movie was not checked. After a tap to focus, Fn2 does nothing while the green frame shows.
+Olympus's own Color Creator can't be reached while looks are loaded. Changing or saving a look while recording a movie was not checked.
 { .release-warning }
 
-OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M5+Mark+II+%C2%B7+v1.2.0)
+OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M5+Mark+II+%C2%B7+v1.3.0)
 { .release-scope }
 
 </div>
@@ -183,26 +195,24 @@ OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atl
 
 <div class="release-item" markdown="1">
 
-**[1.3.0-alpha.3 (test version)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.3)** <span class="pill pill-alpha">Pre-release</span> · 27 Dec 2026
+**[1.4.0-alpha.1 (test version)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.4.0-alpha.1)** <span class="pill pill-alpha">Pre-release</span> · 29 Dec 2026
 { .release-head }
 
-- A list of looks takes the place of the Color Creator wheel, and the front dial changes groups.
-- My Looks saves your own looks on the camera.
-- A Film picture mode.
+- A switch meant to reduce autofocus hunting with the Panasonic 20mm f/1.7. It is off by default.
 
-A test version. The online builder makes 1.2.0, the version for everyday use; this one needs Python.
+A test version for one lens. The online builder makes 1.3.0, the version for everyday use.
 { .release-warning }
 
-OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M5+Mark+II+%C2%B7+v1.3.0-alpha.3)
+OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M5+Mark+II+%C2%B7+v1.4.0-alpha.1)
 { .release-scope }
 
 </div>
 
-[All 5 releases](../releases/caduceus-em5-ii.md)
+[All 7 releases](../releases/caduceus-em5-ii.md)
 
 ## Status and open questions { #research-notes }
 
-Version 1.2.0 (2026-12-26) is the current release. 1.3.0-alpha.3 (2026-12-27) is a test version with a list of looks and your own looks saved on the camera. The README says every build was flashed and tested on a real E-M5 Mark II. It also says a user confirmed Preset MF with the Panasonic 12-32mm.
+Version 1.3.0 (2026-12-29) is the current release. It replaces the colour wheel with a list of looks and saves your own looks on the camera. 1.4.0-alpha.1 of the same day is a test version for autofocus with the Panasonic 20mm f/1.7. The changelog says every version was flashed and tested on a real E-M5 Mark II. The README also says a user confirmed Preset MF with the Panasonic 12-32mm.
 
 ## Talk and report { #where-to-talk }
 
@@ -218,4 +228,4 @@ Version 1.2.0 (2026-12-26) is the current release. 1.3.0-alpha.3 (2026-12-27) is
 - [Caduceus for E-M5 Mark II overview and install](../sources/cem5ii.readme.md)
 - [Caduceus for E-M5 Mark II changelog](../sources/cem5ii.changelog.md)
 
-[Canonical record](../../records/projects/caduceus-em5-ii.yaml) · Last reviewed 28 Dec 2026.
+[Canonical record](../../records/projects/caduceus-em5-ii.yaml) · Last reviewed 29 Dec 2026.

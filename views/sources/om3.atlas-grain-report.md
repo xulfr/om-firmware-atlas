@@ -8,7 +8,7 @@ A user reports a crash at shutter release with Film Grain enabled and loss of th
 
 **Kind:** web page. **Locator:** Atlas issue 10, original report.
 
-**Revision / release:** `Mutable page; no pinned revision`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-20.
+**Revision / release:** `Mutable page; no pinned revision`. **Retrieved:** 2026-11-20. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed user report. The issue gives a version label and no package hash.
 

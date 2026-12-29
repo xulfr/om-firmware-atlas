@@ -8,7 +8,7 @@ Pre-release with the cold-start fix (peaking-mf-2), spot metering at the AF targ
 
 **Kind:** github release. **Locator:** GitHub release notes for v2026.11.25-rc.1.
 
-**Revision / release:** `v2026.11.25-rc.1`. **Retrieved:** 2026-11-25. **Last source check:** 2026-11-25.
+**Revision / release:** `v2026.11.25-rc.1`. **Retrieved:** 2026-11-25. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of the maintainer’s release notes.
 

@@ -15,7 +15,7 @@ records:
   - colour
   - interfaces
   - emulation
-  last_reviewed: '2026-12-28'
+  last_reviewed: '2026-12-29'
   url: https://github.com/FamousMaslina/EXSpark
   kind: mod
   camera_ids:
@@ -23,17 +23,18 @@ records:
   - camera.c720uz
   contribution_home: https://github.com/FamousMaslina/EXSpark/issues
   related_projects: []
-  status_summary: C-720 Ultra Zoom firmware 2.0 with Core 1.4 (2026-12-27) and C-2 firmware 3.2 (2026-12-25) are the current
-    releases. The README says every published release was tested on a camera. Going back to stock worked on a C-2 with an
+  status_summary: C-720 Ultra Zoom firmware 2.0 (2026-12-27) and C-2 firmware 3.3 (2026-12-28) are the current releases
+    for the two Olympus cameras. Core 1.5, released with a version for the Konica Minolta DiMAGE Z2 on 2026-12-29, works
+    on both. The README says every published release was tested on a camera. Going back to stock worked on a C-2 with an
     earlier version; recovery of a C-720 Ultra Zoom is not verified.
   tagline: RAW for two compacts from 2001 and 2002, and full manual control on the C-2.
   description:
   - The C-2 only took automatic JPEGs. EXSpark adds aperture and shutter priority, manual exposure from 4 seconds to 1/1000,
-    ISO 100 to 400 and a 10-bit RAW file beside each JPEG. A RAW histogram shows in playback.
+    ISO 100 to 1600 and a 10-bit RAW file beside each JPEG. A RAW histogram shows in playback.
   - Version 3.2 adds manual focus, your own white balance, an outline of the focus area and experimental film recipes. Small
     Lua scripts can draw on the screen.
   - On the C-720 Ultra Zoom it adds 10-bit RAW, switched on and off with the rear Flash button, and a menu in live view.
-    A RAW shot there has no JPEG beside it.
+    Since firmware 1.0 it can save a JPEG beside the RAW.
   - You install a firmware file for your camera, then add the program to the SmartMedia card. On the C-2, movies, bursts
     and panorama are switched off to free memory.
   maintainers:
@@ -44,8 +45,8 @@ records:
     url: https://github.com/FamousMaslina/EXSpark/blob/main/versions/core-v1.3/INSTALL.md
   camera_notes:
   - camera_id: camera.c2
-    note: Only for the worldwide C-2 and D-230 with firmware v973u-75. Do not install it on any other camera. Version 3.2
-      is the stable one.
+    note: Only for the worldwide C-2 and D-230 with firmware v973u-75. Do not install it on any other camera. Version 3.3
+      is the current one.
   - camera_id: camera.c720uz
     note: Only for a C-720 Ultra Zoom with BOOT 1.000 and USER 1.030. The update starts without asking, and recovery is
       not verified. USB lets a computer read the camera's memory instead of the card, so connect only to one you trust.
@@ -116,18 +117,20 @@ records:
     - colour-editing
     source_ref: source.exspark.readme
   - name: EXS-Harness emulator
-    summary: Runs parts of the C-2 and C-720 Ultra Zoom firmware on a computer. The author uses it to try changes first.
+    summary: Runs parts of the firmware of six cameras on a computer, the C-2 and C-720 Ultra Zoom among them. The author
+      uses it to try changes first.
     camera_ids:
     - camera.c2
     - camera.c720uz
     status: released
     source_ref: source.exspark.harness
   - name: ISO and long exposures
-    summary: ISO 100 to 1600 and an extra 1800 setting, and BULB up to 60 seconds.
+    summary: ISO up to 1600 on both cameras, with an extra 1800 setting and BULB up to 60 seconds on the C-720 Ultra Zoom.
     camera_ids:
+    - camera.c2
     - camera.c720uz
     status: released
     themes:
     - exposure
-    since: c720uz-fw-v2.0
+    since: null
     source_ref: source.exspark.readme

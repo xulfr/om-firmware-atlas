@@ -4,14 +4,14 @@
 
 How the wheel was put together from parts already in the OM-1 firmware.
 
-**[Open original source](https://github.com/BlueRibbonBeer/om1-color-profiles/blob/3c73db51076369b66593e5668e110f7d24c43a65/docs/CCWHEEL_5P_SUMMARY.md)**
+**[Open original source](https://github.com/BlueRibbonBeer/om1-color-profiles/blob/2b5cda342172e26302fae19553fc9510c8f1db10/docs/CCWHEEL_5P_SUMMARY.md)**
 
 **Kind:** github file. **Locator:** docs/CCWHEEL_5P_SUMMARY.md.
 
-**Revision / release:** `3c73db51076369b66593e5668e110f7d24c43a65`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `2b5cda342172e26302fae19553fc9510c8f1db10`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om1-color-profiles.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/om1-color-profiles.yaml) · Last reviewed 29 Dec 2026.

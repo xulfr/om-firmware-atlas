@@ -3,23 +3,22 @@ records:
 - type: source
   id: source.cem10iv.readme
   title: Caduceus for E-M10 Mark IV overview
-  summary: Release status through v0.5.1, what ships, camera-tested and emulator-only labels per feature, build, flash and
-    restore steps, known issues and the roadmap.
+  summary: Release status, what ships, the browser builder, build, flash and restore steps, known issues and the roadmap.
   source_kind: github-file
   repo_id: repo.hessius-caduceus-em10iv
   path: README.md
-  commit: 4ace620a7808d4f1477a1aab36685cdac4dd07de
-  last_reviewed: '2026-12-23'
+  commit: dccf1e1715b1789e0d8b5514986d491d0061feaa
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.cem10iv.install
   title: Caduceus for E-M10 Mark IV install guide
-  summary: Checks, stock file identity, the installer and command-line builds, flashing, restore and the default features
-    of v0.5.1.
+  summary: Browser builder, installer and command-line builds, every feature with its test state, flashing and restore,
+    for v0.5.3.
   source_kind: github-file
   repo_id: repo.hessius-caduceus-em10iv
   path: docs/INSTALL.md
-  commit: 4ace620a7808d4f1477a1aab36685cdac4dd07de
-  last_reviewed: '2026-12-23'
+  commit: dccf1e1715b1789e0d8b5514986d491d0061feaa
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.cem10iv.v010
   title: Caduceus for E-M10 Mark IV v0.1.0 release notes
@@ -40,8 +39,8 @@ records:
   source_kind: github-file
   repo_id: repo.hessius-caduceus-em10iv
   path: port/docs/test_logs/phase4_hardware.md
-  commit: 4ace620a7808d4f1477a1aab36685cdac4dd07de
-  last_reviewed: '2026-12-23'
+  commit: dccf1e1715b1789e0d8b5514986d491d0061feaa
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.cem10iv.address-map
   title: Caduceus for E-M10 Mark IV address map, E140 1.1
@@ -49,8 +48,8 @@ records:
   source_kind: github-file
   repo_id: repo.hessius-caduceus-em10iv
   path: port/docs/address_map.md
-  commit: 4ace620a7808d4f1477a1aab36685cdac4dd07de
-  last_reviewed: '2026-12-23'
+  commit: dccf1e1715b1789e0d8b5514986d491d0061feaa
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.cem10iv.v020
   title: Caduceus for E-M10 Mark IV v0.2.0 release notes
@@ -154,12 +153,12 @@ records:
 - type: source
   id: source.cem10iv.jbierling-fork
   title: Caduceus for E-M10 Mark IV, fork by jbierling
-  summary: What version 0.8.0 of the fork adds, how to use it and its camera results.
+  summary: What version 0.9.0 of the fork adds, how to use it and its camera results.
   source_kind: github-file
   repo_id: repo.jbierling-caduceus-em10iv
   path: README.md
-  commit: d35b5d56be19d49b669383c0d33a003490995cdf
-  last_reviewed: '2026-12-28'
+  commit: de80bf3b9e8a7d5c67a49a8383d54ee29ccc438f
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.cem10iv.v052rc3
   title: Caduceus for E-M10 Mark IV v0.5.2-rc3 release notes
@@ -171,3 +170,31 @@ records:
   last_reviewed: '2026-12-28'
   tracked_ref: v0.5.2-rc3
   published_on: '2026-12-26'
+- type: source
+  id: source.cem10iv.v052
+  title: Caduceus for E-M10 Mark IV v0.5.2 release notes
+  summary: Assignable buttons, button actions, custom modes, AE bracketing and Shutter in Video, with the camera or emulator
+    label of each.
+  source_kind: github-file
+  repo_id: repo.hessius-caduceus-em10iv
+  path: port/docs/v0.5.2_release_notes.md
+  commit: 19d467ff851e1bc7c6a5116044648cdfa178ec0b
+  last_reviewed: '2026-12-29'
+  tracked_ref: v0.5.2
+  published_on: '2026-12-28'
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
+    in this review.
+- type: source
+  id: source.cem10iv.v053
+  title: Caduceus for E-M10 Mark IV v0.5.3 release notes
+  summary: High Res Shot, Live ND, Pro Capture, look tones and experimental charging, with the camera or emulator label
+    of each.
+  source_kind: github-file
+  repo_id: repo.hessius-caduceus-em10iv
+  path: port/docs/v0.5.3_release_notes.md
+  commit: 4c04327485db8cf7a43eb34b734bb8b30a1df842
+  last_reviewed: '2026-12-29'
+  tracked_ref: v0.5.3
+  published_on: '2026-12-29'
+  reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
+    in this review.

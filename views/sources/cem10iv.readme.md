@@ -2,16 +2,16 @@
 
 # Caduceus for E-M10 Mark IV overview
 
-Release status through v0.5.1, what ships, camera-tested and emulator-only labels per feature, build, flash and restore steps, known issues and the roadmap.
+Release status, what ships, the browser builder, build, flash and restore steps, known issues and the roadmap.
 
-**[Open original source](https://github.com/hessius/Caduceus-EM10IV/blob/4ace620a7808d4f1477a1aab36685cdac4dd07de/README.md)**
+**[Open original source](https://github.com/hessius/Caduceus-EM10IV/blob/dccf1e1715b1789e0d8b5514986d491d0061feaa/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `4ace620a7808d4f1477a1aab36685cdac4dd07de`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `dccf1e1715b1789e0d8b5514986d491d0061feaa`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Last reviewed 29 Dec 2026.

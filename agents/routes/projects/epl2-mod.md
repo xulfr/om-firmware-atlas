@@ -4,12 +4,12 @@
 
 Focus peaking for the PEN E-PL2 on 1.4, in four strengths and four colours.
 
-[Contribution home](https://github.com/citymacro/epl2-mod/issues). Edition B of beta 3 (2026-12-19) is identical to beta 2, which was tried on one E-PL2. Edition A4 is for offline study only.
+[Contribution home](https://github.com/citymacro/epl2-mod/issues). Edition B of beta 3 (2026-12-19) is the one for everyday use; it is identical to beta 2, which was tried on one E-PL2. Edition D (2026-12-28) adds printed dates and is a trial that ran in offline tests only. Edition A4 is for offline study only.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [epl2-mod.yaml](../../../records/projects/epl2-mod.yaml) | Project scope, related work and contribution destination | 2,016 | ~504 |
+| [epl2-mod.yaml](../../../records/projects/epl2-mod.yaml) | Project scope, related work and contribution destination | 2,471 | ~618 |
 | [epl2-mod.yaml](../../../records/releases/epl2-mod.yaml) | Releases, newest first, with install details and warnings | 534 | ~134 |
-| [epl2-mod.yaml](../../../records/sources/epl2-mod.yaml) | Find the relevant source/observation ID; use bounded reads | 963 | ~241 |
+| [epl2-mod.yaml](../../../records/sources/epl2-mod.yaml) | Find the relevant source/observation ID; use bounded reads | 975 | ~244 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

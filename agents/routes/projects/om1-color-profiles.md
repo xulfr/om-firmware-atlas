@@ -2,13 +2,13 @@
 
 # OM-1 colour profiles
 
-Five colour-wheel profiles and 5:4, XPan and 21:9 shapes for the original OM-1 on 1.9. In Chinese.
+Five colour-wheel profiles, 5:4, XPan and 21:9 shapes, and two-in-one half-frame photos for the original OM-1 on 1.9. In Chinese.
 
-[Contribution home](https://github.com/BlueRibbonBeer/om1-color-profiles/issues). Partly tested. The README says the camera starts, shows the frame lines and moves the focus point normally. Saved photos, the histogram, playback and magnified focus are still to be checked on a camera.
+[Contribution home](https://github.com/BlueRibbonBeer/om1-color-profiles/issues). Partly tested, and only on an OM-1 that runs a community version of OM-1 Mark II firmware. There the wheel, the frame lines, the focus point and the half-frame mode worked. On stock 1.9 everything has run in an emulator only. Saved crops, the histogram, playback and magnified focus are still to be checked on a camera.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om1-color-profiles.yaml](../../../records/projects/om1-color-profiles.yaml) | Project scope, related work and contribution destination | 2,471 | ~618 |
-| [om1-color-profiles.yaml](../../../records/sources/om1-color-profiles.yaml) | Find the relevant source/observation ID; use bounded reads | 1,136 | ~284 |
+| [om1-color-profiles.yaml](../../../records/projects/om1-color-profiles.yaml) | Project scope, related work and contribution destination | 3,140 | ~785 |
+| [om1-color-profiles.yaml](../../../records/sources/om1-color-profiles.yaml) | Find the relevant source/observation ID; use bounded reads | 1,141 | ~286 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

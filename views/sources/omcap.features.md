@@ -4,14 +4,14 @@
 
 Every feature with its test status.
 
-**[Open original source](https://github.com/HolmHaensel/omcap/blob/bb15b305e8292d3519e6949dc42aa18bc55f31ee/FEATURES.md)**
+**[Open original source](https://github.com/HolmHaensel/omcap/blob/2b2cb8c7475979034f50969449a2a770bc8461d0/FEATURES.md)**
 
 **Kind:** github file. **Locator:** FEATURES.md.
 
-**Revision / release:** `bb15b305e8292d3519e6949dc42aa18bc55f31ee`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
+**Revision / release:** `2b2cb8c7475979034f50969449a2a770bc8461d0`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omcap.yaml) · Last reviewed 28 Dec 2026.
+[Canonical record](../../records/sources/omcap.yaml) · Last reviewed 29 Dec 2026.

@@ -2,7 +2,54 @@
 
 # EPM2Mod: releases
 
-15 releases, newest first. [Back to the project](../projects/epm2mod.md).
+18 releases, newest first. [Back to the project](../projects/epm2mod.md).
+
+<div class="release-item" markdown="1">
+
+**[EPM2Mod 2026.12.29](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.29)** · 29 Dec 2026
+{ .release-head }
+
+- Use the camera as a webcam on a Mac over the USB cable.
+- Tethered shooting: each photo goes to a folder on the Mac.
+- Live view comes back when a USB session ends, and the camera keeps taking photos after the ON/OFF button is pressed with the cable in.
+
+Unofficial firmware, only for the Olympus PEN E-PM2. The webcam and tethered shooting need a Mac. Pulling the cable during a stream has not been tested on the camera.
+{ .release-warning }
+
+PEN E-PM2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.29)
+{ .release-scope }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[EPM2Mod 2026.12.29 rc.1 (test version)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.29-rc.1)** <span class="pill pill-alpha">Pre-release</span> · 29 Dec 2026
+{ .release-head }
+
+- Made from the same code as the final 2026.12.29.
+
+A test version. Take the final 2026.12.29 instead. Unofficial firmware, only for the Olympus PEN E-PM2.
+{ .release-warning }
+
+PEN E-PM2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.29-rc.1)
+{ .release-scope }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[EPM2Mod 2026.12.28 rc.1 (test version)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.28-rc.1)** <span class="pill pill-alpha">Pre-release</span> · 28 Dec 2026
+{ .release-head }
+
+- Fixes for the webcam and for the camera after a USB session.
+
+A test version. Unofficial firmware, only for the Olympus PEN E-PM2.
+{ .release-warning }
+
+PEN E-PM2: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.28-rc.1)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

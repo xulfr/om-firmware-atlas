@@ -4,14 +4,14 @@
 
 Camera log from the first ladder steps to December 2026, with the maintainer's results per build. It traces the Color Creator freezes (#115) to the grain effect on Color Creator photos and records one freeze with a Bloom look.
 
-**[Open original source](https://github.com/hessius/Caduceus-EM10IV/blob/4ace620a7808d4f1477a1aab36685cdac4dd07de/port/docs/test_logs/phase4_hardware.md)**
+**[Open original source](https://github.com/hessius/Caduceus-EM10IV/blob/dccf1e1715b1789e0d8b5514986d491d0061feaa/port/docs/test_logs/phase4_hardware.md)**
 
 **Kind:** github file. **Locator:** port/docs/test_logs/phase4_hardware.md.
 
-**Revision / release:** `4ace620a7808d4f1477a1aab36685cdac4dd07de`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `dccf1e1715b1789e0d8b5514986d491d0061feaa`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/caduceus-em10-iv.yaml) · Last reviewed 29 Dec 2026.

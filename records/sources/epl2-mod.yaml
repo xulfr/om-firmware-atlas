@@ -3,12 +3,12 @@ records:
 - type: source
   id: source.epl2-mod.readme
   title: EPL2 Mod overview and install
-  summary: Editions, English and Chinese install steps, file hashes and limits.
+  summary: Editions B, D and A4, English and Chinese install steps, file hashes and limits.
   source_kind: github-file
   repo_id: repo.citymacro-epl2-mod
   path: README.md
-  commit: dd8a2c6e93c58f9e960e64d7ea9452dc58367c17
-  last_reviewed: '2026-12-23'
+  commit: 1467cf77d3898ce8ff6a96c851a9aee197a06f97
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.epl2-mod.changelog
   title: EPL2 Mod changelog
@@ -16,8 +16,8 @@ records:
   source_kind: github-file
   repo_id: repo.citymacro-epl2-mod
   path: CHANGELOG.md
-  commit: dd8a2c6e93c58f9e960e64d7ea9452dc58367c17
-  last_reviewed: '2026-12-23'
+  commit: 1467cf77d3898ce8ff6a96c851a9aee197a06f97
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.epl2-mod.menu
   title: EPL2 Mod menu builder

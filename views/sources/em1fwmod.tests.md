@@ -4,14 +4,14 @@
 
 What was tried on which body, per patch.
 
-**[Open original source](https://github.com/HolmHaensel/em1-fwmod/blob/998075a36b50212eca3e36e9401dbc3b60d5b847/docs/test-log.md)**
+**[Open original source](https://github.com/HolmHaensel/em1-fwmod/blob/9c6ec2d0619e1f41efc0cd5f275b5db94e62aa06/docs/test-log.md)**
 
 **Kind:** github file. **Locator:** docs/test-log.md.
 
-**Revision / release:** `998075a36b50212eca3e36e9401dbc3b60d5b847`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `9c6ec2d0619e1f41efc0cd5f275b5db94e62aa06`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-fwmod.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/em1-fwmod.yaml) · Last reviewed 29 Dec 2026.

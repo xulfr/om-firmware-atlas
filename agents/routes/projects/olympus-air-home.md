@@ -9,6 +9,7 @@ An Android home screen that turns a spare phone into a dedicated Olympus Air A01
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [olympus-air-home.yaml](../../../records/projects/olympus-air-home.yaml) | Project scope, related work and contribution destination | 1,679 | ~420 |
+| [olympus-air-home.yaml](../../../records/releases/olympus-air-home.yaml) | Releases, newest first, with install details and warnings | 408 | ~102 |
 | [olympus-air-home.yaml](../../../records/sources/olympus-air-home.yaml) | Find the relevant source/observation ID; use bounded reads | 1,043 | ~261 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

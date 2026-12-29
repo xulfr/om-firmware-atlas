@@ -4,14 +4,14 @@
 
 Features, screenshots, settings and status.
 
-**[Open original source](https://github.com/RigacciOrg/oly-remote/blob/a132c0a886774b65ecaeb847a2f3683d7793228c/README.md)**
+**[Open original source](https://github.com/RigacciOrg/oly-remote/blob/ac1e8e5dd23e57beabb40d4aa675b4a0dbda5230/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `a132c0a886774b65ecaeb847a2f3683d7793228c`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
+**Revision / release:** `ac1e8e5dd23e57beabb40d4aa675b4a0dbda5230`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/oly-remote.yaml) · Last reviewed 28 Dec 2026.
+[Canonical record](../../records/sources/oly-remote.yaml) · Last reviewed 29 Dec 2026.

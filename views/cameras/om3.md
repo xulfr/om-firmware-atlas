@@ -28,7 +28,7 @@ On this page: [Caduceus for OM-3](#caduceus-om3) · [db firmware / om-c-firmware
 **v0.42.1**, 24 Dec 2026 · For official firmware 1.1
 { .release-scope }
 
-SD card build: from v0.42 you only copy the card files, from any older version flash the loader once. After flashing, delete DCOLYMP/E1479999.BIN from the card.
+The project has called the SD card build a beta since 2026-12-29, because some SD card test builds restart the camera right after switch-on. Take the firmware build for everyday use. SD card build: from v0.42 you only copy the card files, from any older version flash the loader once. After flashing, delete DCOLYMP/E1479999.BIN from the card.
 { .release-warning }
 
 [Install guide](https://androidfanman.github.io/caduceus-om3/pages/install/){ .btn .btn-primary } · [Release notes & files](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42.1)
@@ -50,7 +50,7 @@ FILM 1, Portra 400, on a sample photo from the project's tour. *Caduceus for OM-
 
 <div class="install-facts" markdown="1">
 
-- **Easiest: download it and follow the steps.** About 15 minutes, a Windows, macOS or Linux computer, a charged battery and an SD card. A small program asks which build you want and makes the update file for you.
+- **Easiest: download it and follow the steps.** About 15 minutes, a Windows, macOS or Linux computer, a charged battery and an SD card. A small program asks which build you want, so pick the firmware build, and makes the update file for you.
 - **Going back to stock.** First set Image Aspect to 4:3 if it is 5:4, XPan or 21:9, in each custom mode too. The program also saves the camera's own firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/androidfanman/caduceus-om3/blob/main/docs/INSTALL.md#going-back-to-the-cameras-own-firmware)
 
 </div>

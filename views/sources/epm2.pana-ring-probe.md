@@ -8,7 +8,7 @@ Developer debug build for the Panasonic aperture-ring investigation.
 
 **Kind:** github release. **Locator:** GitHub release notes for v2026.11.20-pana-ring-probe.1.
 
-**Revision / release:** `v2026.11.20-pana-ring-probe.1`. **Retrieved:** 2026-11-22. **Last source check:** 2026-11-22.
+**Revision / release:** `v2026.11.20-pana-ring-probe.1`. **Retrieved:** 2026-11-22. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of the maintainer’s release notes.
 

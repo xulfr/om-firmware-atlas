@@ -4,7 +4,7 @@
 
 Goal, method and results.
 
-**[Open original source](https://github.com/traragonm/oly-em1mk1/blob/fd1924f78fc92e36553905c220e25d9153460ea6/README.md)**
+No longer available upstream (checked 29 Dec 2026). The original address was `https://github.com/traragonm/oly-em1mk1/blob/fd1924f78fc92e36553905c220e25d9153460ea6/README.md`.
 
 **Kind:** github file. **Locator:** README.md.
 

@@ -1,0 +1,26 @@
+schema_version: 1
+records:
+- type: release
+  id: release.aira01-apps.v1.5.0
+  project_id: project.aira01-apps
+  tag: v1.5.0
+  title: AirA01d 1.5.0
+  date: '2026-06-17'
+  prerelease: false
+  camera_ids:
+  - camera.air-a01
+  highlights:
+  - Copies pictures and videos to the phone, and can filter the list.
+  source_ref: source.aira01-apps.code
+- type: release
+  id: release.aira01-apps.v1.1.0
+  project_id: project.aira01-apps
+  tag: v1.1.0
+  title: AirA01d 1.1.0
+  date: '2026-05-30'
+  prerelease: false
+  camera_ids:
+  - camera.air-a01
+  highlights:
+  - An earlier version of the shooting app.
+  source_ref: source.aira01-apps.code

@@ -4,12 +4,12 @@
 
 RAW photos for the CAMEDIA C-2 (also sold as D-230) and C-720 Ultra Zoom, with manual exposure, manual focus, white balance and Lua scripts on the C-2.
 
-[Contribution home](https://github.com/FamousMaslina/EXSpark/issues). C-720 Ultra Zoom firmware 2.0 with Core 1.4 (2026-12-27) and C-2 firmware 3.2 (2026-12-25) are the current releases. The README says every published release was tested on a camera. Going back to stock worked on a C-2 with an earlier version; recovery of a C-720 Ultra Zoom is not verified.
+[Contribution home](https://github.com/FamousMaslina/EXSpark/issues). C-720 Ultra Zoom firmware 2.0 (2026-12-27) and C-2 firmware 3.3 (2026-12-28) are the current releases for the two Olympus cameras. Core 1.5, released with a version for the Konica Minolta DiMAGE Z2 on 2026-12-29, works on both. The README says every published release was tested on a camera. Going back to stock worked on a C-2 with an earlier version; recovery of a C-720 Ultra Zoom is not verified.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [exspark.yaml](../../../records/projects/exspark.yaml) | Project scope, related work and contribution destination | 4,956 | ~1,239 |
-| [exspark.yaml](../../../records/releases/exspark.yaml) | Releases, newest first, with install details and warnings | 4,159 | ~1,040 |
-| [exspark.yaml](../../../records/sources/exspark.yaml) | Find the relevant source/observation ID; use bounded reads | 1,285 | ~322 |
+| [exspark.yaml](../../../records/projects/exspark.yaml) | Project scope, related work and contribution destination | 5,170 | ~1,293 |
+| [exspark.yaml](../../../records/releases/exspark.yaml) | Releases, newest first, with install details and warnings | 5,231 | ~1,308 |
+| [exspark.yaml](../../../records/sources/exspark.yaml) | Find the relevant source/observation ID; use bounded reads | 1,289 | ~323 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

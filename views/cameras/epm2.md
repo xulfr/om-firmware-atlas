@@ -22,23 +22,20 @@ Model E101
 
 ## EPM2Mod { #epm2mod }
 
-**v2026.12.11**, 11 Dec 2026 · For official firmware 1.6
+**v2026.12.29**, 29 Dec 2026 · For official firmware 1.6
 { .release-scope }
 
-Newer test version: [v2026.12.27-rc.2 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.2), 27 Dec 2026.
-{ .release-scope }
-
-Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk. If the IS icon blinks at power-on the stabilizer is broken; use Disable IBIS in the installer.
+Unofficial firmware, only for the Olympus PEN E-PM2. The webcam and tethered shooting need a Mac. Pulling the cable during a stream has not been tested on the camera.
 { .release-warning }
 
-[Install guide](https://github.com/cfu288/EPM2Mod/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11)
+[Install guide](https://github.com/cfu288/EPM2Mod/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.29)
 
 **What you get**
 
 - **Mysets on Fn and the top menu.** Switch to a saved Myset with one press of Fn, or pick My1 to My4 on the top menu in place of iAUTO.
 - **Film simulations.** Up to 12 of 32 film simulations in the ART entries, loaded from a card file with Load Looks; kept after power-off. For photos and live view; the photo records the film's name.
 - **Interval shooting.** Time Lapse Settings with up to 240 frames.
-- [9 more features](../projects/epm2mod.md#features)
+- [11 more features](../projects/epm2mod.md#features)
 
 **How it was tested.** No camera test recorded for this release. See the camera report for [film-tables-fix](../evidence/epm2-film-tables-fix.md).
 

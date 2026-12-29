@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: README.md
-  commit: 4d4155cac83467892c889cbcdb42c824cb720150
-  last_reviewed: '2026-12-28'
+  commit: 9aa22f3d12e3e298cfe32f7bd0546c297db5fefc
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.emu.container
   title: Acquisition and containers
@@ -16,8 +16,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: docs/firmware-container.md
-  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
-  last_reviewed: '2026-12-26'
+  commit: 9aa22f3d12e3e298cfe32f7bd0546c297db5fefc
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.emu.architecture
   title: OM-Emu architecture
@@ -26,8 +26,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: emu/ARCHITECTURE.md
-  commit: 4d4155cac83467892c889cbcdb42c824cb720150
-  last_reviewed: '2026-12-28'
+  commit: 9aa22f3d12e3e298cfe32f7bd0546c297db5fefc
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.emu.cores
   title: OM-1 processor roles
@@ -35,8 +35,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: docs/om1-cores-spec.md
-  commit: 4d4155cac83467892c889cbcdb42c824cb720150
-  last_reviewed: '2026-12-28'
+  commit: 9aa22f3d12e3e298cfe32f7bd0546c297db5fefc
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.emu.readme-current
   title: OM-Emu overview (current)
@@ -44,10 +44,10 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: README.md
-  commit: 4d4155cac83467892c889cbcdb42c824cb720150
+  commit: 9aa22f3d12e3e298cfe32f7bd0546c297db5fefc
   locator: 'README.md: introduction, What works today, body table'
   published_on: null
-  last_reviewed: '2026-12-28'
+  last_reviewed: '2026-12-29'
   reuse_note: Attributed summary; no firmware or code imported.
 - type: source
   id: source.emu.caduceus-om3
@@ -57,8 +57,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: analysis/caduceus-om3/README.md
-  commit: be40c96eb5c55a5dfe91b2672ca4808f469ddc6b
-  last_reviewed: '2026-12-26'
+  commit: 9aa22f3d12e3e298cfe32f7bd0546c297db5fefc
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.emu.modelcheck-nov19
   title: OM-Emu model check on 19 November
@@ -90,8 +90,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: docs/mcp.md
-  commit: 4d4155cac83467892c889cbcdb42c824cb720150
-  last_reviewed: '2026-12-28'
+  commit: 9aa22f3d12e3e298cfe32f7bd0546c297db5fefc
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.emu.models
   title: OM-Emu camera table
@@ -99,8 +99,8 @@ records:
   source_kind: github-file
   repo_id: repo.flatpanda-om-emu
   path: emu/src/fw/models.mjs
-  commit: 4d4155cac83467892c889cbcdb42c824cb720150
-  last_reviewed: '2026-12-28'
+  commit: 9aa22f3d12e3e298cfe32f7bd0546c297db5fefc
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.emu.fork-e113
   title: 'OM-Emu fork by matozoid: model survey'
@@ -119,10 +119,9 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-om-emu
   path: docs/e101-boot-spec.md
-  commit: 39a1becf0ac264b27a4ea5963d32196719efffdb
-  last_checked: '2026-12-26'
+  commit: f817d4e7e20d112a4d9dbaa156c684e8ce2492ce
   tracked_ref: e101
-  last_reviewed: '2026-12-24'
+  last_reviewed: '2026-12-29'
 - type: source
   id: source.emu.fork-mcp
   title: 'OM-Emu fork by yogihybo: debugger for AI tools'

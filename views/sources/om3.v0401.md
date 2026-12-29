@@ -8,7 +8,7 @@ Medium and Coarse grain use rounder clumps with fewer repeated patterns.
 
 **Kind:** github release. **Locator:** GitHub release 452071874.
 
-**Revision / release:** `v0.40.1`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-20.
+**Revision / release:** `v0.40.1`. **Retrieved:** 2026-11-20. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of the maintainer’s release notes.
 

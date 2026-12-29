@@ -8,7 +8,7 @@ How Film Rolls is turned on, loaded, shot, ended and wound back, and what the ro
 
 **Kind:** github file. **Locator:** docs/USING.md: Film Rolls.
 
-**Revision / release:** `c038fa6491d13f21908d3f06fe097b35fac553dc`. **Retrieved:** 2026-11-26. **Last source check:** 2026-11-26.
+**Revision / release:** `c038fa6491d13f21908d3f06fe097b35fac553dc`. **Retrieved:** 2026-11-26. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 

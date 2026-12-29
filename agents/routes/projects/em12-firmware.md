@@ -4,12 +4,12 @@
 
 Colour wheel, XPan format, eight switchable looks, shutter sounds and digital crop for the E-M1 Mark II on 3.7. In Chinese.
 
-[Contribution home](https://github.com/jinl1874/em12-firmware/issues). Version 1.6.0 (2026-12-22) is the newest. The README says the publisher did a first test on a camera and that it needs more testing with other bodies, lenses and cards. It names 1.5.2 (2026-12-18), fully tested on a camera, as the version to go back to.
+[Contribution home](https://github.com/jinl1874/em12-firmware/issues). Version 1.6.0 (2026-12-22) is the current release; 1.6.1-alpha (2026-12-28) is a test version. The README says the publisher did a first test on a camera and that it needs more testing with other bodies, lenses and cards. It names 1.5.2 (2026-12-18), fully tested on a camera, as the version to go back to.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em12-firmware.yaml](../../../records/projects/em12-firmware.yaml) | Project scope, related work and contribution destination | 4,709 | ~1,178 |
-| [em12-firmware.yaml](../../../records/releases/em12-firmware.yaml) | Releases, newest first, with install details and warnings | 1,095 | ~274 |
+| [em12-firmware.yaml](../../../records/projects/em12-firmware.yaml) | Project scope, related work and contribution destination | 4,762 | ~1,191 |
+| [em12-firmware.yaml](../../../records/releases/em12-firmware.yaml) | Releases, newest first, with install details and warnings | 1,633 | ~409 |
 | [em12-firmware.yaml](../../../records/sources/em12-firmware.yaml) | Find the relevant source/observation ID; use bounded reads | 1,481 | ~371 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

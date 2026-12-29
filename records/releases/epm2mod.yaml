@@ -1,6 +1,53 @@
 schema_version: 1
 records:
 - type: release
+  id: release.epm2mod.v2026.12.29
+  project_id: project.epm2mod
+  tag: v2026.12.29
+  title: EPM2Mod 2026.12.29
+  date: '2026-12-29'
+  prerelease: false
+  camera_ids:
+  - camera.epm2
+  highlights:
+  - Use the camera as a webcam on a Mac over the USB cable.
+  - 'Tethered shooting: each photo goes to a folder on the Mac.'
+  - Live view comes back when a USB session ends, and the camera keeps taking photos after the ON/OFF button is pressed
+    with the cable in.
+  warning: Unofficial firmware, only for the Olympus PEN E-PM2. The webcam and tethered shooting need a Mac. Pulling the
+    cable during a stream has not been tested on the camera.
+  source_ref: source.epm2.camera-log-webcam-19
+  installation:
+    camera.epm2:
+      firmware_id: firmware.epm2-1600
+      url: https://github.com/cfu288/EPM2Mod/blob/51d863fc8df4d6280e7772d57fb5a394d685842e/docs/user/install.md
+- type: release
+  id: release.epm2mod.v2026.12.29-rc.1
+  project_id: project.epm2mod
+  tag: v2026.12.29-rc.1
+  title: EPM2Mod 2026.12.29 rc.1 (test version)
+  date: '2026-12-29'
+  prerelease: true
+  camera_ids:
+  - camera.epm2
+  highlights:
+  - Made from the same code as the final 2026.12.29.
+  warning: A test version. Take the final 2026.12.29 instead. Unofficial firmware, only for the Olympus PEN E-PM2.
+  source_ref: source.epm2.camera-log-webcam-19
+- type: release
+  id: release.epm2mod.v2026.12.28-rc.1
+  project_id: project.epm2mod
+  tag: v2026.12.28-rc.1
+  title: EPM2Mod 2026.12.28 rc.1 (test version)
+  date: '2026-12-28'
+  prerelease: true
+  camera_ids:
+  - camera.epm2
+  highlights:
+  - Fixes for the webcam and for the camera after a USB session.
+  warning: A test version. Unofficial firmware, only for the Olympus PEN E-PM2.
+  source_ref: source.epm2.camera-log-webcam-18
+- type: release
   id: release.epm2mod.v2026.12.27-rc.2
   project_id: project.epm2mod
   tag: v2026.12.27-rc.2

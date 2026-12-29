@@ -15,7 +15,7 @@ Phone apps that keep the Air A01 usable.
 For: Air A01
 { .card-cameras }
 
-Tool
+Latest: v1.5.0, 17 Jun 2026
 { .card-meta }
 
 </div>
@@ -29,7 +29,7 @@ A round touch viewfinder with full exposure control.
 For: Air A01
 { .card-cameras }
 
-Tool
+Latest: v0.2.0, 25 Aug 2026
 { .card-meta }
 
 </div>
@@ -71,7 +71,7 @@ Control the original E-M1 from your computer, with no firmware change.
 For: OM-D E-M1, PEN-F, OM-D E-M1 Mark II
 { .card-cameras }
 
-Latest: v0.12.0, 27 Dec 2026
+Latest: v0.12.1, 29 Dec 2026
 { .card-meta }
 
 </div>
@@ -152,7 +152,7 @@ Unlock the phone and the camera wakes up.
 For: Air A01
 { .card-cameras }
 
-Tool
+Latest: v0.1.24, 30 Nov 2026
 { .card-meta }
 
 </div>
@@ -205,7 +205,7 @@ Quick photo import for Apple devices.
 For: OM-3
 { .card-cameras }
 
-Tool
+Latest: v0.1.0, 26 Nov 2026
 { .card-meta }
 
 </div>
@@ -258,7 +258,7 @@ Eighty film recipes, sent from your phone to the mode dial.
 For: OM-3
 { .card-cameras }
 
-Tool
+Latest: v3.48, 29 Sep 2026
 { .card-meta }
 
 </div>
@@ -328,7 +328,7 @@ Opens EXSpark RAW photos in your photo editor.
 For: CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom
 { .card-cameras }
 
-Latest: V0.4-b0016, 25 Dec 2026
+Latest: V0.5-b0018, 29 Dec 2026
 { .card-meta }
 
 </div>

@@ -4,14 +4,14 @@
 
 Use, outputs, supported files, editor tests and warnings.
 
-**[Open original source](https://github.com/FamousMaslina/RAWSpark/blob/89b8603b6846b936894622bb12fe6a3af7d531f6/README.md)**
+**[Open original source](https://github.com/FamousMaslina/RAWSpark/blob/369d0be53b6920650f393967e447c1b6c2121825/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `89b8603b6846b936894622bb12fe6a3af7d531f6`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `369d0be53b6920650f393967e447c1b6c2121825`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/rawspark.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/sources/rawspark.yaml) · Last reviewed 29 Dec 2026.

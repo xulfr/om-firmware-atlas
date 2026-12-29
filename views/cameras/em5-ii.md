@@ -25,23 +25,23 @@ On this page: [Caduceus for E-M5 Mark II](#caduceus-em5-ii) · [Olymging Recipe]
 
 ## Caduceus for E-M5 Mark II { #caduceus-em5-ii }
 
-**v1.2.0**, 26 Dec 2026 · For official firmware 4.1
+**v1.3.0**, 29 Dec 2026 · For official firmware 4.1
 { .release-scope }
 
-Newer test version: [v1.3.0-alpha.3 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.3), 27 Dec 2026.
+Newer test version: [v1.4.0-alpha.1 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.4.0-alpha.1), 29 Dec 2026.
 { .release-scope }
 
-Changing a look while recording a movie was not checked. After a tap to focus, Fn2 does nothing while the green frame shows.
+Olympus's own Color Creator can't be reached while looks are loaded. Changing or saving a look while recording a movie was not checked.
 { .release-warning }
 
-[Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0)
+[Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0)
 
 **What you get**
 
-- **Film looks on Color Creator.** 29 colour looks and 10 black and white film stocks from LOOKS.BIN, with grain, bloom, halation and split toning in the JPEG.
+- **More look packs.** Two more look files on the card besides LOOKS.BIN, chosen with the front dial.
+- **Film looks.** A Film picture mode with up to 32 looks from LOOKS.BIN and 10 black and white film stocks, with grain, bloom, halation and split toning in the JPEG. It takes the place of Color Creator while looks are loaded.
 - **Preset MF.** An extra AF mode that keeps the lens at a distance you saved, for shooting without waiting for autofocus.
-- **Focus distance bar.** A distance scale in live view with the depth of field marked.
-- [3 more features](../projects/caduceus-em5-ii.md#features)
+- [5 more features](../projects/caduceus-em5-ii.md#features)
 
 **How it was tested.** No camera test recorded for this release.
 

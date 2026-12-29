@@ -1,6 +1,20 @@
 schema_version: 1
 records:
 - type: release
+  id: release.olymging-recipe.hs3
+  project_id: project.olymging-recipe
+  tag: hs3
+  title: Olymging Recipe hs3
+  date: '2026-12-28'
+  prerelease: false
+  camera_ids:
+  - camera.em1-ii
+  highlights:
+  - 'Hybrid shutter: the shutter type follows the shutter speed, up to 1/32000. It is off by default.'
+  warning: Use at your own risk. Above 1/8000, moving subjects can look skewed and LED light can show banding. The project
+    does not promise that a failed update can be recovered.
+  source_ref: source.olymging-recipe.readme
+- type: release
   id: release.olymging-recipe.hv12
   project_id: project.olymging-recipe
   tag: hv12

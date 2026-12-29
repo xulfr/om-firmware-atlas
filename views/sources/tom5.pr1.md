@@ -8,7 +8,7 @@ Open PR bringing branch om5-port into the fork's main; summarises scope, camera 
 
 **Kind:** web page. **Locator:** Pull request #1, head om5-port at d8fd0cc.
 
-**Revision / release:** `d8fd0ccfb06557d2b63be84a46f3ab5ad6eae066`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-20.
+**Revision / release:** `d8fd0ccfb06557d2b63be84a46f3ab5ad6eae066`. **Retrieved:** 2026-11-20. **Last source check:** 2026-12-29.
 
 **Publication:** public. Attributed summary of a mutable PR description; no code, firmware or executables imported.
 

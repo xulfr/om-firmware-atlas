@@ -13,7 +13,7 @@
 - Dial Swap and Picture Mode come just before Off in the button lists.
 - The notes say the firmware build was tested on a camera and the SD card build in the emulator only.
 
-SD card build: from v0.42 you only copy the card files, from any older version flash the loader once. After flashing, delete DCOLYMP/E1479999.BIN from the card.
+The project has called the SD card build a beta since 2026-12-29, because some SD card test builds restart the camera right after switch-on. Take the firmware build for everyday use. SD card build: from v0.42 you only copy the card files, from any older version flash the loader once. After flashing, delete DCOLYMP/E1479999.BIN from the card.
 { .release-warning }
 
 OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-3+%C2%B7+v0.42.1)
@@ -32,7 +32,7 @@ OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new
 - Photos with Halation and Film Grain save faster. The changelog gives 1.0 s instead of 4.2 s for the longest one.
 - One release holds the firmware build and the SD card build. The notes report a camera test on 2026-12-24.
 
-Glow / Clarity is turned round: plus is now Clarity. Films set to Bloom use Medium halation. The SD card build has a new loader, so flash it once. Before going back to an older version, set Image Aspect to 4:3, in each custom mode too.
+The project has called the SD card build a beta since 2026-12-29, because some SD card test builds restart the camera right after switch-on. Take the firmware build for everyday use. Glow / Clarity is turned round: plus is now Clarity. Films set to Bloom use Medium halation. The SD card build has a new loader, so flash it once. Before going back to an older version, set Image Aspect to 4:3, in each custom mode too.
 { .release-warning }
 
 OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-3+%C2%B7+v0.42)
@@ -50,7 +50,7 @@ OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new
 - Each JPEG shot on COLOR 1 to 4 carries its whole look in the photo's XMP. A Level Gauge choice adds a horizon line.
 - One release holds the flashed build and the SD card build. Camera-tested on 2026-12-16 as both, per the notes.
 
-A test version: the notes keep v0.41.1 as the current version. Hue settings in looks you made yourself turn by a new amount. The launcher asks before replacing your own films; after flashing, delete DCOLYMP/E1479999.BIN.
+The project has called the SD card build a beta since 2026-12-29, because some SD card test builds restart the camera right after switch-on. Take the firmware build for everyday use. A test version: the notes keep v0.41.1 as the current version. Hue settings in looks you made yourself turn by a new amount. The launcher asks before replacing your own films; after flashing, delete DCOLYMP/E1479999.BIN.
 { .release-warning }
 
 OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-3+%C2%B7+v0.42-beta)
@@ -83,7 +83,7 @@ OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new
 - Without the card files the camera runs stock until the next switch-on. The Frame Art Effect white-frame pictures are not included.
 - Camera-tested on 2026-12-12 per the notes; re-issued the same day because the first files could restart the camera repeatedly when the shutter was half-pressed at switch-on.
 
-Files made before the re-issue must be made again and the loader flashed once more. After flashing the loader, delete DCOLYMP/E1479999.BIN from the card.
+The project has called the SD card build a beta since 2026-12-29, because some SD card test builds restart the camera right after switch-on. Take the firmware build for everyday use. Files made before the re-issue must be made again and the loader flashed once more. After flashing the loader, delete DCOLYMP/E1479999.BIN from the card.
 { .release-warning }
 
 OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=Caduceus+for+OM-3+%C2%B7+v0.41.1-sd)

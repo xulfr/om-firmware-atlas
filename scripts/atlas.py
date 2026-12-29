@@ -403,7 +403,7 @@ def upstream_queue(observed):
     facts = [f"- [ ] `{node_id}`: {why}" for node_id, why in sorted(observed["facts"].items())]
     away = [f"- [ ] `{r}` did not answer; it may be renamed, private or deleted." for r, row in sorted(observed["repos"].items()) if not row["reachable"]]
     shared = [f"- [ ] `{r}`: files with firmware names in {'the repository' if row['firmware_files'] else 'its downloads'}; check its `screening`."
-              for r, row in sorted(observed["repos"].items()) if row["firmware_files"] or row["firmware_downloads"]]
+              for r, row in sorted(observed["repos"].items()) if (row["firmware_files"] or row["firmware_downloads"]) and not row.get("screened")]
     lines = []
     for title, items in (("Recorded releases that are gone", gone), ("Reference entries to read again", facts),
                          ("Repositories that did not answer", away), ("Repositories holding firmware files", shared)):

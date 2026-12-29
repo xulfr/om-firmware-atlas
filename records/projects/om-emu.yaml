@@ -19,7 +19,7 @@ records:
   - emulation
   - platform
   - tooling
-  last_reviewed: '2026-12-28'
+  last_reviewed: '2026-12-29'
   url: https://github.com/flatpanda/om-emu
   kind: emulator
   camera_ids:
@@ -36,8 +36,8 @@ records:
   status_summary: These cameras are only the Atlas subset. Named stand-ins and harness-driven startup limit what results
     establish. On the OM-1, OM-1 Mark II and OM-3 the shutter and record buttons run through the firmware's own shooting
     tasks, with autofocus scanning, exposure work and the capture still stood in. High Res Shot, focus stacking, Live ND
-    and Live GND now finish, but the merge is a stand-in for the image processor. The first numbered releases, v2026.12.26
-    and v2026.12.27, cover 18 bodies.
+    and Live GND now finish, but the merge is a stand-in for the image processor. The newest release, v2026.12.28.2 (2026-12-29),
+    covers 18 bodies.
   related_projects:
   - project.oly-fw-analysis
   - project.fenykl
@@ -142,3 +142,18 @@ records:
     camera_ids: []
     status: in-development
     source_ref: source.emu.fork-e111
+  - name: Subject detection
+    summary: The firmware's own network finds birds, animals, people and vehicles in a picture you supply.
+    camera_ids:
+    - camera.om3
+    status: released
+    since: v2026.12.28.2
+    source_ref: source.emu.readme-current
+  - name: Time-lapse movies and firmware update
+    summary: Interval Shooting makes its movie, and a firmware update runs from the card to its end, on the OM-1, OM-1 Mark
+      II and OM-3.
+    camera_ids:
+    - camera.om3
+    status: released
+    since: v2026.12.28.2
+    source_ref: source.emu.readme-current

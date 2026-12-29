@@ -4,12 +4,12 @@
 
 A Caduceus port for the E-M5 Mark II on 4.1 with film looks you can change on the camera, a focus distance bar, preset manual focus and a screenshot button.
 
-[Contribution home](https://github.com/yogihybo/Olympus-EM5ii-Firmware/issues). Version 1.2.0 (2026-12-26) is the current release. 1.3.0-alpha.3 (2026-12-27) is a test version with a list of looks and your own looks saved on the camera. The README says every build was flashed and tested on a real E-M5 Mark II. It also says a user confirmed Preset MF with the Panasonic 12-32mm.
+[Contribution home](https://github.com/yogihybo/Olympus-EM5ii-Firmware/issues). Version 1.3.0 (2026-12-29) is the current release. It replaces the colour wheel with a list of looks and saves your own looks on the camera. 1.4.0-alpha.1 of the same day is a test version for autofocus with the Panasonic 20mm f/1.7. The changelog says every version was flashed and tested on a real E-M5 Mark II. The README also says a user confirmed Preset MF with the Panasonic 12-32mm.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-em5-ii.yaml](../../../records/projects/caduceus-em5-ii.yaml) | Project scope, related work and contribution destination | 4,931 | ~1,233 |
-| [caduceus-em5-ii.yaml](../../../records/releases/caduceus-em5-ii.yaml) | Releases, newest first, with install details and warnings | 3,281 | ~821 |
-| [caduceus-em5-ii.yaml](../../../records/sources/caduceus-em5-ii.yaml) | Find the relevant source/observation ID; use bounded reads | 745 | ~187 |
+| [caduceus-em5-ii.yaml](../../../records/projects/caduceus-em5-ii.yaml) | Project scope, related work and contribution destination | 5,299 | ~1,325 |
+| [caduceus-em5-ii.yaml](../../../records/releases/caduceus-em5-ii.yaml) | Releases, newest first, with install details and warnings | 4,583 | ~1,146 |
+| [caduceus-em5-ii.yaml](../../../records/sources/caduceus-em5-ii.yaml) | Find the relevant source/observation ID; use bounded reads | 739 | ~185 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

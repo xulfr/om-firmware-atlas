@@ -44,6 +44,7 @@ records:
   - Fixes the infrared colour swap turning itself back on, a fault in 0.3.0 to 0.5.1.
   warning: Tested as test builds on one camera. The release files themselves ran only in an emulator.
   source_ref: source.cem10ii.notes
+  removed_upstream: '2026-12-29'
 - type: release
   id: release.caduceus-em10-ii.v0.5.1
   project_id: project.caduceus-em10-ii

@@ -2,7 +2,40 @@
 
 # Caduceus for E-M5 Mark II: releases
 
-5 releases, newest first. [Back to the project](../projects/caduceus-em5-ii.md).
+7 releases, newest first. [Back to the project](../projects/caduceus-em5-ii.md).
+
+<div class="release-item" markdown="1">
+
+**[1.4.0-alpha.1 (test version)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.4.0-alpha.1)** <span class="pill pill-alpha">Pre-release</span> · 29 Dec 2026
+{ .release-head }
+
+- A switch meant to reduce autofocus hunting with the Panasonic 20mm f/1.7. It is off by default.
+
+A test version for one lens. The online builder makes 1.3.0, the version for everyday use.
+{ .release-warning }
+
+OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M5+Mark+II+%C2%B7+v1.4.0-alpha.1)
+{ .release-scope }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[1.3.0](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0)** · 29 Dec 2026
+{ .release-head }
+
+- A list of looks by name in place of the Color Creator wheel.
+- My Looks saves up to 32 of your own looks.
+- Two extra look packs, and a Film picture mode.
+- Aperture preview no longer moves the lens in Preset MF.
+
+Olympus's own Color Creator can't be reached while looks are loaded. Changing or saving a look while recording a movie was not checked.
+{ .release-warning }
+
+OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M5+Mark+II+%C2%B7+v1.3.0)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

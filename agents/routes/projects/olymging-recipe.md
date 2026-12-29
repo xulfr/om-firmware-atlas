@@ -2,14 +2,14 @@
 
 # Olymging Recipe
 
-Nikon recipes and Lightroom presets as in-camera looks, with film grain and star ratings, for the E-M1 Mark II, E-M5 Mark II and E-M10 Mark II.
+Nikon recipes and Lightroom presets as in-camera looks, with film grain and star ratings, for the E-M1 Mark II and E-M5 Mark II, with test versions for four more cameras.
 
-[Contribution home](https://github.com/gguram/Olymging_Recipe/issues). The E-M1 Mark II and E-M5 Mark II are the supported cameras. The E-M10 Mark II is in test: a user reports that it works, but the current build has not been checked on a camera, and exposure changes may not show in the viewfinder.
+[Contribution home](https://github.com/gguram/Olymging_Recipe/issues). The E-M1 Mark II and E-M5 Mark II are the supported cameras and were tested on real ones. Test versions exist for the E-M5 Mark III, the original E-M1 and the original E-M5, which ran in an emulator only, and for the E-M10 Mark II, where only an earlier build was tried on a camera.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [olymging-recipe.yaml](../../../records/projects/olymging-recipe.yaml) | Project scope, related work and contribution destination | 4,171 | ~1,043 |
-| [olymging-recipe.yaml](../../../records/releases/olymging-recipe.yaml) | Releases, newest first, with install details and warnings | 989 | ~248 |
-| [olymging-recipe.yaml](../../../records/sources/olymging-recipe.yaml) | Find the relevant source/observation ID; use bounded reads | 384 | ~96 |
+| [olymging-recipe.yaml](../../../records/projects/olymging-recipe.yaml) | Project scope, related work and contribution destination | 6,025 | ~1,507 |
+| [olymging-recipe.yaml](../../../records/releases/olymging-recipe.yaml) | Releases, newest first, with install details and warnings | 1,534 | ~384 |
+| [olymging-recipe.yaml](../../../records/sources/olymging-recipe.yaml) | Find the relevant source/observation ID; use bounded reads | 386 | ~97 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

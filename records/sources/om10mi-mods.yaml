@@ -84,6 +84,7 @@ records:
   locator: Issue 1 by MrOptionist, opened 2026-11-11; maintainer reply by Meghnus and closure on 2026-11-15
   published_on: '2026-11-11'
   last_reviewed: '2026-11-21'
+  last_checked: '2026-12-29'
   reuse_note: Public issue paraphrased with attribution; issue text is mutable.
 - type: source
   id: source.om10mi.issue-2
@@ -108,6 +109,7 @@ records:
   locator: Issue 3 and replies through 2026-11-22; closed
   published_on: '2026-11-20'
   last_reviewed: '2026-11-22'
+  last_checked: '2026-12-29'
   reuse_note: Public issue paraphrased with attribution; issue text is mutable.
 - type: source
   id: source.om10mi.issue-4

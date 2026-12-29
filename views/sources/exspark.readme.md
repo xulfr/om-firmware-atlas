@@ -4,14 +4,14 @@
 
 Features, releases, test results, install links and sample photos.
 
-**[Open original source](https://github.com/FamousMaslina/EXSpark/blob/5317b9e0e908994d5243afb5cf62dd031b7e6d55/README.md)**
+**[Open original source](https://github.com/FamousMaslina/EXSpark/blob/cb6b1e56c3cd2a6709a0f342d5cfe6c302d43d29/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `5317b9e0e908994d5243afb5cf62dd031b7e6d55`. **Retrieved:** 2026-12-28. **Last source check:** 2026-12-28.
+**Revision / release:** `cb6b1e56c3cd2a6709a0f342d5cfe6c302d43d29`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/exspark.yaml) · Last reviewed 28 Dec 2026.
+[Canonical record](../../records/sources/exspark.yaml) · Last reviewed 29 Dec 2026.
