@@ -396,8 +396,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/community/venues.yaml": {
-      "approx_tokens": 679,
-      "bytes": 2714,
+      "approx_tokens": 680,
+      "bytes": 2718,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/evidence/asclepius.yaml": {

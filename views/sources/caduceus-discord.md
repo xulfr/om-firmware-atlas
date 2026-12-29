@@ -4,7 +4,7 @@
 
 Public firmware-development channels on the Caduceus Discord server; per-channel sub-sources pin individual channels.
 
-**[Open original source](https://discord.gg/fKpcKGsNPY)**
+**[Open original source](https://discord.gg/gUNSYHFJPg)**
 
 **Kind:** discord. **Locator:** Caduceus Discord server (per-channel sub-sources added as channels are cited).
 

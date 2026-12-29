@@ -10,19 +10,19 @@ Problems that projects have asked about or that need a test on a real camera. Re
 
 ## [Caduceus for OM-3](../projects/caduceus-om3.md#research-notes) { #caduceus-om3 }
 
-- **[Battery drain reports](https://discord.gg/fKpcKGsNPY).** Early v0.40.x observation of ~21.6% per 100 shots (~460 vs CIPA 590), alongside a v0.40.3-beta4 counter-report of 136 shots over 2 h at −2 °C with 94% left when switched off between shots. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
-- **[Cold start-up speed](https://discord.gg/fKpcKGsNPY).** Start-up reported about 2× slower than stock on v0.40.3-beta4. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
-- **[Clock reset after flashing](https://discord.gg/fKpcKGsNPY).** v0.3x builds showed orange "ymd" and dated files 2025-01-01 after an update. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
-- **[Video crash and recovery](https://discord.gg/fKpcKGsNPY).** v0.30.x video crash recovered by running S&Q mode until power-off. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
-- **[Refusal to power off](https://discord.gg/fKpcKGsNPY).** v0.40.2 build refused to switch off and needed a battery pull. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
-- **[EVF eye-sensor boot loop](https://discord.gg/fKpcKGsNPY).** ~v0.40.3-beta boot-looped when powered on with an eye at the EVF and loaded normally after switching to the rear screen. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
-- **[Aspect-menu ghost rows](https://discord.gg/fKpcKGsNPY).** Ghost 4:3 entries and a blank info column appeared in the aspect menu with the new crops on v0.40-beta. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
-- **[Stock OM-3 Wi-Fi boot freeze](https://discord.gg/fKpcKGsNPY).** Stock firmware bug (not caused by Caduceus) where tapping the Wi-Fi icon immediately after boot freezes the camera. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
+- **[Battery drain reports](https://discord.gg/gUNSYHFJPg).** Early v0.40.x observation of ~21.6% per 100 shots (~460 vs CIPA 590), alongside a v0.40.3-beta4 counter-report of 136 shots over 2 h at −2 °C with 94% left when switched off between shots. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
+- **[Cold start-up speed](https://discord.gg/gUNSYHFJPg).** Start-up reported about 2× slower than stock on v0.40.3-beta4. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
+- **[Clock reset after flashing](https://discord.gg/gUNSYHFJPg).** v0.3x builds showed orange "ymd" and dated files 2025-01-01 after an update. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
+- **[Video crash and recovery](https://discord.gg/gUNSYHFJPg).** v0.30.x video crash recovered by running S&Q mode until power-off. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
+- **[Refusal to power off](https://discord.gg/gUNSYHFJPg).** v0.40.2 build refused to switch off and needed a battery pull. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
+- **[EVF eye-sensor boot loop](https://discord.gg/gUNSYHFJPg).** ~v0.40.3-beta boot-looped when powered on with an eye at the EVF and loaded normally after switching to the rear screen. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
+- **[Aspect-menu ghost rows](https://discord.gg/gUNSYHFJPg).** Ghost 4:3 entries and a blank info column appeared in the aspect menu with the new crops on v0.40-beta. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
+- **[Stock OM-3 Wi-Fi boot freeze](https://discord.gg/gUNSYHFJPg).** Stock firmware bug (not caused by Caduceus) where tapping the Wi-Fi icon immediately after boot freezes the camera. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
 
 ## [Caduceus for OM-5](../projects/caduceus-om5.md#research-notes) { #caduceus-om5 }
 
-- **[OM-5 Mark II flash space near capacity](https://discord.gg/fKpcKGsNPY).** Stock firmware space reported almost completely full, motivating SD-card payload loading. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
-- **[Unverified cross-body OM-5 Mark II firmware report](https://discord.gg/fKpcKGsNPY).** Second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
+- **[OM-5 Mark II flash space near capacity](https://discord.gg/gUNSYHFJPg).** Stock firmware space reported almost completely full, motivating SD-card payload loading. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
+- **[Unverified cross-body OM-5 Mark II firmware report](https://discord.gg/gUNSYHFJPg).** Second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared. <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
 
 ## [om10mi-mods](../projects/om10mi-mods.md#research-notes) { #om10mi-mods }
 

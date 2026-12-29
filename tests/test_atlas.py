@@ -3,6 +3,7 @@ import copy
 import datetime as dt
 import hashlib
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -220,8 +221,14 @@ class AtlasTests(unittest.TestCase):
 
     def test_community_directory_has_direct_venue_links(self):
         output = venues(self.catalogue, "docs/community.md")
-        self.assertIn("https://discord.gg/fKpcKGsNPY", output)
+        self.assertIn("https://discord.gg/gUNSYHFJPg", output)
         self.assertIn("https://www.reddit.com/r/M43/", output)
+
+    def test_home_and_community_pages_use_the_recorded_discord_invite(self):
+        invite = self.catalogue.records["community.caduceus-discord"]["url"]
+        for page in ("docs/index.md", "docs/community.md"):
+            text = (ROOT / page).read_text(encoding="utf-8")
+            self.assertEqual(set(re.findall(r"https://discord\.gg/\w+", text)), {invite}, page)
 
     def test_each_camera_has_one_page_with_both_views_and_old_addresses_forward(self):
         pages = render(self.catalogue)
@@ -860,7 +867,7 @@ class AtlasTests(unittest.TestCase):
 
         proj.setdefault("work_items", []).append({
             "summary": "Discord-reported issue", "state": "open",
-            "url": "https://discord.gg/fKpcKGsNPY", "source_ref": src["id"],
+            "url": "https://discord.gg/gUNSYHFJPg", "source_ref": src["id"],
         })
         self.assertTrue(any("cites a discord source and must set review_status: draft" in e for e in self.catalogue.validate()))
         proj["work_items"][-1]["review_status"] = "draft"

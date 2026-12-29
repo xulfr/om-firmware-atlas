@@ -72,61 +72,61 @@ records:
   work_items:
   - summary: 'Battery drain reports (#dev-general 22–23 Nov, androidfanman & fishku; #om3-help 23 Nov, Yima): early v0.40.x observation of ~21.6% per 100 shots (~460 vs CIPA 590), alongside a v0.40.3-beta4 counter-report of 136 shots over 2 h at −2 °C with 94% left when switched off between shots.'
     state: needs-evidence
-    url: https://discord.gg/fKpcKGsNPY
+    url: https://discord.gg/gUNSYHFJPg
     owner: null
     source_ref: source.caduceus-discord.dev-general
     review_status: draft
   - summary: 'Cold start-up speed (#om3-help 23 Nov, Yima): start-up reported about 2× slower than stock on v0.40.3-beta4.'
     state: needs-evidence
-    url: https://discord.gg/fKpcKGsNPY
+    url: https://discord.gg/gUNSYHFJPg
     owner: null
     source_ref: source.caduceus-discord.om3-help
     review_status: draft
   - summary: 'Clock reset after flashing (#om3-help 17 Nov, DavidFromPhila, Fanatic): v0.3x builds showed orange "ymd" and dated files 2025-01-01 after an update.'
     state: needs-evidence
-    url: https://discord.gg/fKpcKGsNPY
+    url: https://discord.gg/gUNSYHFJPg
     owner: null
     source_ref: source.caduceus-discord.om3-help
     review_status: draft
   - summary: 'Video crash and recovery (#om3-help 17 Nov): v0.30.x video crash recovered by running S&Q mode until power-off.'
     state: needs-evidence
-    url: https://discord.gg/fKpcKGsNPY
+    url: https://discord.gg/gUNSYHFJPg
     owner: null
     source_ref: source.caduceus-discord.om3-help
     review_status: draft
   - summary: 'Grain edit stopping photo saves (#om3-help 17–19 Nov, Redsin): reported on v0.30.3 / v0.40-beta2 and cleared by resetting shooting settings.'
     state: paused
-    url: https://discord.gg/fKpcKGsNPY
+    url: https://discord.gg/gUNSYHFJPg
     owner: null
     source_ref: source.caduceus-discord.om3-help
     review_status: draft
   - summary: 'Refusal to power off (#om3-help 22 Nov): v0.40.2 build refused to switch off and needed a battery pull.'
     state: needs-evidence
-    url: https://discord.gg/fKpcKGsNPY
+    url: https://discord.gg/gUNSYHFJPg
     owner: null
     source_ref: source.caduceus-discord.om3-help
     review_status: draft
   - summary: 'EVF eye-sensor boot loop (#om3-help 22 Nov, Xulfer): ~v0.40.3-beta boot-looped when powered on with an eye at the EVF and loaded normally after switching to the rear screen.'
     state: needs-evidence
-    url: https://discord.gg/fKpcKGsNPY
+    url: https://discord.gg/gUNSYHFJPg
     owner: null
     source_ref: source.caduceus-discord.om3-help
     review_status: draft
   - summary: 'Aspect-menu ghost rows (#dev-general 19 Nov, nerdyjem): ghost 4:3 entries and a blank info column appeared in the aspect menu with the new crops on v0.40-beta.'
     state: needs-evidence
-    url: https://discord.gg/fKpcKGsNPY
+    url: https://discord.gg/gUNSYHFJPg
     owner: null
     source_ref: source.caduceus-discord.dev-general
     review_status: draft
   - summary: 'Resolved Discord reports (#dev-general 19 Nov; #om3-help 22 Nov, Yima): half-press debug-log shutter lag and slow older halation/glow JPEG writes were fixed in v0.40.3-beta3; rapid OK-menu film-switch crash on v0.40.2 was fixed in v0.40.3-beta4.'
     state: paused
-    url: https://discord.gg/fKpcKGsNPY
+    url: https://discord.gg/gUNSYHFJPg
     owner: androidfanman
     source_ref: source.caduceus-discord.dev-general
     review_status: draft
   - summary: 'Stock OM-3 Wi-Fi boot freeze (#general 25 Nov, fishku): stock firmware bug (not caused by Caduceus) where tapping the Wi-Fi icon immediately after boot freezes the camera.'
     state: needs-evidence
-    url: https://discord.gg/fKpcKGsNPY
+    url: https://discord.gg/gUNSYHFJPg
     owner: null
     source_ref: source.caduceus-discord.general
     review_status: draft
