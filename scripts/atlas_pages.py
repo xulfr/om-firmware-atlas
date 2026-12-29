@@ -8,9 +8,9 @@ from atlas_core import GENERATED, TRAIT_CATEGORIES, link, reference_status, slug
 from atlas_markup import (CAMERA_LINES, MOD_KINDS, REFERENCE_STATUS, asset_link, camera_finder, camera_line, camera_names,
                           camera_note, camera_picture, cell, draft_pill, feature_anchor, filter_bar, firmware_anchor,
                           firmware_note, install_details, install_guide, installs, is_app, label, latest_release, menu_screen,
-                          nice_date, observation_heading, page_link, picture_markdown, pill, plural, project_group,
+                          newer_test_version, nice_date, observation_heading, page_link, picture_markdown, pill, plural, project_group,
                           project_target, record_link, ref_status_cell, release_limit, release_line, release_name, result_mark,
-                          release_notices, releases_path, report_link, risk_note, short_name, testing_requests,
+                          release_notices, releases_path, report_link, risk_note, short_name, test_version_note, testing_requests,
                           trait_rows, trait_title, trait_value, view_path)
 
 
@@ -105,6 +105,8 @@ def released_panel(origin, camera, project, release, observations, records):
         text += note + "\n\n"
     scope = f" · For official firmware {records[install['firmware_id']]['version']}" if install else ""
     text += f"**{release_name(release)}**, {nice_date(release['date'])}{scope}\n{{ .release-scope }}\n\n"
+    if note := test_version_note(project, camera_id):
+        text += note + "\n{ .release-scope }\n\n"
     if limit:
         text += f"**{limit}**\n{{ .release-warning }}\n\n"
     if release.get("warning"):
@@ -439,6 +441,8 @@ def project_card(catalogue, origin, row):
     release = latest_release(row)
     meta = f"Latest: {release_name(release)}, {nice_date(release['date'])}" if release else "No release yet" if row["kind"] in MOD_KINDS else label(row["kind"]).capitalize()
     text += meta + "\n{ .card-meta }\n\n"
+    if note := test_version_note(row):
+        text += note + "\n{ .card-meta }\n\n"
     if release:
         text += release_notices(release, catalogue.records)
     return text + "</div>\n\n"
@@ -467,8 +471,11 @@ def for_camera(row, camera):
                   for word in ("guide", "try it", "use"))), None)
     limit = release_limit(release, camera_id)
     details = f"**For this camera:** {text}\n{{ .card-for }}\n\n" if text else ""
+    test_note = test_version_note(row, camera_id)
+    if test_note:
+        test_note += "\n{ .card-get }\n\n"
     if limit:
-        return details + f"**{release_name(release)} · {limit}** [Read release notes]({release['url']}).\n{{ .release-warning }}\n\n"
+        return details + f"**{release_name(release)} · {limit}** [Read release notes]({release['url']}).\n{{ .release-warning }}\n\n" + test_note
     if release:
         get = f"[{release_name(release)}]({release['url']}), {nice_date(release['date'])}"
         if install := install_guide(row, camera_id, release):
@@ -482,7 +489,7 @@ def for_camera(row, camera):
         get = f"[{cell(guide['label'])}]({guide['url']})"
     else:
         get = f"[Project home]({row['url']})"
-    return details + f"**Get it:** {get}\n{{ .card-get }}\n\n"
+    return details + f"**Get it:** {get}\n{{ .card-get }}\n\n" + test_note
 
 
 def project_actions(project, records):
@@ -549,6 +556,8 @@ def project_page(catalogue, row):
     release = latest_release(row)
     if release:
         facts.append(f"**Latest release:** [{release_name(release)}]({release['url']}), {nice_date(release['date'])}")
+    if note := test_version_note(row):
+        facts.append(note.replace("Newer test version:", "**Newer test version:**").removesuffix("."))
     if row.get("maintainers"):
         facts.append("**Maintained by** " + ", ".join(f"[{cell(m['label'])}]({m['url']})" for m in row["maintainers"]))
     text += "\n" + " · ".join(facts) + "\n{ .facts }\n"
@@ -572,6 +581,8 @@ def project_page(catalogue, row):
         text += "</div>\n"
     if row.get("releases"):
         text += "\n## Latest release { #releases }\n\n" + release_entry(release or row["releases"][0], row, records)
+        if test := newer_test_version(row):
+            text += "### Newer test version { #test-version }\n\n" + release_entry(test, row, records)
         if len(row["releases"]) > 1:
             text += f"[All {len(row['releases'])} releases]({link(path, releases_path(row))})\n"
     text += "\n## Status and open questions { #research-notes }\n\n" + row["status_summary"] + "\n"

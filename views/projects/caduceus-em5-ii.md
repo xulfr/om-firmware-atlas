@@ -17,7 +17,7 @@ Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark 
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-D E-M5 Mark II](#for-em5-ii) · **Latest release:** [v1.3.0-alpha.3 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.3), 27 Dec 2026 · **Maintained by** [yogihybo](https://github.com/yogihybo)
+**Type:** mod · **Cameras:** [OM-D E-M5 Mark II](#for-em5-ii) · **Latest release:** [v1.2.0](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0), 26 Dec 2026 · **Newer test version:** [v1.3.0-alpha.3 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.3), 27 Dec 2026 · **Maintained by** [yogihybo](https://github.com/yogihybo)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>More look packs</li><li>Film looks on Color Creator</li><li>Preset MF</li><li>Focus distance bar</li><li>Screenshot button</li><li>Custom Features menu</li></ul><p>and 2 more</p></div></div>
@@ -44,7 +44,10 @@ Taking LOOKS.BIN off the card turns the looks off. Flashing the stock file, whic
 **For this camera:** 8 features, including More look packs, Film looks on Color Creator and Preset MF.
 { .card-for }
 
-**Get it:** [v1.3.0-alpha.3 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.3), 27 Dec 2026 · [Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install)
+**Get it:** [v1.2.0](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0), 26 Dec 2026 · [Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install)
+{ .card-get }
+
+Newer test version: [v1.3.0-alpha.3 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.3), 27 Dec 2026.
 { .card-get }
 
 [Install a mod on this camera](../cameras/em5-ii.md) · [Research and tests](../cameras/em5-ii.md#research)
@@ -157,6 +160,26 @@ A list of looks in place of the colour wheel, with your own looks saved on the c
 </div>
 
 ## Latest release { #releases }
+
+<div class="release-item" markdown="1">
+
+**[1.2.0](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0)** · 26 Dec 2026
+{ .release-head }
+
+- Change a look on the camera, from an info panel on the Color Creator wheel. Changes last until the camera is switched off.
+- A Custom Features menu tab with switches for the distance bar, focus stacking with any lens and movies past 29 minutes.
+- Build the update in your browser, without Python.
+- The changelog says every version was flashed and tested on a real E-M5 Mark II.
+
+Changing a look while recording a movie was not checked. After a tap to focus, Fn2 does nothing while the green frame shows.
+{ .release-warning }
+
+OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M5+Mark+II+%C2%B7+v1.2.0)
+{ .release-scope }
+
+</div>
+
+### Newer test version { #test-version }
 
 <div class="release-item" markdown="1">
 

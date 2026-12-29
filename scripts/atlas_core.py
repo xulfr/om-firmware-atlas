@@ -103,6 +103,24 @@ def without_code(text):
     return re.sub(r"```.*?```", "", text, flags=re.S)
 
 
+def published_releases(project, camera_id=None):
+    """Releases still published upstream, newest first. Records are validated newest first, including same-day editorial order."""
+    return [release for release in project.get("releases", []) if not release.get("removed_upstream")
+            and (camera_id is None or camera_id in release["camera_ids"])]
+
+
+def latest_release(project, camera_id=None):
+    """The release to offer first: the newest final one, or the newest pre-release when nothing final is published."""
+    published = published_releases(project, camera_id)
+    return next((r for r in published if not r["prerelease"]), published[0] if published else None)
+
+
+def newer_test_version(project, camera_id=None):
+    """The newest pre-release, when it came after the final release that `latest_release` offers."""
+    newest = next(iter(published_releases(project, camera_id)), None)
+    return newest if newest is not latest_release(project, camera_id) else None
+
+
 class Catalogue:
     def __init__(self, root):
         self.root = Path(root).resolve()
@@ -304,11 +322,11 @@ class Catalogue:
                 tags = [release["tag"] for release in row.get("releases", [])]
                 if len(tags) != len(set(tags)):
                     errors.append(f"{node_id}: duplicate release tag; keep one entry per release.")
-                current = next((r["tag"] for r in row.get("releases", []) if not r.get("removed_upstream")), None)
+                current = (latest_release(row) or {}).get("tag")
                 for item in row.get("links", []):
                     tag = RELEASE_LINK.search(item["url"])
                     if tag and "latest" in item["label"].lower() and tag.group(1) != current:
-                        errors.append(f"{node_id}: link '{item['label']}' opens {tag.group(1)}, not the newest recorded release; link the releases page.")
+                        errors.append(f"{node_id}: link '{item['label']}' opens {tag.group(1)}, not the latest recorded release; link the releases page.")
                 for release in row.get("releases", []):
                     cited = self.ref(release["source_ref"], "source")
                     if cited and cited["url"] == release["url"] and cited.get("removed_upstream") != release.get("removed_upstream"):

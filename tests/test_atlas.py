@@ -15,7 +15,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from atlas_core import Catalogue, FIRMWARE_FILE_LINK, read_yaml
 from atlas_forward import forwards
 from atlas_generate import generated_diff, render
-from atlas_markup import latest_release, release_limit
+from atlas_markup import latest_release, newer_test_version, release_limit
 from atlas_pages import camera_updates, spotlight
 from atlas_research import news, open_questions, venues
 from atlas import freshness, inspect_remote, review_notice, update_queue, upstream_notice
@@ -462,10 +462,43 @@ class AtlasTests(unittest.TestCase):
         gone["removed_upstream"] = "2026-12-01"
         self.assertTrue(any("disagree on removed_upstream" in e for e in self.catalogue.validate()))
 
+    def test_final_release_is_offered_before_a_newer_test_version(self):
+        project = self.catalogue.records["project.epm2mod"]
+        final = dict(project["releases"][0], tag="v2099.01.01", url="https://example.invalid/final", prerelease=False, date="2099-01-01")
+        candidate = dict(final, tag="v2099.01.02-rc.1", url="https://example.invalid/rc", prerelease=True, date="2099-01-02")
+        project["releases"][:0] = [candidate, final]
+        self.assertIs(latest_release(project, "camera.epm2"), final)
+        self.assertIs(newer_test_version(project, "camera.epm2"), candidate)
+        pages = render(self.catalogue)
+        panel = pages["views/cameras/epm2.md"].split("{ #epm2mod }")[1].split("</section>")[0]
+        self.assertIn("**v2099.01.01**", panel)
+        self.assertIn(f"Newer test version: [v2099.01.02-rc.1 (pre-release)]({candidate['url']})", panel)
+        self.assertIn(f"**Latest release:** [v2099.01.01]({final['url']})", pages["views/projects/epm2mod.md"])
+        project["releases"].remove(candidate)
+        project["releases"].insert(1, candidate)
+        self.assertIsNone(newer_test_version(project), "a test version that led up to the final release is history")
+        project["releases"] = [candidate]
+        self.assertIs(latest_release(project), candidate, "a project with test versions only still shows one")
+        self.assertIsNone(newer_test_version(project))
+
+    def test_final_release_is_queued_and_announced_behind_a_newer_test_version(self):
+        listing = [{"tag_name": tag, "html_url": f"https://github.com/example/r/releases/tag/{tag}", "published_at": "2099-01-01T00:00:00Z",
+                    "prerelease": pre} for tag, pre in (("v9.10-rc1", True), ("v9.9", False), ("v9.8", False))]
+        report = freshness(self.catalogue, fetch=True, today=dt.date(2026, 12, 2), fetcher=lambda *args, **kwargs: listing)
+        queue = update_queue(report)
+        self.assertIn("[v9.9]", queue)
+        self.assertIn("[v9.10-rc1]", queue)
+        self.assertNotIn("[v9.8]", queue)
+        fresh = [dict(tag=r["tag_name"], date="2099-01-01", prerelease=r["prerelease"], confirmed=True, url=r["html_url"]) for r in listing]
+        notice = upstream_notice(self.catalogue, self.catalogue.records["project.omkit"],
+                                 dict(projects={"project.omkit": dict(new_releases=fresh)}))
+        self.assertIn("a newer release, [v9.9]", notice)
+        self.assertIn("a newer test version, [v9.10-rc1]", notice)
+
     def test_latest_link_must_open_the_newest_release(self):
         project = self.catalogue.records["project.caduceus-em10-ii"]
         project.setdefault("links", []).append({"label": "Latest release", "url": project["releases"][1]["url"]})
-        self.assertTrue(any("not the newest recorded release" in e for e in self.catalogue.validate()))
+        self.assertTrue(any("not the latest recorded release" in e for e in self.catalogue.validate()))
         project["links"][-1]["url"] = project["releases"][0]["url"]
         self.assertEqual(self.catalogue.validate(), [])
 
@@ -647,6 +680,9 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("without saying which features", release_limit(latest_release(project, "camera.pen-f"), "camera.pen-f"))
         newer = dict(release, tag="next-beta", prerelease=True)
         project["releases"].insert(0, newer)
+        self.assertIs(latest_release(project, "camera.om5"), newest, "a beta does not displace a final release")
+        self.assertIs(newer_test_version(project, "camera.om5"), newer)
+        newer["prerelease"] = False
         self.assertIs(latest_release(project, "camera.om5"), newer)
         self.assertIsNone(release_limit(newer, "camera.om5"))
         self.assertIsNone(latest_release(self.catalogue.records["project.caduceus-ep7"], "camera.em10-iv"))

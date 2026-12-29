@@ -10,7 +10,7 @@ Model E118
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [Olymging Recipe](#olymging-recipe) · [Caduceus for E-M5 Mark II](#caduceus-em5-ii)
+On this page: [Caduceus for E-M5 Mark II](#caduceus-em5-ii) · [Olymging Recipe](#olymging-recipe)
 { .page-jumps }
 
 
@@ -20,6 +20,41 @@ On this page: [Olymging Recipe](#olymging-recipe) · [Caduceus for E-M5 Mark II]
 - **Check the model.** These mods are for the OM-D E-M5 Mark II only. The [OM-D E-M5](em5.md) and [OM-D E-M5 Mark III](em5-iii.md) are different cameras.
 - **Check the firmware.** The mods below start from official firmware 4.1. Your camera's settings show its version.
 
+
+<section class="model-panel" markdown="1">
+
+## Caduceus for E-M5 Mark II { #caduceus-em5-ii }
+
+**v1.2.0**, 26 Dec 2026 · For official firmware 4.1
+{ .release-scope }
+
+Newer test version: [v1.3.0-alpha.3 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.3), 27 Dec 2026.
+{ .release-scope }
+
+Changing a look while recording a movie was not checked. After a tap to focus, Fn2 does nothing while the green frame shows.
+{ .release-warning }
+
+[Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.2.0)
+
+**What you get**
+
+- **Film looks on Color Creator.** 29 colour looks and 10 black and white film stocks from LOOKS.BIN, with grain, bloom, halation and split toning in the JPEG.
+- **Preset MF.** An extra AF mode that keeps the lens at a distance you saved, for shooting without waiting for autofocus.
+- **Focus distance bar.** A distance scale in live view with the depth of field marked.
+- [3 more features](../projects/caduceus-em5-ii.md#features)
+
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with an up-to-date browser, a charged battery and an SD card. You download two official firmware files yourself, for the E-M5 Mark II and the PEN-F, and a web page makes the update from them.
+- **Going back to stock.** The builder also saves the official firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#back-to-stock)
+
+</div>
+
+[Full project details](../projects/caduceus-em5-ii.md#for-em5-ii)
+
+</section>
 
 <section class="model-panel" markdown="1">
 
@@ -49,38 +84,6 @@ Use at your own risk. The project does not promise that a failed update can be r
 </div>
 
 [Full project details](../projects/olymging-recipe.md#for-em5-ii)
-
-</section>
-
-<section class="model-panel" markdown="1">
-
-## Caduceus for E-M5 Mark II { #caduceus-em5-ii }
-
-**v1.3.0-alpha.3 (pre-release)**, 27 Dec 2026 · For official firmware 4.1
-{ .release-scope }
-
-A test version. The online builder makes 1.2.0, the version for everyday use; this one needs Python.
-{ .release-warning }
-
-[Install guide](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.3)
-
-**What you get**
-
-- **Film looks on Color Creator.** 29 colour looks and 10 black and white film stocks from LOOKS.BIN, with grain, bloom, halation and split toning in the JPEG.
-- **Preset MF.** An extra AF mode that keeps the lens at a distance you saved, for shooting without waiting for autofocus.
-- **Focus distance bar.** A distance scale in live view with the depth of field marked.
-- [3 more features](../projects/caduceus-em5-ii.md#features)
-
-**How it was tested.** No camera test recorded for this release.
-
-<div class="install-facts" markdown="1">
-
-- **Some setup: install a tool or find a file first.** A computer with an up-to-date browser, a charged battery and an SD card. You download two official firmware files yourself, for the E-M5 Mark II and the PEN-F, and a web page makes the update from them.
-- **Going back to stock.** The builder also saves the official firmware in the restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/yogihybo/Olympus-EM5ii-Firmware/blob/main/README.md#back-to-stock)
-
-</div>
-
-[Full project details](../projects/caduceus-em5-ii.md#for-em5-ii)
 
 </section>
 

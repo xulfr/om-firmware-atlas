@@ -27,13 +27,16 @@ On this page: [pen-ep-mods](#pen-ep-mods) · [Nostalgia-OM](#nostalgia-om) · [I
 
 Keep the camera language on English while using film looks with 2.6 or 2.7. Other languages crashed the emulator, and a fix is planned for 2.8.
 
-**e-p1-v2.7-beta1 (pre-release)**, 24 Dec 2026 · For official firmware 1.4
+**e-p1-v2.6**, 8 Dec 2026 · For official firmware 1.4
 { .release-scope }
 
-Keep the camera language on English while using film looks. In other languages a shot with a look reads the wrong memory, which crashed the emulator (#178). The notes plan the fix for 2.8. Set Image Aspect to 4:3 before you flash any other firmware.
+Newer test version: [e-p1-v2.7-beta1 (pre-release)](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.7-beta1), 24 Dec 2026.
+{ .release-scope }
+
+Keep the camera language on English while using film looks. In other languages a shot with a look reads the wrong memory, which crashed the emulator (#178). Set Image Aspect to 4:3 before you flash any other firmware.
 { .release-warning }
 
-[Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start){ .btn .btn-primary } · [Release notes & files](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.7-beta1)
+[Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start){ .btn .btn-primary } · [Release notes & files](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6)
 
 **What you get**
 

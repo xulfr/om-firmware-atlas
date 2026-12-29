@@ -22,13 +22,16 @@ Model E101
 
 ## EPM2Mod { #epm2mod }
 
-**v2026.12.27-rc.2 (pre-release)**, 27 Dec 2026 · For official firmware 1.6
+**v2026.12.11**, 11 Dec 2026 · For official firmware 1.6
 { .release-scope }
 
-A test version. Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk.
+Newer test version: [v2026.12.27-rc.2 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.2), 27 Dec 2026.
+{ .release-scope }
+
+Unofficial firmware for the Olympus PEN E-PM2 only, at your own risk. If the IS icon blinks at power-on the stabilizer is broken; use Disable IBIS in the installer.
 { .release-warning }
 
-[Install guide](https://github.com/cfu288/EPM2Mod/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.2)
+[Install guide](https://github.com/cfu288/EPM2Mod/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.11)
 
 **What you get**
 

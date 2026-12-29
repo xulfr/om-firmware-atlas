@@ -18,7 +18,7 @@ Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color 
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.5.2-rc3 (pre-release)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc3), 26 Dec 2026 · **Maintained by** [hessius](https://github.com/hessius)
+**Type:** mod · **Cameras:** [OM-D E-M10 Mark IV](#for-em10-iv) · **Latest release:** [v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1), 21 Dec 2026 · **Newer test version:** [v0.5.2-rc3 (pre-release)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc3), 26 Dec 2026 · **Maintained by** [hessius](https://github.com/hessius)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Lens correction and screenshot buttons</li><li>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li></ul><p>and 13 more</p></div></div>
@@ -51,7 +51,10 @@ The release changes only the main 0x100 component and ships a stock restore file
 **For this camera:** 19 features, including Lens correction and screenshot buttons, Film looks in video and XPan 65:24 and 21:9.
 { .card-for }
 
-**Get it:** [v0.5.2-rc3 (pre-release)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc3), 26 Dec 2026 · [Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md)
+**Get it:** [v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1), 21 Dec 2026 · [Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/main/docs/INSTALL.md)
+{ .card-get }
+
+Newer test version: [v0.5.2-rc3 (pre-release)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc3), 26 Dec 2026.
 { .card-get }
 
 [Install a mod on this camera](../cameras/em10-iv.md) · [Research and tests](../cameras/em10-iv.md#research)
@@ -296,6 +299,26 @@ Version 0.8.0 of the fork by jbierling adds Pro CapH and Pro CapL, at about 11 a
 </div>
 
 ## Latest release { #releases }
+
+<div class="release-item" markdown="1">
+
+**[Caduceus for OM-D E-M10 Mark IV v0.5.1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.1)** · 21 Dec 2026
+{ .release-head }
+
+- Video recording limit raised to nine hours, an underscore in file names and a Noise Filter setting per look.
+- Hidden settings (Focus Ring, Lens Info, EV Step and a Peaking page) and an opt-in Panasonic aperture ring, checked in an emulator only.
+- Fixes for sound in Diorama-slot video and the monochrome starter looks; copy the new LOOKS.BIN to get them.
+- The notes report a short camera test passed on 2026-12-21. The installer needs Python 3.9 or later and no other packages.
+
+Build it yourself from the official 1.1 file. Unofficial and experimental: flashing can brick the camera or lose data, and an E-M10 IV build must never be flashed on another body. Recording past 30 minutes is not tested, and time-lapse movies get no looks (#161).
+{ .release-warning }
+
+OM-D E-M10 Mark IV: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+&package=Caduceus+for+E-M10+Mark+IV+%C2%B7+v0.5.1)
+{ .release-scope }
+
+</div>
+
+### Newer test version { #test-version }
 
 <div class="release-item" markdown="1">
 

@@ -94,22 +94,6 @@ Latest: c720uz-fw-v2.0, 27 Dec 2026
 
 </div>
 
-<div class="project-card" data-filter-item data-camera="PEN E-PM2" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Mysets on Fn and the top menu</li><li>Film simulations</li><li>Interval shooting</li><li>Level gauge</li><li>Focus peaking</li><li>Lowest S/S Setting for ISO Auto</li></ul><p>and 8 more</p></div></div>
-
-[EPM2Mod](../projects/epm2mod.md){ .card-title }
-
-Film simulations, interval shooting, focus peaking and a level gauge for the PEN E-PM2.
-
-For: PEN E-PM2
-{ .card-cameras }
-
-Latest: v2026.12.27-rc.2 (pre-release), 27 Dec 2026
-{ .card-meta }
-
-</div>
-
 <div class="project-card" data-filter-item data-camera="PEN E-PL1" markdown="1">
 
 <div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Ten film looks</li><li>Film grain</li><li>Focus peaking</li><li>More button functions</li><li>Stabiliser off</li></ul></div></div>
@@ -122,22 +106,6 @@ For: PEN E-PL1
 { .card-cameras }
 
 Latest: v1.0.0, 27 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" data-filter-item data-camera="OM-D E-M5 Mark II" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>More look packs</li><li>Film looks on Color Creator</li><li>Preset MF</li><li>Focus distance bar</li><li>Screenshot button</li><li>Custom Features menu</li></ul><p>and 2 more</p></div></div>
-
-[Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md){ .card-title }
-
-Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark II.
-
-For: OM-D E-M5 Mark II
-{ .card-cameras }
-
-Latest: v1.3.0-alpha.3 (pre-release), 27 Dec 2026
 { .card-meta }
 
 </div>
@@ -158,34 +126,21 @@ Latest: v0.5.4, 27 Dec 2026
 
 </div>
 
-<div class="project-card" data-filter-item data-camera="PEN E-P1|PEN E-P2|PEN E-P3" markdown="1">
+<div class="project-card" data-filter-item data-camera="OM-D E-M5 Mark II" markdown="1">
 
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Screen information</li><li>Film looks, focus aids and wide formats on the E-P2</li><li>Stabiliser off</li><li>Film looks</li><li>Focus peaking and zebra</li><li>5:4, 21:9 and XPan formats</li></ul><p>and 1 more</p></div></div>
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>More look packs</li><li>Film looks on Color Creator</li><li>Preset MF</li><li>Focus distance bar</li><li>Screenshot button</li><li>Custom Features menu</li></ul><p>and 2 more</p></div></div>
 
-[pen-ep-mods](../projects/pen-ep-mods.md){ .card-title }
+[Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md){ .card-title }
 
-Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
+Film looks, preset manual focus and a focus distance bar for the OM-D E-M5 Mark II.
 
-For: PEN E-P1, PEN E-P2, PEN E-P3
+For: OM-D E-M5 Mark II
 { .card-cameras }
 
-Latest: e-p2-v2.7-beta1 (pre-release), 26 Dec 2026
+Latest: v1.2.0, 26 Dec 2026
 { .card-meta }
 
-</div>
-
-<div class="project-card" data-filter-item data-camera="OM-D E-M10 Mark IV" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Lens correction and screenshot buttons</li><li>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li></ul><p>and 13 more</p></div></div>
-
-[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md){ .card-title }
-
-Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
-
-For: OM-D E-M10 Mark IV
-{ .card-cameras }
-
-Latest: v0.5.2-rc3 (pre-release), 26 Dec 2026
+Newer test version: [v1.3.0-alpha.3 (pre-release)](https://github.com/yogihybo/Olympus-EM5ii-Firmware/releases/tag/v1.3.0-alpha.3), 27 Dec 2026.
 { .card-meta }
 
 </div>
@@ -314,6 +269,25 @@ For: OM-D E-M1 Mark II
 { .card-cameras }
 
 Latest: v1.6.0, 22 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-D E-M10 Mark IV" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Lens correction and screenshot buttons</li><li>Film looks in video</li><li>XPan 65:24 and 21:9</li><li>Nine-hour video limit</li><li>Film looks in the ART Filter menu</li><li>Film looks on the Color Creator wheel</li></ul><p>and 13 more</p></div></div>
+
+[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md){ .card-title }
+
+Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
+
+For: OM-D E-M10 Mark IV
+{ .card-cameras }
+
+Latest: v0.5.1, 21 Dec 2026
+{ .card-meta }
+
+Newer test version: [v0.5.2-rc3 (pre-release)](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc3), 26 Dec 2026.
 { .card-meta }
 
 </div>
@@ -522,6 +496,44 @@ For: PEN E-P7
 { .card-cameras }
 
 Latest: ep7hsl-052 (pre-release), 12 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="PEN E-PM2" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Mysets on Fn and the top menu</li><li>Film simulations</li><li>Interval shooting</li><li>Level gauge</li><li>Focus peaking</li><li>Lowest S/S Setting for ISO Auto</li></ul><p>and 8 more</p></div></div>
+
+[EPM2Mod](../projects/epm2mod.md){ .card-title }
+
+Film simulations, interval shooting, focus peaking and a level gauge for the PEN E-PM2.
+
+For: PEN E-PM2
+{ .card-cameras }
+
+Latest: v2026.12.11, 11 Dec 2026
+{ .card-meta }
+
+Newer test version: [v2026.12.27-rc.2 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.2), 27 Dec 2026.
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="PEN E-P1|PEN E-P2|PEN E-P3" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Screen information</li><li>Film looks, focus aids and wide formats on the E-P2</li><li>Stabiliser off</li><li>Film looks</li><li>Focus peaking and zebra</li><li>5:4, 21:9 and XPan formats</li></ul><p>and 1 more</p></div></div>
+
+[pen-ep-mods](../projects/pen-ep-mods.md){ .card-title }
+
+Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
+
+For: PEN E-P1, PEN E-P2, PEN E-P3
+{ .card-cameras }
+
+Latest: e-p1-v2.6, 8 Dec 2026
+{ .card-meta }
+
+Newer test version: [e-p2-v2.7-beta1 (pre-release)](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p2-v2.7-beta1), 26 Dec 2026.
 { .card-meta }
 
 </div>

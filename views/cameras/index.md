@@ -804,18 +804,6 @@ ISO 100 to 1600, and an extra 1800 setting.
 
 <div class="release-item" markdown="1">
 
-**PEN E-PM2**
-{ .release-model }
-
-[EPM2Mod](../projects/epm2mod.md) · [v2026.12.27-rc.2](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.27-rc.2) · 27 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
-{ .release-head }
-
-Fixes the Mac webcam part being replaced on update.
-
-</div>
-
-<div class="release-item" markdown="1">
-
 **PEN E-PL1**
 { .release-model }
 
@@ -823,6 +811,18 @@ Fixes the Mac webcam part being replaced on update.
 { .release-head }
 
 Ten film looks, film grain and focus peaking.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**OM-D E-M1, PEN-F**
+{ .release-model }
+
+[E-M1 Capture (omcap)](../projects/omcap.md) · [v0.12.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.0) · 27 Dec 2026
+{ .release-head }
+
+Panorama guide with automatic release and joining on the computer.
 
 </div>
 

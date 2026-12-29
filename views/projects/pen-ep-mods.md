@@ -15,7 +15,7 @@ Gives E-P1, E-P2 and E-P3 bodies with a broken stabiliser sharp photos again.
 
 </div>
 
-**Type:** mod · **Cameras:** [PEN E-P1](#for-ep1), [PEN E-P2](#for-ep2), [PEN E-P3](#for-ep3) · **Latest release:** [e-p2-v2.7-beta1 (pre-release)](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p2-v2.7-beta1), 26 Dec 2026 · **Maintained by** [Ilia](https://github.com/Ilia)
+**Type:** mod · **Cameras:** [PEN E-P1](#for-ep1), [PEN E-P2](#for-ep2), [PEN E-P3](#for-ep3) · **Latest release:** [e-p1-v2.6](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6), 8 Dec 2026 · **Newer test version:** [e-p2-v2.7-beta1 (pre-release)](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p2-v2.7-beta1), 26 Dec 2026 · **Maintained by** [Ilia](https://github.com/Ilia)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Screen information</li><li>Film looks, focus aids and wide formats on the E-P2</li><li>Stabiliser off</li><li>Film looks</li><li>Focus peaking and zebra</li><li>5:4, 21:9 and XPan formats</li></ul><p>and 1 more</p></div></div>
@@ -42,7 +42,10 @@ You build each file from the official firmware, which the tools download and che
 **For this camera:** Keep the camera language on English while using film looks with 2.6 or 2.7. Other languages crashed the emulator, and a fix is planned for 2.8.
 { .card-for }
 
-**Get it:** [e-p1-v2.7-beta1 (pre-release)](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.7-beta1), 24 Dec 2026 · [Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start)
+**Get it:** [e-p1-v2.6](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6), 8 Dec 2026 · [Install guide](https://github.com/Ilia/pen-ep-mods/blob/main/README.md#quick-start)
+{ .card-get }
+
+Newer test version: [e-p1-v2.7-beta1 (pre-release)](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.7-beta1), 24 Dec 2026.
 { .card-get }
 
 [Install a mod on this camera](../cameras/ep1.md) · [Research and tests](../cameras/ep1.md#research)
@@ -173,6 +176,25 @@ Replaces the Cross Process filter; the author was still judging the look.
 </div>
 
 ## Latest release { #releases }
+
+<div class="release-item" markdown="1">
+
+**[E-P1 2.6](https://github.com/Ilia/pen-ep-mods/releases/tag/e-p1-v2.6)** · 8 Dec 2026
+{ .release-head }
+
+- Look name saved in the photo
+- Peaking level and zebra
+- 5:4, 21:9 and XPan formats
+
+Keep the camera language on English while using film looks. In other languages a shot with a look reads the wrong memory, which crashed the emulator (#178). Set Image Aspect to 4:3 before you flash any other firmware.
+{ .release-warning }
+
+PEN E-P1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P1+%C2%B7+stock+firmware%3A+&package=pen-ep-mods+%C2%B7+e-p1-v2.6)
+{ .release-scope }
+
+</div>
+
+### Newer test version { #test-version }
 
 <div class="release-item" markdown="1">
 
