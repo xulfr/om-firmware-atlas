@@ -2,6 +2,7 @@
  "branches": [
   "claude/project-thread-6619vh",
   "claude/project-thread-6lb5le",
+  "claude/project-thread-aly3il",
   "claude/project-thread-e3uraj",
   "claude/project-thread-l5bwpv",
   "claude/project-thread-rt7bzj",
@@ -11,9 +12,9 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "HolmHaensel/omcap",
- "head": "c563876e6d79d89c57df1a2f1c8c0a91ffb48033",
+ "head": "9bdd54ce88319b692f59dcf109d2887f58451c86",
  "head_date": "2026-12-28",
- "observed_on": "2026-12-28",
+ "observed_on": "2026-12-29",
  "reachable": true,
  "releases": [
   {

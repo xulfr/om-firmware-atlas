@@ -6,6 +6,9 @@
   "combine-v0.5.2-rc1",
   "feat-precap",
   "jbierling/faster-screenshot",
+  "jbierling/high-res",
+  "jbierling/pro-capture",
+  "jbierling/scp-button",
   "jbierling/small-focus-point",
   "lens-correction-button",
   "main"
@@ -15,7 +18,7 @@
  "full_name": "jbierling/Caduceus-EM10IV",
  "head": "de80bf3b9e8a7d5c67a49a8383d54ee29ccc438f",
  "head_date": "2026-12-28",
- "observed_on": "2026-12-28",
+ "observed_on": "2026-12-29",
  "reachable": true,
  "releases": [
   {

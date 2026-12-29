@@ -5,13 +5,38 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "FamousMaslina/EXS-Harness",
- "head": "2e322278176ee28b8d0a185665971883c8d74272",
- "head_date": "2026-12-27",
- "observed_on": "2026-12-28",
+ "head": "13b8e03ab28cbc5e6ebf03d02e9353147fa39ade",
+ "head_date": "2026-12-29",
+ "observed_on": "2026-12-29",
  "reachable": true,
- "releases": [],
+ "releases": [
+  {
+   "date": "2026-12-28",
+   "files": [
+    {
+     "digest": "sha256:dc8684173953bba4083ff127d56af97c44512234bb4cca7d7b9b5a433e9d8993",
+     "name": "EXS-Harness-Standard-1.8-Full-3.8.zip",
+     "size": 455797
+    },
+    {
+     "digest": "sha256:14be3e25594b7fca38d68f3b4d463efd960ffffc0f69df1beb04207f6b2fc9df",
+     "name": "SHA256SUMS.txt",
+     "size": 104
+    }
+   ],
+   "prerelease": false,
+   "tag": "standard-1.8-full-3.8"
+  }
+ ],
  "releases_read": true,
  "repo_id": "repo.famousmaslina-exs-harness",
  "schema_version": 1,
- "tags": []
+ "tags": [
+  {
+   "commit": "13b8e03ab28cbc5e6ebf03d02e9353147fa39ade",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "name": "standard-1.8-full-3.8"
+  }
+ ]
 }

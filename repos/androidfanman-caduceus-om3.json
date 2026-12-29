@@ -1,6 +1,7 @@
 {
  "branches": [
   "claude/project-thread-1vdzig",
+  "claude/project-thread-2n2hlx",
   "claude/project-thread-47q8zl",
   "claude/project-thread-63qa1v",
   "claude/project-thread-6c80yy",
@@ -8,11 +9,14 @@
   "claude/project-thread-8c3edy",
   "claude/project-thread-8nunui",
   "claude/project-thread-9zhd08",
+  "claude/project-thread-ah1cas",
   "claude/project-thread-bwrc20",
   "claude/project-thread-dj64af",
+  "claude/project-thread-enbjrp",
   "claude/project-thread-ggng7m",
   "claude/project-thread-h3kjbw",
   "claude/project-thread-vqhcw4",
+  "claude/project-thread-xdl5wp",
   "claude/project-thread-yt621x",
   "claude/project-thread-ziwc3n",
   "docs/124-first-start-after-update",
@@ -102,9 +106,9 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "androidfanman/caduceus-om3",
- "head": "21311e1b4d23e0bd95c02999803a35c79d92d7ee",
- "head_date": "2026-12-27",
- "observed_on": "2026-12-28",
+ "head": "5e691c4d0b44935b43171dd3f12d51524b397841",
+ "head_date": "2026-12-29",
+ "observed_on": "2026-12-29",
  "reachable": true,
  "releases": [
   {
