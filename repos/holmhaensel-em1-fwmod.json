@@ -1,17 +1,24 @@
 {
  "branches": [
   "claude/project-thread-0zx2qn",
-  "claude/project-thread-piweix",
+  "claude/project-thread-j57m47",
+  "claude/project-thread-k6u94a",
   "main"
  ],
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "HolmHaensel/em1-fwmod",
- "head": "fbcb65ce08e08d7e8d32cc9c629696535eda695a",
+ "head": "9c6ec2d0619e1f41efc0cd5f275b5db94e62aa06",
  "head_date": "2026-12-29",
- "observed_on": "2026-12-29",
+ "observed_on": "2026-12-30",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-29",
+   "files": [],
+   "prerelease": false,
+   "tag": "v0.2.0"
+  },
   {
    "date": "2026-12-16",
    "files": [],
@@ -23,6 +30,12 @@
  "repo_id": "repo.holmhaensel-em1-fwmod",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "9b73db87d918cee340d067aa1dcb653c93bfc57f",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-30",
+   "name": "v0.2.0"
+  },
   {
    "commit": "f89b2cd5c1e94a25a687e5e0c1685e2a26047e99",
    "date": "2026-12-16",

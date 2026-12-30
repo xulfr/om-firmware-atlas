@@ -5,11 +5,35 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "gguram/Olymging_Recipe",
- "head": "6781270a53c1019efd4651275c55879b3908e9cd",
- "head_date": "2026-12-28",
- "observed_on": "2026-12-29",
+ "head": "73fc1a2396279117ce72ffd29e4975317100bdd9",
+ "head_date": "2026-12-30",
+ "observed_on": "2026-12-30",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-30",
+   "files": [
+    {
+     "digest": "sha256:bd63697482729e9f17ce7ea73717903ea6425b0f26d8bb8a70a3471c5a21df45",
+     "name": "Olymging_Recipe_1.4.zip",
+     "size": 3783333
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.4"
+  },
+  {
+   "date": "2026-12-30",
+   "files": [
+    {
+     "digest": "sha256:3b4b0eef3456ba47d58f0304cfe6d6b174660e4d52a3e63a2e43f983f0a1c055",
+     "name": "Olymging_Recipe_1.3.zip",
+     "size": 3583759
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.3"
+  },
   {
    "date": "2026-12-28",
    "files": [],
@@ -39,6 +63,18 @@
  "repo_id": "repo.gguram-olymging-recipe",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "73fc1a2396279117ce72ffd29e4975317100bdd9",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "name": "v1.4"
+  },
+  {
+   "commit": "357d1e03593b43c2bca6d7a05ee56613c9af19af",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "name": "v1.3"
+  },
   {
    "commit": "6781270a53c1019efd4651275c55879b3908e9cd",
    "date": "2026-12-28",

@@ -5,11 +5,28 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "FamousMaslina/RAWSpark",
- "head": "89b8603b6846b936894622bb12fe6a3af7d531f6",
- "head_date": "2026-12-25",
- "observed_on": "2026-12-29",
+ "head": "369d0be53b6920650f393967e447c1b6c2121825",
+ "head_date": "2026-12-30",
+ "observed_on": "2026-12-30",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-29",
+   "files": [
+    {
+     "digest": "sha256:1d96a9a11ecb29d04c8e279abbe688c5e39632cbb3969ff0f4443cf6fd95772b",
+     "name": "RAWSpark-V0.5-b0018.zip",
+     "size": 37101012
+    },
+    {
+     "digest": "sha256:187d427a306a9f035db1635a41f2f9dfb9f6bb9d861c30ec2dd09e27722e8a41",
+     "name": "SHA256SUMS.txt",
+     "size": 90
+    }
+   ],
+   "prerelease": false,
+   "tag": "V0.5-b0018"
+  },
   {
    "date": "2026-12-25",
    "files": [
@@ -267,6 +284,12 @@
  "repo_id": "repo.famousmaslina-rawspark",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "20db2aaefccd2bb2425a53effd49fe728a8e0c0f",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "name": "V0.5-b0018"
+  },
   {
    "commit": "4ef5802e97387310598ee5c37c16d388f9186a5a",
    "date": "2026-12-25",

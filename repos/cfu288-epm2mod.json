@@ -66,9 +66,9 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "cfu288/EPM2Mod",
- "head": "bed12b89e831fa30b65b704f4be4d6a06f82832e",
- "head_date": "2026-12-29",
- "observed_on": "2026-12-29",
+ "head": "475282d715b6c296baf056158d373ec2fb6f2244",
+ "head_date": "2026-12-30",
+ "observed_on": "2026-12-30",
  "reachable": true,
  "releases": [
   {

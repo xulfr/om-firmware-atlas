@@ -5,11 +5,28 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "FamousMaslina/EXS-Harness",
- "head": "13b8e03ab28cbc5e6ebf03d02e9353147fa39ade",
+ "head": "ba74476cc83da22f8de617345ec4bba9f2d0e5b8",
  "head_date": "2026-12-29",
- "observed_on": "2026-12-29",
+ "observed_on": "2026-12-30",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-29",
+   "files": [
+    {
+     "digest": "sha256:ea1157cc3a4982d092be8449c0c1f3e28e3bf2b9f90621e1d6760be5fb81db71",
+     "name": "EXS-Harness-Standard-1.9-Full-3.9.zip",
+     "size": 509187
+    },
+    {
+     "digest": "sha256:afc875e48c09543069409e1c6aac02ae3a9fdedc621d499cf98fb98abd6c0aef",
+     "name": "SHA256SUMS.txt",
+     "size": 104
+    }
+   ],
+   "prerelease": false,
+   "tag": "standard-1.9-full-3.9"
+  },
   {
    "date": "2026-12-28",
    "files": [
@@ -32,6 +49,12 @@
  "repo_id": "repo.famousmaslina-exs-harness",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "52cc184a8a0b459b499e6a8c1b8fa896f7d9ab90",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-30",
+   "name": "standard-1.9-full-3.9"
+  },
   {
    "commit": "13b8e03ab28cbc5e6ebf03d02e9353147fa39ade",
    "date": "2026-12-29",

@@ -1,22 +1,59 @@
 {
  "branches": [
-  "claude/project-thread-6619vh",
+  "claude/project-thread-5xgj2x",
   "claude/project-thread-6lb5le",
-  "claude/project-thread-aly3il",
+  "claude/project-thread-9l3a51",
+  "claude/project-thread-bguhgo",
+  "claude/project-thread-dk4zz0",
   "claude/project-thread-e3uraj",
-  "claude/project-thread-l5bwpv",
-  "claude/project-thread-rt7bzj",
-  "figma/capture-interface-redesign",
+  "claude/project-thread-ey31b6",
+  "claude/project-thread-h5a4e9",
   "main"
  ],
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "HolmHaensel/omcap",
- "head": "9bdd54ce88319b692f59dcf109d2887f58451c86",
- "head_date": "2026-12-28",
- "observed_on": "2026-12-29",
+ "head": "a2554b9210502f8ac811fdc60f21f12c96908957",
+ "head_date": "2026-12-30",
+ "observed_on": "2026-12-30",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-30",
+   "files": [
+    {
+     "digest": "sha256:2e355a7f56aaff6f7f664c27f79f4580ff0fa6902b23d8fee31cc4bec06c6c37",
+     "name": "omcap-0.12.3.zip",
+     "size": 2098548
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.12.3"
+  },
+  {
+   "date": "2026-12-30",
+   "files": [
+    {
+     "digest": "sha256:50bec3437323f2cfbfd6b38cd083213b1c475d44b6de6659e26702fdb1976097",
+     "name": "omcap-0.12.2.zip",
+     "size": 2096941
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.12.2"
+  },
+  {
+   "date": "2026-12-29",
+   "files": [
+    {
+     "digest": "sha256:44988e6ed34c8e545770f5af6ed1d6def48f2b0522e0c4f8841d70be5e69e0ae",
+     "name": "omcap-0.12.1.zip",
+     "size": 2094850
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.12.1"
+  },
   {
    "date": "2026-12-27",
    "files": [
@@ -232,6 +269,24 @@
  "repo_id": "repo.holmhaensel-omcap",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "a2554b9210502f8ac811fdc60f21f12c96908957",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "name": "v0.12.3"
+  },
+  {
+   "commit": "e45b5e66038ed0a7eecce6d7e16a0079537d011e",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "name": "v0.12.2"
+  },
+  {
+   "commit": "c82f93ba0fc936b4e5d34f6528bf894dda08f7e3",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-30",
+   "name": "v0.12.1"
+  },
   {
    "commit": "09840a403bab79abbfaaa85d78a46769d606f5ab",
    "date": "2026-12-27",

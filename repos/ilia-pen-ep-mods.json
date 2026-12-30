@@ -1,6 +1,7 @@
 {
  "branches": [
   "board/113",
+  "board/117",
   "board/127",
   "board/129",
   "board/138",
@@ -33,7 +34,11 @@
   "board/201",
   "board/202",
   "board/203",
+  "board/210",
   "board/211",
+  "board/244",
+  "board/245",
+  "board/246",
   "board/42",
   "board/42-icon",
   "board/49",
@@ -44,17 +49,25 @@
   "board/ep2-27-mut",
   "board/ep2-27-notes",
   "docs/per-camera-roadmaps",
-  "emulator/epl8",
   "main",
   "park/117-ringprobe5",
-  "research/ep3-27-stock"
+  "review/colour-specs",
+  "review/ep1-beta",
+  "review/ep1-controls-notes",
+  "review/ep1-ring-experiment",
+  "review/ep2-shutter",
+  "review/ep3-controls",
+  "review/ep3-zebra",
+  "review/ep5-peaking",
+  "review/ep5-shortcuts",
+  "review/pen-research"
  ],
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "Ilia/pen-ep-mods",
- "head": "485e48cda07df082dffa55034dd3a6bea6d638ab",
- "head_date": "2026-12-28",
- "observed_on": "2026-12-29",
+ "head": "efc5a6a9263eb9c1b1cd075ede7c3ee043fe31d3",
+ "head_date": "2026-12-30",
+ "observed_on": "2026-12-30",
  "reachable": true,
  "releases": [
   {
@@ -86,6 +99,12 @@
  "repo_id": "repo.ilia-pen-ep-mods",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "0e7d0efbce72b6a38a02990db2c121b0c9d7d5b3",
+   "date": "2026-12-27",
+   "first_seen": "2026-12-30",
+   "name": "archive/epl8-v27-research"
+  },
   {
    "commit": "eb807b7ae2b43fda403ffa74c569662c9f95abe3",
    "date": "2026-12-26",

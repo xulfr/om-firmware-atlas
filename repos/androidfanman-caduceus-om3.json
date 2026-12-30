@@ -8,13 +8,19 @@
   "claude/project-thread-7d8l6g",
   "claude/project-thread-8c3edy",
   "claude/project-thread-8nunui",
+  "claude/project-thread-97guub",
+  "claude/project-thread-97guub-guide",
   "claude/project-thread-9zhd08",
   "claude/project-thread-ah1cas",
   "claude/project-thread-bwrc20",
   "claude/project-thread-dj64af",
+  "claude/project-thread-dzi43o",
   "claude/project-thread-enbjrp",
   "claude/project-thread-ggng7m",
   "claude/project-thread-h3kjbw",
+  "claude/project-thread-lz98wd",
+  "claude/project-thread-rsu5yo",
+  "claude/project-thread-vhtpv3",
   "claude/project-thread-vqhcw4",
   "claude/project-thread-xdl5wp",
   "claude/project-thread-yt621x",
@@ -75,12 +81,15 @@
   "fix/color-menu-text",
   "fix/dial-marks-evf-styles-198",
   "fix/film-star-mismatch",
+  "fix/films-out-of-video",
   "fix/hsl-start-on-hue",
   "fix/install-zip-sd",
   "fix/issue-184-aspect-scp",
+  "fix/launcher-keep-film-curves",
   "fix/level-box-race",
   "fix/level-down-up",
   "fix/looklab-lr-profiles",
+  "fix/picture-mode-button-10bit",
   "fix/v0.41-hook-list",
   "main",
   "release/v0.41.1-sd",
@@ -106,9 +115,9 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "androidfanman/caduceus-om3",
- "head": "5e691c4d0b44935b43171dd3f12d51524b397841",
- "head_date": "2026-12-29",
- "observed_on": "2026-12-29",
+ "head": "b469e55607752f238c555615225ec7ee314d3bdc",
+ "head_date": "2026-12-30",
+ "observed_on": "2026-12-30",
  "reachable": true,
  "releases": [
   {
@@ -256,48 +265,6 @@
    "date": "2026-12-12",
    "files": [
     {
-     "digest": "sha256:ad2da70a0d223fce79deecdc8ed9b5d5a99a4f263855932d43f3d5a4635f408c",
-     "name": "caduceus-om3-v0.41.1-sd-install.zip",
-     "size": 244100
-    },
-    {
-     "digest": "sha256:e951a4f653c839b8089c9d571766caf60461f216036fa19f6c6af396c00ed12a",
-     "name": "CODE.BIN",
-     "size": 2880
-    },
-    {
-     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
-     "name": "DEBUG.TXT",
-     "size": 508
-    },
-    {
-     "digest": "sha256:58ba8948f6958a99050e3e2ffeccce7a93a79e480a2827ceb11a798d4c7f5577",
-     "name": "FILMS.BIN",
-     "size": 2112
-    },
-    {
-     "digest": "sha256:c3b1ffdb9e78602811cbcb7a314bd51f310f5d442cffd4010af6c43cc30b4566",
-     "name": "patch.json",
-     "size": 1050800
-    },
-    {
-     "digest": "sha256:e81aa86ca8e9fb3dd00b75b197c24cba1d30020d345fbc92ebe28c476413328f",
-     "name": "sd.json",
-     "size": 16452
-    },
-    {
-     "digest": "sha256:80a64006c0cda0a88f1c27f105209ed57c444d7cc2d4ccc91de4d5bb73c3e9e5",
-     "name": "SHA256SUMS",
-     "size": 1233
-    }
-   ],
-   "prerelease": false,
-   "tag": "v0.41.1-sd"
-  },
-  {
-   "date": "2026-12-12",
-   "files": [
-    {
      "digest": "sha256:4867fb68038c913a946579624b26b9dd79d27b0b6ed813eda51207c789ee579c",
      "name": "caduceus-om3-photo-code-kit.zip",
      "size": 251778
@@ -335,6 +302,48 @@
    ],
    "prerelease": false,
    "tag": "v0.41.1"
+  },
+  {
+   "date": "2026-12-12",
+   "files": [
+    {
+     "digest": "sha256:ad2da70a0d223fce79deecdc8ed9b5d5a99a4f263855932d43f3d5a4635f408c",
+     "name": "caduceus-om3-v0.41.1-sd-install.zip",
+     "size": 244100
+    },
+    {
+     "digest": "sha256:e951a4f653c839b8089c9d571766caf60461f216036fa19f6c6af396c00ed12a",
+     "name": "CODE.BIN",
+     "size": 2880
+    },
+    {
+     "digest": "sha256:29aa0c06c2fd15011e190cd08e25bc0738f629d43b759f95b86bead736a91359",
+     "name": "DEBUG.TXT",
+     "size": 508
+    },
+    {
+     "digest": "sha256:58ba8948f6958a99050e3e2ffeccce7a93a79e480a2827ceb11a798d4c7f5577",
+     "name": "FILMS.BIN",
+     "size": 2112
+    },
+    {
+     "digest": "sha256:c3b1ffdb9e78602811cbcb7a314bd51f310f5d442cffd4010af6c43cc30b4566",
+     "name": "patch.json",
+     "size": 1050800
+    },
+    {
+     "digest": "sha256:e81aa86ca8e9fb3dd00b75b197c24cba1d30020d345fbc92ebe28c476413328f",
+     "name": "sd.json",
+     "size": 16452
+    },
+    {
+     "digest": "sha256:80a64006c0cda0a88f1c27f105209ed57c444d7cc2d4ccc91de4d5bb73c3e9e5",
+     "name": "SHA256SUMS",
+     "size": 1233
+    }
+   ],
+   "prerelease": true,
+   "tag": "v0.41.1-sd"
   },
   {
    "date": "2026-12-11",
