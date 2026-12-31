@@ -2,16 +2,16 @@
 
 # EPM2Mod webcam-19 camera log
 
-Camera checks of the firmware in 2026.12.29.
+Camera checks of the firmware in 2026.12.29, on the standard and the Disable IBIS image.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/51d863fc8df4d6280e7772d57fb5a394d685842e/docs/camera-log/2026-12-29-webcam-19.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/3c5de3214433f6efe1e7f93fdc956d196cc8c533/docs/camera-log/2026-12-29-webcam-19.md)**
 
 **Kind:** github file. **Locator:** docs/camera-log/2026-12-29-webcam-19.md.
 
-**Revision / release:** `51d863fc8df4d6280e7772d57fb5a394d685842e`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
+**Revision / release:** `3c5de3214433f6efe1e7f93fdc956d196cc8c533`. **Retrieved:** 2026-12-31. **Last source check:** 2026-12-31.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 29 Dec 2026.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 31 Dec 2026.
