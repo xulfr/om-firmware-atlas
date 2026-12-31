@@ -4,7 +4,7 @@
 
 A 2:1 aspect (5184 x 2592), exclusive with XPAN 65:24; the notes report it camera-tested for capture geometry, live-view framing and AF point.
 
-No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.27`.
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.27)**
 
 **Kind:** github release. **Locator:** release notes.
 

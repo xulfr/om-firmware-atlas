@@ -401,12 +401,14 @@ def upstream_queue(observed):
         return []
     gone = [f"- [ ] `{p}`: {tag} is no longer on GitHub; set `removed_upstream`." for p, row in sorted(observed["projects"].items()) for tag in row["gone_releases"]]
     facts = [f"- [ ] `{node_id}`: {why}" for node_id, why in sorted(observed["facts"].items())]
-    away = [f"- [ ] `{r}` did not answer; it may be renamed, private or deleted." for r, row in sorted(observed["repos"].items()) if not row["reachable"]]
+    away = [f"- [ ] `{r}` did not answer; it may be renamed, private or deleted." for r, row in sorted(observed["repos"].items()) if not row["reachable"] and row.get("listing") != "gone"]
+    back = [f"- [ ] `{r}` is public again; set its `listing` to `listed` and review its project." for r, row in sorted(observed["repos"].items())
+            if row["reachable"] and row.get("listing") == "gone"]
     shared = [f"- [ ] `{r}`: files with firmware names in {'the repository' if row['firmware_files'] else 'its downloads'}; check its `screening`."
               for r, row in sorted(observed["repos"].items()) if (row["firmware_files"] or row["firmware_downloads"]) and not row.get("screened")]
     lines = []
     for title, items in (("Recorded releases that are gone", gone), ("Reference entries to read again", facts),
-                         ("Repositories that did not answer", away), ("Repositories holding firmware files", shared)):
+                         ("Repositories that did not answer", away), ("Repositories that are back", back), ("Repositories holding firmware files", shared)):
         if items:
             lines += ["", f"## {title}", "", *items]
     return lines

@@ -4,7 +4,7 @@
 
 23 mods. The 2:1 aspect mod is gone, and Custom Modes in video covers C1 to C4.
 
-No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/blob/9c3461c361c2990b44d234386024d29240b60f0e/builder/mods.json`.
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/9c3461c361c2990b44d234386024d29240b60f0e/builder/mods.json)**
 
 **Kind:** github file. **Locator:** builder/mods.json, with the commits since mod-builder-1.32.
 

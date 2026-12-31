@@ -78,6 +78,22 @@ Latest: v0.3.0-alpha1 (pre-release), 22 Dec 2026
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="OM-D E-M1 Mark III" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Color Profile for 12 colours</li><li>Highlight and Shadow per picture mode</li><li>Digital Teleconverter 1x, 2x and 3x</li><li>Menu highlight colour and overlay transparency</li><li>Panorama 65:24</li><li>Focus stacking with any lens</li></ul><p>and 24 more</p></div></div>
+
+[E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md){ .card-title }
+
+Pick firmware mods for the E-M1 Mark III and build your own update file.
+
+For: OM-D E-M1 Mark III
+{ .card-cameras }
+
+Latest: mod-builder-1.42, 31 Dec 2026
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="OM-D E-M1" markdown="1">
 
 <div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Focus stacking with any lens</li><li>Higher 1080p bitrate</li><li>Assignable arrow buttons</li><li>Battery voltage over USB</li><li>Longer video</li><li>Battery percentage on the screen</li></ul><p>and 2 more</p></div></div>
@@ -834,20 +850,6 @@ No release yet
 Clean HDMI video from the OM-D E-M10 Mark III.
 
 For: OM-D E-M10 Mark III
-{ .card-cameras }
-
-No release yet
-{ .card-meta }
-
-</div>
-
-<div class="project-card" data-filter-item data-camera="OM-D E-M1 Mark III" markdown="1">
-
-[E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md){ .card-title }
-
-A firmware mod builder for the E-M1 Mark III, no longer available.
-
-For: OM-D E-M1 Mark III
 { .card-cameras }
 
 No release yet

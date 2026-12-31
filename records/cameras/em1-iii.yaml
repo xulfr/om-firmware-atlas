@@ -3,12 +3,12 @@ records:
 - type: camera
   id: camera.em1-iii
   title: Olympus OM-D E-M1 Mark III
-  summary: 'E139: db firmware lists features for it, checked in simulation only, and an open toolkit is in progress. The older E-M1 Mark III Mod Builder
-    is no longer public.'
+  summary: 'E139: a Mac and Windows mod builder for firmware 1.6, with camera reports from its author. db firmware lists features
+    checked in simulation only, and an open toolkit is in progress.'
   source_refs:
   - source.em1m3.builder
   topics: []
-  last_reviewed: '2026-12-28'
+  last_reviewed: '2026-12-31'
   aliases:
   - E-M1 III
   - E-M1 Mark III

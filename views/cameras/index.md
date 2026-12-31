@@ -237,9 +237,9 @@ E125: ten everyday menu and button changes for firmware 3.7, tested on a camera 
 E139
 { .model-code }
 
-E139: db firmware lists features for it, checked in simulation only, and an open toolkit is in progress. The older E-M1 Mark III Mod Builder is no longer public.
+E139: a Mac and Windows mod builder for firmware 1.6, with camera reports from its author. db firmware lists features checked in simulation only, and an open toolkit is in progress.
 
-3 mods or ports, 2 with a release
+3 mods or ports, 3 with a release
 { .card-meta }
 
 </div>
@@ -756,6 +756,18 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 
 <div class="release-item" markdown="1">
 
+**OM-D E-M1 Mark III**
+{ .release-model }
+
+[E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) · [mod-builder-1.42](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.42) · 31 Dec 2026
+{ .release-head }
+
+Color Profile gains luminance for 12 colours beside saturation. The custom button cycles saturation, luminance and off.
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **OM-D E-M1**
 { .release-model }
 
@@ -811,18 +823,6 @@ Firmware for the Konica Minolta DiMAGE Z2, which is not an Olympus camera.
 { .release-head }
 
 Use the camera as a webcam on a Mac over the USB cable.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-D E-M1, PEN-F**
-{ .release-model }
-
-[E-M1 Capture (omcap)](../projects/omcap.md) · [v0.12.1](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.1) · 29 Dec 2026
-{ .release-head }
-
-Time-lapse movies in Full HD or 4K that keep the shape of the pictures.
 
 </div>
 

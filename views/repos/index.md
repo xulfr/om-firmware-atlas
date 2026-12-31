@@ -37,7 +37,7 @@ The GitHub repositories behind the Atlas. A listing is not an endorsement or a r
 | [CoralHymn/em10-fw-zh](https://github.com/CoralHymn/em10-fw-zh) | [em10brew](../projects/em10-fw.md) | GPL-3.0 |
 | [CoralHymn/EM10-OpenFW](https://github.com/CoralHymn/EM10-OpenFW) | [EM10-OpenFW](../projects/em10-openfw.md) | Apache-2.0 |
 | [Cribug2022/open-em1m3](https://github.com/Cribug2022/open-em1m3) | [open-em1m3](../projects/open-em1m3.md) | MIT |
-| dfeldt91-blip/E-M1-Miii (no longer on GitHub) | [E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) | None stated |
+| [dfeldt91-blip/E-M1-Miii](https://github.com/dfeldt91-blip/E-M1-Miii) | [E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) | None stated |
 | [dferreiramarques/filmpen](https://github.com/dferreiramarques/filmpen) | [FilmPen](../projects/filmpen.md) | MIT |
 | [dpolarov/olympus-view-and-delete](https://github.com/dpolarov/olympus-view-and-delete) | [Camera WiFi Manager](../projects/camera-wifi-manager.md) | None stated |
 | [drojilla/oly_fw_snap_focus](https://github.com/drojilla/oly_fw_snap_focus) | [PEN-F Snap Focus](../projects/pen-f-snap-focus.md) | Apache-2.0 |

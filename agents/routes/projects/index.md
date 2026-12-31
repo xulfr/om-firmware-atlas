@@ -33,7 +33,7 @@ Open only the matching route.
 | [E-M1 Mark II feature ports](em1-ii-feature-ports.md) | Stacking with any lens, no recording limit and Pro Capture L with any lens, moved to E-M1 Mark II 3.7 and never tried on a camera. |
 | [em1II-final-mod](em1-ii-final-mod.md) | Ten menu, button and movie changes for the E-M1 Mark II on 3.7, applied to your own copy of the official file. |
 | [E-M1 Mark II firmware hack](em1-ii-firmware-hack.md) | em1II-final-mod with a red frame while recording, for the E-M1 Mark II on 3.7, plus two experiments based on EM12 Firmware. |
-| [E-M1 Mark III Mod Builder](em1-iii-mod-builder.md) | A Mac and Windows app that built modified firmware for the E-M1 Mark III. Its repository is no longer public. |
+| [E-M1 Mark III Mod Builder](em1-iii-mod-builder.md) | Mac and Windows app that builds a modified firmware file for the E-M1 Mark III from 24 mods, on stock firmware 1.6. |
 | [em10brew](em10-fw.md) | SD card plugins, an emulator, a compiler and firmware notes for the original E-M10 on 1.4. |
 | [E-M10 Mark III battery icon fix](em10-iii-battery-icon.md) | Hides the full-battery icon on the E-M10 Mark III on 1.2, for clean video over HDMI. |
 | [E-M10 Mark I documentation](em10-mk1-docs.md) | Firmware and interface documentation for the original E-M10 on 1.4, with large symbol maps. |

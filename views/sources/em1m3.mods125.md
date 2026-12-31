@@ -4,7 +4,7 @@
 
 The 21 mods at mod-builder-1.25 (2026-12-04), built from the work after 1.24, with the Custom Modes in video fix for C1–C3 and its commit message; the Art Filter stage editor and second long-press are marked not camera-tested. The tag is on the branch backup-before-revert-1.24, not on main.
 
-No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/blob/66e4af86d319aa3fede413bcb3b008b12dda7c61/builder/mods.json`.
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/66e4af86d319aa3fede413bcb3b008b12dda7c61/builder/mods.json)**
 
 **Kind:** github file. **Locator:** builder/mods.json at mod-builder-1.25 (cmode_video, art_stage_editor, second_longpress) and the tagged commit's message.
 

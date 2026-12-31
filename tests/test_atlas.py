@@ -8,6 +8,7 @@ import sys
 import tempfile
 import unittest
 import urllib.error
+from unittest import mock
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -591,6 +592,19 @@ class AtlasTests(unittest.TestCase):
         queue = update_queue(dict(checked_on="2026-12-29", sources=[], projects=[], upstream=observed))
         self.assertIn("`repo.b-new`", queue)
         self.assertNotIn("`repo.a-known`", queue)
+
+    def test_a_repository_that_was_gone_is_still_looked_for_and_queued_when_it_returns(self):
+        import atlas_observe
+        repos = [dict(self.catalogue.records["repo.necrostaz-omkit"], id=f"repo.{name}", listing=name, project_ids=[]) for name in ("gone", "declined")]
+        catalogue = mock.Mock(of_type=lambda kind: repos if kind == "repo" else [])
+        now = dict(reachable=True, firmware_files=[], firmware_downloads=[])
+        with tempfile.TemporaryDirectory() as directory, mock.patch.object(atlas_observe, "observe_repo", return_value=(now, {}, {})):
+            seen = atlas_observe.observe(catalogue, directory, directory, None)["repos"]
+        self.assertEqual(list(seen), ["repo.gone"])
+        observed = dict(projects={}, facts={}, sources={}, repos=seen)
+        self.assertIn("`repo.gone` is public again", update_queue(dict(checked_on="2026-12-31", sources=[], projects=[], upstream=observed)))
+        seen["repo.gone"]["reachable"] = False
+        self.assertNotIn("repo.gone", update_queue(dict(checked_on="2026-12-31", sources=[], projects=[], upstream=observed)))
 
     def test_links_are_built_from_repository_source_and_section(self):
         records = self.catalogue.records
