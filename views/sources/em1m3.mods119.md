@@ -4,7 +4,7 @@
 
 Monochrome II, the author’s camera report for its profile and labels, and the Shade effect mitigation awaiting a camera retest.
 
-No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/blob/ba87b5f4358b6ee518cf133676d69698db6ef83e/builder/mods.json`.
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/ba87b5f4358b6ee518cf133676d69698db6ef83e/builder/mods.json)**
 
 **Kind:** github file. **Locator:** builder/mods.json at mod-builder-1.19, mono_slots.
 

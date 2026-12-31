@@ -4,7 +4,7 @@
 
 The author asked on 2026-11-20 that the Atlas record the project as inactive but open to continue, functional, with one known preview issue. Historical: the README of 2026-11-21 says the project continues.
 
-No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii`.
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii)**
 
 **Kind:** web page. **Locator:** Statement from the author to the Atlas maintainer, 2026-11-20, asking for this note to be published.
 

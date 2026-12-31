@@ -4,7 +4,7 @@
 
 The patch tool's notes on the linear Sharpness hook, including the HDR early-out path that made the first version restart the camera.
 
-No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/blob/64ebb28d23e4d5aa11d3350774aa9c76a137fea0/tools/patch_sharp_off.py`.
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/64ebb28d23e4d5aa11d3350774aa9c76a137fea0/tools/patch_sharp_off.py)**
 
 **Kind:** github file. **Locator:** tools/patch_sharp_off.py: module docstring.
 

@@ -13,7 +13,7 @@ Open only the matching route.
 | [Olympus E-500](e500.md) | E035: a 2005 Four Thirds SLR, with long exposure brackets for firmware 1.3 that its author uses on one camera. |
 | [Olympus OM-D E-M1](em1.md) | E109: the original 2013 E-M1, with computer control on stock firmware, small optional patches and Panasonic Dual I.S. support for 4.6. |
 | [Olympus OM-D E-M1 Mark II](em1-ii.md) | E125: ten everyday menu and button changes for firmware 3.7, tested on a camera by their author. |
-| [Olympus OM-D E-M1 Mark III](em1-iii.md) | E139: db firmware lists features for it, checked in simulation only, and an open toolkit is in progress. The older E-M1 Mark III Mod Builder is no longer public. |
+| [Olympus OM-D E-M1 Mark III](em1-iii.md) | E139: a Mac and Windows mod builder for firmware 1.6, with camera reports from its author. db firmware lists features checked in simulation only, and an open toolkit is in progress. |
 | [Olympus OM-D E-M10 (Mark I)](em10.md) | E113 (2014): one mod built for firmware 1.4 and field-tested on one owner body; distinct from the E-M10 Mark II and Mark IV. |
 | [Olympus OM-D E-M10 Mark II](em10-ii.md) | E120: a card-loaded plugin project for firmware 1.4, tested by its maintainer on one body, and a partial build in its fork fovea; distinct from the E-M10 Mark I and Mark IV. |
 | [Olympus OM-D E-M10 Mark III](em10-iii.md) | E130: one small display change for firmware 1.2 that cleans up HDMI video, tested on a camera by its author. |

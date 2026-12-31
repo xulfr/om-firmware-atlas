@@ -81,8 +81,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/em1-iii.yaml": {
-      "approx_tokens": 147,
-      "bytes": 587,
+      "approx_tokens": 152,
+      "bytes": 607,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/em1.yaml": {
@@ -761,8 +761,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/em1-iii-mod-builder.yaml": {
-      "approx_tokens": 525,
-      "bytes": 2097,
+      "approx_tokens": 3931,
+      "bytes": 15724,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/em10-fw.yaml": {
@@ -1251,8 +1251,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/releases/em1-iii-mod-builder.yaml": {
-      "approx_tokens": 2018,
-      "bytes": 8071,
+      "approx_tokens": 2685,
+      "bytes": 10740,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/releases/em10-fw.yaml": {
@@ -1561,8 +1561,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/em1-iii-mod-builder.yaml": {
-      "approx_tokens": 2817,
-      "bytes": 11266,
+      "approx_tokens": 3434,
+      "bytes": 13735,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/em10-fw.yaml": {

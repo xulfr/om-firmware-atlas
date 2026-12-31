@@ -355,7 +355,7 @@ records:
 - type: repo
   id: repo.dfeldt91-blip-e-m1-miii
   full_name: dfeldt91-blip/E-M1-Miii
-  listing: gone
+  listing: listed
   project_ids:
   - project.em1-iii-mod-builder
   licences: []

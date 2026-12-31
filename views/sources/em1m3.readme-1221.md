@@ -4,7 +4,7 @@
 
 What the app includes and the unfinished HSL profile. It still offers a 2:1 aspect, which the 1.38 mod list does not have.
 
-No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/blob/93f39dcd74cc836d614153a524b71cf9905d1fab/README.md`.
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/93f39dcd74cc836d614153a524b71cf9905d1fab/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 

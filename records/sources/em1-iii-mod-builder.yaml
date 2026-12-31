@@ -2,16 +2,15 @@ schema_version: 1
 records:
 - type: source
   id: source.em1m3.readme
-  title: E-M1 III repository status note
-  summary: The README of 2026-12-23 says the project is on hold again. The author reports that the PEN-F colour profiles
-    work on the camera, but the wheel graphic does not, so there is no view of which colour is being changed.
+  title: E-M1 III README
+  summary: What the app includes at mod-builder-1.42, two known faults of the Color Profile editor, and the monochrome
+    profile planned next. It still offers a 2:1 aspect, which the 1.42 mod list does not have.
   source_kind: github-file
   repo_id: repo.dfeldt91-blip-e-m1-miii
   path: README.md
-  commit: 7dbc7d6c67827a67fe28e86ff48fc2bb8b529fe6
-  last_reviewed: '2026-12-24'
+  commit: 2eb640d9edb936c2f3f4d69cd3fc3e0abbbad3af
+  last_reviewed: '2026-12-31'
   reuse_note: Linked and summarised; upstream material retains its own terms.
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.builder
   title: E-M1 III mod builder guide
@@ -19,10 +18,8 @@ records:
   source_kind: github-file
   repo_id: repo.dfeldt91-blip-e-m1-miii
   path: builder/README.md
-  commit: 01cfa048d7cae0e748669e55293f48ccf0eed9d4
-  last_reviewed: '2026-12-23'
-  last_checked: '2026-12-13'
-  removed_upstream: '2026-12-27'
+  commit: cdd7ab791eb6f7d698bd82587854cadf8e4e886a
+  last_reviewed: '2026-12-31'
 - type: source
   id: source.em1m3.mods
   title: E-M1 III mod pack
@@ -37,7 +34,6 @@ records:
   locator: 'builder/mods.json: firmware and each mod''s title, description and camera fields'
   last_reviewed: '2026-12-05'
   reuse_note: Summarised metadata only; no edit lists, code or firmware imported.
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.findings
   title: E-M1 III firmware findings
@@ -49,23 +45,19 @@ records:
   commit: 01cfa048d7cae0e748669e55293f48ccf0eed9d4
   locator: 'docs/FINDINGS.md: Multiple Exposure frames'
   last_reviewed: '2026-12-23'
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.releases
   title: E-M1 III Mod Builder releases
-  summary: Mac and Windows builder releases through mod-builder-1.38 (2026-12-20). Tags mod-builder-1.29, 1.30, 1.33, 1.34
-    and 1.36 have no published release.
+  summary: Mac and Windows builder releases through mod-builder-1.42 (2026-12-31). Releases up to 1.26 no longer
+    offer their downloads. Tags mod-builder-1.29, 1.30, 1.33, 1.34 and 1.36 have no published release.
   source_kind: github-release
   repo_id: repo.dfeldt91-blip-e-m1-miii
-  newest_tag: mod-builder-1.38
-  locator: Release listing read from the daily check of 2026-12-26. Listing read on the release page through mod-builder-1.32
-    on 2026-12-13
-  published_on: '2026-12-20'
-  last_reviewed: '2026-12-13'
-  last_checked: '2026-12-26'
-  content_sha256: 1ebb26ac7c28dd099f315fd60a0c01d248050a71192a68dd78cbec401d4f488f
+  newest_tag: mod-builder-1.42
+  locator: Release downloads checked per tag on 2026-12-31; GitHub offers 1.42 as the latest release. The release page
+    itself could not be read
+  published_on: '2026-12-31'
+  last_reviewed: '2026-12-31'
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.author-note
   title: Author's note on project status
@@ -78,7 +70,6 @@ records:
   last_reviewed: '2026-11-20'
   publication: authorised-summary
   reuse_note: Summarised at the author's request; no other private material published.
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.release119
   title: E-M1 III Mod Builder mod-builder-1.19
@@ -106,7 +97,6 @@ records:
   last_reviewed: '2026-11-22'
   last_checked: '2026-12-26'
   reuse_note: Summarised metadata only.
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.sharp-off
   title: E-M1 III linear Sharpness patch tool
@@ -119,7 +109,6 @@ records:
   locator: 'tools/patch_sharp_off.py: module docstring'
   last_reviewed: '2026-11-25'
   reuse_note: Docstring summarised; no patch code imported.
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.mods124
   title: E-M1 III mod pack at builder 1.24
@@ -134,7 +123,6 @@ records:
   published_on: '2026-11-28'
   last_reviewed: '2026-12-02'
   reuse_note: Summarised metadata only.
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.mods125
   title: E-M1 III mod pack at builder 1.25
@@ -151,7 +139,6 @@ records:
   published_on: '2026-12-04'
   last_reviewed: '2026-12-05'
   reuse_note: Summarised metadata only.
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.mods126
   title: E-M1 III mod pack at builder 1.26
@@ -166,7 +153,6 @@ records:
   published_on: '2026-12-04'
   last_reviewed: '2026-12-05'
   reuse_note: Summarised metadata only.
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.release132
   title: E-M1 III Mod Builder 1.32 release notes
@@ -177,7 +163,6 @@ records:
   tag: mod-builder-1.32
   published_on: '2026-12-10'
   last_reviewed: '2026-12-13'
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.release131
   title: E-M1 III Mod Builder 1.31 release notes
@@ -188,7 +173,6 @@ records:
   tag: mod-builder-1.31
   published_on: '2026-12-08'
   last_reviewed: '2026-12-13'
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.release128
   title: E-M1 III Mod Builder 1.28 release notes
@@ -198,7 +182,6 @@ records:
   tag: mod-builder-1.28
   published_on: '2026-12-07'
   last_reviewed: '2026-12-13'
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.release127
   title: E-M1 III Mod Builder 1.27 release notes
@@ -209,7 +192,6 @@ records:
   tag: mod-builder-1.27
   published_on: '2026-12-06'
   last_reviewed: '2026-12-13'
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.mods135
   title: E-M1 III mod list at 1.35
@@ -224,7 +206,6 @@ records:
   last_reviewed: '2026-12-23'
   reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
     in this review.
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.mods138
   title: E-M1 III mod list at 1.38
@@ -239,7 +220,6 @@ records:
   last_reviewed: '2026-12-23'
   reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
     in this review.
-  removed_upstream: '2026-12-27'
 - type: source
   id: source.em1m3.readme-1221
   title: E-M1 III README, 2026-12-21
@@ -251,4 +231,67 @@ records:
   commit: 93f39dcd74cc836d614153a524b71cf9905d1fab
   tracked_ref: 93f39dcd74cc836d614153a524b71cf9905d1fab
   last_reviewed: '2026-12-23'
-  removed_upstream: '2026-12-27'
+- type: source
+  id: source.em1m3.mods139
+  title: E-M1 III mod list at 1.39
+  summary: 25 mods, adding Color Profile 1 to 3 with saturation for 12 colours. The author's note says editing works on the camera but opening the editor still restarts it in some cases.
+  source_kind: github-file
+  repo_id: repo.dfeldt91-blip-e-m1-miii
+  path: builder/mods.json
+  commit: 207dbe191868600d805a5afa08228c3fb02851db
+  tracked_ref: mod-builder-1.39
+  locator: builder/mods.json (color_profile), with the commits since the release before
+  published_on: '2026-12-28'
+  last_reviewed: '2026-12-31'
+  reuse_note: Summarised metadata only; the GitHub release page was not read in this review.
+- type: source
+  id: source.em1m3.mods140
+  title: E-M1 III mod list at 1.40
+  summary: 25 mods. Color Profile is rebuilt on the i-Enhance picture mode with its editor on a custom button; checked in OM-Emu, not on a camera.
+  source_kind: github-file
+  repo_id: repo.dfeldt91-blip-e-m1-miii
+  path: builder/mods.json
+  commit: 639a9b97d75d9d2499aac33ea337eba2552c1853
+  tracked_ref: mod-builder-1.40
+  locator: builder/mods.json (color_profile), with the commits since the release before
+  published_on: '2026-12-31'
+  last_reviewed: '2026-12-31'
+  reuse_note: Summarised metadata only; the GitHub release page was not read in this review.
+- type: source
+  id: source.em1m3.mods141
+  title: E-M1 III mod list at 1.41
+  summary: 24 mods. Picture Mode on a custom button is removed and the Color Profile labels are corrected; checked in OM-Emu, not on a camera.
+  source_kind: github-file
+  repo_id: repo.dfeldt91-blip-e-m1-miii
+  path: builder/mods.json
+  commit: 91f12142630626dd94cbad586dab26a361d83146
+  tracked_ref: mod-builder-1.41
+  locator: builder/mods.json (color_profile), with the commits since the release before
+  published_on: '2026-12-31'
+  last_reviewed: '2026-12-31'
+  reuse_note: Summarised metadata only; the GitHub release page was not read in this review.
+- type: source
+  id: source.em1m3.mods142
+  title: E-M1 III mod list at 1.42
+  summary: 24 mods. Color Profile gains luminance for 12 colours; the author reports it camera-tested on 2026-12-31.
+  source_kind: github-file
+  repo_id: repo.dfeldt91-blip-e-m1-miii
+  path: builder/mods.json
+  commit: cdd7ab791eb6f7d698bd82587854cadf8e4e886a
+  tracked_ref: mod-builder-1.42
+  locator: builder/mods.json (color_profile), with the commits since the release before
+  published_on: '2026-12-31'
+  last_reviewed: '2026-12-31'
+  reuse_note: Summarised metadata only; the GitHub release page was not read in this review.
+- type: source
+  id: source.em1m3.readme-1223
+  title: E-M1 III README, 2026-12-23
+  summary: The README of 2026-12-23 says the project is on hold again. The author reports that the PEN-F colour profiles
+    work on the camera, but the wheel graphic does not, so there is no view of which colour is being changed.
+  source_kind: github-file
+  repo_id: repo.dfeldt91-blip-e-m1-miii
+  path: README.md
+  commit: 7dbc7d6c67827a67fe28e86ff48fc2bb8b529fe6
+  tracked_ref: 7dbc7d6c67827a67fe28e86ff48fc2bb8b529fe6
+  last_reviewed: '2026-12-24'
+  reuse_note: Linked and summarised; upstream material retains its own terms.

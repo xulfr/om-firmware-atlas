@@ -146,7 +146,7 @@ Every day at 06:17 UTC, GitHub runs the Atlas workflow on a schedule.
 
 **What it does automatically:**
 
-- Runs `python scripts/atlas.py observe`. For every repository in `records/repos/` it reads the Git history without checking out or running any code, and notes the newest commit, tags, releases with the names of their attachments, and files that look like camera firmware. It keeps the day a tag was first seen or found gone.
+- Runs `python scripts/atlas.py observe`. For every repository in `records/repos/` it reads the Git history without checking out or running any code, and notes the newest commit, tags, releases with the names of their attachments, and files that look like camera firmware. It keeps the day a tag was first seen or found gone. Repositories recorded as `gone` are looked for too, and one that is public again goes on the update queue.
 - Compares every cited file with the same path today, then checks whether the sections and addresses that reference entries rely on are still there. Entries that need a person to read them again are listed one by one.
 - Saves all that on the `upstream-data` branch, which holds observations only. Its history shows what upstream looked like on any day.
 - Runs `python scripts/atlas.py freshness --fetch` for what Git does not show: issue threads, release text and other web pages. Each source gets one state, for example:

@@ -4,7 +4,7 @@
 
 Menu and Super Control Panel highlight colour from an RGB picker, and live-view overlay transparency at 25, 50 or 75 %; the notes show an emulator screenshot.
 
-No longer available upstream (checked 27 Dec 2026). The original address was `https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.31`.
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.31)**
 
 **Kind:** github release. **Locator:** release notes.
 

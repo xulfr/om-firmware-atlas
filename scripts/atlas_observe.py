@@ -177,7 +177,8 @@ def observe(catalogue, out, folder, fetcher, today=None, workers=6):
     today = (today or dt.datetime.now(dt.timezone.utc).date()).isoformat()
     out = Path(out)
     (out / "repos").mkdir(parents=True, exist_ok=True)
-    followed = [row for row in catalogue.of_type("repo") if row["listing"] in ("listed", "candidate")]
+    # A repository recorded as gone is still looked for, so that one that comes back is noticed.
+    followed = [row for row in catalogue.of_type("repo") if row["listing"] in ("listed", "candidate", "gone")]
 
     def visit(repo):
         path = out / "repos" / f"{slug(repo['id'])}.json"

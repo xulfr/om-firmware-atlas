@@ -295,18 +295,23 @@ Everything the Atlas cites, at the version it read.
 | [E-M1 III Mod Builder 1.28 release notes](../sources/em1m3.release128.md) | dfeldt91-blip/E-M1-Miii | 13 Dec 2026 |
 | [E-M1 III Mod Builder 1.31 release notes](../sources/em1m3.release131.md) | dfeldt91-blip/E-M1-Miii | 13 Dec 2026 |
 | [E-M1 III Mod Builder 1.32 release notes](../sources/em1m3.release132.md) | dfeldt91-blip/E-M1-Miii | 13 Dec 2026 |
-| [E-M1 III mod builder guide](../sources/em1m3.builder.md) | dfeldt91-blip/E-M1-Miii | 13 Dec 2026 |
+| [E-M1 III mod builder guide](../sources/em1m3.builder.md) | dfeldt91-blip/E-M1-Miii | 31 Dec 2026 |
 | [E-M1 III Mod Builder mod-builder-1.19](../sources/em1m3.release119.md) | dfeldt91-blip/E-M1-Miii | 22 Nov 2026 |
-| [E-M1 III Mod Builder releases](../sources/em1m3.releases.md) | dfeldt91-blip/E-M1-Miii | 26 Dec 2026 |
+| [E-M1 III Mod Builder releases](../sources/em1m3.releases.md) | dfeldt91-blip/E-M1-Miii | 31 Dec 2026 |
 | [E-M1 III mod list at 1.35](../sources/em1m3.mods135.md) | dfeldt91-blip/E-M1-Miii | 23 Dec 2026 |
 | [E-M1 III mod list at 1.38](../sources/em1m3.mods138.md) | dfeldt91-blip/E-M1-Miii | 23 Dec 2026 |
+| [E-M1 III mod list at 1.39](../sources/em1m3.mods139.md) | dfeldt91-blip/E-M1-Miii | 31 Dec 2026 |
+| [E-M1 III mod list at 1.40](../sources/em1m3.mods140.md) | dfeldt91-blip/E-M1-Miii | 31 Dec 2026 |
+| [E-M1 III mod list at 1.41](../sources/em1m3.mods141.md) | dfeldt91-blip/E-M1-Miii | 31 Dec 2026 |
+| [E-M1 III mod list at 1.42](../sources/em1m3.mods142.md) | dfeldt91-blip/E-M1-Miii | 31 Dec 2026 |
 | [E-M1 III mod pack](../sources/em1m3.mods.md) | dfeldt91-blip/E-M1-Miii | 5 Dec 2026 |
 | [E-M1 III mod pack at builder 1.19](../sources/em1m3.mods119.md) | dfeldt91-blip/E-M1-Miii | 26 Dec 2026 |
 | [E-M1 III mod pack at builder 1.24](../sources/em1m3.mods124.md) | dfeldt91-blip/E-M1-Miii | 2 Dec 2026 |
 | [E-M1 III mod pack at builder 1.25](../sources/em1m3.mods125.md) | dfeldt91-blip/E-M1-Miii | 5 Dec 2026 |
 | [E-M1 III mod pack at builder 1.26](../sources/em1m3.mods126.md) | dfeldt91-blip/E-M1-Miii | 5 Dec 2026 |
+| [E-M1 III README](../sources/em1m3.readme.md) | dfeldt91-blip/E-M1-Miii | 31 Dec 2026 |
 | [E-M1 III README, 2026-12-21](../sources/em1m3.readme-1221.md) | dfeldt91-blip/E-M1-Miii | 23 Dec 2026 |
-| [E-M1 III repository status note](../sources/em1m3.readme.md) | dfeldt91-blip/E-M1-Miii | 24 Dec 2026 |
+| [E-M1 III README, 2026-12-23](../sources/em1m3.readme-1223.md) | dfeldt91-blip/E-M1-Miii | 24 Dec 2026 |
 | [FilmPen overview and install](../sources/filmpen.readme.md) | dferreiramarques/filmpen | 26 Dec 2026 |
 | [Camera WiFi Manager overview](../sources/camera-wifi-manager.readme.md) | dpolarov/olympus-view-and-delete | 24 Dec 2026 |
 | [Snap Focus status](../sources/pen-f-snap-focus.status.md) | drojilla/oly_fw_snap_focus | 28 Dec 2026 |
