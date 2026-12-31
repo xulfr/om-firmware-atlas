@@ -19,7 +19,7 @@ from atlas_generate import generated_diff, render
 from atlas_markup import latest_release, newer_test_version, release_limit
 from atlas_pages import camera_updates, spotlight
 from atlas_research import news, open_questions, venues
-from atlas import freshness, inspect_remote, review_notice, update_queue, upstream_notice
+from atlas import QUEUE_PROMPT, freshness, inspect_remote, review_notice, update_queue, upstream_notice
 from atlas_core import reference_status
 
 
@@ -592,6 +592,20 @@ class AtlasTests(unittest.TestCase):
         queue = update_queue(dict(checked_on="2026-12-29", sources=[], projects=[], upstream=observed))
         self.assertIn("`repo.b-new`", queue)
         self.assertNotIn("`repo.a-known`", queue)
+
+    def test_queue_prompt_stands_alone_and_covers_every_section(self):
+        row = dict(reachable=True, firmware_files=0, firmware_downloads=0)
+        observed = dict(projects={"project.x": dict(gone_releases=["v1"])}, facts={"reference.x": "moved"}, sources={}, repos={
+            "repo.away": dict(row, reachable=False), "repo.back": dict(row, listing="gone"), "repo.shared": dict(row, firmware_files=1)})
+        queue = update_queue(dict(checked_on="2026-12-31", projects=[], upstream=observed,
+                                  sources=[dict(id="source.x", url="https://example.org", state="check-failed", review_due=False)]))
+        sections = [line[3:].split(" (")[0] for line in queue.split("```text")[0].splitlines() if line.startswith("## ")]
+        self.assertEqual(sections.pop(), "Hand this to an agent")
+        self.assertEqual(len(sections), 9)
+        for section in sections:
+            self.assertIn(f"\n- {section}: ", QUEUE_PROMPT)
+        self.assertIn("https://github.com/xulfr/om-firmware-atlas/issues?", QUEUE_PROMPT)
+        self.assertIn("label%3Aatlas-update-queue", QUEUE_PROMPT)
 
     def test_a_repository_that_was_gone_is_still_looked_for_and_queued_when_it_returns(self):
         import atlas_observe

@@ -363,11 +363,25 @@ def upstream_notice(catalogue, row, observed):
     return "\n\n" + "\n>\n".join(lines) + "\n" if lines else ""
 
 
+# Copied out of the issue on its own, so it links to the queue by label: the issue number changes when one is closed.
+# It must cover every section `update_queue` can write; a test compares the two.
 QUEUE_PROMPT = """Read AGENTS.md and follow agents/start.md in xulfr/om-firmware-atlas, using the freshness job.
-Work through this update queue: for each new release, read its notes and add it to records/releases/ for the project
-(and features, if it adds or changes one), and never leave out a final release because a newer test version exists; for each changed source, review it and update the records it supports.
-Keep claims attributed and scoped, regenerate, run the checks, tests and build, and open one focused PR.
-Do not approve or merge it."""
+Work through the open Atlas update queue issue, which the daily check refreshes:
+https://github.com/xulfr/om-firmware-atlas/issues?q=is%3Aissue+is%3Aopen+label%3Aatlas-update-queue
+If you cannot open it, agents/workflows/review-freshness.md says how to produce the same list yourself.
+Handle every section it has; empty ones say "None." or are left out:
+- New releases to add: read the notes and add each release to records/releases/ for its project, and to the project's features
+  if it adds or changes one. Never leave out a final release because a newer test version exists.
+- Changed sources to review: read what changed and update the records the source supports.
+- Recorded releases that are gone: confirm it, then set removed_upstream on the release and keep it as history.
+- Reference entries to read again: check each entry against its source, then correct it or its link.
+- Repositories that did not answer: find out whether each was renamed, made private or deleted, and update its record.
+- Repositories that are back: set listing to listed and review the project again.
+- Repositories holding firmware files: check what is there and update the repository's screening.
+- Reviews due: read the source again and check the facts it supports. A working link alone does not renew a review date.
+- Checks that failed: try each source another way. If it still cannot be read, leave its record and dates alone.
+Keep claims attributed and scoped, regenerate, run the checks, tests and build, and open one focused PR
+that lists anything you could not settle. Do not approve or merge it."""
 
 
 def update_queue(report):
