@@ -354,3 +354,24 @@ records:
   commit: ba19bb27c380c0d2adffe61dc94763c706bdd018
   last_reviewed: '2026-12-29'
   tracked_ref: ba19bb27c380c0d2adffe61dc94763c706bdd018
+- type: source
+  id: source.epm2.guide-film-looks
+  title: EPM2Mod film simulation guide (v2026.12.29)
+  summary: The EPM2Mod film simulation guide as of v2026.12.29 explains how to load film simulations into the camera's ART
+    entries and lists all 47 simulations included in the release.
+  source_kind: github-file
+  repo_id: repo.cfu288-epm2mod
+  path: docs/guide/film-looks.md
+  commit: 51d863fc8df4d6280e7772d57fb5a394d685842e
+  tracked_ref: v2026.12.29
+  last_reviewed: '2026-12-31'
+- type: source
+  id: source.epm2.test-report-webcam-19
+  title: EPM2Mod webcam-19 test report
+  summary: EPM2Mod's own test report for the webcam-19 build records emulator and camera results, the SHA-256 hash of each
+    tested file, and a list of untested items.
+  source_kind: github-file
+  repo_id: repo.cfu288-epm2mod
+  path: docs/test-reports/webcam-19.md
+  commit: 3c5de3214433f6efe1e7f93fdc956d196cc8c533
+  last_reviewed: '2026-12-31'

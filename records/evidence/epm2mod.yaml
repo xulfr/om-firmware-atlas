@@ -180,3 +180,49 @@ records:
     is the build as tested.
   - One owner; not reproduced by the Atlas.
   assumptions: []
+- type: evidence
+  id: evidence.epm2-webcam-19
+  title: EPM2Mod webcam-19 camera tests on Olympus PEN E-PM2
+  summary: On 29 December 2026, the owner reported that the webcam-19 build for the Olympus PEN E-PM2 passed all camera tests
+    required for a release. The v2026.12.29 final release is built from webcam-19.
+  source_refs:
+  - source.epm2.test-report-webcam-19
+  - source.epm2.camera-log-webcam-19
+  topics:
+  - colour
+  - capture
+  last_reviewed: '2026-12-31'
+  camera_id: camera.epm2
+  firmware_id: firmware.epm2-1600
+  project_id: project.epm2mod
+  mod_build: webcam-19
+  method: physical-camera
+  provenance: maintainer-summary
+  identity_level: reported-hash
+  package_sha256: 3e3cace66dc64ccf1a2d32322f492d6f3fa18545da5a08fd76806287bd063703
+  expected_package_sha256: 3e3cace66dc64ccf1a2d32322f492d6f3fa18545da5a08fd76806287bd063703
+  outcome: reported-pass
+  quality: complete
+  reported_on: '2026-12-29'
+  tested_on: '2026-12-29'
+  procedure: The standard firmware file was written to the Olympus PEN E-PM2 over USB, and a check confirmed that no camera
+    setting had changed. The project's test suite executed the camera tests and evaluated each result. Menus, buttons and
+    settings were mostly tested in the project's emulator rather than on the camera itself.
+  coverage:
+  - The report records 38 passed camera tests covering film simulations, focus peaking, interval shooting, the level gauge,
+    Light Box, lowest shutter speed, Mysets, ART BKT, snap focus, spot metering, tethering, the webcam, and the screen and
+    card over USB.
+  - The separate Disable IBIS package (SHA-256 b692b7e9a2d8b7fc6d8e7f1998f5cfdb5fdbd6189970d1c2a5646215b2adfe1d) is reported
+    as passing the same 38 camera tests on the same day.
+  limitations:
+  - No camera test is recorded for the released v2026.12.29 file itself (SHA-256 8305c653873c343c291d5325f303f8ebf47b66f74de700effa57a580f43a3f13),
+    which the release notes describe as the tested build with the release date shown on the Firmware screen, giving it a different
+    SHA-256.
+  - The Light Box test result for the standard file is carried over from the previous webcam-18 build, which the project accepts
+    because nothing used by Light Box had changed.
+  - Two camera tests initially failed and later passed after fixes to the test suite and the Mac program, without any changes
+    to the firmware.
+  - Two card-over-USB tests failed once on 28 December 2026 for an unknown reason, and have passed in every run since.
+  - 'Two tests are listed as not run: webcam streaming for an hour or longer, and the USB update test.'
+  - The results come from a single owner and have not been reproduced by the Atlas.
+  assumptions: []
