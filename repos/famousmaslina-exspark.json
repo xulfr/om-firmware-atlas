@@ -5,11 +5,33 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "FamousMaslina/EXSpark",
- "head": "cb6b1e56c3cd2a6709a0f342d5cfe6c302d43d29",
+ "head": "c0a5d4a07d314f0521aa9f6a539510d2a1195444",
  "head_date": "2026-12-30",
- "observed_on": "2026-12-30",
+ "observed_on": "2026-12-31",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-30",
+   "files": [
+    {
+     "digest": "sha256:b9964a22d59fdbac9dc0527517d62547e2797c8658210d14aa625369d57ab433",
+     "name": "CORE.BIN",
+     "size": 63196
+    },
+    {
+     "digest": "sha256:f4f940d36f3fd0ae3bbbc4493a6147b57e0e699427ad9049295969bb3c04aa5b",
+     "name": "EXSpark-Z2-V1.1-Core-V1.5.zip",
+     "size": 847203
+    },
+    {
+     "digest": "sha256:a893e69f501c283d35010ee1cf311353af51fed984e9e150ffdaec2b8a9ad177",
+     "name": "FIRMWARE.BIN",
+     "size": 1994808
+    }
+   ],
+   "prerelease": false,
+   "tag": "z2-fw-v1.1"
+  },
   {
    "date": "2026-12-29",
    "files": [
@@ -518,6 +540,12 @@
  "repo_id": "repo.famousmaslina-exspark",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "c0a5d4a07d314f0521aa9f6a539510d2a1195444",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "name": "z2-fw-v1.1"
+  },
   {
    "commit": "20c99b9d4fbd43c99e248b04e4eb122356f3aed9",
    "date": "2026-12-30",

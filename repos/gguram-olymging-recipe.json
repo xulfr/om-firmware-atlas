@@ -5,18 +5,66 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "gguram/Olymging_Recipe",
- "head": "73fc1a2396279117ce72ffd29e4975317100bdd9",
- "head_date": "2026-12-30",
- "observed_on": "2026-12-30",
+ "head": "5cb2db075ae0bf1b12c681ecbe727750c0eb9f1a",
+ "head_date": "2026-12-31",
+ "observed_on": "2026-12-31",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-31",
+   "files": [
+    {
+     "digest": "sha256:220cc806ef4e4e272e65e4048b6648aad0ad05c512fb52f23ca2dd8832f2dac9",
+     "name": "Olymging_Recipe_1.5.2.zip",
+     "size": 3886138
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.5.2"
+  },
   {
    "date": "2026-12-30",
    "files": [
     {
-     "digest": "sha256:bd63697482729e9f17ce7ea73717903ea6425b0f26d8bb8a70a3471c5a21df45",
+     "digest": "sha256:141b0bc5184431bcbc09d52db02ce533bb3f4acbd7fda331818d6949c6994007",
+     "name": "Olymging_Recipe_1.5.1.zip",
+     "size": 3884229
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.5.1"
+  },
+  {
+   "date": "2026-12-30",
+   "files": [
+    {
+     "digest": "sha256:e1680214d35c0b5050cac18c7686c650275738c809f42cd1006cc0e3242a1d8e",
+     "name": "Olymging_Recipe_1.5.0.zip",
+     "size": 3875585
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.5.0"
+  },
+  {
+   "date": "2026-12-30",
+   "files": [
+    {
+     "digest": "sha256:79cc3e7424c6195d8e52a0ba633f3a2a40836e34171021f7cdd9551383261e89",
+     "name": "Olymging_Recipe_1.4.1.zip",
+     "size": 3869496
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.4.1"
+  },
+  {
+   "date": "2026-12-30",
+   "files": [
+    {
+     "digest": "sha256:937059eb65077f232e2b2ac2ba37e2f11910c4ed1a7603464baf89c03feeeaf2",
      "name": "Olymging_Recipe_1.4.zip",
-     "size": 3783333
+     "size": 3912573
     }
    ],
    "prerelease": false,
@@ -64,7 +112,31 @@
  "schema_version": 1,
  "tags": [
   {
-   "commit": "73fc1a2396279117ce72ffd29e4975317100bdd9",
+   "commit": "5cb2db075ae0bf1b12c681ecbe727750c0eb9f1a",
+   "date": "2026-12-31",
+   "first_seen": "2026-12-31",
+   "name": "v1.5.2"
+  },
+  {
+   "commit": "50a0892ee6586c746aa0c3ef81c25dbd1788e9f9",
+   "date": "2026-12-31",
+   "first_seen": "2026-12-31",
+   "name": "v1.5.1"
+  },
+  {
+   "commit": "0f1882084320720d0dce124c95fd7db19e17263d",
+   "date": "2026-12-31",
+   "first_seen": "2026-12-31",
+   "name": "v1.5.0"
+  },
+  {
+   "commit": "59c66dc5b0bcc5eddc5e270d42e6558ae2e5a2f7",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "name": "v1.4.1"
+  },
+  {
+   "commit": "8fea2d0a85dade6c24cb05ed937e5e8d46a4a2ab",
    "date": "2026-12-30",
    "first_seen": "2026-12-30",
    "name": "v1.4"

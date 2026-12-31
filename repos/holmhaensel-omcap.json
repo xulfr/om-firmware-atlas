@@ -3,6 +3,7 @@
   "claude/project-thread-5xgj2x",
   "claude/project-thread-6lb5le",
   "claude/project-thread-9l3a51",
+  "claude/project-thread-aly3il",
   "claude/project-thread-bguhgo",
   "claude/project-thread-dk4zz0",
   "claude/project-thread-e3uraj",
@@ -15,7 +16,7 @@
  "full_name": "HolmHaensel/omcap",
  "head": "a2554b9210502f8ac811fdc60f21f12c96908957",
  "head_date": "2026-12-30",
- "observed_on": "2026-12-30",
+ "observed_on": "2026-12-31",
  "reachable": true,
  "releases": [
   {

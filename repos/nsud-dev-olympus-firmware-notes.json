@@ -1,13 +1,14 @@
 {
  "branches": [
+  "docs-round-48",
   "main"
  ],
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "nsud-dev/olympus-firmware-notes",
- "head": "83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645",
- "head_date": "2026-12-25",
- "observed_on": "2026-12-30",
+ "head": "bea6572c8309ecda92218fd942624afa92b2ee37",
+ "head_date": "2026-12-30",
+ "observed_on": "2026-12-31",
  "reachable": true,
  "releases": [],
  "releases_read": true,

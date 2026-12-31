@@ -5,11 +5,33 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "SengokuCola/Nostalgia-OM",
- "head": "8ca4f8fd5d1c4d9b8bf6ff8217676509b5bc8083",
- "head_date": "2026-12-14",
- "observed_on": "2026-12-30",
+ "head": "9c0cec02fe1ec9c9737545df7baab1885e0dad39",
+ "head_date": "2026-12-31",
+ "observed_on": "2026-12-31",
  "reachable": true,
  "releases": [
+  {
+   "date": "2026-12-31",
+   "files": [
+    {
+     "digest": "sha256:9c0cf503bd7bb1f600170f83e32b895afa27ebb85b8246642a9b4d633ffe600c",
+     "name": "SHA256SUMS",
+     "size": 198
+    },
+    {
+     "digest": "sha256:e912b8bd43edc12e5381e8408a4592561f6c08152e868b1369c09b03e3e3c683",
+     "name": "Spectra-v0.9.0-macOS-Universal.zip",
+     "size": 164543976
+    },
+    {
+     "digest": "sha256:6a38a4d9a45879a8fadb09763fa916b92e393b56890594a95567b33cc688063a",
+     "name": "Spectra-v0.9.0-Windows-x64.exe",
+     "size": 87205888
+    }
+   ],
+   "prerelease": false,
+   "tag": "v0.9.0"
+  },
   {
    "date": "2026-12-14",
    "files": [
@@ -172,6 +194,12 @@
  "repo_id": "repo.sengokucola-nostalgia-om",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "9c0cec02fe1ec9c9737545df7baab1885e0dad39",
+   "date": "2026-12-31",
+   "first_seen": "2026-12-31",
+   "name": "v0.9.0"
+  },
   {
    "commit": "f11368ccab19086572b019701da4db9d14cbae21",
    "date": "2026-12-14",
