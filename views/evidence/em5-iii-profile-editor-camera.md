@@ -22,17 +22,18 @@ Test builds flashed from the SD card, one change at a time; each run checked the
 
 - Profile entries and slot survive power-off.
 - Colour and mono wheels drawn; labels, hold-OK reset and the colour box follow the edits.
-- Colour and mono edits seen in live view and in photos.
+- Saturation, mono filter and level edits seen in live view and in photos.
 - Per-slot sharpness and contrast from the Super Control Panel; side-bar rows and sliders work.
 - Highlight & Shadow and Midtone edit each profile's own tone curve (PEN-F style); live view and photos follow it, and the curve rows show the live histogram.
 
 ## Limits and assumptions
 
 - One camera, one owner; a series of test builds, not one package.
+- The effect of the hue and lightness controls on a picture was not checked, and the first free tone curve made no difference to live view.
 - Playback RAW edit still uses the shared curve for profile shots.
 
 ## Sources and record
 
 - [Color and Monochrome Profile on the E-M5 III](../sources/em5n.profiles.md)
 
-[Canonical record](../../records/evidence/em5-iii-profile-editor.yaml) · Last reviewed 21 Nov 2026.
+[Canonical record](../../records/evidence/em5-iii-profile-editor.yaml) · Last reviewed 31 Dec 2026.

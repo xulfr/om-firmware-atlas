@@ -7,12 +7,14 @@ records:
     and E-M5 Mark II, with test versions for four more cameras.
   source_refs:
   - source.olymging-recipe.readme
+  - source.olymging-recipe.releases
+  - source.olymging-recipe.em10-ii
   topics:
   - colour
   - capture
   - patching
   - tooling
-  last_reviewed: '2026-12-29'
+  last_reviewed: '2026-12-31'
   url: https://github.com/gguram/Olymging_Recipe
   kind: mod
   camera_ids:
@@ -28,26 +30,29 @@ records:
   - project.caduceus-em1-ii
   - project.em12-firmware
   - project.caduceus-em5-ii
-  status_summary: The E-M1 Mark II and E-M5 Mark II are the supported cameras and were tested on real ones. Test versions
-    exist for the E-M5 Mark III, the original E-M1 and the original E-M5, which ran in an emulator only, and for the E-M10
-    Mark II, where only an earlier build was tried on a camera.
+  status_summary: Version 1.5.2 (2026-12-31) is the current release. One download covers all six cameras, and the tool marks
+    each build as confirmed on a real camera or as a test build. Only the E-M1 Mark II and E-M5 Mark II have confirmed builds.
+    The builds for the E-M5 Mark III, the original E-M1 and the original E-M5 ran in an emulator only. On the E-M10 Mark
+    II only an earlier build was tried on a camera.
   install_guides:
   - camera_id: camera.em1-ii
     firmware_id: firmware.em1-ii-3700
     url: https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation
     effort: some-setup
-    needs: A computer with Python installed, a charged battery and an SD card. A window then builds the files; it can fetch
-      the official firmware for you.
+    needs: A computer with Python installed, a charged battery and an SD card. You download the official firmware file yourself.
+      A window then checks it and builds the files. Choose the Confirmed build.
     going_back: The tool also saves the official file in a restore folder. Copy it to the card and update the same way.
-    checked_on: '2026-12-29'
+    checked_on: '2026-12-31'
+    going_back_url: https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#restoring-stock-firmware
   - camera_id: camera.em5-ii
     firmware_id: firmware.em5-ii-4100
     url: https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation
     effort: some-setup
-    needs: A computer with Python installed, a charged battery and an SD card. A window then builds the files; it can fetch
-      the official firmware for you.
+    needs: A computer with Python installed, a charged battery and an SD card. You download the official firmware file yourself.
+      A window then checks it and builds the files. Choose the Confirmed build.
     going_back: The tool also saves the official file in a restore folder. Copy it to the card and update the same way.
-    checked_on: '2026-12-29'
+    checked_on: '2026-12-31'
+    going_back_url: https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#restoring-stock-firmware
   tagline: Use Nikon recipes and Lightroom presets inside an Olympus camera.
   description:
   - A converter on your computer turns Nikon Picture Control files and Lightroom presets into recipes. You load them from
@@ -60,16 +65,17 @@ records:
     url: https://github.com/gguram
   camera_notes:
   - camera_id: camera.em10-ii
-    note: A test version. Its current build has not been checked on a camera, so no install guide is linked here.
+    note: Test versions. Neither current build has been checked on a camera, so no install guide is linked here. The project
+      has a report that exposure changes do not show in the viewfinder while a recipe is on.
   - camera_id: camera.em1
-    note: A test version that ran in an emulator only. The project says to install it only if you accept that the camera
-      may no longer start, so no install guide is linked here.
+    note: Test versions that ran in an emulator only. Going back to stock is not checked on a camera either. The project
+      says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
   - camera_id: camera.em5
-    note: A test version that ran in an emulator only. The project says to install it only if you accept that the camera
-      may no longer start, so no install guide is linked here.
+    note: A test version that ran in an emulator only. Going back to stock is not checked on a camera either. The project
+      says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
   - camera_id: camera.em5-iii
-    note: A test version that ran in an emulator only. The project says to install it only if you accept that the camera
-      may no longer start, so no install guide is linked here.
+    note: A test version that ran in an emulator only. Going back to stock is not checked on a camera either. The project
+      says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
   features:
   - name: Recipes from Nikon and Lightroom files
     summary: Converted on your computer, then chosen from the Picture Mode list.
@@ -109,14 +115,15 @@ records:
     - controls
     source_ref: source.olymging-recipe.readme
   - name: E-M10 Mark II test version
-    summary: Recipes, grain and ratings, not yet checked on a camera in the current build.
+    summary: Recipes, grain and ratings. A second test build adds the hybrid shutter, recipes kept in Mysets and an XMP
+      file beside each RAW. Neither is checked on a camera.
     camera_ids:
     - camera.em10-ii
     status: testing
     themes:
     - film-looks
     - grain-and-glow
-    source_ref: source.olymging-recipe.readme
+    source_ref: source.olymging-recipe.em10-ii
   - name: Hybrid shutter
     summary: Picks the electronic first curtain, mechanical or electronic shutter from the shutter speed, up to 1/32000.
       Off by default.
@@ -137,7 +144,8 @@ records:
     - grain-and-glow
     source_ref: source.olymging-recipe.readme
   - name: Original E-M1 test version
-    summary: Recipes, grain and ratings, not yet run on a camera.
+    summary: Recipes, grain, ratings and an XMP file beside each RAW. A second test build adds a midtone setting to Highlight
+      and Shadow. Neither has run on a camera.
     camera_ids:
     - camera.em1
     status: testing
@@ -146,10 +154,20 @@ records:
     - grain-and-glow
     source_ref: source.olymging-recipe.readme
   - name: Original E-M5 test version
-    summary: Up to 20 colour recipes, without grain or ratings, not yet run on a camera.
+    summary: Up to 20 colour recipes, which can be kept in Mysets, and an XMP file beside each RAW. No grain or ratings.
+      Not yet run on a camera.
     camera_ids:
     - camera.em5
     status: testing
     themes:
     - film-looks
+    source_ref: source.olymging-recipe.readme
+  - name: Longer video and focus stacking with any lens
+    summary: Removes the video recording limit and the lens check for focus stacking.
+    camera_ids:
+    - camera.em1-ii
+    status: released
+    themes:
+    - video
+    - focus-stacking
     source_ref: source.olymging-recipe.readme

@@ -4,14 +4,14 @@
 
 The USB hardware and the devices the camera can appear as on a computer.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/hardware/usb.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/bea6572c8309ecda92218fd942624afa92b2ee37/docs/hardware/usb.md)**
 
 **Kind:** github file. **Locator:** docs/hardware/usb.md.
 
-**Revision / release:** `83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `bea6572c8309ecda92218fd942624afa92b2ee37`. **Retrieved:** 2026-12-31. **Last source check:** 2026-12-31.
 
 **Publication:** public. Written by the notes' author; CC BY 4.0 per the repo licence.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Last reviewed 31 Dec 2026.

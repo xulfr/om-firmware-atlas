@@ -10,9 +10,11 @@ records:
   camera_ids:
   - camera.em1-ii
   highlights:
-  - A test build. Its changes are not described in the repository, and the Atlas could not read the release page.
-  warning: A test version, only for the E-M1 Mark II. The README still names 1.6.0 as the current version and 1.5.2 as the
-    one to go back to.
+  - 32 looks from the SD card, in four groups of eight, instead of eight.
+  - A smaller distance scale for manual focus that no longer stays on the screen in playback.
+  warning: A test version, only for the E-M1 Mark II. The project checked it on a computer only, not on a camera. Handheld
+    Live ND still blurs. If you go back to an earlier test build, put your saved copy of E125CFG.IDX back on the card. 1.6.0
+    is the current release, and the README names 1.5.2 as the one to go back to.
   source_ref: source.em12-firmware.readme
 - type: release
   id: release.em12-firmware.v1.6.0

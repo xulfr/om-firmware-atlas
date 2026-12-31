@@ -12,7 +12,7 @@ records:
   - colour
   - display
   - patching
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-31'
   url: https://github.com/myxro/Olympus-E-PL8-firmware-modifying
   kind: mod
   camera_ids:
@@ -28,10 +28,11 @@ records:
     url: https://github.com/myxro/Olympus-E-PL8-firmware-modifying/blob/main/README.md#install
     effort: some-setup
     needs: A computer with Python installed, a charged battery and an SD card. You must already have the official firmware
-      file, then you run one command.
+      file, then you run one command. When the orange light blinks fast, the update is done. Switch
+      the camera off and on yourself.
     going_back: Copy the official file to the card and update the same way. Keep a card with it ready before you start.
     going_back_url: https://github.com/myxro/Olympus-E-PL8-firmware-modifying/blob/main/README.md#recovery
-    checked_on: '2026-12-23'
+    checked_on: '2026-12-31'
   tagline: Film looks and film-style effects in place of the PEN E-PL8's Art Filters.
   description:
   - Each Art Filter slot becomes a plain film look with its own name and icon, based on Fujifilm film simulations and Kodak

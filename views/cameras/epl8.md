@@ -68,7 +68,7 @@ No release is published, so you build this yourself.
 
 <div class="install-facts" markdown="1">
 
-- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You must already have the official firmware file, then you run one command.
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You must already have the official firmware file, then you run one command. When the orange light blinks fast, the update is done. Switch the camera off and on yourself.
 - **Going back to stock.** Copy the official file to the card and update the same way. Keep a card with it ready before you start. [Steps for going back](https://github.com/myxro/Olympus-E-PL8-firmware-modifying/blob/main/README.md#recovery)
 
 </div>

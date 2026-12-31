@@ -23,9 +23,9 @@ Drawn by the Atlas from the project's feature list. Not a screenshot.
 
 ## About
 
-Eleven small patches to om-emu, the emulator by the om-emu contributors. They ship as git diff files with an apply script and om-emu's MIT notice. There is no fork. Four patches add drawing, such as the 32-bit layer the vector GPU draws into and a still picture under the overlays. Seven add optional checks that are off by default.
+Thirteen small patches to om-emu, the emulator by the om-emu contributors. They ship as git diff files with an apply script and om-emu's MIT notice. There is no fork. Four patches add drawing, such as the 32-bit layer the vector GPU draws into and a still picture under the overlays. Most of the others add optional checks that are off by default.
 
-Each check was added after a real failure on a camera. It had to fail the broken image and pass both the fixed image and the stock firmware. Eight of the eleven patches are not tied to one camera body. The two that start the second and third processor cores carry E-M5 III addresses, and the kernel-check patch names one E-M5 III address.
+Three checks have each failed a build that also failed on the camera, and passed its repair. They cover code that runs before its section is ready, writes into the program, and serial messages with no address. The cache, heap and kernel checks have not caught a camera failure yet. Most patches are not tied to one camera body. The two that start the second and third processor cores carry E-M5 III addresses, and the kernel-check patch names one E-M5 III address.
 
 ## Cameras
 
@@ -82,7 +82,7 @@ Blocking calls made from interrupt context, and a serial bus tap that fails a me
 **Second and third processor cores** <span class="pill pill-released">Available</span>
 { .feature-head #feature-second-and-third-processor-cores }
 
-Starts CPU 1 and CPU 2 natively beside the main core.
+Starts CPU 1 or CPU 2 natively beside the main core, one at a time.
 
 [OM-D E-M5 Mark III](../cameras/em5-iii.md)
 { .card-meta }
@@ -93,7 +93,7 @@ Starts CPU 1 and CPU 2 natively beside the main core.
 
 ## Status and open questions { #research-notes }
 
-Plain patch files for a fixed om-emu commit. Offered here until om-emu takes them upstream. Tested on E-M5 III 1.7, and briefly on OM-5 1.2 and OM-5 II 1.1 block 0.
+Plain patch files for one om-emu version of 2026-11-19; they may not apply to a newer one. Offered here until om-emu takes them upstream. Tested on E-M5 III 1.7, and briefly on OM-5 1.2 and OM-5 II 1.1 block 0.
 
 ## Related work
 
@@ -104,4 +104,4 @@ Plain patch files for a fixed om-emu commit. Offered here until om-emu takes the
 - [om-emu additions](../sources/em5n.om-emu-additions.md)
 - [om-emu patch set README](../sources/em5n.om-emu-patches-readme.md)
 
-[Canonical record](../../records/projects/om-emu-additions.yaml) · Last reviewed 24 Nov 2026.
+[Canonical record](../../records/projects/om-emu-additions.yaml) · Last reviewed 31 Dec 2026.

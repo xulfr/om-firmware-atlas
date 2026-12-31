@@ -4,14 +4,14 @@
 
 Changes in each firmware and core version.
 
-**[Open original source](https://github.com/FamousMaslina/EXSpark/blob/cb6b1e56c3cd2a6709a0f342d5cfe6c302d43d29/CHANGELOG.md)**
+**[Open original source](https://github.com/FamousMaslina/EXSpark/blob/c0a5d4a07d314f0521aa9f6a539510d2a1195444/CHANGELOG.md)**
 
 **Kind:** github file. **Locator:** CHANGELOG.md.
 
-**Revision / release:** `cb6b1e56c3cd2a6709a0f342d5cfe6c302d43d29`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
+**Revision / release:** `c0a5d4a07d314f0521aa9f6a539510d2a1195444`. **Retrieved:** 2026-12-31. **Last source check:** 2026-12-31.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/exspark.yaml) · Last reviewed 29 Dec 2026.
+[Canonical record](../../records/sources/exspark.yaml) · Last reviewed 31 Dec 2026.

@@ -4,14 +4,14 @@
 
 How a setting gets from a menu row to the saved settings, and how native rows were added.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/guides/settings-and-menus.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/bea6572c8309ecda92218fd942624afa92b2ee37/docs/guides/settings-and-menus.md)**
 
 **Kind:** github file. **Locator:** docs/guides/settings-and-menus.md.
 
-**Revision / release:** `0a5472fbd546ac69480eff6fd57a3f2babc8eed7`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `bea6572c8309ecda92218fd942624afa92b2ee37`. **Retrieved:** 2026-12-31. **Last source check:** 2026-12-31.
 
 **Publication:** public. Written by the notes' author; CC BY 4.0 per the repo licence.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes.yaml) · Last reviewed 13 Dec 2026.
+[Canonical record](../../records/sources/em5-iii-notes.yaml) · Last reviewed 31 Dec 2026.

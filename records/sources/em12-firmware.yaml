@@ -3,12 +3,12 @@ records:
 - type: source
   id: source.em12-firmware.readme
   title: EM12 Firmware overview and install
-  summary: Versions, features, camera test results and install steps.
+  summary: Versions up to the 1.6.1-alpha test build, features, camera test results and install steps.
   source_kind: github-file
   repo_id: repo.jinl1874-em12-firmware
   path: README.md
-  commit: e0477dae7985faa4dd91e48459f852f1866e7900
-  last_reviewed: '2026-12-26'
+  commit: 116499549b0614df3595000c7797490be8d1184c
+  last_reviewed: '2026-12-31'
 - type: source
   id: source.em12-firmware.v152
   title: EM12 Firmware 1.5.2 notes

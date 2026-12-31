@@ -19,10 +19,10 @@ The call is at 0x608442e6 on the OM-5 Mark II 1.1 and 0x61206a60 on the E-M5 III
 
 - **Static analysis** ([Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)): Read in both firmware files; the notes refuse the call in their mod checker. OMKit reports a camera reset during a test on CPU 1, which the notes have not reproduced. Source: [Gotchas](../sources/em5n.gotchas.md).
 
-**[Full detail upstream](https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/reference/gotchas.md)**
+**[Full detail upstream](https://github.com/nsud-dev/olympus-firmware-notes/blob/bea6572c8309ecda92218fd942624afa92b2ee37/docs/reference/gotchas.md)**
 
 ## Sources and record
 
 - [Gotchas](../sources/em5n.gotchas.md)
 
-[Canonical record](../../records/reference/hazards-sections.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/reference/hazards-sections.yaml) · Last reviewed 31 Dec 2026.

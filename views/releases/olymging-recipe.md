@@ -2,7 +2,104 @@
 
 # Olymging Recipe: releases
 
-3 releases, newest first. [Back to the project](../projects/olymging-recipe.md).
+9 releases, newest first. [Back to the project](../projects/olymging-recipe.md).
+
+<div class="release-item" markdown="1">
+
+**[Olymging Recipe 1.5.2](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.2)** · 31 Dec 2026
+{ .release-head }
+
+- A new test build for the original E-M1 stops one case where the Highlight and Shadow window closed by itself. This is not confirmed on a camera.
+- The other builds are unchanged, so there is no need to install them again.
+
+Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras. If the window still closes on the E-M1, take a picture right away; a log file is then left on the card.
+{ .release-warning }
+
+OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.2) · OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.2) · OM-D E-M10 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.2) · OM-D E-M5 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.2) · OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.2) · OM-D E-M5: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.2)
+{ .release-scope }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[Olymging Recipe 1.5.1](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.1)** · 30 Dec 2026
+{ .release-head }
+
+- A new test build for the original E-M5: manage recipes on the camera, keep them in Mysets, and save an XMP file beside each RAW.
+- It fixes recipes that stayed on after a reset. It ran in an emulator only.
+
+Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras. In the E-M1 test build with the midtone setting, INFO closes the window.
+{ .release-warning }
+
+OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.1) · OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.1) · OM-D E-M10 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.1) · OM-D E-M5 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.1) · OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.1) · OM-D E-M5: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.1)
+{ .release-scope }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[Olymging Recipe 1.5.0](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.0)** · 30 Dec 2026
+{ .release-head }
+
+- Each camera now has its own firmware version number. The hs3 build for the E-M1 Mark II is now called 1.2.0.
+- The firmware itself is unchanged, so there is no need to install it again.
+
+Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras.
+{ .release-warning }
+
+OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.0) · OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.0) · OM-D E-M10 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.0) · OM-D E-M5 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.0) · OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.0) · OM-D E-M5: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.0)
+{ .release-scope }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[Olymging Recipe 1.4.1](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.4.1)** · 30 Dec 2026
+{ .release-head }
+
+- Tidier midtone setting in the E-M1 test build.
+- A separate guide for each camera.
+
+Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras.
+{ .release-warning }
+
+OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.4.1) · OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.4.1) · OM-D E-M10 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.4.1) · OM-D E-M5 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.4.1) · OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.4.1) · OM-D E-M5: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.4.1)
+{ .release-scope }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[Olymging Recipe 1.4](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.4)** · 30 Dec 2026
+{ .release-head }
+
+- The tool now asks you to choose between Confirmed and Test build.
+- A test build for the original E-M1 with a midtone setting.
+- The tool opens in English.
+
+Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras.
+{ .release-warning }
+
+OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.4) · OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.4) · OM-D E-M10 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.4) · OM-D E-M5 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.4) · OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.4) · OM-D E-M5: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.4)
+{ .release-scope }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[Olymging Recipe 1.3](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.3)** · 30 Dec 2026
+{ .release-head }
+
+- One download now covers every camera. Test builds for the E-M5 Mark III, the original E-M1 and the original E-M5 are new.
+- The tool no longer downloads the official firmware. You get the file yourself and load it.
+
+Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras.
+{ .release-warning }
+
+OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.3) · OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.3) · OM-D E-M10 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.3) · OM-D E-M5 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.3) · OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.3) · OM-D E-M5: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.3)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

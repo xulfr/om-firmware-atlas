@@ -25,9 +25,9 @@ Build-scoped capability assertions; follow evidence IDs only as needed.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em5-iii-features.yaml](../../../records/capabilities/em5-iii/em5-iii-features.yaml) | Capabilities | 7,200 | ~1,800 |
-| [em5-iii-profile-editor.yaml](../../../records/capabilities/em5-iii/em5-iii-profile-editor.yaml) | Capabilities | 1,676 | ~419 |
-| [em5-iii-saved-settings.yaml](../../../records/capabilities/em5-iii/em5-iii-saved-settings.yaml) | Capabilities | 1,461 | ~366 |
+| [em5-iii-features.yaml](../../../records/capabilities/em5-iii/em5-iii-features.yaml) | Capabilities | 7,420 | ~1,855 |
+| [em5-iii-profile-editor.yaml](../../../records/capabilities/em5-iii/em5-iii-profile-editor.yaml) | Capabilities | 2,009 | ~503 |
+| [em5-iii-saved-settings.yaml](../../../records/capabilities/em5-iii/em5-iii-saved-settings.yaml) | Capabilities | 1,474 | ~369 |
 
 Compact technical reference for this camera: [reference shard](../reference/em5-iii.md).
 

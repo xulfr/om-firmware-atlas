@@ -12,7 +12,7 @@ Control the original E-M1 from your computer, with no firmware change.
 
 </div>
 
-**Type:** tool · **Cameras:** [OM-D E-M1](#for-em1), [PEN-F](#for-pen-f), [OM-D E-M1 Mark II](#for-em1-ii) · **Latest release:** [v0.12.1](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.1), 29 Dec 2026 · **Maintained by** [HolmHaensel](https://github.com/HolmHaensel)
+**Type:** tool · **Cameras:** [OM-D E-M1](#for-em1), [PEN-F](#for-pen-f), [OM-D E-M1 Mark II](#for-em1-ii) · **Latest release:** [v0.12.3](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.3), 30 Dec 2026 · **Maintained by** [HolmHaensel](https://github.com/HolmHaensel)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Remote control with live view</li><li>Shoot without a card</li><li>Star focus aid</li><li>Webcam output</li><li>E-M1 Mark II support</li><li>Panorama guide</li></ul><p>and 1 more</p></div></div>
@@ -37,7 +37,7 @@ It never writes firmware. The separate em1-fwmod patches add a few extras, such 
 **For this camera:** A tool; it does not change the camera. Covers this camera for: 6 features, including Remote control with live view, Shoot without a card and Star focus aid.
 { .card-for }
 
-**Get it:** [v0.12.1](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.1), 29 Dec 2026. See the release notes for this model.
+**Get it:** [v0.12.3](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.3), 30 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/em1.md) · [Research and tests](../cameras/em1.md#research)
@@ -51,7 +51,7 @@ It never writes firmware. The separate em1-fwmod patches add a few extras, such 
 **For this camera:** Made for the original E-M1. The README says one user runs it with a PEN-F.
 { .card-for }
 
-**Get it:** [v0.12.1](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.1), 29 Dec 2026. See the release notes for this model.
+**Get it:** [v0.12.3](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.3), 30 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/pen-f.md) · [Research and tests](../cameras/pen-f.md#research)
@@ -169,23 +169,22 @@ Joins a series into a Full HD or 4K movie on the computer.
 
 <div class="release-item" markdown="1">
 
-**[v0.12.1](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.1)** · 29 Dec 2026
+**[v0.12.3](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.3)** · 30 Dec 2026
 { .release-head }
 
-- Time-lapse movies in Full HD or 4K that keep the shape of the pictures.
-- The panorama guide finds the direction by itself and works over Wi-Fi too.
-- The camera clock sets itself over USB, and the app works from the keyboard.
+- Tighter limits on what a phone or another device on your network may change or fetch. Not tested with a camera yet.
+- The folder for copies can now be chosen only on the computer itself.
 
-OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.12.1) · PEN-F: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.12.1)
+OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.12.3) · PEN-F: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.12.3)
 { .release-scope }
 
 </div>
 
-[All 3 releases](../releases/omcap.md)
+[All 5 releases](../releases/omcap.md)
 
 ## Status and open questions { #research-notes }
 
-Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F. Windows had not been tried on a real PC. v0.12.1 (2026-12-29) is the newest tag.
+Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F. Windows had not been tried on a real PC. v0.12.3 (2026-12-30) is the current release. Its security change and the noise reduction fix in 0.12.2 are marked as not tested with a camera yet.
 
 ## Related work
 
@@ -198,5 +197,6 @@ Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F.
 - [omcap features](../sources/omcap.features.md)
 - [omcap on the E-M1 Mark II: Wi-Fi results](../sources/omcap.mk2.md)
 - [omcap fork with E-M1 Mark II support](../sources/omcap.mk2-readme.md)
+- [omcap changelog](../sources/omcap.changelog.md)
 
-[Canonical record](../../records/projects/omcap.yaml) · Last reviewed 29 Dec 2026.
+[Canonical record](../../records/projects/omcap.yaml) · Last reviewed 31 Dec 2026.

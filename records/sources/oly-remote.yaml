@@ -7,5 +7,5 @@ records:
   source_kind: github-file
   repo_id: repo.rigacciorg-oly-remote
   path: README.md
-  commit: ac1e8e5dd23e57beabb40d4aa675b4a0dbda5230
-  last_reviewed: '2026-12-29'
+  commit: caf25e7b379167d1c60aa9d4b74253f13692db6d
+  last_reviewed: '2026-12-31'

@@ -1,6 +1,168 @@
 schema_version: 1
 records:
 - type: release
+  id: release.olymging-recipe.v1.5.2
+  project_id: project.olymging-recipe
+  tag: v1.5.2
+  title: Olymging Recipe 1.5.2
+  date: '2026-12-31'
+  prerelease: false
+  camera_ids:
+  - camera.em1-ii
+  - camera.em5-ii
+  - camera.em10-ii
+  - camera.em5-iii
+  - camera.em1
+  - camera.em5
+  highlights:
+  - A new test build for the original E-M1 stops one case where the Highlight and Shadow window closed by itself. This is
+    not confirmed on a camera.
+  - The other builds are unchanged, so there is no need to install them again.
+  warning: Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras. If the window
+    still closes on the E-M1, take a picture right away; a log file is then left on the card.
+  source_ref: source.olymging-recipe.releases
+  installation:
+    camera.em1-ii:
+      firmware_id: firmware.em1-ii-3700
+      url: https://github.com/gguram/Olymging_Recipe/blob/5cb2db075ae0bf1b12c681ecbe727750c0eb9f1a/README_EN.md#installation
+    camera.em5-ii:
+      firmware_id: firmware.em5-ii-4100
+      url: https://github.com/gguram/Olymging_Recipe/blob/5cb2db075ae0bf1b12c681ecbe727750c0eb9f1a/README_EN.md#installation
+- type: release
+  id: release.olymging-recipe.v1.5.1
+  project_id: project.olymging-recipe
+  tag: v1.5.1
+  title: Olymging Recipe 1.5.1
+  date: '2026-12-30'
+  prerelease: false
+  camera_ids:
+  - camera.em1-ii
+  - camera.em5-ii
+  - camera.em10-ii
+  - camera.em5-iii
+  - camera.em1
+  - camera.em5
+  highlights:
+  - 'A new test build for the original E-M5: manage recipes on the camera, keep them in Mysets, and save an XMP file beside
+    each RAW.'
+  - It fixes recipes that stayed on after a reset. It ran in an emulator only.
+  warning: Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras. In the E-M1
+    test build with the midtone setting, INFO closes the window.
+  source_ref: source.olymging-recipe.releases
+  installation:
+    camera.em1-ii:
+      firmware_id: firmware.em1-ii-3700
+      url: https://github.com/gguram/Olymging_Recipe/blob/50a0892ee6586c746aa0c3ef81c25dbd1788e9f9/README_EN.md#installation
+    camera.em5-ii:
+      firmware_id: firmware.em5-ii-4100
+      url: https://github.com/gguram/Olymging_Recipe/blob/50a0892ee6586c746aa0c3ef81c25dbd1788e9f9/README_EN.md#installation
+- type: release
+  id: release.olymging-recipe.v1.5.0
+  project_id: project.olymging-recipe
+  tag: v1.5.0
+  title: Olymging Recipe 1.5.0
+  date: '2026-12-30'
+  prerelease: false
+  camera_ids:
+  - camera.em1-ii
+  - camera.em5-ii
+  - camera.em10-ii
+  - camera.em5-iii
+  - camera.em1
+  - camera.em5
+  highlights:
+  - Each camera now has its own firmware version number. The hs3 build for the E-M1 Mark II is now called 1.2.0.
+  - The firmware itself is unchanged, so there is no need to install it again.
+  warning: Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras.
+  source_ref: source.olymging-recipe.releases
+  installation:
+    camera.em1-ii:
+      firmware_id: firmware.em1-ii-3700
+      url: https://github.com/gguram/Olymging_Recipe/blob/0f1882084320720d0dce124c95fd7db19e17263d/README_EN.md#installation
+    camera.em5-ii:
+      firmware_id: firmware.em5-ii-4100
+      url: https://github.com/gguram/Olymging_Recipe/blob/0f1882084320720d0dce124c95fd7db19e17263d/README_EN.md#installation
+- type: release
+  id: release.olymging-recipe.v1.4.1
+  project_id: project.olymging-recipe
+  tag: v1.4.1
+  title: Olymging Recipe 1.4.1
+  date: '2026-12-30'
+  prerelease: false
+  camera_ids:
+  - camera.em1-ii
+  - camera.em5-ii
+  - camera.em10-ii
+  - camera.em5-iii
+  - camera.em1
+  - camera.em5
+  highlights:
+  - Tidier midtone setting in the E-M1 test build.
+  - A separate guide for each camera.
+  warning: Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras.
+  source_ref: source.olymging-recipe.releases
+  installation:
+    camera.em1-ii:
+      firmware_id: firmware.em1-ii-3700
+      url: https://github.com/gguram/Olymging_Recipe/blob/59c66dc5b0bcc5eddc5e270d42e6558ae2e5a2f7/README_EN.md#installation
+    camera.em5-ii:
+      firmware_id: firmware.em5-ii-4100
+      url: https://github.com/gguram/Olymging_Recipe/blob/59c66dc5b0bcc5eddc5e270d42e6558ae2e5a2f7/README_EN.md#installation
+- type: release
+  id: release.olymging-recipe.v1.4
+  project_id: project.olymging-recipe
+  tag: v1.4
+  title: Olymging Recipe 1.4
+  date: '2026-12-30'
+  prerelease: false
+  camera_ids:
+  - camera.em1-ii
+  - camera.em5-ii
+  - camera.em10-ii
+  - camera.em5-iii
+  - camera.em1
+  - camera.em5
+  highlights:
+  - The tool now asks you to choose between Confirmed and Test build.
+  - A test build for the original E-M1 with a midtone setting.
+  - The tool opens in English.
+  warning: Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras.
+  source_ref: source.olymging-recipe.releases
+  installation:
+    camera.em1-ii:
+      firmware_id: firmware.em1-ii-3700
+      url: https://github.com/gguram/Olymging_Recipe/blob/8fea2d0a85dade6c24cb05ed937e5e8d46a4a2ab/README_EN.md#installation
+    camera.em5-ii:
+      firmware_id: firmware.em5-ii-4100
+      url: https://github.com/gguram/Olymging_Recipe/blob/8fea2d0a85dade6c24cb05ed937e5e8d46a4a2ab/README_EN.md#installation
+- type: release
+  id: release.olymging-recipe.v1.3
+  project_id: project.olymging-recipe
+  tag: v1.3
+  title: Olymging Recipe 1.3
+  date: '2026-12-30'
+  prerelease: false
+  camera_ids:
+  - camera.em1-ii
+  - camera.em5-ii
+  - camera.em10-ii
+  - camera.em5-iii
+  - camera.em1
+  - camera.em5
+  highlights:
+  - One download now covers every camera. Test builds for the E-M5 Mark III, the original E-M1 and the original E-M5 are
+    new.
+  - The tool no longer downloads the official firmware. You get the file yourself and load it.
+  warning: Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras.
+  source_ref: source.olymging-recipe.releases
+  installation:
+    camera.em1-ii:
+      firmware_id: firmware.em1-ii-3700
+      url: https://github.com/gguram/Olymging_Recipe/blob/357d1e03593b43c2bca6d7a05ee56613c9af19af/README_EN.md#installation
+    camera.em5-ii:
+      firmware_id: firmware.em5-ii-4100
+      url: https://github.com/gguram/Olymging_Recipe/blob/357d1e03593b43c2bca6d7a05ee56613c9af19af/README_EN.md#installation
+- type: release
   id: release.olymging-recipe.hs3
   project_id: project.olymging-recipe
   tag: hs3

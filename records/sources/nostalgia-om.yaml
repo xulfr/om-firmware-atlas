@@ -3,12 +3,12 @@ records:
 - type: source
   id: source.nostalgia-om.readme
   title: Nostalgia-OM overview and install
-  summary: Supported cameras, physical films, shift modes, LookLab and install steps.
+  summary: Supported cameras, physical films, shift modes, AirDrop, the Spectra program and install steps, for v0.9.0.
   source_kind: github-file
   repo_id: repo.sengokucola-nostalgia-om
   path: README.md
-  commit: 8ca4f8fd5d1c4d9b8bf6ff8217676509b5bc8083
-  last_reviewed: '2026-12-23'
+  commit: 9c0cec02fe1ec9c9737545df7baab1885e0dad39
+  last_reviewed: '2026-12-31'
 - type: source
   id: source.nostalgia-om.ep1
   title: Nostalgia-OM on the PEN E-P1
@@ -16,8 +16,8 @@ records:
   source_kind: github-file
   repo_id: repo.sengokucola-nostalgia-om
   path: docs/EP1.md
-  commit: 8ca4f8fd5d1c4d9b8bf6ff8217676509b5bc8083
-  last_reviewed: '2026-12-23'
+  commit: 9c0cec02fe1ec9c9737545df7baab1885e0dad39
+  last_reviewed: '2026-12-31'
 - type: source
   id: source.nostalgia-om.om1
   title: Nostalgia-OM for the OM-1
@@ -27,3 +27,12 @@ records:
   path: docs/OM1.md
   commit: 1c0520b8d240e1fe95733ad24d9e9257ab709053
   last_reviewed: '2026-12-28'
+- type: source
+  id: source.nostalgia-om.changelog
+  title: Nostalgia-OM changelog
+  summary: Changes in 0.9.0 and earlier versions, with what still needs checking on a camera, in Chinese.
+  source_kind: github-file
+  repo_id: repo.sengokucola-nostalgia-om
+  path: CHANGELOG.md
+  commit: 9c0cec02fe1ec9c9737545df7baab1885e0dad39
+  last_reviewed: '2026-12-31'

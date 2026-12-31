@@ -15,7 +15,7 @@ records:
   - capture
   - display
   - patching
-  last_reviewed: '2026-12-29'
+  last_reviewed: '2026-12-31'
   url: https://github.com/jinl1874/em12-firmware
   kind: mod
   camera_ids:
@@ -26,9 +26,10 @@ records:
   - project.em1-iii-mod-builder
   - project.db-firmware
   - project.em1-ii-firmware-hack
-  status_summary: Version 1.6.0 (2026-12-22) is the current release; 1.6.1-alpha (2026-12-28) is a test version. The README
-    says the publisher did a first test on a camera and that it needs more testing with other bodies, lenses and cards.
-    It names 1.5.2 (2026-12-18), fully tested on a camera, as the version to go back to.
+  status_summary: Version 1.6.0 (2026-12-22) is the current release; 1.6.1-alpha (2026-12-28) is a test version that was
+    checked on a computer only, not on a camera. The README says the publisher did a first test on a camera and that it
+    needs more testing with other bodies, lenses and cards. It names 1.5.2 (2026-12-18), fully tested on a camera, as the
+    version to go back to.
   install_guides:
   - camera_id: camera.em1-ii
     firmware_id: firmware.em1-ii-3700
@@ -115,3 +116,14 @@ records:
     themes:
     - languages
     source_ref: source.em12-firmware.english
+  - name: 32 looks
+    summary: Looks from the SD card in four groups of eight, instead of eight in all. In the test version, not checked on
+      a camera.
+    camera_ids:
+    - camera.em1-ii
+    status: testing
+    themes:
+    - film-looks
+    - card-loaded
+    since: v1.6.1-alpha
+    source_ref: source.em12-firmware.readme

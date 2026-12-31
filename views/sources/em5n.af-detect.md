@@ -4,14 +4,14 @@
 
 Subject detection across bodies and why it needs OM-1-class hardware.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/af-detect.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/bea6572c8309ecda92218fd942624afa92b2ee37/docs/features/af-detect.md)**
 
 **Kind:** github file. **Locator:** docs/features/af-detect.md.
 
-**Revision / release:** `eece56a34d817cc688fc03363ba4c4b93edd5f05`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `bea6572c8309ecda92218fd942624afa92b2ee37`. **Retrieved:** 2026-12-31. **Last source check:** 2026-12-31.
 
 **Publication:** public. Written by the notes' author; CC BY 4.0 per the repo licence.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/em5-iii-notes.yaml) · Last reviewed 31 Dec 2026.

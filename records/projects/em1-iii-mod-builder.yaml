@@ -29,6 +29,7 @@ records:
   - source.em1m3.mods140
   - source.em1m3.mods141
   - source.em1m3.mods142
+  - source.em1m3.mods143
   topics:
   - patching
   - capture
@@ -42,8 +43,9 @@ records:
   - camera.em1-iii
   contribution_home: https://github.com/dfeldt91-blip/E-M1-Miii
   status_summary: 'Active again. The repository was not public on 2026-12-27 and was back by 2026-12-31. The latest packaged
-    builder is mod-builder-1.42 (2026-12-31) for stock firmware 1.6. It adds a Color Profile picture mode with saturation
-    and luminance for 12 colours, which the author reports camera-tested. The README lists a slight flicker in its editor,
+    builder is mod-builder-1.43 (2026-12-31) for stock firmware 1.6. It has a Color Profile picture mode with saturation
+    and luminance for 12 colours, which the author reports camera-tested. In 1.43 the colour choice goes round from the
+    last colour to the first, checked in an emulator only. The README lists a slight flicker in its editor,
     says the editor can stay on screen while a USB cable to a computer is plugged in, and says some labels still show the
     old names. If the camera restarts on Diorama in the picture mode list, it says to turn Diorama I and II off in the
     Picture Mode Settings.'

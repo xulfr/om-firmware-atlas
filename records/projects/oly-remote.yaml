@@ -10,7 +10,7 @@ records:
   - interfaces
   - capture
   - tooling
-  last_reviewed: '2026-12-28'
+  last_reviewed: '2026-12-31'
   url: https://github.com/RigacciOrg/oly-remote
   kind: tool
   camera_ids: []
@@ -18,8 +18,8 @@ records:
   related_projects:
   - project.omlight
   - project.olympus-wifi
-  status_summary: Version 1.2 build 28 is from 2026-12-27. The page does not list the cameras it was tested with. Live Composite
-    is not supported yet.
+  status_summary: Version 1.3 build 34 (2026-12-31) is the current release. It adds Live Composite. The page does not list
+    the cameras it was tested with.
   tagline: A simple Wi-Fi remote for Android.
   description:
   - Live view fills the phone, with controls that follow what the chosen mode allows. Tap to focus, tap to shoot, or use
@@ -45,4 +45,13 @@ records:
     - computer
     - exposure
     since: v1.2-build28
+    source_ref: source.oly-remote.readme
+  - name: Live Composite
+    summary: Watch a Live Composite exposure build up on the phone.
+    camera_ids: []
+    status: released
+    themes:
+    - computer
+    - exposure
+    since: v1.3-build34
     source_ref: source.oly-remote.readme

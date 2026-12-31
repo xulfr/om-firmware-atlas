@@ -4,14 +4,14 @@
 
 A stock GCC 14.2 toolchain for mn10300-elf with shims, relocatable programs and hooks; self-test 45 of 45; C mods run on stock 1.7.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/c-kit.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/bea6572c8309ecda92218fd942624afa92b2ee37/docs/features/c-kit.md)**
 
 **Kind:** github file. **Locator:** docs/features/c-kit.md.
 
-**Revision / release:** `0a5472fbd546ac69480eff6fd57a3f2babc8eed7`. **Retrieved:** 2026-12-13. **Last source check:** 2026-12-13.
+**Revision / release:** `bea6572c8309ecda92218fd942624afa92b2ee37`. **Retrieved:** 2026-12-31. **Last source check:** 2026-12-31.
 
 **Publication:** public. Written by the notes' author; CC BY 4.0 per the repo licence.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Last reviewed 13 Dec 2026.
+[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Last reviewed 31 Dec 2026.

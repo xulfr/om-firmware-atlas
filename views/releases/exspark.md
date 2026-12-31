@@ -2,7 +2,21 @@
 
 # EXSpark: releases
 
-9 releases, newest first. [Back to the project](../projects/exspark.md).
+10 releases, newest first. [Back to the project](../projects/exspark.md).
+
+<div class="release-item" markdown="1">
+
+**[DiMAGE Z2 firmware 1.1](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.1)** · 30 Dec 2026
+{ .release-head }
+
+- For the Konica Minolta DiMAGE Z2, which is not an Olympus camera. The menu, Quick ISO and the live exposure meter now work in the viewfinder too.
+- Switches to show or hide the ISO, autofocus and battery information.
+- Core 1.5 is unchanged, so there is nothing new for the C-2 or the C-720 Ultra Zoom.
+
+Never install the Z2 firmware on an Olympus camera.
+{ .release-warning }
+
+</div>
 
 <div class="release-item" markdown="1">
 

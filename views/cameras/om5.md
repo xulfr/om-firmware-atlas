@@ -129,7 +129,7 @@ Version/build scope only; exact stock-container digest is not imported.
 | [Image processor generation](../reference/om5-1200.image-processor.md) | TruePic IX | Single source |
 | [Main CPU](../reference/om5-1200.main-cpu.md) | MN103/AM33-2, cores CPU0 to CPU2 | Single source |
 | [ARM co-processor](../reference/om5-1200.arm-coprocessor.md) | Cortex-A9, Linux 4.4 | Single source |
-| [Image memory class](../reference/om5-1200.memory-class.md) | 1 GB (same buffer map span as the E-M5 III) | Single source |
+| [Image memory class](../reference/om5-1200.memory-class.md) | 1 GB (same buffer map span as the E-M5 III, divided differently) | Single source |
 | [Update file magic](../reference/om5-1200.container-magic.md) | OE 14 40 | Single source |
 | [Firmware blocks](../reference/om5-1200.firmware-blocks.md) | 5 | Single source |
 | [Main program compression](../reference/om5-1200.main-compression.md) | Two LZ4 sections | Single source |

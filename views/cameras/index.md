@@ -211,7 +211,7 @@ E109
 
 E109: the original 2013 E-M1, with computer control on stock firmware, small optional patches and Panasonic Dual I.S. support for 4.6.
 
-3 mods or ports, 2 with a release
+3 mods or ports, 3 with a release
 { .card-meta }
 
 </div>
@@ -267,7 +267,7 @@ E120
 
 E120: a card-loaded plugin project for firmware 1.4, tested by its maintainer on one body, and a partial build in its fork fovea; distinct from the E-M10 Mark I and Mark IV.
 
-6 mods or ports, 2 with a release
+6 mods or ports, 3 with a release
 { .card-meta }
 
 </div>
@@ -323,7 +323,7 @@ E097
 
 E097: the original 2012 E-M5, with a Mac app and firmware change for 2.3 that turn it into a USB webcam, and a fix for bodies that switch off when the shutter fails.
 
-4 mods or ports, 2 with a release
+4 mods or ports, 3 with a release
 { .card-meta }
 
 </div>
@@ -351,7 +351,7 @@ E137
 
 E137: firmware 1.7 studied in depth; focus stacking with any lens, a Live ND port and the card-file debug shell tested on one camera.
 
-2 mods or ports, 1 with a release
+2 mods or ports, 2 with a release
 { .card-meta }
 
 </div>
@@ -756,37 +756,49 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 
 <div class="release-item" markdown="1">
 
+**OM-D E-M1 Mark II, OM-D E-M5 Mark II, OM-D E-M10 Mark II, OM-D E-M5 Mark III, OM-D E-M1, OM-D E-M5**
+{ .release-model }
+
+[Olymging Recipe](../projects/olymging-recipe.md) · [v1.5.2](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.2) · 31 Dec 2026
+{ .release-head }
+
+A new test build for the original E-M1 stops one case where the Highlight and Shadow window closed by itself. This is not confirmed on a camera.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**Camera scope unspecified**
+{ .release-model }
+
+[Oly Remote](../projects/oly-remote.md) · [v1.3-build34](https://github.com/RigacciOrg/oly-remote/releases/tag/v1.3-build34) · 31 Dec 2026
+{ .release-head }
+
+Live Composite mode
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**OM-3, PEN E-P1**
+{ .release-model }
+
+[Nostalgia-OM](../projects/nostalgia-om.md) · [v0.9.0](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.9.0) · 31 Dec 2026
+{ .release-head }
+
+AirDrop sends JPEG photos from the OM-3 to a nearby iPhone.
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **OM-D E-M1 Mark III**
 { .release-model }
 
-[E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) · [mod-builder-1.42](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.42) · 31 Dec 2026
+[E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) · [mod-builder-1.43](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.43) · 31 Dec 2026
 { .release-head }
 
-Color Profile gains luminance for 12 colours beside saturation. The custom button cycles saturation, luminance and off.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-D E-M1**
-{ .release-model }
-
-[em1-fwmod](../projects/em1-fwmod.md) · [v0.2.0](https://github.com/HolmHaensel/em1-fwmod/releases/tag/v0.2.0) · 29 Dec 2026
-{ .release-head }
-
-A new patch for the right and down arrow buttons that offers 27 functions.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom**
-{ .release-model }
-
-[RAWSpark](../projects/rawspark.md) · [V0.5-b0018](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.5-b0018) · 29 Dec 2026
-{ .release-head }
-
-Converts RAW files from the Konica Minolta DiMAGE Z2 as well.
+In Color Profile the colour choice now goes round from the last colour to the first. This change was checked in an emulator only.
 
 </div>
 
@@ -795,34 +807,22 @@ Converts RAW files from the Konica Minolta DiMAGE Z2 as well.
 **Camera scope unspecified**
 { .release-model }
 
-[OM-Emu](../projects/om-emu.md) · [v2026.12.28.2](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.28.2) · 29 Dec 2026
+[EXSpark](../projects/exspark.md) · [z2-fw-v1.1](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.1) · 30 Dec 2026
 { .release-head }
 
-The firmware's own subject detection runs on your pictures.
+For the Konica Minolta DiMAGE Z2, which is not an Olympus camera. The menu, Quick ISO and the live exposure meter now work in the viewfinder too.
 
 </div>
 
 <div class="release-item" markdown="1">
 
-**Camera scope unspecified**
+**OM-D E-M1, PEN-F**
 { .release-model }
 
-[EXSpark](../projects/exspark.md) · [z2-fw-v1.0](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.0) · 29 Dec 2026
+[E-M1 Capture (omcap)](../projects/omcap.md) · [v0.12.3](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.3) · 30 Dec 2026
 { .release-head }
 
-Firmware for the Konica Minolta DiMAGE Z2, which is not an Olympus camera.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**PEN E-PM2**
-{ .release-model }
-
-[EPM2Mod](../projects/epm2mod.md) · [v2026.12.29](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.29) · 29 Dec 2026
-{ .release-head }
-
-Use the camera as a webcam on a Mac over the USB cable.
+Tighter limits on what a phone or another device on your network may change or fetch. Not tested with a camera yet.
 
 </div>
 

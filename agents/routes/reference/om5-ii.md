@@ -22,7 +22,7 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Image processor generation | TruePic IX | single-source | [d6] |
 | Main CPU | MN103/AM33-2, cores CPU0 to CPU2 | single-source | [d6] |
 | ARM co-processor | Cortex-A9, Linux 5.10 | single-source | [d6] |
-| Image memory class | 1 GB (same layout as the OM-5) | single-source | [d6] |
+| Image memory class | 1 GB (same buffer map span as the E-M5 III, divided differently) | single-source | [d6] |
 | Update file magic | OE 14 80 | single-source | [d6] |
 | Firmware blocks | 5 | single-source | [d6] |
 | Main program compression | Two LZ4 sections | single-source | [d6] |
@@ -32,7 +32,7 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Live GND | Partial: Settings and UI only; the shooting API methods are empty stubs | single-source | [d8] |
 | Handheld High Res Shot | Native: Jobs 14 and 15 changed from the OM-5 | single-source | [d6] |
 | Starry Sky AF | Native: Adds start triggers | single-source | [d6] |
-| AI subject detection AF | Dormant code: Code and menu present, not reachable | single-source | [d9] |
+| AI subject detection AF | Dormant code: Unused code and shared text, no menu item | single-source | [d9] |
 
 ## firmware.om5-ii-1100
 
@@ -53,18 +53,18 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Section requested bits | runtime-uncached | `0xa26e2698` | data | disputed | [d3] |
 | Free DRAM gap | runtime-uncached | `0xa3456d74..0xa3791000` | free-space | camera-confirmed | [d14] |
 
-[d1]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/reference/gotchas.md
+[d1]: https://github.com/nsud-dev/olympus-firmware-notes/blob/bea6572c8309ecda92218fd942624afa92b2ee37/docs/reference/gotchas.md
 [d2]: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/safety/CODE_SPACE.md#om-3-v22-precedent
 [d3]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-STARTUP-FIX-2026-11-06.md
 [d4]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-IMAGE-STORE-FAULT-2026-11-11.md
 [d5]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-STOCK-SECTION7.md#build-boundary
-[d6]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/bodies/comparison.md
-[d7]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/features/live-nd.md#other-cameras
-[d8]: https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/features/live-gnd.md#live-gnd-by-body
-[d9]: https://github.com/nsud-dev/olympus-firmware-notes/blob/eece56a34d817cc688fc03363ba4c4b93edd5f05/docs/features/af-detect.md
+[d6]: https://github.com/nsud-dev/olympus-firmware-notes/blob/bea6572c8309ecda92218fd942624afa92b2ee37/docs/bodies/comparison.md
+[d7]: https://github.com/nsud-dev/olympus-firmware-notes/blob/bea6572c8309ecda92218fd942624afa92b2ee37/docs/features/live-nd.md#other-cameras
+[d8]: https://github.com/nsud-dev/olympus-firmware-notes/blob/bea6572c8309ecda92218fd942624afa92b2ee37/docs/features/live-gnd.md#live-gnd-by-body
+[d9]: https://github.com/nsud-dev/olympus-firmware-notes/blob/bea6572c8309ecda92218fd942624afa92b2ee37/docs/features/af-detect.md
 [d10]: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/patch.md#2-where-it-hooks
 [d11]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-BRICK-RISK.md#hook-and-edit-map
-[d12]: https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/firmware/maintenance.md#destination-sales-region-code
+[d12]: https://github.com/nsud-dev/olympus-firmware-notes/blob/bea6572c8309ecda92218fd942624afa92b2ee37/docs/firmware/maintenance.md#destination-sales-region-code
 [d13]: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/research/OM5II-BRICK-RISK.md#risk-register
 [d14]: https://github.com/necrostaz/omkit/blob/46af8e351810993ffecbe7e736ecc3cae64e859b/docs/platform/om5m2/fw1100/system.md#13-the-omkit-area
 

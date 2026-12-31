@@ -8,10 +8,10 @@ The patch tool's notes on the linear Sharpness hook, including the HDR early-out
 
 **Kind:** github file. **Locator:** tools/patch_sharp_off.py: module docstring.
 
-**Revision / release:** `64ebb28d23e4d5aa11d3350774aa9c76a137fea0`. **Retrieved:** 2026-11-25. **Last source check:** 2026-11-25.
+**Revision / release:** `64ebb28d23e4d5aa11d3350774aa9c76a137fea0`. **Retrieved:** 2026-12-31. **Last source check:** 2026-12-31.
 
 **Publication:** public. Docstring summarised; no patch code imported.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Last reviewed 25 Nov 2026.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Last reviewed 31 Dec 2026.

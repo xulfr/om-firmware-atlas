@@ -55,7 +55,7 @@ records:
   summary: 'Main CPU for E-PM2 1.6: MN103, two cores, uITRON.'
   topics:
   - platform
-  last_reviewed: '2026-12-29'
+  last_reviewed: '2026-12-31'
   category: platform
   firmware_ids:
   - firmware.epm2-1600

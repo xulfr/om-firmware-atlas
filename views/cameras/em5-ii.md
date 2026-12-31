@@ -60,13 +60,13 @@ Olympus's own Color Creator can't be reached while looks are loaded. Changing or
 
 ## Olymging Recipe { #olymging-recipe }
 
-**g62-v9g**, 24 Dec 2026 · For official firmware 4.1
+**v1.5.2**, 31 Dec 2026 · For official firmware 4.1
 { .release-scope }
 
-Use at your own risk. The project does not promise that a failed update can be recovered.
+Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras. If the window still closes on the E-M1, take a picture right away; a log file is then left on the card.
 { .release-warning }
 
-[Install guide](https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation){ .btn .btn-primary } · [Release notes & files](https://github.com/gguram/Olymging_Recipe/releases/tag/g62-v9g)
+[Install guide](https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation){ .btn .btn-primary } · [Release notes & files](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.2)
 
 **What you get**
 
@@ -78,8 +78,8 @@ Use at your own risk. The project does not promise that a failed update can be r
 
 <div class="install-facts" markdown="1">
 
-- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. A window then builds the files; it can fetch the official firmware for you.
-- **Going back to stock.** The tool also saves the official file in a restore folder. Copy it to the card and update the same way.
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You download the official firmware file yourself. A window then checks it and builds the files. Choose the Confirmed build.
+- **Going back to stock.** The tool also saves the official file in a restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#restoring-stock-firmware)
 
 </div>
 

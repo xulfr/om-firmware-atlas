@@ -4,14 +4,14 @@
 
 Looks, effects, changes in p140, install, recovery and known limits.
 
-**[Open original source](https://github.com/myxro/Olympus-E-PL8-firmware-modifying/blob/de2e3b2ccfc09306ed71852e7e8fd93b265b1b9e/README.md)**
+**[Open original source](https://github.com/myxro/Olympus-E-PL8-firmware-modifying/blob/35570d38a3ad5a98aa8905652ba3ec60dfc13cc8/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `de2e3b2ccfc09306ed71852e7e8fd93b265b1b9e`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `35570d38a3ad5a98aa8905652ba3ec60dfc13cc8`. **Retrieved:** 2026-12-31. **Last source check:** 2026-12-31.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epl8-film-simulations.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/epl8-film-simulations.yaml) · Last reviewed 31 Dec 2026.

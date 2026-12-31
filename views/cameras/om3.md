@@ -10,7 +10,7 @@ Model E147
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [Caduceus for OM-3](#caduceus-om3) · [db firmware / om-c-firmware](#db-firmware) · [Nostalgia-OM](#nostalgia-om) · [In development](#in-development)
+On this page: [Caduceus for OM-3](#caduceus-om3) · [Nostalgia-OM](#nostalgia-om) · [db firmware / om-c-firmware](#db-firmware) · [In development](#in-development)
 { .page-jumps }
 
 
@@ -61,6 +61,38 @@ FILM 1, Portra 400, on a sample photo from the project's tour. *Caduceus for OM-
 
 <section class="model-panel" markdown="1">
 
+## Nostalgia-OM { #nostalgia-om }
+
+**v0.9.0**, 31 Dec 2026 · For official firmware 1.1
+{ .release-scope }
+
+Back up the card and your own recipes first, and update the firmware and the card files together. The OM-3 and E-P1 files are not interchangeable. The E-P1 side is still an alpha and only its version number changed, so there is no need to install it again.
+{ .release-warning }
+
+[Install guide](https://github.com/SengokuCola/Nostalgia-OM/blob/main/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.9.0)
+
+**What you get**
+
+- **Physical films.** Film rolls developed from the RAW data in the camera, with halation and grain, saved as a 20 megapixel JPEG.
+- **Film box.** Choose a roll beside a live preview; holding OK turns the film on or off.
+- **Sensor-shift composites.** A 28.3 megapixel four-corner image or an XPan-shaped panorama, made in the camera from shifted frames.
+- [3 more features](../projects/nostalgia-om.md#features)
+
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download it and follow the steps.** A Windows or Mac computer, a charged battery and an SD card. You download the Spectra program and it makes the files, with no Python needed. Back up the card and your own recipes first. The guide is in Chinese.
+- **Going back to stock.** The builder saves the official firmware in the restore folder. Copy it to the card and update the same way.
+
+</div>
+
+[Full project details](../projects/nostalgia-om.md#for-om3)
+
+</section>
+
+<section class="model-panel" markdown="1">
+
 ## db firmware / om-c-firmware { #db-firmware }
 
 **dbv0.5.0.a**, 15 Dec 2026 · For official firmware 1.1
@@ -88,38 +120,6 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 </div>
 
 [Full project details](../projects/db-firmware.md#for-om3)
-
-</section>
-
-<section class="model-panel" markdown="1">
-
-## Nostalgia-OM { #nostalgia-om }
-
-**v0.8.0 (pre-release)**, 14 Dec 2026 · For official firmware 1.1
-{ .release-scope }
-
-Pre-release. The OM-3 and E-P1 files are not interchangeable: use only the one made for your camera.
-{ .release-warning }
-
-[Install guide](https://github.com/SengokuCola/Nostalgia-OM/blob/main/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0)
-
-**What you get**
-
-- **Physical films.** Film rolls developed from the RAW data in the camera, with halation and grain, saved as a 20 megapixel JPEG.
-- **Film box.** Choose a roll beside a live preview; holding OK turns the film on or off.
-- **Sensor-shift composites.** A 28.3 megapixel four-corner image or an XPan-shaped panorama, made in the camera from shifted frames.
-- [1 more feature](../projects/nostalgia-om.md#features)
-
-**How it was tested.** No camera test recorded for this release.
-
-<div class="install-facts" markdown="1">
-
-- **Some setup: install a tool or find a file first.** A Windows or Mac computer, a charged battery and an SD card. On Windows the LookLab program makes the files; the other route needs Python. The guide is in Chinese.
-- **Going back to stock.** The builder saves the official firmware in the restore folder. Copy it to the card and update the same way.
-
-</div>
-
-[Full project details](../projects/nostalgia-om.md#for-om3)
 
 </section>
 

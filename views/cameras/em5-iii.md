@@ -10,7 +10,7 @@ Model E137
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [db firmware / om-c-firmware](#db-firmware) · [In development](#in-development)
+On this page: [db firmware / om-c-firmware](#db-firmware) · [Olymging Recipe](#olymging-recipe)
 { .page-jumps }
 
 
@@ -55,14 +55,25 @@ The maintainer can test only the OM-1, OM-5 Mark II and E-M10 series on a camera
 
 </section>
 
-## In development { #in-development }
+<section class="model-panel" markdown="1">
 
-### Olymging Recipe { #olymging-recipe }
+## Olymging Recipe { #olymging-recipe }
 
-A test version that ran in an emulator only. The project says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
+A test version that ran in an emulator only. Going back to stock is not checked on a camera either. The project says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
+
+**v1.5.2**, 31 Dec 2026
+{ .release-scope }
+
+Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras. If the window still closes on the E-M1, take a picture right away; a log file is then left on the card.
+{ .release-warning }
+
+[Read release notes](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.2) · No separate install guide is recorded. Look for instructions in the release notes.
+
+**How it was tested.** No camera test recorded for this release.
 
 [Full project details](../projects/olymging-recipe.md#for-em5-iii)
 
+</section>
 
 ## What researchers have running { #research-highlights }
 
@@ -77,7 +88,7 @@ How the E-M5 Mark III firmware works, and how much of its design newer bodies sh
 - **Live ND live-view simulation (port from the OM-5).** Test builds show the Live ND blur in live view, averaged by image-engine job 12. [Camera test · reported working](../evidence/em5-iii-live-nd-preview.md)
 - **Color / Monochrome Profile editor.** Test builds make the hidden Color and Monochrome Profile modes selectable and editable on the camera; edits show in live view and photos. [Camera test · reported working](../evidence/em5-iii-profile-editor-camera.md)
 - **USB webcam (parked).** Test builds enumerate as a UVC webcam and stream a picture; live view over USB does not work. [Camera test · reported working](../evidence/em5-iii-uvc-enumerate-stream.md)
-- **Own subject detection on the image engine.** The authors' own network program and bird model run beside live view and drive C-AF to a detected bird in test firmware; tracking is not finished and nothing is released. [Camera test · reported working](../evidence/em5-iii-subject-detection-camera.md)
+- **Own subject detection on the image engine.** The authors' own network program and bird model run beside live view and drive C-AF to a detected bird in test firmware; tracking still needs work and nothing is released. [Camera test · reported working](../evidence/em5-iii-subject-detection-camera.md)
 
 ![The Color Profile editor over a generated lake scene. A colour is picked on the wheel, its hue and lightness sliders move, then the side bar steps down to the tone curve and five points are moved into an S curve](../../docs/assets/projects/em5-iii-notes/profile-editor-animation.webp)
 { .hero-image }

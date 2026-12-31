@@ -4,12 +4,12 @@
 
 Film rolls developed inside the OM-3 from RAW data, a film box to pick them, and an early version for the PEN E-P1. In Chinese.
 
-[Contribution home](https://github.com/SengokuCola/Nostalgia-OM/issues). Version 0.8.0 (2026-12-14) is a pre-release. The OM-3 side is called a beta, and its date stamp was tested only in an emulator. The E-P1 side is an alpha: reading the card and taking photos are still to be confirmed on a camera. A fork by BlueRibbonBeer brings it to the OM-1.
+[Contribution home](https://github.com/SengokuCola/Nostalgia-OM/issues). Version 0.9.0 (2026-12-31) is the current release, the first one not marked as a test version. It adds AirDrop to an iPhone on the OM-3. The project says AirDrop and the date stamp still need checking on a real camera, and that some of its automatic checks failed earlier and were not run again. The E-P1 side is still an alpha: reading the card and taking photos are not confirmed on a camera. A fork by BlueRibbonBeer brings it to the OM-1.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [nostalgia-om.yaml](../../../records/projects/nostalgia-om.yaml) | Project scope, related work and contribution destination | 4,024 | ~1,006 |
-| [nostalgia-om.yaml](../../../records/releases/nostalgia-om.yaml) | Releases, newest first, with install details and warnings | 482 | ~121 |
-| [nostalgia-om.yaml](../../../records/sources/nostalgia-om.yaml) | Find the relevant source/observation ID; use bounded reads | 1,019 | ~255 |
+| [nostalgia-om.yaml](../../../records/projects/nostalgia-om.yaml) | Project scope, related work and contribution destination | 5,325 | ~1,332 |
+| [nostalgia-om.yaml](../../../records/releases/nostalgia-om.yaml) | Releases, newest first, with install details and warnings | 1,494 | ~374 |
+| [nostalgia-om.yaml](../../../records/sources/nostalgia-om.yaml) | Find the relevant source/observation ID; use bounded reads | 1,411 | ~353 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

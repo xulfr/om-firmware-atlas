@@ -8,8 +8,8 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: README.md
-  commit: a660c6f65b4472e678935bcfaadf795d3f0feb8b
-  last_reviewed: '2026-12-29'
+  commit: cdab6a55cc1ac7d324627a527edfa7ab5fcde2b3
+  last_reviewed: '2026-12-31'
 - type: source
   id: source.epm2.feasibility
   title: E-PM2 feasibility and real limits
@@ -18,8 +18,8 @@ records:
   source_kind: github-file
   repo_id: repo.cfu288-epm2mod
   path: docs/dev/feasibility.md
-  commit: a660c6f65b4472e678935bcfaadf795d3f0feb8b
-  last_reviewed: '2026-12-29'
+  commit: cdab6a55cc1ac7d324627a527edfa7ab5fcde2b3
+  last_reviewed: '2026-12-31'
 - type: source
   id: source.epm2.install
   title: EPM2Mod pinned build

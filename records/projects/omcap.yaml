@@ -10,11 +10,12 @@ records:
   - source.omcap.features
   - source.omcap.mk2
   - source.omcap.mk2-readme
+  - source.omcap.changelog
   topics:
   - interfaces
   - capture
   - tooling
-  last_reviewed: '2026-12-29'
+  last_reviewed: '2026-12-31'
   url: https://github.com/HolmHaensel/omcap
   kind: tool
   camera_ids:
@@ -25,7 +26,8 @@ records:
   related_projects:
   - project.em1-fwmod
   status_summary: Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F. Windows had not been
-    tried on a real PC. v0.12.1 (2026-12-29) is the newest tag.
+    tried on a real PC. v0.12.3 (2026-12-30) is the current release. Its security change and the noise reduction fix in
+    0.12.2 are marked as not tested with a camera yet.
   tagline: Control the original E-M1 from your computer, with no firmware change.
   description:
   - The app shows live view in your browser, with tap to focus, exposure settings, playback and saving pictures to the computer.

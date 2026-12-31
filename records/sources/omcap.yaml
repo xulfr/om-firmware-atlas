@@ -45,3 +45,12 @@ records:
   path: README.md
   commit: 311887c41d9f6f5fb5f598f35b1f4330ef58307c
   last_reviewed: '2026-12-24'
+- type: source
+  id: source.omcap.changelog
+  title: omcap changelog
+  summary: What changed in each version, marked as tested or not tested on a camera.
+  source_kind: github-file
+  repo_id: repo.holmhaensel-omcap
+  path: CHANGELOG.md
+  commit: a2554b9210502f8ac811fdc60f21f12c96908957
+  last_reviewed: '2026-12-31'

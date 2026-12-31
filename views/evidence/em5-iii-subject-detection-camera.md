@@ -20,7 +20,7 @@ The notes' author reports their own engine program and bird model running in liv
 
 The authors' own image-engine network program ("NN player") and OWN-1 bird model run on the camera's image engine beside live view; per-pass times, live-view rate and buffer contents compared with their PC integer model; the E-M1X detection job run as a yardstick; subject AF tried in C-AF.
 
-- E-M1X detection job as a yardstick, 2026-11-24 - about 59 ms per pass at 480 x 480 (28.5 ms at 320), live view at about 47 of 55 frames a second.
+- E-M1X detection job as a yardstick, 2026-11-24 - about 59 ms per pass at 480 x 480 (28.5 ms at 320), the live-view picture address changed about 47 times a second against 55 before. That shows live view kept running; it does not count frames.
 - Own engine program, 2026-11-25 to 2026-11-26 - 14.4 ms per pass at 480, 35 to 41 passes a second in live view, every buffer byte-identical to the PC integer model.
 - Cheaper arithmetic contract (per-tap rounding, leaky slope 1/8), timing run TIM2a on 2026-11-28 - exact on the camera at 12.82 ms per pass.
 - Subject AF, 2026-11-25 to 2026-11-26 - the AF point moves to the detected bird body in C-AF; a bird outside the chosen AF area is ignored; one body frame turns green on focus and a small square marks the eye.
@@ -30,7 +30,7 @@ The authors' own image-engine network program ("NN player") and OWN-1 bird model
 
 - Run on test firmware based on the OM-5 II software, not on stock E-M5 III 1.7; no build is published.
 - One camera, the author's own report.
-- Re-finding a lost subject and tracking hand-over were still in progress.
+- In C-AF with tracking the camera's own tracker follows the model's boxes. The notes logged where the camera was told to focus, not how sharp the pictures were. Fast subjects and re-finding a lost subject still need work.
 - Accuracy figures (AP50, false-bird rates) come from PC tests with the camera's integer arithmetic, not from camera shooting.
 
 ## Sources and record
@@ -38,4 +38,4 @@ The authors' own image-engine network program ("NN player") and OWN-1 bird model
 - [Subject detection research](../sources/em5n.subject-detection.md)
 - [E-M5 III and OM-5 II: how close they are](../sources/em5n.em5iii-and-om5ii.md)
 
-[Canonical record](../../records/evidence/em5-iii-notes.yaml) · Last reviewed 7 Dec 2026.
+[Canonical record](../../records/evidence/em5-iii-notes.yaml) · Last reviewed 31 Dec 2026.

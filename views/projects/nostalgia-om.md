@@ -16,10 +16,10 @@ A film darkroom inside the OM-3, with a film box and a browser workbench.
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-3](#for-om3), [PEN E-P1](#for-ep1), [OM-1](#for-om1) · **Latest release:** [v0.8.0 (pre-release)](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0), 14 Dec 2026 · **Maintained by** [SengokuCola](https://github.com/SengokuCola)
+**Type:** mod · **Cameras:** [OM-3](#for-om3), [PEN E-P1](#for-ep1), [OM-1](#for-om1) · **Latest release:** [v0.9.0](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.9.0), 31 Dec 2026 · **Maintained by** [SengokuCola](https://github.com/SengokuCola)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Physical films</li><li>Film box</li><li>Sensor-shift composites</li><li>Date stamp</li><li>LookLab</li><li>OM-1 port (fork)</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Physical films</li><li>Film box</li><li>Sensor-shift composites</li><li>Date stamp</li><li>Spectra</li><li>OM-1 port (fork)</li></ul><p>and 3 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -28,7 +28,7 @@ Drawn by the Atlas from the project's feature list. Not a screenshot.
 
 Most film looks change the finished JPEG. The physical films here start from the 12-bit RAW data and model film layers, grain and halation, then save a 20 megapixel JPEG in the camera. Looks from the Caduceus film list still work beside them.
 
-You pick a roll in the film box, with live preview. LookLab, a browser page that is also a Windows program, makes film cards and can build the update file.
+You pick a roll in the film box, with live preview. Spectra, a browser page that is also a Windows and Mac program, makes film cards and can build the update file.
 
 It began as a fork of Caduceus for OM-3 and builds on its version 0.40.2. The documents are mostly in Chinese.
 
@@ -40,10 +40,10 @@ It began as a fork of Caduceus for OM-3 and builds on its version 0.40.2. The do
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 5 features, including Physical films, Film box and Sensor-shift composites.
+**For this camera:** 8 features, including Physical films, Film box and Sensor-shift composites.
 { .card-for }
 
-**Get it:** [v0.8.0 (pre-release)](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0), 14 Dec 2026 · [Install guide](https://github.com/SengokuCola/Nostalgia-OM/blob/main/README.md)
+**Get it:** [v0.9.0](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.9.0), 31 Dec 2026 · [Install guide](https://github.com/SengokuCola/Nostalgia-OM/blob/main/README.md)
 { .card-get }
 
 [Install a mod on this camera](../cameras/om3.md) · [Research and tests](../cameras/om3.md#research)
@@ -59,7 +59,7 @@ It began as a fork of Caduceus for OM-3 and builds on its version 0.40.2. The do
 **For this camera:** An alpha for stock 1.4 or pen-ep-mods 2.6. Reading the card and taking photos are not yet confirmed on a camera, so no install guide is linked here.
 { .card-for }
 
-**Get it:** [v0.8.0 (pre-release)](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0), 14 Dec 2026. See the release notes for this model.
+**Get it:** [v0.9.0](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.9.0), 31 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/ep1.md) · [Research and tests](../cameras/ep1.md#research)
@@ -128,7 +128,7 @@ A 28.3 megapixel four-corner image or an XPan-shaped panorama, made in the camer
 **Date stamp** <span class="pill pill-in-development">In development</span>
 { .feature-head #feature-date-stamp }
 
-An orange date in the corner of physical film photos. Tested in an emulator only.
+An orange date in the corner of physical film photos. Tested in an emulator only; the project still wants it confirmed on a camera.
 
 [OM-3](../cameras/om3.md)
 { .card-meta }
@@ -137,10 +137,10 @@ An orange date in the corner of physical film photos. Tested in an emulator only
 
 <div class="feature-card" markdown="1">
 
-**LookLab** <span class="pill pill-released">Available</span>
-{ .feature-head #feature-looklab }
+**Spectra** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-spectra }
 
-A browser page and Windows program for making films, previewing RAW files and building the update.
+A browser page and a program for Windows and Mac for making films, previewing RAW files and building the update. It was called LookLab before 0.9.0.
 
 [OM-3](../cameras/om3.md), [PEN E-P1](../cameras/ep1.md)
 { .card-meta }
@@ -159,30 +159,69 @@ The film box, live preview, date stamp and physical films on the OM-1 with firmw
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**AirDrop to an iPhone** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-airdrop-to-an-iphone }
+
+Choose up to 72 photos in a gallery on the camera and send the JPEG files to a nearby iPhone. It needs the matching files on the card. The project says it still needs checking on a real camera.
+
+[OM-3](../cameras/om3.md) · since v0.9.0
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**White balance for each roll** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-white-balance-for-each-roll }
+
+Every film roll can keep its own shift from amber to blue and green to magenta, seven steps each way.
+
+[OM-3](../cameras/om3.md) · since v0.9.0
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Shutter sounds** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-shutter-sounds }
+
+Three sounds for the electronic shutter, with six volume steps.
+
+[OM-3](../cameras/om3.md) · since v0.9.0
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
-**[v0.8.0](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0)** <span class="pill pill-alpha">Pre-release</span> · 14 Dec 2026
+**[v0.9.0](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.9.0)** · 31 Dec 2026
 { .release-head }
 
-- Date stamp for physical films on the OM-3
-- OM-3 and E-P1 built from one project
+- AirDrop sends JPEG photos from the OM-3 to a nearby iPhone.
+- A sharper preview after each shot, white balance for each roll, and shutter sounds.
+- A fix for the camera switching off in a burst with film grain.
+- LookLab is now called Spectra, with a program for Windows and one for Mac.
 
-Pre-release. The OM-3 and E-P1 files are not interchangeable: use only the one made for your camera.
+Back up the card and your own recipes first, and update the firmware and the card files together. The OM-3 and E-P1 files are not interchangeable. The E-P1 side is still an alpha and only its version number changed, so there is no need to install it again.
 { .release-warning }
 
-OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=Nostalgia-OM+%C2%B7+v0.8.0) · PEN E-P1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P1+%C2%B7+stock+firmware%3A+&package=Nostalgia-OM+%C2%B7+v0.8.0)
+OM-3: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=OM+SYSTEM+OM-3+%C2%B7+stock+firmware%3A+&package=Nostalgia-OM+%C2%B7+v0.9.0) · PEN E-P1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-P1+%C2%B7+stock+firmware%3A+&package=Nostalgia-OM+%C2%B7+v0.9.0)
 { .release-scope }
 
 </div>
 
+[All 2 releases](../releases/nostalgia-om.md)
 
 ## Status and open questions { #research-notes }
 
-Version 0.8.0 (2026-12-14) is a pre-release. The OM-3 side is called a beta, and its date stamp was tested only in an emulator. The E-P1 side is an alpha: reading the card and taking photos are still to be confirmed on a camera. A fork by BlueRibbonBeer brings it to the OM-1.
+Version 0.9.0 (2026-12-31) is the current release, the first one not marked as a test version. It adds AirDrop to an iPhone on the OM-3. The project says AirDrop and the date stamp still need checking on a real camera, and that some of its automatic checks failed earlier and were not run again. The E-P1 side is still an alpha: reading the card and taking photos are not confirmed on a camera. A fork by BlueRibbonBeer brings it to the OM-1.
 
 ## Talk and report { #where-to-talk }
 
@@ -198,5 +237,6 @@ Version 0.8.0 (2026-12-14) is a pre-release. The OM-3 side is called a beta, and
 - [Nostalgia-OM overview and install](../sources/nostalgia-om.readme.md)
 - [Nostalgia-OM on the PEN E-P1](../sources/nostalgia-om.ep1.md)
 - [Nostalgia-OM for the OM-1](../sources/nostalgia-om.om1.md)
+- [Nostalgia-OM changelog](../sources/nostalgia-om.changelog.md)
 
-[Canonical record](../../records/projects/nostalgia-om.yaml) · Last reviewed 28 Dec 2026.
+[Canonical record](../../records/projects/nostalgia-om.yaml) · Last reviewed 31 Dec 2026.

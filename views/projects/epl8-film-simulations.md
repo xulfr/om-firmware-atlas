@@ -99,4 +99,4 @@ Build p140 is the current patch. The author tuned the looks over twelve rounds o
 - [E-PL8 film simulations overview and install](../sources/epl8film.readme.md)
 - [E-PL8 film simulations gallery](../sources/epl8film.gallery.md)
 
-[Canonical record](../../records/projects/epl8-film-simulations.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/projects/epl8-film-simulations.yaml) · Last reviewed 31 Dec 2026.

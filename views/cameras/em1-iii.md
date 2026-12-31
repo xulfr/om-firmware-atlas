@@ -25,13 +25,13 @@ On this page: [E-M1 Mark III Mod Builder](#em1-iii-mod-builder) · [db firmware 
 
 ## E-M1 Mark III Mod Builder { #em1-iii-mod-builder }
 
-**mod-builder-1.42**, 31 Dec 2026 · For official firmware 1.6
+**mod-builder-1.43**, 31 Dec 2026 · For official firmware 1.6
 { .release-scope }
 
 Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
 { .release-warning }
 
-[Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.42)
+[Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.43)
 
 **What you get**
 

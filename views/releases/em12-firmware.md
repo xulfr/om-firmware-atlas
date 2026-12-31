@@ -9,9 +9,10 @@
 **[v1.6.1-alpha (test version)](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.1-alpha)** <span class="pill pill-alpha">Pre-release</span> · 28 Dec 2026
 { .release-head }
 
-- A test build. Its changes are not described in the repository, and the Atlas could not read the release page.
+- 32 looks from the SD card, in four groups of eight, instead of eight.
+- A smaller distance scale for manual focus that no longer stays on the screen in playback.
 
-A test version, only for the E-M1 Mark II. The README still names 1.6.0 as the current version and 1.5.2 as the one to go back to.
+A test version, only for the E-M1 Mark II. The project checked it on a computer only, not on a camera. Handheld Live ND still blurs. If you go back to an earlier test build, put your saved copy of E125CFG.IDX back on the card. 1.6.0 is the current release, and the README names 1.5.2 as the one to go back to.
 { .release-warning }
 
 OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=EM12+Firmware+%C2%B7+v1.6.1-alpha)

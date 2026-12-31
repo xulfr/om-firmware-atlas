@@ -2,7 +2,23 @@
 
 # E-M1 Mark III Mod Builder: releases
 
-16 releases, newest first. [Back to the project](../projects/em1-iii-mod-builder.md).
+17 releases, newest first. [Back to the project](../projects/em1-iii-mod-builder.md).
+
+<div class="release-item" markdown="1">
+
+**[E-M1 III Mod Builder 1.43](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.43)** · 31 Dec 2026
+{ .release-head }
+
+- In Color Profile the colour choice now goes round from the last colour to the first. This change was checked in an emulator only.
+- 24 mods in total, applied to the official firmware 1.6 that the app downloads.
+
+Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
+{ .release-warning }
+
+OM-D E-M1 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.43)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

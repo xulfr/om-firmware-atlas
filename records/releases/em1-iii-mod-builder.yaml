@@ -1,6 +1,25 @@
 schema_version: 1
 records:
 - type: release
+  id: release.em1-iii-mod-builder.mod-builder-1.43
+  project_id: project.em1-iii-mod-builder
+  tag: mod-builder-1.43
+  title: E-M1 III Mod Builder 1.43
+  date: '2026-12-31'
+  prerelease: false
+  camera_ids:
+  - camera.em1-iii
+  highlights:
+  - In Color Profile the colour choice now goes round from the last colour to the first. This change was checked in an emulator
+    only.
+  - 24 mods in total, applied to the official firmware 1.6 that the app downloads.
+  warning: Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
+  source_ref: source.em1m3.mods143
+  installation:
+    camera.em1-iii:
+      firmware_id: firmware.em1-iii-1600
+      url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/a13ab1f231006e8883f3ce753cb0795db63473f3/builder/README.md
+- type: release
   id: release.em1-iii-mod-builder.mod-builder-1.42
   project_id: project.em1-iii-mod-builder
   tag: mod-builder-1.42
@@ -44,7 +63,8 @@ records:
   camera_ids:
   - camera.em1-iii
   highlights:
-  - Color Profile now replaces the i-Enhance picture mode, and a custom button opens its 12-colour saturation editor over live view.
+  - Color Profile now replaces the i-Enhance picture mode, and a custom button opens its 12-colour saturation editor over
+    live view.
   - The mod list says it was checked in an emulator and not on a camera in this version.
   warning: Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
   source_ref: source.em1m3.mods140
@@ -59,7 +79,8 @@ records:
   - camera.em1-iii
   highlights:
   - Adds the first Color Profile editor, with saturation for 12 colours in three profiles.
-  - The mod list says editing worked on the camera, but opening the editor could still restart it. Later versions replace this editor.
+  - The mod list says editing worked on the camera, but opening the editor could still restart it. Later versions replace
+    this editor.
   warning: Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
   source_ref: source.em1m3.mods139
 - type: release

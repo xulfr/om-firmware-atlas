@@ -32,7 +32,7 @@ records:
   topics:
   - capture
   - patching
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-31'
   category: hazard
   firmware_ids:
   - firmware.em5-iii-1700
@@ -57,7 +57,7 @@ records:
   topics:
   - platform
   - capture
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-31'
   category: hazard
   firmware_ids:
   - firmware.em5-iii-1700
@@ -83,7 +83,7 @@ records:
   topics:
   - platform
   - capture
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-31'
   category: hazard
   firmware_ids:
   - firmware.em5-iii-1700
@@ -106,7 +106,7 @@ records:
   summary: Long names and uncached source buffers produced empty files.
   topics:
   - patching
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-31'
   category: hazard
   firmware_ids:
   - firmware.em5-iii-1700
@@ -130,7 +130,7 @@ records:
   topics:
   - platform
   - patching
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-31'
   category: hazard
   firmware_ids:
   - firmware.em5-iii-1700

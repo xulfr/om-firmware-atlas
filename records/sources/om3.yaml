@@ -46,10 +46,10 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: ROADMAP.md
-  commit: 2e73bed65098e812718f7d524fd78d20d245eb89
+  commit: 51bd472df15998d5a2a696552776dd7932f69917
   locator: 'ROADMAP.md: colour profiles, lenses, buttons and "Video: not planned"'
   published_on: null
-  last_reviewed: '2026-12-29'
+  last_reviewed: '2026-12-31'
   reuse_note: Attributed summary; statuses are the owner's own.
 - type: source
   id: source.om3.releases
@@ -520,8 +520,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: research/notes/areas/stock-reuse.md
-  commit: 2e73bed65098e812718f7d524fd78d20d245eb89
-  last_reviewed: '2026-12-29'
+  commit: 51bd472df15998d5a2a696552776dd7932f69917
+  last_reviewed: '2026-12-31'
 - type: source
   id: source.om3.note-tone-colour
   title: OM-3 tone and colour summary
@@ -529,8 +529,8 @@ records:
   source_kind: github-file
   repo_id: repo.androidfanman-caduceus-om3
   path: research/notes/areas/tone-colour.md
-  commit: 2e73bed65098e812718f7d524fd78d20d245eb89
-  last_reviewed: '2026-12-29'
+  commit: 51bd472df15998d5a2a696552776dd7932f69917
+  last_reviewed: '2026-12-31'
 - type: source
   id: source.om3.note-colour-areas
   title: 'OM-3 note: the 12 colour areas'

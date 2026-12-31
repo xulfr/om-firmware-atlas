@@ -8,15 +8,15 @@ A research wiki on E-M5 III 1.7 firmware and hardware, with advice on how mods c
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em5-iii-notes.yaml](../../../records/projects/em5-iii-notes.yaml) | Project scope, related work and contribution destination | 27,431 | ~6,858 |
+| [em5-iii-notes.yaml](../../../records/projects/em5-iii-notes.yaml) | Project scope, related work and contribution destination | 27,869 | ~6,968 |
 | [em5-iii-notes-drawing.yaml](../../../records/sources/em5-iii-notes-drawing.yaml) | Find the relevant source/observation ID; use bounded reads | 3,554 | ~889 |
-| [em5-iii-notes-platform.yaml](../../../records/sources/em5-iii-notes-platform.yaml) | Find the relevant source/observation ID; use bounded reads | 5,356 | ~1,339 |
-| [em5-iii-notes-research.yaml](../../../records/sources/em5-iii-notes-research.yaml) | Find the relevant source/observation ID; use bounded reads | 15,671 | ~3,918 |
-| [em5-iii-notes-systems.yaml](../../../records/sources/em5-iii-notes-systems.yaml) | Find the relevant source/observation ID; use bounded reads | 4,768 | ~1,192 |
+| [em5-iii-notes-platform.yaml](../../../records/sources/em5-iii-notes-platform.yaml) | Find the relevant source/observation ID; use bounded reads | 5,387 | ~1,347 |
+| [em5-iii-notes-research.yaml](../../../records/sources/em5-iii-notes-research.yaml) | Find the relevant source/observation ID; use bounded reads | 15,668 | ~3,917 |
+| [em5-iii-notes-systems.yaml](../../../records/sources/em5-iii-notes-systems.yaml) | Find the relevant source/observation ID; use bounded reads | 4,799 | ~1,200 |
 | [em5-iii-notes.yaml](../../../records/sources/em5-iii-notes.yaml) | Find the relevant source/observation ID; use bounded reads | 15,092 | ~3,773 |
 | [em5-iii-emulator-drawing.yaml](../../../records/evidence/em5-iii-emulator-drawing.yaml) | Find the relevant source/observation ID; use bounded reads | 4,810 | ~1,203 |
-| [em5-iii-notes.yaml](../../../records/evidence/em5-iii-notes.yaml) | Find the relevant source/observation ID; use bounded reads | 9,878 | ~2,470 |
-| [em5-iii-profile-editor.yaml](../../../records/evidence/em5-iii-profile-editor.yaml) | Find the relevant source/observation ID; use bounded reads | 1,673 | ~419 |
+| [em5-iii-notes.yaml](../../../records/evidence/em5-iii-notes.yaml) | Find the relevant source/observation ID; use bounded reads | 10,127 | ~2,532 |
+| [em5-iii-profile-editor.yaml](../../../records/evidence/em5-iii-profile-editor.yaml) | Find the relevant source/observation ID; use bounded reads | 1,837 | ~460 |
 | [em5-iii-saved-settings.yaml](../../../records/evidence/em5-iii-saved-settings.yaml) | Find the relevant source/observation ID; use bounded reads | 1,441 | ~361 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.
