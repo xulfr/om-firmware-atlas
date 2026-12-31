@@ -8,8 +8,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/lens-communication.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: bea6572c8309ecda92218fd942624afa92b2ee37
+  last_reviewed: '2026-12-31'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.shutter
@@ -18,8 +18,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/shutter.md
-  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
-  last_reviewed: '2026-12-26'
+  commit: bea6572c8309ecda92218fd942624afa92b2ee37
+  last_reviewed: '2026-12-31'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.exposure
@@ -29,8 +29,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/firmware/exposure.md
-  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
-  last_reviewed: '2026-12-26'
+  commit: bea6572c8309ecda92218fd942624afa92b2ee37
+  last_reviewed: '2026-12-31'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.cpp-shooting-layer
@@ -40,8 +40,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/firmware/cpp-shooting-layer.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: bea6572c8309ecda92218fd942624afa92b2ee37
+  last_reviewed: '2026-12-31'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.still-backend
@@ -51,8 +51,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/firmware/still-backend.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: bea6572c8309ecda92218fd942624afa92b2ee37
+  last_reviewed: '2026-12-31'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.movie-stack
@@ -62,8 +62,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/firmware/movie-stack.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: bea6572c8309ecda92218fd942624afa92b2ee37
+  last_reviewed: '2026-12-31'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.cpu1-cpu2
@@ -72,8 +72,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/cpu1-cpu2.md
-  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
-  last_reviewed: '2026-12-26'
+  commit: bea6572c8309ecda92218fd942624afa92b2ee37
+  last_reviewed: '2026-12-31'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.audio
@@ -82,8 +82,8 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/hardware/audio.md
-  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
-  last_reviewed: '2026-12-26'
+  commit: bea6572c8309ecda92218fd942624afa92b2ee37
+  last_reviewed: '2026-12-31'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.maintenance
@@ -93,16 +93,17 @@ records:
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/firmware/maintenance.md
-  commit: 83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645
-  last_reviewed: '2026-12-26'
+  commit: bea6572c8309ecda92218fd942624afa92b2ee37
+  last_reviewed: '2026-12-31'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
 - type: source
   id: source.em5n.printing
   title: Printing
-  summary: Direct printing over USB and print orders saved on the card, with the OM-5 and OM-5 II programs compared.
+  summary: Print orders saved on the card, and the direct USB printing code found in the firmware, with the OM-5 and OM-5
+    II programs compared.
   source_kind: github-file
   repo_id: repo.nsud-dev-olympus-firmware-notes
   path: docs/features/printing.md
-  commit: 0a5472fbd546ac69480eff6fd57a3f2babc8eed7
-  last_reviewed: '2026-12-13'
+  commit: bea6572c8309ecda92218fd942624afa92b2ee37
+  last_reviewed: '2026-12-31'
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.

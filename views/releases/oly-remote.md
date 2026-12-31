@@ -2,7 +2,18 @@
 
 # Oly Remote: releases
 
-2 releases, newest first. [Back to the project](../projects/oly-remote.md).
+3 releases, newest first. [Back to the project](../projects/oly-remote.md).
+
+<div class="release-item" markdown="1">
+
+**[Oly Remote 1.3 build 34](https://github.com/RigacciOrg/oly-remote/releases/tag/v1.3-build34)** · 31 Dec 2026
+{ .release-head }
+
+- Live Composite mode
+- Fixes a dropped connection during long exposures
+- Fixes the focus frame not being released
+
+</div>
 
 <div class="release-item" markdown="1">
 

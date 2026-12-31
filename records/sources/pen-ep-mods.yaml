@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.ilia-pen-ep-mods
   path: README.md
-  commit: 485e48cda07df082dffa55034dd3a6bea6d638ab
-  last_reviewed: '2026-12-28'
+  commit: efc5a6a9263eb9c1b1cd075ede7c3ee043fe31d3
+  last_reviewed: '2026-12-31'
 - type: source
   id: source.penep.hashes
   title: pen-ep-mods stock file hashes

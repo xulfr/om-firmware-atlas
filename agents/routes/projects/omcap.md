@@ -4,12 +4,12 @@
 
 Controls the original E-M1 from a computer browser over Wi-Fi or USB, on stock firmware.
 
-[Contribution home](https://github.com/HolmHaensel/omcap/issues). Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F. Windows had not been tried on a real PC. v0.12.1 (2026-12-29) is the newest tag.
+[Contribution home](https://github.com/HolmHaensel/omcap/issues). Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F. Windows had not been tried on a real PC. v0.12.3 (2026-12-30) is the current release. Its security change and the noise reduction fix in 0.12.2 are marked as not tested with a camera yet.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [omcap.yaml](../../../records/projects/omcap.yaml) | Project scope, related work and contribution destination | 3,525 | ~882 |
-| [omcap.yaml](../../../records/releases/omcap.yaml) | Releases, newest first, with install details and warnings | 1,218 | ~305 |
-| [omcap.yaml](../../../records/sources/omcap.yaml) | Find the relevant source/observation ID; use bounded reads | 1,549 | ~388 |
+| [omcap.yaml](../../../records/projects/omcap.yaml) | Project scope, related work and contribution destination | 3,663 | ~916 |
+| [omcap.yaml](../../../records/releases/omcap.yaml) | Releases, newest first, with install details and warnings | 2,096 | ~524 |
+| [omcap.yaml](../../../records/sources/omcap.yaml) | Find the relevant source/observation ID; use bounded reads | 1,866 | ~467 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

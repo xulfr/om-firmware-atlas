@@ -3,9 +3,27 @@ records:
 - type: source
   id: source.olymging-recipe.readme
   title: Olymging Recipe overview and install
-  summary: Features and test state per camera, install steps, limits and going back to stock.
+  summary: Supported cameras with their test state, features per camera, install steps and going back to stock.
   source_kind: github-file
   repo_id: repo.gguram-olymging-recipe
   path: README_EN.md
-  commit: c312e3a12a2f211343a5de634de49d133001980b
-  last_reviewed: '2026-12-29'
+  commit: 5cb2db075ae0bf1b12c681ecbe727750c0eb9f1a
+  last_reviewed: '2026-12-31'
+- type: source
+  id: source.olymging-recipe.releases
+  title: Olymging Recipe release history
+  summary: What each release changed, and the firmware version it holds for each camera with its test state.
+  source_kind: github-file
+  repo_id: repo.gguram-olymging-recipe
+  path: RELEASES_EN.md
+  commit: 5cb2db075ae0bf1b12c681ecbe727750c0eb9f1a
+  last_reviewed: '2026-12-31'
+- type: source
+  id: source.olymging-recipe.em10-ii
+  title: Olymging Recipe on the E-M10 Mark II
+  summary: What each of the two test builds includes and what is not checked.
+  source_kind: github-file
+  repo_id: repo.gguram-olymging-recipe
+  path: docs/en/E-M10_Mark_II.md
+  commit: 5cb2db075ae0bf1b12c681ecbe727750c0eb9f1a
+  last_reviewed: '2026-12-31'

@@ -10,7 +10,7 @@ Model E097
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [CadOS](#cados) · [Mark One](#mark-one) · [In development](#in-development)
+On this page: [CadOS](#cados) · [Mark One](#mark-one) · [Olymging Recipe](#olymging-recipe) · [In development](#in-development)
 { .page-jumps }
 
 
@@ -80,6 +80,26 @@ Tested on one camera. At 3x, peaking also marks parts that are not in focus. No 
 
 </section>
 
+<section class="model-panel" markdown="1">
+
+## Olymging Recipe { #olymging-recipe }
+
+A test version that ran in an emulator only. Going back to stock is not checked on a camera either. The project says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
+
+**v1.5.2**, 31 Dec 2026
+{ .release-scope }
+
+Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras. If the window still closes on the E-M1, take a picture right away; a log file is then left on the card.
+{ .release-warning }
+
+[Read release notes](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.2) · No separate install guide is recorded. Look for instructions in the release notes.
+
+**How it was tested.** No camera test recorded for this release.
+
+[Full project details](../projects/olymging-recipe.md#for-em5)
+
+</section>
+
 ## In development { #in-development }
 
 ### E-M5 shutter fault fix { #em5-shutter-fix }
@@ -100,12 +120,6 @@ No release is published, so you build this yourself.
 </div>
 
 [Full project details](../projects/em5-shutter-fix.md#for-em5)
-
-### Olymging Recipe { #olymging-recipe }
-
-A test version that ran in an emulator only. The project says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
-
-[Full project details](../projects/olymging-recipe.md#for-em5)
 
 
 ## Going back, and getting help { #help }

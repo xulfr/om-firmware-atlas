@@ -2,7 +2,33 @@
 
 # E-M1 Capture (omcap): releases
 
-3 releases, newest first. [Back to the project](../projects/omcap.md).
+5 releases, newest first. [Back to the project](../projects/omcap.md).
+
+<div class="release-item" markdown="1">
+
+**[v0.12.3](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.3)** · 30 Dec 2026
+{ .release-head }
+
+- Tighter limits on what a phone or another device on your network may change or fetch. Not tested with a camera yet.
+- The folder for copies can now be chosen only on the computer itself.
+
+OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.12.3) · PEN-F: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.12.3)
+{ .release-scope }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[v0.12.2](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.2)** · 30 Dec 2026
+{ .release-head }
+
+- AI noise reduction no longer makes pictures too soft. Its strength now follows the noise in the picture.
+- RAW pictures are sharpened lightly after noise reduction. Not tested with a camera yet.
+
+OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.12.2) · PEN-F: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN-F+%C2%B7+stock+firmware%3A+&package=E-M1+Capture+%28omcap%29+%C2%B7+v0.12.2)
+{ .release-scope }
+
+</div>
 
 <div class="release-item" markdown="1">
 

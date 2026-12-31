@@ -1,6 +1,29 @@
 schema_version: 1
 records:
 - type: release
+  id: release.nostalgia-om.v0.9.0
+  project_id: project.nostalgia-om
+  tag: v0.9.0
+  title: v0.9.0
+  date: '2026-12-31'
+  prerelease: false
+  camera_ids:
+  - camera.om3
+  - camera.ep1
+  highlights:
+  - AirDrop sends JPEG photos from the OM-3 to a nearby iPhone.
+  - A sharper preview after each shot, white balance for each roll, and shutter sounds.
+  - A fix for the camera switching off in a burst with film grain.
+  - LookLab is now called Spectra, with a program for Windows and one for Mac.
+  warning: Back up the card and your own recipes first, and update the firmware and the card files together. The OM-3 and
+    E-P1 files are not interchangeable. The E-P1 side is still an alpha and only its version number changed, so there is
+    no need to install it again.
+  source_ref: source.nostalgia-om.changelog
+  installation:
+    camera.om3:
+      firmware_id: firmware.om3-1100
+      url: https://github.com/SengokuCola/Nostalgia-OM/blob/9c0cec02fe1ec9c9737545df7baab1885e0dad39/README.md
+- type: release
   id: release.nostalgia-om.v0.8.0
   project_id: project.nostalgia-om
   tag: v0.8.0

@@ -3,8 +3,8 @@ records:
 - type: source
   id: source.em1m3.readme
   title: E-M1 III README
-  summary: What the app includes at mod-builder-1.42, two known faults of the Color Profile editor, and the monochrome
-    profile planned next. It still offers a 2:1 aspect, which the 1.42 mod list does not have.
+  summary: What the app includes at mod-builder-1.42, two known faults of the Color Profile editor, and the monochrome profile
+    planned next. It still offers a 2:1 aspect, which the 1.42 mod list does not have.
   source_kind: github-file
   repo_id: repo.dfeldt91-blip-e-m1-miii
   path: README.md
@@ -18,7 +18,7 @@ records:
   source_kind: github-file
   repo_id: repo.dfeldt91-blip-e-m1-miii
   path: builder/README.md
-  commit: cdd7ab791eb6f7d698bd82587854cadf8e4e886a
+  commit: a13ab1f231006e8883f3ce753cb0795db63473f3
   last_reviewed: '2026-12-31'
 - type: source
   id: source.em1m3.mods
@@ -48,13 +48,13 @@ records:
 - type: source
   id: source.em1m3.releases
   title: E-M1 III Mod Builder releases
-  summary: Mac and Windows builder releases through mod-builder-1.42 (2026-12-31). Releases up to 1.26 no longer
-    offer their downloads. Tags mod-builder-1.29, 1.30, 1.33, 1.34 and 1.36 have no published release.
+  summary: Mac and Windows builder releases through mod-builder-1.42 (2026-12-31). Releases up to 1.26 no longer offer their
+    downloads. Tags mod-builder-1.29, 1.30, 1.33, 1.34 and 1.36 have no published release.
   source_kind: github-release
   repo_id: repo.dfeldt91-blip-e-m1-miii
   newest_tag: mod-builder-1.42
-  locator: Release downloads checked per tag on 2026-12-31; GitHub offers 1.42 as the latest release. The release page
-    itself could not be read
+  locator: Release downloads checked per tag on 2026-12-31; GitHub offers 1.42 as the latest release. The release page itself
+    could not be read
   published_on: '2026-12-31'
   last_reviewed: '2026-12-31'
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
@@ -107,7 +107,7 @@ records:
   path: tools/patch_sharp_off.py
   commit: 64ebb28d23e4d5aa11d3350774aa9c76a137fea0
   locator: 'tools/patch_sharp_off.py: module docstring'
-  last_reviewed: '2026-11-25'
+  last_reviewed: '2026-12-31'
   reuse_note: Docstring summarised; no patch code imported.
 - type: source
   id: source.em1m3.mods124
@@ -234,7 +234,8 @@ records:
 - type: source
   id: source.em1m3.mods139
   title: E-M1 III mod list at 1.39
-  summary: 25 mods, adding Color Profile 1 to 3 with saturation for 12 colours. The author's note says editing works on the camera but opening the editor still restarts it in some cases.
+  summary: 25 mods, adding Color Profile 1 to 3 with saturation for 12 colours. The author's note says editing works on
+    the camera but opening the editor still restarts it in some cases.
   source_kind: github-file
   repo_id: repo.dfeldt91-blip-e-m1-miii
   path: builder/mods.json
@@ -247,7 +248,8 @@ records:
 - type: source
   id: source.em1m3.mods140
   title: E-M1 III mod list at 1.40
-  summary: 25 mods. Color Profile is rebuilt on the i-Enhance picture mode with its editor on a custom button; checked in OM-Emu, not on a camera.
+  summary: 25 mods. Color Profile is rebuilt on the i-Enhance picture mode with its editor on a custom button; checked in
+    OM-Emu, not on a camera.
   source_kind: github-file
   repo_id: repo.dfeldt91-blip-e-m1-miii
   path: builder/mods.json
@@ -260,7 +262,8 @@ records:
 - type: source
   id: source.em1m3.mods141
   title: E-M1 III mod list at 1.41
-  summary: 24 mods. Picture Mode on a custom button is removed and the Color Profile labels are corrected; checked in OM-Emu, not on a camera.
+  summary: 24 mods. Picture Mode on a custom button is removed and the Color Profile labels are corrected; checked in OM-Emu,
+    not on a camera.
   source_kind: github-file
   repo_id: repo.dfeldt91-blip-e-m1-miii
   path: builder/mods.json
@@ -279,6 +282,20 @@ records:
   path: builder/mods.json
   commit: cdd7ab791eb6f7d698bd82587854cadf8e4e886a
   tracked_ref: mod-builder-1.42
+  locator: builder/mods.json (color_profile), with the commits since the release before
+  published_on: '2026-12-31'
+  last_reviewed: '2026-12-31'
+  reuse_note: Summarised metadata only; the GitHub release page was not read in this review.
+- type: source
+  id: source.em1m3.mods143
+  title: E-M1 III mod list at 1.43
+  summary: 24 mods. In Color Profile the colour choice now goes round from 12 to 1; the list marks this part as checked
+    in an emulator only.
+  source_kind: github-file
+  repo_id: repo.dfeldt91-blip-e-m1-miii
+  path: builder/mods.json
+  commit: a13ab1f231006e8883f3ce753cb0795db63473f3
+  tracked_ref: mod-builder-1.43
   locator: builder/mods.json (color_profile), with the commits since the release before
   published_on: '2026-12-31'
   last_reviewed: '2026-12-31'

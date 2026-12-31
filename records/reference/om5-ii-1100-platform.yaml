@@ -6,7 +6,7 @@ records:
   summary: 'Image processor generation for OM-5 Mark II 1.1: TruePic IX.'
   topics:
   - platform
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-31'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
@@ -27,7 +27,7 @@ records:
   summary: 'Main CPU for OM-5 Mark II 1.1: MN103/AM33-2, cores CPU0 to CPU2.'
   topics:
   - platform
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-31'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
@@ -48,7 +48,7 @@ records:
   summary: 'ARM co-processor for OM-5 Mark II 1.1: Cortex-A9, Linux 5.10.'
   topics:
   - platform
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-31'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
@@ -66,15 +66,15 @@ records:
 - type: reference
   id: reference.om5-ii-1100.memory-class
   title: Image memory class, OM-5 Mark II 1.1
-  summary: 'Image memory class for OM-5 Mark II 1.1: 1 GB (same layout as the OM-5).'
+  summary: 'Image memory class for OM-5 Mark II 1.1: 1 GB (same buffer map span as the E-M5 III, divided differently).'
   topics:
   - platform
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-31'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
   trait: trait.memory-class
-  value: 1 GB (same layout as the OM-5)
+  value: 1 GB (same buffer map span as the E-M5 III, divided differently)
   note: Inferred from the fixed image buffer map in the main program; no teardown.
   observations:
   - method: static-analysis
@@ -90,7 +90,7 @@ records:
   summary: 'Update file magic for OM-5 Mark II 1.1: OE 14 80.'
   topics:
   - platform
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-31'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
@@ -111,7 +111,7 @@ records:
   summary: 'Firmware blocks for OM-5 Mark II 1.1: 5.'
   topics:
   - platform
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-31'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
@@ -132,7 +132,7 @@ records:
   summary: 'Main program compression for OM-5 Mark II 1.1: Two LZ4 sections.'
   topics:
   - platform
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-31'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
@@ -153,7 +153,7 @@ records:
   summary: 'Wi-Fi chip for OM-5 Mark II 1.1: CYW43439.'
   topics:
   - platform
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-31'
   category: platform
   firmware_ids:
   - firmware.om5-ii-1100
@@ -177,7 +177,7 @@ records:
   - source.em5n.live-nd
   topics:
   - capture
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-31'
   category: native-feature
   firmware_ids:
   - firmware.om5-ii-1100
@@ -208,7 +208,7 @@ records:
   - source.em5n.live-gnd
   topics:
   - capture
-  last_reviewed: '2026-12-07'
+  last_reviewed: '2026-12-31'
   category: native-feature
   firmware_ids:
   - firmware.om5-ii-1100
@@ -235,7 +235,7 @@ records:
   summary: Handheld High Res Shot is built in in stock OM-5 Mark II 1.1. Jobs 14 and 15 changed from the OM-5.
   topics:
   - capture
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-31'
   category: native-feature
   firmware_ids:
   - firmware.om5-ii-1100
@@ -257,7 +257,7 @@ records:
   summary: Starry Sky AF is built in in stock OM-5 Mark II 1.1. Adds start triggers.
   topics:
   - capture
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-31'
   category: native-feature
   firmware_ids:
   - firmware.om5-ii-1100
@@ -276,22 +276,22 @@ records:
 - type: reference
   id: reference.om5-ii-1100.native-subject-detect
   title: AI subject detection AF in stock OM-5 Mark II 1.1
-  summary: AI subject detection AF is present as dormant code in stock OM-5 Mark II 1.1. Code and menu present, not reachable.
+  summary: AI subject detection AF is present as dormant code in stock OM-5 Mark II 1.1. Unused code and shared text, no menu item.
   topics:
   - capture
-  last_reviewed: '2026-12-23'
+  last_reviewed: '2026-12-31'
   category: native-feature
   firmware_ids:
   - firmware.om5-ii-1100
   feature_id: feature.capture.subject-detect
   presence: dormant
-  value: Code and menu present, not reachable
+  value: Unused code and shared text, no menu item
   note: Describes the stock firmware only, before any project changes it.
   observations:
   - method: static-analysis
     source_ref: source.em5n.af-detect
     project_id: project.em5-iii-notes
-    summary: 'AI subject detection AF on OM-5 Mark II 1.1: present as dormant code (Code and menu present, not reachable).'
+    summary: 'AI subject detection AF on OM-5 Mark II 1.1: present as dormant code (Unused code and shared text, no menu item).'
   - method: static-analysis
     source_ref: source.em5n.comparison
     project_id: project.em5-iii-notes
@@ -305,7 +305,7 @@ records:
   summary: USB webcam (UVC) is built in in stock OM-5 Mark II 1.1.
   topics:
   - capture
-  last_reviewed: '2026-12-26'
+  last_reviewed: '2026-12-31'
   category: native-feature
   firmware_ids:
   - firmware.om5-ii-1100

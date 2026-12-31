@@ -10,7 +10,7 @@ records:
   topics:
   - patching
   - colour
-  last_reviewed: '2026-11-19'
+  last_reviewed: '2026-12-31'
   camera_id: camera.em5-iii
   firmware_id: firmware.em5-iii-1700
   project_id: project.em5-iii-notes
@@ -27,5 +27,6 @@ records:
   limitations:
   - The settings-tail idea comes from the Caduceus E-P7 internal-storage research (which follows the Caduceus OM-3 port).
   - Test build only; none is published.
-  - A battery pull loses changes since the last save; a settings reset does not clear the block (marker and range checks cover it).
+  - A battery pull loses changes since the last save; that a settings reset leaves the block alone is read from the
+    code and was not tested.
   - RC Mode moves to the end of Shooting Menu 1 because a tab page holds at most 7 rows.

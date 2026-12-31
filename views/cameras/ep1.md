@@ -64,18 +64,18 @@ Keep the camera language on English while using film looks. In other languages a
 
 An alpha for stock 1.4 or pen-ep-mods 2.6. Reading the card and taking photos are not yet confirmed on a camera, so no install guide is linked here.
 
-**v0.8.0 (pre-release)**, 14 Dec 2026
+**v0.9.0**, 31 Dec 2026
 { .release-scope }
 
-Pre-release. The OM-3 and E-P1 files are not interchangeable: use only the one made for your camera.
+Back up the card and your own recipes first, and update the firmware and the card files together. The OM-3 and E-P1 files are not interchangeable. The E-P1 side is still an alpha and only its version number changed, so there is no need to install it again.
 { .release-warning }
 
-[Read release notes](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.8.0) · No separate install guide is recorded. Look for instructions in the release notes.
+[Read release notes](https://github.com/SengokuCola/Nostalgia-OM/releases/tag/v0.9.0) · No separate install guide is recorded. Look for instructions in the release notes.
 
 **What you get**
 
 - **Film box.** Choose a roll beside a live preview; holding OK turns the film on or off.
-- **LookLab.** A browser page and Windows program for making films, previewing RAW files and building the update.
+- **Spectra.** A browser page and a program for Windows and Mac for making films, previewing RAW files and building the update. It was called LookLab before 0.9.0.
 
 **How it was tested.** No camera test recorded for this release.
 

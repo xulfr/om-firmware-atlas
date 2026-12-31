@@ -4,14 +4,14 @@
 
 The hardware differences between the E-M5 III and OM-5 II, found while running the authors' OM-5 II-based test firmware on an E-M5 III since late November 2026.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645/docs/bodies/em5iii-and-om5ii.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/bea6572c8309ecda92218fd942624afa92b2ee37/docs/bodies/em5iii-and-om5ii.md)**
 
 **Kind:** github file. **Locator:** docs/bodies/em5iii-and-om5ii.md.
 
-**Revision / release:** `83b6cbd2cf87ffc13c9bdb90e6d8e6d3ae599645`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `bea6572c8309ecda92218fd942624afa92b2ee37`. **Retrieved:** 2026-12-31. **Last source check:** 2026-12-31.
 
 **Publication:** public. Written by the notes' author; CC BY 4.0 per the repo licence.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/sources/em5-iii-notes-research.yaml) · Last reviewed 31 Dec 2026.

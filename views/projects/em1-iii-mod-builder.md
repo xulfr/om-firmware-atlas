@@ -18,7 +18,7 @@ Pick firmware mods for the E-M1 Mark III and build your own update file.
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [mod-builder-1.42](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.42), 31 Dec 2026 · **Maintained by** [dfeldt91-blip](https://github.com/dfeldt91-blip)
+**Type:** mod · **Cameras:** [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [mod-builder-1.43](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.43), 31 Dec 2026 · **Maintained by** [dfeldt91-blip](https://github.com/dfeldt91-blip)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Color Profile for 12 colours</li><li>Highlight and Shadow per picture mode</li><li>Digital Teleconverter 1x, 2x and 3x</li><li>Menu highlight colour and overlay transparency</li><li>Panorama 65:24</li><li>Focus stacking with any lens</li></ul><p>and 24 more</p></div></div>
@@ -50,7 +50,7 @@ The author paused the project on 2026-11-20 and again on 2026-12-23, and the rep
 **For this camera:** 30 features, including Color Profile for 12 colours, Highlight and Shadow per picture mode and Digital Teleconverter 1x, 2x and 3x.
 { .card-for }
 
-**Get it:** [mod-builder-1.42](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.42), 31 Dec 2026 · [Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md)
+**Get it:** [mod-builder-1.43](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.43), 31 Dec 2026 · [Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/main/builder/README.md)
 { .card-get }
 
 [Install a mod on this camera](../cameras/em1-iii.md) · [Research and tests](../cameras/em1-iii.md#research)
@@ -430,26 +430,25 @@ Adds Picture Mode to the custom-button picker. The mod list of 2026-11-22 had th
 
 <div class="release-item" markdown="1">
 
-**[E-M1 III Mod Builder 1.42](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.42)** · 31 Dec 2026
+**[E-M1 III Mod Builder 1.43](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.43)** · 31 Dec 2026
 { .release-head }
 
-- Color Profile gains luminance for 12 colours beside saturation. The custom button cycles saturation, luminance and off.
-- The author reports luminance and the new screen layout camera-tested on 2026-12-31.
+- In Color Profile the colour choice now goes round from the last colour to the first. This change was checked in an emulator only.
 - 24 mods in total, applied to the official firmware 1.6 that the app downloads.
 
 Unofficial firmware builder; flashing modified firmware is at your own risk, and the apps are unsigned.
 { .release-warning }
 
-OM-D E-M1 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.42)
+OM-D E-M1 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.43)
 { .release-scope }
 
 </div>
 
-[All 16 releases](../releases/em1-iii-mod-builder.md)
+[All 17 releases](../releases/em1-iii-mod-builder.md)
 
 ## Status and open questions { #research-notes }
 
-Active again. The repository was not public on 2026-12-27 and was back by 2026-12-31. The latest packaged builder is mod-builder-1.42 (2026-12-31) for stock firmware 1.6. It adds a Color Profile picture mode with saturation and luminance for 12 colours, which the author reports camera-tested. The README lists a slight flicker in its editor, says the editor can stay on screen while a USB cable to a computer is plugged in, and says some labels still show the old names. If the camera restarts on Diorama in the picture mode list, it says to turn Diorama I and II off in the Picture Mode Settings.
+Active again. The repository was not public on 2026-12-27 and was back by 2026-12-31. The latest packaged builder is mod-builder-1.43 (2026-12-31) for stock firmware 1.6. It has a Color Profile picture mode with saturation and luminance for 12 colours, which the author reports camera-tested. In 1.43 the colour choice goes round from the last colour to the first, checked in an emulator only. The README lists a slight flicker in its editor, says the editor can stay on screen while a USB cable to a computer is plugged in, and says some labels still show the old names. If the camera restarts on Diorama in the picture mode list, it says to turn Diorama I and II off in the Picture Mode Settings.
 
 - [Multiple Exposure showed no preview between frames 2–3 and 3–4, with a fix in test 1.746. The author removed the mod from the main branch on 2026-11-24 without recording a camera result for that test.](https://github.com/dfeldt91-blip/E-M1-Miii/blob/ae16f3d2836e7273164c7cd3497237117c8b9ff9/docs/FINDINGS.md) (paused)
 
@@ -488,5 +487,6 @@ Active again. The repository was not public on 2026-12-27 and was back by 2026-1
 - [E-M1 III mod list at 1.40](../sources/em1m3.mods140.md)
 - [E-M1 III mod list at 1.41](../sources/em1m3.mods141.md)
 - [E-M1 III mod list at 1.42](../sources/em1m3.mods142.md)
+- [E-M1 III mod list at 1.43](../sources/em1m3.mods143.md)
 
 [Canonical record](../../records/projects/em1-iii-mod-builder.yaml) · Last reviewed 31 Dec 2026.

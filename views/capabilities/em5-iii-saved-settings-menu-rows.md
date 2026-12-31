@@ -20,7 +20,7 @@ A Live ND Shooting row after High Res Shot in Shooting Menu 2 opens a native pag
 
 - The settings-tail idea comes from the Caduceus E-P7 internal-storage research (which follows the Caduceus OM-3 port).
 - Test build only; none is published.
-- A battery pull loses changes since the last save; a settings reset does not clear the block (marker and range checks cover it).
+- A battery pull loses changes since the last save; that a settings reset leaves the block alone is read from the code and was not tested.
 - RC Mode moves to the end of Shooting Menu 1 because a tab page holds at most 7 rows.
 
 ## Sources and record
@@ -28,4 +28,4 @@ A Live ND Shooting row after High Res Shot in Shooting Menu 2 opens a native pag
 - [Saved mod settings and native menu rows on the E-M5 III](../sources/em5n.saved-settings.md)
 - [E-P7 looks kept in the camera's own memory](../sources/ep7.internal-storage.md)
 
-[Canonical record](../../records/capabilities/em5-iii/em5-iii-saved-settings.yaml) · Last reviewed 19 Nov 2026.
+[Canonical record](../../records/capabilities/em5-iii/em5-iii-saved-settings.yaml) · Last reviewed 31 Dec 2026.

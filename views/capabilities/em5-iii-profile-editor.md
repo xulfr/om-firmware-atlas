@@ -8,7 +8,7 @@ Test builds make the hidden Color and Monochrome Profile modes selectable and ed
 
 **Firmware:** [OM-D E-M5 Mark III firmware 1.7](../cameras/em5-iii.md#firmware-em5-iii-1700) · **Mod build:** unpublished test builds (2026-11-19 to 2026-11-20)
 
-Color Profile and Monochrome Profile (three slots each) are entries in the Picture Mode carousel; INFO opens an editor with the colour or mono wheel (the E-M1 III 1.6 wheel routines, relocated) and a side bar with dial-set rows; colour (12 hue sectors) and mono (filter, level) edits apply to live view and photos, and per-slot sharpness and contrast are set from the Super Control Panel. A side bar of rows edits each profile's own tone curve (Highlight & Shadow, Midtone) with the live histogram behind it.
+Color Profile and Monochrome Profile are entries in the Picture Mode carousel; INFO opens an editor with the colour or mono wheel (the E-M1 III 1.6 wheel routines, relocated) and a side bar with dial-set rows; saturation in 12 hue sectors and the mono filter and level apply to live view and photos, and per-slot sharpness and contrast are set from the Super Control Panel. A side bar of rows edits each profile's own tone curve (Highlight & Shadow, Midtone) with the live histogram behind it.
 
 **Availability:** experimental branch. **Implementation basis:** reported.
 
@@ -19,6 +19,9 @@ Color Profile and Monochrome Profile (three slots each) are entries in the Pictu
 ## Limits
 
 - Test builds only; none is published.
+- The editor builds offer one profile of each kind, not the three slots each that the firmware holds.
+- The hue and lightness controls work, but the notes have not checked what they do to a picture.
+- The free tone curve editor works on the camera, but its first version made no difference to live view, and may not change photos either.
 - The firmware already holds the profile settings and processing; the builds add selection and the editor.
 - Restoring the hidden slots follows the Caduceus OM-5 II port; card-loaded looks are not built yet.
 - The wheel pictures come from the PEN-F, because the E-M1 III does not ship them.
@@ -28,4 +31,4 @@ Color Profile and Monochrome Profile (three slots each) are entries in the Pictu
 - [Color and Monochrome Profile on the E-M5 III](../sources/em5n.profiles.md)
 - [Caduceus OM-5 overview](../sources/om5.readme.md)
 
-[Canonical record](../../records/capabilities/em5-iii/em5-iii-profile-editor.yaml) · Last reviewed 21 Nov 2026.
+[Canonical record](../../records/capabilities/em5-iii/em5-iii-profile-editor.yaml) · Last reviewed 31 Dec 2026.

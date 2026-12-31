@@ -1,6 +1,34 @@
 schema_version: 1
 records:
 - type: release
+  id: release.omcap.v0.12.3
+  project_id: project.omcap
+  tag: v0.12.3
+  title: v0.12.3
+  date: '2026-12-30'
+  prerelease: false
+  camera_ids:
+  - camera.em1
+  - camera.pen-f
+  highlights:
+  - Tighter limits on what a phone or another device on your network may change or fetch. Not tested with a camera yet.
+  - The folder for copies can now be chosen only on the computer itself.
+  source_ref: source.omcap.changelog
+- type: release
+  id: release.omcap.v0.12.2
+  project_id: project.omcap
+  tag: v0.12.2
+  title: v0.12.2
+  date: '2026-12-30'
+  prerelease: false
+  camera_ids:
+  - camera.em1
+  - camera.pen-f
+  highlights:
+  - AI noise reduction no longer makes pictures too soft. Its strength now follows the noise in the picture.
+  - RAW pictures are sharpened lightly after noise reduction. Not tested with a camera yet.
+  source_ref: source.omcap.changelog
+- type: release
   id: release.omcap.v0.12.1
   project_id: project.omcap
   tag: v0.12.1

@@ -4,14 +4,14 @@
 
 Each patch with its origin, effect and test status, plus credits and licence limits.
 
-**[Open original source](https://github.com/HolmHaensel/em1-fwmod/blob/9c6ec2d0619e1f41efc0cd5f275b5db94e62aa06/README.md)**
+**[Open original source](https://github.com/HolmHaensel/em1-fwmod/blob/691f845ea3e36ae55edacc4621a1b2179b952da0/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `9c6ec2d0619e1f41efc0cd5f275b5db94e62aa06`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
+**Revision / release:** `691f845ea3e36ae55edacc4621a1b2179b952da0`. **Retrieved:** 2026-12-31. **Last source check:** 2026-12-31.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-fwmod.yaml) · Last reviewed 29 Dec 2026.
+[Canonical record](../../records/sources/em1-fwmod.yaml) · Last reviewed 31 Dec 2026.

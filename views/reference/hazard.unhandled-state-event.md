@@ -19,10 +19,10 @@ Route events an added state does not need to a stock no-op handler.
 
 - **Physical camera** ([Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)): On the E-M5 III, release events without a handler in a ported Live ND state lost frames at 1/125 s; no-op handlers fixed it. Source: [Live ND port layers](../sources/em5n.port-layers.md).
 
-**[Full detail upstream](https://github.com/nsud-dev/olympus-firmware-notes/blob/0a5472fbd546ac69480eff6fd57a3f2babc8eed7/docs/firmware/live-nd-port-layers.md#join-points-found-on-the-camera)**
+**[Full detail upstream](https://github.com/nsud-dev/olympus-firmware-notes/blob/bea6572c8309ecda92218fd942624afa92b2ee37/docs/firmware/live-nd-port-layers.md#join-points-found-on-the-camera)**
 
 ## Sources and record
 
 - [Live ND port layers](../sources/em5n.port-layers.md)
 
-[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Last reviewed 18 Nov 2026.
+[Canonical record](../../records/reference/hazards-em5-iii.yaml) · Last reviewed 31 Dec 2026.

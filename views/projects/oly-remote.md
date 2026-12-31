@@ -11,10 +11,10 @@ A simple Wi-Fi remote for Android.
 
 </div>
 
-**Type:** tool · **Latest release:** [v1.2-build28](https://github.com/RigacciOrg/oly-remote/releases/tag/v1.2-build28), 27 Dec 2026 · **Maintained by** [RigacciOrg](https://github.com/RigacciOrg)
+**Type:** tool · **Latest release:** [v1.3-build34](https://github.com/RigacciOrg/oly-remote/releases/tag/v1.3-build34), 31 Dec 2026 · **Maintained by** [RigacciOrg](https://github.com/RigacciOrg)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Remote control with live view</li><li>Live Bulb and Live Time</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Remote control with live view</li><li>Live Bulb and Live Time</li><li>Live Composite</li></ul></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -52,24 +52,38 @@ since v1.2-build28
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Live Composite** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-live-composite }
+
+Watch a Live Composite exposure build up on the phone.
+
+since v1.3-build34
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
 
 <div class="release-item" markdown="1">
 
-**[Oly Remote 1.2 build 28](https://github.com/RigacciOrg/oly-remote/releases/tag/v1.2-build28)** · 27 Dec 2026
+**[Oly Remote 1.3 build 34](https://github.com/RigacciOrg/oly-remote/releases/tag/v1.3-build34)** · 31 Dec 2026
 { .release-head }
 
-- Live Bulb and Live Time
+- Live Composite mode
+- Fixes a dropped connection during long exposures
+- Fixes the focus frame not being released
 
 </div>
 
-[All 2 releases](../releases/oly-remote.md)
+[All 3 releases](../releases/oly-remote.md)
 
 ## Status and open questions { #research-notes }
 
-Version 1.2 build 28 is from 2026-12-27. The page does not list the cameras it was tested with. Live Composite is not supported yet.
+Version 1.3 build 34 (2026-12-31) is the current release. It adds Live Composite. The page does not list the cameras it was tested with.
 
 ## Related work
 
@@ -79,4 +93,4 @@ Version 1.2 build 28 is from 2026-12-27. The page does not list the cameras it w
 
 - [Oly Remote overview](../sources/oly-remote.readme.md)
 
-[Canonical record](../../records/projects/oly-remote.yaml) · Last reviewed 28 Dec 2026.
+[Canonical record](../../records/projects/oly-remote.yaml) · Last reviewed 31 Dec 2026.

@@ -4,14 +4,14 @@
 
 Planned, done and not-planned work as the owner describes it: a photo-only port, level gauge, black and white films and Channel Swap done, and Film Rolls taken out.
 
-**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/2e73bed65098e812718f7d524fd78d20d245eb89/ROADMAP.md)**
+**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/51bd472df15998d5a2a696552776dd7932f69917/ROADMAP.md)**
 
 **Kind:** github file. **Locator:** ROADMAP.md: colour profiles, lenses, buttons and "Video: not planned".
 
-**Revision / release:** `2e73bed65098e812718f7d524fd78d20d245eb89`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
+**Revision / release:** `51bd472df15998d5a2a696552776dd7932f69917`. **Retrieved:** 2026-12-31. **Last source check:** 2026-12-31.
 
 **Publication:** public. Attributed summary; statuses are the owner's own.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Last reviewed 29 Dec 2026.
+[Canonical record](../../records/sources/om3.yaml) · Last reviewed 31 Dec 2026.

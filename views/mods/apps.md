@@ -71,7 +71,7 @@ Control the original E-M1 from your computer, with no firmware change.
 For: OM-D E-M1, PEN-F, OM-D E-M1 Mark II
 { .card-cameras }
 
-Latest: v0.12.1, 29 Dec 2026
+Latest: v0.12.3, 30 Dec 2026
 { .card-meta }
 
 </div>
@@ -110,7 +110,7 @@ Latest: v0.5-build7, 8 Nov 2026
 
 A simple Wi-Fi remote for Android.
 
-Latest: v1.2-build28, 27 Dec 2026
+Latest: v1.3-build34, 31 Dec 2026
 { .card-meta }
 
 </div>

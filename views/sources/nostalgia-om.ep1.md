@@ -4,14 +4,14 @@
 
 State, install steps and build notes of the E-P1 alpha.
 
-**[Open original source](https://github.com/SengokuCola/Nostalgia-OM/blob/8ca4f8fd5d1c4d9b8bf6ff8217676509b5bc8083/docs/EP1.md)**
+**[Open original source](https://github.com/SengokuCola/Nostalgia-OM/blob/9c0cec02fe1ec9c9737545df7baab1885e0dad39/docs/EP1.md)**
 
 **Kind:** github file. **Locator:** docs/EP1.md.
 
-**Revision / release:** `8ca4f8fd5d1c4d9b8bf6ff8217676509b5bc8083`. **Retrieved:** 2026-12-23. **Last source check:** 2026-12-23.
+**Revision / release:** `9c0cec02fe1ec9c9737545df7baab1885e0dad39`. **Retrieved:** 2026-12-31. **Last source check:** 2026-12-31.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/nostalgia-om.yaml) · Last reviewed 23 Dec 2026.
+[Canonical record](../../records/sources/nostalgia-om.yaml) · Last reviewed 31 Dec 2026.

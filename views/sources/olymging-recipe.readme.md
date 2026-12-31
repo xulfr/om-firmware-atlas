@@ -2,16 +2,16 @@
 
 # Olymging Recipe overview and install
 
-Features and test state per camera, install steps, limits and going back to stock.
+Supported cameras with their test state, features per camera, install steps and going back to stock.
 
-**[Open original source](https://github.com/gguram/Olymging_Recipe/blob/c312e3a12a2f211343a5de634de49d133001980b/README_EN.md)**
+**[Open original source](https://github.com/gguram/Olymging_Recipe/blob/5cb2db075ae0bf1b12c681ecbe727750c0eb9f1a/README_EN.md)**
 
 **Kind:** github file. **Locator:** README_EN.md.
 
-**Revision / release:** `c312e3a12a2f211343a5de634de49d133001980b`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
+**Revision / release:** `5cb2db075ae0bf1b12c681ecbe727750c0eb9f1a`. **Retrieved:** 2026-12-31. **Last source check:** 2026-12-31.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/olymging-recipe.yaml) · Last reviewed 29 Dec 2026.
+[Canonical record](../../records/sources/olymging-recipe.yaml) · Last reviewed 31 Dec 2026.

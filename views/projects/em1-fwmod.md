@@ -196,4 +196,4 @@ v0.2.0 (2026-12-29) is the current release. The author flashed and tested its bu
 - [em1-fwmod builds and hashes](../sources/em1fwmod.builds.md)
 - [em1-fwmod test log](../sources/em1fwmod.tests.md)
 
-[Canonical record](../../records/projects/em1-fwmod.yaml) · Last reviewed 29 Dec 2026.
+[Canonical record](../../records/projects/em1-fwmod.yaml) · Last reviewed 31 Dec 2026.

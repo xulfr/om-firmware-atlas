@@ -2,16 +2,16 @@
 
 # EM12 Firmware overview and install
 
-Versions, features, camera test results and install steps.
+Versions up to the 1.6.1-alpha test build, features, camera test results and install steps.
 
-**[Open original source](https://github.com/jinl1874/em12-firmware/blob/e0477dae7985faa4dd91e48459f852f1866e7900/README.md)**
+**[Open original source](https://github.com/jinl1874/em12-firmware/blob/116499549b0614df3595000c7797490be8d1184c/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `e0477dae7985faa4dd91e48459f852f1866e7900`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `116499549b0614df3595000c7797490be8d1184c`. **Retrieved:** 2026-12-31. **Last source check:** 2026-12-31.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em12-firmware.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/sources/em12-firmware.yaml) · Last reviewed 31 Dec 2026.

@@ -4,14 +4,14 @@
 
 Every added feature with its guide, how releases are tested, and install steps. Since December it lists the webcam and tethered shooting for a Mac.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/a660c6f65b4472e678935bcfaadf795d3f0feb8b/README.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/cdab6a55cc1ac7d324627a527edfa7ab5fcde2b3/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `a660c6f65b4472e678935bcfaadf795d3f0feb8b`. **Retrieved:** 2026-12-29. **Last source check:** 2026-12-29.
+**Revision / release:** `cdab6a55cc1ac7d324627a527edfa7ab5fcde2b3`. **Retrieved:** 2026-12-31. **Last source check:** 2026-12-31.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 29 Dec 2026.
+[Canonical record](../../records/sources/epm2mod.yaml) · Last reviewed 31 Dec 2026.

@@ -1,6 +1,19 @@
 schema_version: 1
 records:
 - type: release
+  id: release.oly-remote.v1.3-build34
+  project_id: project.oly-remote
+  tag: v1.3-build34
+  title: Oly Remote 1.3 build 34
+  date: '2026-12-31'
+  prerelease: false
+  camera_ids: []
+  highlights:
+  - Live Composite mode
+  - Fixes a dropped connection during long exposures
+  - Fixes the focus frame not being released
+  source_ref: source.oly-remote.readme
+- type: release
   id: release.oly-remote.v1.2-build28
   project_id: project.oly-remote
   tag: v1.2-build28

@@ -22,7 +22,7 @@ The widest set of extras for the OM-D E-M1 Mark II.
 **Type:** mod · **Cameras:** [OM-D E-M1 Mark II](#for-em1-ii) · **Latest release:** [v1.6.0](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.0), 22 Dec 2026 · **Newer test version:** [v1.6.1-alpha (pre-release)](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.1-alpha), 28 Dec 2026 · **Maintained by** [jinl1874](https://github.com/jinl1874)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>More picture formats</li><li>XPan 65:24</li><li>12-colour wheel</li><li>Looks on a button</li><li>Shutter sounds</li><li>Digital crop and AF-ON</li></ul><p>and 3 more</p></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>More picture formats</li><li>XPan 65:24</li><li>12-colour wheel</li><li>Looks on a button</li><li>Shutter sounds</li><li>Digital crop and AF-ON</li></ul><p>and 4 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -45,7 +45,7 @@ The menus and documents are in Chinese. The camera keeps showing 3.7.0 as its ve
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 9 features, including More picture formats, XPan 65:24 and 12-colour wheel.
+**For this camera:** 10 features, including More picture formats, XPan 65:24 and 12-colour wheel.
 { .card-for }
 
 **Get it:** [v1.6.0](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.0), 22 Dec 2026 · [Install guide](https://github.com/jinl1874/em12-firmware/blob/main/README.md)
@@ -173,6 +173,18 @@ A script by abalakov turns the added menu text into English. Its author calls it
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**32 looks** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-32-looks }
+
+Looks from the SD card in four groups of eight, instead of eight in all. In the test version, not checked on a camera.
+
+[OM-D E-M1 Mark II](../cameras/em1-ii.md) · since v1.6.1-alpha
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
@@ -201,9 +213,10 @@ OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atl
 **[v1.6.1-alpha (test version)](https://github.com/jinl1874/em12-firmware/releases/tag/v1.6.1-alpha)** <span class="pill pill-alpha">Pre-release</span> · 28 Dec 2026
 { .release-head }
 
-- A test build. Its changes are not described in the repository, and the Atlas could not read the release page.
+- 32 looks from the SD card, in four groups of eight, instead of eight.
+- A smaller distance scale for manual focus that no longer stays on the screen in playback.
 
-A test version, only for the E-M1 Mark II. The README still names 1.6.0 as the current version and 1.5.2 as the one to go back to.
+A test version, only for the E-M1 Mark II. The project checked it on a computer only, not on a camera. Handheld Live ND still blurs. If you go back to an earlier test build, put your saved copy of E125CFG.IDX back on the card. 1.6.0 is the current release, and the README names 1.5.2 as the one to go back to.
 { .release-warning }
 
 OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=EM12+Firmware+%C2%B7+v1.6.1-alpha)
@@ -215,7 +228,7 @@ OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atl
 
 ## Status and open questions { #research-notes }
 
-Version 1.6.0 (2026-12-22) is the current release; 1.6.1-alpha (2026-12-28) is a test version. The README says the publisher did a first test on a camera and that it needs more testing with other bodies, lenses and cards. It names 1.5.2 (2026-12-18), fully tested on a camera, as the version to go back to.
+Version 1.6.0 (2026-12-22) is the current release; 1.6.1-alpha (2026-12-28) is a test version that was checked on a computer only, not on a camera. The README says the publisher did a first test on a camera and that it needs more testing with other bodies, lenses and cards. It names 1.5.2 (2026-12-18), fully tested on a camera, as the version to go back to.
 
 ## Talk and report { #where-to-talk }
 
@@ -233,4 +246,4 @@ Version 1.6.0 (2026-12-22) is the current release; 1.6.1-alpha (2026-12-28) is a
 - [EM12 Firmware 1.6.0 notes](../sources/em12-firmware.v160.md)
 - [EM12 Firmware English menu script](../sources/em12-firmware.english.md)
 
-[Canonical record](../../records/projects/em12-firmware.yaml) · Last reviewed 29 Dec 2026.
+[Canonical record](../../records/projects/em12-firmware.yaml) · Last reviewed 31 Dec 2026.

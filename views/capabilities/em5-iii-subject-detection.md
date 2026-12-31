@@ -2,7 +2,7 @@
 
 # E-M5 III own subject detection on the image engine (OM-5 II-based test firmware)
 
-The authors' own network program and bird model run beside live view and drive C-AF to a detected bird in test firmware; tracking is not finished and nothing is released.
+The authors' own network program and bird model run beside live view and drive C-AF to a detected bird in test firmware; tracking still needs work and nothing is released.
 
 **Camera:** [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md) · **Project:** [Oly Firmware Notes and Mods (E-M5 Mark III)](../projects/em5-iii-notes.md)
 
@@ -19,12 +19,12 @@ An image-engine network program written by the notes' authors (built on atx's fe
 ## Limits
 
 - Test firmware based on the OM-5 II software, not a patch to stock E-M5 III 1.7; no build is published and the notes say they ship no mods or builds.
-- Bird body AP50 is 0.03 behind the E-M1X bird network (0.680 against 0.712); head, eye and false-bird rates are better. Cats, dogs and people are still in training.
-- Re-finding a lost subject and tracking hand-over with the OM-1-style tracker are in progress.
+- Bird body AP50 is 0.03 behind the E-M1X bird network (0.680 against 0.712); head, eye and false-bird rates are better, but some head and eye answers in that test come from rules fitted to the E-M1X network's own boxes, so that part is less certain. Cats, dogs and people are still in training.
+- The camera's own tracker follows the model's boxes in C-AF with tracking. Picture sharpness was not measured, and fast subjects and re-finding a lost subject still need work.
 - Contains no Olympus or OM System code or weights by the authors' account; the E-M1X job was used only as a yardstick.
 
 ## Sources and record
 
 - [Subject detection research](../sources/em5n.subject-detection.md)
 
-[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Last reviewed 7 Dec 2026.
+[Canonical record](../../records/capabilities/em5-iii/em5-iii-features.yaml) · Last reviewed 31 Dec 2026.

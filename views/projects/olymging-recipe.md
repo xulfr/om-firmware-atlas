@@ -16,10 +16,10 @@ Use Nikon recipes and Lightroom presets inside an Olympus camera.
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-D E-M1 Mark II](#for-em1-ii), [OM-D E-M5 Mark II](#for-em5-ii), [OM-D E-M10 Mark II](#for-em10-ii), [OM-D E-M1](#for-em1), [OM-D E-M5](#for-em5), [OM-D E-M5 Mark III](#for-em5-iii) · **Latest release:** [hs3](https://github.com/gguram/Olymging_Recipe/releases/tag/hs3), 28 Dec 2026 · **Maintained by** [gguram](https://github.com/gguram)
+**Type:** mod · **Cameras:** [OM-D E-M1 Mark II](#for-em1-ii), [OM-D E-M5 Mark II](#for-em5-ii), [OM-D E-M10 Mark II](#for-em10-ii), [OM-D E-M1](#for-em1), [OM-D E-M5](#for-em5), [OM-D E-M5 Mark III](#for-em5-iii) · **Latest release:** [v1.5.2](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.2), 31 Dec 2026 · **Maintained by** [gguram](https://github.com/gguram)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Recipes from Nikon and Lightroom files</li><li>Heavy and Super Heavy modes</li><li>Film grain</li><li>Star ratings</li><li>E-M10 Mark II test version</li><li>Hybrid shutter</li></ul><p>and 3 more</p></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Recipes from Nikon and Lightroom files</li><li>Heavy and Super Heavy modes</li><li>Film grain</li><li>Star ratings</li><li>E-M10 Mark II test version</li><li>Hybrid shutter</li></ul><p>and 4 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -40,10 +40,10 @@ In playback, a button gives photos a star rating that Lightroom and Windows can 
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 5 features, including Recipes from Nikon and Lightroom files, Heavy and Super Heavy modes and Film grain.
+**For this camera:** 6 features, including Recipes from Nikon and Lightroom files, Heavy and Super Heavy modes and Film grain.
 { .card-for }
 
-**Get it:** [hs3](https://github.com/gguram/Olymging_Recipe/releases/tag/hs3), 28 Dec 2026 · [Install guide](https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation)
+**Get it:** [v1.5.2](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.2), 31 Dec 2026 · [Install guide](https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation)
 { .card-get }
 
 [Install a mod on this camera](../cameras/em1-ii.md) · [Research and tests](../cameras/em1-ii.md#research)
@@ -59,7 +59,7 @@ In playback, a button gives photos a star rating that Lightroom and Windows can 
 **For this camera:** Listed for this camera: Recipes from Nikon and Lightroom files (released), Film grain (released), Star ratings (released).
 { .card-for }
 
-**Get it:** [g62-v9g](https://github.com/gguram/Olymging_Recipe/releases/tag/g62-v9g), 24 Dec 2026 · [Install guide](https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation)
+**Get it:** [v1.5.2](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.2), 31 Dec 2026 · [Install guide](https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation)
 { .card-get }
 
 [Install a mod on this camera](../cameras/em5-ii.md) · [Research and tests](../cameras/em5-ii.md#research)
@@ -70,10 +70,12 @@ In playback, a button gives photos a star rating that Lightroom and Windows can 
 
 ### OM-D E-M10 Mark II { #for-em10-ii }
 
-**For this camera:** A test version. Its current build has not been checked on a camera, so no install guide is linked here.
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** Test versions. Neither current build has been checked on a camera, so no install guide is linked here. The project has a report that exposure changes do not show in the viewfinder while a recipe is on.
 { .card-for }
 
-**Get it:** No release for this camera yet.
+**Get it:** [v1.5.2](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.2), 31 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/em10-ii.md) · [Research and tests](../cameras/em10-ii.md#research)
@@ -84,10 +86,12 @@ In playback, a button gives photos a star rating that Lightroom and Windows can 
 
 ### OM-D E-M1 { #for-em1 }
 
-**For this camera:** A test version that ran in an emulator only. The project says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** Test versions that ran in an emulator only. Going back to stock is not checked on a camera either. The project says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
 { .card-for }
 
-**Get it:** No release for this camera yet.
+**Get it:** [v1.5.2](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.2), 31 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/em1.md) · [Research and tests](../cameras/em1.md#research)
@@ -98,10 +102,12 @@ In playback, a button gives photos a star rating that Lightroom and Windows can 
 
 ### OM-D E-M5 { #for-em5 }
 
-**For this camera:** A test version that ran in an emulator only. The project says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** A test version that ran in an emulator only. Going back to stock is not checked on a camera either. The project says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
 { .card-for }
 
-**Get it:** No release for this camera yet.
+**Get it:** [v1.5.2](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.2), 31 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/em5.md) · [Research and tests](../cameras/em5.md#research)
@@ -112,10 +118,12 @@ In playback, a button gives photos a star rating that Lightroom and Windows can 
 
 ### OM-D E-M5 Mark III { #for-em5-iii }
 
-**For this camera:** A test version that ran in an emulator only. The project says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
+[Before you install: risks and recovery](../../docs/before-you-install.md)
+
+**For this camera:** A test version that ran in an emulator only. Going back to stock is not checked on a camera either. The project says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
 { .card-for }
 
-**Get it:** No release for this camera yet.
+**Get it:** [v1.5.2](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.2), 31 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Install a mod on this camera](../cameras/em5-iii.md) · [Research and tests](../cameras/em5-iii.md#research)
@@ -182,7 +190,7 @@ Rate photos in playback; Lightroom and Windows read the stars.
 **E-M10 Mark II test version** <span class="pill pill-testing">Testing</span>
 { .feature-head #feature-e-m10-mark-ii-test-version }
 
-Recipes, grain and ratings, not yet checked on a camera in the current build.
+Recipes, grain and ratings. A second test build adds the hybrid shutter, recipes kept in Mysets and an XMP file beside each RAW. Neither is checked on a camera.
 
 [OM-D E-M10 Mark II](../cameras/em10-ii.md)
 { .card-meta }
@@ -218,7 +226,7 @@ The same features as on the E-M1 Mark II, not yet run on a camera.
 **Original E-M1 test version** <span class="pill pill-testing">Testing</span>
 { .feature-head #feature-original-e-m1-test-version }
 
-Recipes, grain and ratings, not yet run on a camera.
+Recipes, grain, ratings and an XMP file beside each RAW. A second test build adds a midtone setting to Highlight and Shadow. Neither has run on a camera.
 
 [OM-D E-M1](../cameras/em1.md)
 { .card-meta }
@@ -230,9 +238,21 @@ Recipes, grain and ratings, not yet run on a camera.
 **Original E-M5 test version** <span class="pill pill-testing">Testing</span>
 { .feature-head #feature-original-e-m5-test-version }
 
-Up to 20 colour recipes, without grain or ratings, not yet run on a camera.
+Up to 20 colour recipes, which can be kept in Mysets, and an XMP file beside each RAW. No grain or ratings. Not yet run on a camera.
 
 [OM-D E-M5](../cameras/em5.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Longer video and focus stacking with any lens** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-longer-video-and-focus-stacking-with-any-lens }
+
+Removes the video recording limit and the lens check for focus stacking.
+
+[OM-D E-M1 Mark II](../cameras/em1-ii.md)
 { .card-meta }
 
 </div>
@@ -243,24 +263,25 @@ Up to 20 colour recipes, without grain or ratings, not yet run on a camera.
 
 <div class="release-item" markdown="1">
 
-**[Olymging Recipe hs3](https://github.com/gguram/Olymging_Recipe/releases/tag/hs3)** · 28 Dec 2026
+**[Olymging Recipe 1.5.2](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.2)** · 31 Dec 2026
 { .release-head }
 
-- Hybrid shutter: the shutter type follows the shutter speed, up to 1/32000. It is off by default.
+- A new test build for the original E-M1 stops one case where the Highlight and Shadow window closed by itself. This is not confirmed on a camera.
+- The other builds are unchanged, so there is no need to install them again.
 
-Use at your own risk. Above 1/8000, moving subjects can look skewed and LED light can show banding. The project does not promise that a failed update can be recovered.
+Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras. If the window still closes on the E-M1, take a picture right away; a log file is then left on the card.
 { .release-warning }
 
-OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+hs3)
+OM-D E-M1 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.2) · OM-D E-M5 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.2) · OM-D E-M10 Mark II: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+II+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.2) · OM-D E-M5 Mark III: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+Mark+III+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.2) · OM-D E-M1: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.2) · OM-D E-M5: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M5+%C2%B7+stock+firmware%3A+&package=Olymging+Recipe+%C2%B7+v1.5.2)
 { .release-scope }
 
 </div>
 
-[All 3 releases](../releases/olymging-recipe.md)
+[All 9 releases](../releases/olymging-recipe.md)
 
 ## Status and open questions { #research-notes }
 
-The E-M1 Mark II and E-M5 Mark II are the supported cameras and were tested on real ones. Test versions exist for the E-M5 Mark III, the original E-M1 and the original E-M5, which ran in an emulator only, and for the E-M10 Mark II, where only an earlier build was tried on a camera.
+Version 1.5.2 (2026-12-31) is the current release. One download covers all six cameras, and the tool marks each build as confirmed on a real camera or as a test build. Only the E-M1 Mark II and E-M5 Mark II have confirmed builds. The builds for the E-M5 Mark III, the original E-M1 and the original E-M5 ran in an emulator only. On the E-M10 Mark II only an earlier build was tried on a camera.
 
 ## Talk and report { #where-to-talk }
 
@@ -274,5 +295,7 @@ The E-M1 Mark II and E-M5 Mark II are the supported cameras and were tested on r
 ## Sources and record
 
 - [Olymging Recipe overview and install](../sources/olymging-recipe.readme.md)
+- [Olymging Recipe release history](../sources/olymging-recipe.releases.md)
+- [Olymging Recipe on the E-M10 Mark II](../sources/olymging-recipe.em10-ii.md)
 
-[Canonical record](../../records/projects/olymging-recipe.yaml) · Last reviewed 29 Dec 2026.
+[Canonical record](../../records/projects/olymging-recipe.yaml) · Last reviewed 31 Dec 2026.

@@ -78,6 +78,38 @@ Latest: v0.3.0-alpha1 (pre-release), 22 Dec 2026
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="OM-D E-M1 Mark II|OM-D E-M5 Mark II|OM-D E-M10 Mark II|OM-D E-M1|OM-D E-M5|OM-D E-M5 Mark III" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Recipes from Nikon and Lightroom files</li><li>Heavy and Super Heavy modes</li><li>Film grain</li><li>Star ratings</li><li>E-M10 Mark II test version</li><li>Hybrid shutter</li></ul><p>and 4 more</p></div></div>
+
+[Olymging Recipe](../projects/olymging-recipe.md){ .card-title }
+
+Use Nikon recipes and Lightroom presets inside an Olympus camera.
+
+For: OM-D E-M1 Mark II, OM-D E-M5 Mark II, OM-D E-M10 Mark II, OM-D E-M1, OM-D E-M5, OM-D E-M5 Mark III
+{ .card-cameras }
+
+Latest: v1.5.2, 31 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-3|PEN E-P1|OM-1" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Physical films</li><li>Film box</li><li>Sensor-shift composites</li><li>Date stamp</li><li>Spectra</li><li>OM-1 port (fork)</li></ul><p>and 3 more</p></div></div>
+
+[Nostalgia-OM](../projects/nostalgia-om.md){ .card-title }
+
+A film darkroom inside the OM-3, with a film box and a browser workbench.
+
+For: OM-3, PEN E-P1, OM-1
+{ .card-cameras }
+
+Latest: v0.9.0, 31 Dec 2026
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="OM-D E-M1 Mark III" markdown="1">
 
 <div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Color Profile for 12 colours</li><li>Highlight and Shadow per picture mode</li><li>Digital Teleconverter 1x, 2x and 3x</li><li>Menu highlight colour and overlay transparency</li><li>Panorama 65:24</li><li>Focus stacking with any lens</li></ul><p>and 24 more</p></div></div>
@@ -89,7 +121,23 @@ Pick firmware mods for the E-M1 Mark III and build your own update file.
 For: OM-D E-M1 Mark III
 { .card-cameras }
 
-Latest: mod-builder-1.42, 31 Dec 2026
+Latest: mod-builder-1.43, 31 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="CAMEDIA C-2|CAMEDIA C-720 Ultra Zoom" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Live view menu</li><li>Film recipes</li><li>RAW photos</li><li>Manual exposure</li><li>Lua scripts</li><li>Manual focus</li></ul><p>and 3 more</p></div></div>
+
+[EXSpark](../projects/exspark.md){ .card-title }
+
+RAW for two compacts from 2001 and 2002, and full manual control on the C-2.
+
+For: CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom
+{ .card-cameras }
+
+Latest: z2-fw-v1.1, 30 Dec 2026
 { .card-meta }
 
 </div>
@@ -106,22 +154,6 @@ For: OM-D E-M1
 { .card-cameras }
 
 Latest: v0.2.0, 29 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" data-filter-item data-camera="CAMEDIA C-2|CAMEDIA C-720 Ultra Zoom" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Live view menu</li><li>Film recipes</li><li>RAW photos</li><li>Manual exposure</li><li>Lua scripts</li><li>Manual focus</li></ul><p>and 3 more</p></div></div>
-
-[EXSpark](../projects/exspark.md){ .card-title }
-
-RAW for two compacts from 2001 and 2002, and full manual control on the C-2.
-
-For: CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom
-{ .card-cameras }
-
-Latest: z2-fw-v1.0, 29 Dec 2026
 { .card-meta }
 
 </div>
@@ -173,22 +205,6 @@ For: OM-D E-M10 Mark IV
 { .card-cameras }
 
 Latest: v0.5.3, 29 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" data-filter-item data-camera="OM-D E-M1 Mark II|OM-D E-M5 Mark II|OM-D E-M10 Mark II|OM-D E-M1|OM-D E-M5|OM-D E-M5 Mark III" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Recipes from Nikon and Lightroom files</li><li>Heavy and Super Heavy modes</li><li>Film grain</li><li>Star ratings</li><li>E-M10 Mark II test version</li><li>Hybrid shutter</li></ul><p>and 3 more</p></div></div>
-
-[Olymging Recipe](../projects/olymging-recipe.md){ .card-title }
-
-Use Nikon recipes and Lightroom presets inside an Olympus camera.
-
-For: OM-D E-M1 Mark II, OM-D E-M5 Mark II, OM-D E-M10 Mark II, OM-D E-M1, OM-D E-M5, OM-D E-M5 Mark III
-{ .card-cameras }
-
-Latest: hs3, 28 Dec 2026
 { .card-meta }
 
 </div>
@@ -323,7 +339,7 @@ Latest: v0.4.0, 23 Dec 2026
 
 <div class="project-card" data-filter-item data-camera="OM-D E-M1 Mark II" markdown="1">
 
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>More picture formats</li><li>XPan 65:24</li><li>12-colour wheel</li><li>Looks on a button</li><li>Shutter sounds</li><li>Digital crop and AF-ON</li></ul><p>and 3 more</p></div></div>
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>More picture formats</li><li>XPan 65:24</li><li>12-colour wheel</li><li>Looks on a button</li><li>Shutter sounds</li><li>Digital crop and AF-ON</li></ul><p>and 4 more</p></div></div>
 
 [EM12 Firmware](../projects/em12-firmware.md){ .card-title }
 
@@ -464,22 +480,6 @@ For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III, OM-D E-M1X, 
 { .card-cameras }
 
 Latest: dbv0.5.0.a, 15 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" data-filter-item data-camera="OM-3|PEN E-P1|OM-1" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Physical films</li><li>Film box</li><li>Sensor-shift composites</li><li>Date stamp</li><li>LookLab</li><li>OM-1 port (fork)</li></ul></div></div>
-
-[Nostalgia-OM](../projects/nostalgia-om.md){ .card-title }
-
-A film darkroom inside the OM-3, with a film box and a browser workbench.
-
-For: OM-3, PEN E-P1, OM-1
-{ .card-cameras }
-
-Latest: v0.8.0 (pre-release), 14 Dec 2026
 { .card-meta }
 
 </div>

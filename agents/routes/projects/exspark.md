@@ -9,7 +9,7 @@ RAW photos for the CAMEDIA C-2 (also sold as D-230) and C-720 Ultra Zoom, with m
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [exspark.yaml](../../../records/projects/exspark.yaml) | Project scope, related work and contribution destination | 5,170 | ~1,293 |
-| [exspark.yaml](../../../records/releases/exspark.yaml) | Releases, newest first, with install details and warnings | 5,231 | ~1,308 |
+| [exspark.yaml](../../../records/releases/exspark.yaml) | Releases, newest first, with install details and warnings | 5,849 | ~1,463 |
 | [exspark.yaml](../../../records/sources/exspark.yaml) | Find the relevant source/observation ID; use bounded reads | 1,289 | ~323 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

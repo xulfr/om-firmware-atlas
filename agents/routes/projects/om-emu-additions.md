@@ -2,13 +2,13 @@
 
 # om-emu additions (patch set)
 
-Eleven patches for the om-emu emulator that add screen layers and pre-flash crash checks.
+Thirteen patches for the om-emu emulator that add screen layers and pre-flash crash checks.
 
-[Contribution home](https://github.com/nsud-dev/olympus-firmware-notes/issues). Plain patch files for a fixed om-emu commit. Offered here until om-emu takes them upstream. Tested on E-M5 III 1.7, and briefly on OM-5 1.2 and OM-5 II 1.1 block 0.
+[Contribution home](https://github.com/nsud-dev/olympus-firmware-notes/issues). Plain patch files for one om-emu version of 2026-11-19; they may not apply to a newer one. Offered here until om-emu takes them upstream. Tested on E-M5 III 1.7, and briefly on OM-5 1.2 and OM-5 II 1.1 block 0.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om-emu-additions.yaml](../../../records/projects/om-emu-additions.yaml) | Project scope, related work and contribution destination | 2,959 | ~740 |
-| [em5-iii-notes-platform.yaml](../../../records/sources/em5-iii-notes-platform.yaml) | Find the relevant source/observation ID; use bounded reads | 5,356 | ~1,339 |
+| [om-emu-additions.yaml](../../../records/projects/om-emu-additions.yaml) | Project scope, related work and contribution destination | 3,170 | ~793 |
+| [em5-iii-notes-platform.yaml](../../../records/sources/em5-iii-notes-platform.yaml) | Find the relevant source/observation ID; use bounded reads | 5,387 | ~1,347 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

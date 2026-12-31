@@ -10,7 +10,7 @@ Model E109
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [E-M1 Panasonic Dual I.S.](#em1-dual-is) · [em1-fwmod](#em1-fwmod) · [In development](#in-development)
+On this page: [E-M1 Panasonic Dual I.S.](#em1-dual-is) · [em1-fwmod](#em1-fwmod) · [Olymging Recipe](#olymging-recipe)
 { .page-jumps }
 
 
@@ -75,14 +75,25 @@ Before you go back to the official file, set the right and down arrow buttons to
 
 </section>
 
-## In development { #in-development }
+<section class="model-panel" markdown="1">
 
-### Olymging Recipe { #olymging-recipe }
+## Olymging Recipe { #olymging-recipe }
 
-A test version that ran in an emulator only. The project says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
+Test versions that ran in an emulator only. Going back to stock is not checked on a camera either. The project says to install it only if you accept that the camera may no longer start, so no install guide is linked here.
+
+**v1.5.2**, 31 Dec 2026
+{ .release-scope }
+
+Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras. If the window still closes on the E-M1, take a picture right away; a log file is then left on the card.
+{ .release-warning }
+
+[Read release notes](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.2) · No separate install guide is recorded. Look for instructions in the release notes.
+
+**How it was tested.** No camera test recorded for this release.
 
 [Full project details](../projects/olymging-recipe.md#for-em1)
 
+</section>
 
 ## Apps for this camera { #apps }
 

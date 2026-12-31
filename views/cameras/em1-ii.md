@@ -63,27 +63,27 @@ Unofficial, and only for the E-M1 Mark II. The publisher did only a first camera
 
 ## Olymging Recipe { #olymging-recipe }
 
-**hs3**, 28 Dec 2026 · For official firmware 3.7
+**v1.5.2**, 31 Dec 2026 · For official firmware 3.7
 { .release-scope }
 
-Use at your own risk. Above 1/8000, moving subjects can look skewed and LED light can show banding. The project does not promise that a failed update can be recovered.
+Use at your own risk. Only the E-M1 Mark II and E-M5 Mark II builds are confirmed on real cameras. If the window still closes on the E-M1, take a picture right away; a log file is then left on the card.
 { .release-warning }
 
-[Install guide](https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation){ .btn .btn-primary } · [Release notes & files](https://github.com/gguram/Olymging_Recipe/releases/tag/hs3)
+[Install guide](https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#installation){ .btn .btn-primary } · [Release notes & files](https://github.com/gguram/Olymging_Recipe/releases/tag/v1.5.2)
 
 **What you get**
 
 - **Recipes from Nikon and Lightroom files.** Converted on your computer, then chosen from the Picture Mode list.
 - **Heavy and Super Heavy modes.** Closer to the original preset, with clarity, texture and dehaze, for about 4 or 16 seconds a photo.
 - **Film grain.** Six strengths, three sizes and optional colour grain, in photos only.
-- [2 more features](../projects/olymging-recipe.md#features)
+- [3 more features](../projects/olymging-recipe.md#features)
 
 **How it was tested.** No camera test recorded for this release.
 
 <div class="install-facts" markdown="1">
 
-- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. A window then builds the files; it can fetch the official firmware for you.
-- **Going back to stock.** The tool also saves the official file in a restore folder. Copy it to the card and update the same way.
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You download the official firmware file yourself. A window then checks it and builds the files. Choose the Confirmed build.
+- **Going back to stock.** The tool also saves the official file in a restore folder. Copy it to the card and update the same way. [Steps for going back](https://github.com/gguram/Olymging_Recipe/blob/main/README_EN.md#restoring-stock-firmware)
 
 </div>
 

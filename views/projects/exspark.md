@@ -18,7 +18,7 @@ RAW for two compacts from 2001 and 2002, and full manual control on the C-2.
 
 </div>
 
-**Type:** mod · **Cameras:** [CAMEDIA C-2](#for-c2), [CAMEDIA C-720 Ultra Zoom](#for-c720uz) · **Latest release:** [z2-fw-v1.0](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.0), 29 Dec 2026 · **Maintained by** [FamousMaslina](https://github.com/FamousMaslina)
+**Type:** mod · **Cameras:** [CAMEDIA C-2](#for-c2), [CAMEDIA C-720 Ultra Zoom](#for-c720uz) · **Latest release:** [z2-fw-v1.1](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.1), 30 Dec 2026 · **Maintained by** [FamousMaslina](https://github.com/FamousMaslina)
 { .facts }
 
 <div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Live view menu</li><li>Film recipes</li><li>RAW photos</li><li>Manual exposure</li><li>Lua scripts</li><li>Manual focus</li></ul><p>and 3 more</p></div></div>
@@ -191,18 +191,19 @@ ISO up to 1600 on both cameras, with an extra 1800 setting and BULB up to 60 sec
 
 <div class="release-item" markdown="1">
 
-**[DiMAGE Z2 firmware 1.0 and Core 1.5](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.0)** · 29 Dec 2026
+**[DiMAGE Z2 firmware 1.1](https://github.com/FamousMaslina/EXSpark/releases/tag/z2-fw-v1.1)** · 30 Dec 2026
 { .release-head }
 
-- Firmware for the Konica Minolta DiMAGE Z2, which is not an Olympus camera.
-- Its Core 1.5 file also works on a C-720 Ultra Zoom with firmware 2.0 and a C-2 with firmware 3.3.
+- For the Konica Minolta DiMAGE Z2, which is not an Olympus camera. The menu, Quick ISO and the live exposure meter now work in the viewfinder too.
+- Switches to show or hide the ISO, autofocus and battery information.
+- Core 1.5 is unchanged, so there is nothing new for the C-2 or the C-720 Ultra Zoom.
 
-Never install the Z2 firmware on an Olympus camera. On the C-2 and C-720 Ultra Zoom, replace only the Core file and keep a copy of the old one.
+Never install the Z2 firmware on an Olympus camera.
 { .release-warning }
 
 </div>
 
-[All 9 releases](../releases/exspark.md)
+[All 10 releases](../releases/exspark.md)
 
 ## Status and open questions { #research-notes }
 
@@ -220,4 +221,4 @@ C-720 Ultra Zoom firmware 2.0 (2026-12-27) and C-2 firmware 3.3 (2026-12-28) are
 - [EXSpark changelog](../sources/exspark.changelog.md)
 - [EXS-Harness overview](../sources/exspark.harness.md)
 
-[Canonical record](../../records/projects/exspark.yaml) · Last reviewed 29 Dec 2026.
+[Canonical record](../../records/projects/exspark.yaml) · Last reviewed 31 Dec 2026.

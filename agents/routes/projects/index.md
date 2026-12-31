@@ -74,7 +74,7 @@ Open only the matching route.
 | [olympus-wifi](olympus-wifi.md) | Python tools for Olympus cameras with Wi-Fi: download photos, watch live view, take pictures and set the clock. |
 | [olyom ISP bench](olyom-isp-bench.md) | A browser page that shows how the PEN-F and close relatives turn RAW data into a picture, step by step, mainly for sharpening. |
 | [OM-Emu](om-emu.md) | Firmware lab, model ports, traces and patch overlays. |
-| [om-emu additions (patch set)](om-emu-additions.md) | Eleven patches for the om-emu emulator that add screen layers and pre-flash crash checks. |
+| [om-emu additions (patch set)](om-emu-additions.md) | Thirteen patches for the om-emu emulator that add screen layers and pre-flash crash checks. |
 | [OM Firmware Index](om-firmware-index.md) | A searchable list of official Olympus and OM SYSTEM firmware: 159 cameras with model codes, newest versions and file names. |
 | [OM Photos](om-photos.md) | A Mac, iPhone and iPad app that imports photos over Wi-Fi or USB-C. In Chinese. |
 | [OM Recipe Viewer](om-recipe-viewer.md) | A web page that shows which colour profile, tone and white balance settings a camera used for a JPEG. |
