@@ -42,6 +42,8 @@ Ready-made looks inspired by film stocks, chosen on the camera.
 | [Film looks](../projects/epl8-film-simulations.md#feature-film-looks) | E-PL8 film simulations | PEN E-PL8 | <span class="pill pill-released">Available</span> |
 | [Film grain](../projects/epl1mod.md#feature-film-grain) | EPL1Mod | PEN E-PL1 | <span class="pill pill-released">Available</span> |
 | [Ten film looks](../projects/epl1mod.md#feature-ten-film-looks) | EPL1Mod | PEN E-PL1 | <span class="pill pill-released">Available</span> |
+| [ART BKT in RAW Data Edit](../projects/epm2mod.md#feature-art-bkt-in-raw-data-edit) | EPM2Mod | PEN E-PM2 | <span class="pill pill-released">Available</span> |
+| [Film simulations](../projects/epm2mod.md#feature-film-simulations) | EPM2Mod | PEN E-PM2 | <span class="pill pill-released">Available</span> |
 | [Looks applied as photos arrive](../projects/filmpen.md#feature-looks-applied-as-photos-arrive) | FilmPen | PEN E-PL9 | <span class="pill pill-released">Available</span> |
 | [161 film looks](../projects/fovea-film.md#feature-161-film-looks) | Fovea-Film | PEN E-PL3 | <span class="pill pill-released">Available</span> |
 | [Fun effects](../projects/fovea-film.md#feature-fun-effects) | Fovea-Film | PEN E-PL3 | <span class="pill pill-released">Available</span> |
@@ -52,8 +54,6 @@ Ready-made looks inspired by film stocks, chosen on the camera.
 | [Colour splash and film looks](../projects/em10-fw.md#feature-colour-splash-and-film-looks) | em10brew | OM-D E-M10 (Mark I) | <span class="pill pill-released">Available</span> |
 | [Film looks](../projects/om10mi-mods.md#feature-film-looks) | om10mi-mods | OM-D E-M10 (Mark I) | <span class="pill pill-released">Available</span> |
 | [Film looks](../projects/pen-ep-mods.md#feature-film-looks) | pen-ep-mods | PEN E-P1 | <span class="pill pill-released">Available</span> |
-| [ART BKT in RAW Data Edit](../projects/epm2mod.md#feature-art-bkt-in-raw-data-edit) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
-| [Film simulations](../projects/epm2mod.md#feature-film-simulations) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
 | [OM-1 port (fork)](../projects/nostalgia-om.md#feature-om-1-port-fork) | Nostalgia-OM | OM-1 | <span class="pill pill-beta">Beta</span> |
 | [Back to Film](../projects/db-firmware.md#feature-back-to-film) | db firmware / om-c-firmware | OM-5 Mark II, OM-5 | <span class="pill pill-beta">Beta</span> |
 | [Quasi-LUT and DBLink](../projects/db-firmware.md#feature-quasi-lut-and-dblink) | db firmware / om-c-firmware | OM-3, OM-5, OM-5 Mark II, OM-D E-M1 Mark III, OM-D E-M1X, OM-D E-M1 Mark II, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, PEN E-P7, OM-1, OM-1 Mark II | <span class="pill pill-beta">Beta</span> |
@@ -274,6 +274,7 @@ Peaking, focus distance, depth of field and preset focus.
 | [Focus distance and depth of field](../projects/caduceus-pen-f.md#feature-focus-distance-and-depth-of-field) | Caduceus for PEN-F | PEN-F | <span class="pill pill-released">Available</span> |
 | [Star focus aid](../projects/omcap.md#feature-star-focus-aid) | E-M1 Capture (omcap) | OM-D E-M1, PEN-F | <span class="pill pill-released">Available</span> |
 | [Focus peaking](../projects/epl1mod.md#feature-focus-peaking) | EPL1Mod | PEN E-PL1 | <span class="pill pill-released">Available</span> |
+| [Focus peaking](../projects/epm2mod.md#feature-focus-peaking) | EPM2Mod | PEN E-PM2 | <span class="pill pill-released">Available</span> |
 | [Snap focus (Preset MF)](../projects/epm2mod.md#feature-snap-focus-preset-mf) | EPM2Mod | PEN E-PM2 | <span class="pill pill-released">Available</span> |
 | [Manual focus](../projects/exspark.md#feature-manual-focus) | EXSpark | CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom | <span class="pill pill-released">Available</span> |
 | [Peaking, zebra and histogram](../projects/fovea-film.md#feature-peaking-zebra-and-histogram) | Fovea-Film | PEN E-PL3 | <span class="pill pill-released">Available</span> |
@@ -281,7 +282,6 @@ Peaking, focus distance, depth of field and preset focus.
 | [Focus peaking and grids](../projects/air-m5view.md#feature-focus-peaking-and-grids) | OlympusAir M5View | Air A01 | <span class="pill pill-released">Available</span> |
 | [Film grain and peaking colours](../projects/om10mi-mods.md#feature-film-grain-and-peaking-colours) | om10mi-mods | OM-D E-M10 (Mark I) | <span class="pill pill-released">Available</span> |
 | [Focus peaking and zebra](../projects/pen-ep-mods.md#feature-focus-peaking-and-zebra) | pen-ep-mods | PEN E-P1 | <span class="pill pill-released">Available</span> |
-| [Focus peaking](../projects/epm2mod.md#feature-focus-peaking) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
 | [Battery percentage and Live Info](../projects/caduceus-em10-ii.md#feature-battery-percentage-and-live-info) | Caduceus for E-M10 Mark II | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
 | [AF limiter](../projects/pen-f-live-nd.md#feature-af-limiter) | PEN-F Live ND and films | PEN-F | <span class="pill pill-testing">Testing</span> |
 | [Focus distance, depth of field and focus meter](../projects/fenykl.md#feature-focus-distance-depth-of-field-and-focus-meter) | fenykl | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
@@ -337,7 +337,7 @@ Shoot faster, shoot earlier or shoot on a timer.
 | [AE and focus bracketing](../projects/caduceus-ep7.md#feature-ae-and-focus-bracketing) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
 | [Pro Capture H and L](../projects/caduceus-ep7.md#feature-pro-capture-h-and-l) | Caduceus for E-P7 | PEN E-P7 | <span class="pill pill-released">Available</span> |
 | [Queue that finishes on its own](../projects/revive-e300.md#feature-queue-that-finishes-on-its-own) | E-300 custom firmware | E-300 | <span class="pill pill-released">Available</span> |
-| [Interval shooting](../projects/epm2mod.md#feature-interval-shooting) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
+| [Interval shooting](../projects/epm2mod.md#feature-interval-shooting) | EPM2Mod | PEN E-PM2 | <span class="pill pill-released">Available</span> |
 | [12.5 and 16.7 fps bursts](../projects/db-firmware.md#feature-12-5-and-16-7-fps-bursts) | db firmware / om-c-firmware | OM-1 | <span class="pill pill-beta">Beta</span> |
 | [Pre-capture](../projects/caduceus-em10-ii.md#feature-pre-capture) | Caduceus for E-M10 Mark II | OM-D E-M10 Mark II | <span class="pill pill-testing">Testing</span> |
 | [Bursts past a full buffer](../projects/e500-firmware-mods.md#feature-bursts-past-a-full-buffer) | E-500 bracketing mod | E-500 | <span class="pill pill-testing">Testing</span> |
@@ -388,6 +388,8 @@ Auto ISO limits, spot metering and shutter behaviour.
 |---|---|---|---|
 | [High Res Shot and Live ND](../projects/caduceus-em10-iv.md#feature-high-res-shot-and-live-nd) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-released">Available</span> |
 | [Film ISO](../projects/caduceus-om3.md#feature-film-iso) | Caduceus for OM-3 | OM-3 | <span class="pill pill-released">Available</span> |
+| [Lowest S/S Setting for ISO Auto](../projects/epm2mod.md#feature-lowest-s-s-setting-for-iso-auto) | EPM2Mod | PEN E-PM2 | <span class="pill pill-released">Available</span> |
+| [Spot metering at the AF point](../projects/epm2mod.md#feature-spot-metering-at-the-af-point) | EPM2Mod | PEN E-PM2 | <span class="pill pill-released">Available</span> |
 | [ISO and long exposures](../projects/exspark.md#feature-iso-and-long-exposures) | EXSpark | CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom | <span class="pill pill-released">Available</span> |
 | [Manual exposure](../projects/exspark.md#feature-manual-exposure) | EXSpark | CAMEDIA C-2 | <span class="pill pill-released">Available</span> |
 | [RAW photos](../projects/exspark.md#feature-raw-photos) | EXSpark | CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom | <span class="pill pill-released">Available</span> |
@@ -396,8 +398,6 @@ Auto ISO limits, spot metering and shutter behaviour.
 | [Exposure by touch](../projects/air-m5view.md#feature-exposure-by-touch) | OlympusAir M5View | Air A01 | <span class="pill pill-released">Available</span> |
 | [Wider ISO-Auto range](../projects/em1-ii-final-mod.md#feature-wider-iso-auto-range) | em1II-final-mod | OM-D E-M1 Mark II | <span class="pill pill-released">Available</span> |
 | [Focus peaking and zebra](../projects/pen-ep-mods.md#feature-focus-peaking-and-zebra) | pen-ep-mods | PEN E-P1 | <span class="pill pill-released">Available</span> |
-| [Lowest S/S Setting for ISO Auto](../projects/epm2mod.md#feature-lowest-s-s-setting-for-iso-auto) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
-| [Spot metering at the AF point](../projects/epm2mod.md#feature-spot-metering-at-the-af-point) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
 | [Hybrid Shutter](../projects/db-firmware.md#feature-hybrid-shutter) | db firmware / om-c-firmware | OM-1, OM-1 Mark II, OM-3, OM-5, OM-5 Mark II, OM-D E-M1X, OM-D E-M1 Mark III, PEN E-P7 | <span class="pill pill-beta">Beta</span> |
 | [Slowest shutter speed for ISO-Auto](../projects/db-firmware.md#feature-slowest-shutter-speed-for-iso-auto) | db firmware / om-c-firmware | OM-D E-M5 Mark II, OM-D E-M5, OM-D E-M10 Mark IV, OM-D E-M10 Mark II, OM-D E-M10 (Mark I) | <span class="pill pill-beta">Beta</span> |
 | [Long brackets](../projects/e500-firmware-mods.md#feature-long-brackets) | E-500 bracketing mod | E-500 | <span class="pill pill-testing">Testing</span> |
@@ -602,6 +602,8 @@ What the display shows and how the menus look.
 | [Level line](../projects/caduceus-om3.md#feature-level-line) | Caduceus for OM-3 | OM-3 | <span class="pill pill-released">Available</span> |
 | [Shooting screen information](../projects/caduceus-om3.md#feature-shooting-screen-information) | Caduceus for OM-3 | OM-3 | <span class="pill pill-released">Available</span> |
 | [Look names](../projects/caduceus-pen-f.md#feature-look-names) | Caduceus for PEN-F | PEN-F | <span class="pill pill-released">Available</span> |
+| [Level gauge](../projects/epm2mod.md#feature-level-gauge) | EPM2Mod | PEN E-PM2 | <span class="pill pill-released">Available</span> |
+| [Light Box](../projects/epm2mod.md#feature-light-box) | EPM2Mod | PEN E-PM2 | <span class="pill pill-released">Available</span> |
 | [Live view menu](../projects/exspark.md#feature-live-view-menu) | EXSpark | CAMEDIA C-720 Ultra Zoom | <span class="pill pill-released">Available</span> |
 | [Lua scripts](../projects/exspark.md#feature-lua-scripts) | EXSpark | CAMEDIA C-2 | <span class="pill pill-released">Available</span> |
 | [Peaking, zebra and histogram](../projects/fovea-film.md#feature-peaking-zebra-and-histogram) | Fovea-Film | PEN E-PL3 | <span class="pill pill-released">Available</span> |
@@ -611,8 +613,6 @@ What the display shows and how the menus look.
 | [Battery percentage on the screen](../projects/em1-fwmod.md#feature-battery-percentage-on-the-screen) | em1-fwmod | OM-D E-M1 | <span class="pill pill-released">Available</span> |
 | [Build tag on the firmware screen](../projects/em1-fwmod.md#feature-build-tag-on-the-firmware-screen) | em1-fwmod | OM-D E-M1 | <span class="pill pill-released">Available</span> |
 | [Range select in playback](../projects/em1-ii-final-mod.md#feature-range-select-in-playback) | em1II-final-mod | OM-D E-M1 Mark II | <span class="pill pill-released">Available</span> |
-| [Level gauge](../projects/epm2mod.md#feature-level-gauge) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
-| [Light Box](../projects/epm2mod.md#feature-light-box) | EPM2Mod | PEN E-PM2 | <span class="pill pill-beta">Beta</span> |
 | [OM-1 port (fork)](../projects/nostalgia-om.md#feature-om-1-port-fork) | Nostalgia-OM | OM-1 | <span class="pill pill-beta">Beta</span> |
 | [Battery percentage](../projects/db-firmware.md#feature-battery-percentage) | db firmware / om-c-firmware | OM-5, OM-5 Mark II, OM-D E-M5 Mark III, OM-D E-M10 Mark IV, PEN E-P7 | <span class="pill pill-beta">Beta</span> |
 | [Film camera viewfinder](../projects/db-firmware.md#feature-film-camera-viewfinder) | db firmware / om-c-firmware | OM-1, OM-1 Mark II, OM-3, OM-5, OM-5 Mark II | <span class="pill pill-beta">Beta</span> |

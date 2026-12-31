@@ -446,8 +446,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/evidence/epm2mod.yaml": {
-      "approx_tokens": 2165,
-      "bytes": 8660,
+      "approx_tokens": 2841,
+      "bytes": 11364,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/evidence/fenykl.yaml": {
@@ -866,8 +866,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/epm2mod.yaml": {
-      "approx_tokens": 2674,
-      "bytes": 10693,
+      "approx_tokens": 2704,
+      "bytes": 10813,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/exspark.yaml": {
@@ -1696,8 +1696,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/epm2mod.yaml": {
-      "approx_tokens": 3810,
-      "bytes": 15238,
+      "approx_tokens": 4043,
+      "bytes": 16171,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/exspark.yaml": {

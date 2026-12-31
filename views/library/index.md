@@ -21,6 +21,7 @@ What one person saw on one build, on a camera, in an emulator or in the code.
 
 | Observation | Result | Camera | Date |
 |---|---|---|---|
+| [EPM2Mod webcam-19 camera tests on Olympus PEN E-PM2](../evidence/epm2-webcam-19.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PM2 | 29 Dec 2026 |
 | [Asclepius v0.1 on the PEN E-PL8: the author's camera test passes](../evidence/asclepius-v01-epl8-author-test.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PL8 | 25 Dec 2026 |
 | [Asclepius development builds on the PEN E-PL8: the author's feature tests](../evidence/asclepius-dev-builds-epl8-author-tests.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PL8 | 25 Dec 2026 |
 | [E-P7 om-usb 1.0 (U5f): camera and automation tests](../evidence/ep7-om-usb-u5f.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-P7 | 19 Dec 2026 |
@@ -257,6 +258,7 @@ Everything the Atlas cites, at the version it read.
 | [EPM2Mod 2026.11.20-rc.6](../sources/epm2.rc6.md) | cfu288/EPM2Mod | 29 Dec 2026 |
 | [EPM2Mod 2026.11.25-rc.1](../sources/epm2.v20261125-rc1.md) | cfu288/EPM2Mod | 29 Dec 2026 |
 | [EPM2Mod 2026.12.11 release notes](../sources/epm2.v20261211.md) | cfu288/EPM2Mod | 13 Dec 2026 |
+| [EPM2Mod film simulation guide (v2026.12.29)](../sources/epm2.guide-film-looks.md) | cfu288/EPM2Mod | 31 Dec 2026 |
 | [EPM2Mod install and restore for peaking-mf](../sources/epm2.install-peaking-mf.md) | cfu288/EPM2Mod | 26 Dec 2026 |
 | [EPM2Mod overview](../sources/epm2.readme.md) | cfu288/EPM2Mod | 29 Dec 2026 |
 | [EPM2Mod pinned build](../sources/epm2.install.md) | cfu288/EPM2Mod | 2 Dec 2026 |
@@ -267,6 +269,7 @@ Everything the Atlas cites, at the version it read.
 | [EPM2Mod webcam guide](../sources/epm2.guide-webcam.md) | cfu288/EPM2Mod | 29 Dec 2026 |
 | [EPM2Mod webcam-18 camera log](../sources/epm2.camera-log-webcam-18.md) | cfu288/EPM2Mod | 29 Dec 2026 |
 | [EPM2Mod webcam-19 camera log](../sources/epm2.camera-log-webcam-19.md) | cfu288/EPM2Mod | 29 Dec 2026 |
+| [EPM2Mod webcam-19 test report](../sources/epm2.test-report-webcam-19.md) | cfu288/EPM2Mod | 31 Dec 2026 |
 | [films-look-exif camera log](../sources/epm2.camera-log.md) | cfu288/EPM2Mod | 26 Dec 2026 |
 | [films-twelve-off camera log](../sources/epm2.camera-log-twelve-off.md) | cfu288/EPM2Mod | 26 Dec 2026 |
 | [Olympus custom firmware landscape](../sources/epm2.landscape.md) | cfu288/EPM2Mod | 29 Dec 2026 |

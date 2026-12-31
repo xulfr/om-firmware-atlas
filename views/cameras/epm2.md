@@ -33,11 +33,11 @@ Unofficial firmware, only for the Olympus PEN E-PM2. The webcam and tethered sho
 **What you get**
 
 - **Mysets on Fn and the top menu.** Switch to a saved Myset with one press of Fn, or pick My1 to My4 on the top menu in place of iAUTO.
-- **Film simulations.** Up to 12 of 32 film simulations in the ART entries, loaded from a card file with Load Looks; kept after power-off. For photos and live view; the photo records the film's name.
+- **Film simulations.** Up to 12 of 47 film simulations in the ART entries, loaded from a card file with Load Looks; kept after power-off. For photos and live view; the photo records the film's name.
 - **Interval shooting.** Time Lapse Settings with up to 240 frames.
 - [11 more features](../projects/epm2mod.md#features)
 
-**How it was tested.** No camera test recorded for this release. See the camera report for [film-tables-fix](../evidence/epm2-film-tables-fix.md).
+**How it was tested.** No camera test recorded for this release. See the camera report for [webcam-19](../evidence/epm2-webcam-19.md).
 
 <div class="install-facts" markdown="1">
 
@@ -77,6 +77,7 @@ Each result belongs to the project and build in its row. An emulator run does no
 
 ### Other observations
 
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [EPM2Mod webcam-19 camera tests on Olympus PEN E-PM2](../evidence/epm2-webcam-19.md)
 - <span class="mark mark-pass"></span> **Camera test · reported working** · [E-PM2 film-tables-fix owner camera test](../evidence/epm2-film-tables-fix.md)
 - <span class="mark mark-pass"></span> **Camera test · reported working** · [E-PM2 cold-start-fix owner camera test](../evidence/epm2-cold-start-fix.md)
 - <span class="mark mark-pass"></span> **Camera test · reported working** · [E-PM2 peaking-mf owner camera test](../evidence/epm2-peaking-mf.md)

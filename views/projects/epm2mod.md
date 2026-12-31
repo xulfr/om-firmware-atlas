@@ -82,10 +82,10 @@ Switch to a saved Myset with one press of Fn, or pick My1 to My4 on the top menu
 
 <div class="feature-card" markdown="1">
 
-**Film simulations** <span class="pill pill-beta">Beta</span>
+**Film simulations** <span class="pill pill-released">Available</span>
 { .feature-head #feature-film-simulations }
 
-Up to 12 of 32 film simulations in the ART entries, loaded from a card file with Load Looks; kept after power-off. For photos and live view; the photo records the film's name.
+Up to 12 of 47 film simulations in the ART entries, loaded from a card file with Load Looks; kept after power-off. For photos and live view; the photo records the film's name.
 
 [PEN E-PM2](../cameras/epm2.md) · since v2026.11.20-rc.1 · [Evidence](../capabilities/epm2-films-look-exif.md)
 { .card-meta }
@@ -94,7 +94,7 @@ Up to 12 of 32 film simulations in the ART entries, loaded from a card file with
 
 <div class="feature-card" markdown="1">
 
-**Interval shooting** <span class="pill pill-beta">Beta</span>
+**Interval shooting** <span class="pill pill-released">Available</span>
 { .feature-head #feature-interval-shooting }
 
 Time Lapse Settings with up to 240 frames.
@@ -106,7 +106,7 @@ Time Lapse Settings with up to 240 frames.
 
 <div class="feature-card" markdown="1">
 
-**Level gauge** <span class="pill pill-beta">Beta</span>
+**Level gauge** <span class="pill pill-released">Available</span>
 { .feature-head #feature-level-gauge }
 
 The firmware's own gauge as an LV-Info view, with calibration and the histogram screen's shooting information. Three data edits, no new code.
@@ -118,7 +118,7 @@ The firmware's own gauge as an LV-Info view, with calibration and the histogram 
 
 <div class="feature-card" markdown="1">
 
-**Focus peaking** <span class="pill pill-beta">Beta</span>
+**Focus peaking** <span class="pill pill-released">Available</span>
 { .feature-head #feature-focus-peaking }
 
 From rc.3, focus peaking stays visible in normal live view in MF with any lens. MF Assist also shows peaking when the focus ring turns. 2026.11.25-rc.1 moves part of it so that cold starts are no longer slow.
@@ -130,7 +130,7 @@ From rc.3, focus peaking stays visible in normal live view in MF with any lens. 
 
 <div class="feature-card" markdown="1">
 
-**Lowest S/S Setting for ISO Auto** <span class="pill pill-beta">Beta</span>
+**Lowest S/S Setting for ISO Auto** <span class="pill pill-released">Available</span>
 { .feature-head #feature-lowest-s-s-setting-for-iso-auto }
 
 In P and A, the shutter speed at which ISO Auto starts to rise; a copy of the PEN-F 3.1's logic.
@@ -142,7 +142,7 @@ In P and A, the shutter speed at which ISO Auto starts to rise; a copy of the PE
 
 <div class="feature-card" markdown="1">
 
-**Spot metering at the AF point** <span class="pill pill-beta">Beta</span>
+**Spot metering at the AF point** <span class="pill pill-released">Available</span>
 { .feature-head #feature-spot-metering-at-the-af-point }
 
 Custom Menu E › Spot Metering moves Spot, Spot Hilight and Spot Shadow metering to a touched point or the selected AF target, as on the E-M5 II. Off by default; faces are ignored.
@@ -154,7 +154,7 @@ Custom Menu E › Spot Metering moves Spot, Spot Hilight and Spot Shadow meterin
 
 <div class="feature-card" markdown="1">
 
-**Light Box** <span class="pill pill-beta">Beta</span>
+**Light Box** <span class="pill pill-released">Available</span>
 { .feature-head #feature-light-box }
 
 Shows two photos side by side in playback, as one switch in the ▶ Info list as on the E-M10 and later bodies; the control dial zooms one step per click. The display code was already in the firmware.
@@ -166,7 +166,7 @@ Shows two photos side by side in playback, as one switch in the ▶ Info list as
 
 <div class="feature-card" markdown="1">
 
-**ART BKT in RAW Data Edit** <span class="pill pill-beta">Beta</span>
+**ART BKT in RAW Data Edit** <span class="pill pill-released">Available</span>
 { .feature-head #feature-art-bkt-in-raw-data-edit }
 
 A fifth RAW Data Edit row develops one RAW once per film simulation ticked in ART BKT, each JPEG with its film's name. Not camera-tested with keys or power-off during the run, or a full card.
@@ -178,7 +178,7 @@ A fifth RAW Data Edit row develops one RAW once per film simulation ticked in AR
 
 <div class="feature-card" markdown="1">
 
-**Disable IBIS** <span class="pill pill-beta">Beta</span>
+**Disable IBIS** <span class="pill pill-released">Available</span>
 { .feature-head #feature-disable-ibis }
 
 An installer option for bodies with a broken image stabilizer (the IS icon blinks), which turns the stabilizer off at start; the project's survey says it was camera-tested on a body with a broken stabilizer.
@@ -202,7 +202,7 @@ Fn drives the lens to a preset focus distance so you can shoot without waiting f
 
 <div class="feature-card" markdown="1">
 
-**Debug Log** <span class="pill pill-beta">Beta</span>
+**Debug Log** <span class="pill pill-released">Available</span>
 { .feature-head #feature-debug-log }
 
 A Custom Menu J row, Off by default, that writes EPM2LOG.BIN to the card for developers.
@@ -305,6 +305,8 @@ The latest final release is v2026.12.29. It adds a webcam and tethered shooting 
 - [EPM2Mod 2026.12.11 release notes](../sources/epm2.v20261211.md)
 - [EPM2Mod webcam guide](../sources/epm2.guide-webcam.md)
 - [EPM2Mod tethered shooting guide](../sources/epm2.guide-tethered.md)
+- [EPM2Mod film simulation guide (v2026.12.29)](../sources/epm2.guide-film-looks.md)
+- [EPM2Mod webcam-19 test report](../sources/epm2.test-report-webcam-19.md)
 - [EPM2Mod webcam-19 camera log](../sources/epm2.camera-log-webcam-19.md)
 - [EPM2Mod webcam-18 camera log](../sources/epm2.camera-log-webcam-18.md)
 

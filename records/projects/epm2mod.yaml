@@ -34,6 +34,8 @@ records:
   - source.epm2.v20261211
   - source.epm2.guide-webcam
   - source.epm2.guide-tethered
+  - source.epm2.guide-film-looks
+  - source.epm2.test-report-webcam-19
   - source.epm2.camera-log-webcam-19
   - source.epm2.camera-log-webcam-18
   topics:
@@ -122,21 +124,21 @@ records:
     since: v2026.12.11
     source_ref: source.epm2.v20261211
   - name: Film simulations
-    summary: Up to 12 of 32 film simulations in the ART entries, loaded from a card file with Load Looks; kept after power-off.
+    summary: Up to 12 of 47 film simulations in the ART entries, loaded from a card file with Load Looks; kept after power-off.
       For photos and live view; the photo records the film's name.
     camera_ids:
     - camera.epm2
-    status: beta
+    status: released
     themes:
     - film-looks
     since: v2026.11.20-rc.1
-    source_ref: source.epm2.install
+    source_ref: source.epm2.guide-film-looks
     capability_id: capability.epm2-films-look-exif
   - name: Interval shooting
     summary: Time Lapse Settings with up to 240 frames.
     camera_ids:
     - camera.epm2
-    status: beta
+    status: released
     themes:
     - bursts
     since: null
@@ -146,7 +148,7 @@ records:
       Three data edits, no new code.
     camera_ids:
     - camera.epm2
-    status: beta
+    status: released
     themes:
     - screens
     since: null
@@ -156,7 +158,7 @@ records:
       when the focus ring turns. 2026.11.25-rc.1 moves part of it so that cold starts are no longer slow.
     camera_ids:
     - camera.epm2
-    status: beta
+    status: released
     themes:
     - focus-aids
     since: v2026.11.20-rc.3
@@ -165,7 +167,7 @@ records:
     summary: In P and A, the shutter speed at which ISO Auto starts to rise; a copy of the PEN-F 3.1's logic.
     camera_ids:
     - camera.epm2
-    status: beta
+    status: released
     themes:
     - exposure
     since: null
@@ -175,7 +177,7 @@ records:
       AF target, as on the E-M5 II. Off by default; faces are ignored.
     camera_ids:
     - camera.epm2
-    status: beta
+    status: released
     themes:
     - exposure
     since: v2026.11.25-rc.1
@@ -185,7 +187,7 @@ records:
       the control dial zooms one step per click. The display code was already in the firmware.
     camera_ids:
     - camera.epm2
-    status: beta
+    status: released
     themes:
     - screens
     since: null
@@ -195,7 +197,7 @@ records:
       name. Not camera-tested with keys or power-off during the run, or a full card.
     camera_ids:
     - camera.epm2
-    status: beta
+    status: released
     themes:
     - film-looks
     since: null
@@ -205,7 +207,7 @@ records:
       off at start; the project's survey says it was camera-tested on a body with a broken stabilizer.
     camera_ids:
     - camera.epm2
-    status: beta
+    status: released
     since: null
     source_ref: source.epm2.model-matrix
   - name: Snap focus (Preset MF)
@@ -223,7 +225,7 @@ records:
     summary: A Custom Menu J row, Off by default, that writes EPM2LOG.BIN to the card for developers.
     camera_ids:
     - camera.epm2
-    status: beta
+    status: released
     since: null
     source_ref: source.epm2.install
   - name: Webcam for Mac
