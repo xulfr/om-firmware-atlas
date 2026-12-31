@@ -10,7 +10,7 @@ Firmware mod for the 2012 PEN E-PM2 with film simulations, interval shooting, le
 |---|---|---:|---:|
 | [epm2mod.yaml](../../../records/projects/epm2mod.yaml) | Project scope, related work and contribution destination | 10,813 | ~2,704 |
 | [epm2mod.yaml](../../../records/releases/epm2mod.yaml) | Releases, newest first, with install details and warnings | 10,726 | ~2,682 |
-| [epm2mod.yaml](../../../records/sources/epm2mod.yaml) | Find the relevant source/observation ID; use bounded reads | 16,171 | ~4,043 |
+| [epm2mod.yaml](../../../records/sources/epm2mod.yaml) | Find the relevant source/observation ID; use bounded reads | 16,215 | ~4,054 |
 | [epm2mod.yaml](../../../records/evidence/epm2mod.yaml) | Find the relevant source/observation ID; use bounded reads | 11,364 | ~2,841 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

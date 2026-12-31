@@ -1696,8 +1696,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/epm2mod.yaml": {
-      "approx_tokens": 4043,
-      "bytes": 16171,
+      "approx_tokens": 4054,
+      "bytes": 16215,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/exspark.yaml": {

@@ -268,7 +268,7 @@ Everything the Atlas cites, at the version it read.
 | [EPM2Mod tethered shooting guide](../sources/epm2.guide-tethered.md) | cfu288/EPM2Mod | 29 Dec 2026 |
 | [EPM2Mod webcam guide](../sources/epm2.guide-webcam.md) | cfu288/EPM2Mod | 29 Dec 2026 |
 | [EPM2Mod webcam-18 camera log](../sources/epm2.camera-log-webcam-18.md) | cfu288/EPM2Mod | 29 Dec 2026 |
-| [EPM2Mod webcam-19 camera log](../sources/epm2.camera-log-webcam-19.md) | cfu288/EPM2Mod | 29 Dec 2026 |
+| [EPM2Mod webcam-19 camera log](../sources/epm2.camera-log-webcam-19.md) | cfu288/EPM2Mod | 31 Dec 2026 |
 | [EPM2Mod webcam-19 test report](../sources/epm2.test-report-webcam-19.md) | cfu288/EPM2Mod | 31 Dec 2026 |
 | [films-look-exif camera log](../sources/epm2.camera-log.md) | cfu288/EPM2Mod | 26 Dec 2026 |
 | [films-twelve-off camera log](../sources/epm2.camera-log-twelve-off.md) | cfu288/EPM2Mod | 26 Dec 2026 |

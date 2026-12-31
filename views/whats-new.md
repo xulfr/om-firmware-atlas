@@ -19,6 +19,7 @@ Releases, test results and research notes, by the date each was published or, fo
 
 | Date | What | Kind | Camera |
 |---|---|---|---|
+| 31 Dec | [3 pages read from cfu288/EPM2Mod](https://github.com/cfu288/EPM2Mod)<br>EPM2Mod webcam-19 camera log; EPM2Mod film simulation guide (v2026.12.29); EPM2Mod webcam-19 test report | Research notes |  |
 | 29 Dec | [RAWSpark V0.5-b0018](https://github.com/FamousMaslina/RAWSpark/releases/tag/V0.5-b0018)<br>Converts RAW files from the Konica Minolta DiMAGE Z2 as well. | Release | CAMEDIA C-2, CAMEDIA C-720 Ultra Zoom |
 | 29 Dec | [E-M1 Capture (omcap) v0.12.1](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.1)<br>Time-lapse movies in Full HD or 4K that keep the shape of the pictures. | Release | OM-D E-M1, PEN-F |
 | 29 Dec | [OM-Emu v2026.12.28.2](https://github.com/flatpanda/om-emu/releases/tag/v2026.12.28.2)<br>The firmware's own subject detection runs on your pictures. | Release |  |
@@ -32,7 +33,7 @@ Releases, test results and research notes, by the date each was published or, fo
 | 29 Dec | [6 pages read from hessius/Caduceus-EM10IV](https://github.com/hessius/Caduceus-EM10IV)<br>Caduceus for E-M10 Mark IV address map, E140 1.1; Caduceus for E-M10 Mark IV hardware test log; Caduceus for E-M10 Mark IV install guide; and 3 more | Research notes |  |
 | 29 Dec | [8 pages read from flatpanda/om-emu](https://github.com/flatpanda/om-emu)<br>OM-Emu architecture; OM-Emu study of Caduceus OM-3; Acquisition and containers; and 5 more | Research notes |  |
 | 29 Dec | [EPM2Mod webcam-19 camera tests on Olympus PEN E-PM2](evidence/epm2-webcam-19.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-PM2 |
-| 29 Dec | [8 pages read from cfu288/EPM2Mod](https://github.com/cfu288/EPM2Mod)<br>EPM2Mod webcam-18 camera log; EPM2Mod webcam-19 camera log; E-PM2 feasibility and real limits; and 5 more | Research notes |  |
+| 29 Dec | [7 pages read from cfu288/EPM2Mod](https://github.com/cfu288/EPM2Mod)<br>EPM2Mod webcam-18 camera log; E-PM2 feasibility and real limits; EPM2Mod tethered shooting guide; and 4 more | Research notes |  |
 | 29 Dec | [7 pages read from androidfanman/caduceus-om3](https://github.com/androidfanman/caduceus-om3)<br>Caduceus OM-3 developer notes; OM-3 card formats; LookLab import and preview updates; and 4 more | Research notes |  |
 | 29 Dec | [4 pages read from HolmHaensel/em1-fwmod](https://github.com/HolmHaensel/em1-fwmod)<br>em1-fwmod builds and hashes; em1-fwmod install guide; em1-fwmod overview and patches; and 1 more | Research notes |  |
 | 29 Dec | [3 pages read from BlueRibbonBeer/om1-color-profiles](https://github.com/BlueRibbonBeer/om1-color-profiles)<br>OM-1 colour wheel notes; OM-1 photo shapes notes; OM-1 colour profiles overview and build | Research notes |  |
