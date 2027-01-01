@@ -1,5 +1,6 @@
 {
  "branches": [
+  "gh-pages",
   "main"
  ],
  "firmware_downloads": [],
@@ -7,7 +8,7 @@
  "full_name": "FamousMaslina/EXSpark",
  "head": "c0a5d4a07d314f0521aa9f6a539510d2a1195444",
  "head_date": "2026-12-30",
- "observed_on": "2026-12-31",
+ "observed_on": "2027-01-01",
  "reachable": true,
  "releases": [
   {

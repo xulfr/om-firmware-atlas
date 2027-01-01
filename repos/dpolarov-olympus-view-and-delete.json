@@ -28,6 +28,7 @@
   "prepare/v1.4.6-help",
   "release-v1.3.13",
   "release/1.3.14-docs",
+  "release/google-play-1.4.7",
   "release/v1.3.11",
   "release/v1.3.12",
   "release/v1.3.8",
@@ -43,11 +44,48 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "dpolarov/olympus-view-and-delete",
- "head": "400aff5f61490fdcfa80cf5b2c14cd1e29b5c1f1",
- "head_date": "2026-12-17",
- "observed_on": "2026-12-31",
+ "head": "1d8f6e03f7a62b0aacda7f6bb662b875235a1a9f",
+ "head_date": "2027-01-01",
+ "observed_on": "2027-01-01",
  "reachable": true,
  "releases": [
+  {
+   "date": "2027-01-01",
+   "files": [
+    {
+     "digest": "sha256:3f38262cda5c38a7dc6bbb1f78bc3c1657dd51669d50642f4068e31e4f9ae75c",
+     "name": "OlympusView-Android.aab",
+     "size": 57125129
+    },
+    {
+     "digest": "sha256:692e61f2e1afdaf92278fe3539ed88bb0493fca0da4a8bea846906b3f17f3dab",
+     "name": "OlympusView-Android.apk",
+     "size": 58595459
+    },
+    {
+     "digest": "sha256:7d7b2c832f6a216dcda49d0c05c56f463d29fdc8ace87a35abf6e71e07b60992",
+     "name": "OlympusView-macOS.zip",
+     "size": 19766944
+    },
+    {
+     "digest": "sha256:b3f0e2cfb840feca4471e5fb3bfcf5ab229f80cb137982edd4affb702803e9c5",
+     "name": "OlympusView-Web.zip",
+     "size": 14254156
+    },
+    {
+     "digest": "sha256:109513c3ac9f5432c124d5e4756b6dfd538e57ec2e9d71728aededb143cacfb9",
+     "name": "OlympusView-Windows.zip",
+     "size": 13099182
+    },
+    {
+     "digest": "sha256:c140944932af1605fb856ae35cb8ad6b429c8572b6b953c5bf80a947f942bf49",
+     "name": "SHA256SUMS.txt",
+     "size": 444
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.4.7"
+  },
   {
    "date": "2026-12-02",
    "files": [
@@ -548,6 +586,12 @@
  "repo_id": "repo.dpolarov-olympus-view-and-delete",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "1d8f6e03f7a62b0aacda7f6bb662b875235a1a9f",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "name": "v1.4.7"
+  },
   {
    "commit": "a105b19d3c6895d7d9331e2a43bcdc43c23a38e7",
    "date": "2026-12-02",

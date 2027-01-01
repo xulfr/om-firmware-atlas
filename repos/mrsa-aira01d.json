@@ -7,11 +7,23 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "MRSa/AirA01d",
- "head": "a6908f2c5347596f042846a7b5bc61b07af22925",
- "head_date": "2026-12-31",
- "observed_on": "2026-12-31",
+ "head": "421a0de06029143a985c68e7dfae9a342192bb39",
+ "head_date": "2027-01-01",
+ "observed_on": "2027-01-01",
  "reachable": true,
  "releases": [
+  {
+   "date": "2027-01-01",
+   "files": [
+    {
+     "digest": "sha256:f29f7519d40b1558b0e6ea86ef36146108ade3aba3b8aaabbee816478727b1a7",
+     "name": "aiar01d-162-app-release.apk",
+     "size": 3165976
+    }
+   ],
+   "prerelease": false,
+   "tag": "v1.6.2"
+  },
   {
    "date": "2026-06-17",
    "files": [
@@ -41,6 +53,12 @@
  "repo_id": "repo.mrsa-aira01d",
  "schema_version": 1,
  "tags": [
+  {
+   "commit": "421a0de06029143a985c68e7dfae9a342192bb39",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "name": "v1.6.2"
+  },
   {
    "commit": "0aadd6ce5dd8a2ca897679d6ccb4a30826679ff8",
    "date": "2026-06-17",

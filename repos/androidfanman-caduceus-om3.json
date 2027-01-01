@@ -115,9 +115,9 @@
  "firmware_downloads": [],
  "firmware_files": [],
  "full_name": "androidfanman/caduceus-om3",
- "head": "51bd472df15998d5a2a696552776dd7932f69917",
- "head_date": "2026-12-30",
- "observed_on": "2026-12-31",
+ "head": "a40dc413d038793d0d438a46c7ebf7af0c5518f0",
+ "head_date": "2027-01-01",
+ "observed_on": "2027-01-01",
  "reachable": true,
  "releases": [
   {
