@@ -401,8 +401,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/evidence/asclepius.yaml": {
-      "approx_tokens": 882,
-      "bytes": 3527,
+      "approx_tokens": 1668,
+      "bytes": 6669,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/evidence/caduceus-em10-iv.yaml": {
@@ -646,8 +646,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/asclepius.yaml": {
-      "approx_tokens": 834,
-      "bytes": 3336,
+      "approx_tokens": 1407,
+      "bytes": 5626,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/cados.yaml": {
@@ -1176,8 +1176,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/releases/asclepius.yaml": {
-      "approx_tokens": 166,
-      "bytes": 664,
+      "approx_tokens": 343,
+      "bytes": 1371,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/releases/cados.yaml": {
@@ -1466,8 +1466,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/asclepius.yaml": {
-      "approx_tokens": 313,
-      "bytes": 1249,
+      "approx_tokens": 520,
+      "bytes": 2078,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/cados.yaml": {

@@ -10,7 +10,7 @@ Open only the matching route.
 | [OlympusAir M5View](air-m5view.md) | Turns a small M5Stack gadget into a live viewfinder and remote for the Olympus Air A01. |
 | [AirA01c and AirA01d](aira01-apps.md) | Two Android apps for the Olympus Air A01: one to shoot with, one to look after the camera. |
 | [airview](airview.md) | An electronic viewfinder for the Olympus Air A01, built on a Waveshare round touch display. |
-| [Asclepius](asclepius.md) | Adds 15 film looks and in-camera controls for them to the E-PL8 on 1.1, built on your computer from your own firmware file. |
+| [Asclepius](asclepius.md) | Massively configurable creative control for the E-PL8 on 1.1, with 18 custom look slots (15 original film looks ready to go), an H/S/L colour wheel, split toning, tone curves, grain and halation, all in camera. |
 | [CadOS](cados.md) | Focus peaking, warmer white balance, two more white balance slots and Panasonic aperture rings for the original E-M5 on 2.3. |
 | [Caduceus for E-M1 Mark II](caduceus-em1-ii.md) | Film looks from the SD card, 65:24 and 21:9 shapes, and longer movies for the E-M1 Mark II on 3.7. |
 | [Caduceus for E-M10 Mark II](caduceus-em10-ii.md) | An experimental Caduceus port for the E-M10 Mark II on 1.4 with 30 film looks and help for manual lenses. |

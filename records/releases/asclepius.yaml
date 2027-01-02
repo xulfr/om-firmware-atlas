@@ -1,6 +1,22 @@
 schema_version: 1
 records:
 - type: release
+  id: release.asclepius.v0.2
+  project_id: project.asclepius
+  tag: v0.2
+  title: Asclepius v0.2
+  date: '2027-01-01'
+  prerelease: false
+  camera_ids:
+  - camera.epl8
+  highlights:
+  - A web builder that makes the firmware file in the browser, and looks from your own .cube LUTs.
+  - A silent drive mode, and a slowest shutter speed setting for Auto ISO.
+  - Improved halation, and a new look fitting model made for the E-PL8.
+  warning: Tested on one camera by one person. Recovery from a bad modified firmware has not been proven. Coming from v0.1,
+    the saved settings of the 15 looks go back to their defaults. Unofficial, at your own risk.
+  source_ref: source.asclepius.release-v02
+- type: release
   id: release.asclepius.v0.1
   project_id: project.asclepius
   tag: v0.1

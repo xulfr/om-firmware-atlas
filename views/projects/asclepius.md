@@ -2,7 +2,7 @@
 
 # Asclepius
 
-Adjustable film looks, all in camera, for the PEN E-PL8.
+18 custom look slots and deep creative control, all in camera, for the PEN E-PL8.
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
@@ -13,26 +13,28 @@ Adjustable film looks, all in camera, for the PEN E-PL8.
 [Read the install guide](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/INSTALL.md){ .btn .btn-primary }
 [Project home](https://github.com/ClockworkIdiot/Asclepius_E-PL8){ .btn .btn-ghost }
 [Ask or report issues](https://github.com/ClockworkIdiot/Asclepius_E-PL8/issues){ .btn .btn-ghost }
-[Sample photos](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/e9cad2ececf4e522abd6a36e17d9a1d1084b361c/docs/SAMPLES.md){ .btn .btn-ghost }
+[Sample photos](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/46908120bde68a464f526b66acce57d4c268a0c8/docs/SAMPLES.md){ .btn .btn-ghost }
 [Known issues](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/KNOWN-ISSUES.md){ .btn .btn-ghost }
+[Web builder](https://clockworkidiot.github.io/Asclepius_GUI/){ .btn .btn-ghost }
+[Log reader](https://clockworkidiot.github.io/Asclepius_GUI/log.html){ .btn .btn-ghost }
 
 </div>
 
-**Type:** mod · **Cameras:** [PEN E-PL8](#for-epl8) · **Latest release:** [v0.1](https://github.com/ClockworkIdiot/Asclepius_E-PL8/releases/tag/v0.1), 25 Dec 2026 · **Maintained by** [ClockworkIdiot](https://github.com/ClockworkIdiot)
+**Type:** mod · **Cameras:** [PEN E-PL8](#for-epl8) · **Latest release:** [v0.2](https://github.com/ClockworkIdiot/Asclepius_E-PL8/releases/tag/v0.2), 1 Jan 2027 · **Maintained by** [ClockworkIdiot](https://github.com/ClockworkIdiot)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks</li><li>H/S/L Wheel</li><li>Tone settings for each look</li><li>Grain and halation</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks</li><li>H/S/L Wheel</li><li>Tone settings for each look</li><li>Grain and halation</li><li>Your own looks</li><li>Silent drive mode</li></ul><p>and 3 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
 
 ## About
 
-Adds seven black and white and eight colour looks after the stock Picture Modes. The stock modes and Art Filters stay as they are.
+18 custom look slots. 15 original film looks, seven black and white and eight colour, come ready to go, and your own 3D .cube LUTs can fill the free slots or replace any of them.
 
-Each look keeps its own settings, including colour, tone, split toning, grain and a neutral halation glow.
+Pick a look, then finesse it as you shoot, with H/S/L, colour, contrast, split toning, tone curves, channel swaps, grain and halation. Every look keeps its own settings, with quick and easy access on the Super Control Panel.
 
-The builder changes your own copy of the official 1.1 file. The project does not distribute camera firmware. Custom looks are planned.
+The stock Picture Modes and Art Filters stay untouched. The builder changes your own copy of the official 1.1 file, and the project does not distribute camera firmware.
 
 ## Cameras
 
@@ -42,10 +44,10 @@ The builder changes your own copy of the official 1.1 file. The project does not
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 4 features, including Film looks, H/S/L Wheel and Tone settings for each look.
+**For this camera:** 9 features, including Film looks, H/S/L Wheel and Tone settings for each look.
 { .card-for }
 
-**Get it:** [v0.1](https://github.com/ClockworkIdiot/Asclepius_E-PL8/releases/tag/v0.1), 25 Dec 2026 · [Install guide](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/INSTALL.md)
+**Get it:** [v0.2](https://github.com/ClockworkIdiot/Asclepius_E-PL8/releases/tag/v0.2), 1 Jan 2027 · [Install guide](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/INSTALL.md)
 { .card-get }
 
 [Install a mod on this camera](../cameras/epl8.md) · [Research and tests](../cameras/epl8.md#research)
@@ -100,9 +102,69 @@ Split toning, Blacks, Whites, base curve and channel swap, saved per look.
 **Grain and halation** <span class="pill pill-released">Available</span>
 { .feature-head #feature-grain-and-halation }
 
-Five grain strengths, four grain types and a neutral glow around highlights, for stills with a look.
+Five grain strengths, four grain types, and halation in three colours, for photos taken with a look. Not applied to video.
 
 [PEN E-PL8](../cameras/epl8.md) · since v0.1
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Your own looks** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-your-own-looks }
+
+3D .cube LUTs are fitted to the camera and added as looks, in a web builder or with a command-line tool.
+
+[PEN E-PL8](../cameras/epl8.md) · since v0.2
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Silent drive mode** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-silent-drive-mode }
+
+Single photos without the shutter sound, from 5 s to 1/1000 s. Long silent exposures have no noise reduction.
+
+[PEN E-PL8](../cameras/epl8.md) · since v0.2
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**ISO-Auto Min. Shutter** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-iso-auto-min-shutter }
+
+A Custom Menu setting for the slowest shutter speed used with Auto ISO, from 1/15 to 1/2000 s.
+
+[PEN E-PL8](../cameras/epl8.md) · since v0.2
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Look settings on the Super Control Panel** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-look-settings-on-the-super-control-panel }
+
+Quick and easy access to tweak all the new look settings, including grain and halation, highlight and shadow, the H/S/L Wheel and channel swap.
+
+[PEN E-PL8](../cameras/epl8.md) · since v0.2
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Web builder** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-web-builder }
+
+Make the firmware file in a desktop browser. Drop in your own LUTs, compare each look on photos and colour patches, fine-tune tone and colour, and re-order the list. Nothing to install, and your files stay on your computer.
+
+[PEN E-PL8](../cameras/epl8.md) · since v0.2
 { .card-meta }
 
 </div>
@@ -113,25 +175,26 @@ Five grain strengths, four grain types and a neutral glow around highlights, for
 
 <div class="release-item" markdown="1">
 
-**[Asclepius v0.1](https://github.com/ClockworkIdiot/Asclepius_E-PL8/releases/tag/v0.1)** · 25 Dec 2026
+**[Asclepius v0.2](https://github.com/ClockworkIdiot/Asclepius_E-PL8/releases/tag/v0.2)** · 1 Jan 2027
 { .release-head }
 
-- 15 film looks, seven black and white and eight colour, beside the stock Picture Modes.
-- H/S/L Wheel, tone settings, grain and Pseudo-Halation, saved for each look.
-- Looks can be used in RAW Data Edit, and the look's name is saved in your photos.
+- A web builder that makes the firmware file in the browser, and looks from your own .cube LUTs.
+- A silent drive mode, and a slowest shutter speed setting for Auto ISO.
+- Improved halation, and a new look fitting model made for the E-PL8.
 
-Tested on one camera by one person. Recovery from a bad modified firmware has not been proven. Unofficial, at your own risk.
+Tested on one camera by one person. Recovery from a bad modified firmware has not been proven. Coming from v0.1, the saved settings of the 15 looks go back to their defaults. Unofficial, at your own risk.
 { .release-warning }
 
-PEN E-PL8: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PL8+%C2%B7+stock+firmware%3A+&package=Asclepius+%C2%B7+v0.1)
+PEN E-PL8: [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PL8+%C2%B7+stock+firmware%3A+&package=Asclepius+%C2%B7+v0.2)
 { .release-scope }
 
 </div>
 
+[All 2 releases](../releases/asclepius.md)
 
 ## Status and open questions { #research-notes }
 
-Version 0.1 is the first release. The author says it has been tested on one camera by one person.
+Version 0.2 is the current release. The author says it has been tested on one camera by one person. The author also says all 26 private simulator test suites pass on the release file.
 
 ## Talk and report { #where-to-talk }
 
@@ -140,11 +203,11 @@ Version 0.1 is the first release. The author says it has been tested on one came
 
 ## Related work
 
-[om10mi-mods](om10mi-mods.md), [E-PL8 film simulations](epl8-film-simulations.md)
+[om10mi-mods](om10mi-mods.md), [E-PL8 film simulations](epl8-film-simulations.md), [EPM2Mod](epm2mod.md)
 
 ## Sources and record
 
 - [Asclepius overview and features](../sources/asclepius.readme.md)
 - [Asclepius install guide](../sources/asclepius.install.md)
 
-[Canonical record](../../records/projects/asclepius.yaml) · Last reviewed 25 Dec 2026.
+[Canonical record](../../records/projects/asclepius.yaml) · Last reviewed 1 Jan 2027.

@@ -2,15 +2,15 @@
 
 # Asclepius
 
-Adds 15 film looks and in-camera controls for them to the E-PL8 on 1.1, built on your computer from your own firmware file.
+Massively configurable creative control for the E-PL8 on 1.1, with 18 custom look slots (15 original film looks ready to go), an H/S/L colour wheel, split toning, tone curves, grain and halation, all in camera.
 
-[Contribution home](https://github.com/ClockworkIdiot/Asclepius_E-PL8/issues). Version 0.1 is the first release. The author says it has been tested on one camera by one person.
+[Contribution home](https://github.com/ClockworkIdiot/Asclepius_E-PL8/issues). Version 0.2 is the current release. The author says it has been tested on one camera by one person. The author also says all 26 private simulator test suites pass on the release file.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [asclepius.yaml](../../../records/projects/asclepius.yaml) | Project scope, related work and contribution destination | 3,336 | ~834 |
-| [asclepius.yaml](../../../records/releases/asclepius.yaml) | Releases, newest first, with install details and warnings | 664 | ~166 |
-| [asclepius.yaml](../../../records/sources/asclepius.yaml) | Find the relevant source/observation ID; use bounded reads | 1,249 | ~313 |
-| [asclepius.yaml](../../../records/evidence/asclepius.yaml) | Find the relevant source/observation ID; use bounded reads | 3,527 | ~882 |
+| [asclepius.yaml](../../../records/projects/asclepius.yaml) | Project scope, related work and contribution destination | 5,626 | ~1,407 |
+| [asclepius.yaml](../../../records/releases/asclepius.yaml) | Releases, newest first, with install details and warnings | 1,371 | ~343 |
+| [asclepius.yaml](../../../records/sources/asclepius.yaml) | Find the relevant source/observation ID; use bounded reads | 2,078 | ~520 |
+| [asclepius.yaml](../../../records/evidence/asclepius.yaml) | Find the relevant source/observation ID; use bounded reads | 6,669 | ~1,668 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

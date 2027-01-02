@@ -73,3 +73,73 @@ records:
   assumptions:
   - The features carry over to v0.1, though not all were tried again on it.
   - The date given is that of the latest of these tests.
+- type: evidence
+  id: evidence.asclepius-v02-epl8-author-test
+  title: "Asclepius v0.2 on the PEN E-PL8: the release build runs"
+  summary: The author reports that the file released as v0.2 was flashed to one E-PL8 on 1.1 and showed its version.
+  source_refs:
+  - source.asclepius.v02-author-tests
+  topics:
+  - colour
+  - patching
+  last_reviewed: '2027-01-01'
+  camera_id: camera.epl8
+  firmware_id: firmware.epl8-1100
+  project_id: project.asclepius
+  mod_build: v0.2
+  method: physical-camera
+  provenance: firsthand-tester-report
+  identity_level: reported-hash
+  package_sha256: 46b0fb7eabaa4cb2d4dc2e601b31bb84e6d2f9eb807d10e0da4fdf36b9db6c6f
+  expected_package_sha256: 46b0fb7eabaa4cb2d4dc2e601b31bb84e6d2f9eb807d10e0da4fdf36b9db6c6f
+  outcome: reported-pass
+  quality: partial
+  reported_on: '2027-01-01'
+  tested_on: '2027-01-01'
+  procedure: The author flashed the release candidate, which has the same SHA-256 as v0.2.
+  coverage:
+  - "The camera runs the build and Setup > Firmware shows Asclepius v0.2."
+  limitations:
+  - "One camera, tested by the author. Not an Atlas test."
+  - "Features were tried on earlier development builds, recorded separately."
+  assumptions:
+  - "The release candidate and v0.2 are the same file, by SHA-256."
+- type: evidence
+  id: evidence.asclepius-v02-dev-builds-epl8-author-tests
+  title: "Asclepius v0.2 development builds on the PEN E-PL8: the author's feature tests"
+  summary: The author reports camera tests of features new in v0.2, run on development builds as each was made.
+  source_refs:
+  - source.asclepius.v02-author-tests
+  topics:
+  - colour
+  - patching
+  last_reviewed: '2027-01-01'
+  camera_id: camera.epl8
+  firmware_id: firmware.epl8-1100
+  project_id: project.asclepius
+  mod_build: development builds between v0.1 and v0.2
+  method: physical-camera
+  provenance: firsthand-tester-report
+  identity_level: not-applicable
+  package_sha256: null
+  expected_package_sha256: null
+  outcome: reported-pass
+  quality: partial
+  reported_on: '2027-01-01'
+  tested_on: '2027-01-01'
+  procedure: Each feature was tried on the camera when it was built.
+  coverage:
+  - "Silent drive mode at short and long shutter speeds, also in art filters, SCN, iAUTO and movie mode."
+  - "ISO-Auto Min. Shutter in P, A and an art filter, with a burst, video, a Myset and the camera reset."
+  - "The Super Control Panel buttons, Reset Picture Modes, and the new grain and halation."
+  - "A trip to the official firmware and back with a look set."
+  - "Three looks made from the author's own .cube LUTs with the command-line tool, in the free slots, with names in photos and playback."
+  - "A file made in the web builder with the author's own LUT, flashed and tried on the camera."
+  limitations:
+  - "These builds are not the v0.2 file."
+  - "One camera, tested by the author. Not an Atlas test."
+  - "ISO-Auto Min. Shutter was not tested with a flash."
+  - "Silent with interval shooting, multiple exposure or HDR is not recorded as tested."
+  assumptions:
+  - "The features carry over to v0.2, though not all were tried again on it."
+  - "The date given is that of the latest of these tests."

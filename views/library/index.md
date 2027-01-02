@@ -21,6 +21,8 @@ What one person saw on one build, on a camera, in an emulator or in the code.
 
 | Observation | Result | Camera | Date |
 |---|---|---|---|
+| [Asclepius v0.2 on the PEN E-PL8: the release build runs](../evidence/asclepius-v02-epl8-author-test.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PL8 | 1 Jan 2027 |
+| [Asclepius v0.2 development builds on the PEN E-PL8: the author's feature tests](../evidence/asclepius-v02-dev-builds-epl8-author-tests.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PL8 | 1 Jan 2027 |
 | [EPM2Mod webcam-19 camera tests on Olympus PEN E-PM2](../evidence/epm2-webcam-19.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PM2 | 29 Dec 2026 |
 | [Asclepius v0.1 on the PEN E-PL8: the author's camera test passes](../evidence/asclepius-v01-epl8-author-test.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PL8 | 25 Dec 2026 |
 | [Asclepius development builds on the PEN E-PL8: the author's feature tests](../evidence/asclepius-dev-builds-epl8-author-tests.md) | <span class="mark mark-pass"></span> Camera test · reported working | PEN E-PL8 | 25 Dec 2026 |
@@ -279,9 +281,10 @@ Everything the Atlas cites, at the version it read.
 | [EPL2 Mod menu builder](../sources/epl2-mod.menu.md) | citymacro/epl2-mod | 23 Dec 2026 |
 | [EPL2 Mod overview and install](../sources/epl2-mod.readme.md) | citymacro/epl2-mod | 29 Dec 2026 |
 | [Asclepius camera test record](../sources/asclepius.testing.md) | ClockworkIdiot/Asclepius_E-PL8 | 25 Dec 2026 |
-| [Asclepius install guide](../sources/asclepius.install.md) | ClockworkIdiot/Asclepius_E-PL8 | 26 Dec 2026 |
-| [Asclepius overview and features](../sources/asclepius.readme.md) | ClockworkIdiot/Asclepius_E-PL8 | 26 Dec 2026 |
+| [Asclepius install guide](../sources/asclepius.install.md) | ClockworkIdiot/Asclepius_E-PL8 | 1 Jan 2027 |
+| [Asclepius overview and features](../sources/asclepius.readme.md) | ClockworkIdiot/Asclepius_E-PL8 | 1 Jan 2027 |
 | [Asclepius v0.1 release](../sources/asclepius.release-v01.md) | ClockworkIdiot/Asclepius_E-PL8 | 25 Dec 2026 |
+| [Asclepius v0.2 release](../sources/asclepius.release-v02.md) | ClockworkIdiot/Asclepius_E-PL8 | 1 Jan 2027 |
 | [em10-fw with Chinese plugins](../sources/em10-fw.zh.md) | CoralHymn/em10-fw-zh | 24 Dec 2026 |
 | [EM10-OpenFW architecture](../sources/em10-openfw.architecture.md) | CoralHymn/EM10-OpenFW | 28 Dec 2026 |
 | [EM10-OpenFW overview](../sources/em10-openfw.readme.md) | CoralHymn/EM10-OpenFW | 28 Dec 2026 |
@@ -727,6 +730,7 @@ Everything the Atlas cites, at the version it read.
 | [E-P7 COLOR profile change](../sources/ep7-film-hack.profiles.md) | ZakuZakuu/ep7-film-hack | 26 Dec 2026 |
 | [E-P7 Film Hack overview](../sources/ep7-film-hack.readme.md) | ZakuZakuu/ep7-film-hack | 26 Dec 2026 |
 | [E-P7 Wi-Fi recipe protocol](../sources/ep7-film-hack.wifi.md) | ZakuZakuu/ep7-film-hack | 26 Dec 2026 |
+| [Asclepius v0.2: the author's test records](../sources/asclepius.v02-author-tests.md) | web page | 1 Jan 2027 |
 | [Atlas source issue 45, E148 1.1 English in the Japanese slot](../sources/jpen.atlas-issue.md) | github comment | 29 Dec 2026 |
 | [Caduceus Discord server](../sources/caduceus-discord.md) | discord | 6 Dec 2026 |
 | [Caduceus Discord — #central-repo](../sources/caduceus-discord.central-repo.md) | discord | 6 Dec 2026 |
