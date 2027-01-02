@@ -78,6 +78,22 @@ Latest: v0.3.0-alpha1 (pre-release), 22 Dec 2026
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="PEN E-PL8" markdown="1">
+
+<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks</li><li>H/S/L Wheel</li><li>Tone settings for each look</li><li>Grain and halation</li><li>Your own looks</li><li>Silent drive mode</li></ul><p>and 3 more</p></div></div>
+
+[Asclepius](../projects/asclepius.md){ .card-title }
+
+18 custom look slots and deep creative control, all in camera, for the PEN E-PL8.
+
+For: PEN E-PL8
+{ .card-cameras }
+
+Latest: v0.2, 1 Jan 2027
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="OM-D E-M1 Mark II|OM-D E-M5 Mark II|OM-D E-M10 Mark II|OM-D E-M1|OM-D E-M5|OM-D E-M5 Mark III" markdown="1">
 
 <div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Recipes from Nikon and Lightroom files</li><li>Heavy and Super Heavy modes</li><li>Film grain</li><li>Star ratings</li><li>E-M10 Mark II test version</li><li>Hybrid shutter</li></ul><p>and 4 more</p></div></div>
@@ -253,22 +269,6 @@ For: OM-D E-M5
 { .card-cameras }
 
 Latest: v0.1.0, 25 Dec 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" data-filter-item data-camera="PEN E-PL8" markdown="1">
-
-<div class="card-screen"><div class="menu-screen"><ul><li class=is-picked>Film looks</li><li>H/S/L Wheel</li><li>Tone settings for each look</li><li>Grain and halation</li></ul></div></div>
-
-[Asclepius](../projects/asclepius.md){ .card-title }
-
-Adjustable film looks, all in camera, for the PEN E-PL8.
-
-For: PEN E-PL8
-{ .card-cameras }
-
-Latest: v0.1, 25 Dec 2026
 { .card-meta }
 
 </div>

@@ -25,27 +25,27 @@ On this page: [Asclepius](#asclepius) · [In development](#in-development)
 
 ## Asclepius { #asclepius }
 
-**v0.1**, 25 Dec 2026 · For official firmware 1.1
+**v0.2**, 1 Jan 2027 · For official firmware 1.1
 { .release-scope }
 
-Tested on one camera by one person. Recovery from a bad modified firmware has not been proven. Unofficial, at your own risk.
+Tested on one camera by one person. Recovery from a bad modified firmware has not been proven. Coming from v0.1, the saved settings of the 15 looks go back to their defaults. Unofficial, at your own risk.
 { .release-warning }
 
-[Install guide](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/ClockworkIdiot/Asclepius_E-PL8/releases/tag/v0.1)
+[Install guide](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/ClockworkIdiot/Asclepius_E-PL8/releases/tag/v0.2)
 
 **What you get**
 
 - **Film looks.** 15 looks with their own names, listed after the stock Picture Modes.
 - **H/S/L Wheel.** Hue, saturation and lightness for 12 colours on each colour look, over live view. Can be put on a button.
 - **Tone settings for each look.** Split toning, Blacks, Whites, base curve and channel swap, saved per look.
-- [1 more feature](../projects/asclepius.md#features)
+- [6 more features](../projects/asclepius.md#features)
 
-**How it was tested.** <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/asclepius-v01-epl8-author-test.md) (partial report)
+**How it was tested.** <span class="mark mark-pass"></span> [Camera test · reported working](../evidence/asclepius-v02-epl8-author-test.md) (partial report)
 
 <div class="install-facts" markdown="1">
 
-- **Some setup: install a tool or find a file first.** A computer with Python 3.10 or newer, a charged battery and an SD card. You must already have the official 1.1 firmware file.
-- **Going back to stock.** The builder also writes a restore copy of the official firmware. Update with that in the same way. Set any button assigned to the H/S/L Wheel to something else first. [Steps for going back](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/INSTALL.md#going-back-to-the-official-firmware)
+- **Some setup: install a tool or find a file first.** A desktop browser for the web builder, or a computer with Python 3.10 or newer, plus a charged battery and an SD card. You must already have the official 1.1 firmware file.
+- **Going back to stock.** The builder also writes a restore copy of the official firmware. Update with that in the same way. Before going back, take the H/S/L Wheel off any button and set the drive mode to something other than Silent. [Steps for going back](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/INSTALL.md#going-back-to-the-official-firmware)
 
 </div>
 
@@ -114,6 +114,8 @@ No finding is catalogued yet. This is a gap in the Atlas, not a sign that nothin
 
 ### Other observations
 
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [Asclepius v0.2 on the PEN E-PL8: the release build runs](../evidence/asclepius-v02-epl8-author-test.md)
+- <span class="mark mark-pass"></span> **Camera test · reported working** · [Asclepius v0.2 development builds on the PEN E-PL8: the author's feature tests](../evidence/asclepius-v02-dev-builds-epl8-author-tests.md)
 - <span class="mark mark-pass"></span> **Camera test · reported working** · [Asclepius v0.1 on the PEN E-PL8: the author's camera test passes](../evidence/asclepius-v01-epl8-author-test.md)
 - <span class="mark mark-pass"></span> **Camera test · reported working** · [Asclepius development builds on the PEN E-PL8: the author's feature tests](../evidence/asclepius-dev-builds-epl8-author-tests.md)
 

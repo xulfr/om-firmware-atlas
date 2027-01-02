@@ -96,6 +96,8 @@ Browser and desktop editors, LUTs and Lightroom presets.
 
 | Feature | Project | Camera | Status |
 |---|---|---|---|
+| [Web builder](../projects/asclepius.md#feature-web-builder) | Asclepius | PEN E-PL8 | <span class="pill pill-released">Available</span> |
+| [Your own looks](../projects/asclepius.md#feature-your-own-looks) | Asclepius | PEN E-PL8 | <span class="pill pill-released">Available</span> |
 | [Shared LOOKS.BIN, loaded at boot](../projects/caduceus-em10-iv.md#feature-shared-looks-bin-loaded-at-boot) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-released">Available</span> |
 | [Look list and My Looks](../projects/caduceus-em5-ii.md#feature-look-list-and-my-looks) | Caduceus for E-M5 Mark II | OM-D E-M5 Mark II | <span class="pill pill-released">Available</span> |
 | [More look packs](../projects/caduceus-em5-ii.md#feature-more-look-packs) | Caduceus for E-M5 Mark II | OM-D E-M5 Mark II | <span class="pill pill-released">Available</span> |
@@ -408,6 +410,8 @@ Auto ISO limits, spot metering and shutter behaviour.
 
 | Feature | Project | Camera | Status |
 |---|---|---|---|
+| [ISO-Auto Min. Shutter](../projects/asclepius.md#feature-iso-auto-min-shutter) | Asclepius | PEN E-PL8 | <span class="pill pill-released">Available</span> |
+| [Silent drive mode](../projects/asclepius.md#feature-silent-drive-mode) | Asclepius | PEN E-PL8 | <span class="pill pill-released">Available</span> |
 | [High Res Shot and Live ND](../projects/caduceus-em10-iv.md#feature-high-res-shot-and-live-nd) | Caduceus for E-M10 Mark IV | OM-D E-M10 Mark IV | <span class="pill pill-released">Available</span> |
 | [Film ISO](../projects/caduceus-om3.md#feature-film-iso) | Caduceus for OM-3 | OM-3 | <span class="pill pill-released">Available</span> |
 | [ISO-Auto up to ISO 25600](../projects/em1-iii-mod-builder.md#feature-iso-auto-up-to-iso-25600) | E-M1 Mark III Mod Builder | OM-D E-M1 Mark III | <span class="pill pill-released">Available</span> |
@@ -627,6 +631,7 @@ What the display shows and how the menus look.
 
 | Feature | Project | Camera | Status |
 |---|---|---|---|
+| [Look settings on the Super Control Panel](../projects/asclepius.md#feature-look-settings-on-the-super-control-panel) | Asclepius | PEN E-PL8 | <span class="pill pill-released">Available</span> |
 | [Custom Features menu](../projects/caduceus-em5-ii.md#feature-custom-features-menu) | Caduceus for E-M5 Mark II | OM-D E-M5 Mark II | <span class="pill pill-released">Available</span> |
 | [Centre lines in the grid list](../projects/caduceus-om3.md#feature-centre-lines-in-the-grid-list) | Caduceus for OM-3 | OM-3 | <span class="pill pill-released">Available</span> |
 | [Level line](../projects/caduceus-om3.md#feature-level-line) | Caduceus for OM-3 | OM-3 | <span class="pill pill-released">Available</span> |

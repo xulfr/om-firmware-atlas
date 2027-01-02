@@ -15,6 +15,6 @@ Exact ID: `camera.epl8`. Codes: E126. [Human status view](../../../views/cameras
 
 - [E-PL8 film simulations](../projects/epl8-film-simulations.md): Turns the 14 Art Filters of the E-PL8 on 1.1 into film looks and adds instant-film, film-edge and light-leak effects.
 - [fenykl](../projects/fenykl.md): Loader flashed once, then C plugins from the SD card hook the firmware. E-M10 Mark II 1.4.
-- [Asclepius](../projects/asclepius.md): Adds 15 film looks and in-camera controls for them to the E-PL8 on 1.1, built on your computer from your own firmware file.
+- [Asclepius](../projects/asclepius.md): Massively configurable creative control for the E-PL8 on 1.1, with 18 custom look slots (15 original film looks ready to go), an H/S/L colour wheel, split toning, tone curves, grain and halation, all in camera.
 
 Then choose the [task topic](../topics/index.md). Read exact upstream sections only as needed. Do not transfer test results between models or packages.

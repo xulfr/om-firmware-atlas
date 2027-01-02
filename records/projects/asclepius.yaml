@@ -3,8 +3,8 @@ records:
 - type: project
   id: project.asclepius
   title: Asclepius
-  summary: Adds 15 film looks and in-camera controls for them to the E-PL8 on 1.1, built on your computer from your own
-    firmware file.
+  summary: Massively configurable creative control for the E-PL8 on 1.1, with 18 custom look slots (15 original film looks
+    ready to go), an H/S/L colour wheel, split toning, tone curves, grain and halation, all in camera.
   source_refs:
   - source.asclepius.readme
   - source.asclepius.install
@@ -12,7 +12,7 @@ records:
   - colour
   - display
   - patching
-  last_reviewed: '2026-12-25'
+  last_reviewed: '2027-01-01'
   url: https://github.com/ClockworkIdiot/Asclepius_E-PL8
   kind: mod
   camera_ids:
@@ -21,33 +21,39 @@ records:
   related_projects:
   - project.om10mi-mods
   - project.epl8-film-simulations
-  status_summary: Version 0.1 is the first release. The author says it has been tested on one camera by one person.
+  - project.epm2mod
+  status_summary: Version 0.2 is the current release. The author says it has been tested on one camera by one person. The author also says all 26 private simulator test suites pass on the release file.
   install_guides:
   - camera_id: camera.epl8
     firmware_id: firmware.epl8-1100
     url: https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/INSTALL.md
     effort: some-setup
-    needs: A computer with Python 3.10 or newer, a charged battery and an SD card. You must already have the official 1.1
-      firmware file.
-    going_back: The builder also writes a restore copy of the official firmware. Update with that in the same way. Set any
-      button assigned to the H/S/L Wheel to something else first.
+    needs: A desktop browser for the web builder, or a computer with Python 3.10 or newer, plus a charged battery and an SD
+      card. You must already have the official 1.1 firmware file.
+    going_back: The builder also writes a restore copy of the official firmware. Update with that in the same way. Before going
+      back, take the H/S/L Wheel off any button and set the drive mode to something other than Silent.
     going_back_url: https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/INSTALL.md#going-back-to-the-official-firmware
-    checked_on: '2026-12-25'
-  tagline: Adjustable film looks, all in camera, for the PEN E-PL8.
+    checked_on: '2027-01-01'
+  tagline: 18 custom look slots and deep creative control, all in camera, for the PEN E-PL8.
   description:
-  - Adds seven black and white and eight colour looks after the stock Picture Modes. The stock modes and Art Filters stay
-    as they are.
-  - Each look keeps its own settings, including colour, tone, split toning, grain and a neutral halation glow.
-  - The builder changes your own copy of the official 1.1 file. The project does not distribute camera firmware. Custom
-    looks are planned.
+  - 18 custom look slots. 15 original film looks, seven black and white and eight colour, come ready to go, and your own
+    3D .cube LUTs can fill the free slots or replace any of them.
+  - Pick a look, then finesse it as you shoot, with H/S/L, colour, contrast, split toning, tone curves, channel swaps,
+    grain and halation. Every look keeps its own settings, with quick and easy access on the Super Control Panel.
+  - The stock Picture Modes and Art Filters stay untouched. The builder changes your own copy of the official 1.1 file,
+    and the project does not distribute camera firmware.
   maintainers:
   - label: ClockworkIdiot
     url: https://github.com/ClockworkIdiot
   links:
   - label: Sample photos
-    url: https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/e9cad2ececf4e522abd6a36e17d9a1d1084b361c/docs/SAMPLES.md
+    url: https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/46908120bde68a464f526b66acce57d4c268a0c8/docs/SAMPLES.md
   - label: Known issues
     url: https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/main/docs/KNOWN-ISSUES.md
+  - label: Web builder
+    url: https://clockworkidiot.github.io/Asclepius_GUI/
+  - label: Log reader
+    url: https://clockworkidiot.github.io/Asclepius_GUI/log.html
   features:
   - name: Film looks
     summary: 15 looks with their own names, listed after the stock Picture Modes.
@@ -74,10 +80,53 @@ records:
     themes: [colour-editing]
     source_ref: source.asclepius.readme
   - name: Grain and halation
-    summary: Five grain strengths, four grain types and a neutral glow around highlights, for stills with a look.
+    summary: Five grain strengths, four grain types, and halation in three colours, for photos taken with a look. Not applied
+      to video.
     camera_ids:
     - camera.epl8
     status: released
     since: v0.1
     themes: [grain-and-glow]
+    source_ref: source.asclepius.readme
+  - name: Your own looks
+    summary: 3D .cube LUTs are fitted to the camera and added as looks, in a web builder or with a command-line tool.
+    camera_ids:
+    - camera.epl8
+    status: released
+    since: v0.2
+    themes: [own-looks]
+    source_ref: source.asclepius.readme
+  - name: Silent drive mode
+    summary: Single photos without the shutter sound, from 5 s to 1/1000 s. Long silent exposures have no noise reduction.
+    camera_ids:
+    - camera.epl8
+    status: released
+    since: v0.2
+    themes: [exposure]
+    source_ref: source.asclepius.readme
+  - name: ISO-Auto Min. Shutter
+    summary: A Custom Menu setting for the slowest shutter speed used with Auto ISO, from 1/15 to 1/2000 s.
+    camera_ids:
+    - camera.epl8
+    status: released
+    since: v0.2
+    themes: [exposure]
+    source_ref: source.asclepius.readme
+  - name: Look settings on the Super Control Panel
+    summary: Quick and easy access to tweak all the new look settings, including grain and halation, highlight and shadow, the
+      H/S/L Wheel and channel swap.
+    camera_ids:
+    - camera.epl8
+    status: released
+    since: v0.2
+    themes: [screens]
+    source_ref: source.asclepius.readme
+  - name: Web builder
+    summary: Make the firmware file in a desktop browser. Drop in your own LUTs, compare each look on photos and colour patches,
+      fine-tune tone and colour, and re-order the list. Nothing to install, and your files stay on your computer.
+    camera_ids:
+    - camera.epl8
+    status: released
+    since: v0.2
+    themes: [own-looks]
     source_ref: source.asclepius.readme

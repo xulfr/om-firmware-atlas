@@ -756,6 +756,18 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 
 <div class="release-item" markdown="1">
 
+**PEN E-PL8**
+{ .release-model }
+
+[Asclepius](../projects/asclepius.md) · [v0.2](https://github.com/ClockworkIdiot/Asclepius_E-PL8/releases/tag/v0.2) · 1 Jan 2027
+{ .release-head }
+
+A web builder that makes the firmware file in the browser, and looks from your own .cube LUTs.
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **OM-D E-M1 Mark II, OM-D E-M5 Mark II, OM-D E-M10 Mark II, OM-D E-M5 Mark III, OM-D E-M1, OM-D E-M5**
 { .release-model }
 
@@ -811,18 +823,6 @@ In Color Profile the colour choice now goes round from the last colour to the fi
 { .release-head }
 
 For the Konica Minolta DiMAGE Z2, which is not an Olympus camera. The menu, Quick ISO and the live exposure meter now work in the viewfinder too.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-D E-M1, PEN-F**
-{ .release-model }
-
-[E-M1 Capture (omcap)](../projects/omcap.md) · [v0.12.3](https://github.com/HolmHaensel/omcap/releases/tag/v0.12.3) · 30 Dec 2026
-{ .release-head }
-
-Tighter limits on what a phone or another device on your network may change or fetch. Not tested with a camera yet.
 
 </div>
 

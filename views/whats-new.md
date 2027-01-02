@@ -15,6 +15,18 @@ Releases, test results and research notes, by the date each was published or, fo
 
 <div data-filter-group markdown="1">
 
+## Jan 2027
+
+| Date | What | Kind | Camera |
+|---|---|---|---|
+| 1 Jan | [Asclepius v0.2](https://github.com/ClockworkIdiot/Asclepius_E-PL8/releases/tag/v0.2)<br>A web builder that makes the firmware file in the browser, and looks from your own .cube LUTs. | Release | PEN E-PL8 |
+| 1 Jan | [Asclepius v0.2 on the PEN E-PL8: the release build runs](evidence/asclepius-v02-epl8-author-test.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-PL8 |
+| 1 Jan | [Asclepius v0.2 development builds on the PEN E-PL8: the author's feature tests](evidence/asclepius-v02-dev-builds-epl8-author-tests.md)<br><span class="mark mark-pass"></span> Camera test · reported working | Test result | PEN E-PL8 |
+
+</div>
+
+<div data-filter-group markdown="1">
+
 ## Dec 2026
 
 | Date | What | Kind | Camera |

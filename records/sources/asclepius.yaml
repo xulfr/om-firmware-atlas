@@ -7,8 +7,8 @@ records:
   source_kind: github-file
   repo_id: repo.clockworkidiot-asclepius-e-pl8
   path: README.md
-  commit: a41b22cd624216a4f09e9182839d4c7565d1650e
-  last_reviewed: '2026-12-26'
+  commit: 6a739213928e250cad64519180f6c6ef5039d329
+  last_reviewed: '2027-01-01'
 - type: source
   id: source.asclepius.install
   title: Asclepius install guide
@@ -16,8 +16,16 @@ records:
   source_kind: github-file
   repo_id: repo.clockworkidiot-asclepius-e-pl8
   path: docs/INSTALL.md
-  commit: a41b22cd624216a4f09e9182839d4c7565d1650e
-  last_reviewed: '2026-12-26'
+  commit: 6a739213928e250cad64519180f6c6ef5039d329
+  last_reviewed: '2027-01-01'
+- type: source
+  id: source.asclepius.release-v02
+  title: Asclepius v0.2 release
+  summary: Second public release.
+  source_kind: github-release
+  repo_id: repo.clockworkidiot-asclepius-e-pl8
+  tag: v0.2
+  last_reviewed: '2027-01-01'
 - type: source
   id: source.asclepius.release-v01
   title: Asclepius v0.1 release
@@ -35,3 +43,13 @@ records:
   path: docs/TESTING.md
   commit: a41b22cd624216a4f09e9182839d4c7565d1650e
   last_reviewed: '2026-12-25'
+- type: source
+  id: source.asclepius.v02-author-tests
+  title: "Asclepius v0.2: the author's test records"
+  summary: Summary of the author's own camera and simulator tests of v0.2 and its development builds. The full records are not public.
+  source_kind: web-page
+  url: https://github.com/ClockworkIdiot/Asclepius_E-PL8
+  locator: Statement from the author to the Atlas, 2027-01-01, asking for this summary to be published
+  last_reviewed: '2027-01-01'
+  publication: authorised-summary
+  reuse_note: Summarised by the author from private test records; no other private material published.

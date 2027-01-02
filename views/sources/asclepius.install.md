@@ -4,14 +4,14 @@
 
 Requirements, stock file hash, build, flashing and going back.
 
-**[Open original source](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/a41b22cd624216a4f09e9182839d4c7565d1650e/docs/INSTALL.md)**
+**[Open original source](https://github.com/ClockworkIdiot/Asclepius_E-PL8/blob/6a739213928e250cad64519180f6c6ef5039d329/docs/INSTALL.md)**
 
 **Kind:** github file. **Locator:** docs/INSTALL.md.
 
-**Revision / release:** `a41b22cd624216a4f09e9182839d4c7565d1650e`. **Retrieved:** 2026-12-26. **Last source check:** 2026-12-26.
+**Revision / release:** `6a739213928e250cad64519180f6c6ef5039d329`. **Retrieved:** 2027-01-01. **Last source check:** 2027-01-01.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/asclepius.yaml) · Last reviewed 26 Dec 2026.
+[Canonical record](../../records/sources/asclepius.yaml) · Last reviewed 1 Jan 2027.
